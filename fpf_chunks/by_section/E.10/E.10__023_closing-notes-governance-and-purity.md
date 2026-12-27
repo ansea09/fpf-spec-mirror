@@ -6,12 +6,12 @@ section_id: "E.10:21"
 section_title: "Closing notes (governance and purity)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__023_closing-notes-governance-and-purity.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:21 — Closing notes (governance and purity)"
-line_start: 113595
-line_end: 113603
+line_start: 123379
+line_end: 123387
 dependencies:
   - "A.10"
   - "A.15"

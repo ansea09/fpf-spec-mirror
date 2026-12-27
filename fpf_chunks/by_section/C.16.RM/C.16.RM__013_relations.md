@@ -6,12 +6,12 @@ section_id: "C.16.RM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:12 — Relations"
-line_start: 63363
-line_end: 63373
+line_start: 66012
+line_end: 66022
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"

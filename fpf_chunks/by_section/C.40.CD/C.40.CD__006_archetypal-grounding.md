@@ -6,12 +6,12 @@ section_id: "C.40.CD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:5 — Archetypal Grounding"
-line_start: 95804
-line_end: 95854
+line_start: 103401
+line_end: 103467
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -21,14 +21,16 @@ dependencies:
   - "C.11.DUA"
   - "C.18"
   - "C.19"
+  - "C.39.INV"
   - "C.39.RO"
   - "C.40"
+  - "C.40.CD"
 keywords:
 ---
 
 ### C.40.CD:5 - Archetypal Grounding
 
-The following constructed cases supply their task conditions and ordinary subject operations. They demonstrate the reasoning and its limits.
+The constructed cases in §§5.1–5.3 give the conditions and operations available for each task. Section 5.4 uses a published experiment to show how work on another task can improve an existing solution.
 
 #### C.40.CD:5.1 - A mixed transfer leaves a narrower comparison available
 
@@ -47,7 +49,15 @@ The changed local problem is to return eligible pairs and expose where no compar
 
 The result permits the S2/warm comparison if it serves the investigation. The S1 question remains open. A next inquiry can seek a comparable S1 record when obtaining it could change the needed explanation; alternatively, receiving work can use the narrower result or stop. The original source operation retains its uses where setup alone was the applicable rule.
 
-The grouping has established eligibility for comparison. A causal explanation would need the separate reasoning and observations for that claim.
+The grouping has established eligibility for comparison. A causal explanation would need the separate reasoning and observations for that claim. Section 4.3 permits filtering here because the first grouping offered every pair that could pass the tighter test.
+
+**What should the analyst send before the source closes?** Suppose the next analyst must also be able to revise the grouping if the investigator later allows a comparison across temperatures within a setup. The list of eligible pairs serves today's request. It cannot support the revision. Change T2's outcome to Error and today's list stays the same, but under the relaxed condition the T1–T2 error/non-error comparison disappears. No operation on that list alone can give the right answer in both cases.
+
+If permitted, send the four records with their fields and the rule for deciding eligibility. The recipient can group by setup and temperature or by setup alone and compare the outcomes within each group. Releasing only T3 and T4 may be cheaper but leaves the next investigator unable to recover the S1 pair. If only the two answers were due and sending both was allowed, computing them in advance could suffice. That would leave the revision to the first analyst.
+
+**Which investigation would show why the two grouping methods differ (§§4.2, 4.6)?** Ask for all and only eligible pairs. With T2 marked Error, both methods pass under both temperature rules. Restore T2 to Acceptable. The grouping by setup alone now wins under the relaxed rule and loses under the strict one if the other method always requires the temperature to match. The comparison needs records that differ in temperature within one setup **and** differ in outcome. To see which records the analyst can select for a given comparison, let them choose before suggesting either change. To see whether they notice the need for that comparison, observe their first use of the records before asking how the methods differ. Could the choice of records shown to them already suggest the comparison?
+
+**Could we let the next analyst do the grouping without giving the names of the temperature regimes?** Suppose the analyst still has record identifiers, setups and outcomes. The only choice is whether to require matching temperatures. For each setup, send which records belong together by temperature, without the temperatures themselves. The analyst can decide whether to keep that division and make the comparisons either way. Neither test asks what a temperature regime is called or compares temperatures across setups. Regrouping therefore needs only the within-setup matches (§4.5). Now allow the investigator to ask for warm comparisons alone. Both T3 and T4 could have been cool instead. The groups would be identical but T3–T4 would no longer qualify. Check what the grouping itself would disclose before offering it.
 
 #### C.40.CD:5.2 - An obstruction changes the mathematical question
 
@@ -61,19 +71,27 @@ If the receiving project has only two sessions, the new mathematical answer iden
 
 The successful three-session construction opens a further question when more conflicts are expected: which additions remain compatible with three sessions? Adding A-D invalidates the old assignment because A and D both use session 1. Retain A=1, B=2 and C=3, and move D to session 2. This changed construction satisfies all five conflicts.
 
-If B-D is then added as well, every pair among the four vertices conflicts. Four sessions are now necessary, and assigning one vertex to each session attains that bound. The successful construction has led to a new question, a local repair and then a limit on that repair. These results distinguish which anticipated conflicts can be accommodated with three sessions and which require changing the allocation conditions.
+If B-D is then added as well, every pair among the four vertices conflicts. Four sessions are now necessary, and assigning one vertex to each session attains that bound. The successful construction has led to a new question, a local repair and then a limit on that repair. These results distinguish which anticipated conflicts can be accommodated with three sessions and which require changing the allocation conditions. Return to §§4.2 and 4.4 to distinguish the failure of an assignment from a lower bound on every assignment.
 
 #### C.40.CD:5.3 - A physical invariant replaces a timed operation
 
-A device should dispense 40 cm³ from a reservoir. An earlier constant-flow model used `V = q t`; with `q = 20 cm³/s`, it prescribed two seconds. The receiving situation has unknown time-varying outflow, so that duration no longer determines the volume.
+**The timer works. Why look at the level?** A dispenser must deliver 40 cm³. At a constant `q = 20 cm³/s`, the timer correctly stops the flow after two seconds (`V = q t`). To check the dose independently, look at what the reservoir lost. Could the check itself tell us when to stop?
 
 The reservoir has constant cross-sectional area `A = 10 cm²`, starts at height `h₀ = 15 cm` and has no inflow or leakage. The supplied model treats the level reading and shutoff as ideal. Conservation and geometry give the dispensed volume:
 
 `V = A(h₀ − h)`.
 
-The changed construction asks which level corresponds to the required volume. It gives `h = 15 − 40/10 = 11 cm`. The new operating rule is to stop outflow when that level is reached. At that event the model gives 40 cm³, independently of the outflow's variation before it. If outflow stops earlier, the desired level is never reached; the volume relation alone supplies no completion guarantee.
+After a correct dose the level is `15 − 40/10 = 11 cm`. Conversely, reaching 11 cm means that 40 cm³ has run out. Use that reading to stop the flow. Both methods work at the original rate. Now ask which can deliver the same dose without knowing the flow rate. With variable outflow, two seconds no longer determine the volume. The level still does. If the flow stops short, however, the level rule alone cannot ensure completion.
 
-This result connects physical conservation, a mathematical invariant and an event-based operating rule. Realizing it requires usable level observation and shutoff through C.16 and C.29.3. This supplies a design result under the model's premises.
+The volume balance supplies a control rule under these assumptions. To build the dispenser, check when the level can actually be read (C.16) and how to compute the command (C.29.3). If flow continues while the valve closes, [work back from the dose](https://fpf.tools/B.5.MPC.IC:4.1). If another `d` cm³ will pass after the signal, give it at `11 + d/10` cm, provided that level is reached and the valve can respond as assumed. If two different amounts could pass after the same signal at the same level, that setting cannot guarantee exactly 40 cm³.
 
-Suppose receiving work also requires completion within eight seconds. The level rule has left that condition open. A supplied bound `q(t) ≥ 5 cm³/s` until the target level makes the accumulated outflow at least `5t`, so 40 cm³ is reached within eight seconds under the same ideal model. If no such flow support is available, keep the deadline unresolved or change the physical arrangement.
+Suppose the dispenser must also finish within eight seconds. A supplied bound `q(t) ≥ 5 cm³/s` until the target level makes the accumulated outflow at least `5t`, so 40 cm³ is reached within eight seconds under the same ideal model. If no such flow support is available, keep the deadline unresolved or change the physical arrangement. Return to §4.3 if either reaching the level or stopping there comes into doubt.
+
+**What can the dispenser measure?** Keep the times as well as the levels. Under the same balance, divide the volume lost between two readings by the elapsed time. The dose and its duration now give the mean flow. Could we tell whether the flow slowed down? First ask whether the **mean** flow was lower in the last second of a two-second dose than in the first. Read the level at the boundary between them. A steady 20 cm³/s and a first second at 30 followed by a second at 10 both deliver 40 cm³ in two seconds. At one second the levels would be 13 and 12 cm respectively. If only these two histories are possible, any exact reading strictly between the start and finish distinguishes them. Their levels differ most at one second. Even there, a possible error of half a centimetre either way would allow a reading of 12.5 cm for both.
+
+With other flow histories possible, exact readings at the start, the common boundary and the end still give both means. If the second mean is lower, some later flow was lower than some earlier flow. Equal means can hide a slowdown. Compare the steady 20 cm³/s with 30 for the first half of each second and 10 for the rest of each second. Both give 15, 13 and 11 cm at the three readings. Halfway through the first second the levels would be 14 and 13.5 cm respectively. An exact reading then separates these two histories. The readings alone cannot tell us the instantaneous flow. To investigate the change, compare designs by which readings they let us take and retain, even among designs that all dispense the right dose (§4.5).
+
+#### C.40.CD:5.4 - Why try the new gait on flat ground?
+
+In [POET, Figure 7](https://arxiv.org/pdf/1901.01753v3#page=17), a simulated walker could cross flat ground in a crouch. Small stumps let it advance but often tripped it. On that terrain it learnt to stand and jump. Clearing the stumps gave no reason to prefer jumps on a flat course. What else had changed? Transferring the learnt policy back let the walker develop a better **walking** gait. After 3,000 iterations on flat ground, the authors report scores of 349 with this transfer and 309 without it. To budget a new search, ask also what it would cost to generate the terrain and train the other walker (§4.6).
 

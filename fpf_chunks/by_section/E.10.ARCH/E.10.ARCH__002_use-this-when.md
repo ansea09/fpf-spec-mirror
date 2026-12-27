@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:0 — Use This When"
-line_start: 114640
-line_end: 114657
+line_start: 124428
+line_end: 124445
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -69,7 +69,7 @@ Use this pattern when a recurring FPF-governed wording problem survives the `F.1
 
 **Failure to recognize.** Subject patterns repeat local wording-recognition tables and teach repair doctrine instead of their own governed object, invariant and first useful move. Readers then lack one stable recovery rule.
 
-**First useful move.** Decide whether `F.19` and compact `E.10` routing can close the wording, whether a subject rule already defines or tests the recovered claim, or whether one shared applicability row is needed. Add that row only for recurring subject distinctions, a stable recovery shape and a useful reader result that no existing rule supplies; §1 gives its content and §6 its admission criterion. Cite a PatternID to locate its rule, and identify an exact `ClaimGraph` only when the receiving use depends on that identity.
+**First useful move.** Decide whether `F.19` and compact `E.10` routing can close the wording, whether a subject rule already defines or tests the recovered claim, or whether one shared applicability row is needed. Section 1 gives the content of a row. Section 6 separates the need for the row from the choice of a pattern for a recurring recovery Method. Cite a PatternID to locate its rule, and identify an exact `ClaimGraph` only when the receiving use depends on that identity.
 
 | Wording | Applicable result | Grounded distinction in this near-miss |
 | --- | --- | --- |

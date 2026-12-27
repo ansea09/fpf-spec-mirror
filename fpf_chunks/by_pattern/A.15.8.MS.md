@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.8.MS.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
-line_start: 34851
-line_end: 35220
+line_start: 36290
+line_end: 36683
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -74,7 +74,7 @@ These shortcuts hide which task or condition needs attention. Users cannot tell 
 
 ### A.15.8.MS:4 - Solution
 
-Which tasks must the arrangement support together? What must remain possible if a supplier leaves? For a small reversible task, keep an affordable arrangement that meets mandatory criteria and respects every stop. Access or shared capacity can settle feasibility. Actual use needs its own evidence.
+Which choices must the user still be able to make? What must they obtain in time, and from whom? Which tasks must the arrangement support together? What must remain possible if a supplier leaves? How could we tell what the user did with the help? For a small reversible task, keep an affordable arrangement that meets mandatory criteria and respects every stop (§5.1). Access or shared capacity can settle feasibility. Actual use needs its own evidence.
 
 Compare alternatives when the choice matters. Hold the tasks fixed. For a non-trivial comparison use A.19.CPM and, when selecting, A.19.SelectorMechanism (§4.1 step 6). Keep several candidates or split the work where warranted. Return the first failure to whoever can change the material, connection or conditions. Use A.15.8 to design for disruption or assess recovery for particular Work or a WorkPlan.
 
@@ -99,6 +99,14 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
 
    Open comparison when a failed criterion, material burden, changed task, or plausible alternative could change the configuration decision enough to justify the comparison's cost.
 
+   **Build an alternative from a missing contribution.** Start at the first choice a user could no longer make. What would they have to distinguish, obtain or be allowed to change by then? Follow each missing contribution back to someone who could supply it. Can the user obtain it directly, arrange for an earlier result to remain available, or give a provider enough information and authority to make that choice? In the last arrangement, check whether the user must still be able to make the choice independently. A timely answer can supply the result while leaving that task unsupported.
+
+   Work forward through each proposed handover. What will the next participant actually receive, and how will they tell when to use or revise it? Combine the demands that can occur together. [Check the common preparation](https://fpf.tools/A.15.5:4.2) before relying on a later request for help. If the provider may leave, remove everything that depends on their continued participation, including updates and access, and repeat the affected choices.
+
+   **What has to be ready before the request?** Who assigns the help? For each preparation, group the possible demands by what that decision maker can tell when the assignment becomes binding. Include what they knew before the calls and what they can tell if no call arrives. Within each group try one permitted assignment that will cover every demand still possible. For each later decision, follow what the earlier assignments leave available. Bring together all the situations the next decision maker cannot tell apart, even if earlier decisions took different turns. Can that decision maker give one instruction that works throughout this group? Check the instructions together from the first commitment through to use. If they conflict, reconsider the earlier assignments or what the next decision maker can learn in time. [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) shows how to find the choices that require a distinction.
+
+   Suppose each task needs one dedicated provider for the same interval. Providers are interchangeable and can be assigned in time to any task. If the demand is known before assignment, reserve enough providers for the largest possible number of simultaneous tasks. If instead we assign before we know the demand, and each assignment is to a specific task and cannot be changed, count all the tasks that could need help on the information available at assignment. Omitting one leaves a possible need uncovered. One provider per such task suffices if we can assign them all together, including to tasks that turn out not to need help (§5.7). Once the tasks requiring reservations are fixed, use [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1) when each remaining restriction concerns one task and one provider slot.
+
    For every candidate considered, map every mandatory and optional task criterion, stop, burden, risk, and required relation. Include cross-task effects such as shared currentness, duplicated maintenance, conflicting confidentiality, latency, provider exposure, or incompatible authority. A per-task minimum does not automatically make their union a smallest shared configuration.
 5. **Keep evidence status distinct.** For each candidate and criterion assessed, distinguish what observations establish about an actual performance from what an applicable rule or bound establishes about the arrangement. Preserve observed pass, observed failure, untested, insufficient because a required feature or relation is absent, and unknown because information is missing where those results apply. These phrases are task-account content, not new FPF kinds. Do not convert `untested` into `insufficient`, or a pass by one route into failure by another.
 6. **Resolve the live choice without forcing a winner.** When step 4 already establishes an adequate route for the bounded task, retain that result without claiming that it is the smallest or best route.
@@ -106,7 +114,9 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
    When comparison is needed, a small reversible case may use an ordinary comparison row if yes/no coverage and burden make the order clear. When comparison is multi-criteria, partial, evidence-gated, or otherwise non-trivial, use `A.19.CPM` and, when selection is required, `A.19.SelectorMechanism`; preserve incomparability, `degrade`, `abstain`, and a selected set.
 
    **Is it smallest?** State how to compare size and which configurations are eligible. A smallest sufficient arrangement is no larger than any other eligible sufficient one. A matching lower bound proves this. Several arrangements can tie. Under a partial order, ruling out smaller ones establishes only minimality if an incomparable one remains. Preserve open comparisons or split by task, user, confidentiality, authority or maintenance boundary.
-7. **Configure the arrangement selected for use or testing.** Configure the functions and conditions needed by the declared tasks: retrieval and selection aids, status and provenance cues, tailoring rules, tool or automation behavior, provider and decision boundaries, feedback receiving use, and stops as applicable. Choosing a candidate for bounded testing is not an A.22 structure selection and does not erase other retained candidates.
+7. **Configure the arrangement selected for use or testing.** Follow a task from the occasion that should prompt it. Put the selection cue and the means to retrieve the applicable edition where the user can act on them. How will the user recognise the source and status of the advice? Which choices will a tool make, which can the user revise and where will a correction take effect? Provide the access, tools and authority each handover needs. At a point of failure, who can recognise it, stop the operation or return a correction in time?
+
+   For tailoring, recover the exact source edition and the changes the user may make. Apply a proposed change. Follow the resulting instructions through the operations that must remain available, including the required stops (§5.1.1). If the change alters the rule for obtaining the result, [develop and check the revised Method](https://fpf.tools/C.39:4) before relying on the old grounds. Choosing a candidate for bounded testing is not an A.22 structure selection and does not erase other retained candidates.
 8. **Add a curated Method Base only when needed.** Identify the project or namespace, collection purpose, current entry-disposition rule, admitted entry kinds, return conditions, edition policy, and continuity. Apply the collection’s membership rule. If admission requires an act by a curator, establish that act, its authority and the resulting membership under the applicable predicate. A standing rule can authorize the curator directly. Establish an instituted grant, operation application or result binding when the governing declaration requires it. Publication in the designated collection can itself admit an entry when the rule gives it that effect. A record can also attest that the admission conditions were met. Finding a copy elsewhere establishes membership only if the collection rule or other evidence supports that inference.
 9. **Select an A.22 structure only when organization changes the action.** Establish its four identity discriminators for the named use: independently identified constituents, the selected obtaining relation occurrences, constraints as applied, and the selection-use frame. Apply A.22's tests to an unresolved required value and return its qualified result or gap; retain the proposal where that basis does not support a selected-structure claim.
 
@@ -116,13 +126,15 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
 
     For a simple case, observing the user performing the task can be enough. Identify a dated task Work only when the receiving claim needs that occurrence; then supply A.13 and independent A.15.1 admission, with F.6 only for needed assignment-bound attribution.
 
-    **Which work used the answer?** Could the decision have come from an earlier copy or a different source? A later retrieval shows what was available then. Trace what reached the decision maker in time and how they used it. Which alternatives had the aid already selected?
+    **Which work used the answer?** Could the decision have come from an earlier copy or a different source? A later retrieval shows what was available then. Trace what reached the decision maker in time and how they used it. Which alternatives had the aid already selected (§5.4)?
 
-    **What can the next user change?** If a rejected option might become eligible, recover what ruled it out. Change that condition. Can the successor obtain or generate the option, check it under the revised conditions and use the result before the deadline? Try without the retiring supplier. If the successor must continue development, can they revise how options are generated and checked, then test both changes together? A saved rejection can explain the old choice even when the successor lacks a generator, permission to change a check or access to a required trial.
+    **What can the next user change?** If a rejected option might become eligible, recover what ruled it out. Suppose that condition changes. Can the successor obtain or generate the option, check it under the revised conditions and use the result before the deadline? Try without the retiring supplier. A saved rejection can explain the old choice. To support [resumption by another performer](https://fpf.tools/A.15.10:4.6), follow that explanation into the new decision (§5.1.1).
 
-    For separate or combined disruptions use A.15.8. For example, two editing teams each have a local adviser and can each need a separate consultation for the same half-hour. The one qualified, authorized standby adviser is free then and learns of a call in time. Either local absence alone is covered. If both advisers can be absent and both teams call, the standby owes an hour in half an hour. That bound settles the question even if both separate trials passed. Use records or a trial where needed. Admit distinct test Work when you claim it occurred.
+    For continued development, work back from a difference that would now reverse the verdict. Can the successor [produce a variation and observe the difference it makes](https://fpf.tools/C.40:4.2.10)? If every proposal inherits the old restriction, return to the choice that fixed it and vary that input. If the check loses the difference, find where the two results first come to look alike and recover that distinction while it is still available. Can the successor obtain the inputs, change the rules and run the revised test together? If supplying the missing input also suggested the change, [try fresh work without the suggestion](https://fpf.tools/C.39.INV:4.1), keeping ordinary access to the necessary material, before crediting independent invention. If the successor must pass on the revised method, have another user try it without the original supplier. Can that user also find and revise the step that produced the new result?
+
+    For separate or combined disruptions use [A.15.8 §4.2](https://fpf.tools/A.15.8:4.2). Try to defeat the arrangement by combining demands on the same resources under the permitted conditions (step 4, §5.7). Count an operation once only if the same performance can serve all the uses that rely on it. Use records or a trial where needed. Admit distinct test Work when you claim it occurred.
 12. **Repair, recompare, and recheck the affected uses.** Change the material, System, relation, constraint, access condition, assignment, permission, authority, capability input, edition fact, provider boundary, feedback path, or user step that defeated a criterion. Preserve unaffected collection, proposal, candidate, and task facts. Recheck each affected use against its own criteria, including uses of shared support. If the bounded task set, candidate universe, criteria, scope, evidence status, or window changes, make a new comparison or selection use rather than reusing the prior minimum.
-13. **Return the bounded result and any needed continuation.** Report the applicable per-task evidence status, supported configuration, retained candidate set, split boundary, failed task, changed position, rerun result, or named missing premise. When a receiving use needs a continuation, state what the result supports—for example, a representative Method trial, a description or representation correction, a collection or user-task repair, or later capability development. Reopen only the affected task, configuration comparison, or result.
+13. **Return the bounded result and any needed continuation.** Report the applicable per-task evidence status, supported configuration, retained candidate set, split boundary, failed task, changed position, rerun result, or named missing premise. When a receiving use needs a continuation, identify the next decision or operation the result supports and what remains to establish. Reopen only the affected task, configuration comparison, or result.
 
 #### A.15.8.MS:4.2 - Record the Result
 
@@ -150,7 +162,7 @@ Teams stop measuring progress by uploaded files, platform features, or one local
 
 The same discipline can reveal risks in automation. A user System or provider may be human or non-human and may retrieve, compare, or propose; performed Work, consumed output, permission, authority, capability, evidence status, and result remain visible and separately testable.
 
-### A.15.8.MS:5 - Worked Build and Test Replays
+### A.15.8.MS:5 - Archetypal Grounding
 
 #### A.15.8.MS:5.1 - Minimal One-Task Manual Replay
 
@@ -203,6 +215,10 @@ The repaired sheet supports this plan adaptation under the stated v4, register a
 **When should the successor try again?** Take a further case under v4. A 0–12 V sensor awaits confirmation of class B and approval of a suitable fixture. The planner agrees to reopen planning once, as soon as both arrive. Either confirmation may come first and repeat. With a current register and class record, check both and whether planning has already reopened. For notices alone, assume no withdrawals or unfinished processing at handoff and use A.15.8 §4.2 step 4. A reminder that says “still waiting” loses which confirmation is missing. On receiving a class notice, the successor cannot tell whether to reopen or keep waiting.
 
 For a test that includes preparation, give access to the current records through the agreed route. Before pointing out the approvals, observe who notices their joint effect. Can the successor now prepare a valid plan with the new fixture? A monitor can reopen the case without making that choice. A worksheet can select the fixture before its user ever sees the alternatives.
+
+**What if the worksheet supplier leaves (§4.1, step 11)?** The planner can still run the local sheet. A new approved fixture covers 0–12 V, but the sheet offers only F5 and F10. The successor checks the register and finds that the sheet reads a copy the supplier used to update. Reopening the case cannot put the new fixture on that list. With permission to change the source and continued access to the register, the successor connects the sheet to the current entries. Can another planner now obtain the new fixture choice, reject F10 for this sensor and still stop when the class is unknown?
+
+Suppose the successor must also teach others how to find a fault of this kind. On a fresh task, a planner sees the register and the worksheet. Before suggesting a check of the copy, ask what the planner would investigate. A fixture could disappear when the sheet reads the entries or when it applies the interval test. Does the planner think of comparing the entries before and after the test? Give access to both stages. If access itself points out which test to try, the observation concerns what the planner did with that help.
 
 #### A.15.8.MS:5.2 - Two-Task Trade-off with Two Retained Candidates
 
@@ -302,6 +318,14 @@ A separate claim of dated selection Work would need its selecting System, enacte
 `MBC-EC417-B2-1` identifies the project collection and its entry-disposition rule. Two admitted curator Work occurrences, their permissions and operation applications, positive result bindings, and identified `MethodBaseEntryBelongsTo@Project` predicates establish membership for the candidate-account and WorkPlan epistemes. The collection, membership episodes, assertion or evidence accounts, optional construction account, edition, publication occurrence, and named-use reliance episteme remain separate results.
 
 Those facts make the named material eligible for the three user tasks; they do not show that the tasks succeeded. Conversely, the bounded task results do not prove general capability, select the proposed structure, admit `C-EC-Release-v2` as a Method, perform release Work, or establish Method fit or effectiveness.
+
+#### A.15.8.MS:5.7 - When does a single adviser suffice?
+
+Two editing teams each have a local adviser. Each team can need a separate consultation for the same half-hour. One qualified, authorised standby adviser is free then. If at most one local adviser can be absent and the standby learns where to go in time, the standby can take either consultation. If both can be absent when both teams call, the two consultations would require an hour of the standby’s time in half an hour. This rules out the arrangement even if both separate trials passed (§4.1, steps 4 and 11).
+
+Now allow only one absence, but require each standby to commit to one team before anyone knows which adviser will be away. Either team could need help. Whichever team gets the single standby, the other could be left without help. Two standbys with the same qualifications and availability suffice if the teams can reserve both. Could the local advisers give earlier notice or the teams allow a later assignment? Either change could restore the first arrangement without adding another adviser.
+
+Suppose the coordinator learns which team needs help and books an adviser. The adviser must choose which office to travel to. Both calls would look the same on the adviser’s calendar, and there is no time to visit both. The coordinator could make the booking in either case. The adviser could still go to the wrong office. Include the destination in the booking and make sure it arrives before the adviser has to leave (§4.1, step 4).
 
 ### A.15.8.MS:6 - Bias-Annotation
 

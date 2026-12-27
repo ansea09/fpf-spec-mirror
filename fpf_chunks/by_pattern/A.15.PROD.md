@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.PROD.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
-line_start: 35909
-line_end: 36518
+line_start: 37408
+line_end: 38017
 dependencies:
   - "A.1"
   - "A.10"
@@ -152,7 +152,7 @@ The practitioner **MUST** use only objects needed by the selected branch:
 | production-work closure governor | one declared subject predicate or one filled local A.6.RCD claim that connects criterion satisfaction for `completionSubject` to closure of `productionWork` at the boundary | states why the Work is complete; criterion satisfaction alone does not supply this link |
 | local assertion | one C.2.1 episteme | states one answer, including a separate claim for state satisfaction and another for Work completion when both matter |
 
-For `currentWork`, recover every performer through A.13, then let A.15.1 independently admit the Work from its history, at least one obtaining `enactsMethod` relation, extent, and at least one obtaining locally declared containing-system relation.
+For `currentWork`, recover every performer through A.13. Apply [A.15.1 §4.1](https://fpf.tools/A.15.1:4.1) to the independently identified action. Establish its construction and performance history, which Method it actually followed, its extent and the facts placing it within a System boundary throughout that extent under a declared local rule. After admission as Work, state the obtaining `enactsMethod` and containing-System relations for that occurrence.
 
 When this production claim also consumes assignment-bound attribution, reuse the already grounded A.13 assignment occurrence and its directly declared species, then test the separate F.6 relation through that same assignment.
 

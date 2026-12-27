@@ -6,12 +6,12 @@ section_id: "A.2.2:6"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__007_worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:6 — Worked Cases"
-line_start: 6043
-line_end: 6105
+line_start: 6300
+line_end: 6395
 dependencies:
   - "A.1"
   - "A.15"
@@ -67,11 +67,32 @@ Now suppose a dispatch assigns this inspection to `Robot-7` under `TurbineAssign
 
 The execution log links this run to the instruction that initiated it under `TurbineAssignment-7`. With the same holder and the assignment in force throughout the inspection, this establishes `performedUnderAssignment(TurbineInspectionRun-7, TurbineAssignment-7)` under F.6. Losing only the link to the instruction would leave the independently established Work intact. Its relation to the Method is `enactsMethod(TurbineInspectionRun-7, TurbineInspection@Maintenance-2026)`.
 
+**Adjust the process or change its spread?** A stable normal drilling process has known mean 10.04 mm and standard deviation 0.02 mm. For limits 9.90 and 10.10 mm the width gives Cp ≈ 1.67, but the upper margin is only 0.06 mm and Cpk = 1.00. At the plant’s minimum of 1.33, §3 gives a mean between 9.9798 and 10.0202 mm. Reducing the mean by 0.0198 mm would just suffice at that spread. If the mean must stay at 10.04 mm, the standard deviation must fall to at most 0.06/3.99 mm. Check the adjusted process before assigning the work. A tighter tolerance alone can change fit with the plant unchanged. A calibration change can alter actual performance. Expiry of a qualification affects reliance on its evidence (§7).
+
+```text
+CapabilityStatement:
+  holder: Cell_3
+  canDo: place 12 PCB per minute
+  envelope: feeder, vision, head, controller, and operator conditions
+  measures: placement tolerance, throughput, fault rate
+  actualCondition: the claimed component configuration and calibration state
+  qualificationPolicy: rely on the supporting assessment only within its declared validity
+  dependencyNotes: feeder and vision subsystem conditions
+```
+
+Check `Cell_3` with its feeder, vision system, head, controller and operator working together. See §8 for the test of the whole.
+
 #### A.2.2:6.2 - Software Service as Deployed System
 
 `PlannerService_v4` is a deployed System. In this constructed example, its claimed ability is to return feasible job-shop schedules for 50–500 jobs and 5–40 machines in less than 20 ms in `PlantScheduling_2026`, with makespan at most `1.05 × L_ref`. Makespan is the elapsed time from the common start to the last job completion; `L_ref > 0` is the makespan of the declared feasible reference schedule for the same instance. With `L_ref = 100 min`, 104 min passes this quality bound and 106 min fails. The reference is a comparison baseline, not a proved optimum.
 
 The deployed System is the holder; the algorithm paper and MethodDescription are descriptions. Version, dependencies and input range qualify the ability claim. Measurements can support that claim, and their age can limit current reliance without itself changing the System's ability.
+
+**Did the agent combine the inputs (§2.1)?** A dispatch agent sent two commands. Either may be acknowledged first (A.1.1 §5.1). Can the agent match a reply by identifier? A helper announcing “second command acknowledged” supplies the match. Disconnecting the helper leaves only a count of replies. Neither arrangement tests matching.
+
+Suppose the protocol admits assignments AB and BA of identifiers to the first and second commands. Either identifier may return first. Show the outgoing commands with their identifiers and the echoed identifier. Withhold the match. On AB, changing reply A to B reverses the answer. Keeping A and switching to BA reverses it too. No fixed rule using only one record can pass those three cases. A program that answers “second” on either reply to BA and uses the echoed identifier correctly on AB could still pass all three and fail on BA with reply B.
+
+Try all four combinations, keeping their order unpredictable. Allow repeats and check the first answer before any correction. If the protocol encodes position in the identifier, the swap is inadmissible and the reply alone identifies the command. Failure on the swap says nothing about that job. To test who arranges for identifiers to be sent and echoed, start before the first command leaves (A.1.1 §5.1).
 
 #### A.2.2:6.3 - Organization or Team
 
@@ -80,6 +101,18 @@ The deployed System is the holder; the algorithm paper and MethodDescription are
 The monthly-close service promise is a promise-content claim. The actual close for March 2026 is performed Work. Staff assignments and their `SystemRoleAssignmentStateRelation` occurrences are neighboring claims. The capability statement keeps the department's ability measurable; a management report asserting it is an episteme about the department.
 
 Suppose two divisions ask the department to close eight separate entities each in the same five-day period. Its established ability covers eight. If both requests are allowed to fall due together, accepting each on that basis leaves the promise of sixteen open. If the documented ability covers any permitted mix of up to eight, a binding common limit of eight can make a joint promise possible. The allocation must follow an authorized rule and reach the department in time to act. Its staff must be available under the conditions of the assessment. If the evidence covers only the original eight entities, coverage of a different mix remains open. If the divisions instead need copies of the same close for the same eight entities, one close can serve both once the terms permit reuse and each can receive its copy by its deadline.
+
+To cover two simultaneous requests for eight distinct closes each, test the proposed change on that overlap. A second team could still depend on the same approver. If closing once suffices, test delivery to both divisions. These two service designs put different demands on the department (§3).
+
+**What changed (§7)?**
+
+| Change | Result |
+|---|---|
+| A new test supports the same measured performance under the same conditions. | Support changes; no changed ability is inferred. |
+| A holder has supported throughput 10 units/min; demand rises from 8 to 12 under the same conditions. | The earlier demand fits that bound and the later demand does not. The holder's ability claim is unchanged. |
+| Recalibration or configuration changes what precision the holder can attain while its old report remains. | Actual ability may change; reassess the predicate and the report's applicability. Unchanged paperwork does not fix the truth. |
+| A fault makes the named ability predicate false at t1; repair restores it at t2. | State loss and recovery for the same holder under those times and conditions. No capability-individual continuity decision is needed. |
+| RobotArm_A is replaced by RobotArm_B. | The assertion has a different subject; support for A does not automatically establish B's ability. |
 
 #### A.2.2:6.4 - Episteme Anti-Case
 

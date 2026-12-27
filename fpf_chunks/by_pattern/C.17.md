@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.17.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
-line_start: 64398
-line_end: 64808
+line_start: 67053
+line_end: 67465
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -64,7 +64,7 @@ For *learning progress*, *learned novelty*, or information gain described as *le
 
 If a value matters, develop its coordinate. To compare profiles, for example by dominance, use a declared comparator. For later inspection preserve the grounds for each claim. Can the next team still reconstruct the comparison if a source withdraws (§4.1)?
 
-**Not this pattern when.** To produce candidates, use the generation Method for the task. Use `C.40` when you need to develop and examine a variation. Use `C.18` for the generation account and for Archive or Front maintenance. Use `C.19` to change pool treatment, `G.5` to declare selector-facing set results, `C.11` to make a choice and `A.13` to characterize agency or autonomy. Use C.17 to report characteristics and bounded conclusions, not to generate, retain, rank, approve, fund, enact, make a service promise, classify a person as creative, measure a person's creative capacity, organize a team, or prescribe a workflow.
+**Not this pattern when.** For a missing alternative, first ask where it could have disappeared (§10). Use `C.40` to develop and examine a variation. If the means of producing the required change are themselves missing, start with [C.39.INV §4.1](https://fpf.tools/C.39.INV:4.1). Use `C.18` for the generation account and for Archive or Front maintenance. Use `C.19` to change pool treatment, `G.5` to declare selector-facing set results, `C.11` to make a choice and `A.13` to characterize agency or autonomy. Use C.17 to report characteristics and bounded conclusions, not to generate, retain, rank, approve, fund, enact, make a service promise, classify a person as creative, measure a person's creative capacity, organize a team, or prescribe a workflow.
 
 Do not infer a person's or System's creative capacity from a C.17 result. Strong agency can still yield a weak result, while useful scaffolding can help produce a strong result; C.17 characterizes the bearer and evidence named in the claim.
 
@@ -154,7 +154,7 @@ When comparing representations or observations, identify the bearers and what wa
 
 Identify the Characteristic and Scale editions, corpus and inclusion rule, source editions, window, Method, model or encoder edition, distance definition, invariances, calibration, uncertainty, ClaimScope, evidence and use. A change to a premise changes the comparison basis or result edition (§8). To reproduce it, who can obtain the inputs and run the Method?
 
-**Can I reuse the old maximum?** After withdrawals alone it stands if a closest match remains and similarities stay fixed. Suppose two closest designs come from one supplier. Losing that supplier can remove both. If up to `k` suppliers might withdraw, take each supplier’s maximum first. Keep the leading `k + 1` **distinct suppliers** with their values, or all if fewer. With disjoint collections and at least one supplier left, use the largest surviving value. C.18 §4.4.5 shows why and tests whether the same withdrawals could reverse several choices together.
+**Can I reuse the old maximum?** With fixed similarities and only withdrawals, a surviving closest match keeps the maximum. If up to `k` suppliers could withdraw their disjoint collections, take each supplier’s maximum over comparable members. Keep the leading `k + 1` such suppliers and values, or all if fewer. At least one of any `k + 1` survives. No omitted value can beat the largest surviving one of those kept. If none survives, apply the empty-corpus rule. When one withdrawal can affect several choices, see C.18 §4.4.5.
 
 These extra values serve to recover one maximum. A top-k measure such as a mean over neighbors is a different Method. When a comparison or pool decision depends on Novelty, check sensitivity. For example, examine the nearest matches and distances, vary a plausible corpus or Method, or remove a claimed invariance and report the effect. Claim robustness only to changes the evidence covers.
 
@@ -162,7 +162,7 @@ These extra values serve to recover one maximum. A top-k measure such as a mean 
 
 Use-Value, historically also called `ValueGain`, reports the bearer's supported usefulness or contribution to one declared objective or acceptance criterion. An ordinary usefulness statement may use an ordinal Scale such as `Fail | Partial | Pass`; it does not need a counterfactual merely because the bearer is useful for the stated purpose.
 
-When the result claims an improvement or gain, identify both the baseline and the comparison or counterfactual Method that makes the difference meaningful. One bounded measured construction is `ValueGain = metric_after - metric_before` under a fixed metric and window. An A/B comparison, back-test, or causal-inference Method may provide the comparison when it fits the claim. Cite the before and after measurements and the Work or other evidence on which they rely. A predicted gain identifies its model, error, baseline, and intended later update. Without a baseline and an appropriate comparison Method, say what usefulness is supported; do not report an observed gain.
+For a gain, compare the candidate with what could be done without it under the same requirements. When it would join a set, include what the set already supplies, what the candidate enables in combination and what it would displace (C.11.CRC). For a change over time, `metric_after − metric_before` describes a difference when the Scale admits subtraction and the measurements have comparable grounds, including windows. To attribute the change, establish what would have happened over that period without the candidate (C.28). A prediction needs its model, baseline, uncertainty and conditions for revision. Cite the measurements, Work or other evidence for the comparison you made.
 
 Use-Value may be one member of a declared Q-set, but it is not the whole Q-set by default. If it stays outside Q, name its use as a side condition or tie-breaker. Do not silently promote Novelty, Surprise, `DeltaDiversity_P`, or Illumination into dominance.
 
@@ -196,7 +196,7 @@ EffortCost reports actual resource outlay through `A.15.1` dated Work, `B.1.6` r
 
 `Diversity_P` describes coverage or dispersion of one declared retained set under a named measurement policy. A local policy may, for example:
 
-- take the average pairwise distance under one declared descriptor map, distance Method and Scale. Identify the pairs the statistic covers. The whole-set mean requires at least one pair and enough information to determine the sum over all eligible pairs. A mean calculated only over observed pairs measures that subset. Give its coverage.
+- take the mean distance over distinct unordered pairs under a common descriptor map, distance Method and Scale that permits averaging. With `n ≥ 2` members each member pairs with `n − 1` others. Counting each pair once gives `n(n − 1)/2` pairs. An observed subset has its own mean. State its coverage. To recover the whole mean establish the sum over all pairs.
 - report how much of a declared feature partition is covered, using a stated covering radius or k-cover rule.
 
 The result identifies the retained set and membership rule, measurement-policy and Scale editions, descriptor or feature source editions, distance or covering definition, comparison window, and evidence. A distance matrix or coverage map can show the calculation. When sensitivity to the kernel, distance definition, covering threshold or admitted-member set can change the receiving decision, use an adequate existing analysis or make the needed comparison and report its consequence. Keep a result on a fixed basis qualified by that basis; claim robustness only with grounds for it.
@@ -211,7 +211,9 @@ Choose the two sets from the question. To recover an addition score used at admi
 
 Once `h` belongs to `S`, adding that same member again leaves `S` unchanged. To measure the loss from removing `h` now, compare the present set with the set left without it. If a new candidate would displace an incumbent, compare the set before the replacement with the one that would remain after it. The addition score can still be reported when that is what the policy asks for.
 
-For joint admissions, compare the resulting collections directly or account for the successive changes as the baseline changes. If coverage counts represented families, two candidates from the same previously absent family can each add one against the starting set. Admitting both adds just one family. A coverage calculation answers a coverage question. A bound can settle a coverage threshold even if some memberships remain open. Which rule determined an admission and what a later project could do with the collection have their own grounds.
+For joint admissions compare the resulting collections or add successive changes with the baseline updated each time. The intermediate readings then cancel. For family coverage count the union of newly covered families and subtract families lost. Two additions can cover the same gap. For a threshold on the number of families represented, even incomplete classifications can suffice. Count the families certainly represented for a lower bound and all those possibly represented for an upper bound. Stop when either settles the threshold. If the bounds straddle it, which memberships are possible together?
+
+**When does adding a novel candidate raise mean pairwise distance?** Start with at least one eligible pair. Keep the old pairs and distances fixed and include all `n > 0` new pairs. The new mean is a weighted average of the old mean and the mean over those new pairs, weighted by the respective numbers of pairs. It rises exactly when the latter mean exceeds the former. Even a correct comparison with the closest match (§4.1) can leave this average unresolved. For a replacement, remove the departing member’s pairs and count the new pairs with the remaining members only. The value of keeping the candidate for future work requires a separate comparison of what the collections enable.
 
 Illumination is a report over `Diversity_P`, such as a coverage map or QD-score summary. It is telemetry, not a primitive characteristic and not part of the default dominance set. Use `C.18` to maintain an Archive or Front and `C.19` to state any pool policy that uses these readings.
 
@@ -232,7 +234,7 @@ The following are executable local examples. Use one only when the receiving que
 - **`Compositionality`.** The bearer is the design or episteme being assessed. One local rule requires reuse of at least a declared number of components and evidence of at least one new relation among them; it may return a boolean plus a separately defined structure reading. Cite the component graph and component provenance.
 - **`Transferability`.** The bearer is the design, result, or episteme whose use is tested in one named receiving setting. One local ordinal Scale is `not supported | supported with stated loss | supported for the stated use`. Cite receiving-use pilot evidence and the preserved and lost meaning; use an F.9 Bridge only when a relation between different reference-scheme senses obtains.
 - **`DiversityOfSearch`.** The bearer is a finite set of dated Work attempts. Count distinct approach classes under a declared local typology, optionally as a rate over a stated time window, and cite the tagged Work and typology. Cosmetic variants do not create new classes.
-- **`Time-to-First-Viable`.** For one Work episode specify the start and what counts as reaching viability. Is it producing a result that would pass or obtaining a passing test? Report elapsed time from that start to the earliest such event, with timestamps and grounds (§9.2). If none occurred by the cutoff, report `not yet obtained` or a right-censored duration. If the record cannot settle this, report what remains unknown.
+- **`Time-to-First-Viable`.** Specify the start of the Work episode. Is the event producing a result that would pass, or obtaining a passing test? Establish a dated event of the required kind and exclude every earlier one (§9.2). A dated success alone gives an upper bound on the time to the first. Look for discarded attempts as well as survivors. A later test can bear on earlier viability if the original result and conditions can be recovered. If no event occurred by the cutoff, report `not yet obtained` or a right-censored duration. Missing earlier records can instead leave the date unresolved.
 - **`Risk-BudgetedExperimentation`.** Compare exploratory use under the WorkPlan and in dated Work with the allowed budget in the same measure. For a positive budget report each requested ratio for which the planned or realized use is known. Otherwise compare amounts directly. Cite their basis and show overruns. The reading confers no authority.
 
 Readings about actual attempts, elapsed time, or realized experimentation depend on dated Work; planned experimentation depends on a WorkPlan.
@@ -287,7 +289,7 @@ Apply these anti-Goodhart guards:
 - when a preference or approval uses novelty, establish each further condition that the governing rule requires.
 - identify the editions of the corpus, encoder, model or Scale the result actually uses. A change to those grounds can require a new calculation.
 - keep Illumination as telemetry unless an explicit policy promotes it for a named use;
-- check delayed practical consequences, such as retention, maintenance burden, or cost-to-serve, before treating a proxy improvement as a practical gain;
+- follow the proxy back to the choices it rewards. Could a change improve it by excluding difficult work or postponing a burden? Compare eligibility, retained opportunities, maintenance and cost to serve over the horizon of the claimed gain, including earlier opportunities the new procedure would miss. Use [GOALS.10](https://fpf.tools/GOALS.10) to examine what the selection rule permits.
 - connect `DiversityOfSearch` to the declared experimentation allowance and report overspend;
 - retain primitive coordinates and sensitivity when a composite index is used.
 
@@ -355,7 +357,7 @@ The corpus, neighbour report, model calibration and derivation evidence support 
 2. State the smallest supported difference and consequence; stop if that answers the question.
 3. When numbers matter, select the space and specification and build each coordinate through C.16 or C.2.1.
 4. For a comparison of profiles, apply the declared eligibility and dominance rules. Preserve open comparisons and established incomparability. For a single collection, report the set reading the question needs. For a change in that reading, identify the collections the change relates and compare them under the declared policy (§5.1).
-5. If the evaluation exposes a missing alternative, check whether you can recover it from earlier work. If you still need to produce it, apply the relevant generation Method or develop a variation with `C.40`. Use `C.18` for generation and retention claims, `C.19` for pool policy, `G.5` for a selector-facing declaration and `C.11` for a choice. Pass on the results each use requires.
+5. **Where could a missing alternative come from?** Identify the requirements that no assessed candidate met together. For each one, look for a prior attempt that met it. Did that result fail another requirement or disappear before evaluation? Recover the grounds for exclusion. Where two attempts supply different parts of what is wanted, try combining them. If one would undo an effect needed in the other, find the interfering action and check whether the effect could be used earlier ([C.39.INV §4.4](https://fpf.tools/C.39.INV:4.4)). Use C.40 for developing a variation, C.18 for generation and retention claims, C.19 for pool policy, G.5 for a selector-facing declaration and C.11 for a choice.
 
 #### C.17:10.1 - Optional one-page comparison brief
 

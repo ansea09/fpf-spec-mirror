@@ -6,12 +6,12 @@ section_id: "A.11.OP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:intro — Intro"
-line_start: 30152
-line_end: 30162
+line_start: 31451
+line_end: 31461
 dependencies:
   - "A.10"
   - "A.11"

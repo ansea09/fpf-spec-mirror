@@ -6,12 +6,12 @@ section_id: "C.39:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:1 — Problem frame"
-line_start: 89447
-line_end: 89462
+line_start: 94902
+line_end: 94919
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -33,15 +33,17 @@ keywords:
 
 ### C.39:1 - Problem frame
 
-Use this when you know what result is needed but cannot yet explain an adequate way to obtain it, connect it to another use, or change the way when a relevant condition changes. Begin with what the next practitioner will do with the result. If several practitioners will use it, establish what each can accept and which conditions can be met together. For example, a recording workshop may need one method of preparation for movement analysis and demonstration viewing, each with its own tolerance for timing error. A diagnostic team may need a method for explaining recurring errors. “Use AI”, “get a specialist” and “synchronize” name possibilities without supplying the missing actions.
+**Use this when** you know what result someone needs but have no adequate way to obtain it, put it to use or adapt it after a change. Start with what each recipient will do. Which conditions must one result meet together? For example, a recording can serve two reviewers with different tolerances for timing error (§5.3). Naming a tool, provider or technique leaves open how to meet both.
 
-The working reader is anyone developing a way of acting for a practical use. No framework-author role or pattern format is required. The subject is the obtaining way and the connections needed for that use: how actions, inputs, conditions and support make the result possible. Developing a Method is one use; explaining the relations among independently usable Methods is another. They need not form one composite Method.
+You might develop a Method for yourself or others. You might instead need to explain how several independently useful Methods fit together. Which actions, inputs, conditions and support make the result possible? One method may supply what another needs even when there is no occasion to choose them as a single composite Method. No framework role or pattern format is required.
 
-Begin with the sought change and what would distinguish its attainment. Reuse an adequate Method or result where one is available. Otherwise recover operations from relevant practice or theory, follow them on target material, construct the missing connection, and explain enough for the intended use. When that use includes later application or adaptation, keep the reasons, conditions and conditional returns available as well as the actions.
+Reuse a suitable result or method. Where a known way breaks down, try supplying what the next action needs (§4.3). If you cannot see how to produce that effect, [use it to search for an operation](https://fpf.tools/C.39.INV:4). For repeated use, keep the reasons that tell the next practitioner what can change.
 
-**When do we need a methodological synthesis?** Several schools may express the same knowledge differently. They may also know how to obtain results the others rely on. To derive, combine and revise their methods from one explanation, recover their shared distinctions, relations and operations and give practitioners a vocabulary for reasoning across the schools (§4.3.3). Use established concepts where they suffice. F.0.2 shows how to recover the conceptual grounds, including differences that change the method. An inquiry about those concepts can end there. Developing one method or arranging several in a working sequence can also be a sufficient achievement in its own right.
+**When do we need a methodological synthesis?** One practice knows how to produce what another takes for granted. Or several schools have learnt to act on the same relation in different terms. What can a practitioner now do by drawing on those achievements together? Recover the shared distinctions, relations and operations. Use them to [derive the way of working at the scale the job requires](https://fpf.tools/C.39.SMS:4.5) (§4.3.3). Use established concepts where they suffice. F.0.2 helps recover differences in meaning that change the method. A question about those differences can end there.
 
-**Why do I keep devising the same kinds of methods?** To reconsider which operations to take for granted and how to invent others, use [§4.3.4](https://fpf.tools/C.39:4.3.4). If you lose your place in a line of reasoning, or a reader could continue to apply a rule after it has ceased to hold, use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5). If each attempt fails somewhere, [could I use their proposals together](https://fpf.tools/C.39:4.3.4.6)?
+**Are we also choosing what to invent next?** For a given job, [inventing the missing operation](https://fpf.tools/C.39.INV:4.2) may suffice. When the operation can change which problems you tackle, [develop the problems and the ways of solving them together](https://fpf.tools/C.40.CD:4.2). [What will the next comparison require you to keep now?](https://fpf.tools/C.40.CD:4.5)
+
+**Why do I keep devising the same kinds of methods?** To [change how you devise methods](https://fpf.tools/C.39.PAR:4), start with a choice you make before looking for a solution. To work out which operations to take for granted and how to invent others, use [§4.3.4](https://fpf.tools/C.39:4.3.4). If you lose your place in a line of reasoning, or a reader could continue to apply a rule after it has ceased to hold, use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5). If each attempt fails somewhere, [could I use their proposals together](https://fpf.tools/C.39:4.3.4.6)?
 
 The first result can be one sufficiently explained candidate, a recovered applicable Method, or a precise unsolved operation and a worthwhile next question. A connected account can extend that result when several uses need it. This transdisciplinary guidance does not supply missing professional knowledge, instruments, skill or permission, and a conditional construction does not establish empirical effectiveness.
 

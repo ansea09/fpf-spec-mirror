@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:2"
 section_title: "Distribution architecture"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__008_distribution-architecture.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:2 — Distribution architecture"
-line_start: 114711
-line_end: 114789
+line_start: 124499
+line_end: 124577
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -70,7 +70,7 @@ The patterns divide the work as follows.
 1. The author applies `F.19` to the whole span and uses the compact `E.10` cues to locate an FPF-governed wording use. Close it locally when the object and predicate are recoverable; otherwise select the defining or testing rule, controlled precision-reduction pattern, durable-name application, or fail-closed non-use disposition.
 2. The `E.10.ARCH` text contains the shared recovery algorithm and the `WordingUseRestorationApplicabilityTable`.
 3. The author applies the bounded entry, realization pattern, or direct subject rule selected through `E.10:0.2a` and the applicability table below. The selected content unpacks the wording for one named `semanticArea` and its `ontologicalNeighborhood`. Use `A.6.P.WMR` after generic relation recovery only when one Method and Work boundary claim remains hidden; use `A.6.RCD` only after exact participants are recovered and no current direct relation or already admitted local relation-bearing claim closes the receiving claim.
-4. Add an applicability row, and a realization pattern only if needed, when repeated FPF-governed wording hides a stable primary-EntityOfConcern use field set, a stable recovery shape, and a useful remaining reader use that no existing subject pattern carries.
+4. Apply §6 to the applicability row when repeated FPF-governed wording hides a stable primary-EntityOfConcern use field set, a stable recovery shape, and a useful remaining reader use that calls for shared guidance. Decide separately which pattern teaches the recovery Method.
 5. `E.8` defines pattern-form and placement requirements for wording such as `pattern nest`, and requires authoring prose that uses `ontologicalNeighborhood` to expose the relevant `semanticAreaBaseConcept`, `semanticArea`, and `semanticAreaSenseFamily` rather than treating neighborhood as the semantic unit.
 6. When reviewing a revised pattern under `E.19`, follow the reader from the ambiguous phrase to the rule that resolves it. Check that the revision still takes the reader there. If two instructions give different first actions for the same uncertainty, establish which rule governs that use and revise the conflicting instruction.
 
@@ -89,7 +89,7 @@ For the non-claim-bearing case, use the kind named by value or plain `topic` or 
 - `A.6.3`, its retained `entityOfConcernRef`-preserving specializations, and `A.6.4` carry preservation or retargeting of the EntityOfConcern across episteme morphisms.
 - When an evidence, assurance, gate, work, decision, architecture, characteristic, mathematical-lens, or project-side claim is already recoverable, use the rule that defines or constrains that exact claim or its admissible-use boundary.
 
-This selected-family case is the standing example for recurring hidden-field architecture. When a new hidden-field family recurs, do not add local warning prose to every pattern. Use an existing defining or testing rule when one fits, add one applicability row when shared recovery is needed, and justify a new realization pattern only when the hidden field set, recovery apparatus, and remaining reader use recur across FPF-governed texts.
+This selected-family case is the standing example for recurring hidden-field architecture. When a new hidden-field family recurs, do not add local warning prose to every pattern. Use an existing defining or testing rule when one fits, add one applicability row when shared recovery is needed, and use §6 to locate the pattern for any independently chosen recovery Method.
 
 #### E.10.ARCH:2.2 - Ontic-Level and Facet-Level Restoration Distribution
 
@@ -115,7 +115,7 @@ If `A.22`, `A.19`, `C.30`, `A.3.4`, `C.2.1`, or another pattern already contains
 
 Use a facet-level restoration pattern only when one recurring facet cuts across several ontics or subject patterns and has its own stable ambiguity. Function-like wording under `A.6.F` is the standing example: function wording may point to transformation behavior, performed-work action or another actor-side claim under an exact direct governor, a separately typed architecture or other influence source under its exact relation, mathematical function, module allocation, capability, quality, role, work, method, evidence, assurance, gate, or decision. That facet is too broad to duplicate inside every ontic-level restoration pattern and too specific to leave as ordinary prose.
 
-Do not create one precision-restoration pattern per relation-participant meaning or declaration-local SlotKind. A separate restoration pattern is justified only when the same ambiguity recurs across several patterns, changes the selected FPF kind or direct relation use, and would otherwise force repeated first-stage repair prose. Otherwise use the rule that defines the direct relation and apply `A.6.5` only when reusable declaration is current.
+Use the defining rule for a direct relation and apply `A.6.5` when reusable declaration is current. A change of participant meaning or declaration-local SlotKind can leave that Method intact. Where the same ambiguity changes the selected FPF kind or relation use across patterns, consider a shared row under §6. Does the reader need to choose a Method for recovering the distinction as a whole?
 
 When both an ontic-level restoration pattern and a facet restoration pattern are applicable, apply them by recovered question, not by word order. The ontic-level pattern asks which candidate subject, governed objects, core and neighboring direct relations, and subject patterns are current. The facet pattern asks how the overloaded facet word is assigned after that recovery. For example, transformation wording that includes `function`, `functional`, or `functioning` may use a transformation-ontic restoration pattern to recover `U.Transformation`, `TransformationFlowStructure`, its exact participants and direct relations, or `FunctioningRef?`; detailed function-kind discrimination remains with `A.6.F`.
 

@@ -6,12 +6,12 @@ section_id: "C.18.1:4"
 section_title: "Solution — binding lens for generator/selector profiles (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__005_solution-binding-lens-for-generator-selector-profiles-normative.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:4 — Solution — binding lens for generator/selector profiles (normative)"
-line_start: 65383
-line_end: 65414
+line_start: 68122
+line_end: 68153
 dependencies:
   - "C.16"
   - "C.17"
@@ -66,9 +66,9 @@ For a claim of scale invariance, give the transformation of the variable and obs
 
 #### C.18.1:4.4 - Method — minimal SoTA probe recipe (notation‑agnostic; informative).
 1) **Choose ordered scale variables** `S` from the decision the result will inform. Identify whose resource is varied, which system or work produces the response, and the range of settings the decision must cover. When using component readings to judge a whole service, establish how their allocation, timing and interaction determine the service result. A direct service measurement or sufficient bound can settle the question. Declare the measurement basis for the selected variables.
-2) Choose attainable settings that distinguish the effects in question. To test for departure from additivity between two resources, compare all four combinations of two attainable levels each on a suitable response Scale. How much does raising the first resource change the response at each setting of the second? Subtract the changes. Claim dependence on this rectangle if the contrast is separated from zero under the applicable uncertainty rule. Hold other influences comparable. Three settings along one coordinate allow two adjacent slopes where meaningful. Two settings give only one contrast.
+2) Choose attainable settings that distinguish the effects in question. To test for departure from additivity between two resources, compare all four combinations of two attainable levels each on a suitable response Scale. How much does raising the first resource change the response at each setting of the second? Subtract the changes. With an additive response the contribution of the second resource cancels in each change and the contribution of the first cancels in their difference. On this rectangle, equality of the two changes lets you recover the fourth response from the first three by adding the same change again. Claim dependence on this rectangle if the contrast is separated from zero under the applicable uncertainty rule. Hold other influences comparable. Three settings along one coordinate allow two adjacent slopes where meaningful. Two settings give only one contrast.
 3) For stochastic trials, choose replication and an uncertainty method adequate to the claimed trend; bootstrap intervals are one option when their assumptions fit the data. Retain the seeds used. For deterministic trials, retain the conditions and applicable error bounds.
-4) Estimate the contrast needed for the claim. For a knee compare adjacent slopes under SLL‑5. The middle reading enters with opposite signs. Carry its error through both slopes jointly, as for any shared source of error. Logarithmic slopes require positive values and operations admitted by the Scales under `A.18`. A segmented fit or a knee detector can assist that comparison.
+4) For a knee (SLL‑5) take three readings `a, b, c` at fixed settings with positive successive spacings `h, k`. Compare the slope drop `(b − a)/h − (c − b)/k` with the threshold. The common middle reading has coefficient `1/h + 1/k` in the drop. With absolute error bounds `A, B, C`, the drop can be smaller than estimated by at most `(A + B)/h + (B + C)/k`. The bound is attained if the middle reading can be that much lower and both outer readings that much higher simultaneously. For linked errors use their joint possibilities. A common additive offset cancels. To establish a strictly positive rise on the first interval, for instance, it suffices that `b − a > A + B`. A segmented fit can suggest intervals to compare. Logarithmic slopes require positive values and operations admitted by the Scales under `A.18`.
 5) Record the response and statistic, task family, settings tested and conditions held fixed. Make the evidence available through the profile or `SLL.Card@Context`. An observed run demonstrates that its outcome occurred under those conditions. A feasible solution with a verified objective value supplies a lower bound when maximizing that objective. Meeting a target with a verified amount of an ordered resource supplies an upper bound on the minimum needed under the same conditions. If several resources are tracked separately, report the feasible combination. A claim about expected performance, population coverage or a required success probability needs evidence for that statistic.
-6) **If χ changes** across the window, split the ScaleWindow and re‑classify per segment.
+6) When classifying a whole window, apply the rule to all the changes it covers. To claim practical flatness, bound the variation at the required resolution. For a tolerance on the total range, compare the largest and smallest responses possible **together** in the window. Small successive gains can accumulate. Split a window where the supported behaviour changes. If the evidence still allows changes in either direction large enough to affect the choice, leave `χ` open. A knee alone cannot choose an allocation. Compare the attainable gain from the next increment with what that same resource could do elsewhere (C.11.CRC).
 

@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:4 — Solution"
-line_start: 40977
-line_end: 41079
+line_start: 42502
+line_end: 42604
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -118,7 +118,7 @@ For example, select Celsius temperature twice from CS7 under the same policy in 
 
 #### A.19.UINDM:4.2 - Interpretation notes (informative)
 
-* **IndicatorSet selects basis positions.** A Characteristic reference can match several positions with different Scales. S identifies the selected positions in the space declaration; each resolves uniquely through that basis. Obtain or reuse their values under the corresponding measurement/evaluation rule and retain the position and Scale in the profile. UINDM computes no measurement or conversion.
+* **IndicatorSet selects basis positions.** A Characteristic reference can match several positions with different Scales. S identifies the selected positions in the space declaration; each resolves uniquely through that basis. Obtain or reuse their values under the corresponding measurement/evaluation rule and retain the position and Scale in the profile. UINDM computes no measurement or conversion. To check whether fewer indicators will do, hold the readings at the retained positions fixed and vary the omitted readings together across attainable profiles. If any required answer, report or comparison changes, [recover the lost input](https://fpf.tools/A.19.CN:4.1) before reducing the selection.
 
 * **Subspace views are derived, not mandatory.** If a project needs a subspace view, treat it as a derived support view `CS|_S`, with `S = IndicatorSetSlot` over the base `CS = CharacteristicSpaceSlot`. Restrict its ordered basis and any state `x|_S` to S without reordering the retained positions. Do not add a new mandatory output to the kernel signature; declare a separate support-view result only when needed, and justify any extension claim under §7 item 9.
 

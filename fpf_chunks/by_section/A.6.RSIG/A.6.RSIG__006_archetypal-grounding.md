@@ -3,15 +3,15 @@ chunk_kind: "child"
 pattern_id: "A.6.RSIG"
 pattern_title: "Recognition Signatures: Find the Defining Episteme for a Description"
 section_id: "A.6.RSIG:5"
-section_title: "Archetypal grounding"
+section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
-  - "A.6.RSIG:5 — Archetypal grounding"
-line_start: 16013
-line_end: 16111
+  - "A.6.RSIG:5 — Archetypal Grounding"
+line_start: 16522
+line_end: 16627
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -20,7 +20,7 @@ dependencies:
 keywords:
 ---
 
-### A.6.RSIG:5 - Archetypal grounding
+### A.6.RSIG:5 - Archetypal Grounding
 
 #### A.6.RSIG:5.1 - System-side worked recognition repair: boundary-presented description
 
@@ -39,7 +39,7 @@ Why the cue is not enough yet:
 
 Recognition repair:
 
-Which condition makes a request ineligible? Suppose the note cites the boundary policy in [A.6 §4.2](https://fpf.tools/A.6:4.2). `A-AC-1` gives a necessary header condition. Establish the duty to reject and any actual rejection separately.
+Which condition makes a request ineligible? Suppose the note cites the [boundary policy in A.6 §5.5](https://fpf.tools/A.6:5.5). `A-AC-1` gives a necessary header condition. Missing that header rules out entry. Having it leaves the other conditions to check. [A.6 §4.2](https://fpf.tools/A.6:4.2) explains how to separate that condition from the duty to reject and any actual rejection.
 
 1. `description_seen` = the note on rejecting invalid requests.
 2. `encountered_carrier_or_projection` = one clause or excerpt where the
@@ -80,6 +80,10 @@ Recognition repair:
 5. `definitionEpistemeRef` = missing from this cue. Obtain the deployed API’s applicable specification for `POST /deploy`.
 6. `first_admissible_entry_stop_or_reroute` = inspect the operation clause for what an invocation starts and under what conditions. Check permission to invoke and any completion guarantee separately.
 
+Suppose an automated deployment tool has to check what counts as acceptance of the request. In one API edition the service issues a job identifier only after accepting the request. In another it issues one on receipt, even for a request it later rejects. Both manuals use the same path. On the manual page the edition selector directs the tool's maintainer to the right clause. A search result quotes just the path and the response. Does the tool still have the edition from the request or the service configuration? If so, look up that edition. Otherwise recover how the service selects the edition, including any default. If both editions remain possible, that identifier alone cannot establish acceptance. [Restore the missing cue where it is needed](https://fpf.tools/A.6.RSIG:4.1).
+
+To design the acceptance test, specify the conditions of invocation and the observable response that will count as acceptance. If the work depends on a running deployment, [include a test of that use](https://fpf.tools/SYSE.2:4.0). Finding the clause tells us which behavior to expect. We still have to run the test and examine the result.
+
 #### A.6.RSIG:5.3 - Episteme-side worked recognition repair: method-description applicability
 
 Draft cue:
@@ -114,8 +118,11 @@ With only the cue, first ask what the pairwise comparison is intended to determi
 
 * If you meant to check whether one report format includes every field in another, the pair consists of two sets of fields. Inspect the rule for inclusion in C.29.PO §4.2.
 * If you meant to check whether a reviewer could still establish an earlier finding, take a run in which the old reports established it. Pair that run with one where the finding would be false or the test would not apply. Could both give the reviewer the same evidence after the change? For independent changes by several providers, inspect A.6 §4.7.1.
+* If you were choosing which reporting rules to allow together, the pair could consist of two rules. Can one produce the same evidence as the other in circumstances that call for different answers? For a choice of action, a pair can miss a conflict. Ask whether one action works in every situation still open to the reviewer ([A.6.RO §4.2](https://fpf.tools/A.6.RO:4.2)). The supplier might have a choice even when the report layout stays the same. Recover the choices already open (A.6.C §4.3.1). To decide which to offer, [compare the rules one supplier could use](https://fpf.tools/A.6.RO:4.4) or [work back from a conflict involving several suppliers](https://fpf.tools/A.6.RO:4.5).
 
-Suppose the next line in your notes reads “The fields can stay the same. Could the reviewer still tell which test failed?” The question is about distinguishing runs. You can now add “For each finding we need to retain, compare the runs the reviewer must still be able to tell apart. See A.6 §4.7.1.” You might have devised that comparison before ever reading A.6.
+Suppose the next line reads “The fields can stay the same. Could the reviewer still tell which test failed?” That points to the reviewer's evidence. Were you checking an agreed replacement or choosing which alternatives to offer? Look for the proposal you were discussing. If the request names a single replacement to check, compare runs. You can now add “For each finding we need to retain, compare the runs the reviewer must still be able to tell apart. See A.6 §4.7.1.” A request to decide whether to let the supplier choose between two conventions calls for comparing rules as well. A [change of the reviewer’s question](https://fpf.tools/FPF.Reference:16.10) could change which conventions you can keep.
 
-**When repairing a cue**, supply enough of the question to identify the operation. If you are assessing whether someone would choose that operation unaided, preserve their first attempt before supplying the repaired cue.
+A new reference can help you now. To say which account you actually used, [recover its connection to the note](https://fpf.tools/A.6.RSIG:4.2.2). You might have devised the comparison before reading any of these accounts.
+
+**When repairing a cue**, supply enough of the question to identify the operation. If you are assessing whether someone would choose that operation unaided, preserve their first attempt before supplying the repaired cue. Return to [§4.2.2](https://fpf.tools/A.6.RSIG:4.2.2) to separate a useful pointer from evidence of an earlier choice.
 

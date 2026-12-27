@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:4 — Solution"
-line_start: 50718
-line_end: 50793
+line_start: 52593
+line_end: 52672
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -30,7 +30,7 @@ keywords:
 
 Keep the receiving physical question in view while tracing the failed connection:
 
-**State the result or disagreement → recover the contributing relations → locate the incompatible use or limit of inference → answer the physical question on those grounds.** If the commission calls for a repair, construct it and carry its consequences back through the affected contributions.
+**What changed or failed to agree? Do the answers concern the same physical question? Trace each back through what was done, computed and assumed. Where does the connection fail? What would distinguish the remaining explanations? If we need a repair, what change would work under all of them? Follow it through every affected step. What does the result now let us say or do?**
 
 A known physical change, a failed calculation or an observation can each be the starting point.
 
@@ -38,11 +38,11 @@ A known physical change, a failed calculation or an observation can each be the 
 
 Name the physical difference that the answer must resolve and the conditions under which it is wanted. Put the attempted result beside the changed request or observation. Recover the participants, units, times and operating regime needed to compare them.
 
-For instance, a predicted displacement during eight seconds of motor operation and a measured displacement during eleven seconds concern different durations. Aligning the comparison may explain the discrepancy.
+If the conditions differ, use the physical account to express both results under conditions they can share. Compare again. If the disagreement disappears, identify which change of conditions mattered and where the original result can still be used. If no such comparison is warranted, establish the missing relation before attributing the discrepancy to either result.
 
-If the question changed, say which quantities are supplied and which must be determined. Keep the physical relation available while choosing its new use. A velocity-to-duration calculation can become a duration-to-command calculation.
+If the question changed, distinguish the new givens from the quantities to determine. [Solve the interpreted relation for the new unknowns](https://fpf.tools/B.5.MPC:4.3). Can the apparatus realise any of the solutions? Section 5.1 changes the unknown and then checks the interval of operation.
 
-If the comparison concerns a performance claim, recover the observation and its measurement relation. An acknowledgement can supply information about command reception while leaving physical completion unobserved.
+For a claim about performance, recover the observation and its measurement relation. Which event does the observation establish? If that event can occur without the required effect, seek evidence of the effect itself or establish what connects the events. Use the [two models](https://fpf.tools/B.5.MPC:4.2) to decide whether you have established a discrepancy. If so, [separate the possible failures](https://fpf.tools/B.5.MPC:4.6) of each model and each apparatus (§5.3).
 
 #### B.5.MPC.R:4.2 - Recover what each contribution supplies to the next
 
@@ -60,23 +60,27 @@ The following questions distinguish common repair locations. Use the ones that c
 
 Explain an unresolved connection in the notation. Use B.5.RA to recover a needed argument and B.5.RC to recover a construction. C.29.1 compares mathematical transfers; C.29.2 constructs a computation; C.29.3 compares a computation with its realization. Their results answer the corresponding rows, while the physical question determines which row matters.
 
-Keep shared premises visible. An analysis and a simulation both assuming no slip leave the same question open. A different algorithm helps only if its premises and output interpretation fit the receiving use. Try the reverse check too. If the calculation used one value twice, what kept it the same in the device? Restore the two occurrences in the expression (B.5.MPC §4.3). Derive the observation, correction or change of procedure that would recover the required consequence (§5.4).
+**Can we carry out the disputed expression?** Write the operation as a procedure. Give it only the arguments and state available at the call. Is each argument a quantity, a function or the value of a function at a specified event? Which arguments can vary independently? For a partial derivative, vary just the specified argument. To find the rate of change along an actual path, supply all the changing arguments before taking that derivative along the path. Interchanging substitution and differentiation can change the question. At each implicit step ask what would supply the value, at what time and with what reference. A missing argument can send us back to the observation or execution rather than the algebra (§5.1).
+
+Keep shared premises visible. Agreement between an analysis and a simulation that assume the same physical condition cannot establish that condition. Where the calculation used one value twice, what kept it the same in the device? Give the occurrences separate names ([B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3)) and derive how the answer depends on both. What would keep the change between them from mattering? Try holding the reference fixed, measuring its change while the subject stays fixed, or using a relation in which the reference cancels. If both can change together, return to the joint possibilities (§4.3).
 
 #### B.5.MPC.R:4.3 - Locate the incompatibility without guessing its cause
 
 Derive a consequence that distinguishes the accounts. A value outside the admitted range rules out that command. A value within range can still have the wrong unit or origin (§5.4). Two physical inputs that produce identical data but need different answers expose a limit of inference.
 
-**Can I use the reason for the ambiguity to design a measurement?** For each answer that matters, work out which readings it could produce. Keep the instrument settings at which conflicting answers cannot give the same reading (§5.2). Allow for error and check what the recipient would actually receive. An instrument may separate the readings and its report merge them again.
+**Use the reason for ambiguity to design a measurement.** Suppose we need the exact answer about the earlier state. Take settings we can apply in every remaining case. Count silence at the decision deadline as a possible report when it can occur. Write down how two conditions requiring different answers could give the same report. Leave the setting free. For which settings could the reports still coincide, allowing for timing, error and what the recipient will actually receive? Exclude those settings for that pair. For an exact determination in one observation, use a setting left after all conflicting pairs. Any excluded setting admits a misleading coincidence. At any remaining setting, a possible report determines one answer. If every setting fails, [look for an earlier response to the difference](https://fpf.tools/C.39.INV:4.3.1) or ask what several observations could establish together. See §5.2 for the choice of a further observation.
 
-If several actions are acceptable, look for one that works throughout each group left open by a report (B.5.MPC:4.3). A sufficient bound can end the inquiry. Otherwise compare the cost of obtaining another observation with what it could change (C.11.DUA).
+**For uniform sampling**, check what reaches the converter after input conditioning. On a grid of `f_s` samples per second, changing a sinusoid’s frequency by an integer multiple of `f_s` adds whole cycles at each step. Reflection about half the sampling rate can also reproduce the samples with a suitable phase. For an entire band from zero to `B`, take `f_s > 2B` to exclude these aliases within the band. At equality a sine at the upper edge can vanish at every sample. Check what the analogue input admits from outside the band. Suppress interference before sampling or change the rate while preserving what we need to measure. A finite record with noise can still leave the decision open. If only a few alternatives remain, derive which additional sample would separate the **required answers** (§5.2).
 
-Account for what the observation does. Identify which processes continue during measurement or debugging, which input remains applied and which state is changed by the probe. Use A.3.3 for the state and C.16 for the measurement relation when that construction is unresolved.
+**Must we settle what happened before we can act?** Several actions may be acceptable. For each possible report look for one that works across all remaining conditions ([B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3)). Work back from each acceptable effect to the settings the device would accept in that condition. The same setting can produce different effects. If we have to send one command before we can tell the conditions apart, which settings work throughout? Try another way of specifying the action. What change of reference would alter the effect of an absolute target? What earlier action would alter the total after an increment? For either form what might still move after the command? [Derive how much uncertainty can remain](https://fpf.tools/B.5.MPC.IC:4.4). A sufficient bound can end the inquiry. Otherwise compare the cost of another observation with what it could change (C.11.DUA).
 
-For instance, a motion discrepancy could arise from calibration, a retained command or the interpretation of position. Which observations or interventions would tell these causes apart? What could you still infer if the causes remain unresolved?
+**Whose state did we measure, and when?** To infer a condition before a probe, take each possible earlier state through the actual interaction, including elapsed time and any command that stayed in force. Keep the histories that could have produced the report. Read the earlier quantity from the beginnings of those histories. To choose what to do now, use the states and options they leave. A probe can remove a difference before recording it, or leave evidence of a condition it has already changed ([C.26.1 §4.4](https://fpf.tools/C.26.1:4.4)). Section 5.3 works back through such an interaction.
+
+For a further observation, work out what could still differ at the next opportunity. If two histories reach the same state, any operation depending only on that state under the same conditions gives the same possibilities for both. To tell their beginnings apart seek a trace outside that state. For the next run take the observation before the histories converge.
 
 #### B.5.MPC.R:4.4 - Construct the repair that the receiving use needs
 
-Choose the contribution by the result the recipient needs. To explain a particular failure, seek what distinguishes its possible causes on that occasion. To restore a required behavior, a change shown to work across the remaining causes can suffice while their identity stays open. When a repair is to serve future operations, derive its required range from their permitted inputs, timings and uses. A successful rerun of the original case covers that range only with grounds for the other permitted conditions.
+To explain a past failure, recover what distinguishes its possible causes on that occasion. To restore a required behaviour, derive which changes would work for each remaining cause and look for one available under all of them. Where one change works throughout, the cause can remain open. For future operations derive the required range from the permitted inputs, timings and uses. Establish the conditions the repair restores throughout that range and why they suffice (§4.5).
 
 - If the requested unknown changed, retain the interpreted relations, release the former fixed value where appropriate and derive the new computational direction.
 - If a representation merged cases that the question must distinguish, retain the missing information, obtain a different observation or use a result that the merged representation supports.
@@ -84,15 +88,15 @@ Choose the contribution by the result the recipient needs. To explain a particul
 - If the physical or measurement account omits a consequential interaction, model that interaction or change the arrangement so that the retained account applies.
 - If execution differs in preparation, range, state or completion, revise that part of the realization or choose an available realization that supplies the required behavior.
 
-An expression of an equation states a relation; an assignment or solver performs a chosen operation. Keep the equation's meanings when generating or editing that operation. A modelling environment can help transform the equation system, but the physical interpretation and the requested result guide the choice.
+An expression of an equation states a relation; an assignment or solver performs a chosen operation. Keep the equation's meanings when generating or editing that operation. Take the simultaneous relations before choosing a direction of computation. Recover the domain and any initial conditions. Where a transformation drops a branch, what excludes it physically? If it adds solutions, test them against the original relations. To choose between remaining solutions we may need further observations or an explicit choice. Apply the same checks to a procedure generated by a modelling environment (§5.1).
 
-Compare the repair with a sufficient alternative. Changing a deadline may be cheaper than replacing an actuator. An ambiguity result may suffice before changing measurement equipment. Present a changed requirement as a choice for the receiving work.
+Compare the repair with other ways to meet the same requirement. What can we achieve without changing the equipment? Which observation could change our choice? If only a change to the requirement would make a proposed repair sufficient, return that choice to whoever can revise it.
 
 #### B.5.MPC.R:4.5 - Carry the repair through its dependents
 
 Use B.5.RR to derive the affected consequences. Reuse contributions whose conditions and meanings fit; revise each needed use of a changed shared premise.
 
-For a mathematical change, derive the needed property. For numerical work, carry the error relevant to the physical question. For an execution claim, compare the prepared state, operation and interpreted observation with the intended result. A prediction under stated assumptions can settle a design choice. Actual performance requires evidence from the run.
+For a mathematical change derive the property the receiving operation needs. For numerical work [carry the error into the physical effect](https://fpf.tools/B.5.MPC:4.4). If the remedy intervenes before a predicted failure, preserve the old plan and the relation that exposed the conflict. What had to change to remove it? Assess the resulting behaviour under the revised plan ([C.43 §4.6](https://fpf.tools/C.43:4.6)). For an execution claim compare the prepared state, operation and interpreted observation with the intended result.
 
 If the comparison fails, follow the remaining disagreement. Return the supported result and the gap to whoever can choose whether to obtain more information or revise the question.
 

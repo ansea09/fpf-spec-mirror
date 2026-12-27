@@ -6,12 +6,12 @@ section_id: "C.39:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:7 — Conformance Checklist"
-line_start: 90556
-line_end: 90573
+line_start: 96353
+line_end: 96370
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -37,7 +37,7 @@ keywords:
 - An adequate existing Method or result can finish the use without invented alternatives.
 - Source operations and target differences are inspected before transfer is asserted.
 - When the way depends on a choice during use, the performer can obtain the grounds for choosing in time. A claim about a family of methods explains what can be built, how to obtain a method for each task the construction is meant to cover and where the argument stops. When taking a construction as one move, what makes its choices travel together, and which of them must a later user still be able to change?
-- Where an answer selects a later inquiry, can the practitioner obtain it before committing the time or means? If the choice has already been made in the explanation, can the practitioner recover how to make it on another occasion?
+- Where an answer selects a later inquiry, can the practitioner obtain it before committing the time or means? With the illustrations set aside, can the practitioner derive the choice and see what could defeat it?
 - Can the practitioner use an unsuccessful attempt to construct another method or identify a distinction worth making? Before claiming that an observation is necessary, what rules out every way of acting that could do without it?
 - When combining paradigms, can I devise a different method by changing what is given, what I can choose or what I try to establish? What operation and justification can I recover for each way of working, with only the illustrative details set aside and the grounds retained? On returning to an example, what plays each part and what made the step possible there? Which choices remain open to the performer?
 - A proposed connection explains its inputs, contribution and defeating condition.

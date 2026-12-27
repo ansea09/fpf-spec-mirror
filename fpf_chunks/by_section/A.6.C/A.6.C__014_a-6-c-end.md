@@ -6,12 +6,12 @@ section_id: "A.6.C:End"
 section_title: "A.6.C:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__014_a-6-c-end.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:End — A.6.C:End"
-line_start: 17542
-line_end: 17543
+line_start: 18135
+line_end: 18136
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -34,7 +34,6 @@ dependencies:
   - "U.SpeechAct"
   - "U.Work"
 keywords:
-  - "A.6.B separately classifies the claim"
   - "MVPK no-new-semantics"
   - "OPTIONAL or authority-looking wording is ambiguous"
   - "atomic L/A/D/E rows"
@@ -43,6 +42,7 @@ keywords:
   - "description and publication"
   - "four-question contract lens"
   - "gate"
+  - "inside faces)"
   - "marking it informative does not settle the claim"
   - "obtaining versus representation"
   - "promise content"
@@ -50,7 +50,6 @@ keywords:
   - "retain it as bounded source wording with that uncertainty"
   - "separate result and evidence"
   - "speech-act Work"
-  - "the visible keyword alone does not establish its object or whether an individual relation obtains"
   - "use the A6-AW-* choices in A.6.B §4.5. If its object or meaning remains unresolved"
 ---
 

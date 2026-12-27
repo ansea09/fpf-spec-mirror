@@ -6,12 +6,12 @@ section_id: "A.6.H:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:5 — Archetypal Grounding"
-line_start: 27762
-line_end: 27808
+line_start: 29019
+line_end: 29065
 dependencies:
   - "A.1"
   - "A.10"
@@ -84,8 +84,8 @@ Ask which result the recipient is to obtain and what decision depends on “owns
 - for an offered procedure, establish its reusable action under A.3.1. If its composition matters, use B.1.5 to establish which contributions have to work together and what their combination supplies to the recipient.
 - if a document is offered, identify the episteme under C.2.1. It is a `U.MethodDescription` under A.3.2 when its EntityOfConcern is an admitted Method and it makes a substantive claim about that Method as a way of doing.
 - for “turnkey”, establish the promised scope when the question is what the recipient may expect. Determine the specification, capability, Work or evidence coverage where the decision also depends on it (§4.5);
-- treat *owns* as a local wording cue. First state the decision that depends on it and the proposed sentence. Candidate readings include, for example, property or title, possession or custody, operational control, decision authority, stewardship or responsibility, assignment, commitment, and permission; they have different participants and predicates. Apply the direct rule when one exists, or return A.6.RCD `missing-governor[...]` naming the participants, proposed predicate, affected use, and absent definition; and
-- identify any asserted dated laboratory run as Work using §4.2.
+- for “owns”, use §4.6. If the chemist now keeps the instrument, could disposal still require the laboratory’s decision? If no applicable rule defines the claim, use A.6.RCD `missing-governor[...]` with the proposed predicate, participants, affected use and missing definition.
+- For a claim about a particular laboratory run, identify the Work using §4.2.
 
 Thus “the laboratory owns the instrument,” “the chemist has custody during the run,” “the chemist may authorize disposal,” and “the chemist is responsible for calibration” are four different claims. None follows from belonging to the team, classification, assignment, commitment, or permission merely by form.
 

@@ -6,12 +6,12 @@ section_id: "F.14:9"
 section_title: "Reasoning primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__010_reasoning-primitives.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:9 — Reasoning primitives"
-line_start: 138952
-line_end: 138979
+line_start: 148854
+line_end: 148881
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -56,8 +56,8 @@ candidateExpression(e) and recoveredGovernedValue(e, v) and proposedUse(u)
 ```
 
 ```text
-existingDesignationOrLocalExpression(v, u) is sufficient
-  -> mint no further name. Use F.8 if a choice among adequate names remains. Resolve exact cells for any separate semantic test.
+existingDesignationOrLocalExpression(v, u) is sufficient and no more burdensome over the intended uses
+  -> keep it. Use F.8 for the comparison and resolve exact cells for any separate semantic test.
 ```
 
 An obtaining `systemRoleKindBundleRelation(K1, K2)` does not by itself establish a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.

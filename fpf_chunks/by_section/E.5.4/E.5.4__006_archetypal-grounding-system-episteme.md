@@ -6,12 +6,12 @@ section_id: "E.5.4:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.4/E.5.4__006_archetypal-grounding-system-episteme.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
   - "E.5.4:5 — Archetypal Grounding (System / Episteme)"
-line_start: 109211
-line_end: 109220
+line_start: 118929
+line_end: 118938
 dependencies:
   - "E.3"
   - "E.5"
@@ -20,7 +20,7 @@ keywords:
 
 ### E.5.4:5 - Archetypal Grounding (System / Episteme)
 
-When can an earlier check help settle a later acceptance criterion? Combine what it established with the other evidence available for the relevant item and state. First check that at least one situation fits the evidence. Conflicting records may need reconciliation. If all the possibilities that fit meet the criterion, the receiver can accept that aspect. If they all fail it, the receiver can reject it. If both remain possible, report the established part or obtain the observation that decides between them. An applicable risk rule may also authorize action on incomplete evidence. Other acceptance criteria and the authority to release the item keep their own force.
+An inspector and an archivist each have the result of an earlier check. Which part of the present decision can they settle with it? In each practice follow what the record establishes about the subject to the condition required now (§4).
 
 In mechanical inspection, the gauge reads 20.01 mm on an identified shaft. For this check the inspection procedure warrants an absolute error bound of 0.01 mm. The whole interval fits a receiving tolerance of 19.95–20.05 mm. If the measurement is valid for the shaft in its present state, the inspector can accept its diameter. A reading of 20.20 mm with the same bound settles rejection. Two checks can also settle acceptance together, one establishing the lower limit and the other the upper limit for that shaft in the same state. A requirement for performance under load still calls for evidence about the loaded assembly. Suppose the shaft passes the diameter check but a damaged keyway lets the assembly slip during its rated-load test. That outcome defeats the stronger rule that passing the diameter check guarantees performance under load. The diameter finding still holds.
 

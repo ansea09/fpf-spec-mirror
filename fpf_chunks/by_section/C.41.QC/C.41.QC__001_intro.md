@@ -6,12 +6,12 @@ section_id: "C.41.QC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:intro — Intro"
-line_start: 100012
-line_end: 100017
+line_start: 108087
+line_end: 108092
 dependencies:
   - "A.10"
   - "C.41"

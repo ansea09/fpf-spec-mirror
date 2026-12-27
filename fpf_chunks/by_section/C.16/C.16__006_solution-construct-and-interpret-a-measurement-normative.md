@@ -6,12 +6,12 @@ section_id: "C.16:5"
 section_title: "Solution - Construct and interpret a measurement (Normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__006_solution-construct-and-interpret-a-measurement-normative.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:5 — Solution - Construct and interpret a measurement (Normative)"
-line_start: 62381
-line_end: 62498
+line_start: 64908
+line_end: 65029
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -65,7 +65,9 @@ If a fact needed for that interpretation is unavailable, state which conclusion 
 
 #### C.16:5.1 - Name the measurand and measurement subject
 
-**M‑SUB‑1.** Identify the measurement subject and what you intend to determine about it. For a quantity, the measurand specifies which quantity of that subject under which conditions. If choosing the measurand is your task, start with what the recipient needs to establish, explain or do. Use C.39.SA:4 when that work calls for a choice of composition scales or levels of model abstraction. Which subject bears the consequential property, at what places and times? To see whether the proposed reading resolves a required difference, compare cases that could give the same reading. The pressure at one port may settle whether the local valve reaches its opening threshold. The same port reading can accompany different peak pressures elsewhere in the vessel. A vessel-wide limit needs a relation to those pressures, observations covering them, or a sufficient bound. A justified bound can settle whether the vessel stayed within its limit. If the recipient also asked what peak the vessel reached, establish that quantity to the precision the question requires. Different peaks below the limit lead to the same operating decision. The measurement scale and unit can stay the same across these different questions. For a non-quantity Characteristic, identify the subject, the Characteristic and the Scale on which a value is attributed.
+**M‑SUB‑1.** What must the recipient establish, explain or do? Identify the subject, the quantity or other Characteristic sought and the conditions it must describe. Which places, times and participants does the question cover? If the question leaves a choice of composition scales or levels of model abstraction, use [C.39.SA §4](https://fpf.tools/C.39.SA:4).
+
+**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). An upper bound at or below a permitted maximum settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. For a result about a maximum, how would you obtain both an upper and a lower bound (§8.3)?
 
 **M‑SUB‑2.** Preserve arity. An entity Characteristic has one subject; a relation Characteristic has the exact ordered tuple required by A.17. A relation reading is not silently rewritten as a unary property of one participant.
 
@@ -83,9 +85,11 @@ Start writing before every choice is settled: identify the wanted distinction, p
 
 **M‑CSLC‑2.** When units apply, name the quantity kind and presentation Unit. Conversions are admissible only when they preserve the quantity kind and the Scale supports the operation. Nominal and ordinal labels do not acquire interval or ratio arithmetic by being encoded as numbers.
 
-**M‑CSLC‑3.** Use the Scale's order to interpret the Characteristic: a higher temperature value means hotter. When a later evaluation asks which value is preferable, state its preference under A.17/A.18. A measurement or magnitude comparison needs no preferred direction.
+When using a catalogue, check whether it says that a unit measures this quantity kind or only places it under that heading. Derive the conversion and its range of validity from the unit definitions.
 
-**M‑CSLC‑4.** State the time stance: instantaneous or as-observed at `T`, aggregated over window `W`, or another specified temporal basis. A later value does not silently replace an earlier result.
+**M‑CSLC‑3.** What comparison does the Scale warrant? Where the Scale supplies an order, use it and state what an increase means. When a later evaluation asks which value is preferable, state its preference under A.17/A.18. A measurement or magnitude comparison needs no preferred direction (§8.3).
+
+**M‑CSLC‑4.** At what instant or over what interval does the attribution apply? When did the measurement finish? When did the result become available, and to whom? Check whether the times you have describe those events. A later report can refer to the earlier state. Using a later observation to infer that state needs a relation between them (§§5.3.1, 8.3).
 
 #### C.16:5.3 - Separate method, description, model, calibration, and work
 
@@ -102,8 +106,8 @@ Start writing before every choice is settled: identify the wanted distinction, p
 1. **What do you need to know?** Fix subject, Characteristic, conditions, range and intended use (§§5.1–5.2). Which values are known? Which must the procedure resolve?
 2. **How does the indication arise?** Connect the measuring principle, calibration and any conversions that matter. Use subject knowledge for physical laws, response models and instrument relations. [C.16.MR §4](https://fpf.tools/C.16.MR:4) develops the relation. B.5 §4.2 helps recover its construction.
 3. **What could change the answer?** Include relevant interactions, sampling, averaging, resolution and operating limits. Derive each correction with its sign and magnitude. Keep unknown influences, with justified bounds or distributions where available.
-4. **What was true when?** If the test changes the subject, [work back to the requested state](https://fpf.tools/C.16.IR:4.2). Which readings could still settle the question about it? Which could only tell us about the changed subject? Establish compatible values and uncertainty (§5.4). Try a small or limiting case to expose missing influences, unit errors or a lost solution.
-5. **What would help?** Return a sufficient value, interval or conditional result. If several answers fit, [find an observation that separates them](https://fpf.tools/C.16.IR:4.5). If a reading conflicts with an expectation, compare explanations in the subject, model, calculation and arrangement. Consider a better relation or calibration, removing an influence or narrowing the claim. [What must you record before the change](https://fpf.tools/C.16.RM:4.3)? Compare gain and work (C.11.DUA). Claiming an actual measurement requires the work and result in §§5.3–5.5.
+4. **What was true when?** If preparation, announcing the measurement or the measurement itself can change the subject, [work back to the requested state](https://fpf.tools/C.16.IR:4.2). Which readings could still settle the question about it? Which could only tell us about the changed subject? Establish compatible values and uncertainty (§5.4). Trace units and domains through the calculation. Which alternatives did each restriction exclude, and what rules them out under the actual conditions? Try a simple case with an independently known answer or an admissible limiting case. A contradiction can expose an omitted influence, a unit error or a lost solution. Agreement there leaves the rest of the range to establish.
+5. **What would help?** Return a sufficient value, interval or conditional result. If some compatible cases still give different answers that matter, [find an observation that separates them](https://fpf.tools/C.16.IR:4.5). If a reading conflicts with an expectation, compare explanations in the subject, model, calculation and arrangement. Consider a better relation or calibration, removing an influence or narrowing the claim. What must you record before the change? For a guarantee, [check every possible report](https://fpf.tools/C.16.RM:4.3), including the possibility that the recipient gets no usable reading in time. Compare gain and work (C.11.DUA). Claiming an actual measurement requires the work and result in §§5.3–5.5.
 
 Instrument resolution describes how small a change in the measured quantity can produce a perceptible change in indication. Extra display digits alone establish neither that capability nor a smaller uncertainty in the result. When comparing two measurement models, hold the question, subject and conditions fixed or establish how the observations bear on the same quantity. Apply B.5.MR:4.2 if the claim is that the second model strictly refines the first. A change of instrument may supply new evidence for that comparison.
 
@@ -113,7 +117,7 @@ Instrument resolution describes how small a change in the measured quantity can 
 
 **M‑UNC‑1.** State the uncertainty associated with the attributed value or values whenever it affects interpretation or use. Identify the contributing input uncertainties, correlations or covariance when relevant, propagation method, coverage or interval interpretation, and significant model inadequacy. An uncertainty number without its interpretation is not complete.
 
-**M‑UNC‑2.** Propagation follows the declared measurement model. Linearized propagation, sampling, interval, set-valued, or another method is admissible only under its own assumptions. Combining provenance pointers is not uncertainty propagation, and more cited grounds do not monotonically guarantee lower uncertainty.
+**M‑UNC‑2.** Propagate uncertainty through the measurement model under the assumptions of the chosen method. For bounds, carry each jointly possible combination of inputs through the same calculation, or derive an enclosure valid for all of them. Keep repeated occurrences of one unknown tied to the same value. If the influence can change during the procedure, use the supported relation between its successive values ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). For a monotone function of one input on an admitted closed interval, the endpoint values bound the output because every input lies between the endpoints. Without monotonicity, bound the interior too. For a piecewise monotone model, bound each piece including any limiting values at a jump. A linear approximation, sampling estimate or probability statement needs its own grounds. Further citations can improve the grounds for a bound without narrowing it.
 
 #### C.16:5.5 - State one measurement result and one result episteme
 
@@ -157,7 +161,7 @@ USCM reads the admitted Coordinates and conditions from `ReadingContent` and ret
 
 **M‑CMP‑2.** Cross-template conversion, normalization, scoring, aggregation, comparison, selection, or cross-context transport names its method, declaration, and loss or uncertainty consequence under the pattern for that operation. Name an F.9 Bridge when cross-context semantic correspondence is required.
 
-**M‑SCORE‑1.** A Score is another declared Scale reading. Its scoring method and actual application remain under their direct Method, Work, and operation-binding patterns. A score does not overwrite its source measurement results.
+**M‑SCORE‑1.** A Score is another declared Scale reading. Its scoring method and actual application remain under their direct Method, Work, and operation-binding patterns. When replacing a measurement by its value in another unit, convert back before using a rule defined on the old numbers or derive the equivalent rule in the new unit. For an invertible conversion `v = h(u)`, supply `g(h⁻¹(v))` to preserve the original score `g(u)` and transform the admitted range with it. If a correction changes the attribution itself, carry the revised values through every dependent comparison (§12). Keep the original result with its basis.
 
 #### C.16:5.7 - Route provenance and later use outward
 

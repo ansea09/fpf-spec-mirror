@@ -6,12 +6,12 @@ section_id: "C.16.IR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:11 — SoTA-Echoing"
-line_start: 63112
-line_end: 63125
+line_start: 65698
+line_end: 65713
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -34,6 +34,8 @@ Prefer an adequate calibration or estimate with uncertainty. Otherwise use compa
 **Computational contribution.** [Affine arithmetic](https://www.ic.unicamp.br/~stolfi/EXPORT/projects/affine-arith/Welcome.html) keeps one variable per source of uncertainty through linear operations. **Adopt** that representation in §4.3 for bounded errors. [JCGM 100:2008 §5.2.4](https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf/cb0ef43f-baa5-11cf-3f85-4dcd86f77bd6?version=1.7#page=34) identifies common influences in uncertainty propagation. The endpoint argument here needs bounds on possible values. Standard uncertainties alone supply no such bounds.
 
 **Adopt** the solution-preserving filters described in [IBEX 2.9, Contractors, Introduction and Forward-Backward](https://ibex-team.github.io/ibex-lib/contractor.html), for the bounded numerical branch. Surviving domains may include infeasible points. The examples need only elimination or finite enumeration.
+
+**When is a count enough?** We adapt [Freixas and Kurz, Definition 2](https://arxiv.org/pdf/1411.0944#page=3) on substituting one voter for another. Unequal contributions may be interchangeable for a particular threshold. Sections 4.4.1 and 5.5 find the distinctions a counter must preserve when the question itself can change. The exchange proof uses unrestricted assignments and disjoint counters. For overlapping observations return to the full range of compatible cases.
 
 Recover states that jointly fit the indications and ask which give different answers. Keep shared influences together in the calculation. A bound may settle a threshold even where the calibration cannot be inverted uniquely. Use a simpler analysis where adequate. Reopen for missed branches or changed relations. The cases use stipulated conditions. Specialist methods supply any further statistical or decision guarantees.
 

@@ -6,12 +6,12 @@ section_id: "B.5.RC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:1 — Problem frame"
-line_start: 50926
-line_end: 50935
+line_start: 53030
+line_end: 53039
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -28,7 +28,7 @@ Use this pattern when a description points to a result you need, but you cannot 
 
 Here, a **construction** is a way of obtaining an object by applying operations to given objects. In a mathematical construction, those operations form mathematical objects. In an assembly method, they may produce a design or a physical assembly; identify which result the description promises. The relevant practice supplies the operations and their application conditions.
 
-**First useful move.** Name the result needed for the next use. Find an operation that could produce it and follow its prerequisites back to available starting material. Work forward on the actual inputs or on a smaller case that preserves the missing connection.
+**First useful move.** What must the recipient be able to use? Find where the description first takes that result for granted. Go back to the last point where it was missing. What changed between those two points, and which operation could make that change?
 
-This method needs access to the description and enough subject knowledge to interpret its objects and rules. Use an adequate known construction. If the task is to invent a method where no usable account is available, use C.39 for that development; a missing operation discovered here can become its input.
+This method needs access to the description and enough subject knowledge to interpret its objects and rules. Use an adequate known construction. If you must invent a method, start from the first effect the missing operation must supply ([C.39.INV §4](https://fpf.tools/C.39.INV:4)).
 

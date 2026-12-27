@@ -6,12 +6,12 @@ section_id: "A.2.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:0 — Use This When"
-line_start: 7104
-line_end: 7129
+line_start: 7377
+line_end: 7402
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -36,7 +36,7 @@ keywords:
 
 **Plain designations.** Say “this assignment to a system role satisfies this state condition” for the relation and “state condition for an assignment to a system role” for the predicate.
 
-Use this pattern to work out which condition an assignment to a system role must satisfy for a given operation, or to determine whether a particular assignment satisfies that condition when required. The terms may permit reserving work before its holder is named.
+**Can an assignment remain in force while readiness lapses?** Establish what keeps the assignment in force and what makes the holder ready for this operation. A change in one can leave the other intact. Identify each uninterrupted period in which the condition holds for that assignment. The terms may permit reserving work before its holder is named.
 
 **When must the condition hold, and what decision is due now?** For a prospective arrangement, derive the holder, state and timing requirements from the receiving work. State what can be arranged now and when the outstanding conditions must be secured or checked (§4.5). For a claim about an actual assignment, identify it and establish whether the specified `SystemRoleAssignmentStateRelation` obtains in the relevant window. An unresolved determination can identify the evidence still needed. Add an assertion and evidence-use relation when a later decision must rely on that result.
 

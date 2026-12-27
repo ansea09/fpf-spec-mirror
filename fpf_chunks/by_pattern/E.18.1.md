@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
-line_start: 125384
-line_end: 126037
+line_start: 135215
+line_end: 135850
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -64,7 +64,7 @@ keywords:
 
 ### E.18.1:1 - Problem frame
 
-Use this pattern when an accepted `ProblemCard@Context` can guide work, but the next FPF use is unsettled. Ask which accepted distinction should shape the next question, which relation and participants that question asserts, and what result or stop is needed before the next action.
+Use this pattern when an accepted `ProblemCard@Context` can guide work, but the next FPF use is unsettled. Check that the card names a use and says what would count as improvement or how to test acceptance ([C.22.2 §2.1](https://fpf.tools/C.22.2:2.1)). Ask which accepted distinction should shape the next question, which relation and participants that question asserts, and what result or stop is needed before the next action.
 
 Distinguish method selection, planning, dated work, actual change and interpretation. For each question carry the supported answer or what leaves it open. Where answers must work together, show why they support the same decision.
 
@@ -132,27 +132,15 @@ P2W succeeds when the accepted claim, receiving use, concrete question, contribu
 
 > **What work does the accepted problem require? Choose the next question by what its answer could establish for that work. Use what already holds. Obtain what is missing. Bring the results together for the decision and revisit the uses of any changed premise.**
 
-| Question or move recalled by the mantra | What the practitioner identifies |
-| --- | --- |
-| What work does the problem require? | The accepted problem-side distinction, who needs the result, and the decision or use it supports. |
-| Which question can advance that work? | The relation and participants whose possible answers could change the receiving decision. |
-| What already settles it? | Use applicable results. Apply the relevant methods for what remains. |
-| What does the result establish for the original question? | The returned result, reduced-use cue or blocker, and any other grounds the decision still needs. |
-| Which uses should reopen? | All those depending on a changed claim, measurement, source, result or condition of use, including where their conclusions meet. |
+For each phrase of the mantra, find what would change in the work if the distinction disappeared. Use the row that answers your question.
 
-**Filled cooling use.** `ProblemCard@Context PC-FAB-042` says that method comparison must preserve the conserved heat-flow structure. The current decision is whether a mathematical-lens continuation is justified. Ask which structure the proposed lens preserves, which it loses, and where its use stops; apply `C.29`; keep the returned lens-use result.
-
-If the lens subject, declared use, preservation/loss account or stop is unresolved, keep that C.29 question open and do not advance by wording to method selection, planning or Work.
-
-The wording helps a practitioner recall which question to ask. A claim about a Method, MethodDescription, plan, dated Work, Transformation, CGUS or P2W relation requires identification of that object under its own rule. The five rows below display conditional continuations. The applicable relation determines which one to take.
-
-| Shown continuation | Applicable pattern contribution | Solution use | Expected result | Current condition |
-|---|---|---|---|---|
-| Carry one accepted distinction. | `E.18.1` | Cite the accepted problem-side record, state the one distinction that matters, and say which decision or use needs it. | The accepted distinction and the decision or use it will inform. | The problem-side record is accepted and that decision or use would change if the distinction changed. |
-| Ask and recover. | `E.18.1` | State the unsettled practical question, name its participants and relation, and locate supporting results or methods. | One concrete question, relation, participants, and the contributions needed. | A diagram, source phrase, or familiar label has not yet answered the question. |
-| Obtain the answer. | The sources and methods for this question. | Check an existing result or obtain the missing contribution under the required conditions. | The supported answer, including a negative one, or the reason it remains open. | The decision still needs this answer or a check of its grounds. |
-| Continue, branch, or stop. | `E.18.1` | Keep each answer with its own question. Where several answers must support one decision, establish how they fit the same case and what their combination warrants. | The decision its grounds support, a remaining question or a justified stop. | One or several questions bear on the receiving work. |
-| Return after change. | The rule governing the relevant time and use. | Trace changed premises into dependent branches and their joint conclusions. | Which findings still hold and why. | Evidence, a premise or the conditions for relying on it have changed. |
+| Question | What to do and when | What you can take back to the work |
+|---|---|---|
+| What work does the problem require? | From the accepted problem, take a distinction that changes someone’s decision or use. Identify the recipient. | The claim, its source and the choice that depends on it. |
+| Which question can advance that work? | When a diagram, phrase or familiar name leaves a choice open, name the participants and the relation in question. Locate a source or method that could settle it. | A question about that relation whose answer could change the choice or its grounds. |
+| What already settles it? | Check any available result for this use. [Work out what is missing](https://fpf.tools/E.18.1:4.2) and obtain it under the conditions required by the subject method. | A supported answer, including one that rules something out, or the reason the question remains open. |
+| What follows for the original problem? | Keep each answer with its question. If several bear on one decision, check that their conditions can hold together in the same case. | What they jointly justify, any restriction on use and what still needs an answer. Stop where the answer suffices or a missing basis prevents that step. |
+| What needs reconsideration? | When a claim, measurement, source, result or condition of use changes, [follow its effects](https://fpf.tools/E.18.1:4.5) to every decision that relied on it. Include decisions where the answers meet. | Which conclusions still hold under the applicable rule and why, and which need new grounds. |
 
 If a selected CGUS already exists, an A.22 demonstrative slice may include this display in its ClaimContent for a declared use. The table itself admits no structure, continuation-row kind, relation occurrence, MethodDescription, plan or Work.
 
@@ -191,15 +179,15 @@ For practitioner guidance or conformance, verify that a practitioner applying th
 
 An ordinary P2W application is a practitioner move: preserve one accepted problem-side claim, name the receiving decision or use, ask one concrete question per independent relation, and return each answer or justified stop to the work that required it. When several answers bear on one decision, establish what they warrant together under compatible conditions.
 
-Start with the part of the accepted ProblemCard that can change the answer needed for the next decision or action. State what the reader must preserve and why it matters there. Retain the claim's status and the scope and conditions on which its use depends. For example, an accepted problem formulation can carry a causal hypothesis that needs testing.
+Start with the part of the accepted ProblemCard that can change the answer needed for the next decision or action. State what the reader must preserve and why it matters there. Retain the claim's status and the scope and conditions on which its use depends. Accepting a problem formulation can leave its proposed cause open.
 
 Choose the next question from the work that needs the answer. Start with the alternatives the recipient still faces. Which fact about a participant, its arrangement with other participants or the use of a result could change the decision or its grounds? If the practitioner must design that arrangement, leave the choices entrusted to that practitioner open in the task they receive. If a returned result changes the subject or the question, use C.39.QR:4.1 to establish its contribution to the original work. An explained choice of guidance can finish a request for that choice.
 
-If the next action needs a subject result, such as a plan or a measurement, use an accessible result whose subject, conditions and grounds answer the commission. When the result is missing or a fresh measurement, plan or particular performer's selection is commissioned, obtain that contribution under the stated conditions or identify the precise gap. An adequate existing method can be used directly. If the way itself is missing, use C.39 to find or develop it; E.4.CM guides that construction when it must become a maintained framework contribution. When the next decision depends jointly on how a suitable method becomes available, how a performer gains access or capability, and how the job is supplied, C.32.MWA:4 connects those contributions. For a readiness decision alone, use A.15.5 for the intended job.
+Reuse an accessible result when its subject, conditions and grounds answer the commission. If the result is missing, or the commission calls for a new measurement, plan or particular performer’s own choice, obtain it on those terms or identify the gap. Apply a suitable method. If the way itself is missing, use C.39 to find or develop it and E.4.CM for a maintained framework account. Use C.32.MWA:4 when the choice turns jointly on the method, the performer’s capability or access and the provision of the job. To decide what must be secured before starting, [derive the entry rule](https://fpf.tools/A.15.5:4.2) from the intended use. To judge a given job under an existing rule, [apply it to that plan item](https://fpf.tools/A.15.5:4.1).
 
-Bring the answer back to the receiving decision or action. Explain how the carried claim constrained the question, choice or interpretation of the answer. If the local answer leaves a connection required by the larger task unresolved, keep that connection as unfinished work. A stop can settle the present inquiry while leaving the receiving task dependent on further facts or a still-missing way.
+**Return to the decision.** Show how the accepted claim shaped the question, choice or interpretation. What can the recipient do now? What still prevents action? A limit can rule out a proposed way of working while leaving the cause and the remedy open. Where does the limit apply? What must hold there, and what must hold where the result is used? Could a different method meet both conditions? Check what each proposed change would do to the result, including when it becomes usable. Preserve what still matters from the accepted problem in any further commission. If a creator must change, [which capability could we test now](https://fpf.tools/A.1.STM:4.1.1)? After the change, check the original choice again with what is actually available (§5.4).
 
-In C.22.2:20.1a one clause of `SupportHandoffPolicy-E7` calls a case complete on dispatch and the other on acceptance. For a case sent but still awaiting acceptance, which event authorizes removal from the sender’s queue? Obtain the rule for removal. It can be unambiguous despite the two meanings. If the rule is missing, refer that choice to whoever can settle it. Whether the wording caused cases to reopen remains a separate question. A correction to either clause reopens the conclusions relying on the difference.
+When participants use the same word for different events, recover the rule for the particular action in question. It may already decide it. Ask who can settle an unresolved choice. What effect the wording had on past action is a further question ([§5.2](https://fpf.tools/E.18.1:5.2)).
 
 This move introduces no `ProblemToWorkCarryThroughRelation@Context`, reusable predicate definition, `RelationSignature`, or P2W relation occurrence.
 
@@ -219,18 +207,7 @@ A positive carry-through means the question is answered on the applicable ground
 
 #### E.18.1:4.0a - P2W Declarative Carry-Through Structure
 
-P2W connects an accepted `ProblemCard@Context` claim to the answers needed for a decision. Each answer keeps the question it settles, the participants in the relation at issue and the grounds on which the answer rests. The contributing methods define the results.
-
-Use the table to follow a contribution to its use.
-
-| P2W-local question | Required interface result | P2W disposition |
-|---|---|---|
-| What accepted problem-side content matters now? | The accepted card edition, carried ClaimGraph slice, and decision or use that will rely on the answer. | Carry only that content. |
-| What practical question remains unsettled? | One ordinary relation-specific question that does not presuppose its answer or a new relation kind. | Name the participants, then look for the answer or a way to obtain it. |
-| What can already be used? | Prior answers whose grounds still hold for the question. | Obtain any missing contributions under their own rules. |
-| What follows? | A supported answer, a reduced-use cue or a reason to stop. | State its reach for this decision. |
-| Which continuations remain current? | The decisions or further questions that rely on these results. | Preserve independent grounds. Explain how joint conclusions follow. |
-| What changed later? | A premise or condition of use. | Follow its effects through the dependent decisions (§4.5). |
+P2W connects a claim in an accepted `ProblemCard@Context` to the answers a decision needs. In the [five questions of §4](https://fpf.tools/E.18.1:4), carry only the relevant part of the ClaimGraph from that edition of the card. Ask about the relation without presupposing the answer or a new kind of relation. Keep each answer with its question, the participants and its grounds. The contributing methods define their results. A claim about a Method, MethodDescription, plan, dated Work, Transformation, CGUS or relation requires its own grounds. When a premise changes, retain independent grounds and check what the answers still justify together.
 
 When the conditional structure extension opens, recover one admitted A.22-selected CGUS and, under E.18.3, the independently identified E.18 substrate positions, bindings, already-obtaining occurrences, and any relation-reference epistemes needed for replay.
 
@@ -298,44 +275,32 @@ For conversational use, go directly to §4.0. Record the path only when someone 
 
 Separate claims whose grounds can differ. Do not combine value kind and relation signature, method and mechanism, evidence and assurance, plan and dated Work, actual Transformation and production, or refresh and residual triage in one field.
 
-| Compact ClaimContent field | Filled cooling-fixture example |
-|---|---|
-| Accepted problem card reference | `ProblemCard@Context PC-FAB-042`, accepted for a cooling-fixture deformation problem. |
-| Carried problem-card claim | Methods must be compared on the energy balance of the whole fixture. The cause of deformation remains open. |
-| Receiving use | Decide which mathematical-lens result is needed before formal-substrate declaration and method comparison. |
-| Next practical question | Which structure is preserved, which is lost, and where does the heat-flow lens stop? |
-| Applicable pattern | `C.29` Mathematical Lens Use. |
-| Result written and use it answers | The C.29 result in §4.2 gives the net heat rate at the fixture boundary and identifies a spatial difference that the total omits. A method comparison concerned with whole-fixture heat balance can use it under those conditions. |
-| Local non-overread | This positive C.29 continuation selects no Method, MethodDescription, WorkPlan, dated Work, evidence verdict or gate result. Method comparison remains a separate continuation and waits until its comparator, measurement basis and candidate-set relation are current. |
-| Return condition | If the measurement, reference plane or currency of a source changes, revisit each conclusion that relies on it. |
-
-Here the balance question can close while the choice of method remains open.
+Read the note from the proposed use back to what the answer actually covers. Which part of the original problem would still be open if the result were exactly right? See [§5.4](https://fpf.tools/E.18.1:5.4).
 
 #### E.18.1:4.1a - Conditional development-loop relation-selection extension
 
-Use this extension when cheap generation, open-ended search or evolutionary engineering produces many variants before the basis for retaining, comparing or using them is settled. Identify the decision that calls for an answer.
+When rapid generation, open-ended search or evolutionary engineering yields many variants, what still needs settling about retaining, comparing or using them? For a claim about [open-ended development](https://fpf.tools/C.40.OD:4.1), what problem can the performer now tackle and which further attempt will the outcome enable? An increase in the number of variants can leave that answer unchanged. Identify the decision that needs a result.
 
 If the current question is still **problem formulation or opportunity**, return first to `C.22.2` to accept or revise the `ProblemCard@Context` and its carried claim. That is an upstream return, not another downstream P2W result.
 
-| Source cue | Ask this concrete question | Continue or stop |
-|---|---|---|
-| "We generated many variants." | Which variants are retained, and under which descriptor or front? | Carry the returned archive/front value. If no retained-set relation is current, keep only the candidate-set cue. |
-| "This is the best set." | Is the current claim comparison, selector application, local choice, selected-set result declaration, or actual publication? | Split those claims. Apply only the branch being asserted; a score or front supplies none of the others. |
-| "The candidate is ready." | Is the team planning work, checking entry readiness, reporting a dated `U.Work` occurrence, claiming a gate or permission result, or asserting acceptance for one named use? | Ask each question needed for the decision. For acceptance, name the predicate and its participants; stop if `ready` or `accepted` is the only basis. |
-| "We trust the generator." | Does the sentence name an autonomy declaration or boundary—what the generator may do or spend, and when it must stop—or is it about evidence, assurance-sensitive confidence, permitted action, or merely a project label? | For a declared autonomy limit, apply `E.16` and carry its declaration or boundary result; that result supplies no evidence, assurance, or permission. Otherwise apply `A.10`, `B.3`, or `A.2.8.PER` only to the claim made. If the phrase is only a label, retain it and make no action claim. |
+| Claim at issue | What would justify its next use? |
+|---|---|
+| Generation or retention | Establish what was generated, then which alternatives were retained under which descriptors and comparison rule. For a search by regions, check which regions have any eligible result and the quality attainable among those retained in each. |
+| Selection or publication | Distinguish comparison, selector application, local choice, selected-set declaration and availability of the declared result to the intended audience for that use (§5.2). Establish each that matters to the decision. |
+| Readiness or acceptance | Check readiness for the job, any applicable gate decision and any permission the job requires separately. Identify the exact use to be accepted. Recover the predicate and participants of any claimed acceptance. |
+| Trust in a generator | For autonomy use `E.16` to establish what the generator may do or spend and when it must stop. For evidence, assurance or permission use `A.10`, `B.3` or `A.2.8.PER` as applicable. Preserve a project label as a cue until the claim is clear. |
 
-Cheap variant generation shifts effort toward problem production, characterization, archive stewardship, fair comparison, explicit choice, autonomy boundaries, evidence, assurance, performed work, effect measurement, currentness, and repair. P2W preserves the accepted problem-side claim while one of those relations becomes current; an archive, front, selected set, confidence phrase, or choice rule supplies neither an `A.2.8.PER` permission result nor performed work.
+What now limits the decision? Formulating the problem, keeping alternatives accessible, testing them or acting on a failure can take longer than generating another candidate. Direct effort to the work that can still change the choice or supply grounds we owe.
 
-Source wording such as `trust budget`, `problem factory`, `solution factory`, or `factory of factories` remains a project label until the evidence, assurance, autonomy, work-organization, or other direct relation is named.
+**What could a result hide that would change the selection?** Use [§4.2](https://fpf.tools/E.18.1:4.2) before excluding alternatives. If the comparison changes, could an excluded alternative now qualify or a retained one lose eligibility or its advantage? [Recover which earlier exclusions still hold](https://fpf.tools/PSDA.8:4.5). Keep the others available ([§5.2](https://fpf.tools/E.18.1:5.2)).
 
-**Which cooling-module layouts can we discard?** `ProblemCard@Context PC-DEV-041` asks us to preserve maintainable low-energy choices. The comparison also requires manufacturability, thermal margin and test cost. A `C.18` front computed on energy and access alone answers a narrower question. A layout beaten on both could still be the only one with sufficient thermal margin. Retain it for that choice unless the other grounds already exclude it.
+Before discarding trials, [decide what to retain](https://fpf.tools/C.18:4) for further search or explanation. A losing variant can be the starting point of the next change. Keep its origin, the intervening choices and the version of the evaluator when they matter.
 
-Use `A.19` and `A.19.CPM` to establish comparable characteristics and the comparison rule. Recover the prototype observations and their support for this use (`A.10`, `B.3`). Apply `C.18` to the resulting alternatives. A `G.5` declaration can report a warranted abstention while selection remains open. Where retained alternatives change the selected structure, compare those architectures under `C.30`. Revisit the dependent comparisons when descriptors, tests, competitors or relied-on sources change (`G.11`).
+Before relying on a score, check the conditions of execution. Did the run safely test the intended candidate? Could a concurrent run have altered its inputs or result? Could the score improve without the intended performance improving? Where the comparison fails, recover valid evidence or run the affected trials again under suitable conditions.
 
-A spending limit for the generator (`E.16`) leaves these distinct questions.
+If the problem asks what improved, recover the earlier alternatives, the edits, the evaluator and the resources available at each choice. Compare under the same terms. Vary the split of a fixed budget between attempts and work per attempt when either could explain the difference. Where feasible, repeat the comparison with the proposed change removed or varied while holding other influences fixed. Does the gain survive a change of evaluator that preserves the intended use? Where explanations still agree with the observations, report what improved on that test and leave the attribution open.
 
-- Can prototype work start? Check the intended job (`A.15.5`), any applicable gate (`A.21`) and permission (`A.2.8.PER`). Measurements can support these judgements. Planning (`A.15.2`) and dated work (`A.15.1`) need their own grounds.
-- Was a layout released? A dated release action can be established while a claim about release of the subject still lacks a rule defining that relation (`missing-governor`). To establish actual availability of a publication, recover the source and the face offered (`E.17`) and check the occurrence, form, carrier, audience and use (`E.24.PUB`).
+**Did we find a new way?** [New relative to which prior work?](https://fpf.tools/C.17:1.1) Compare the operations, their arrangement and the settings. A new arrangement of familiar operations might already have been within reach. Could the earlier search have put them together under its rules and conditions? Try to construct it that way. If you claim a [change in what the search can reach](https://fpf.tools/C.18:4.3a), show what prevented the earlier construction and what now makes it possible. Its absence from earlier attempts leaves that question open.
 
 #### E.18.1:4.1b - Conditional development-for-developed first-minute extension
 
@@ -365,28 +330,23 @@ Reopen only what the change affects: a changed practice or practitioner use reop
 
 #### E.18.1:4.2 - Positive carry-through: one executable first use
 
-Use the cooling case to see which conclusion a calculation of the whole can support and where the original comparison still needs work. The fourth row applies if the source also asserts a signature. For another subject, use the branch rule in `4.6` and the relation-selection map for the questions that subject raises.
+**What would we have to find out to act?** For a direct question, start with the decision at hand. In P2W take it and the conditions that matter from [§4.0](https://fpf.tools/E.18.1:4.0). Identify a difference that would change the answer, the permitted action or the grounds we owe. For a proposed system express its intended behaviour in use as a [test programme](https://fpf.tools/A.1.STM:4.1). If one exists, check that it still covers this use. What could it settle for this decision? A model, a trial and a measurement can each answer part of that question. Where a choice depends on a characteristic, establish how to observe or bound it and how precise the answer must be before choosing the method.
 
-| What the reader has | Do now | Result or stop |
-|---|---|---|
-| Accepted `ProblemCard@Context PC-FAB-042`: the method comparison needs whole-fixture energy balance. Both tuning and other causes of deformation remain under investigation. | Carry that distinction into the question: "Which structure does the proposed mathematical lens preserve, which does it lose, and where does its use stop?" | One recognizable receiving question; no method, declaration, plan, or work claim yet. |
-| The candidate fixture model admits two heating zones. For this calculation it takes 120 W in, rejects 80 W and 40 W through the two zone paths, and counts no other energy exchange. | Apply `C.29` to the fixture boundary. Add the outward heat rates and subtract them from the input: 120 − (80 + 40) = 0 W. | `CoolingFixtureHeatFlowLensUse-042` establishes zero net energy accumulation for those modeled rates. It preserves the whole-fixture balance needed by the comparison. |
-| The downstream decision also concerns deformation. | Try another distribution, 60 W and 60 W out for the same 120 W in. The whole-fixture balance still closes. With equal zone-to-sink conductances to the same sink, the unequal split can require unequal zone temperatures. | Use the sum for the balance. For deformation, recover the spatial temperature field or adequate bounds, the supports and material response, or an applicable test. To compare Methods, also establish the candidates, comparator and measurement basis. |
-| The same source also shows a `FormalSubstrate` signature. | Split the signature claim from the lens-use claim. Apply `A.6.0` only if its defined subject, ranged value, and selected profile can be named. | A separate declaration result, or a stopped declaration cue. The signature neither replaces the `C.29` result nor selects a method. |
+Hold the available result fixed. What situations still fit it and the other evidence? For a total, try increasing one contribution while another offsets it. Check that both changes can occur together. If nothing fits, investigate the conflict. For an exact answer, establish that it is defined and the same throughout. Group the possibilities by what the chooser can tell in time. For a guarantee, find one action in each group that works throughout it. The grounds may differ. For a [choice under risk](https://fpf.tools/C.11:4.2.2), compare feasible responses under the agreed criterion. A risk worth taking may still leave a possibility of failure. [Check what has to hold in common](https://fpf.tools/A.1.STM:4.3.1).
 
-The balance can be established without diagnosing the deformation or admitting a signature.
+If the result leaves the decision open, what could be observed or tried while there is time? Include any possibility of a late or missing report. Allow for the effects of making the observation. Try one preparation across the cases still indistinguishable when it must start. At each later choice, ask again what that participant can tell and do. Check the choices together, including every later choice that must remain open. Select work that can settle the question in time. Where doubt could remain, plan a further inquiry or a response justified on the remaining evidence. If neither is possible, state which decision must wait or change.
 
-Separate claims that can fail independently. Follow the ones the decision needs (§4.6).
+Use the appropriate subject method to obtain the result. State what the agent can now do with it. A calculation can settle one comparison while leaving the original decision dependent on another ([§5.1](https://fpf.tools/E.18.1:5.1)). When the decision needs both, apply [§4.6](https://fpf.tools/E.18.1:4.6) to the connection too.
 
 #### E.18.1:4.3 - Direct-relation distinctions that change the branch
 
 P2W carries the value or stop returned by the neighboring pattern. Apply that pattern’s test there, without restating it in P2W. Keep a local distinction here only when it changes which question the reader asks:
 
-- **Lens or declaration?** Ask whether the current use judges a mathematical representation or declares a signature. Split the claims when both are present; the first-use case in `4.2` shows the difference.
-- **Mechanism or method?** Ask whether the claim concerns a law-governed operation application or a reusable way of doing. A shared noun supplies neither; split the questions and use the Relations map once for each current claim.
+- **Lens or declaration?** Ask whether the current use judges a mathematical representation or declares a signature. Split the claims when both are present ([§5.1](https://fpf.tools/E.18.1:5.1)).
+- **Mechanism or method?** Ask whether the claim concerns a law-governed operation application or a reusable way of doing. If both claims matter, examine each separately. For a model, distinguish what the relations constrain, which analysis was specified, what was compiled and what actually ran. To rely on a simulated result, recover the run and the conditions it represented. Use the Relations map for each claim.
 - **Change or timing?** Ask whether the claim concerns an actual bounded change, a temporal aspect such as an interval or cadence, or the adequacy of a temporal claim for one use.
-- **Work, change, or their connection?** Identify the dated `U.Work` occurrence and actual `U.Transformation` separately, then ask whether a work-to-change claim is current. Apply the pattern that defines or tests that claim, or the applicable A.6.RCD route, and carry only its positive or negative result or blocker. Shared timing does not answer the question. The BuildOps and Pump 14 slices in `5.1` show a positive result; Pump 14 also preserves an earlier `missing-governor` stop without copying the result's proof.
-- **Approved, ready, released, or permitted?** State which result is being sought: a gate decision, permission result, work-entry-readiness result, release `U.Work` occurrence, or subject-release relation. Apply the pattern that answers that question and carry its result or blocker; `authorization` is not a result type.
+- **Work, change, or their connection?** Identify the dated `U.Work` occurrence and actual `U.Transformation` separately, then ask whether a work-to-change claim is current. Apply the pattern that defines or tests that claim, or the applicable A.6.RCD route, and carry only its positive or negative result or blocker. Shared timing does not answer the question. Follow a proposed correction from detection to instruction, intervention and observed effect. Where did the change actually occur? See [§5.1](https://fpf.tools/E.18.1:5.1).
+- **Approved, ready, released or permitted?** Is the question about a gate decision, readiness to start, a release `U.Work` occurrence or a subject-release relation? For permission, distinguish what an [existing entitlement covers](https://fpf.tools/A.2.8.PER:4.1), whether someone performed the [act of granting it](https://fpf.tools/A.2.9:4) and whether to grant it now. Use the pattern for that question and carry its result or blocker. The word “authorization” alone leaves the question open.
 - **Result or production?** Let `A.6.P.WMR` separate the concrete result questions. Open `A.15.PROD` only for a production-work, entity-inception, or production-completion question; its returned claim or blocker stays separate from work, change, delivery, acceptance, and release.
 
 For every other exceptional object, state the relation-specific question and consult the canonical map in Relations.
@@ -404,7 +364,7 @@ A wider P2W carry-through slice remains current only while a named downstream re
 
 #### E.18.1:4.5 - Return and refresh rule
 
-Trace the changed premise to every answer or suspension that relied on it and on through the decisions they supported together. An unchanged number can lose its warrant. A new rule can resolve a question previously left open. For historical replay use the rule and evidence of that time. For a present decision check the rule now in force and the grounds now available. Stop tracing a branch when the change can no longer affect its use.
+Trace the changed premise to every answer or suspension that relied on it and on through the decisions they supported together. An unchanged number can lose its warrant. A new rule can resolve a question previously left open. For historical replay use the rule and evidence of that time. For a present decision check the rule now in force and the grounds now available. Stop tracing a branch when the change can no longer affect its use. If a trial changes, which earlier observations still answer the revised question? Reinterpret them where their conditions and precision allow. Obtain a new observation where needed for the present choice. A new trial alone leaves what happened on an earlier run open.
 
 | What changed | First return | Affected uses |
 |---|---|---|
@@ -417,7 +377,7 @@ A dated occurrence already admitted as `U.Work` remains the same world-side occu
 
 #### E.18.1:4.6 - Plain relation-selection branch
 
-Put the unsettled question into one ordinary sentence: **"Did this work change that pressure here?"**, **"Does this grant let this technician do this work now?"**, or the equally concrete sentence for the current case. Name the participants and relation, then use the matching row. Do not scan every pattern first.
+Ask in one sentence what remains to be established, about which participants and for what use. Choose the matching row. [Which questions can be answered independently?](https://fpf.tools/E.18.1:5.1)
 
 | What you can truthfully state | Do next | Close this P2W move with |
 |---|---|---|
@@ -435,9 +395,9 @@ Lower only the claim that cannot be made. Keep any independently grounded value 
 
 | Nearest failure | P2W action | Result |
 |---|---|---|
-| No accepted problem-side record exists. | Answer directly where possible (§4.0). For P2W first obtain the required formulation or acceptance. | The source phrase remains a cue, not a carried distinction. |
+| No accepted problem-side record exists. | Answer a direct question where possible ([§1.4](https://fpf.tools/E.18.1:1.4), [E.11.PUA](https://fpf.tools/E.11.PUA:4)). For P2W first obtain the required formulation or acceptance. | The source phrase remains a cue, not a carried distinction. |
 | A cue suggests one relation, but its subject, other participants, or deciding rule cannot be named. | Preserve the cue and the attempted question; use the Relations map only to locate the pattern that can answer it. | Stop without a positive relation. |
-| One sentence blurs several relations—for example lens plus declaration, plan plus Work, or Work plus change. | Split the sentence into separately answerable questions and apply `4.6` to each. | Independent values or blockers; no sequence is inferred. |
+| One sentence combines claims that can fail independently. | Split it and apply `4.6` to each claim. | Separate results or blockers. Establish order only where it matters. |
 | A cited pattern returns `missing-governor`, `factually unsupported`, `missing-information`, a reduced-use result, or another blocker. | Carry that result unchanged and stop only the dependent claim. | The blocker with its affected participants or use; independently grounded values remain. |
 | The basis for an answer or stop changes. | Apply §4.5. | Reopen all dependent branches and their joint conclusions. |
 
@@ -494,9 +454,16 @@ In System-facing work, an accepted problem-side record may lead toward method ch
 
 #### E.18.1:5.1 - Worked slices
 
-Follow a question to its answer, what it supports and what remains open.
+**What does the whole-fixture balance establish?** Apply [§4.2](https://fpf.tools/E.18.1:4.2). The team needs a comparison that preserves the energy balance. If it cannot say yet what the proposed representation preserves or loses for that use, it keeps the C.29 question open.
 
-1. **Thin first-principles start.** In §4.2 the whole-fixture balance matters even if a tuning error contributes. Carry the `C.29` balance result into the comparison. A separate declaration question goes to `A.6.0`.
+| What the reader has | Do now | Result or stop |
+|---|---|---|
+| Accepted `ProblemCard@Context PC-FAB-042`: the method comparison needs whole-fixture energy balance. Both tuning and other causes of deformation remain under investigation. | Carry that distinction into the question: "Which structure does the proposed mathematical lens preserve, which does it lose, and where does its use stop?" | One recognizable receiving question; no method, declaration, plan, or work claim yet. |
+| The model allows heat input to be divided between two zones. The only exchanges with the exterior are 120 W in and heat flows of 80 W and 40 W out. | Apply `C.29` to the fixture boundary. Add the outward heat rates and subtract them from the input: 120 − (80 + 40) = 0 W. | `CoolingFixtureHeatFlowLensUse-042` establishes zero net energy accumulation for those modeled rates. It preserves the whole-fixture balance needed by the comparison. |
+| Would a balanced fixture hold its shape? | Suppose the comparison retains only the total input and output. Which distributions could give those totals? Try 60 W in and out at each zone. The total still balances. Both distributions are possible at steady state if each zone receives exactly what it rejects and there is no exchange between zones. Give each its own path to the same sink with identical constant conductance G > 0 W/K. With the linear law q = G ΔT the rise above the sink is q/G. The zones differ by 40/G kelvins in the first regime and by zero in the second. | For deformation, obtain the spatial temperature field or adequate bounds, the supports and material response, or an applicable test. Knowing the sum leaves those grounds open. |
+| The same source also shows a `FormalSubstrate` signature. | Split the signature claim from the lens-use claim. Apply `A.6.0` only if its defined subject, ranged value, and selected profile can be named. | A separate declaration result, or a stopped declaration cue. The signature neither replaces the `C.29` result nor selects a method. |
+
+1. **Compare methods.** Even if tuning contributes to the deformation, use the whole-fixture balance for the comparison it supports. Establish the candidates, comparator and measurement basis before selecting a method. [§5.4](https://fpf.tools/E.18.1:5.4) shows the note for this use.
 
 2. **Planning from a selected method.** Suppose the inspection requires cooling before measurement. In the `A.15.2` plan reserve time to cool and verify the required temperature before inspection. A P2W note can cite this constraint without restating the plan.
 
@@ -510,7 +477,7 @@ Follow a question to its answer, what it supports and what remains open.
 
 7. **Measurement returns to planning.** A source says one work occurrence produced telemetry and an artifact. `A.6.P.WMR` first returns the distinct artifact, telemetry, production, or unsupported results needed by the case; P2W keeps separate continuations. If a later `C.16` result and `G.11` currentness result change the reference plane used by planning, reopen each use of the changed plane, including joint decisions. The earlier dated Work occurrence is not rewritten.
 
-8. **Pump 14 pressure adjustment; positive continuation after an earlier stop.** The carried distinction makes the relation between `W-P14-ADJUST-1010-1020` and `T-P14-PRESSURE-RISE` material. In the earlier case record, no current predicate could state that connection, so applying the defining work-to-change pattern yielded `missing-governor` and P2W stopped.
+8. **Pump 14 after an earlier stop.** Apply [§4.6](https://fpf.tools/E.18.1:4.6). “Does this grant let this technician do this work now?” Check whether [the existing grant](https://fpf.tools/A.2.8.PER:4.1) covers the technician, action, conditions and time. “Did this work change that pressure here?” needs another answer. The carried distinction makes the relation between `W-P14-ADJUST-1010-1020` and `T-P14-PRESSURE-RISE` material. In the earlier case record, no current predicate could state that connection, so applying the defining work-to-change pattern yielded `missing-governor` and P2W stopped.
 
    In the current record, each precise performer has an independently established A.13 core and A.15.1 has independently admitted the Work. Because this record also carries exact assignment-bound attribution, F.6 afterward establishes that relation for each claimed contribution under that performer's obtaining assignment. That basis and the `P14-REL-2026` application support the positive `AdjustmentWorkCausesPressureRise` result; P2W carries the result without reconstructing the agency, Work-admission, assignment-attribution, transformation, or causation proof.
 
@@ -518,12 +485,27 @@ Follow a question to its answer, what it supports and what remains open.
 
 #### E.18.1:5.2 - Additional worked situations
 
+**Which event matters?** In C.22.2:20.1a one clause of `SupportHandoffPolicy-E7` calls a case complete on dispatch and the other on acceptance. For a case sent but still awaiting acceptance, which event authorizes removal from the sender’s queue? Obtain the rule for removal. It can be unambiguous despite the two meanings. If the rule is missing, refer that choice to whoever can settle it. Whether the wording caused cases to reopen remains a separate question. A correction to either clause reopens the conclusions relying on the difference. Return to [§4.0](https://fpf.tools/E.18.1:4.0).
+
+**Which cooling-module layouts can we discard?** `ProblemCard@Context PC-DEV-041` asks us to preserve maintainable low-energy choices. The comparison also requires manufacturability, thermal margin and test cost. A `C.18` front computed on energy and access alone answers a narrower question. A layout beaten on both could still be the only one with sufficient thermal margin. Retain it for that choice unless the other grounds already exclude it. See [§4.1a](https://fpf.tools/E.18.1:4.1a).
+
+Use `A.19` and `A.19.CPM` to establish comparable characteristics and the comparison rule. Recover the prototype observations and their support for this use (`A.10`, `B.3`). Apply `C.18` to the alternatives. A `G.5` declaration can report a warranted abstention while selection remains open. Where retention changes the selected structure, compare those architectures under `C.30`. Revisit dependent comparisons when descriptors, tests, competitors or sources change (`G.11`).
+
+Generating ten times as many layouts leaves the missing thermal comparison open. Suppose the team can now derive a bound on thermal margin from the geometry. Can it use that bound on the next layout without asking the original analyst? If the team can establish adequate margin before each trial, it can consider layouts it previously had to set aside. Try using it to select a trial and decide what a failure would change in the next design ([§4.1a](https://fpf.tools/E.18.1:4.1a)).
+
+Suppose the winning layout combines a familiar fin shape and a familiar mounting. Did the search gain a new design option? If the old generator could already combine them, the new test may have revealed the value of an available design. If all starting layouts had a fixed pairing that excluded this layout and every old operation preserved it, find the step that first broke the pairing. In either case check the layout’s performance separately.
+
+The team calls its search service a “solution factory” and the allowance a “trust budget”. What has actually been agreed? A spending limit for the generator (`E.16`) leaves these distinct questions.
+
+- Can prototype work start? Check the intended job (`A.15.5`), any applicable gate (`A.21`) and permission (`A.2.8.PER`). Measurements can support these judgements. Planning (`A.15.2`) and dated work (`A.15.1`) need their own grounds.
+- Was a layout released? A dated release action can be established while a claim about release of the subject still lacks a rule defining that relation (`missing-governor`). To establish actual availability of a publication, recover the source and the face offered (`E.17`) and check the occurrence, form, carrier, audience and use (`E.24.PUB`).
+
 | Situation | P2W application | What changes |
 |---|---|---|
 | First-minute use | The accepted question is whether energy accumulates under a proposed cooling regime. Compare the rates of entry and removal. | The supported rates in §5.4 settle that question without a `FormalSubstrate` declaration. A nonzero imbalance excludes a steady regime. Balance alone leaves the temperature profile open. |
 | Diagram and approval note in the same source publication or source-use record | The same source publication contains a diagram, a test photo, and a manager note saying "approved." Keep P2W focused on the claim carried from the accepted problem card. | Diagram cue, evidence-looking cue, and gate-looking cue are separated by relation recovery; conversational use or the compact note keeps only the carried claim and current direct relation. |
 | Principle story without accepted problem-side record | A source has an inspiring principle story but no accepted `ProblemCard@Context`. | P2W stops before it begins; use the source directly for any question it settles. Obtain an accepted record (`C.22.2`) if the work calls for P2W. |
-| Acceptance claim with and without a current acceptance rule | For `Fixture-42`, the project-local predicate-definition episteme `ThermalTestAcceptanceRelations` defines when a named fixture is accepted under a named criterion set for a named campaign. Its ClaimContent says that `Fixture-42` is accepted under `CriterionSet-T7` for `Campaign-T7`. Two requirements together suffice under `CriterionSet-T7`. They are a leak rate at most `0.5 mL/min` and a mounting offset of at most `0.2 mm` from the mounting face. The identified run on `Fixture-42` reports `0.3 mL/min` and an offset magnitude of `0.1 mm` from that face. Suppose the qualified setup warrants absolute errors of at most `0.05 mL/min` and `0.03 mm` for these readings under the test conditions. Even the upper bounds, `0.35 mL/min` and `0.13 mm`, meet the two requirements. P2W can carry this bounded acceptance claim for `Campaign-T7`. In the earlier dashboard record, only a green `accepted` label exists, the offset was measured from the wrong reference plane, and no current rule defining acceptance can be recovered. | Apply that acceptance rule in the positive case. In the earlier case, return `A.6.RCD missing-governor` because no current pattern or project-local rule defines the claimed acceptance relation. Independently repair the measurement: if the correctly referenced measurement is unavailable, return `missing-information`; once current facts support applying the rule, carry its positive or negative result. The label establishes no acceptance, and `C.25` does not define a universal acceptance rule. Any ownership, maintenance, responsibility, or authority claim remains separate and needs its own obtaining relation. |
+| Acceptance claim with and without a current acceptance rule | For `Fixture-42`, the project-local predicate-definition episteme `ThermalTestAcceptanceRelations` defines when a named fixture is accepted under a named criterion set for a named campaign. Its ClaimContent says that `Fixture-42` is accepted under `CriterionSet-T7` for `Campaign-T7`. For a run under the specified conditions, meeting both limits suffices for acceptance under `CriterionSet-T7`. They are a leak rate at most `0.5 mL/min` and a mounting offset of at most `0.2 mm` from the mounting face. The identified run on `Fixture-42` reports `0.3 mL/min` and an offset magnitude of `0.1 mm` from that face. Suppose the qualified setup warrants absolute errors of at most `0.05 mL/min` and `0.03 mm` for these readings under the test conditions. Even the upper bounds, `0.35 mL/min` and `0.13 mm`, meet both limits. P2W can carry this bounded acceptance claim for `Campaign-T7`. In the earlier dashboard record, only a green `accepted` label exists, the offset was measured from the wrong reference plane, and no current rule defining acceptance can be recovered. | Apply that acceptance rule in the positive case. In the earlier case, return `A.6.RCD missing-governor` because no current pattern or project-local rule defines the claimed acceptance relation. Independently repair the measurement: if the correctly referenced measurement is unavailable, return `missing-information`; once current facts support applying the rule, carry its positive or negative result. The label establishes no acceptance, and `C.25` does not define a universal acceptance rule. Any ownership, maintenance, responsibility, or authority claim remains separate and needs its own obtaining relation. |
 | Changed unit after source-currentness repair | Later source-currentness repair changes only the unit and reference plane used by the planning constraint. | P2W reopens all applications dependent on that unit or reference plane, including their dependent joins; the earlier dated `U.Work` occurrence is cited, not rewritten. |
 | Clinical differential carried into care planning | An accepted problem card distinguishes an adverse treatment effect from progression of the underlying condition. Diagnostic-method choice, care planning, performed clinical work, and outcome interpretation all depend on retaining that distinction. | The practitioner applies the clinical DPF and direct work, evidence, and measurement patterns. The problem-side claim does not grant permission to treat; a changed observation reopens the diagnostic continuation before any dependent plan, permission, or work-entry relation. |
 | Learning difficulty carried into teaching and assessment | An accepted problem card distinguishes missing recall from a wrong conceptual model. Teaching-method selection, session planning, performed teaching work, and later assessment depend on that distinction. | Use an applicable assessment to distinguish recall from a mistaken model. To credit the learner's choice, establish what the task, tutor or tool supplied and what the learner recognized and chose. Compare earlier and later observations of what the learner actually recognized and chose, taking account of the assistance available and used on each occasion. A difference across comparable tasks can support a claim of changed capability for the range of work and conditions those observations cover. An inquiry confined to today's performance can stop there. Reopen the affected problem or method if the assessment challenges the distinction. |
@@ -558,17 +540,22 @@ Use a pilot to check the carried object's exact member-local position, the direc
 
 These examples show how to fill and replay the compact note in `4.1`.
 
-**Cooling-loop mathematical-lens continuation.**
+**Fixture balance and deformation.**
 
-| Compact note field | Filled value |
+| Compact ClaimContent field | Filled cooling-fixture example |
 |---|---|
-| Accepted problem card reference | `ProblemCard@Context PC-COOL-017`, accepted for a cooling-loop stabilization problem. |
-| Carried problem-card claim | Method comparison needs a whole-loop energy balance. The cause of deformation remains open. |
-| Receiving use | Determine the mathematical-lens result needed before any formal-substrate declaration or method comparison. |
+| Accepted problem card reference | `ProblemCard@Context PC-FAB-042`, accepted for a cooling-fixture deformation problem. |
+| Carried problem-card claim | Methods must be compared on the energy balance of the whole fixture. The cause of deformation remains open. |
+| Receiving use | Decide which mathematical-lens result is needed before formal-substrate declaration and method comparison. |
 | Next practical question | Which structure is preserved, which is lost, and where does the heat-flow lens stop? |
 | Applicable pattern | `C.29` Mathematical Lens Use. |
-| Result written and use it answers | For a candidate loop regime with 100 W supplied, 100 W removed and no other energy exchange, the energy accumulation rate is 0 W. If removal falls to 90 W with the other premises unchanged, the rate becomes +10 W and that regime cannot be steady. Either balance leaves the spatial temperature profile open. Use the result to compare net heat rates, and return to the spatial model or suitable observations for deformation. |
-| Local non-overread | Method comparison waits until comparator, measurement, and candidate-set relations are named. A later `A.6.0` signature declaration is a separate continuation. |
+| Result written and use it answers | The C.29 result in [§5.1](https://fpf.tools/E.18.1:5.1) gives the net heat rate at the fixture boundary and identifies a spatial difference that the total omits. A method comparison concerned with whole-fixture heat balance can use it under those conditions. |
+| Local non-overread | This positive C.29 continuation selects no Method, MethodDescription, WorkPlan, dated Work, evidence verdict or gate result. Method comparison remains a separate continuation and waits until its comparator, measurement basis and candidate-set relation are current. |
+| Return condition | If the measurement, reference plane or currency of a source changes, revisit each conclusion that relies on it. |
+
+Here the balance question can close while the choice of method remains open.
+
+**Can the cooling loop be steady?** For the accepted stabilization problem `ProblemCard@Context PC-COOL-017`, method comparison needs the same C.29 calculation at a different boundary. With 100 W supplied to the loop, 100 W removed and no other energy exchange, energy accumulates at 0 W. If removal falls to 90 W and the other conditions hold, energy accumulates at 10 W. This rules out a steady regime. Neither result gives the spatial temperature profile needed to explain deformation. Use the rates for the balance comparison and return to a spatial model or suitable observations for that question. As for the fixture, check the comparator, measurements and candidate set before choosing a method. Any later declaration of a formal signature follows A.6.0.
 
 **Port-throughput continuation split.**
 
@@ -579,13 +566,17 @@ These examples show how to fill and replay the compact note in `4.1`.
 | Receiving use | Determine whether the proposed simultaneous transfers respect the port limit. |
 | Next practical question | Which transfers consume capacity separately at that port in the same interval? |
 | Continuation 1 | The `A.6.M` port contract caps total throughput at 100 units/s. |
-| Continuation 2 | In the selected `E.18` transfer flow two transfers through that port separately consume 60 and 50 units/s throughout the same interval. Their joint demand of 110 exceeds the limit. Separate windows need another schedule and throughput check. |
+| Continuation 2 | In the selected `E.18` flow the transfers separately consume 60 and 50 units/s through the same port throughout the same interval. Their joint demand of 110 exceeds the contractual limit. The physical capacity of the port is still unknown. If the recipients allow separate windows, check the revised schedule and throughput. |
 | Stopped cues | Apply `A.15.2` only if a planning constraint is being stated. Evidence, gate, and architecture cues remain stopped until their direct relations are current. |
-| Local stop | No readiness result, granted permission, performed-work claim, evidence verdict, or gate decision follows from the port phrase by itself. |
+| Local stop | The joint load rules out this simultaneous transfer plan under the current port contract. The port phrase alone settles no question of readiness, permission, work performed, evidence or a gate decision. |
+
+**If both deliveries must continue together.** What should the engineer preserve from PC-PORT-008? Suppose each recipient needs its own stream on time but allows encoding in transit. Ordering a faster port now could miss an alternative. Can the sender reduce the load by at least 10 units/s throughout the overlap while preserving both streams? Check the encoder and the receivers together, including processing time. The test compares what each recipient gets and when with the promised streams. Once installed and configured, does the arrangement pass under the load and conditions of the original order? Return those limits to whoever schedules transfers (§4.0).
+
+If the recipients require the two unencoded rates at this port, the encoding proposal fails. To meet both demands at once, establish that the port can carry at least 110 units/s, upgrading it if necessary, and obtain permission for that rate under a revised contract. Otherwise renegotiate what the recipients require (§4.5).
 
 ### E.18.1:6 - Bias-Annotation
 
-These five lenses were tested: **Gov**, **Arch**, **Ontological and epistemic**, **Prag**, **Did**. Scope: **accepted problem-side record plus carried distinction moving toward FPF applications**.
+When following an accepted distinction into further work, check where the account could favour a conclusion in advance.
 
 - **Governance bias (Gov):** permission, gate, release, assurance, and decision cues remain local cues until the relation and participants are stated: an `A.2.8.PER` permission result, `A.21 GateDecision`, `A.15.1` release `U.Work` occurrence plus any required named subject release predicate, `B.3` assurance result, or direct decision result. The word `authorization` supplies none of them.
 - **Architectural bias (Arch):** diagrams, selected structures, and module-interface language help formulate the next relation question; they do not replace the accepted claim, receiving use, separately identified viewpoint or model-use participant, contributions used, or returned result.
@@ -616,7 +607,7 @@ These five lenses were tested: **Gov**, **Arch**, **Ontological and epistemic**,
 - `CC-E18.1-16` A work-to-change continuation cites the positive or negative claim or blocker already returned by the named subject predicate's defining pattern or the applicable `A.6.RCD` route. It keeps the actual `U.Work` and `U.Transformation` references when they are part of that result, but does not reconstruct occurrence proof, predicate tests, failure classification, or negative-claim closure. The BuildOps and Pump 14 slices show positive carry-through; Pump 14 also preserves the earlier `missing-governor` stop. A production continuation likewise carries only the result or blocker returned by `A.15.PROD`.
 - `CC-E18.1-17` A PatternID reference, selected or recommended continuation, imperative wording, intended realization, plan seed, graph or filled table admits no `U.MethodDescription`. Membership exists only for an independently identified C.2.1 episteme whose EntityOfConcern is one admitted `U.Method` and whose ClaimContent contains at least one substantive way-of-doing claim.
 - `CC-E18.1-18` *Move* remains Plain wording for the exact current object or use action. Proposed or chosen work remains distinct from dated performed Work; no universal Move kind, record or relation is introduced.
-- `CC-E18.1-19` The wording of the local mantra in §4 recalls one decision. Each phrase refers to an independently identified value, as illustrated in the cooling case. The practitioner returns that answer or missing basis to the decision that motivated the question. A bounded stop on one branch leaves independently answerable branches available. The five-row table displays the possible continuations.
+- `CC-E18.1-19` The wording of the local mantra in §4 recalls one decision. Each phrase refers to an independently identified value, as illustrated in [§5.1](https://fpf.tools/E.18.1:5.1). The practitioner returns that answer or missing basis to the decision that motivated the question. A bounded stop on one branch leaves independently answerable branches available. The five-row table displays the possible continuations.
 
 
 
@@ -654,24 +645,14 @@ Following the distinction through the argument shows where an available answer s
 
 ### E.18.1:11 - SoTA-Echoing
 
-The table identifies the comparators for specific P2W moves in the assessment dated 7 August 2026. Each row states the adopted contribution and its use limit.
+Which result can the next decision actually use? The comparisons below support particular inferences. Combining them into one way to carry a distinction from problem to work is an FPF proposal. It costs an extra comparison where a partial answer might be mistaken for a sufficient one. Use a direct answer when it already settles the matter.
 
-The synthesis that combines these moves into one P2W carry-through discipline is an FPF-scoped architectural hypothesis, not established SoTA.
-
-The sources support the problem-first, relation-separated, replayable moves named in their rows; they do not establish that P2W is a universal workflow or that one carry-through claim is sufficient for every downstream claim.
-
-The hypothesis concerns the passage of one accepted problem-card claim to a result or justified stop for an identified use. Independent questions can be answered separately. When one decision needs several answers together, the practice that makes that decision must supply the grounds for combining them.
-
-| Source and currentness role | Move adopted in P2W | Overread rejected and practical effect |
+| Working question and sources | Choice | What changes the conclusion? |
 |---|---|---|
-| Roger Jiao, [*Towards rigorous problem formulation for engineering design research: from motivations to measurable claims via metric-measure-method*](https://doi.org/10.1080/09544828.2026.2633289), *Journal of Engineering Design* 37, 2026. Current engineering-design research comparator for problem-first coherence and method-first failure. | Keep the accepted problem-side claim, characteristic meaning, measurement relation, method, and validation use connected. Select the method only after the practical question and relevant characteristic or measurement relation are recoverable. | Its Metric-Measure-Method vocabulary is not imported as FPF ontology: FPF keeps each characteristic, scale, measurement, and `U.Method` question with the pattern whose Solution answers it and carries only the returned result. Tool availability, fashionable AI, or a ready dataset cannot choose the problem or method. |
-| Jenny Zhang et al., [*Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents*](https://arxiv.org/abs/2505.22954), 2025; Nico Pelleriti et al., [*What Do Evolutionary Coding Agents Evolve?*](https://arxiv.org/abs/2605.20086), 2026. A recent open-ended agent-evolution system paper paired with the current diagnostic limitation study. | Preserve generated variants and stepping stones in exact C.18 or C.19 structures; preserve the evaluator, edit history, comparison basis, and replay relation before interpreting a higher score. | Archive membership or best benchmark score does not establish new algorithmic structure, method superiority, performed work outside the run, or subject improvement. Pelleriti et al. show why replay and intervention on search traces are needed to distinguish structural novelty, retuning, recombination, and evaluator overfit. |
-| Yoichi Ishibashi, Taro Yano, and Masafumi Oyamada, [*Effective Harness Engineering for Algorithm Discovery with Coding Agents*](https://arxiv.org/abs/2605.15221), 2026. Current harness-design study under fixed budget with explicit evaluation-hack and parallel-execution concerns. | Keep generation method, harness, evaluator, budget, safety boundary, comparison, selected result, and later work as separate questions, using the definitions or tests that answer each one. | A score produced by an exploitable evaluator or unsafe execution harness cannot carry method selection, evidence, gate passage, or work-entry use. More generated candidates do not substitute for an admissible comparison basis. |
-| Haoxiang Qin et al., [*A survey on Quality-Diversity optimization: Approaches, applications, and challenges*](https://doi.org/10.1016/j.swevo.2025.102240), *Swarm and Evolutionary Computation* 100, 2026. Current peer-reviewed QD survey comparator. | Keep descriptor space, diversity relation, archive or front, comparator, selected-set result declaration, and actual publication distinct. | A front or archive is a structured retained set, not a scalar winner, method choice, decision, WorkPlan, or permission to start work. Descriptor or distance change reopens affected uses, including joint selections and any publication that relies on them. |
-| Sarah Malik and Antonios Kontsos, [*A Digital Thread Approach for Real-Time Defect Correction in Polymer Additive Manufacturing*](https://doi.org/10.32548/2026.me-04580), 2026; Sastry Veluri and Kannan Gopala Krishnan, [*Agentic Digital Thread for Managing the Non-Conformities in Manufacturing of Aerospace Products*](https://doi.org/10.4271/2026-26-0763), 2026. Current manufacturing feedback and proposed agentic digital-thread cases. | Connect sensed defects, process state, design or process correction, quality use, and return through exact relations; preserve the dated work occurrence and reopen the continuations that depend on what changed, including joint decisions. | Data continuity, report generation, confidence prediction, or a named digital thread does not itself establish evidence sufficiency, approval, decision, permission to act, or completed correction. The aerospace architecture is one proposed domain implementation, not universal P2W ontology. |
-| JuliaHub, [Dyad changelog](https://help.juliahub.com/dyad/stable/manual/changelog.html), [component syntax](https://help.juliahub.com/dyad/stable/manual/syntax.html), and [analysis documentation](https://help.juliahub.com/dyad/stable/analyses/udes.html), 2026. Bounded relation-first multi-domain modeling comparison using the cited component and analysis documentation. [Modelica 3.7](https://specification.modelica.org/) is retained only as historical acausal-modeling lineage, not as the SoTA basis. | Keep reusable model components and relations, analysis definitions, model compilation, solver or simulation work, and analysis results separate by applying the definitions or tests for each claim. The component, analysis and compilation distinctions inform the diagram and model-use boundary; this analogy does not establish an E.18.3 qualification. | Acausal model structure or an agent-authored model does not become one execution order, performed simulation, empirical evidence, accepted method, or physical result. A model representation can expose a continuation without supplying its downstream authority; historical Modelica lineage supplies no such authority. |
-
-The Jiao article, QD survey, manufacturing digital-thread papers, historical Modelica 3.7 specification, and cited Dyad component and analysis documentation are publication or practice anchors. The Dyad comparison concerns separation of component models, analysis definitions and execution; Modelica remains historical lineage only. At the time of that assessment, the DGM paper provided a recent system result. The 2026 EvoTrace and harness papers were then preprints, with the uncertainty that status carried. Reopen these adoptions when stronger studies change problem-first method selection, distinguish generated structural novelty differently, revise evaluator-hack controls, alter QD archive semantics, or show that digital-thread continuity warrants a stronger use than the exact direct relation currently supports.
+| What should decide the first trial? [Jiao on problem formulation](https://doi.org/10.1080/09544828.2026.2633289) and [Aurora on developing a capability in simulation](https://aurora.tech/newsroom/the-offline-executor) | **Adapt** Jiao’s link from what matters to its observation and the method. Aurora describes building simulations of the interaction before implementing the capability. [§4.2](https://fpf.tools/E.18.1:4.2) chooses work by asking what a result would settle. A ready dataset can answer a different question. | A simulation can settle a comparison within the model. Reopen the inference to use if the compared configurations differ in an interaction the model leaves out. Jiao addresses research design. Aurora describes its own software practice. |
+| What does a better search result establish? [Qin et al. on quality and diversity](https://doi.org/10.1016/j.swevo.2025.102240), [Zhang et al. on an evolving archive](https://arxiv.org/abs/2505.22954), [Pelleriti et al. on replay](https://arxiv.org/abs/2605.20086) and [Ishibashi et al. on search under a fixed budget](https://arxiv.org/abs/2605.15221) | **Adopt** the distinction between covering a feature space and local performance. **Adapt** retention of alternatives and controlled replay in [§4.1a](https://fpf.tools/E.18.1:4.1a). Check the execution environment as well as the evaluator. Ishibashi et al. (§4.5) isolate concurrent edits that could otherwise change the trial itself. Choosing by the best score alone can discard a useful alternative. Pelleriti et al. distinguish a change in algorithmic structure, retuning, recombining ideas already available to the model and fitting the evaluator. Replay can test what an edit contributed. The run alone cannot recover everything the model knew. | On a change of descriptors return to all recoverable candidates, including earlier exclusions. A lost alternative can make reconstruction impossible. Recheck the explanation of a gain when the available operations, evaluator or allocation of effort change. The better result with fewer, more deeply explored attempts on circle packing supplies a rival to try under comparable terms. It does not set the budget for another task. |
+| Which change actually took place? [Malik and Kontsos on printer feedback](https://doi.org/10.32548/2026.me-04580) and [Veluri and Gopala Krishnan on a proposed manufacturing architecture](https://doi.org/10.4271/2026-26-0763) | **Adapt** the distinction between an observed intervention on the printer testbed and a proposal for handling deviations. In [§4.3](https://fpf.tools/E.18.1:4.3) trace what followed detection. An unbroken record can end at a recommendation. | A prediction of approval leaves the actual decision open. If the action or its effect changes, [§4.5](https://fpf.tools/E.18.1:4.5) returns to the decisions that relied on it. Neither application warrants general assurance about another process. |
+| Can we read a run from a model? [Modelica 3.7](https://specification.modelica.org/), ch. 8 and §11.1.2, and JuliaHub’s Dyad [language guide](https://help.juliahub.com/dyad/stable/manual/syntax.html), [analysis](https://help.juliahub.com/dyad/stable/analyses/udes.html) and [changelog](https://help.juliahub.com/dyad/stable/manual/changelog.html) | **Adopt** the distinction between simultaneous equations and the prescribed effect of ordered statements. Equivalent execution may differ in order. **Adapt** Dyad’s separation of definitions, compilation and running an analysis in [§4.3](https://fpf.tools/E.18.1:4.3). Reading equation order as execution order can invent a sequence the model leaves open. | The language determines what the expressions mean. Check the actual invocation and result where execution matters. A change in initialization or solver can reopen that use even with the same equations. |
 
 ### E.18.1:12 - Relations
 - Apply `A.22.CGUS` when P2W identifies one A.22 structure whose local loci, selected relations, applied constraints, and at least two potential continuations are recoverable. Judge enabled, disabled, unknown, and error outcomes for the present case separately from structure identity and membership.
@@ -689,6 +670,7 @@ The Jiao article, QD survey, manufacturing digital-thread papers, historical Mod
 
 | Current object or question | Pattern to apply; P2W keeps only its result or stop |
 |---|---|
+| What does the system have to contribute to a use? | [A.1.STM §4.1](https://fpf.tools/A.1.STM:4.1) for the use and its tests. [A.1.STM §4.3](https://fpf.tools/A.1.STM:4.3) for connecting that contribution to the creators’ work. |
 | Mathematical-lens use; `FormalSubstrate` or `PrincipleFrame` declaration; ontology or admission | Mathematical-lens use -> `C.29`; profile-specific signature declaration -> `A.6.0`; residual relation-kind settlement -> `A.6.RCD`; admission of the settled candidate -> `E.24` or `E.24.UK`. These are separate questions. |
 | UTS publication; semantic Bridge; characteristic space; measurement; subject-specific evaluation; normalization; comparison; parity | UTS publication -> `F.17`; Bridge -> `F.9`; characteristic-space construction -> `A.19`; measurement -> `C.16`; evaluation -> the pattern that defines the subject-specific criterion and test; normalization -> `A.19.UNM`; comparison -> `A.19.CPM`; parity -> `G.9`. A measurement or evidence result is not an evaluation, permission, readiness, gate, or decision result. |
 | Mechanism; mechanism-method stabilization; Method identity or development | Mechanism declaration -> `A.6.1`; stabilization of its method connection -> `E.20`; reusable way of doing -> `A.3.1`; finding or developing a needed way -> `C.39`; its connected framework contribution -> `E.4.CM`. |

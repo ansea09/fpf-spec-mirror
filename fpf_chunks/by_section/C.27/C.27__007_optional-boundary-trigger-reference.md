@@ -6,12 +6,12 @@ section_id: "C.27:5"
 section_title: "Optional Boundary-Trigger Reference"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__007_optional-boundary-trigger-reference.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:5 — Optional Boundary-Trigger Reference"
-line_start: 71671
-line_end: 71714
+line_start: 74899
+line_end: 74942
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -62,7 +62,7 @@ Skip this section for ordinary local diagnosis and planning. It is a trigger-and
 | temporal slices, phases, Work logs, or resource burn | composition and aggregation do not become acceleration or a transition law | B.1.4 and B.1.6 |
 | actor, assignment, authority, or capability | actual System actor; separate local system-role kind, System classification, assignment occurrence, authority, capability, Work, and effect | A.2.1, A.15.1, F.6, and the direct relation patterns |
 | resistance used beyond local diagnosis | qualitative judgement, measurement, model assumption, planning assumption, or unknown | exact evidence, C.16, model, planning, or assurance result |
-| control or adaptive policy | horizon, feedback update, constraints, uncertainty, stop rule, and policy regime only when current | A.3.3, C.19, C.24, or evaluation pattern |
+| control or adaptive policy | horizon, feedback update, constraints, uncertainty, stop rule, and policy regime only when current | C.43 §§4.1–4.6, A.3.3, C.19, C.24, or evaluation pattern |
 | policy transfer | behavior policy, proposed policy, overlap or transfer risk, uncertainty or bound, and unsafe exploration remain visible | evaluation or control pattern |
 | sequential intervention regime | one impulse does not describe a sequence of decision rules | control, policy, or evaluation pattern |
 | causal use | intervention, comparator or counterfactual, assignment or time zero, follow-up, outcome, estimand when current, assumptions, rival causes, identification and evidence design | exact C.28 causal-use result |

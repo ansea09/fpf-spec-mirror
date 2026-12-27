@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
-line_start: 47025
-line_end: 47240
+line_start: 48717
+line_end: 48936
 dependencies:
   - "A.1"
   - "A.10"
@@ -162,7 +162,11 @@ A lathe making a workpiece, a controller steering a plant, or a teacher changing
 
 When a receiving use or binding requirement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Which premises still hold for the same subjects? Which need an explicit correspondence or source-use relation? Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
 
-**When a service changes, who can still do what?** Recover the input and conditions of a component test. Can the new assembly supply that input in operation? Trace the result to whoever must act on it. If continued adaptation matters, vary what that party may change while the provider keeps its rules fixed. A service can still pass its test after the assembly loses the ability to use it.
+**What remains to establish about the assembly?** Keep all the supported claims about the components true. Vary how the components work together within the established constraints. Can the whole now miss the result? A claim that every member meets a condition follows from complete membership and support for that condition for each member. A claim that together they cover a requirement calls for more. For each required contribution, establish where it will come from and whether those contributions can be supplied together. Overlap can leave a gap even when the sum of individual capacities is ample ([B.1.2 §4.4](https://fpf.tools/B.1.2:4.4)). A failure allowed by the evidence reveals a missing ground. Establish whether it is possible in the actual assembly before requiring a redesign.
+
+**When a service changes, who can still do what?** Recover the input and conditions of its test. Can the assembly still produce and submit the input, and can it use the result in time? Where the input never reaches the service, find out what the service would do from its rule, a trace or a separate submission under matching conditions ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)). This can settle the response to that input while leaving production of the input open.
+
+For each proposed remedy follow what it can change. A refusal that survives the remedy and still blocks every route rules it out. If the service can influence what is submitted, include that return before treating production and acceptance as independent. Check who may change each condition, including any change that would require a new agreement with the provider. [What can the team itself change under the same supplier rules?](https://fpf.tools/B.2.4:4.3)
 
 ### B.2.2:5 - Archetypal Grounding (Worked Cases)
 
@@ -243,7 +247,7 @@ A historical comparison clarifies the coordination question. [Maier (1998), *Arc
 
 FPF adapts this distinction in B.2.2:4.3 by recovering the controller or distributed-coordination facts and naming any protocol or governance claim separately. Maier's taxonomy does not supply the A.1 or `U.System` recognition tests.
 
-In :5.2, access to a provider's check and authority to change it can come apart. Verify each commitment and its effect on the assembly before relying on either.
+Section 4.5 separates access to a service from authority to change it. Section 5.2 illustrates how to locate the restriction that would survive replacing one service.
 
 ### B.2.2:11 - Relations
 

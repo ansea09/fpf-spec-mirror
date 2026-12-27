@@ -6,12 +6,12 @@ section_id: "A.6.C:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:4 — Solution"
-line_start: 17139
-line_end: 17298
+line_start: 17662
+line_end: 17845
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -34,7 +34,6 @@ dependencies:
   - "U.SpeechAct"
   - "U.Work"
 keywords:
-  - "A.6.B separately classifies the claim"
   - "MVPK no-new-semantics"
   - "OPTIONAL or authority-looking wording is ambiguous"
   - "atomic L/A/D/E rows"
@@ -43,6 +42,7 @@ keywords:
   - "description and publication"
   - "four-question contract lens"
   - "gate"
+  - "inside faces)"
   - "marking it informative does not settle the claim"
   - "obtaining versus representation"
   - "promise content"
@@ -50,7 +50,6 @@ keywords:
   - "retain it as bounded source wording with that uncertainty"
   - "separate result and evidence"
   - "speech-act Work"
-  - "the visible keyword alone does not establish its object or whether an individual relation obtains"
   - "use the A6-AW-* choices in A.6.B §4.5. If its object or meaning remains unresolved"
 ---
 
@@ -60,14 +59,14 @@ Use the four questions to recover the claims made, then classify them through A.
 
 #### A.6.C:4.1 — Four questions for contract-like boundary wording
 
-When unpacking contract-like wording or deciding what the terms and acts together establish, ask the questions that bear on that use. A question may yield zero, one, or several atomic claims. Add corresponding rows only when stable reuse, decision, audit, dispute, or cross-face projection needs the Claim Register; the question itself is not a bundle part or direct-object kind.
+When unpacking contract-like wording or deciding what the terms and acts together establish, ask the questions that bear on that use. A question may yield zero, one, or several atomic claims. Add corresponding rows only when stable reuse, decision, audit, dispute, or cross-face projection needs the Claim Register; the question itself is not a bundle part or direct-object kind. Keep ordinary shorthand when its participant and relation are clear. If a decision about fulfilment turns on the means available to the bearer, establish access, ability and available help. Do the same if the governing rule makes them a condition of the undertaking. [When does a reply settle an order?](https://fpf.tools/A.6.C:5.1)
 
 1. **What was promised?**
 
    * The promised value or effect (the promise *content*) in the intended scope.
    * In FPF terms (A.2.3), **`U.PromiseContent` is promise content**, distinct from an execution event or an obtaining individual commitment.
-   * **Prose head rule (normative).** When referring to `U.PromiseContent` in normative prose, authors SHALL use the head phrase **promise content** (or **service offering clause** or **service promise clause**) and SHALL NOT rely on the bare head noun *service*. If the surrounding text also talks about endpoints, systems, and operations, apply **A.6.P:4.11a** only when the current relied-on use hides which concrete subject or relation is meant; examples include a service access point, service delivery system, or service-delivery Work occurrence. Mere proximity to those words creates no additional claim or recovery duty.
-   * **Recommendation:** when commitments, gates, evidence, or MVPK faces need stable citation of the promise content, give it a stable local ID (e.g., `SVC-*`) to prevent paraphrase drift.
+   * **Prose head rule (normative).** When referring to `U.PromiseContent` in normative prose, authors SHALL use the head phrase **promise content** (or **service offering clause** or **service promise clause**) and SHALL NOT rely on the bare head noun *service*. If the surrounding text also talks about endpoints, systems, and operations, apply **A.6.P:4.11a** only when the current relied-on use hides which concrete subject or relation is meant. Mere proximity to those words creates no additional claim or recovery duty.
+   * **Recommendation:** when commitments, gates, evidence, or MVPK faces need stable citation of the promise content, give it a stable local ID to prevent paraphrase drift.
    * **Claim-classification discipline:** keep meanings and definitions of the promised behavior in **L**. A generic prescription about that behavior is a separate **D** claim about its normative source and applicable rule content. If an actual System or separately governed party has that duty, state a separate **D** claim about the `U.Commitment`, plus any `A-*` and `E-*` references needed by that claim.
 
 2. **What was said, published, or instituted?**
@@ -105,6 +104,7 @@ When unpacking contract-like wording or deciding what the terms and acts togethe
      * add evidence-claim or carrier references only when the receiving reliance or adjudication needs them.
    * **Permission-branch pointer:** cite the selected `A6-AW-*` row, its A.2.8.PER object when applicable, and that atomic claim's quadrant. Preserve the object's own schema, participants, and references; do not reuse the commitment checklist.
    * A commitment is not “the spec text”: an utterance description carries the statement, while `U.Commitment` is the separately obtaining relation described by that statement (A.7 and A.2.8).
+   * Establish a claim of responsibility under the rule that assigns it. An assignment or a duty alone need not supply that rule. If the basis is missing, leave the responsibility claim open.
 4. **What happened, what followed, and what supports reliance?**
 
    * **Work:** For one dated `W : U.Work`, recover through A.13 the Systems credited at the scale claimed. Use A.15.1 to admit that occurrence from the performance, enacted Method, extent and containing System. Evidence of timely delivery may settle the receiving question while the individual who made it remains unknown.
@@ -112,22 +112,30 @@ When unpacking contract-like wording or deciding what the terms and acts togethe
      Add an A.2.1 assignment reference and F.6 only when this account or a receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 identifies neither the assignment nor the performer.
 
      Missing or failed F.6 alone leaves independently admitted Work intact. If the same finding questions a premise consumed by A.13 or A.15.1 admission, recheck that premise and its dependent claims.
-   * **Result or consequence:** for each result asserted or needed, use its own `A.15.1:4.6` ground. Look for an A.6.1 application/result binding or independently obtaining `WorkResultRelation`, A.15.PROD production branch, A.3.4 change, evaluation result, subject-specific delivery/transfer relation, or acceptance relation. Distinguish a missing ground from an unasked question.
+   * **Result or consequence:** for each result asserted or needed, use its own `A.15.1:4.6` ground. Look for an A.6.1 application/result binding or independently obtaining `WorkResultRelation`, A.15.PROD production branch, A.3.4 change, evaluation result, subject-specific delivery/transfer relation, or acceptance relation. Distinguish a missing ground from an unasked question. When an operation may be resumed or repeated, [which result is owed after which attempt?](https://fpf.tools/A.6:4.7)
    * **Evidence:** for a current evidence-use claim, name the supporting episteme, target claim and conditions required by its direct rule; use A.2.4 for first-use classification. Make the grounds required by any receiving reliance recoverable. Use A.10 when source recovery, provenance, currentness or bounded reliance must remain replayable; identify carriers and observation conditions when they affect the claim or its use.
 
-**Decide what the commission has settled.** Start with the decision someone needs to make. A buyer may be deciding whether to close an order. A supplier may need to know whether a correction is still due. Work from the request, the terms that took effect and the available records. If a counteroffer changed the deliverable, establish whether and when the parties adopted it. An unanswered request can be all that happened.
+**Decide what the commission has settled.** Name the decision, the party that must make it and the time at issue. Compare the request, the terms that took effect and any later changes. Establish when each change took effect and which work it covers. What, if anything, did the provider actually promise in response to the latest request? If the provider changes, [who still owes work on cases already open, and on which clock?](https://fpf.tools/A.2.8:4.3)
 
-For each condition on the next action, find what establishes it. For an owed action or result, identify who undertook to do or supply what for whom. Ask whether the same acceptable result could be produced another way and whether anyone is owed that particular performance in its own right. A supplier may commission an expert opinion to prepare its response. The customer may require the opinion as a condition of acceptance, or may have ordered the consultation itself. Look for the term or accepted change establishing each connection. A completed check may enable a later decision by the customer. It settles acceptance itself only if the agreement gives it that effect. Trace any promises between supplier and expert on their own terms. The supplier's need for the opinion can coexist with either customer arrangement. When the composition of the performed Work matters, B.1.5.EW:4.2 distinguishes a constituent action from work that supplies a result used by another. Follow each undertaking only as far as the receiving decision requires.
+For each prerequisite of that decision ask who owes what to whom. Could a different performance supply the same acceptable result? Could the party owe the performance even if it yielded no usable result? Which choice must someone else still have? Find the term that requires each. A contribution can enter the work, supply a condition for acceptance and be due under a separate undertaking. Establish each connection on its own grounds. For composition of the work use B.1.5.EW §4.2. For separate undertakings see §5.4.
 
-Establish what counts as delivery and what counts as acceptance. Producing an item, declaring it ready, delivering it, a user learning of it, and a party accepting it can happen at different times. One notice can declare completion in one undertaking and supply the entire deliverable in another. An earlier decision can settle today's inquiry when it covers the result, recipient and conditions now at issue. If the order calls for a fresh decision, establish that it took place. If the order makes receipt at an agreed repository sufficient for acceptance, a receipt identifying the required item and deposit can settle both delivery and acceptance. An order can make acceptance effective on deposit while allowing later objections. Acceptance then holds from deposit and the right to object continues for the stated period. If acceptance instead takes effect at the end of the period unless someone objects, establish that the period elapsed and that no qualifying objection was made. An earlier decision can settle acceptance if the terms also authorise that route.
+**Which cases are we checking?** [Derive the covered occasions from the undertaking](https://fpf.tools/F.12:4) before matching them to reports. One occurrence may give rise to several reports or leave none. Recover the event that starts each obligation and what would discharge it. When the undertaking calls for a timely opportunity to act, [trace what the recipient could still change](https://fpf.tools/C.41.OF:4.1). Distinguish the information provided, the choice it enabled and the work that followed. See §§5.3–5.4.
 
-Determine how the applicable rule combines the contributions. An authorised representative can accept for several recipients. A board's rule may require a quorum and a specified number of votes in favour. A clerk can record the decision the board reached. An order can instead require distinct assents, compatible parts, or a separate delivery to each recipient. Establish the scope of the mandate, the relevant acts and the connection between them that the rule requires. The records may cover different parts or editions when the rule recognises the correspondence. For a conclusion about a class of orders, show why the rule and the combination apply throughout that class, and which facts each order must supply.
+**Was the promised result accepted?** Compare what was promised, what the provider actually produced and what the provider declared ready. What, if anything, did the authorised party accept, and on which terms? If the results differ, find out whether the parties agreed to a substitution and what became of the original obligation. When did delivery occur? When was notice given? When did the recipient learn of the result? Check each event the rule needs. One act can have several effects.
 
-Apply the terms to the facts that can be established. If every history consistent with the terms and evidence gives the same answer, and at least one such history is possible, give that answer. If records conflict, check which record governs or whether independent grounds settle the decision. When the conflict remains unresolved and the other grounds do not suffice, leave that conclusion open. If different histories would give different answers, or the conflict prevents a conclusion, identify the fact needed, where to obtain it and when the recipient needs it. A recorded refusal or a missed binding deadline can rule out one route to acceptance. A negative conclusion for the whole order requires grounds covering every route the agreement allows for the date in question. A missing receipt can leave delivery open. An adverse assessment can itself complete an order for an assessment. Determine separately whether correction, payment or further service is due under the corresponding undertaking.
+**When did acceptance take effect?** If the rule recognises tacit acceptance, identify whose conduct counts and what made it count here. If an event by itself has the prescribed effect, establish the event and the rule. This does not establish that a person assented, even tacitly. For each way to accept that the terms recognise, find the last required event or elapsed period and anything that can prevent or reverse the effect. Distinguish a condition that postpones acceptance from a right that continues after it. Use an earlier decision only where the terms allow it and it covers the result, recipient and conditions at issue. If a fresh decision is required, establish that it was made. If acceptance confers a right, when can the recipient first exercise it and for how long? See §5.5.
+
+**Which period does the right cover?** Identify the work or results to which it applies and the dates the terms use to include them. The period covered can start before the recipient can exercise a right. What, if anything, must they do first (§5.5)?
+
+**What exactly could be withdrawn?** Identify the act the participant wants to undo, its performer and addressee. What can that participant do alone? Whose agreement is needed, and by when? Establish which effects stand while the matter is open and after a refusal. If withdrawal takes effect, find the earlier decision, if any, that becomes open again. Check what can now be accepted, rejected or requested anew. A change in what the parties owe need not undo work already done.
+
+Follow the result into each undertaking that uses it. Which act starts the dependent work? What must wait for which result? Redo those checks under the resulting terms, retaining what has already been settled on independent grounds. Check separately whether anyone is now obliged to repeat or correct the work. See [§5.5](https://fpf.tools/A.6.C:5.5).
+
+When several contributions are required, match them by participant, authority, scope, edition and time. Use the rule for combining them to determine whose acts count, on whose behalf and for which parts. If the records concern different editions, establish the correspondence the rule requires. Within each possible history use only acts that occurred together in that history. Separate findings about the parts suffice only when they also establish every required connection (§5.6). For a class of orders, establish which rule and connections apply throughout the class and which facts each order must supply.
+
+Apply the terms to each history that fits the evidence. Use the agreed treatment of missing or disputed records. Include histories of non-performance. If no history fits, resolve the conflict or use independent grounds that settle the decision. Otherwise, was there acceptance **by** the date in question? To say yes, find at least one way it took effect by then in **each** remaining history. To establish that it **still stands** on that date, find an acceptance still in force then in each history. Different routes may suffice in different histories. A negative conclusion on either question requires excluding every way it could hold in every remaining history. If the answers differ, find the fact that would distinguish them, where to obtain it and when the recipient needs it. Leave the conclusion open where the evidence does not settle it. Apply the same test to whether the order may be closed, and separately to who still owes what and which rights remain.
 
 If you are deciding which terms to accept for future work, test what the recipient could obtain under all the choices those terms leave open (§4.3.1).
-
-**For example**, an archive orders a finding aid for two reading rooms. Its acceptance rule requires each room to approve the entries retained for it and both sets to use the same index. The east room accepts its entries in draft 6. The west room accepts its entries in draft 7. Either approval can establish a local decision. Both can establish acceptance of the combined aid if the retained entries are the approved ones and the two sets use the same index, as the order requires. An edit to the index that breaks this condition defeats that combination. If the order instead delegates acceptance of the entire aid to the head archivist, that officer's qualifying decision suffices. The same two room approvals then answer a different question.
 
 #### A.6.C:4.2 — Classification recipe into A.6.B (L/A/D/E)
 
@@ -135,7 +143,7 @@ After unpacking, classify each **atomic** statement using the Boundary Norm Squa
 
 * **Promise content and conditions → classify by the claim.**
   * Put meanings, invariants, and metric definitions for what is promised in **L** (`L-*` in signature laws and definitions).
-  * Recover what “eligible”, “covered” or “valid iff” means. A definition or declared scope remains L; an admission predicate for a named action or application is A; a finding that a particular case meets the conditions is E. A duty concerning those conditions is a separate D claim.
+  * Recover the meaning of each qualifying condition. A definition or declared scope remains L; an admission predicate for a named action or application is A; a finding that a particular case meets the conditions is E. A duty concerning those conditions is a separate D claim. See §§5.2–5.3.
 * **Governance and permission-looking claims → claim-specific quadrant.**
   * Put a generic contract, SLA, protocol, or policy prescription in **D** as a claim about its normative source and applicable rule content. Put an individual-duty claim in **D** only when it cites a separately obtaining `U.Commitment` under A.2.8; do not use a completed record as the relation.
   * For authority-looking wording, select one `A6-AW-*` row (A.6.B §4.5). Norm or right → **D**, admission predicate → **A**, and an actual A.21 `GateDecisionResult`, exercise, evaluated finding/conflict, or source observation → **E**. Split a predicate and an actual gate result into separate atomic claims. Cite the A.2.8.PER object only where that row requires it; the selected subject pattern or kind of direct object does not choose the sentence's quadrant.
@@ -149,18 +157,22 @@ After unpacking, classify each **atomic** statement using the Boundary Norm Squa
   * State the target claim and the independently established evidence-use or other direct support relation, including its polarity and limits. Use A.2.4 for first-use classification and A.10 when a replayable source-to-use account is needed. Keep the grounds required by the receiving use; identify carriers and observation conditions when they affect that claim or use.
 
 **Keyword placement rule (canonical claim set).**
+**Which words carry a requirement?** Check the drafting convention the parties adopted. When BCP 14 applies, give a listed keyword its special meaning only in capitals. Distinguish an absolute requirement from a recommendation and an option. A recommendation allows a justified departure after weighing the consequences. For an optional implementation feature, check interoperability both with and without it, apart from the feature itself. An option for the implementer is not necessarily a choice promised to a user. Ordinary prose can also impose a requirement. Recover its force from the governing text (§5.2).
+
 Within the canonical L-, A-, D- or E-classified claim set, BCP-14 keywords are statement operators. Classify the claim through A.6.B: a generic prescription or an independently instituted duty, recommendation-as-duty or prohibition enters D. When `MAY`, `OPTIONAL` or authority-looking wording is ambiguous, use the `A6-AW-*` choices in A.6.B §4.5. If its object or meaning remains unresolved, retain it as bounded source wording with that uncertainty; marking it informative does not settle the claim.
 
 #### A.6.C:4.3 — “Guarantee” disambiguation
 
 When “guarantee” leaves a consequential ambiguity, use the applicable distinction below:
 
-* **Semantic guarantee** → **L** (“by definition or invariant”).
-* **Admission guarantee** → **A** (“this action or application is admissible iff …”).
-* **Governance guarantee** → **D** (“provider commits or implementer must”).
+* **Semantic guarantee** → **L** for a definition, law or invariant.
+* **Admission guarantee** → **A** for a condition of entry.
+* **Governance guarantee** → **D** for a prescription or undertaking.
 * **Operational claim** → **E** (an actual occurrence, condition or result under its subject predicate). Name Work, evaluation or observation when the claim depends on it. Retain an unresolved claim when required grounds are missing; report a negative result only when the grounds establish it. Qualify evidence support for the receiving use under §4.1, question 4.
 
 If none fits, recover the remaining meaning before classifying it. Mark an aspiration as such only when that is what the source expresses; otherwise keep the unresolved wording and the missing meaning visible.
+
+**What does a promise about running a protocol cover?** Identify who controls each branch, which effects may escape and which remaining work a handler may abandon or resume. Separate an obligation to start from one to finish. For a progress claim recover what has to happen eventually, under which assumptions on the other parties, delivery and scheduling. Is it enough that communication continues, or must a particular request be answered? A time bound requires a further argument. [Check the allowed runs](https://fpf.tools/A.6:4.7) before using a protocol property for an undertaking. A verdict on one run concerns that run. [See §5.3](https://fpf.tools/A.6.C:5.3).
 
 **“Can we guarantee it?”** Before making an undertaking, the speaker may be asking what the provider can do. Recover who chooses the result and by when (A.2.3). For a guarantee across the whole range, can the provider meet the proposed terms alongside the commitments already in force? Use A.2.2:3. When preparation precedes the choice, use C.39:4.3.4 to find which options can stay open together. A calculation can settle that question under stated assumptions. For a claim about actual capacity (E), establish how those assumptions apply to this provider at the relevant time. To tell what the provider undertook (D), find the terms in force. To tell whether it kept the promise, use F.12:4. A target or a forecast of success can leave all three questions open.
 
@@ -168,19 +180,30 @@ If none fits, recover the remaining meaning before classifying it. Mark an aspir
 
 Work back from the result the recipient needs and the time by which they need it. Which parties can still choose how to meet their terms? Hold those terms fixed and vary what the parties actually do. Try to construct a case in which all of them fulfil their duties and the recipient still lacks the result. Include only combinations that can occur. If the terms require coordination, find who arranges it and when. If the parties cannot fulfil all the terms together in a covered case, resolve that difficulty first (A.2.2 §3).
 
-**Which options could we leave one supplier?** Suppose the recipient needs an exact answer in every covered case. The other parties keep their present options. Consider a finite list of reporting options. The recipient will know the agreed list. The supplier can choose any listed option in any covered case. Assume that adding an option leaves unchanged both what can happen under the others and what the recipient can tell about each performance. For each performance, consider all the evidence available to the recipient by the deadline, including information from other parties. Include the possibility of receiving no report if the terms allow it.
+If the result is a contribution to a system, [develop the test of its use](https://fpf.tools/SYSE.2:4.3). Could the recipient get exactly what was promised and still fail that test? Which condition of use did the agreement leave open? Compare [changing the contribution with changing how it is used](https://fpf.tools/SYSE.2:4.4). See [the measurement needed for a design decision](https://fpf.tools/SYSE.16:5).
 
-1. Try each option on its own. Could two performances give the recipient the same evidence yet require different answers? Include all the choices the other parties could make. Rule out an option if such a pair exists.
-2. Compare the remaining options in pairs. Could the same evidence require different answers depending on which option the supplier chose? Mark each such pair as a conflict. The proposed terms can keep at most one member of each conflict. Where the recipient always learns the choice in time, that information itself distinguishes the options.
-3. Start with the options that must remain. If step 1 rules one out or step 2 finds a conflict between two of them, change the arrangement or reconsider the requirement. Otherwise try the other surviving options in turn. Add an option if it conflicts with none already kept. Every option you skipped now conflicts with one you kept. You cannot add another surviving option to this list, though a different order can give a longer list. For use, obtain a nonempty list meeting the terms and a way for the recipient to derive the answer in time. If this list is too costly to use, keep the required options and try a smaller list or other compatible choices. Failure on one list leaves the others open.
+**What must the missing party undertake?** Fix the result and the terms of the part already provided. Under what conditions does the known supplier owe its contribution? Do we have to secure those conditions, or may we get the result another way? [Compare delivery through the supplier with direct delivery in §5.4](https://fpf.tools/A.6.C:5.4).
 
-**Why pairs suffice here.** If the same evidence permits two answers, take a performance requiring each. They use either the same option or two different ones. If neither test finds such a pair over the retained options, by proof or a feasible complete check, the evidence available in each case determines a single answer (C.29.1 §4.4). For a decision with several acceptable actions, test for one action that works across the entire group of cases still possible. Each pair could share an action while the whole group shares none (A.3.3.CC §4.3.1). When several suppliers change their offers, check the combinations again (A.6 §4.7.1 and C.39 §4.3.4).
+For a guarantee conditional on the known supplier keeping its terms, start with all situations covered by the whole. Exclude only histories in which that supplier breaks its terms. When protection against such a breach is itself promised, include those failures in the design. Where both parties comply, we must obtain the required result. To rely on both parts under their stated conditions, we must also secure those conditions. Otherwise a supplier might owe nothing just when its contribution is needed.
 
-**Example of preserving a supplier's choice.** In A.6 §5.4 the reviewer needs both test results. Suppose one supplier undertakes to send the first answer. The other can meet its undertaking by sending the second answer or by saying “yes” if the answers agree and “no” if they differ. The second supplier sees both results. The reviewer knows these terms, all four outcomes are possible and both reports arrive in time. Nothing else tells the reviewer which meaning the second supplier chose.
+**When is this the least restrictive specification?** For this conditional guarantee, compare assume–guarantee contracts over the same set of possible histories. Describe the whole by its conditions W and its guarantee G, the known part by B and H, and the missing part by P and Q. Each letter denotes a set of histories, not a claim classification. Include in each guarantee every history outside its own conditions, so H includes even histories where B fails. This convention leaves the behaviour there unrestricted. It does not show that work took place.
 
-If the first answer is yes, the second message gives the second answer under either rule. If the first is no, the same message calls for opposite readings. Either rule would work if agreed in advance. To keep both, the parties could require the second supplier to identify the rule by the review deadline whenever the first answer is no. The supplier can tell when to include that information because it sees both results.
+To secure **only the result** wherever both guarantees hold in W, require `W ∩ H ∩ Q ⊆ G`. Thus Q must exclude every history in W ∩ H where G fails. By the convention above, P must include every history we exclude this way. For this test alone Q may allow all other histories. The result can be secured even if one part’s conditions never arise.
 
-**Return to the undertaking.** The calculation shows where the parties could change the arrangement. Find who can revise the terms or restrict which versions may run together. Before relying on a new condition, establish what took effect (§4.1). To explain a particular outcome, check what was actually sent, what arrived before the decision and which interpretation the recipient used.
+For **composition of the two contracts**, the joint guarantee is H ∩ Q. The joint conditions require B and P wherever that guarantee holds and leave the other histories unrestricted, giving `(B ∩ P) ∪ ¬(H ∩ Q)`. Here ¬ takes the complement among the possible histories. To refine the whole, these conditions must cover W and the joint guarantee must imply G. Since G already includes everything outside W, the two tests together say `W ∩ H ∩ Q ⊆ B ∩ P ∩ G`. What does that force on the missing part?
+
+* P must include W ∩ H. If a history in W ∩ H fell outside P, it would satisfy Q by convention yet violate the rule.
+* In W ∩ H, Q can allow only histories in B ∩ G. Outside W ∩ H this comparison places no restriction on Q.
+
+Consequently take P = W ∩ H. Let Q require B and G there and permit everything elsewhere. These terms pass the rule. Every adequate alternative must cover at least those conditions and allow no more behaviour. This is the weakest specification under that comparison, not yet a feasible undertaking. [Who must supply which prerequisite?](https://fpf.tools/A.6.C:5.4)
+
+**Can the parties work to those terms?** The calculation can mention facts the supplier cannot observe or influence. For one decision, group the covered situations by what the supplier will know in time. Include any other situation indistinguishable by then. Keep a response only if it is available throughout and on every permitted continuation meets the conditions and secures the result wherever required. First check that the response allows the work to proceed in each member, with the other parties still able to meet their terms. Reject a circular arrangement in which each party waits for the other to start.
+
+If the available information and continuations for each response stay fixed and choices between groups are independent, any retained response in each group works. A discarded response cannot be added freely because the case that excluded it is still possible. If a required group has none, change the information, means or terms. If the parties cannot express the exact terms in their working vocabulary, check the proposed substitute against the same aim. To secure the result alone, keep excluding the failures identified above. For composition, cover **at least** W ∩ H and ensure **at least** B and G there. Check that the revised terms are achievable and identify which choices the change removes. For a sequence of choices [check what each party can still do at each step](https://fpf.tools/C.32.LCA:4.4).
+
+**Which choices should the terms leave open?** The weakest specification above allows every history that any adequate alternative allows. Can we also leave every acceptable reporting rule open? If we agree on one rule in advance, the recipient can use that agreement to interpret the report. Offer two rules together and the same report may require different answers. Now the recipient needs one way to interpret the evidence across both rules. [Choose which options to offer one supplier](https://fpf.tools/A.6.RO:4.4) or [several together](https://fpf.tools/A.6.RO:4.5). Where the recipient only needs to act, check for [one suitable action](https://fpf.tools/A.6.RO:4.2) across **all** the cases the recipient cannot distinguish. If a notice of the choice would help, specify who can give it and when it must arrive. See §5.7 for a choice that need only be reported under certain conditions.
+
+**Return to the undertaking.** Identify the combinations that defeat the guarantee. Find who can revise the terms or restrict which versions may run together. Before relying on a new condition, establish what took effect (§4.1). To explain a particular outcome, check what was actually sent, what arrived before the decision and which interpretation the recipient used.
 
 #### A.6.C:4.4 — MVPK faces are not second contracts
 
@@ -188,15 +211,15 @@ The atomic claims for one boundary use have one canonical source; use the A.6.B 
 
 * Faces may **select, summarize, and render** claims for audiences. A selected episteme's `U.View` membership separately requires E.17.0 conformance to a viewpoint.
 * Faces must not add a new boundary claim; they project the existing classified claims.
-* Any face-level decision-relevant or normative-looking statement **SHOULD** cite the underlying claim ID(s) or canonical location(s). A new boundary claim **MUST** be added to its canonical source before publication on a face. Informative commentary may explain source claims without adding boundary semantics.
+* An informative face statement that could affect a decision or be read as a requirement **SHOULD** cite the underlying claim ID(s) or canonical location(s). A new boundary claim **MUST** be added to its canonical source before publication on a face. Informative commentary may explain source claims without adding boundary semantics.
 
 **Keyword rule (faces).**
-Each face sentence containing a BCP-14 keyword MUST cite its existing classified claim ID or canonical location and direct object. A norm or right cites D, an entry condition A, and a gate decision, exercise or finding E. Use A.6.B §4.5 for permission wording.
+Normative face content and each face sentence containing a BCP-14 keyword **MUST** cite the existing classified claim by ID or canonical location and name its direct object ([A.6 §4.3](https://fpf.tools/A.6:4.3)). A norm or right cites D, an entry condition A, and a gate decision, exercise or finding E. Where several of these occur together, identify each. Use A.6.B §4.5 for permission wording.
 
 A face-level keyword creates no object or quadrant. If the boundary claim is not traceable, put it in its canonical source before publishing it on the face; informative commentary is limited to explanation that adds no boundary semantics.
-To avoid keyword-evasion, equivalent deontic phrasings (e.g., “is required to…”, “is prohibited from…”) SHOULD follow the same claim-reference discipline even when no BCP-14 keyword is present.
+The same obligation to cite applies when the author expresses the requirement without using a keyword. See §5.2.
 
-You may adapt the wording for the audience. The projection **MUST NOT** change the deontic or semantic claim. Check that it preserves who chooses among the ways of fulfilling a duty and what would count as fulfilment (A.6.B §4.4). Quote the source verbatim when exactness is critical or disputed.
+You may adapt the wording for the audience. The projection **MUST NOT** change the deontic or semantic claim. Check that it preserves who chooses among the ways of fulfilling a duty and what would count as fulfilment (A.6.B §4.4). Quote the source verbatim when exactness is critical or disputed. When several parties rely on different faces, [compare the conditions they see for the same order and version](https://fpf.tools/A.6:4.3).
 
 #### A.6.C:4.5 — A.6.B Claim Register additions (recommended)
 

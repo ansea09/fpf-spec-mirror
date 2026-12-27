@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:12 — Relations"
-line_start: 84571
-line_end: 84579
+line_start: 89070
+line_end: 89078
 dependencies:
   - "A.10"
   - "A.12"
@@ -43,6 +43,12 @@ dependencies:
   - "G.5"
   - "U.Structure"
 keywords:
+  - "Conway’s law"
+  - "architecture influence"
+  - "correspondence"
+  - "design organization"
+  - "mirroring"
+  - "qualified pair"
 ---
 
 ### C.32.CONWAY:12 - Relations
@@ -51,6 +57,6 @@ keywords:
 - **Uses:** `C.32.ACS` for current architecture-characteristic criteria rows; `C.25` for composite Q-Bundles and their declared slots; `C.32.MWA.PP` for tracing work and provision dependencies and constructing changed arrangements; `C.32.MLAO` for a cross-scope residual; `C.32.FAIL` for a correspondence repair failure; `C.29` when mathematical representation choice, transfer or reliance is unresolved; and `A.6.P.WMR` and `A.6.RCD` when a required direct relation cannot be recovered.
 - **Patterns for the next questions:** `A.19.CPM` for explicit comparison, `A.19.SelectorMechanism` for set-returning selection, `G.5` for selected-set result declaration, `E.17` for a source-backed publication face and source return, `E.24.PUB` for the publication occurrence and audience availability, `C.18` and `C.19` for archive, front, or pool treatment, `C.11` for fixed local choice, `C.32.PAD` for architecture decisions, `A.10` for evidence, `B.3` for assurance, `A.21` for gate decisions, the applicable authority or permission relation for release, and the method, Work, or organization-governance patterns when those claims are current.
 - **Network boundary:** an `ArchitectureInfluenceTransformedArchitectureCorrespondenceRow@Context` may be cited as one qualified reading in `architectureCorrespondenceRowRefs[]`; it is not the network and does not satisfy an E.18.NET cross-flow relation without the separately grounded obtaining occurrence and endpoint bindings. Its optional singular row locator qualifies only the exact current citing record it names.
-- **P2S docking:** `C.32.P2S` may use C.32.CONWAY when a problem-to-structure flow needs one exact architecture-influence/transformed-architecture pair. It does not infer performer or influence facts from the flow card.
-- **Boundary:** C.32.CONWAY governs correspondence framing and one exact reusable architecture-pair episteme inside candidate synthesis. It does not govern actor identity, Work occurrence, organization redesign, authority, evidence sufficiency, assurance, gate passage, release, structural-equivalence theory, final architecture decision, or transformation-flow-network identity.
+- [C.32.P2S §4](https://fpf.tools/C.32.P2S:4) uses §4.1.1 to find designs the division of work may exclude and trace what would still need to change to realise them. Use [§4.2](https://fpf.tools/C.32.CONWAY:4.2) when that inquiry calls for an exact pair of architectures. A flow card alone establishes neither who did the work nor what influenced the design.
+- **Boundary:** C.32.CONWAY explains how the organisation of design shapes the alternatives people can explore. For work on a change it also governs correspondence framing and the exact reusable architecture-pair row in §4.2. It does not govern actor identity, Work occurrence, organization redesign, authority, evidence sufficiency, assurance, gate passage, release, structural-equivalence theory, final architecture decision, or transformation-flow-network identity.
 

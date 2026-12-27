@@ -6,12 +6,12 @@ section_id: "A.15.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:4 — Solution"
-line_start: 35675
-line_end: 35758
+line_start: 37162
+line_end: 37257
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -20,6 +20,9 @@ dependencies:
   - "C.11.DUA"
   - "C.40"
   - "C.40.CD"
+  - "C.43"
+  - "C.44"
+  - "C.45"
   - "E.11"
   - "E.23.CAE"
   - "E.23.CDI"
@@ -27,6 +30,8 @@ keywords:
 ---
 
 ### A.15.11:4 - Solution
+
+*What might the performer miss? → What would the method contribute? → Where will they look while they can still act? → What could the cue itself reveal? → What will they still need to do?*
 
 Choose an occasion in the work, show how the method could help and make the operation accessible. What would justify keeping this arrangement?
 
@@ -42,9 +47,9 @@ Before a question arises, arrange a chance to compare a result with its use. Dev
 
 If the benefit is unclear, examine a small, permitted sample with a practitioner or consult a relevant source. What could another way make possible? Use C.40 or C.40.CD to develop the question or method. Check what the method could contribute before installing a standing prompt.
 
-**What can I leave until the cue appears?** Suppose I follow my own cue in time. If I can still get and use the original evidence in time, a pointer may suffice. If access might lapse, could two cases then look alike but call for different conclusions? If so, when could I last tell them apart? I could compare them then, save the evidence or arrange another source.
+**What can I leave until the cue appears?** Suppose I follow my own cue in time. If I can still get and use the original evidence in time, a pointer may suffice. If access might lapse, could two cases then look alike but call for different conclusions? If so, when can I still tell them apart? Allow time to compare them, save the evidence or arrange another source.
 
-Try each prospective question with what you plan to keep and what you will learn by then. If two cases will still look alike but call for different answers, save what distinguishes them or establish which question matters while you can still answer it. Failing both, say which answers you cannot promise. For several acceptable responses use [C.39:4.3.4](https://fpf.tools/C.39:4.3.4).
+Try each prospective question with what you plan to keep and what you will learn by then. If two cases will still look alike but call for different answers, save what distinguishes them or establish which question matters while you can still answer it. Failing both, say which answers you cannot promise. For several acceptable responses use [C.39:4.3.4](https://fpf.tools/C.39:4.3.4). Test the retained information against every question the recipient remains free to choose (§5.2).
 
 #### A.15.11:4.2 - Explain the relevance relation
 
@@ -54,23 +59,33 @@ A useful cue can take this form:
 
 > This feature of the work makes this question worth considering. This method could obtain this contribution, provided these conditions hold.
 
-Use the language of the work. For example: “Before estimating the extra report, compare what decision it would improve with the report we already have.” Naming a pattern can provide access after this relation has become clear.
+Use the language of the work. Which choice would following the cue help the performer make (§5.1)? Naming a pattern can provide access after this relation has become clear.
 
-Check a plausible false match that would change your advice. An existing observation may suffice. If the cue recommends the method there too, refine the condition or make the suggestion tentative.
+A shared word can bring a method to mind. What made the operation work in the familiar setting? Which parts of the present task play those roles? Trace a condition the operation needs back to a feature the performer could already encounter. Could the condition also hold under another name?
 
-A shared word can suggest a method. What would it do here?
+**When would the cue mislead?** Keep the feature in view and change a condition the method needs. Could the same sign occur when the method would fail or a different choice is due? Check a plausible case that would change your advice. An existing observation may suffice. If the cue would still recommend the method, what could the performer check in time to tell the cases apart? Refine the cue or offer the method as a possibility.
 
 #### A.15.11:4.3 - Place the cue where it can be encountered
 
-**A cue inside the source I would never open.** A reader cannot use it to decide to look. [Would a search change what they could still do?](https://fpf.tools/C.39:4.3.4.1) Follow an ordinary attempt to the [last useful choice](https://fpf.tools/B.5.PI:4.1). Place the cue where someone already looks. A visible comparison, a specialist at a meeting or an event sent to an AI agent may suffice.
+**A cue inside the source I would never open.** A reader cannot use it to decide to look. [Would a search change what they could still do?](https://fpf.tools/C.39:4.3.4.1) Follow an ordinary attempt to [a choice the performer can still change](https://fpf.tools/B.5.PI:4.1). Place the cue where someone already looks. Can the performer recognise the occasion through a feature already in view? If someone else must draw attention to it, check what that participant can tell in time (§§5.1–5.3).
 
-**How selective can the cue be?** Who can recognise the need in time? At the last chance to send the only cue, silence risks a miss wherever the issuer cannot rule out a need. What else could the issuer notice without the recipient’s help? Could the source itself signal a change? Could we wait for better evidence or [let either participant initiate contact](https://fpf.tools/C.44:4.2)? Can the recipient act on so many cues? If the cue settles the choice, try pointing to an earlier decision shared by different answers. Check what the recipient already knows.
+**How selective can the cue be?** Suppose only a prompt could bring the method to mind and there is just one opportunity to send it in time. Which occasions require it? To cover them all, prompt also on any occasion the issuer cannot distinguish from a required one. Otherwise the same decision to stay silent would miss a required prompt. Can the recipient act on so many cues? What else could the issuer notice in time? Could the source signal a change or [either participant initiate contact](https://fpf.tools/C.44:4.2)? With several opportunities, [when can the issuer wait for better evidence](https://fpf.tools/C.43:4.6)?
 
-A short [checklist](https://fpf.tools/C.41:4.2) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](https://fpf.tools/B.5.PI:4.3) even before you can put them into words (B.5.EA). Use a pause or quiet pointer where explanation would disrupt a movement. Stay within authorised access.
+A short [checklist](https://fpf.tools/C.41:4.2) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](https://fpf.tools/B.5.PI:4.3) even before you can put them into words (B.5.EA). If explaining would disrupt performance, use a pause or a quiet signal (§5.3). Stay within authorised access.
 
-**Could the occasion itself give away the answer?** Take a yes-or-no question. What can the performer already tell? Where both answers are possible, would both remain possible after any signal, including its timing or silence by a deadline? Even then the odds may change.
+**Could the occasion itself give away the answer?** A performer may still have to think yet be able to skip an observation you meant them to make. Include what they can infer from seeing the preparation, receiving the cue at a particular time or hearing nothing by a deadline. Start with what the performer already knows. For a yes-or-no question where both answers remain possible, would both still be possible after each signal the performer could observe? If a signal settles the choice, try prompting at an earlier step shared by different answers.
 
-Suppose the cue follows a known rule. Among the situations the performer sees as alike, just one requires “no”. If the signal there is fixed, every other signal reveals “yes”. To keep both answers open, use that same signal throughout. Reverse the answers and repeat for other performers. Where two groups each require a constant signal and overlap, a signal observed alike by both performers must be the same throughout both groups. If they see different parts of a message, check what each can tell. If necessary, offer common help or [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
+Suppose the performer knows the fixed rule for issuing cues. The sources together settle the answer. The performer can consult them separately in any order without changing the work.
+
+**Which sources would they still need?** Leaving the answer open can still let the performer skip a source. To keep one source necessary for an exact answer in every case, set it aside. Hold fixed what the performer already knows and everything the other sources could tell them. Group the remaining possibilities by the signal they would see. Each group must still allow different answers. With only one answer they could deduce it without looking. With different answers even reading all the other sources would leave the choice open. Repeat for each source you want to keep necessary. If the answers were already the same before the signal, withholding a hint cannot restore the need to look.
+
+**Design the signal.** Suppose only two possibilities remain before the signal, with different answers. Link them. The signal has to be the same in both. When only one possibility gives “no” and all the rest give “yes”, link each “yes” to that “no”. Any other signal would reveal “yes”. Reverse the answers as needed. For a single common signal, also link situations the issuer cannot distinguish in time. Follow the links through overlaps. A prompt required anywhere along a chain must reach the whole chain. If it is forbidden elsewhere on that chain, change the occasion or the help.
+
+More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If people see different parts of a message, only the part seen by the performer making the check must match across that pair. Test the message as a whole against all those requirements.
+
+An open answer can still become much more likely. The cue can even supply the idea of making the comparison. Would the performer still have to invent what to vary or how to observe the difference (§5.2)? If needed, [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
+
+**Would following the suggestion still let them check?** A cue can leave the answer open and close off the way to find it. When the cue changes what the performer could observe, [follow each likely reading into the work](https://fpf.tools/C.45:4.3). What could show that the method would fail here? If the evidence would survive but the performer would never look for it, bring the contrast into a step they already take. If acting on the cue would erase the evidence, put the check first or preserve what they will need. What will they be able to decide then?
 
 #### A.15.11:4.4 - Make the next operation attainable
 
@@ -86,7 +101,7 @@ Run a required trial. For an optional one, check what it could still change in t
 
 Include a condition that defeats the proposed match when a plausible false recommendation could change the outcome.
 
-Retain intended aids. Describe any extra coaching or added context for an AI assistant among the conditions of success. To claim performance without them, examine that different arrangement.
+Retain intended aids. Describe any extra coaching or added context for an AI assistant among the conditions of success. To claim performance without them, examine that arrangement on work where it is safe and permitted. Give any help already due.
 
 **Who devised the cue?** A service may display a question its recipient invented. Return to the work before that choice. What did the performer notice? Which questions did they consider? Who selected the question? Who chose when to show it? An independent choice then can support an assisted response now. To assess invention, start before the choice of what to preserve. To assess use, start with the aid available.
 

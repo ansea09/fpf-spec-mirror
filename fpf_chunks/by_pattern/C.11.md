@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
-line_start: 60491
-line_end: 61105
+line_start: 62840
+line_end: 63488
 dependencies:
   - "A.10"
   - "A.13"
@@ -107,6 +107,9 @@ Without an explicit place for choice calculus, search, candidate-pool policy, an
 | Minimal mathematical floor versus premature heavy formalism | The pattern needs a stable object stack for disciplined reasoning and inspection, but it should not treat a full quantum-like or geometry-heavy package as already settled. |
 
 ### C.11:4 - Solution
+
+*Whose choice is it? What could they do now? Which consequences would change with the choice? What might we learn in time, at whose expense? What could the chooser still do then? Which decision can we justify, and what would reopen it?*
+
 #### C.11:4.1a - Causal-use hook for choice records
 
 When a choice depends on an effect, intervention, counterfactual, causal-policy, or off-policy claim, the `ChoiceResult` keeps the decision question local and cites the C.28 support result as one basis.
@@ -137,11 +140,11 @@ The OptionSet choice question begins only after an option set already exists. It
 Apply the `ChoiceRule` to the available `OptionSet`. A completed comparison yields one explicit `ChoiceResult` under that rule. If the basis still leaves the requested single choice open, §4.2.4 explains what to return to the holder now.
 
 1. **Identify the chooser.**
-   Name the `DecisionSubject`. Use `DecisionSubjectGranularity` to identify the unit to which the choice is attributed in this arrangement, for example a controller, a committee or an organization acting through a delegate. If attribution to a component or its containing system changes the result, establish their actual relation and which decision each makes. If a concert requires two independently managed orchestras to agree, identify each orchestra’s decision and the condition that requires both. An agreement can be established without treating the orchestras as one chooser. A witnessed vote can establish a board’s decision when its rule gives that vote effect. A rule requiring a signed record adds that condition.
+   Name the `DecisionSubject`. Use `DecisionSubjectGranularity` to identify the unit to which the choice is attributed in this arrangement. Establish what gives a decision effect, whose agreement it requires and what each participant actually decided. When a component acts for a larger system, check what the delegation covers. When several parties decide separately, establish what their decisions settle together (§5.3).
    Distinguish the chooser from participants who provide evidence, advice or execution. Use `A.13` for a disputed claim about agency and the applicable assignment or mandate for a claim about who can decide.
 
 2. **Freeze the current option set.**
-   Establish which alternatives the commission allows and which it asks you to compare. Use the available alternatives in the current comparison as one `OptionSet`. A choice among the offers received can close on those offers. For a claim about the whole permitted domain, establish what an omitted option could change. One offer shown to meet the requirements can settle a request for a workable option. To claim a greatest option under the governing preference, establish that it is at least as preferred as every eligible alternative. Under a partial order an eligible option is nondominated when no eligible alternative strictly dominates it. To name all options attaining a best value, account for other alternatives that could tie.
+   Establish which alternatives the commission allows and which it asks you to compare. Use the available alternatives in the current comparison as one `OptionSet`. For a claim about the whole permitted domain, establish what an omitted option could change. One eligible option shown to meet the requirements can settle a request for a workable option. To claim a greatest option under the governing preference, establish that it is at least as preferred as every eligible alternative. Under a partial order an eligible option is nondominated when no eligible alternative strictly dominates it. To name all options attaining a best value, account for other alternatives that could tie (§5.4).
    If the rows are only labels or fragments and the question is several complete ways to obtain the same result, stop here and apply `C.38`. Use `C.39` when a way to obtain the result still needs explanation, or `C.40` when usable material needs feasible variation and examination. Use `C.18` when generation-account or archive/front claims are needed.
 
 3. **Make the comparison basis explicit.**
@@ -153,7 +156,7 @@ Apply the `ChoiceRule` to the available `OptionSet`. A completed comparison yiel
    For a prediction, use what observing the choice would tell you under the current `BeliefState`.
    For an intervention, set the action in the `InterventionModel` and trace what it changes (§4.1a).
    If the decision procedure itself matters, vary it in the `CounterfactualModel`. Use the `SubjunctiveDependenceRelation` to identify what else would vary with it, including a linked prediction or another choice.
-   Recompute consequences holding fixed what the model leaves independent. Combine the dependencies the question requires. Apply the same assumptions to all options (§4.3).
+   Start before the first act that could make the options diverge. Even a request for a forecast can change what others prepare or reserve. For each option trace what others would do in response and how this would affect the result the chooser needs. Hold fixed what the model leaves independent. Bring the forecast and its grounds back to the chooser while the proposal can still change ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). If a revision changes those grounds, compare again from the position now reached. Distinguish effects already incurred from those still conditional on the choice. Apply the same dependence assumptions across the options (§4.3).
 
 5. **Compare a live inquiry alternative before commitment.**
    Could a plausible finding change the choice, the claim supporting it or its permitted use? If so, compare feasible inquiries with deciding now (§4.2.2). Identify whose resources it consumes. A mandatory check governs eligibility or use on its own terms. If a prerequisite remains unmet, keep the affected choice or use open, narrow it where permitted or select an eligible alternative.
@@ -212,27 +215,23 @@ The following are not admissible in this `C.11` body:
 - treating unresolved cross-scale or cross-collectivity conflict as a settled local ranking before the aggregation question has been resolved;
 - using a record's form as a substitute for a stated comparison doctrine.
 
-**What does keeping several options mean?** Ask what the recipient needs to decide. The rule may treat two options as equally good. It may also leave them incomparable, even with complete information. When some facts are missing, check whether learning them could change either conclusion. Report any uncertainty that matters to the requested result.
+**What does keeping several options mean?** A rule can treat two options as equally good or leave them incomparable even with complete information. With incomplete information, compare the results the rule would give under the possible resolutions of the missing facts. For a requested set, which options belong under every resolution, and which under at least one? If these two sets agree and there is at least one possible resolution, the set is settled even if some pairwise comparisons remain open. If they differ, take an option in the difference. Find what admits it on one account and excludes it on another. That difference matters to the set. A requested explanation or a single choice can call for further distinctions.
 
-For example, a team asks for all the undominated bids. A bid beats another if it improves on price or delivery time and does at least as well on the other measure. The team treats the same price and delivery time as a tie. It has set no priority between a lower price and earlier delivery. Two bids cost 100 each and promise delivery in three days. A third costs 120 and promises delivery in two. These are the only bids and all qualify. The first two tie. Each costs less than the third but takes longer, so each is incomparable with it. The requested set contains all three. If the team instead needs to place one order, breaking the tie between the first two would still leave the choice between price and speed.
-
-Now suppose the team knows only that the third bid either matches the first two or offers delivery in two days for 120. All three bids stay in the requested set either way. The team can report the set now. If the third bid matches, all three tie. Otherwise the third remains incomparable with the first two.
-
-In general, establish which options the rule retains and why. When the recipient requires one course, identify the applicable priority, tie-break or decision still needed. A set can settle a request for alternatives while leaving a purchase or other action undecided.
+Establish which options the rule retains and why. When the recipient requires one course, identify the applicable priority, tie-break or decision still needed. A request for a set can be settled while the choice of one member remains open (§5.4).
 
 ##### C.11:4.2.2 - Probe-worthiness rule
 
 *What could I do now? What could I find out, and how? Who could act on the answer with the means left then? Would a different test, a different report or a change before testing let us do better?*
 
-**Work from the later choice.** Try the response that would make the inquiry worthwhile. Can the chooser still take it after the test? For example, a test may establish that the only specimen meets the specification while destroying it. That can settle a question about the specimen's past and leave nothing to deliver.
+**Work from the later choice.** Try the response that would make the inquiry worthwhile. Can the chooser still take it after the test? Check separately what the inquiry could establish about the earlier situation and what the chooser could achieve afterwards (§5.1).
 
 * Start with what you could do without the probe, including any permitted stop. A binding test still governs the use it covers. For each proposed probe, work out what it leaves available, including any new options. Include what it would take to recover a lost option ([C.11.CRC:4](https://fpf.tools/C.11.CRC:4)).
-* Group the possible outcomes by everything the **chooser** could distinguish in time, including a missing report if possible. Seek one response the chooser could select and carry out in every case in the group. For a guarantee it must also secure the result in every case. If even a fully informed chooser could fail for lack of a suitable action, change the means or the probe. If the difficulty arises only on grouping, try conveying the missing distinction or moving the choice ([C.43:4.2–4.3](https://fpf.tools/C.43:4.2)).
+* Group the possible outcomes by everything the **chooser** could distinguish in time, including a missing report if possible. Seek one response the chooser could select and carry out in every case in the group. For a guarantee it must also secure the result in every case. If even a fully informed chooser could fail for lack of a suitable action, change the means or the probe if that guarantee is required. For a promised chance of success, keep every case that can arise and check the chances under one rule below. If the difficulty arises only on grouping, try conveying the missing distinction or moving the choice ([C.43:4.2–4.3](https://fpf.tools/C.43:4.2)).
 * For an optional next probe, require a feasible inquiry within `ProbeBudget`, a plausible finding that could change qualification, preference, a tie, rejection, warranted use or the question itself, and an expected improvement worth the full `CostToProbe`. Count delay and displaced work once. If only the intervention helps, compare it as an action. Estimate the value of information or computation at the precision the choice needs. Uncertainty alone gives no reason to probe. If neither a choice nor a further probe is justified, identify the missing grounds (§4.2.4).
 
-**How much could the test and its report cost us?** Suppose one chooser minimizes expected loss. Use a finite table if the figures are available. Give each possible reading under full reporting one row `r`, with probability $p_r > 0$. Here a reading includes everything else the chooser can distinguish then. In each row mark the available responses $A_r$. For each, enter the expected loss $L_r(a)$ from taking action `a` given that reading. Allow for what the test itself changes. Use §4.1a for claims about effects. For an action that may fail, include the consequences of failure. An unavailable response has no entry.
+**How much could the test and its report cost us?** Suppose one chooser minimizes expected loss. For the following calculation take a finite set of readings and responses. Give each possible reading under full reporting one row `r`, with probability $p_r > 0$. Here a reading includes everything else the chooser can distinguish then. In each row mark the available responses $A_r$. For each, enter the expected loss $L_r(a)$ from taking action `a` given that reading. Allow for what the test itself changes. Use §4.1a for claims about effects. For an action that may fail, include the consequences of failure. An unavailable response has no entry. Check separately any admitted events of probability zero where performance is still required.
 
-Check for empty rows first. Include stopping if permitted. If any row still lacks a response, this test leaves no feasible rule. Suppose the chooser can implement any assignment of one available response per row. With a separate test cost `c` in the same units, the least expected loss is
+Check for empty rows first. Include stopping if permitted. If any row still lacks a response, this test leaves no feasible rule. Can the chooser combine any available response in one row with any of the available responses in the others? A promise about success over several readings can constrain that combination. Begin with the case of free combination. With a separate test cost `c` in the same units, the least expected loss is
 
 $$
 c+\sum_r p_r m_r, \qquad m_r=\min_{a\in A_r} L_r(a).
@@ -240,19 +239,38 @@ $$
 
 Each row contributes at least its weighted minimum. Taking a minimizing response in each attains the sum. Compare with the best attainable loss without testing and with the other probes, rebuilding the rows for each. A change in what the test leaves available can outweigh the benefit of knowing the result ([C.43:4.4](https://fpf.tools/C.43:4.4)).
 
-**Now keep the test fixed.** Merge readings into groups. Assume that this changes only what the chooser can distinguish. A group `G` needs one response available in all its rows. If there is none, the proposed report fails. Otherwise find the smallest weighted excess over the separate minima.
+**What must we reserve before we can know which response we need?** Suppose the chooser must make one commitment before receiving the report. Try each available commitment in turn. For that commitment build the table above. Include a missing report if possible. Can the chooser respond in every row? If so, find the least expected loss for that table, including the commitment and test costs once. Compare these complete proposals with each other and with acting now.
+
+**How much does committing early cost us?** Suppose we have a finite list of reservations and at least one feasible plan. Use as reports everything the chooser can tell apart in time to respond. Suppose all reservations leave the same possible reports with the same positive probabilities. Keep the independent choice of response for each report as above. For each report mark every reservation giving the lowest attainable loss for that report, including all costs on the same scale. Start by allowing a different reservation for each report. Average the row minima with the report probabilities. This gives a lower bound on expected loss under the same terms. We can attain it with an advance reservation exactly when one reservation is marked in every row. It then suffices to book that one and use a best response on each report. Any feasible reservation missing a mark loses on at least one report and cannot make up the difference elsewhere.
+
+Subtract this bound from the least expected loss with one advance reservation. If the difference matters, ask [what could be booked without settling its use](https://fpf.tools/PSDA.5:4.2). Price the supplier’s new terms. Moving the booking can change availability or cost. If it does, or the booking changes what we can learn, rebuild the tables. [A smaller gain can still justify the test](https://fpf.tools/C.11.DUA:5.2).
+
+**Now keep the test fixed.** Still allowing independent choices, merge readings into groups. Assume that this changes only what the chooser can distinguish. A group `G` needs one response available in all its rows. If there is none, the proposed report fails. Otherwise find the smallest weighted excess over the separate minima.
 
 $$
 D(G)=\min_{a\in\bigcap_{r\in G}A_r}\sum_{r\in G} p_r\big(L_r(a)-m_r\big).
 $$
 
-Sum these extra losses over the disjoint groups. One group covering all rows represents a withheld report when the chooser has no other clues. The value of seeing the report can exceed the gain from testing (§5.1). Each term is nonnegative, so **a summary preserves the minimum exactly when every group has a common minimizing response**. Keep all ties when looking for that response. Check a secondary criterion separately. If the shorter report also saves a fixed fee, how much must it save? At least the sum of the extra losses to break even.
+Sum these extra losses over the disjoint groups. One group covering all rows represents a withheld report when the chooser has no other clues. Each term is nonnegative, so **a summary preserves the minimum exactly when every group has a common minimizing response**. Keep all ties when looking for that response. Check a secondary criterion separately. If the shorter report also saves a fixed fee, how much must it save? At least the sum of the extra losses to break even.
 
-**What should the tester send?** If the tester knows the row and this message is the chooser's only clue, mark every minimizing response in each row. Find response columns that cover all rows with marks. To preserve the minimum, the response chosen for each message must be marked in every row using it. Conversely the tester can send the name of a covering column marked in the actual row. If any such assignment can be sent and used, the smallest cover gives the least number of distinct messages ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). If the recipient must also explain or revise the choice, check what else they need (§5.1).
+**A report worth receiving can come from a test worth declining.** Before ordering a test, compare three attainable courses from the same starting point, including costs. Let their least expected losses be `N` without testing, `H` after testing with the result withheld, and `R` after testing with the result reported. The gain from ordering the test with its report is `N − R = (H − R) − (H − N)`. The gain from arranging disclosure, `H − R`, can be outweighed by the cost of testing and the opportunities it removes (§5.1). If the test has already taken place, use what is known now and compare the remaining choices. If one course is impossible, compare the feasible alternatives directly.
+
+**What should the tester send?** If the tester knows the row and this message is the chooser's only clue, mark every minimizing response in each row. Find response columns that cover all rows with marks. To preserve the minimum, the response chosen for each message must be marked in every row using it. Conversely the tester can send the name of a covering column marked in the actual row. If any such assignment can be sent and used, the smallest cover gives the least number of distinct messages ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). For a later revision, take rows receiving the same message. With the evidence the recipient would still have, could the changed conditions require different responses? Restore the distinction before it disappears ([C.11.DBR §4.2](https://fpf.tools/C.11.DBR:4.2)). A separate demand for grounds can require more even when the response stays the same.
 
 For a given grouping one scan of the table suffices to exclude unavailable responses and total the losses by group and column. Finding a smallest cover can cost much more. Try a known rule before optimizing. Any cover gives an upper bound. Rows with pairwise disjoint sets of marks require separate messages. Stop when the bounds settle the choice. Include the work of obtaining the entries and using the rule. If reporting changes rights, means or deadlines, rebuild the comparison.
 
-This test concerns one further inquiry. For a sequence of observations and actions, shared preparation or separate choosers, construct and compare whole continuations (C.43). Use C.24 when the answer affects only how to enact an existing choice.
+**What if one promise links the responses?** A minimum chance of success for each recipient can constrain what the chooser does on several readings together. For each circumstance the promise covers, calculate the chance of success over the readings that can arise there ([MMP.8 §4.4](https://fpf.tools/MMP.8:4.4)). With a finite list of fixed rules, retain those meeting every promise and compare their expected losses. When the chooser may use an independent draw, consider the permitted distributions of actions as well. A draw between instructions that each miss a different target can meet both. If no rule qualifies, revisit the test, the means of responding or the promise with whoever can change it.
+
+**Can we shorten the report and still attain the minimum?** Suppose the only change is to merge readings that the chooser could previously distinguish. Keep a rule if it prescribes the same response throughout each group. Such a rule can run on the shorter report. Conversely every rule using the shorter report gives one of these rules on the full readings. So an attained minimum survives exactly when **one of the best complete rules** survives. Picking responses from different best rules can break a promise (§5.5).
+
+**Who may draw lots?** Consider one decision. The tester knows the reading and the message is the chooser’s only clue. Suppose the verdict on a rule depends on the distribution of actions given each reading, and the permitted draws have no other effect. Count a fixed action as a distribution giving it full weight. Compare prescribed distributions even when two actual draws happened to give the same action.
+
+* If the tester sends one fixed message per reading and the chooser can implement each prescribed response, find a best rule using the fewest distinct responses. Sending the response as the message attains that count. Fewer messages cannot specify that many different actions or distributions.
+* If the tester can also draw, try a list of messages with one permitted response per message. For each reading, can the tester mix those responses in permitted proportions to give the distribution required by the rule? Every such arrangement gives that mixture by conditioning on the message. Conversely the tester can send a message with its assigned probability and the chooser can carry out its response, using an independent draw if needed. With unrestricted proportions, the shortest list whose mixtures give all the required distributions for **one** best rule suffices and is necessary. For fixed actions at the receiving end, that rule needs one message for every action used with positive probability anywhere (§5.5).
+
+Check that the messages can actually be used and sent in time. A shared draw available to both parties, a need to justify each action or a requirement on several actions together can change the comparison. In that case work from what each party can tell and what the complete arrangement must preserve.
+
+This test concerns one further inquiry. For a sequence of observations and actions, preparation across several decisions or separate choosers, construct and compare whole continuations (C.43). Use C.24 when the answer affects only how to enact an existing choice.
 
 ##### C.11:4.2.3 - `ChoiceRule` versus `ChoiceResult`
 
@@ -415,13 +433,13 @@ Use these names or ordinary wording that makes the applicable objects and their 
 Immediate lexical commitments:
 
 - the default chooser term is `DecisionSubject`, not `Agent`;
-- `DecisionSubjectGranularity` identifies the unit to which the decision is attributed. A committee may decide for itself or on behalf of an organization under a mandate. Where scale matters, identify the actual part and whole. B.5.MR compares the levels of abstraction or refinement of two models for a given inquiry; the same chooser can use both models.
+- `DecisionSubjectGranularity` identifies the unit to which the decision is attributed. Where scale matters, identify the actual part and whole. B.5.MR compares the levels of abstraction or refinement of two models for a given inquiry; the same chooser can use both models.
 - use `A.6.P` if a relation's predicate or participants remain unclear, and `A.6.5` when its argument or slot structure needs clarification.
 
 Local plain glosses for the load-bearing inventory:
 
 - `DecisionSubject`: the system making the decision, which can be a person, an automated controller, a committee or another organized body;
-- `DecisionSubjectGranularity`: the unit to which the choice is attributed in this arrangement. A committee member can submit an individual ranking and the committee can decide by vote;
+- `DecisionSubjectGranularity`: the unit to which the choice is attributed in this arrangement (§5.3);
 - `OptionSet`: the concrete options already on the table now;
 - `PreferenceOrder`: the current better-than / worse-than ordering over those options for this decision subject;
 - `EvaluativeMeasure`: the explicit utility-style or desirability-style scoring measure used when the case needs magnitudes, thresholds, or trade-offs rather than only one ordering;
@@ -486,6 +504,8 @@ On this basis, A averages 5 misses, B averages 3.5 and C averages 4. If the team
 
 After a run, check the result and the means left. If the original calibration unexpectedly used up the part needed for C, the second-state reading can stand while the instruction to use C needs revision ([C.11.DBR:4.2](https://fpf.tools/C.11.DBR:4.2)). In [C.11.DUA §5.2](https://fpf.tools/C.11.DUA:5.2) both states can give the same instruction. Then keeping only that instruction could prevent a later revision.
 
+**When the object itself is at stake.** A test can establish that the only specimen met the specification while destroying it. That can settle a question about the specimen’s past and leave nothing to deliver. For a delivery decision, check whether an alternative test or a replacement still allows performance in time (§4.2.2).
+
 #### C.11:5.2 - Episteme grounding
 
 A planning team has three models for predicting restart delays. It needs one forecast for the staffing decision due tomorrow. For this use the team judges a model by its mean absolute timing error on comparable held-out shifts.
@@ -515,6 +535,20 @@ Depending on what the board establishes, it might record
 - `ChoiceResult = reroute to C.24 because the board has already chosen escalation and the next task is now treatment sequencing rather than local choice`.
 
 Record which comparison the board used, its conclusion and whether the board acted on it. When the ranking still depends on an unresolved framing choice, retain that uncertainty.
+
+**Whose agreement counts?** A member’s ranking and a board decision can differ. A witnessed vote can establish the decision when the board’s rule gives that vote effect. A rule requiring a signed record adds that condition. The board can decide for itself or act for a larger organization within a mandate. Compare a concert that requires two independently managed orchestras to agree. Establish what each orchestra decided. Their agreement can settle whether the concert will go ahead while leaving them two separate choosers (§§4.2, 4.5.1).
+
+#### C.11:5.4 - Is the set settled before we place an order?
+
+A team asks for all the undominated bids. A bid beats another if it improves on price or delivery time and does at least as well on the other measure. The team treats the same price and delivery time as a tie. It has set no priority between a lower price and earlier delivery. Two bids cost 100 each and promise delivery in three days. A third costs 120 and promises delivery in two. These are the only bids and all qualify. The first two tie. Each costs less than the third but takes longer, so each is incomparable with it. The requested set contains all three. If the team instead needs to place one order, breaking the tie between the first two would still leave the choice between price and speed.
+
+Now suppose the team knows only that the third bid either matches the first two or offers delivery in two days for 120. All three bids stay in the requested set either way. The team can report the set now. If the third bid matches, all three tie. Otherwise the third remains incomparable with the first two. The rule in §4.2.1a settles which bids to retain even though the team cannot say which comparisons are ties.
+
+#### C.11:5.5 - Can we shorten the report of a draw?
+
+Suppose two teams have equal claims to a place. They agree to give each a half chance by a draw with two equally likely results. Only a fixed instruction based on the reported draw is allowed. Either assignment of the two results to different teams works equally well. For either result we could find a best rule that gives the place to the first team. Giving it to that team on both results would break the agreement. Reporting only that the draw took place leaves no way to honour the agreement. The test in §4.2.2 fails because neither complete rule works on that report. If the chooser may instead make an equivalent independent draw, neither result of the original draw needs reporting.
+
+**Where may the draw take place?** Change the agreement. A tester establishes which team has priority or that they are tied. A team with priority must get the place. A tie requires equal chances. The chooser learns nothing else. Suppose only the chooser can draw. Three messages are necessary and sufficient. The chances of choosing the first team must be 1, 0 and ½ respectively. Now allow the tester to draw on a tie and send the winning team’s name. If that instruction carries the same authority and the agreement requires only those chances, two messages suffice. One cannot do, since the two priority decisions differ. Requiring the chooser to identify a tie as well restores the need for three messages.
 
 ### C.11:6 - Bias-Annotation
 

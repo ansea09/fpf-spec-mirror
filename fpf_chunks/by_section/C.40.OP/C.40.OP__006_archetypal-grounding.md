@@ -6,12 +6,12 @@ section_id: "C.40.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:5 — Archetypal Grounding"
-line_start: 98071
-line_end: 98116
+line_start: 105703
+line_end: 105764
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -44,7 +44,9 @@ The second transition's marginal estimate is ten minutes per case, not thirty. A
 
 The table is not a Pareto-improvement claim: maintenance demand increases and the protection/quality coordinates remain unqualified. Nor does it show that the index enables retrieval merely because it comes first. The engineering result must establish whether the index and its data representation are reusable for the proposed retrieval configuration.
 
-If that connection is absent, the index can remain a manual-support candidate on its independent contribution, while its stepping-stone claim remains unknown or is rejected. The team returns that reuse question rather than treating the three labels as a committed roadmap.
+If the index cannot support retrieval, retire that reason for keeping it (§4.2). If the connection remains unknown, the team can investigate it. Either way, the index could still merit upkeep for manual review. Comparing the two changes requires the starting point of each (§4.3).
+
+Suppose retrieval designers can use the index only if the index team changes how it records disagreements. Could a trial still change that design? If the index team learns of the requirement after it commits to an unalterable format, keeping the finished index alone buys no such option. The designers can instead try the proposed representation before that commitment and send back the distinctions they cannot recover. If a revision still fits the time and maintenance budget, test it for manual use as well. What one team must learn from the other changes which work to start first (§4.3).
 
 #### C.40.OP:5.2 - A retained question can cease to be a stepping stone
 
@@ -52,7 +54,9 @@ In another constructed case, a team retains a representative-data access questio
 
 An affirmative, use-specific result would allow the team to qualify that evaluation route's remaining conditions. A refusal for the proposed processing would close the data-dependent branch. A narrower permission would create a narrower candidate requiring its own receiving-use qualification.
 
-The steward rules out the proposed use. The team retires the stepping-stone claim for that route; saving the historical answer can prevent the same unsupported request from recurring. It retains the independently permitted manual-support direction and the receiving problem. The changed premise does not erase the whole portfolio.
+A short reminder could have sufficed under §4.1. “Keep manual review as our permitted baseline. Reconsider retrieval assistance when the steward reports on access or after ninety days, whichever comes first. No resources reserved.”
+
+The steward rules out the proposed use. The team retires the claim for that route (§4.6). Keeping the answer can prevent the same unsupported request from recurring. The permitted manual approach and the receiving problem remain.
 
 #### C.40.OP:5.3 - Mira retains directions before choosing a programme
 
@@ -60,7 +64,7 @@ In this constructed case, Mira is exploring review contributions over four month
 
 A preliminary exercise is only a candidate stepping stone toward independent review until its enabling relation and feasible development conditions are supported. Being the first item in a course sequence is not that evidence. Retaining its description does not reserve Mira's practice time or a specialist's attention.
 
-When direction advice is requested, the bounded engagement and decision-support results remain separate from the authorized direction choice. The applicable programme-design Method then composes and compares human capability-development programmes when that is the selected question. An optional programme recommendation, authorized programme choice, and Guide realized through an applicable learning-material production Method remain further distinct results. If an adequate programme comparison already exists, the programme-level question can begin there; Mira need not reconstruct an opportunity portfolio to use it.
+Mira can compare programmes directly if she already knows which capability she wants. A choice of programme and the preparation of a Guide for it lie beyond this comparison. If she needs to devise new checks, [which comparisons would she have a chance to invent herself](https://fpf.tools/C.40.DC:5.1)? Return to §4.2 before deciding which exercises to retain.
 
 #### C.40.OP:5.4 - Two cheap tests can depend on the same service
 
@@ -68,7 +72,19 @@ When direction advice is requested, the bounded engagement and decision-support 
 
 Allow no failure or either single failure. The lab learns whether X works before choosing. Keep **A and C**. Each wins somewhere. If X works, A beats B and both alternatives. If X fails, Y must work and C wins. Neither A nor C alone replaces D, yet together they suffice. B and C attain the same worst fee but lose the cheapest option whenever X works.
 
-Allow X and Y to fail together. Only D serves that case. Now keep A, C and D. A notice about X once sufficed. With X down, C and D win in different rows. **What splits them?** Learn the status of Y before committing, or reconsider the promise. Check that the program offers D and the approval service accepts it during joint failure. [Test each step](https://fpf.tools/C.40:4.2.1), repair each obstruction and retest the earlier cases.
+**What if we have to pay for readiness too?** Keep the same possibilities, including no failure, and the same notice. There will be one test. The fees for A, B, C and D are 1, 2, 3 and 6. Holding them ready costs 4, 0, 1 and 0 respectively, paid once in advance and added across the tests held. The lab can retain any subset. Preserving the lowest fee in each situation needs A and C and costs up to 4 + 1 + 3 = 8. The least total we can guarantee is 4. Hold B and C and pay 1 in advance. When X fails, the fee for C is 3. Otherwise use B for 2. Any lower guarantee would have to handle failure of X without paying 6 for D. That already requires C’s 1 and 3. Keeping D alone gives the shortest list with no upkeep. Its fee is 6. Return to §4.4.1 if the spending limit changes.
+
+Return to the original promise about the lowest fee in each situation. Now allow X and Y to fail together. Only D serves that case. Now keep A, C and D. A notice about X once sufficed. With X down, C and D win in different rows. **What splits them?** Learn the status of Y before committing, or reconsider the promise. Check that the program offers D and the approval service accepts it during joint failure. [Test each step](https://fpf.tools/C.40:4.2.1), repair each obstruction and retest the earlier cases.
+
+The notice can fail with the service. Suppose a booking system goes down with its status display. Can one provider honour the request whether or not the booking went through? If it matters which happened, arrange an independent receipt or let the substitute check before committing. Under §4.4.1, group together the states the substitute will still have to treat alike.
 
 **What changed?** The new failure alters both the list and the information needed to use it. Who can notice that the old assumption is about to lapse, restore the missing alternative and obtain the extra signal in time (§4.6)? For actual reliance trace the proposal into the decision (E.18.NET §4.7, FPF.Reference §6).
+
+#### C.40.OP:5.5 - What did the discarded tests tell us?
+
+**Could we change the assignment (§4.4)?** Only Ana and Ben are available for two simultaneous jobs. Each must take one. Ana qualifies for both, Ben only for the second. The only assignment puts Ana on the first. That would also be the only assignment if she could do only the first. If Ben qualifies for the first tomorrow, can they swap? We still need the evidence of Ana’s unused qualification for the second.
+
+**Could we qualify the new machine (§4.4.1)?** A shop needs a machine for whichever one of three jobs arrives. The passing machines for the respective jobs are A alone, A or B, and A or C. The shop knows the job before choosing. Any shortlist that passes the first test passes the other two. Now A disappears and the shop builds D. D passes the first test and just one other. Can the shop manage with B and D? Only if D passes the third test. Otherwise the shop needs C and can keep C and D. The number of passes tells the shop neither which shortlist to keep nor how to assign the jobs.
+
+**When can a new choice defeat an old summary?** A shop records which ways work for every job in a group. It lists only manual work for each of two groups. In the first group either of two jobs may arrive. One needs the first tool for automatic work, the other needs the second. In the second group neither tool fits any job. A new machine detects which tool fits and switches in time. It can replace manual work for the first group alone. The old summaries are identical. Combining the separate answers by intersection has hidden the very difference the machine can use. Go back to the individual jobs before approving it (§4.4.1).
 

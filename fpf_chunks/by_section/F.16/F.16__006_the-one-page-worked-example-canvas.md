@@ -6,12 +6,12 @@ section_id: "F.16:5"
 section_title: "The one-page Worked-Example Canvas"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__006_the-one-page-worked-example-canvas.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:5 — The one-page Worked-Example Canvas"
-line_start: 139685
-line_end: 139714
+line_start: 149587
+line_end: 149618
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,9 +52,11 @@ keywords:
 
 > Each item is a thought the reader needs, not a mandatory form field.
 
-1. **Title, working situation, and gain.** Ask what the recipient is to learn to explain, choose or do. Choose material that makes the grounds for that inference or action visible. If the reader must distinguish two possibilities, select an instance that shows what difference matters and why. A derivation within one case can also show why an answer stays the same throughout the stated conditions. When a particular case is the subject, its supported answer can complete the work.
+1. **Title, working situation, and gain.** Ask what the recipient is to learn to explain, choose or do. Find the inference they may have difficulty following. When a particular case is the subject, its supported answer can complete the work.
 
-2. **Worked claim.** State the decision the reader can make in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. You can do this within the story. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
+   **How can you bring out a difference?** To compare which answers two rules permit, look for an input and an answer that one rule permits and the other excludes under the same conditions. Two different answers could both be allowed by both rules. If the rules instead prescribe different frequencies or orders for the same answers, compare those over the relevant series of choices. If a summary is supposed to determine one exact answer, try to construct two situations that give the same summary and require different answers. When several answers are acceptable, a pair may miss the difficulty. For a finite list of possible answers, fix the summary. For each answer seek a situation with that summary in which the answer fails. Finding one for every answer shows that the summary alone cannot secure a correct choice. If each situation has a solution, can the reader make the necessary distinctions in time? If so, show how. Otherwise explain what would have to change in the task, means or timing. If one situation has none, explain that obstacle. Where an answer works throughout, explain why and illustrate the difficult step in that argument.
+
+2. **Worked claim.** State the decision the reader can make in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. Put this reasoning in a passage readers can use without the story, or lead directly to the relevant method. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
 
 3. **Actual subjects.** Show the practitioner using the general concepts to identify the objects of the case. In the archive, “the second transcription depends on the first as its source for this spelling” names both the documents and the relation that affects the judgement. If readers need an intermediate professional concept, show how they use it. An editor checks the provenance of a transcription by finding out which document the copyist read. Keep the claim about the letter distinct from the claim about a copy.
 

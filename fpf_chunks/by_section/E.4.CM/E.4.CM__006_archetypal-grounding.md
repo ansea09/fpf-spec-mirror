@@ -6,12 +6,12 @@ section_id: "E.4.CM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:5 — Archetypal Grounding"
-line_start: 105516
-line_end: 105595
+line_start: 115228
+line_end: 115307
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -41,7 +41,7 @@ The available data are T1=(error, S1, warm), T2=(acceptable, S1, cool), T3=(erro
 
 The author locates a composition difficulty: the producer's grouping key is weaker than the receiver's eligibility rule. The repair groups by setup and temperature, returns T3–T4 as eligible and states that no S1 comparison is available. Comparison then uses the eligible pair; it cannot claim a result for S1. A request for another record is warranted only if that unresolved use matters.
 
-C.40.CD:5.1 develops this comparison. E.4.CM therefore selects reuse of that explanation rather than another pattern for these same operations. If a proposed card merely lists grouping and comparison, it should point to the available construction instead of asking the reader to invent the missing key.
+[C.40.CD §4.3](https://fpf.tools/C.40.CD:4.3) explains when we can filter earlier results. Here grouping by setup returned every candidate needed before applying the temperature condition. C.40.CD §5.1 illustrates this use. A card for repeating the comparison can point to the rule and supply the two fields. Design of the comparison requires deriving those fields from the receiving question (§4.2).
 
 Now change the receiving rule to require a shared instrument revision too. Temperature matching alone no longer answers eligibility. Matching revision identifiers can establish the new condition. A qualified record that the same instrument kept its revision throughout both observations can also establish it, even if the identifier is unknown. Evidence that the revisions differ rules out that pair. When both a match and a mismatch remain possible, leave its eligibility open and preserve any other pair already supported. This change illustrates what the public explanation must teach: derive the joining rule from the receiving condition and preserve partial results. It does not establish causality from one matched pair.
 
@@ -67,7 +67,7 @@ For the readings R1=(42, °C, current), R2=(42, °F, current), R3=(120, °C, cur
 
 Now the calibration use changes its upper limit to 50 °C. Use B.1.5.RS to follow the replacement through both receiving uses. Retain the shared 0–100 check for intake and add the narrower condition on the calibration branch; that branch now retains only R1. Changing the common threshold to 50 would incorrectly remove R4 and R5 from intake. Alternatively, keep separate checks when different observation versions, meanings or required failure responses prevent sharing their result.
 
-The constructive choice is to identify the identical predicate and input, preserve each distinct obligation, and reconnect their results to the two receivers. It integrates the overlap without flattening the Methods into one stronger admission rule. No additional pattern is needed merely to give these checks a second name.
+Here the team already knows which checks to perform. It uses §4.2 to share a result. If practitioners repeatedly have to design what different recipients can decide from one check, apply §4.5 to that design problem even when the individual tests are familiar.
 
 #### E.4.CM:5.4 - Apply the general studio construction to a framework publication
 
@@ -79,11 +79,11 @@ For example, suppose you are developing a movement-analysis DPF. In C.39:5.3, pr
 
 Under that basis, one prepared recording meets analysis at 3 ms and viewing at 8 ms. At 2 ms, analysis fails for every constant correction of these offsets, while viewing retains its previous qualification. Preparation, analysis, viewing and method development remain distinguishable. Calculation both precedes editing and participates in encompassing preparation when it is performed; the account gives these different relations their own meanings.
 
-**Decide what the framework adds.** The author compares a smaller alternative: links to the existing four method bodies. Those links allow an expert to reconstruct the joins but leave the interval basis, distinct receiving tolerances and selective return unexplained. A shared public account would supply that missing explanation. Its useful difference lies in those relations, not in a new primitive operation or a claim that the four Methods constitute one whole.
+**What must readers choose?** Suppose the analysis and viewing methods have already been chosen. Readers need to know which can use this preparation after a change in tolerance. Each user can compare the bound for their interval with their own tolerance. Tightening one tolerance leaves the other use intact on its original grounds. Links to the four method descriptions leave the reader to recover the interval, the two tests and what to revise. Explain those relations in the DPF’s Architectural Reference.
 
-Prepare that account for publication in the DPF's Architectural Reference, with direct returns from the affected patterns and a short Readme entry. Keep the arithmetic and general change explanation with C.39:5.3/C.39.RO:5.1 and the professional operations with their qualified suppliers. Explain the domain interpretation and receiving conditions in the DPF.
+Now suppose a practitioner has to design one preparation that will serve several uses. Which corrections meet each tolerance over its required interval? A single preparation has to meet all those conditions together. If none can, keeping the old copy for viewing still leaves the shared task unresolved. Would separate copies be acceptable? Compare the proposed design method with the existing preparation pattern (§4.5). If the pattern promises that design, complete it. If practitioners can choose the design method independently and it lacks a pattern, give it one. Analysis and viewing can still be selected separately. Keep direct entries from the affected patterns and a short Readme entry.
 
-For example, its practical instruction can say: “Establish a bound on the recording's timing error over the relevant interval. Compare it with the tolerance for each use. Where the bound suffices, use the recording. If the available evidence leaves it open whether the recording meets the tolerance, seek a tighter bound or obtain the missing evidence. If the preparation method cannot meet a tolerance, develop another preparation for that use.” The earlier preparation explanation supplies how the qualification is obtained; this paragraph supplies how the receivers use it.
+To decide each use, establish a bound on the timing error over each receiving interval. Compare it with that use’s tolerance. A bound within tolerance suffices. An upper bound above tolerance alone leaves the decision open. Seek a tighter bound or evidence of an error beyond tolerance. If one constant shift cannot serve analysis, [find where the shift could change](https://fpf.tools/C.39.RO:4.5.1). Check the timing between markers and across each change before relying on the edit ([C.39 §5.3](https://fpf.tools/C.39:5.3)). Keep the arithmetic and general construction with those methods. The DPF needs professional grounds for the tolerances and for using the corrected recording.
 
 **Apply the content functions rather than infer a Method from a template.** The construction supplies much of the explanation; applying E.8 and E.11.PFP also exposes a domain-source question that it cannot answer:
 
@@ -105,7 +105,7 @@ To complete the SoTA function, obtain current domain sources for acquisition and
 
 Under E.8:11, state the best-known line, the alternative's action-changing defect or the deliberate trade-off, and each source's role and limits. Show how the comparison retains, narrows or changes the preparation, qualification or receiving rule, including the 2 ms return to development. Reopen if a change in the source or tolerance, or an observed failure, undermines that choice. E.4.CM:11's method-engineering sources do not supply these domain claims.
 
-The answers can use connected prose with references to the passages that supply each answer. They do not require twelve new headings in the Architectural Reference. If a separately recognizable recurring difficulty needs a new Method pattern, that pattern uses E.8's canonical body form and receives its own developed Solution and limits. Here the shared account and existing suppliers answer the missing-joins question; pattern creation is not forced by the number of Methods.
+Answer these questions in connected prose, referring to the passages that supply each answer. The Architectural Reference can explain why a change affects only one of the two uses without adding twelve headings. If the design method warrants its own pattern, give it the full E.8 form, including its own developed Solution and limits.
 
 A short reminder can say: “Recover the receiving uses; construct and qualify preparation; apply each use's conditions; return the failed connection to development and preserve qualified branches.” In the resulting publication it returns to the full explanation, including the domain comparison and its limits. Reading the reminder in order requires neither development during every use nor a sequence between the independent receivers.
 

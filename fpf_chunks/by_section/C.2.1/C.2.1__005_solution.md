@@ -6,12 +6,12 @@ section_id: "C.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.1/C.2.1__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
   - "C.2.1:4 — Solution"
-line_start: 54748
-line_end: 55379
+line_start: 57035
+line_end: 57670
 dependencies:
   - "A.1"
   - "A.10"
@@ -63,7 +63,9 @@ In a request to “revise this knowledge,” establish which result needs revisi
 
 Knowledge engineering can retain hypotheses, disputed assertions, known errors and requirements as identifiable epistemes. They remain available for testing, comparison and correction. When a practice calls a claim established knowledge, recover the claim and the grounds and conditions under which the practice relies on it. Episteme identity alone supplies no judgement about that reliance.
 
-For a requirement, distinguish the assertion that a requirement has been imposed from the requirement it expresses. “The drawing requires a clearance of at least 0.4 mm” reports something about the drawing. “The clearance shall be at least 0.4 mm” states a condition on the intended assembly. The first can be checked against the drawing; relying on the second involves the applicable requirement and checking practice. A plan similarly preserves its intended coordination claims from the planning perspective, including after the planned time.
+For a requirement, distinguish the assertion that a requirement has been imposed from the requirement it expresses. “The drawing requires a clearance of at least 0.4 mm” reports something about the drawing. “The clearance shall be at least 0.4 mm” states a condition on the intended assembly. The first can be checked against the drawing; relying on the second involves the applicable requirement and checking practice.
+
+An early report can state an intention, predict a consequence under that proposal and record a commitment already made. Which of those claims would survive a change of plan? Retain the proposal that made the prediction applicable. Recover which commitments still bind and what the report itself set in motion ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). The earlier intention remains available for a historical question. To establish actual performance, recover what happened.
 
 For a claim about ability, identify the work, whose performance is at issue and the conditions under which they must perform it. A technician who can explain a pressure limit may rely on a colleague to select the limit for a changed condition. Their combined performance can meet a team’s commission. To assess the technician’s independent selection, use evidence from occasions on which that choice was theirs. A.2.2 supplies the ability-and-fit comparison.
 
@@ -106,7 +108,9 @@ An **evidence account** is an episteme reporting a result, observation or argume
 
 **From a supplied claim to a possible larger account.** Who might have used the finding, and for what? Follow the reference into the calculation, explanation or decision. What does its author assert about which subject? How did the author interpret the finding? The argument may take it as a premise, cite it as evidence for a premise or merely report that someone made the claim. Reconstructing what follows leaves open which grounds the author actually used.
 
-Work back from the required conclusion. Which premise needs checking? What observation, argument or clarification would settle it? To choose a check, ask what the recipient can conclude for each possible answer. Could one answer leave no decision that works in all the remaining cases (§4.0.11)? If the recipient needs the larger account, assemble it with the reasoning needed to establish, limit or revise the conclusion. A supplied claim can answer the question directly.
+Work back from the conclusion. To offer one feasible option, establish that it meets the requirements. Under a total order, to offer a best option also rule out every better alternative. With a partial order an unbeaten option can have incomparable rivals. To claim a greatest option, show that it is at least as good as every alternative ([C.29.PO](https://fpf.tools/C.29.PO:4.1)). A change can affect that second argument while leaving the option feasible.
+
+**What would a check settle?** Take each answer the recipient could have by the decision time, including no reply if possible. Keep together all circumstances still possible with that information. Can the recipient justify and carry out one choice throughout that group? A check guarantees a decision if the recipient can do this for every answer and can use the check and the resulting rule in time. If the argument stops, locate the difficulty. Is there a conflict among the remaining requirements, a missing means of acting or a gap in what we know how to justify? [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) derives a choice of check when several premises are in doubt. If the recipient needs the larger account, supply the reasoning for the conclusion and its limits.
 
 Where several accounts contribute, identify each contribution, for example a necessary premise, an independently sufficient argument or a limit on applicability. Preserve material conflicts. Distinguish further observations from more reports of one observation. Use B.1.3 to assemble the argument under the intended interpretation and C.2.1 to identify the resulting account and its sources.
 
@@ -186,7 +190,7 @@ Placing a file or granting access contributes to availability. For claims of act
 
 ##### C.2.1:4.0.10 - Follow changes to the results that depend on them
 
-Locate the change. Follow the reasoning or operation that used what changed. Retain conclusions with independent grounds. Investigate any uncertain dependence.
+Locate the change. Which judgements relied on the changed claim, and which on the way it was established? Follow the dependence in both directions (§4.0.4). A common source can put several grounds in doubt together without making the facts it reported depend on one another. Recover the [remaining arguments](https://fpf.tools/C.2:4.3). When replacing an observation, establish which time and conditions the new observation covers.
 
 * **Meaning.** Changing the interpreted claims, their subject or the effective reference scheme changes episteme identity. Reconsider the inferences that used what changed. For example, taking a blank to mean zero where it meant unknown changes the interpretation. Dropping a qualification can strengthen a claim.
 * **Grounds.** New external evidence can change the warrant for the same claim (C.2.6). Changing the grounds asserted within the account changes its content.
@@ -218,7 +222,7 @@ The subject is this warehouse arrangement. The route viewpoint calls for the len
 
 **Which check would settle the choice?** Suppose the recipient can inspect one passage before dispatch. If the evidence for both widths on A–B–D is withdrawn and all combinations are possible, either inspection might rule out that route. A pass still leaves the other passage in doubt. A common survey explains how both widths could lose their support at once. It gives us no reason to infer one clearance from the other. With separate evidence that at least one fails, we can already choose the 10 m route without locating the obstruction.
 
-Return to your own account. Which inference depended on that source? What else supports it? Could you obtain the missing observation under the relevant conditions? A current inspection may settle today's dispatch while leaving yesterday's clearance open. C.29.1 §4.4 shows how to choose one check when many premises are in doubt.
+A current inspection may settle today's dispatch while leaving yesterday's clearance open.
 
 Other changes call for different checks.
 
@@ -437,7 +441,7 @@ When a receiving relation or claim needs the exact constitution occurrence, insp
 
 Each classification judgment has one pattern governing its criterion. `A.1` governs constructive recognition of a candidate as an instance of an already admitted holon kind. `C.3.2` governs a local-kind membership judgment. `E.24.UK` governs the ontology-level decision that admits a public U-kind; it does not classify a project candidate. None of these judgments is a direct admission relation created by C.2.1.
 
-When project work needs a classification judgment as a separately reviewable claim, identify one claim-bearing episteme whose exact EntityOfConcern is the candidate entity. For an admitted holon kind, its claim content states affirmative or negative polarity for the exact classification predicate, names the kind, cites the `A.1` constructive criterion and any kind-specific criterion, designates the direct part-relation occurrences used in the assessment, and cites any evidence-use relations needed to make support for the classification and the limits of reliance inspectable for the declared use. For a local kind, its claim content states the same polarity distinction for the candidate, local kind, selected `KindSignature` edition, context slice, and judgment governed by `C.3.2`; its reliance posture remains separate. A value classification inside another claim can remain claim content of that episteme instead of fabricating a value-shaped EntityOfConcern.
+When project work needs a classification judgment as a separately reviewable claim, identify one claim-bearing episteme whose exact EntityOfConcern is the candidate entity. For an admitted holon kind, its claim content states affirmative or negative polarity for the exact classification predicate, names the kind, cites the `A.1` constructive criterion and any kind-specific criterion, designates the direct part-relation occurrences used in the assessment, and cites any evidence-use relations needed to make support for the classification and the limits of reliance inspectable for the declared use. For a local kind, identify the candidate, local kind, selected `KindSignature` edition, context slice and judgment governed by [C.3.2 §6](https://fpf.tools/C.3.2:6). Assert or deny membership when that judgment settles it. A report that the check returned `unknown` affirms an outcome of the check and leaves membership open. Distinguish `not-applicable` and unresolved applicability before evaluating membership. Keep the basis for reliance separate. A value classification inside another claim can remain claim content of that episteme instead of fabricating a value-shaped EntityOfConcern.
 
 The assertion does not create the candidate, admit a U-kind, or make the candidate change kind when an FPF host is renamed or republished. For example, the assertion that Pump #37 satisfies the constructive `U.System` criterion may be revised when evidence changes, while Pump #37 and the criterion it satisfies retain their independently governed identities.
 

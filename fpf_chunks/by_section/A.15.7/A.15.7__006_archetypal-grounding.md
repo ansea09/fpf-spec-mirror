@@ -6,12 +6,12 @@ section_id: "A.15.7:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:5 — Archetypal Grounding"
-line_start: 34394
-line_end: 34439
+line_start: 35805
+line_end: 35858
 dependencies:
   - "A.10"
   - "A.13"
@@ -45,6 +45,8 @@ The DJ is already performing under that Method. The current track is ending, the
 
 The genre condition eliminates one track. The crowd cue and the check in the headphones give the DJ a reason for this choice between the two eligible tracks. Losing alignment changes the next action. The described selection, cue check and stop condition supply the separate basis for saying this Work also enacts the steering Method. The performance history supplies its domain-Method enactment; neither claim follows merely from the other. The playlist supplies the available material; the performance and selection facts above ground the two enactment claims.
 
+For a short answer under §4.4, call the track with the matching beat B. “Choose track B. It keeps the promised genre and its beat matches the dancers’ pulse. If the decks drift apart before the change, hold the loop.”
+
 #### A.15.7:5.2 - Social dance or jazz
 
 During one performance, a participant recognizes a familiar phrase ending and chooses a contribution that fits the domain Method and the other participants' current response. A quick forecast is enough because the contribution is reversible and the next cue arrives while the participant can still correct it. If several materially different contributions need comparison, the chooser forms a current option set and opens `C.11`; otherwise no formal comparison record is needed.
@@ -73,7 +75,13 @@ The supervisor can ask the service to keep the offer visible until a replacement
 
 **Suppose the dispatch rules change again.** Only A and B are available. The service knows the district and parcel size. Only A delivers on time for eastern parcels and small western ones. Only B does for large western ones. All three cases occur. The dispatcher relies on the service’s message alone. Any reliable code can be agreed in time. Booking takes two values, one per carrier. To report the district too, the dispatcher must distinguish three combinations, east with A, west with A and west with B. If a separate label already gives the district alone, two values again suffice. Both are needed in the west.
 
+What if the dispatcher sees only the parcel size in addition to the message? Suppose every size can go to either district. For small parcels the booking is A in both districts, but the district still has to be reported. For large parcels knowing the district also settles the booking. The service can send the district in both cases. Two values suffice and one cannot do the job. If instead the sender learns only which carrier would be on time, even a full report from that sender fails. With a small parcel and the answer A the dispatcher still cannot report the district (§4.2, step 4).
+
 A booking history may show which carrier was booked each time. Who selected the carrier, using which inputs and which rule? Who placed the order? To investigate who recognized that the offer revealed the district, compare the developer’s original assignment and the material available then with the first proposed rule. The assignment itself might have supplied the clue. If only the installed rule survives, its origin may remain open (FPF.Reference §4).
 
 **Back to your decision.** What can the chooser still work out after the change? What will the chooser actually do with the new information? If you need to know who devised the replacement, recover what each participant had already been given before they proposed it.
+
+#### A.15.7:5.6 - When must the dispatcher learn which reviewer to book?
+
+A disputed reading came from one of two labs. Only the originating lab’s reviewer can check the record in time, and only with a booking. The dispatcher may book one reviewer. If both reviewers are available for booking and the dispatcher learns the origin in time to book the right one, one booking suffices. If either lab could be the origin and the dispatcher has no way to tell which until after booking closes, neither single reservation guarantees review. Seek earlier notice or permission to book both. Even with both booked, allow time to route and complete the review once the origin is known. If neither arrangement works, reconsider the promise. Return to §4.2, step 6, when either the booking deadline or the means of finding the origin changes.
 

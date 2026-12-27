@@ -6,12 +6,12 @@ section_id: "B.5.PI:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:12 — Relations"
-line_start: 54327
-line_end: 54336
+line_start: 56610
+line_end: 56619
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -27,7 +27,7 @@ keywords:
 
 ### B.5.PI:12 - Relations
 
-- **A.15.11** arranges an encounter with a potentially useful method, including this inquiry method, and supports known-condition execution checklists. It does not supply the question developed here.
+- **A.15.11** arranges an encounter with a potentially useful method, including this inquiry method, and supports known-condition execution checklists. A cue may suggest where to look, pose a question or recall one the recipient had already devised. To find out who raised it, recover the work before the cue, including who chose what to show (§4.6).
 - **B.5.EA** develops a correctable expression; **A.16.1** preserves an early cue; **B.4.1** makes grounded continuations explicit when needed. Their results can remain provisional.
 - **B.5.QD**, **B.5.QD.CF** and **B.5** develop questions, examine conflicting assumptions and connect reasoning contributions after or during this entry.
 - **A.1.STM** and **B.5.MPC** supply developed Methods and their long mantras for different receiving questions. This pattern uses a suitable reminder to initiate inquiry before a complaint; each supplying Method retains its subject knowledge, order of justification and conditions.

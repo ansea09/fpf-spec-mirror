@@ -1,0 +1,63 @@
+---
+chunk_kind: "child"
+pattern_id: "C.39.SMS.MP"
+pattern_title: "Decide Which Models to Supply and Whom to Teach"
+section_id: "C.39.SMS.MP:5"
+section_title: "Archetypal Grounding"
+source_path: "FPF-Spec.md"
+output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__006_archetypal-grounding.md"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+heading_path:
+  - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
+  - "C.39.SMS.MP:5 — Archetypal Grounding"
+line_start: 97910
+line_end: 97949
+dependencies:
+  - "C.22.1"
+  - "C.3.3"
+  - "C.39.SMS"
+  - "C.40"
+  - "E.23.CDI"
+keywords:
+---
+
+### C.39.SMS.MP:5 - Archetypal Grounding
+
+#### C.39.SMS.MP:5.1 - Who will notice the estimate is out of date?
+
+A planning office sends its model of travel time to two crews. It answers every request for a revision. Does that let it stop teaching the crews how to estimate delays?
+
+Look back at journeys including those without requests (§4.1). A dispatcher comparing arrival times with road closures finds that the model missed queues that continued after reopening. The office gets the reopening times. Only the crews see the queues while there is time to change the route. Waiting for the next estimate is too late.
+
+Try sending the crews a rule for updating the delay. In the first trial they use it once the dispatcher points out the queue. That is evidence about use after a hint. Even a replay starting with the right journeys picked out could give the hint again.
+
+Use new routes in the exercise, including trips with no need to revise. Let the crews decide when to take another reading. Vary training in recognising when to revise and access to a rule for estimating the wait from queue length and traffic flow. Where the office supplies the flow rate, send it routinely: sending it only when a queue matters could give the occasion away. Suppose only trained crews notice the need in time.
+
+**How much must the office still supply (§4.2)?** Leave the rule in place but withhold the rate. In two trials the crews see the same length of queue and the same time penalty for a detour. Nothing they can learn before the turn distinguishes the trials. Yet waiting is faster in one and slower in the other. A single choice cannot minimise travel time in both.
+
+Test the same two conditions on comparable first attempts with the rate available before the turn but no route recommendation. Suppose the trained crews use it to choose and take the faster route in time in both conditions. Keep the training and the timely rate for these conditions. We can drop the recommendation. Before dropping the rate too, find another way for the crews to tell which route to take.
+
+**Has the question changed (§4.6)?** Asking earlier about the same queue might just give more time to act. Suppose both crews have learnt to estimate when they would reach a bridge on the detour. Only one vehicle can cross at a time. Before turning, one crew asks unprompted whether sending **both** across would make the second late. Neither asked this on comparable earlier journeys. Put the question to the other crew. Suppose it can work out the wait from the arrival times and the time to clear the bridge. Can the crews exchange estimates and obtain the crossing time before either turns? Two separate route recommendations can now leave a question unanswered. Price the extra work, even if the office still answers every old request.
+
+#### C.39.SMS.MP:5.2 - Same head counts, different courses to run
+
+Three design groups need models of load X, heat loss Y and wear Z. Standing provision costs 3, 3 and 1 respectively for the coming term. A course taking one teaching day per group enables it to make and check every model it might need. A day costs 2. Initially the first two groups could each need X or Y. The third needs Z.
+
+Teach the first two and supply Z for 5. Leaving either untaught costs at least 6 for X and Y. Teaching either alone saves nothing on supplies. At 3 per day those two together would just pay for their course by releasing 6. No other set reaches that rate since adding the third releases only 1 more (§4.4). At 3 teach both or neither. Choosing just one from the larger optimum loses money (§4.3).
+
+Keep the row and column counts. Let the second group need X or Z and the third Y. Teaching two now costs at least 7 including supplies. Teaching just one still leaves both X and Y to supply. Teach all three for 6. What changed was who had to learn together to dispense with a model.
+
+Suppose instead the teacher has just two days this term. At 2 per day the first plan still works. In the changed table we can match the cost of supply alone by teaching the first two and supplying Y, but cannot improve on 7. For a claimed saving, ask to see the timetable as well as the coverage (§4.2).
+
+**Can teaching one group pay while the service stays open?** Two groups share one model. We can cancel the fee of 4 for next term exactly when neither group needs the service. Each would also order one calculation at 3. Teaching them to do the work locally costs 2 and 9 respectively, including their local effort. With no lessons we pay 10. With just the first we pay `2 + 4 + 3 = 9`. With both we pay 11. Teaching only the second costs 16.
+
+Now rule out teaching the second group (§4.3). Nobody can cancel the service. We still save 1 by teaching the first group. If that lesson takes one day and has no other expense, the break-even rate is 3 per day (§4.4).
+
+Allow both lessons again but suppose the two orders were prepaid. We can forgo them but get no refund. Teaching the first group alone no longer removes any payment. Teaching both releases only 4. At those costs, teach neither and keep the service.
+
+#### C.39.SMS.MP:5.3 - Must three authors stand by?
+
+Keep the first table but let each group request one calculation. After hearing all requests, each author can prepare any one model in the time left and give it to everyone needing it. Do not run any courses. If choices are independent, the first group can ask for X, the second for Y and the third for Z. Three authors can be needed.
+
+Now let the first two choose the higher priority of X and Y under one strict order. We need only two authors, even without knowing the order. Cover the table by the three columns. We cannot get all three chosen (§4.5). If the authors instead have to prepare before the order is known, both X and Y must be ready as well as Z, provided either order remains possible. The time of choice has changed which work we can spare.
+

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
-line_start: 27916
-line_end: 28282
+line_start: 29173
+line_end: 29541
 dependencies:
   - "A.1"
   - "A.10"
@@ -154,7 +154,9 @@ A MethodDescription alone does not establish that its Method was performed. Its 
 * **Source-currentness record** — a record of claims about source currentness for a stated use and conditions, distinct from the source episteme and the carrier bearing the record. Use the applicable A.10/G.11 relations when the receiving evidence, source, or reliance claim depends on them.
 * **Use:** Evidence use relates an episteme to the claim for which it is used (A.2.4). Arguments and validity concern its claims; provenance and reproducibility also need the source, production, carrier, or checking conditions on which the particular use depends. Apply A.10 and B.3 only for the provenance, reliance, or assurance claims made.
 
-When “we updated the spec” matters to the receiving use, state whether its C.2.1 claim content, EntityOfConcern, or ReferenceScheme changed, a carrier changed, or a source-currentness claim was updated. Name the affected object and its direct relation; a carrier change alone does not establish a new episteme.
+When “we updated the spec” matters, identify what changed. Did the claims, EntityOfConcern or ReferenceScheme change (C.2.1)? Did someone change the carrier or revise a statement of currentness? Name the affected object and the relation that changed. A carrier change alone leaves the first question open.
+
+**Which version did they use?** Start at the decision. What could the participant have [received and used by then](https://fpf.tools/C.27.TA:4.5)? Could they have reached the decision [without consulting any version](https://fpf.tools/A.10:4.6)? Compare the versions at the instruction or premise in question. Can any version consistent with the record change the justification? If the grounds hold throughout, including on any independent route still possible, and no particular version was required, you can keep the conclusion without identifying the copy. To establish use of a particular version, look for a difference in the work that only that version can explain, or a direct record of use. A later correction can justify the same answer today while leaving its earlier basis open.
 
 #### A.7:5.6 - Formal inclusion, world-side collection, and collective System
 

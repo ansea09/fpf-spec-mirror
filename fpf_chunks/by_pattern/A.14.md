@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.14.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
-line_start: 30974
-line_end: 31357
+line_start: 32292
+line_end: 32677
 dependencies:
   - "A.1"
   - "A.15"
@@ -117,6 +117,8 @@ Two neighboring distinctions govern how these relations are used:
 - **Use the collection's own belongs-to rule.** State who or what may belong, what makes belonging begin and end, and how recurrence and past belonging are handled. FPF does not use one public `MemberOf` relation for unlike collections. Belonging alone establishes neither holonhood nor parthood, and it does not rule out a separately grounded constructive part relation after all six A.1 matters pass.
 
 The classical pair **ComponentOf** (structural, discrete) and **ConstituentOf** (conceptual, logical/epistemic) remain as in the kernel; § 6 distinguishes them from **PortionOf**, **AspectOf**, **PhaseOf**, and collection belonging.
+
+**Is the contributor itself part of the whole?** Identify the particular assembly or body of content at issue. For a structural claim, locate the candidate in that arrangement. Which connections or constraints integrate it there? For a content claim, trace which assertion, rule or expression the construction incorporates, and how. Could the same contribution arrive from outside? Find what would distinguish that supply from incorporation. A source may remain external while a rule taken from it forms part of the argument. To establish a history of inclusion, use the construction rule to find what would bring the part in, what would remove it and [whether a later inclusion begins a new occurrence](https://fpf.tools/A.6.REL:4.3).
 
 ### A.14:5 - Formal cores (normative semantics)
 
@@ -316,7 +318,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 **Step 1 — Does the claim concern measured stuff or extent?** For **PortionOf** establish both holons, common stuff or content and parthood within the same boundary. State the extensive measure, units and additivity conditions. For a part distinct from its whole require `0 < μ(x) < μ(y)` (§5.1, POR-2) even when additivity holds.
 
-**Step 2 — Does the claim concern a discrete integrated or conceptual part?** If yes, use **ComponentOf** or **ConstituentOf**. Do not use PortionOf merely because the part can also be measured.
+**Step 2 — Does the claim concern a discrete integrated or conceptual part?** Establish integration in this structure or incorporation in this content (§4). Use **ComponentOf** or **ConstituentOf** accordingly. Do not use PortionOf merely because the part can also be measured.
 
 **Step 3 — Is it the same holon during a proper sub-interval?** If yes, use **PhaseOf** after the holon-identity and interval tests. Another episteme or Work occurrence uses its own identity and relation patterns.
 

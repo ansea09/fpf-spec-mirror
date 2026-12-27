@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.18.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
-line_start: 37599
-line_end: 37769
+line_start: 39108
+line_end: 39282
 dependencies:
   - "A.17"
   - "A.19"
@@ -104,13 +104,15 @@ Keep outcome-side, representation-side and search-side spaces distinct when thei
 
 #### A.18:4.2 - Scale order, preference and calculation
 
-For a magnitude comparison, interpret values under the Characteristic and Scale, including the meaning of their order and units. To guarantee an order despite uncertainty, establish that jointly possible values exist and that the order holds across them. For a probabilistic claim retain its basis and coverage. A bound may suffice. Linked errors may settle the order even when marginal ranges overlap. For a judgement about which value is better, state the preference for that use: higher, lower, a target or range, or another declared rule. A nominal Scale supplies labels without an intrinsic order; a receiving use can still express a preference among them. A descriptive measurement needs no preferred direction.
+For a magnitude comparison, interpret values under the Characteristic and Scale, including the meaning of their order and units. To guarantee an order despite uncertainty, establish that jointly possible values exist and that the order holds across them. For a probabilistic claim retain its basis and coverage. A bound may suffice. Linked errors may settle the order even when marginal ranges overlap ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). To infer the probability of a joint outcome, keep the conditions common and [bound the overlap](https://fpf.tools/A.9:4.1) before relying on a particular dependence. For a judgement about which value is better, state the preference for that use: higher, lower, a target or range, or another declared rule. A nominal Scale supplies labels without an intrinsic order; a receiving use can still express a preference among them. A descriptive measurement needs no preferred direction.
 
 A mathematical relation can combine quantities into another quantity, as a measurement model does in C.16. Identify that relation, its conditions and the Scale of the resulting quantity. A unit conversion expresses the same quantity on another compatible Scale. A ScoringMethod instead supplies a Score for a declared evaluation and follows A.17-R7's preference rule. For example, for an ohmic resistor under fixed conditions, resistance times current gives voltage. Ranking designs by cost and reliability requires a choice of preference.
 
 An evaluation across characteristics can compare alternatives on each characteristic in its own Scale. Under a Pareto rule, an alternative that costs less but has lower reliability can be incomparable with the other. That result answers a dominance question directly. If the evaluation instead calls for a combined Score, the ScoringMethod declares how the inputs determine it, its Scale and its output range. Specify finite bounds when the method or receiving use requires boundedness (A.19.USCM).
 
-On the Celsius scale, 30 °C exceeds 20 °C by 10 °C. Because the Celsius zero is conventional, the ratio of the two readings changes if you express the temperatures in kelvins. A reference to temperature in conversation can concern the quantity or its value. Name the scale when the allowable calculation depends on it. For a partially ordered set of values, say which pairs can be compared. C.29.PO distinguishes a pair known to be incomparable from a comparison still open. An interval or band can contain values that matter differently to the user. Part–whole relations can also order assemblies without measuring them.
+**Would the conclusion survive a change of units or origin?** Write the rule in the new values. Under one conversion `y = ax + b`, with `a > 0`, a weighted sum becomes `Σ wᵢ yᵢ = a Σ wᵢ xᵢ + b Σ wᵢ`. For a difference the shift cancels. A mean with weights summing to one converts like a single reading. Two weighted sums with the same total weight keep their order. With different totals, the shift can change it. A ratio of readings generally changes with the origin. Use these facts where the quantity and operation are defined. For a score tied to particular numbers, [convert its inputs back or adapt the rule](https://fpf.tools/C.16:5.6).
+
+On the Celsius scale, 30 °C exceeds 20 °C by 10 °C. In kelvins the difference is 10 K. The numerical ratio changes from 30/20 to 303.15/293.15 because the Celsius zero is conventional. A reference to temperature in conversation can concern the quantity or its value. Name the scale when the allowable calculation depends on it. For a partially ordered set of values, say which pairs can be compared. C.29.PO distinguishes a pair known to be incomparable from a comparison still open. An interval or band can contain values that matter differently to the user. Part–whole relations can also order assemblies without measuring them.
 
 #### A.18:4.3 - Preserve value meaning through change
 
@@ -119,6 +121,8 @@ A Scale is identified by its interpreted values and their domain, the equality o
 A measurement unit is an adopted reference for expressing quantities of the applicable kind. Its symbol is a representation of that reference. A change of unit can preserve the quantity through an established conversion while changing the Scale-specific Coordinate; an unchanged symbol does not establish that the unit, quantity kind or Scale is the same. A changed measurement model or calibration can change the attributed result without changing the Scale. Recover which interpretation or assertion changed before revising a dependent calculation.
 
 For a proposed replacement, establish the required correspondence of Characteristics and Scales, then apply the conversion or evaluation rule used by the receiver. Being a Coordinate on some Scale is insufficient for filling a position on another Scale. Where no classification decision is needed, this declaration and correspondence suffice; recurring typed receivers can use the content and space ranges in C.16:5.5.1 and A.19:5.1.1.1. Membership in those ranges does not establish comparability or authorize arithmetic.
+
+**Which boundaries must stay?** For an ordered report, try merging adjacent bands. Could the merged values require different answers with the same other evidence? If so, retain that distinction. For several uses, [derive the fewest consecutive bands](https://fpf.tools/C.29.1:4.4) from what each recipient must still decide. Check which band the actual measurement can establish. A reading that straddles a boundary can leave the action settled even when the Level is uncertain.
 
 ### A.18:5 - Archetypal Grounding (System & Episteme Examples)
 

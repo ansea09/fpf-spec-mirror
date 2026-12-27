@@ -6,12 +6,12 @@ section_id: "C.30.ASV:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:1 — Problem frame"
-line_start: 78519
-line_end: 78538
+line_start: 82431
+line_end: 82450
 dependencies:
   - "A.1"
   - "A.10"
@@ -69,7 +69,7 @@ Use this pattern to decide what a structural description must distinguish for an
 
 Name the described holon or `ArchitectureRelation` when known and the structures whose relations matter to the audience. A question about information lost in a diagram can end with the consequential omission. A grounded dependency map can answer an architecture question even if its author is unknown. To assess a designer’s own work, recover which relations were supplied by the brief or the extraction tool and which the designer selected, discovered or justified. To establish that the description conforms to a particular viewpoint, apply its coverage and omission rules under §4.1 and report the outcome.
 
-For example: “The failover diagram describes runtime-interaction and control structures, but it hides the failover relation. Recover that relation before relying on the diagram to decide whether failover works.” This is a usable triage result. An adequate sentence can be retained, compared, or handed on. Use `ArchitectureStructureKindTriage@Project` when its fields help that work.
+An adequate sentence can identify the missing relation and the inquiry that could settle it ([§5.3](https://fpf.tools/C.30.ASV:5.3)). Retain, compare or pass on that sentence. Use `ArchitectureStructureKindTriage@Project` when its fields help that work.
 
 **What change of arrangement could change the answer or its grounds?** Follow the effect through the structures involved (§§4.2–4.3). A module view may locate the component to isolate. To check continuity of supply, compare what can reach the user through the remaining paths and reserves with demand throughout isolation. Include the time to switch. Stop when the remaining uncertainty cannot affect the answer, or name the missing relation and limit the use. Keep one sentence or use the fields in §4.3.
 

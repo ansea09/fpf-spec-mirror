@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:3"
 section_title: "Shared recovery algorithm"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__009_shared-recovery-algorithm.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:3 — Shared recovery algorithm"
-line_start: 114790
-line_end: 114835
+line_start: 124578
+line_end: 124623
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -79,7 +79,7 @@ Use this five-step object-preserving order only for the ontology question that r
 
 Perform a terminology-source audit only when source ontology can change the governed object, direct relation kind, participant meaning, actual participant kind, declaration-local `SlotSpec`, assertion-side participant designation, exact use, admissible use, or the defining or testing rule selected for the claim. Stable ordinary prose remains ordinary. A source tuple or argument place remains representation-side until an explicit correspondence to a declared `SlotSpec` is current.
 
-For unclear collective-work or methodology wording, use E.10:0.2c.7 for result, output, outcome or work product; :0.2c.7a for goal, purpose or Method concern; and :0.2c.13a for contribution. A.6.P recovers the predicate and participants; C.2.P handles an unresolved source/content/use distinction. Continue under the rule for that claim, including the conditional Method/Work branch below. Preserve clear ordinary or locally defined uses. Missing facts and an absent defining rule are different stops. Add a new restoration pattern only if §6 identifies a recurring question the existing methods do not answer.
+For unclear collective-work or methodology wording, use E.10:0.2c.7 for result, output, outcome or work product; :0.2c.7a for goal, purpose or Method concern; and :0.2c.13a for contribution. A.6.P recovers the predicate and participants; C.2.P handles an unresolved source/content/use distinction. Continue under the rule for that claim, including the conditional Method/Work branch below. Preserve clear ordinary or locally defined uses. Missing facts and an absent defining rule are different stops. For a recurring restoration Method, use §6 to locate or develop its full pattern.
 
 #### E.10.ARCH:3.1 - Method, work, and P2W claim-rule constellation in wording restoration
 

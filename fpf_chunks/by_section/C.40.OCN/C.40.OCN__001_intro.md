@@ -6,12 +6,12 @@ section_id: "C.40.OCN:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:intro — Intro"
-line_start: 96186
-line_end: 96191
+line_start: 103815
+line_end: 103820
 dependencies:
   - "A.15.9"
   - "C.11"

@@ -6,12 +6,12 @@ section_id: "C.36.MC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 102666
-line_end: 102679
+line_start: 112012
+line_end: 112025
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -27,7 +27,7 @@ keywords:
 | Anti-pattern | Repair |
 | --- | --- |
 | “The standard has stable editions, so the culture retains it.” | State the supported institutional value, participants, predicate, and interval. Withhold unsupported practitioner retention; investigate it only when a receiving use needs a worthwhile attainable inquiry. |
-| “Five novices used the cards, so the field adopted them.” | Keep the candidate/observed-practice branch, bounded claims, and local Work; leave wider recognition, selection, and retention open. |
+| “Training participants used the material, so the field adopted the method.” | Establish what the participants did and the status of the practice. Look separately for wider recognition, selection and retention. |
 | “The practice became mandatory, so everyone enacted a Method.” | Separate rule epistemes, organizational selection claims, training Work, individual Work and non-use, Method admission, and enactment. |
 | “The project designers may change practitioner choices.” | Name the assignment, permission, or authority predicate and the project subjects it permits them to change. |
 | “The later result proves our carrier change worked.” | Keep credible rival explanations and the claim's evidence limit. Select a discriminating inquiry only for a use that warrants it; use C.28 when a causal statement will be relied on. |

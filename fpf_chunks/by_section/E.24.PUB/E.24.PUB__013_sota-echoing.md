@@ -6,12 +6,12 @@ section_id: "E.24.PUB:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.PUB/E.24.PUB__013_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.24.PUB — Episteme Publication: Availability, Form and Carrier"
   - "E.24.PUB:11 — SoTA-Echoing"
-line_start: 132539
-line_end: 132574
+line_start: 142376
+line_end: 142411
 dependencies:
   - "A.6.3"
   - "A.6.3.RT"
@@ -52,7 +52,7 @@ The practical question is what an audience can obtain for a stated use, and whic
 
 For form-mediated availability, one and the same X must satisfy expression, bearing and form conformance. An adequate expression elsewhere and a different conforming expression on C do not establish that C makes E available. This shared witness is the binding that the two separate existential support claims leave open.
 
-A change of X or C gives a different exact occurrence. The broader claim survives when the permitted routes still cover the promised work for every required reader and time. Loss of one reader’s only permitted route breaks a guarantee to everyone even while others can still read. For a claim about an actual delivery or edit, identify evidence of that event.
+A change of X or C gives a different exact occurrence. The broader claim survives when the permitted routes still cover the promised work for every required reader and time, including any switch that readers or providers must make (§4.2.1). Loss of one reader’s only permitted route breaks a guarantee to everyone even while others can still read. For a claim about an actual delivery or edit, identify evidence of that event.
 
 The cost of the exact comparison is selecting the expression domain and equality, carrier identity, and relevant time interval before comparing publications. A continuing managed file and an immutable snapshot answer different identity questions. For ordinary use, the readable publication sentence suffices; recover this detail when its alternatives can change the answer.
 

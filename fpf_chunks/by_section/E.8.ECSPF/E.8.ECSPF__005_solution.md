@@ -6,12 +6,12 @@ section_id: "E.8.ECSPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ECSPF/E.8.ECSPF__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.8.ECSPF — Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification"
   - "E.8.ECSPF:4 — Solution"
-line_start: 110800
-line_end: 110862
+line_start: 120584
+line_end: 120646
 dependencies:
   - "A.19.ECS"
   - "C.25"
@@ -85,7 +85,7 @@ Carry the accepted specification through the pattern in practitioner order. “B
 | Protect a useful result from false improvement | `ProtectedTradeoffSet`. Include `DominanceOrComparisonRule` whenever the accepted specification declares a comparison rule. |
 | Continue, stop, or leave this evaluation | `StatusValueSet`, `StopOrReopenCondition`, `NeighborPatternExitSet`, `E22QuestionFrameUse` when selected, and `E23StartCondition`. |
 
-The fields may be expressed in plain language, tables, or worked cases, preserving the accepted `ResultRowShape` and any serialization required by the receiving use.
+Express the fields in the Solution in prose or tables. Preserve the accepted `ResultRowShape` and any serialization required by the receiving use. Show how an evaluator gets from the available evidence to a value and when it must remain open.
 
-Keep them close to the practitioner action they qualify. Do not hide required values in conformance rows, source notes, or review evidence.
+Place each rule where it affects the practitioner’s judgement. Where adjacent values are easy to confuse, use a worked comparison to make the distinguishing evidence easier to recognise.
 

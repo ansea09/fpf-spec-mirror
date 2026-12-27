@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:4"
 section_title: "Solution — preserve practical content across a representation change"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__005_solution-preserve-practical-content-across-a-representation-change.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:4 — Solution — preserve practical content across a representation change"
-line_start: 20730
-line_end: 20924
+line_start: 21622
+line_end: 21822
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,14 +55,18 @@ Start with the supplied target if there is one. Build or repair only what the in
 
 1. What does the user need to compare, inspect, traverse, calculate, communicate or replay? Can they read the notation?
 2. Locate the source. Recover the givens and unfinished work, including constraints, claims, commitments, uncertainties and references that matter. Keep unknowns visible.
-3. Choose a form and medium the user can work with. Establish how to form and read the expression. For a physical arrangement or learned representation, what makes a reading or comparison possible and warranted here?
-4. Arrange the parts for that operation. For example, make a shared element recognizable in two groupings or align signs with a time reference. Explain any unfamiliar use of position, timing or marks. See A.6.3.RT.OE for constructing the expression.
+3. Which operation could the user perform in a familiar form and medium? Work back from its result. What would the inputs have to mean for that result to answer the question? Can you obtain them from the source without already knowing the answer?
+4. Choose the form and medium. Arrange the inputs so the user can [recognise and combine them](https://fpf.tools/A.6.3.RT.OE:4.3). Show how to form and read the expression, including any unfamiliar use of position, timing or marks. For a physical arrangement or learned representation, what warrants the reading here?
 5. Compare with the source. What survived? What stands out, moved, disappeared or became harder to recover? Which apparent links did the representation introduce?
-6. Where a short trial can decide, perform the operation by the subject Method. Judge or repair the representation from the result.
+6. Follow the operation through to the conclusion or decision the user needs. For a general claim, show how it follows from the subject rules under the stated conditions. Where a trial can settle a remaining question about use, perform the operation under the conditions that matter. Which part of the arrangement helped or got in the way?
 7. Describe changes in the representation and reasoning medium where they affect use or invite a stronger reading.
 8. State the supported use. What might a reader plausibly infer from the source or the representation that would change their action without grounds? Where that risk matters, say where to stop or what to reopen and when.
 
 For a supplied target a grounded judgement can suffice. For a new one provide the target and its note. Credit the givens for preserved claims. A new finding about the same subject needs grounds in the construction, observation or argument that produced it.
+
+**What should I put together?** Trace a comparison back to where you had to search for its other term. Group the entries by the relation you used to find it. What else must match for the comparison to hold? Keep that condition with the entries. If finding the relation itself takes most of the work, [prepare the part that stays fixed across uses](https://fpf.tools/C.40:4.6). What change would require you to do it again?
+
+**Which way should I read the relation?** Suppose you know which outcomes each action could produce under which conditions. Group the entries by outcome, keeping their conditions. You can now look up candidate explanations of an observed result or means to a desired end. To guarantee the end in one step, return to the entries for each candidate action. Can you take it in time in every situation still possible? Must it finish with an acceptable result in each? A missing entry rules out a possibility only where the source is complete. If no single step suffices, [work back from what would let you finish](https://fpf.tools/C.39.INV:4.3).
 
 If the language cannot express a needed distinction, change languages or design signs and formation rules. Use A.6.0 for reusable terms and laws, A.6.1 to declare operations.
 
@@ -183,9 +187,11 @@ Both profiles retain the same EntityOfConcern. A correspondence by itself establ
 
 #### A.6.3.RT:4.4 - Recurring moves and useful deltas
 
-**Who chose the correspondence?** Follow one claim into the new form. For instance, what does a new edge mean and which way does it point? Does the source warrant that reading? If the target groups two items together, vary one feature it leaves out. Would a different grouping change a decision? Check which choices the instructions left open and what the performer did.
+**Who chose the correspondence?** Follow one claim into the new form. What does a new edge mean and which way does it point? Does the source warrant that reading? Hold the new representation fixed and vary [what it omits, including joint changes](https://fpf.tools/B.5.MR:4.2.2). Could the answer change? Check which choices the instructions left open and what the performer did.
 
 For example, one row per report may turn a second assessment into a second trial. If the next designer must regroup trials, recover which reports concern each trial (A.6.REL §4.2.1) and which features can affect the new test. A supplied table can already embody those choices. Trace a match back to the rule used and who chose it. For changing totals see C.29.1 §§4.4.1–4.4.2. For a change of notation or a diagram, show how to inspect an argument position or follow a dependency. Describe changes in salience, topology, apparent authority, calibration, interaction or use of signs where they affect the work.
+
+**What did I gain?** From the same starting material, can you [replace each new operation](https://fpf.tools/C.39:4.3.4.8) by familiar ones in the previous medium? If each replacement preserves what the user can observe, choose and do next, including on failure, you can reproduce any finite construction by replacing one step after another. The new arrangement may still help you discover the method or finish on time. Compare the work of finding, preparing, using and maintaining the inputs. A failed replacement identifies a step to investigate. Another way to the same result may remain.
 
 #### A.6.3.RT:4.5 - Preservation, loss, decode, and composition
 

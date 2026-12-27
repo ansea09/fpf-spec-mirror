@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.3.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.29.3 — Computational Realization"
-line_start: 75751
-line_end: 76103
+line_start: 79601
+line_end: 79965
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -79,15 +79,15 @@ Enter at an available contribution. A known device behavior can guide a revised 
 
 Which inputs are admitted? What must the receiver obtain from them?
 
-* An integer command may require the exact count, a physical reading an interval containing the computed value. In §5.1 the controller must deliver the count. Interpreting it as travel also requires the actuator’s motion model.
-* For continued interaction, which property must hold across histories? Concurrent admission can require a capacity bound at every intermediate state.
+* Does the receiver need an exact result, a guaranteed interval or a decision that holds throughout the interval? If a computed result guides a physical action, which relation connects that result to the effect (§5.1)?
+* For continued interaction, which property must hold across histories? Check whether the requirement applies at completion or at every intermediate state (§5.3).
 * For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. In learning or control, what accuracy does the next decision need?
 
 Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Choose additional tests by what they could change (C.11.DUA).
 
 #### C.29.3:4.2 - Construct input preparation
 
-Set the required input. Check what represents it. A signed field has a range, a voltage has units and a reference, a single stock of three exclusive cards differs from two such stocks. Recover the initial state for relative inputs.
+For each input, derive the system states you can prepare from the controls and starting conditions. Include finite range, reference point, units and uncertainty. Can two required inputs leave the executor in the same state with the same remaining information? To guarantee the result, an action based on that information must serve both. Apply [C.29 §4.1.2](https://fpf.tools/C.29:4.1.2) to the whole group. Which distinction must reach the executor, and by when?
 
 If the input cannot be set, change the encoding, apparatus, admitted inputs or computation. Splitting a large integer works only if execution preserves the composition. Express rounding and other losses in the quantity at issue. Stop at a sufficient bound. Identify the lost distinction before buying precision.
 
@@ -95,9 +95,9 @@ If the input cannot be set, change the encoding, apparatus, admitted inputs or c
 
 Which circuit, interaction or procedure leaves the state needed next (A.3.3, A.6.1 §4.6)?
 
-* **Several actions.** A card can be reserved before entry or outstanding after exit. Include such states or justify ignoring them.
-* **Shared state.** Prevent overlapping admissions on one card by exclusive use of a common stock or disjoint allocations.
-* **Repetition.** Check order, completion and reset. Completed relative increments can add. Repeating an absolute target usually asks for it again.
+* **Several actions.** Mark the last state before commitment and the first one with the intended effect. Between them, what else can happen? Include intermediate states whenever another action can use, interrupt or depend on them.
+* **Shared state.** To enforce a fixed capacity, issue at most one exclusive claim per unit. Require a distinct claim for each unit in use and release it only after use ends or the reservation is cancelled before use. Issue claims one at a time from a common stock or allocate disjoint stocks. At any instant, units in use are bounded by claims outstanding, including those reserved or awaiting release. To establish service as well as this bound, show how the next user can obtain a claim in time.
+* **Repetition.** Compose the actual state changes in order. For an additive effect the completed increments sum. An operation that sets a target can leave it unchanged on repetition. Check interruption, completion and reset before substituting a sequence for one operation.
 * **Physical evolution.** Choose preparation, controls, interval, readout and, where needed, a temporal model. A sampler may need stationarity, an estimator a transient.
 
 **Can we start before we know the whole input?** [Bring the requirement back](https://fpf.tools/C.39:4.3.4.4) through the actual device. For a guarantee, work back from completion. Where the performer cannot yet distinguish histories, seek one command covering them. After it, can the performer still finish within the limits, whatever happens? At each choice group all histories still possible by what the performer can then tell, including earlier information still accessible (C.43 §4.3). If histories merge, reconcile earlier plans. Can one executable rule still secure completion? A command can leave several possible states. Separate successes may rely on unavailable information. For a statistical target derive the distribution or statistic the rule produces (§§4.4–4.5).
@@ -108,23 +108,25 @@ Issue increment `x` from A, learn the exact sum `r` required from the two increm
 
 Allow one indexed lookup per pair. With integers and fixed B the full interval L through U, intersect A with `[max(R) − U, min(R) − L]`. The bounds come from the largest and smallest targets (§5.1).
 
-**Does the order matter?** For targets 1 and 3 and optional increments 1 then 2, issue 1 first. In reverse order 2 precludes 1 and 0 precludes 3. Learn the target earlier or change which increment is available first. Delegating the same early choice cannot help without better information or means.
+**What must reach the participant issuing the second command?** Suppose the final sum must be exact. The effect of the first command may still be uncertain. In each case find what it will have contributed by the required finish, even if some of it comes after the second command. Assume that contribution is independent of the second choice, the effects add and the second increment is applied exactly once. Subtract the contribution from the required sum **in that case**. Cases requiring different remainders need to be distinguishable in time. If the remainder is the same, and the performer can issue and complete it in every case, that one increment gives the required sum. We can therefore sometimes leave **both** the total requested and the first contribution uncertain. For a tolerance, [look for a common increment](https://fpf.tools/B.5.MPC.IC:4.4) in the ranges of remainders. If one command sets a value, check which earlier effects it replaces. If the device can do either, [who selects the command, and what must the signal carry](https://fpf.tools/B.5.MPC.IC:4.3)?
 
-**Who can issue the command?** Even for an attainable amount, different packing lists with identical totals may require naming different indivisible lots. Can the holder of the list select and reserve them on request? Check authority and availability. To credit a dispatch, trace the lots actually sent.
+**Does the order matter?** If you can change the order, repeat the test with the commands available at each decision in the new order. Even when completed additions commute, an early commitment must leave every required remainder attainable. If the report identifies the required remainder, issue that one. Otherwise check for a single feasible command that works in every case still possible on that report. If no first command leaves every required remainder attainable, could you learn the target earlier or change the operations available at either step (§5.1)?
+
+**Who can issue the command?** Does an instruction name an amount or commit specific units? For indivisible lots, find who can identify and reserve the actual lots in time. If someone else could act on a request for the amount, check what they can tell apart then and their authority to choose. Delegating the same choice leaves an impossibility intact if it changes neither the available information nor what can be done in time. To credit execution, trace what actually moved (§5.4).
 
 #### C.29.3:4.4 - Construct result interpretation
 
-Which indication is available? Derive its scale, reference, timing and aggregation from the execution. In §5.2 one volt means ten units at input and twenty at output. For an estimate from several readings include their dependence.
+**Construct the readout.** Express the available indication in terms of the prepared inputs, the system’s operation and the time of observation. Now express the requested answer through that indication. If the indication equals a known nonzero multiple of the answer plus a known offset, subtract the offset and divide by the multiplier. Divide the indication’s absolute error bound by the multiplier’s magnitude too. An uncertain multiplier or offset requires the range of answers compatible with them together ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)).
 
-Which outcomes still look alike? Unavailable cards bound occupancy. Acknowledgment can establish command receipt while leaving completion open. Use a bound when it settles the question. For measurement (C.16), account for consequential loading, calibration, resolution and disturbance.
+If several outcomes still look alike, keep what follows across them all. With one claim per unit in use, subtract the number of claims reserved or awaiting release from all outstanding claims to obtain current usage. Without that adjustment, the total gives an upper bound. Receipt of a command leaves completion open unless the mechanism connects the two. Account for loading, resolution, disturbance and dependence among readings (C.16).
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 
 Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For an invariant check the initial state and preservation at every step. Propagate approximation errors into the receiving quantity.
 
-For a binary sampler targeting probability 0.5, suppose under the intended preparation the probability lies between 0.49 and 0.51. Then the discrepancy is at most 0.01, within tolerance 0.02. Estimating it from draws needs sampling assumptions and an uncertainty calculation.
+For a probability requirement, identify the event in the interpreted output and derive which execution histories produce it. Sum their probabilities for a finite set of histories. Compare that probability or a bound with the target and tolerance. Estimating it from observations requires sampling assumptions and an uncertainty calculation.
 
-**Check joint behavior.** For two independent fair bits, unequal outputs have probability 1/2. Returning one fair bit twice gives zero, despite each output being fair. Two independent fair draws restore probability 1/4 for each pair. Check that the device supplies that relationship.
+**Check joint behavior.** When the result depends on several outputs, derive the chance of each relevant combination from their joint law. For a finite sequence of discrete outputs, multiply the probabilities conditional on the preceding values along each possible path. Replacing these by the separate probabilities requires independence or a proof that the substitution preserves the result. To test whether the separate laws suffice, keep them fixed. Can two permitted ways of producing the outputs give different probabilities for the required event (§5.4)?
 
 Choose a distinguishing case where competing accounts differ, such as a range endpoint, initial state, overlap or readout error. One permitted execution confirmed outside tolerance refutes a universal guarantee. For a distributional guarantee use the probability law. Two differing draws alone settle neither fit nor failure.
 
@@ -146,7 +148,7 @@ Recheck dependent uses of the changed quantity, meaning or condition. Retain res
 
 Give the usable realization and the conditions that make its result interpretable. For an execution order, prepare the specified input, perform the operations and return the interpreted result. When designing continuing service, establish how preparation, operation and readout remain available across the admitted histories and how service can resume within the promised time. When entrusted with operating it, use the available observations to act or secure the required response from its responsible operator in time. Establish whether the promised behavior continued or was restored. A claim about service already provided needs evidence from the period concerned. A question confined to the design can be settled from its operating conditions.
 
-When it matters who made a choice, trace it back through the calculation (A.15 §4). Who supplied the physical relation? Who chose the computation, who ran it, and how did the result enter the command that was issued? For example, a service can compute a count from a wheel radius supplied by its caller. The count alone leaves open who established that radius and whether the controller used this reply or a value it already held.
+When it matters who made a choice, trace it back through the calculation (A.15 §4). Who supplied the physical relation? Who chose the computation, who ran it, and how did the result enter the command that was issued? If a performer could have got the same result another way, what evidence would tell you which route they used (§5.1)?
 
 A conditional design can finish before a device is built. An observed execution can establish a result under its conditions. An identified incompatibility can stop an unsuitable implementation and open another. Further information or assurance is obtained when the receiving use requires its contribution.
 
@@ -156,7 +158,7 @@ These constructed cases expose different realization failures. They establish co
 
 #### C.29.3:5.1 - Carry a calculated count through a finite command interface
 
-A robot's supplied motion model uses rolling without slip, effective wheel radius 0.05 m, ten motor revolutions per wheel revolution and one thousand commanded increments per motor revolution. Positive motor increments produce forward travel. Successful execution completes the requested relative increment.
+The controller has to deliver the requested count. To interpret that count as travel we need a motion model. A robot's supplied motion model uses rolling without slip, effective wheel radius 0.05 m, ten motor revolutions per wheel revolution and one thousand commanded increments per motor revolution. Positive motor increments produce forward travel. Successful execution completes the requested relative increment.
 
 For a requested distance d, calculate and round:
 
@@ -191,6 +193,10 @@ The required totals are 63,662 and 64,961. Repeating a rounded one-metre count f
 In §4.3.1 both A and B are the integers from 1 through 32,767. The radius report identifies the required count in R. For a total of 64,961 the first command must supply at least 64,961 − 32,767 = 32,194 increments. For 63,662 it must supply at least 30,895. Any first count from 32,194 through 32,767 leaves a positive remainder that fits in both cases. For example, send 32,194. When the report arrives, subtract that count from the required total. Send 31,468 for the larger wheel or 32,767 for the smaller one.
 
 Now suppose that with either wheel the report might arrive only after the second command is due. In its absence, the same two commands would have to produce different totals. That guarantee is impossible under these assumptions. An earlier report, a local way to identify the wheel or a change to the permitted procedure would reopen the calculation.
+
+**Reverse the order.** To see why the first commitment matters, suppose the required total is 1 or 3 counts. The controller learns the total after the first opportunity to act and before the second. It can issue or skip a one-count increment at the first step and a two-count increment at the second. Issue 1 first. Skip the second increment for 1 and issue it for 3. Reverse the available increments. Issuing 2 now rules out 1, while skipping it rules out 3. Both totals are possible with either order if the target is known at the start. Section 4.3.1 asks what remains possible on the information actually available.
+
+**Who did the calculation?** Suppose a service computes a count from a wheel radius supplied by its caller. The count alone leaves open who established the radius and whether the controller used this reply or a value it already held. Look for the measurement and for the controller’s record of the value it used (§4.7).
 
 The result is a command procedure with a stated input range and composition rule. To assess travel, determine whether the commands were completed and use a measurement or physical relation that accounts for consequential slip and effective radius.
 
@@ -259,6 +265,12 @@ A second entrance can share the same stock or receive a partition of it, such as
 Partitioning can cause waiting at one entrance while a card is free at the other. Moving an existing free card preserves the total; creating another accepted card changes it. This separates the capacity property from the additional question of useful service across entrances.
 
 The result is a conditional admission arrangement, its preserved bound and an occupancy bound derived from the free stock. The administrative method supplies controlled entry, exclusive possession and return. The mathematical construction makes explicit which physical and procedural properties the computation consumes.
+
+#### C.29.3:5.4 - What the separate results leave open
+
+**Where should we choose the lots?** Two packing lists can have the same total and name entirely different lots. If the lists have no lot in common and the sender cannot tell which list applies, the sender cannot reliably name even one lot. Can the sender request the amount and leave the selection to a storekeeper who can see the list? That works only if the storekeeper can reserve and dispatch suitable lots in time and the agreement allows that choice (§4.3.1).
+
+**Did the sampler supply the required pair?** We need two independent fair bits. They differ on two of the four equally likely pairs, giving a probability of one half. Reporting the same fair bit twice produces two individually fair outputs that never differ. Testing each output separately would miss the failure. Return to §4.5 to derive the probability for the joint event.
 
 ### C.29.3:6 - Bias-Annotation
 

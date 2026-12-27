@@ -6,12 +6,12 @@ section_id: "A.6.B:14"
 section_title: "Source contributions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__016_source-contributions.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:14 — Source contributions"
-line_start: 17009
-line_end: 17014
+line_start: 17531
+line_end: 17536
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -76,7 +76,7 @@ keywords:
 
 ### A.6.B:14 — Source contributions
 
-A.6:11 gives the source contributions and their limits. Effects and handlers distinguish declared operations from handler semantics; contract and behavioral-subtyping work supplies preservation questions; session types supply protocol-specific conditions. ISO/IEC/IEEE 42010 supports concern-oriented descriptions and correspondences. OpenTelemetry and SRE distinguish the observations available from the service property being examined; Cedar gives an explicit rule-evaluation and decision construction.
+[A.6 §11](https://fpf.tools/A.6:11) compares handlers, contracts, interaction protocols, views, observations and authorization. Use those comparisons for the question each can settle. A handler may implement an entry check without anyone having promised to enforce it (§8.2). An account organized by concern, as in ISO/IEC/IEEE 42010:2022 §5, can still conflate an admission rule and its application. Use §4.4 to trace each to its grounds even when both appear in one view.
 
-FPF uses these contributions to organize boundary claims. The four jobs, their FPF placements and §6.4's dependency rules are the construction explained here. In particular, provider duties require their governing normative source or individual instituting basis, and replayable evidence-provenance accounts use A.10. A source's typing or telemetry guarantees retain their own stated scope.
+**Can the measured service level settle compliance?** Adopt the [Google SRE Workbook’s latency comparison](https://sre.google/workbook/implementing-slos/) by the fraction faster than a threshold. For the rank definition in §8.4.3 it settles the same comparison if the population and strict limit agree. A reported percentile alone hides coverage. [OpenTelemetry, Summary](https://opentelemetry.io/docs/specs/otel/metrics/data-model/#summary-legacy) warns of limits to merging quantile summaries. Check coverage and recover counts for disjoint groups under one definition ([A.6 §4.1.1](https://fpf.tools/A.6:4.1.1)). Reopen the inference when the filter, timing convention, definition of rank or promise changes. The extra evidence may be unnecessary for reporting the sample itself. The four claim jobs and §6.4’s rules for relating their grounds are FPF’s contribution. Use A.10 when the evidence must be traceable to its use.
 

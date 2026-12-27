@@ -6,12 +6,12 @@ section_id: "C.27.TA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__007_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:5 — Archetypal Grounding"
-line_start: 71940
-line_end: 71985
+line_start: 75188
+line_end: 75241
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -47,6 +47,8 @@ keywords:
 
 #### C.27.TA:5.1 - Release Cadence
 
+“Run a review every Friday while this plan applies” states the intended workshop rhythm. To establish what actually happened, find the relevant dates and occurrences. Apply [§4.4](https://fpf.tools/C.27.TA:4.4) to a release cadence.
+
 Suppose R14 comprises four full reporting weeks, Monday through Sunday. Operations needs at least one release in each week. Four dated release events, one in each week, establish that requirement for R14. A total of four alone establishes an average of one per week and leaves their distribution open. A week with no releases defeats the weekly requirement. A blank in a log establishes that absence when the log covers every release in the week.
 
 A support agreement might instead limit the elapsed time between releases to seven days. Consecutive releases on Monday of one week and Sunday of the next meet the one-per-week requirement for those two weeks while leaving thirteen days between releases at the same hour. Two log entries thirteen days apart leave room for intervening releases. To report a breach, establish an interval longer than seven days with no release. A series of confirmed releases spaced at most seven days apart can show coverage even if additional releases went unrecorded. Include releases on either side of R14 when the agreement covers gaps crossing those boundaries.
@@ -56,6 +58,10 @@ A support agreement might instead limit the elapsed time between releases to sev
 A benchmark comparison uses a model report from April and a competitor report from June.
 
 Identify what each report needs to be current about for the comparison, the relevant date or edition, and any period over which validity is claimed. April versus June publication dates alone establish neither staleness nor comparability. If no currentness basis is available, retain only the supported dated-report claim. `G.9` and the applicable source, evidence and benchmark patterns govern the separate parity, provenance and reliance questions.
+
+**Which update matters now?** An observation made and reported at noon arrives at 12:08. One made and reported at 12:03 arrives at 12:05. At 12:09 the report received a minute ago describes a nine-minute-old observation. The observation in the earlier arrival is six minutes old. If the first observation supports the limit for twelve minutes from noon and the second for seven minutes from 12:03, the older one covers three minutes ahead and the newer only one.
+
+**Can we rely on the two updates together?** In a separate arrangement a dispatcher must decide at 12:10. One report is usable from 12:08 through 12:10, the next from 12:10 through 12:12, except that both windows can shift together by up to one minute either way. Both endpoints count. The service automatically supplies a valid report whenever either works. No fixed report suffices. With a late shift the dispatcher needs the first, with an early shift the second. Can the first expire too early and the second start too late? That would require the same shift to be both early and late. The two reports together suffice. If the first window could shift earlier while the second shifts later, that guarantee would be lost. With either arrangement return to [§4.5](https://fpf.tools/C.27.TA:4.5) if the dispatcher must name the source before learning the shift.
 
 #### C.27.TA:5.3 - Architecture Recovery Timing
 
@@ -82,6 +88,8 @@ TemporalAspectStatementClaimContent:
 ```
 
 #### C.27.TA:5.4 - Work Rhythm
+
+“Each approval follows its corresponding review” states relative order even without a calendar date ([§4.1](https://fpf.tools/C.27.TA:4.1)). A deadline adds a different constraint.
 
 A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same submission from receipt through the handoff to the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first stage starts at submission, each stage takes at most one elapsed day, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the agreed submission and delivery times can give the duration directly.
 

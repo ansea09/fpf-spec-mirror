@@ -6,12 +6,12 @@ section_id: "E.9.DA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9.DA/E.9.DA__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.9.DA — Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)"
   - "E.9.DA:4 — Solution"
-line_start: 111420
-line_end: 111719
+line_start: 121204
+line_end: 121503
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -45,7 +45,7 @@ A reusable coordinate result can exist without a semantic Method, A.6.1 applicat
 
 For each claimed assessment Work, establish its occurrence, enacted Method and interval under A.15.1 and the A.13 grounds for its performers at the scale asserted. A service can perform the assessment as a whole. When several contributors acted, distinguish their actions in one assessment from separate assessments whose results support the conclusion together. Add an A.6.1 application only when the claim uses an independently declared operation and its obtaining application. Establish any relation between application and Work separately. Use F.6 only when the result needs precise assignment-bound attribution.
 
-Before assigning coordinates, make one bounded search for an important question the DRR omitted. Inspect the governed problem, the problem-owning practice, current sources, the strongest live alternative, failure and recovery cases, and direct consumers. If an omitted question would change the answer, architecture, source use, consumer obligation, first drafting action, or stop, return it as a substantive finding before completing the coordinate judgement.
+Before assigning coordinates, make one bounded search for an important question the DRR omitted. Start with a decision the recipient was promised. Hold the proposed answer fixed and vary a condition within that promise. Could the earlier and proposed grounds now warrant different actions, or the same action for different reasons? What would the recipient need to tell which grounds still hold? Inspect the governed problem, the problem-owning practice, current sources, the strongest live alternative, failure and recovery cases, and direct consumers. If an omitted question would change the answer, architecture, source use, consumer obligation, first drafting action, or stop, return it as a substantive finding before completing the coordinate judgement.
 
 In either branch, distinguish the checked DRR, evaluation specification, action or Work, application, result, record, evidence use, status use, authority, and later repair. A compact result can omit identities its receiving use does not need. A claim that asserts Work must still establish the facts required for that Work.
 
@@ -194,7 +194,7 @@ Once the evaluator has seen the result, they may not lower a floor, narrow the u
 
 #### E.9.DA:4.4 - Required decision-adequacy coordinates
 
-Before assigning values, run the bounded omitted-question search from §4. Ask whether the DRR omitted an important question that would change its answer, content architecture, source use, consumer obligation, first drafting action, or stop. Inspect only enough of the governed problem, problem-owning practice, current sources, strongest live alternative, failure and recovery cases, and direct consumers to answer that question.
+Use the bounded omitted-question search in §4 before assigning values. Inspect enough of the original problem and its uses to establish what the decision must cover. Reuse that finding across the affected coordinates.
 
 If the search finds an important omitted question, state it as a substantive finding before closing the coordinates. Reassess each affected decision, architecture, source-use, actionability and boundary coordinate under its value rule, keeping the required use fixed. When the search finds no such question, an ordinary clean review needs no separate ledger. A reusable result records the checked basis and clean disposition its named reliance needs.
 

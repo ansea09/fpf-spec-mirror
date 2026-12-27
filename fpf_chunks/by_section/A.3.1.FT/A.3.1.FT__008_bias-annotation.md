@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__008_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:6 — Bias-Annotation"
-line_start: 12154
-line_end: 12165
+line_start: 12512
+line_end: 12523
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

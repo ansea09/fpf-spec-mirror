@@ -6,12 +6,12 @@ section_id: "C.25:13"
 section_title: "Decision Test: Single Characteristic or Bundle?"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__014_decision-test-single-characteristic-or-bundle.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:13 — Decision Test: Single Characteristic or Bundle?"
-line_start: 69690
-line_end: 69705
+line_start: 72560
+line_end: 72577
 dependencies:
   - "A.15"
   - "A.18"
@@ -37,15 +37,17 @@ keywords:
 
 ### C.25:13 - Decision Test: Single Characteristic or Bundle?
 
-For the intended use, hold the proposed reading fixed and vary an admissible condition. Could it change the decision? A different use may require different contributors.
+Write the quality question the recipient must answer. Compare admissible arrangements that agree on **all** the information you propose to keep. Could the answer or required justification change? If so, find a feasible difference that explains why and retain a means of recognizing it. If the change matters only to another use, keep the narrower claim. To show sufficiency, derive the answer from the retained contributors and the conditions the recipient can rely on.
+
+Vary linked contributors together when the arrangements require it. Two measures may determine each other. Varying either alone is then impossible, yet losing both can erase the only way to tell success from failure. Try each further omission with previous omissions still in effect.
 
 #### C.25:13.1 - Use one `U.Characteristic` when
 
-One measurable aspect on one scale carries the conclusion for the fixed bearer, scope and conditions. No separate certification, mechanism or other check enters that conclusion. For example, a latency percentile can settle the specified response-time question for a fixed window.
+One measurable aspect on one scale carries the conclusion for the fixed bearer, scope and conditions. No separate certification, mechanism or other check enters that conclusion.
 
 #### C.25:13.2 - Use a `Q-Bundle` when
 
-A second measure, a scope to verify, a required mechanism, a status or a qualification window can independently change the conclusion. State how. A score that hides which component failed may be inadequate for deciding a repair.
+Several contributors must remain recoverable together. State how their combination changes the conclusion. A score settling acceptance can still hide which component failed and what can be repaired.
 
 #### C.25:13.3 - Borderline cases
 

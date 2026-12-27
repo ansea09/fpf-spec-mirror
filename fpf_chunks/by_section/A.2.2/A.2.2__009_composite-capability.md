@@ -6,12 +6,12 @@ section_id: "A.2.2:8"
 section_title: "Composite Capability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__009_composite-capability.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:8 — Composite Capability"
-line_start: 6122
-line_end: 6138
+line_start: 6404
+line_end: 6411
 dependencies:
   - "A.1"
   - "A.15"
@@ -34,18 +34,9 @@ keywords:
 
 ### A.2.2:8 - Composite Capability
 
-A composite system may have a capability that none of its parts has alone. Treat the composite as the holder.
+Treat the composite system as the holder when the claim concerns what it can do as a whole. Work back from its result to the contributions, their timing and the conditions of their coordination (§3). A composite can have an ability that no part has alone.
 
-```text
-CapabilityStatement:
-  holder: Cell_3
-  canDo: place 12 PCB per minute
-  envelope: feeder, vision, head, controller, and operator conditions
-  measures: placement tolerance, throughput, fault rate
-  actualCondition: the claimed component configuration and calibration state
-  qualificationPolicy: rely on the supporting assessment only within its declared validity
-  dependencyNotes: feeder and vision subsystem conditions
-```
+**Where could the claim fail even if every part meets its terms?**
 
-The claim is about `Cell_3`. Justify its attained bounds under the stated component and coordination conditions; component claims alone do not establish the composite's ability. A changed dependency can reopen that claim even while each component retains its own qualified ability.
+Trace what each part supplies through the next use. Find any permitted combination that defeats the whole, or show why the contributions suffice together. A changed dependency can reopen that conclusion even when every component retains its qualified ability (§6.1).
 

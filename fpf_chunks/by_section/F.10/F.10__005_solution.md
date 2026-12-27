@@ -6,12 +6,12 @@ section_id: "F.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:4 — Solution"
-line_start: 137588
-line_end: 137758
+line_start: 147444
+line_end: 147616
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -45,7 +45,7 @@ keywords:
 
 **Start with the decision the status will inform.** Check whether the rule already specifies the subject, the cases to include, the period and the result to use. Where a choice remains, ask what could change the decision while the displayed value stayed the same. Find the rule that connects the result for that subject to the status the recipient wants to use.
 
-**Find out how the condition entered the work.** If someone requested a feature, ask what they hope to do with it. What would prevent that use without the feature? What else could serve the purpose? As the intended use changes, check which predictions about the design still hold (E.10:0.2b.1).
+**Find out how the condition entered the work.** What does the requester hope to do? What would prevent that use without the requested feature? What else could serve the purpose? When designing behaviour, [express the intended use in a test programme](https://fpf.tools/SYSE.2:4). The test says what to expect under given conditions. Whether it captures the use is a hypothesis. Check it again as the use changes (E.10:0.2b.1).
 
 **What follows if the condition fails?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
 
@@ -65,7 +65,7 @@ A project may define local sublevels or labels, but each label resolves under on
 
 For an earlier `RequirementStatus` entry, identify the subject, the period and the rule used at the time. Use `ClauseStatus` for a status assigned to an identified clause. If the entry reports what a device can do, keep that engineering result. Check whether anyone also used it to evaluate a clause.
 
-A register headed *requirements* may mix requests, forecasts, physical limits and clauses. For each entry ask which question the recipient can answer from it. A measured limit can settle feasibility. To report a waiver, identify the clause, who could grant the exception, and what the exception covers. The physical limit still constrains the design.
+A register headed *requirements* may mix requests, predictions, tests, physical limits and clauses. Ask separately what behaviour was expected, what anyone undertook to do and what happened. A measured limit can settle feasibility. To report a waiver, identify the clause, who could grant the exception and what it covers. The physical limit still constrains the design.
 
 #### F.10:4.2 - Status value, use occurrence, assertion, and display
 
@@ -148,8 +148,8 @@ These are relation positions, not system-role-kind qualifier slots, a record sch
 
 1. `Observed` — seen or recorded once under declared observation conditions.
 2. `Measured` — supported by a declared measurement method, model, calibration basis, value, and uncertainty.
-3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Two experts can independently interpret one temperature record. That gives two judgements about one observation.
-4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence. Two modes of one instrument may vary the conditions while retaining the same observer.
+3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Trace each conclusion back to the observations it uses. Establish independence at the point where the claim needs it (§5.2).
+4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence.
 5. `Refuted` — counter-evidence defeats positive evidential standing inside the same scope and window.
 6. `Inconclusive` — available input results and evidence-use relations are insufficient or mixed for the target claim.
 
@@ -210,5 +210,7 @@ Keep three questions separate:
 
 A standard-approved method description may be admissible for selection under that profile. It does not show that the method was enacted or that a runtime clause was satisfied.
 
-Check which input the evaluation rule calls for. An evaluator can use runtime measurements directly when they provide the specified evidence. When the evaluator relies on a status assigned to that evidence, check the interpretation of the status under §4.6. For approval of a method, passage through a gate or release of a product, consult the rule governing that decision.
+Check which input the evaluation rule calls for. Use runtime measurements directly when they meet the rule. If the evaluator relies on a status, check its interpretation under §4.6.
+
+**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. Keep only combinations compatible with each other and with the evidence of how the rule was applied. If none fit, resolve the conflict. Otherwise report what follows in every remaining case. Where the answers differ, seek the evidence that would distinguish them. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
 

@@ -6,12 +6,12 @@ section_id: "C.21:4"
 section_title: "Solution — Discipline Health Characterisation (DHC)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__006_solution-discipline-health-characterisation-dhc.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:4 — Solution — Discipline Health Characterisation (DHC)"
-line_start: 66806
-line_end: 66886
+line_start: 69600
+line_end: 69686
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -80,11 +80,11 @@ Every persisted, compared, aggregated or published C.16 measurement coordinate m
 
 Each bullet below names one exact Characteristic and Scale family. A DHC use selects only the coordinates needed by its question.
 
-1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once (§6.1). Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims.
+1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once. Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims. To assess the ability to reproduce a body of work, turn the question around. Hold the team fixed across the claims, with the preparation and help its proposed work allows. Count the teams meeting the joint requirement. If only the success count per claim survives, [C.2.2 §4.3.1](https://fpf.tools/C.2.2:4.3.1) gives the possible and guaranteed numbers meeting a threshold and the further information needed to nominate a team. That calculation requires a common set of teams and tests with binary outcomes. An unattempted replication can leave the outcome open.
 
 2. **FormalRecognitionStatus** — nominal by default. Values such as `none`, `draft`, `approved`, `withdrawn`, or another lifecycle vocabulary belong to one named standards body and exact status scheme. Use an ordinal only when that scheme itself supplies a lawful order. There is no general `de facto < de jure` ladder and no default health polarity.
 
-3. **PracticeAdoptionRate** — ratio in `[0,1]`, Unit `adopting_units/eligible_units`, for a nonempty eligible population. Identify the eligible units and state which units enter each reported denominator. Give the adoption criterion, window and treatment of partial adoption. With incomplete observations, distinguish confirmed adopters, confirmed non-adopters and units whose status is unknown. A rate calculated over respondents answers a question about those respondents. To estimate adoption across the eligible population, account for how units were observed and what is known about the others.
+3. **PracticeAdoptionRate** — ratio in `[0,1]`, Unit `adopting_units/eligible_units`, for a nonempty eligible population. Identify the eligible units and state which units enter each reported denominator. Give the adoption criterion, window and treatment of partial adoption. With incomplete observations, distinguish confirmed adopters, confirmed non-adopters and units whose status is unknown. A rate calculated over respondents answers a question about those respondents. To estimate adoption across the eligible population, account for how units were observed and what is known about the others. For a threshold of `t` adopters, count confirmed adopters `a` and unresolved units `u`. The threshold holds if `a ≥ t` and fails if `a + u < t`. Otherwise both answers remain possible if the unresolved statuses are unrestricted. Where status can be recovered, update both bounds after each inquiry and stop when either settles the question. Shared constraints can settle it earlier.
 
 4. **AlignmentDensity** — ratio; Unit `obtaining_relations/100_compared_cells`. For `c > 0` compared F.17 cells and `r` distinct obtaining directed F.9 relations in that set use `100r/c`. For each counted relation, state its orientation and admitted-use qualifier; keep observed loss in its evidence account, separate from any bounded-use claim under section 4.2. A higher value means denser declared alignment for that set; any preferred health band needs a receiving criterion, using G.4 when formal acceptance is selected.
 
@@ -96,9 +96,11 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and segmentation into a nonempty set of claims. It measures support-anchor density, not claim size. It has no universal monotone health polarity.
 
-9. **TraditionShareEntropy** — one exact entropy Characteristic and Scale, with log base, normalization, category set, and population fixed. For normalization by the logarithm of the number of categories, require at least two. Higher entropy means greater dispersion on that scale. Any desired band is separate.
+9. **TraditionShareEntropy** — How uncertain is the tradition of one randomly selected contribution? For mutually exclusive, exhaustive categories with shares `pᵢ`, average the information `−log₂ pᵢ` over the draw. This gives Shannon entropy `−Σ pᵢ log₂ pᵢ` bits over positive shares. For a fraction of the maximum divide by `log₂ K` for a fixed set of `K > 1` categories. Hold the population definition, categories, log base and normalization fixed. Higher entropy means greater dispersion on that scale.
 
-10. **TraditionShareConcentration** — HHI or another exact concentration Characteristic, normally ratio in `[0,1]`; higher HHI means greater concentration on that measure. Entropy need not fall when HHI rises (§6.4). Do not place it in the entropy field. `1 - HHI` may be introduced only as an explicit transformation to a separately declared receiving Scale. Comparing that result with normalized entropy still requires an explicit common comparison rule.
+10. **TraditionShareConcentration** — How often will two independent draws from the same distribution come from the same tradition? They both come from category `i` with probability `pᵢ²`. Sum over the disjoint possibilities for a match to obtain the Herfindahl–Hirschman index `HHI = Σ pᵢ²`. Its complement `1 − HHI` measures the probability of different traditions. Name the chosen Scale and direction. An alternative concentration measure needs its own definition. A preferred band for either question and a rule for comparing answers across measures require separate grounds.
+
+    A large share contributes quadratically to matches. A very small share contributes little to matches but can have high information per occurrence. In fact both HHI and entropy can rise. Take shares `a > 2b > 0` and an empty category. Move `2ε < b` from the smaller share, half to the larger and half to the empty category. Expanding the squares gives an increase of `2ε(a − 2b) + 6ε²`. The changes in entropy from the two occupied categories are bounded in magnitude by a constant times `ε` for sufficiently small transfers, since their slopes stay finite. The gain `−ε log₂ ε` from the new category then outweighs both. See §6.4 for a finite change.
 
 #### C.21:4.1a - Engineering-grade extension Characteristics
 
@@ -118,6 +120,10 @@ When either extension is active, explain the claim kind or use boundary and the 
 4. **Cross-scale transformation.** A conversion, normalization, distance, or aggregate names its exact Method, Scale, legal operation, and loss or uncertainty. No common scale is inferred from similar labels.
 5. **Freshness.** A persisted or reused coordinate carries its observation window and applicable currentness rule. Staleness leads to the receiving pattern's degrade, abstain, or reopen result; it does not rewrite the historical measurement.
 6. **Target bands.** “Target-is-best” is not “higher-is-better.” A comparison to a band uses an explicit distance-to-band rule and keeps the receiving acceptance criterion separate from the raw reading.
+
+**Did practice change within the field?** A pooled rate can rise when work shifts toward traditions with higher rates. Split the eligible work into disjoint groups covering the field under the same definitions in both periods. Write the pooled rate in each period as the sum of the group rates multiplied by their shares of the denominator. To ask how the later rates would fare on the earlier mix, weight both sets of rates by the earlier shares. The difference is the contribution of changing rates on that mix. The remaining difference comes from changing the shares at the later rates. A group with a positive reference share and no later observation leaves the first comparison open unless other evidence or a bound suffices.
+
+If the decision concerns the field as it now operates, retain the effect of the changed mix. If it concerns where the exchange between knowledge and practice broke down, locate which work stopped drawing on a claim or stopped returning evidence for its revision ([C.20 §4.5](https://fpf.tools/C.20:4.5)). Neither rate comparison identifies a cause.
 
 | Scale family | Lawful ordinary operations | Prohibited shortcut |
 | --- | --- | --- |

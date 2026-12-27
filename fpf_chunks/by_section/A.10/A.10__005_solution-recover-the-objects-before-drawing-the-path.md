@@ -6,12 +6,12 @@ section_id: "A.10:4"
 section_title: "Solution — recover the objects before drawing the path"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__005_solution-recover-the-objects-before-drawing-the-path.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:4 — Solution — recover the objects before drawing the path"
-line_start: 29265
-line_end: 29539
+line_start: 30544
+line_end: 30811
 dependencies:
   - "A.10"
   - "A.13"
@@ -133,6 +133,8 @@ Source availability and source currentness are distinct. Record issue/effective 
 
 Actual reliance requires one premise, reference, decision-use, operation-argument, or other direct relation to the relied-on episteme. When that reliance is also claimed as dated `U.Work`, recover the Work independently. Storage, indexing, citation, graph membership, visibility, or co-location establishes neither reliance nor performed Work.
 
+**Which input contributed to this result?** Work back from the part of the result in question. Which operation produced it? What did the performer take from the source in making that choice or carrying out that operation? Follow the source forward through any selection, transformation or combination. Match the two accounts on the actual versions and occasion. Work can use a source and produce a result without using that source for this part of the result. If the same records fit both accounts, seek the intermediate choice or the material actually passed on. If that link remains open, retain the evidence of use for the work as a whole. A claim about what would have happened without that input needs its own grounds (§4.7).
+
 Part-whole, temporal, production, publication, representation, provenance, participation, and reliance relations must each be established separately. The A.10 graph may cite them together for replay but never substitutes one for another.
 
 #### A.10:4.6a - Authority-reliance use of ordinary A.10 evidence-provenance paths
@@ -159,11 +161,11 @@ Minimum evidence-provenance path for routine reliance:
 | affected entity and relying context | The release, service, model, person, admitted System and any separately obtaining assignment, policy subject, work target, claim, audience, tenant, environment, or other entity for which reliance is attempted. |
 | time window and freshness | Retain each issue/effective, decay, supersession, revocation, policy/gate-version, or reopen value that the selected source or bounded use consumes; report a missing required value. |
 | relevant Work occurrence or method trace | Any independently current production, verification, query, generation, review, or other `U.Work`, plus the method trace when the method matters. Connect that Work to the carrier or result only through an A.6.1 application binding, one local A.15.PROD claim, or a direct subject predicate under its own pattern; otherwise record them separately. |
-| evidence relation and rival explanation | Which source claim or content bears on the target claim, through which evidence relation, and which live rival explanation must be distinguished—for example, stale status, a spoofed badge, a copy changing the claim, or a scope change defeating the use. Recover the relevant episteme from its carrier. |
+| evidence relation and rival explanation | Which source claim or content bears on the target claim, through which evidence relation? Which live rival explanation could change the decision? Recover the relevant episteme from its carrier. Test for a change of claim during copying and a change of scope between source and use where either could matter. |
 
 Expanded fields are collected only insofar as they decide the current reliance question. Evidence depth follows consequence severity, reuse, contestability, cross-context movement, and the evidence relation required for the attempted claim. Do not expand a source-finding note into a full evidence dossier, and do not collect every expanded field merely because a carrier is copied, generated, credential-like, provenance-like, or cross-context.
 
-**Adversarial misuse guard.** When a carrier appears to support a claim, name what it appears to establish and any live competing explanation. An apparently current credential may have an authentic carrier but a stale displayed status; a copied approval may be genuine but concern a different scope or window. Test the source, issuer, or currentness predicate and relying context that distinguish that explanation; include source-side Work and precise attribution only when the claim uses them. Authenticity and provenance can contribute to their named claims, but appearance or provenance alone does not establish additional truth, currentness, or authority. If the required predicate has no governor, return that A.6.RCD gap.
+**Adversarial misuse guard.** When a carrier appears to support a claim, name what it appears to establish and any live competing explanation. Could the carrier be spurious? Even if genuine, does it still reflect the effective status and apply in the relying context? Test the source, issuer or currentness predicate and relying context that distinguish the explanations. Include source-side Work and precise attribution only when the claim uses them. Authenticity and provenance can contribute to their named claims, but appearance or provenance alone does not establish additional truth, currentness or authority. If the required predicate has no governor, return that A.6.RCD gap. [Compare two displays in §5](https://fpf.tools/A.10:5).
 
 **Data-minimization and privacy boundary.** Preserve the source, provenance and direct-relation account sufficient for the intended use. Use redacted, hashed, scoped or access-controlled references when raw material would disclose secrets, unnecessary personal or tenant identifiers, privileged records, or sensitive security, incident, model or data provenance. Redaction creates no source relation; it must preserve enough recoverability for the relying context.
 
@@ -179,9 +181,9 @@ Expanded fields are collected only insofar as they decide the current reliance q
 | source order and supersession rule | Multiple source candidates disagree or freshness or priority may defeat the visible publication face, publication carrier, rendering, or cue. Include the direct register or status-source-order relation when a register entry is the source for a system-role-assignment occurrence, status assertion, permission, commitment, or gate state. |
 | minimum disclosure boundary | Raw evidence would expose secrets, personal data, tenant identifiers, privileged logs, tokens, security-sensitive traces, or unnecessary identities. |
 
-Case repairs:
+**What must be recovered for this use?** Select the applicable source relations below.
 
-| Case | Evidence repair |
+| Basis of the proposed reliance | What to establish |
 | --- | --- |
 | Stale credential badge or status display | Name the issuer or trust-root object and its direct issuer or trust relation; name the status register, entry, and direct registration or status-source relation when one exists; then show the verifier and relying-party context and the proof, status, freshness, window, entry-version, and integrity facts needed to resolve the stale-source claim. Include holder or subject binding when the claim or regime requires it, validity limits when present or required, and revocation/status checks when the mechanism is present or the selected verification/use policy requires them. Display presence is not an obtaining system-role-assignment occurrence, status assertion, or permission. |
 | Verifiable credential, credential view, or register excerpt | Treat it as an `A.10` carrier. Name the issuer or trust-root object and relation; the status register, entry, and registration or status-source relation when present; the selected source `U.Episteme` and edition and, when availability matters, its `EpistemePublicationRelation`; verifier, relying context, acceptance rule, and the proof/currentness facts required by that rule. Include holder or subject binding only when required by the claim or verification regime, validity limits when present or required, and status/revocation checks when that mechanism is present or the selected verification/use policy requires it. Passing the applicable checks may evidence credential currentness for that bounded use; it does not imply a holder-bound claim where none was established. A strong grant, exercise, weak non-prohibition or non-violation finding, or conflict requires `A.2.8.PER`; a commitment requires `A.2.8`; an issuing act requires `A.2.9`; a system-role assignment requires `A.2.1`; a status assertion requires its status pattern; an entry predicate requires its defining pattern and `A.6.B` boundary classification; and gate passage requires `A.21`. Display presence creates none of them. |
@@ -233,9 +235,9 @@ Add producing or interpreting `U.Work`, each performer's A.13 core, independent 
 
 **Which part of the work does this record establish?** Choose the action or conclusion that depends on the record. Could the same entry be present if the work you rely on had gone differently? Find the observation or rule that distinguishes those possibilities. A narrower claim can suffice when the distinction makes no difference to the intended use.
 
-For example, the repair team receives a report about one fault and finds a second fault in the same material. Was the second fault present in the version the checker saw? Compare the delivered report with the findings recorded during that check. Match the earlier finding to the fault, version, checker and occasion. That finding can establish detection even when the report omits it. Silence in the report alone leaves that question open. Whether the reported correction also remedies the second fault is a further question. Check the affected use or obtain other adequate evidence of the result.
+**Could the report have lost a finding?** Establish which version was examined and what was available to the checker. Compare the original findings with the report as received. Match a finding to the checker, occasion, subject and condition. Check the selection and transmission between the two records. For a conclusion from silence, would every such finding necessarily have appeared in the report received by then? If so, its absence from that report rules out such a finding. If the report could omit it, seek the record from the examination itself. A missing finding still leaves open whether the underlying condition held unless the check was sure to detect and record it.
 
-For a check intended to guide repair, C.41.QC:4.2 shows how to test whether the findings convey enough to act on.
+For a check intended to guide repair, [C.41.QC §4.2](https://fpf.tools/C.41.QC:4.2) shows how to establish whether the recipient can act on the findings. To establish an actual correction, check the affected use or obtain other adequate evidence of the result. [Which fault did the checker find, and which did the team remedy?](https://fpf.tools/A.10:5)
 
 Use this subsection when a visible carrier, publication face, selected source `U.Episteme` ref, `EpistemePublicationRelation` occurrence ref when availability is material, source relation ref, or display is being relied on for a named claim or act. First recover the claim kind, the pattern or source rule that defines or tests the claim, the source/provenance path, and the bounded use. Broad words such as `source`, `metric`, `confidence`, `conformant`, `safe`, `ready`, `certified`, `approval`, or `permission` are recovery prompts, not relation names.
 
@@ -282,16 +284,7 @@ False-negative reliance guard: a blocked, abstained, or evidence-needed use is n
 
 Sensitive evidence boundary: use scoped, hashed, redacted, or access-controlled evidence refs when raw carriers would expose personal data, secrets, tokens, privileged logs, tenant identifiers, incident details, security-sensitive traces, or unnecessary identities. A redacted path must still preserve enough recoverability for the relied-on claim, disposition, and contest relation.
 
-Worked source-overread slices:
-
-| Slice | A.10 usable classification | Unsupported lift |
-| --- | --- | --- |
-| Software supply-chain attestation is cited near a release conversation. | The attestation may evidence its named bounded origin, build-method, or production-trace claim. Recover the verifier-rule, holder, and currentness facts that this claim or its verification/use regime requires. | Runtime safety, release approval, gate passage, or assurance unless `B.3`, `A.21`, or another relation that carries the asserted use is established for that use. |
-| A verified provenance credential, watermark, or authenticity mark appears on a publication face. | The mark may evidence where the carrier, signature, assertion, or manifest came from under the verifier regime. | Truth of the represented world-state, safety, permission, or adequacy by provenance alone. |
-| A confidence interval or calibration result is used for one reversible act. | State the act, context, calibration condition, and bounded evidence use, with the applicable window, unsupported-use boundary, and stop condition. | Global readiness, trust, safety, release reliance, or engineering justification. |
-| A generated explanation or summary says a result is reliable. | Keep source-finding or explanation use until the operative claim has a recovered source basis or independently established inference/result under its rule and bounded A.10 reliance. | Evidence, approval, gate passage, Work or assurance inferred from fluent wording alone. |
-| Contest or redress is claimed after a source relation, selected source `U.Episteme`, publication occurrence, publication form, or evidence carrier is challenged. | State the disputed claim, affected use or harm, available challenge or redress relation, allowed challenge evidence, possible disposition change, outcome route, and reopen trigger. Add future-review responsibility only when that stronger claim is current. | Claim truth, compliance proof, completed redress, or social-effect acceptance by appeal-channel presence. |
-| A harmed party gives challenge evidence that could change the disposition, but the receiving System answers "evidence insufficient" without naming the missing evidence kind or decision point. | Treat the refusal as `RelianceDisposition=reopen` or invalid `RelianceDisposition=evidence-needed`; name the missing evidence kind, decision point, available challenge route, and possible disposition change. | Closed refusal, completed redress, or `RelianceDisposition=blocked-current-use` by vague insufficiency. |
+**How far can the conclusion travel?** State the claim supported for the intended use. Name a further inference only where someone has reason to rely on it. Which additional relation would be needed for that step? If it cannot be established, retain what the narrower claim still warrants. When a refusal leaves out the evidence needed or the decision it would affect, recover both. Apply the rule above for reconsidering an earlier disposition. [Compare the uses in §5](https://fpf.tools/A.10:5).
 
 #### A.10:4.6c - Route a Changed Claim Across Several Actual Receiving Uses
 
@@ -310,7 +303,7 @@ causalUseSupportResultRef?: CausalUseSupportResultRef
 
 `CausalSupportComponentRefs` remains defined only by C.28. A.10's ordinary evidence-provenance path still identifies the source, carrier, Work or data, provenance relations, and bounded use required by this pattern. Inside the C.28 contract, cite only the components the causal claim relies on. When C.28 admits another specialist component, A.10 can cite it through that contract.
 
-Examples:
+**Which parts of a causal argument does the evidence support?** Start with the use in question and recover the relevant components under C.28. Apply all that the claim needs.
 
 - an observational cohort path cites the observation and measurement Work plus `observationalOrNaturalBehaviorData`; an intervention-effect statement still needs a C.28 identification or design result;
 - a randomized estimate path cites assignment and Work evidence, its identification or design result, estimate, uncertainty, and limits;

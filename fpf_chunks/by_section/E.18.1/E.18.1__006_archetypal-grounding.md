@@ -6,12 +6,12 @@ section_id: "E.18.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:5 — Archetypal Grounding"
-line_start: 125808
-line_end: 125915
+line_start: 135599
+line_end: 135737
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -71,9 +71,16 @@ In System-facing work, an accepted problem-side record may lead toward method ch
 
 #### E.18.1:5.1 - Worked slices
 
-Follow a question to its answer, what it supports and what remains open.
+**What does the whole-fixture balance establish?** Apply [§4.2](https://fpf.tools/E.18.1:4.2). The team needs a comparison that preserves the energy balance. If it cannot say yet what the proposed representation preserves or loses for that use, it keeps the C.29 question open.
 
-1. **Thin first-principles start.** In §4.2 the whole-fixture balance matters even if a tuning error contributes. Carry the `C.29` balance result into the comparison. A separate declaration question goes to `A.6.0`.
+| What the reader has | Do now | Result or stop |
+|---|---|---|
+| Accepted `ProblemCard@Context PC-FAB-042`: the method comparison needs whole-fixture energy balance. Both tuning and other causes of deformation remain under investigation. | Carry that distinction into the question: "Which structure does the proposed mathematical lens preserve, which does it lose, and where does its use stop?" | One recognizable receiving question; no method, declaration, plan, or work claim yet. |
+| The model allows heat input to be divided between two zones. The only exchanges with the exterior are 120 W in and heat flows of 80 W and 40 W out. | Apply `C.29` to the fixture boundary. Add the outward heat rates and subtract them from the input: 120 − (80 + 40) = 0 W. | `CoolingFixtureHeatFlowLensUse-042` establishes zero net energy accumulation for those modeled rates. It preserves the whole-fixture balance needed by the comparison. |
+| Would a balanced fixture hold its shape? | Suppose the comparison retains only the total input and output. Which distributions could give those totals? Try 60 W in and out at each zone. The total still balances. Both distributions are possible at steady state if each zone receives exactly what it rejects and there is no exchange between zones. Give each its own path to the same sink with identical constant conductance G > 0 W/K. With the linear law q = G ΔT the rise above the sink is q/G. The zones differ by 40/G kelvins in the first regime and by zero in the second. | For deformation, obtain the spatial temperature field or adequate bounds, the supports and material response, or an applicable test. Knowing the sum leaves those grounds open. |
+| The same source also shows a `FormalSubstrate` signature. | Split the signature claim from the lens-use claim. Apply `A.6.0` only if its defined subject, ranged value, and selected profile can be named. | A separate declaration result, or a stopped declaration cue. The signature neither replaces the `C.29` result nor selects a method. |
+
+1. **Compare methods.** Even if tuning contributes to the deformation, use the whole-fixture balance for the comparison it supports. Establish the candidates, comparator and measurement basis before selecting a method. [§5.4](https://fpf.tools/E.18.1:5.4) shows the note for this use.
 
 2. **Planning from a selected method.** Suppose the inspection requires cooling before measurement. In the `A.15.2` plan reserve time to cool and verify the required temperature before inspection. A P2W note can cite this constraint without restating the plan.
 
@@ -87,7 +94,7 @@ Follow a question to its answer, what it supports and what remains open.
 
 7. **Measurement returns to planning.** A source says one work occurrence produced telemetry and an artifact. `A.6.P.WMR` first returns the distinct artifact, telemetry, production, or unsupported results needed by the case; P2W keeps separate continuations. If a later `C.16` result and `G.11` currentness result change the reference plane used by planning, reopen each use of the changed plane, including joint decisions. The earlier dated Work occurrence is not rewritten.
 
-8. **Pump 14 pressure adjustment; positive continuation after an earlier stop.** The carried distinction makes the relation between `W-P14-ADJUST-1010-1020` and `T-P14-PRESSURE-RISE` material. In the earlier case record, no current predicate could state that connection, so applying the defining work-to-change pattern yielded `missing-governor` and P2W stopped.
+8. **Pump 14 after an earlier stop.** Apply [§4.6](https://fpf.tools/E.18.1:4.6). “Does this grant let this technician do this work now?” Check whether [the existing grant](https://fpf.tools/A.2.8.PER:4.1) covers the technician, action, conditions and time. “Did this work change that pressure here?” needs another answer. The carried distinction makes the relation between `W-P14-ADJUST-1010-1020` and `T-P14-PRESSURE-RISE` material. In the earlier case record, no current predicate could state that connection, so applying the defining work-to-change pattern yielded `missing-governor` and P2W stopped.
 
    In the current record, each precise performer has an independently established A.13 core and A.15.1 has independently admitted the Work. Because this record also carries exact assignment-bound attribution, F.6 afterward establishes that relation for each claimed contribution under that performer's obtaining assignment. That basis and the `P14-REL-2026` application support the positive `AdjustmentWorkCausesPressureRise` result; P2W carries the result without reconstructing the agency, Work-admission, assignment-attribution, transformation, or causation proof.
 
@@ -95,12 +102,27 @@ Follow a question to its answer, what it supports and what remains open.
 
 #### E.18.1:5.2 - Additional worked situations
 
+**Which event matters?** In C.22.2:20.1a one clause of `SupportHandoffPolicy-E7` calls a case complete on dispatch and the other on acceptance. For a case sent but still awaiting acceptance, which event authorizes removal from the sender’s queue? Obtain the rule for removal. It can be unambiguous despite the two meanings. If the rule is missing, refer that choice to whoever can settle it. Whether the wording caused cases to reopen remains a separate question. A correction to either clause reopens the conclusions relying on the difference. Return to [§4.0](https://fpf.tools/E.18.1:4.0).
+
+**Which cooling-module layouts can we discard?** `ProblemCard@Context PC-DEV-041` asks us to preserve maintainable low-energy choices. The comparison also requires manufacturability, thermal margin and test cost. A `C.18` front computed on energy and access alone answers a narrower question. A layout beaten on both could still be the only one with sufficient thermal margin. Retain it for that choice unless the other grounds already exclude it. See [§4.1a](https://fpf.tools/E.18.1:4.1a).
+
+Use `A.19` and `A.19.CPM` to establish comparable characteristics and the comparison rule. Recover the prototype observations and their support for this use (`A.10`, `B.3`). Apply `C.18` to the alternatives. A `G.5` declaration can report a warranted abstention while selection remains open. Where retention changes the selected structure, compare those architectures under `C.30`. Revisit dependent comparisons when descriptors, tests, competitors or sources change (`G.11`).
+
+Generating ten times as many layouts leaves the missing thermal comparison open. Suppose the team can now derive a bound on thermal margin from the geometry. Can it use that bound on the next layout without asking the original analyst? If the team can establish adequate margin before each trial, it can consider layouts it previously had to set aside. Try using it to select a trial and decide what a failure would change in the next design ([§4.1a](https://fpf.tools/E.18.1:4.1a)).
+
+Suppose the winning layout combines a familiar fin shape and a familiar mounting. Did the search gain a new design option? If the old generator could already combine them, the new test may have revealed the value of an available design. If all starting layouts had a fixed pairing that excluded this layout and every old operation preserved it, find the step that first broke the pairing. In either case check the layout’s performance separately.
+
+The team calls its search service a “solution factory” and the allowance a “trust budget”. What has actually been agreed? A spending limit for the generator (`E.16`) leaves these distinct questions.
+
+- Can prototype work start? Check the intended job (`A.15.5`), any applicable gate (`A.21`) and permission (`A.2.8.PER`). Measurements can support these judgements. Planning (`A.15.2`) and dated work (`A.15.1`) need their own grounds.
+- Was a layout released? A dated release action can be established while a claim about release of the subject still lacks a rule defining that relation (`missing-governor`). To establish actual availability of a publication, recover the source and the face offered (`E.17`) and check the occurrence, form, carrier, audience and use (`E.24.PUB`).
+
 | Situation | P2W application | What changes |
 |---|---|---|
 | First-minute use | The accepted question is whether energy accumulates under a proposed cooling regime. Compare the rates of entry and removal. | The supported rates in §5.4 settle that question without a `FormalSubstrate` declaration. A nonzero imbalance excludes a steady regime. Balance alone leaves the temperature profile open. |
 | Diagram and approval note in the same source publication or source-use record | The same source publication contains a diagram, a test photo, and a manager note saying "approved." Keep P2W focused on the claim carried from the accepted problem card. | Diagram cue, evidence-looking cue, and gate-looking cue are separated by relation recovery; conversational use or the compact note keeps only the carried claim and current direct relation. |
 | Principle story without accepted problem-side record | A source has an inspiring principle story but no accepted `ProblemCard@Context`. | P2W stops before it begins; use the source directly for any question it settles. Obtain an accepted record (`C.22.2`) if the work calls for P2W. |
-| Acceptance claim with and without a current acceptance rule | For `Fixture-42`, the project-local predicate-definition episteme `ThermalTestAcceptanceRelations` defines when a named fixture is accepted under a named criterion set for a named campaign. Its ClaimContent says that `Fixture-42` is accepted under `CriterionSet-T7` for `Campaign-T7`. Two requirements together suffice under `CriterionSet-T7`. They are a leak rate at most `0.5 mL/min` and a mounting offset of at most `0.2 mm` from the mounting face. The identified run on `Fixture-42` reports `0.3 mL/min` and an offset magnitude of `0.1 mm` from that face. Suppose the qualified setup warrants absolute errors of at most `0.05 mL/min` and `0.03 mm` for these readings under the test conditions. Even the upper bounds, `0.35 mL/min` and `0.13 mm`, meet the two requirements. P2W can carry this bounded acceptance claim for `Campaign-T7`. In the earlier dashboard record, only a green `accepted` label exists, the offset was measured from the wrong reference plane, and no current rule defining acceptance can be recovered. | Apply that acceptance rule in the positive case. In the earlier case, return `A.6.RCD missing-governor` because no current pattern or project-local rule defines the claimed acceptance relation. Independently repair the measurement: if the correctly referenced measurement is unavailable, return `missing-information`; once current facts support applying the rule, carry its positive or negative result. The label establishes no acceptance, and `C.25` does not define a universal acceptance rule. Any ownership, maintenance, responsibility, or authority claim remains separate and needs its own obtaining relation. |
+| Acceptance claim with and without a current acceptance rule | For `Fixture-42`, the project-local predicate-definition episteme `ThermalTestAcceptanceRelations` defines when a named fixture is accepted under a named criterion set for a named campaign. Its ClaimContent says that `Fixture-42` is accepted under `CriterionSet-T7` for `Campaign-T7`. For a run under the specified conditions, meeting both limits suffices for acceptance under `CriterionSet-T7`. They are a leak rate at most `0.5 mL/min` and a mounting offset of at most `0.2 mm` from the mounting face. The identified run on `Fixture-42` reports `0.3 mL/min` and an offset magnitude of `0.1 mm` from that face. Suppose the qualified setup warrants absolute errors of at most `0.05 mL/min` and `0.03 mm` for these readings under the test conditions. Even the upper bounds, `0.35 mL/min` and `0.13 mm`, meet both limits. P2W can carry this bounded acceptance claim for `Campaign-T7`. In the earlier dashboard record, only a green `accepted` label exists, the offset was measured from the wrong reference plane, and no current rule defining acceptance can be recovered. | Apply that acceptance rule in the positive case. In the earlier case, return `A.6.RCD missing-governor` because no current pattern or project-local rule defines the claimed acceptance relation. Independently repair the measurement: if the correctly referenced measurement is unavailable, return `missing-information`; once current facts support applying the rule, carry its positive or negative result. The label establishes no acceptance, and `C.25` does not define a universal acceptance rule. Any ownership, maintenance, responsibility, or authority claim remains separate and needs its own obtaining relation. |
 | Changed unit after source-currentness repair | Later source-currentness repair changes only the unit and reference plane used by the planning constraint. | P2W reopens all applications dependent on that unit or reference plane, including their dependent joins; the earlier dated `U.Work` occurrence is cited, not rewritten. |
 | Clinical differential carried into care planning | An accepted problem card distinguishes an adverse treatment effect from progression of the underlying condition. Diagnostic-method choice, care planning, performed clinical work, and outcome interpretation all depend on retaining that distinction. | The practitioner applies the clinical DPF and direct work, evidence, and measurement patterns. The problem-side claim does not grant permission to treat; a changed observation reopens the diagnostic continuation before any dependent plan, permission, or work-entry relation. |
 | Learning difficulty carried into teaching and assessment | An accepted problem card distinguishes missing recall from a wrong conceptual model. Teaching-method selection, session planning, performed teaching work, and later assessment depend on that distinction. | Use an applicable assessment to distinguish recall from a mistaken model. To credit the learner's choice, establish what the task, tutor or tool supplied and what the learner recognized and chose. Compare earlier and later observations of what the learner actually recognized and chose, taking account of the assistance available and used on each occasion. A difference across comparable tasks can support a claim of changed capability for the range of work and conditions those observations cover. An inquiry confined to today's performance can stop there. Reopen the affected problem or method if the assessment challenges the distinction. |
@@ -135,17 +157,22 @@ Use a pilot to check the carried object's exact member-local position, the direc
 
 These examples show how to fill and replay the compact note in `4.1`.
 
-**Cooling-loop mathematical-lens continuation.**
+**Fixture balance and deformation.**
 
-| Compact note field | Filled value |
+| Compact ClaimContent field | Filled cooling-fixture example |
 |---|---|
-| Accepted problem card reference | `ProblemCard@Context PC-COOL-017`, accepted for a cooling-loop stabilization problem. |
-| Carried problem-card claim | Method comparison needs a whole-loop energy balance. The cause of deformation remains open. |
-| Receiving use | Determine the mathematical-lens result needed before any formal-substrate declaration or method comparison. |
+| Accepted problem card reference | `ProblemCard@Context PC-FAB-042`, accepted for a cooling-fixture deformation problem. |
+| Carried problem-card claim | Methods must be compared on the energy balance of the whole fixture. The cause of deformation remains open. |
+| Receiving use | Decide which mathematical-lens result is needed before formal-substrate declaration and method comparison. |
 | Next practical question | Which structure is preserved, which is lost, and where does the heat-flow lens stop? |
 | Applicable pattern | `C.29` Mathematical Lens Use. |
-| Result written and use it answers | For a candidate loop regime with 100 W supplied, 100 W removed and no other energy exchange, the energy accumulation rate is 0 W. If removal falls to 90 W with the other premises unchanged, the rate becomes +10 W and that regime cannot be steady. Either balance leaves the spatial temperature profile open. Use the result to compare net heat rates, and return to the spatial model or suitable observations for deformation. |
-| Local non-overread | Method comparison waits until comparator, measurement, and candidate-set relations are named. A later `A.6.0` signature declaration is a separate continuation. |
+| Result written and use it answers | The C.29 result in [§5.1](https://fpf.tools/E.18.1:5.1) gives the net heat rate at the fixture boundary and identifies a spatial difference that the total omits. A method comparison concerned with whole-fixture heat balance can use it under those conditions. |
+| Local non-overread | This positive C.29 continuation selects no Method, MethodDescription, WorkPlan, dated Work, evidence verdict or gate result. Method comparison remains a separate continuation and waits until its comparator, measurement basis and candidate-set relation are current. |
+| Return condition | If the measurement, reference plane or currency of a source changes, revisit each conclusion that relies on it. |
+
+Here the balance question can close while the choice of method remains open.
+
+**Can the cooling loop be steady?** For the accepted stabilization problem `ProblemCard@Context PC-COOL-017`, method comparison needs the same C.29 calculation at a different boundary. With 100 W supplied to the loop, 100 W removed and no other energy exchange, energy accumulates at 0 W. If removal falls to 90 W and the other conditions hold, energy accumulates at 10 W. This rules out a steady regime. Neither result gives the spatial temperature profile needed to explain deformation. Use the rates for the balance comparison and return to a spatial model or suitable observations for that question. As for the fixture, check the comparator, measurements and candidate set before choosing a method. Any later declaration of a formal signature follows A.6.0.
 
 **Port-throughput continuation split.**
 
@@ -156,7 +183,11 @@ These examples show how to fill and replay the compact note in `4.1`.
 | Receiving use | Determine whether the proposed simultaneous transfers respect the port limit. |
 | Next practical question | Which transfers consume capacity separately at that port in the same interval? |
 | Continuation 1 | The `A.6.M` port contract caps total throughput at 100 units/s. |
-| Continuation 2 | In the selected `E.18` transfer flow two transfers through that port separately consume 60 and 50 units/s throughout the same interval. Their joint demand of 110 exceeds the limit. Separate windows need another schedule and throughput check. |
+| Continuation 2 | In the selected `E.18` flow the transfers separately consume 60 and 50 units/s through the same port throughout the same interval. Their joint demand of 110 exceeds the contractual limit. The physical capacity of the port is still unknown. If the recipients allow separate windows, check the revised schedule and throughput. |
 | Stopped cues | Apply `A.15.2` only if a planning constraint is being stated. Evidence, gate, and architecture cues remain stopped until their direct relations are current. |
-| Local stop | No readiness result, granted permission, performed-work claim, evidence verdict, or gate decision follows from the port phrase by itself. |
+| Local stop | The joint load rules out this simultaneous transfer plan under the current port contract. The port phrase alone settles no question of readiness, permission, work performed, evidence or a gate decision. |
+
+**If both deliveries must continue together.** What should the engineer preserve from PC-PORT-008? Suppose each recipient needs its own stream on time but allows encoding in transit. Ordering a faster port now could miss an alternative. Can the sender reduce the load by at least 10 units/s throughout the overlap while preserving both streams? Check the encoder and the receivers together, including processing time. The test compares what each recipient gets and when with the promised streams. Once installed and configured, does the arrangement pass under the load and conditions of the original order? Return those limits to whoever schedules transfers (§4.0).
+
+If the recipients require the two unencoded rates at this port, the encoding proposal fails. To meet both demands at once, establish that the port can carry at least 110 units/s, upgrading it if necessary, and obtain permission for that rate under a revised contract. Otherwise renegotiate what the recipients require (§4.5).
 

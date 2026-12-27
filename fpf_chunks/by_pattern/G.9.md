@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.9.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
-line_start: 147455
-line_end: 148036
+line_start: 157461
+line_end: 158054
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -270,7 +270,7 @@ If the comparison basis is yours to design, try keeping the proposed benchmark a
 7. **Bind comparator choice to CG-Spec.** Any numeric comparison or aggregation MUST be CSLC-admissible and cite the corresponding CG-Spec entry (`ComparatorSpecRef`). Compare corresponding coordinates on compatible scales and bases. A Pareto comparator can compare kWh with kWh and minutes with minutes in their own units. When a coordinate needs conversion or the admitted operation uses normalization, declare the applicable `UNM_id?`, `NormalizationMethodId[]?` and `NormalizationMethodInstanceId[]?` and establish that the mapping preserves the distinctions the comparator uses.
 8. **Declare the required result.** An admitted A.19.CPM comparison returns relation or poset tokens. Preserve established incomparability. `CompareEligibility` can also withhold comparison if required evidence is missing. Pin the dominance regime when using dominance, including for a frontier. Pin the portfolio mode when the operation uses one. Each can cite its applicable default through `G.Core.DefaultGoverningDefinitionIndex`. IlluminationSummary, coverage and regret remain telemetry unless a cited CAL policy promotes them.
 9. **Attach planned fillings when applicable.** If parity depends on planned slot fillings, this WorkPlan contains the relevant A.15.3 rows in `PlannedFillingRows[]`; each row points to a declaration member defined by its own pattern and has no independent reference or identity. Omit the field when no such row is needed.
-10. **Publish the relation and its receiving use (when invoked).** For distinct recovered F.17 meanings, establish the F.9 relation and the separate bounded-use claim and matching reliance. Cite G.7 calibration, CL and policy pins when that account uses them; its summary does not decide parity admissibility. Kind correspondence also requires receiving admissibility and fresh target classification under C.3.3. A plane relation keeps its own basis. Any numerical assurance penalty follows the applicable B.3 model for the named use.
+10. **Publish the relation and its receiving use (when invoked).** For distinct recovered F.17 meanings, establish the F.9 relation and the separate bounded-use claim and matching reliance. Cite G.7 calibration, CL and policy pins when that account uses them; its summary does not decide parity admissibility. For distinct kinds establish the directional correspondence and where it is defined (C.3.3, KB-01 and KB-03). If the comparison relies on preservation of a subkind order, establish that separately (KB-05). For a claim about an individual candidate, check its admissibility there and, if admitted, establish its classification under the receiving criterion (KB-04). Reuse an earlier judgement when it suffices for this use. Perform any separately required new check. A plane relation keeps its own basis. Any numerical assurance penalty follows the applicable B.3 model for the named use.
 
 #### G.9:4.3 — Execution protocol (run‑time / selector‑adjacent)
 
@@ -279,57 +279,23 @@ For one run under the pinned plan, follow these steps:
 1. **Validate CSLC references and pins.** Validate the cited CSLC comparability and admissibility references, active pins, and witnesses. Apply the eligibility or acceptance checks required by the pinned comparison and refuse or abstain on non-admissible operations. When using G.5, record its branch trace in its own result vocabulary and use the planned `TaskSignatureRef`. Add the matching `TaskMapRef` when that selector uses G.4 CAL gates. If a live `A.21` gate consumes this check, cite its `GateDecisionResult` and add a `DecisionLog` only when needed for audit or reuse. The profile application and its action consequence remain governed by A.21; do not create a `G.9`-local CSLC gate.
 2. **Run the comparison and any required selection.** Apply the pinned comparator to the admissible comparison inputs and retain its lawful result shape in `ParityReport`. If a selector-facing result is required, apply **G.5** under the plan's exact task and conditional map refs and publish its declared outcome. An ordinary parity or benchmark report ends without G.5 when no selector result is needed.
 
-   Under componentwise minimization, A=(8,3) and B=(10,2) trade cost against time. An admitted comparison can return the singleton `{A ∥ B}`. If A and B are all eligible candidates, both are nondominated. Add C=(7,2) and the frontier becomes `{C}` while the relation between A and B stays the same. Under a comparator that admits intervals, take A=(8,[3,4]) and B=(10,2). Every allowed value for A’s time still gives incomparability. With A’s time in [1,4], A may dominate B or the two may trade off. Report only what the approved comparison supports. If two bounds used as evidence about the same profile contradict each other, resolve that conflict before reporting a relation. If the profiles are consistent and none meets the requested limits, that can settle the eligibility question. Separately, if a required calibration is missing, apply the evidence policy. An admitted narrower comparison can return only its justified tokens. An `abstain` decision leaves the comparison slot unbound.
+   For uncertain profiles, [compare jointly possible values](https://fpf.tools/A.19.CPM:4.2). Establish that at least one combination fits. A relation valid throughout follows from the evidence even when individual coordinates remain uncertain. If the relation varies, report only the alternatives or partial finding allowed by the comparator. When another candidate enters, check whether the comparison uses the whole field to set its scale or ordering. If pairwise preferences stay fixed, a new candidate can dominate an earlier survivor while each earlier strict dominance between retained candidates still holds.
+
+   Distinguish inconsistent evidence from an established failure. Resolve conflicting bounds that must hold together before inferring a relation. If the profiles are consistent but none can meet the required limits, report that exclusion. If a required calibration is missing, follow the evidence policy. An admitted narrower comparison can return only its justified tokens. An `abstain` decision leaves the comparison slot unbound.
 
     For a bounded-specialization comparison, the report should include the active specialization profiles or equivalent pins so readers can recover the work-measure threshold target, prior exposure, budget-to-threshold, post-threshold efficiency when relevant, transfer, retention, downside field, and any corridor-entry baseline or evidence note from the report.
 
 3. **Record the comparability mapping when used.** If `UNM_id?`, `NormalizationMethodId[]?`, or `NormalizationMethodInstanceId[]?` was declared, echo it in `ParityReport` or its explicit pins delta. Record the ids and any scoped notes required by the cited specification in the audit pins and SCR; cite the applicable `PathId` values.
 4. **Publish trace.** Cite the `ParityPlanRef`, `BaselineBindingRef`, actual harness and applicable selector inputs. Link the results, refusals and restrictions to their evidence paths. Resolve all effective editions and policies from the report, including its references and changes from the plan. Record departures against the original plan. If a change can affect the run or its interpretation, use a new plan edition for the changed comparison and establish which observations still apply.
 
+   **Can an earlier run answer the revised question?** Did the changed condition affect only how the result is judged? [Apply the new rule to what the old observations establish](https://fpf.tools/A.6.0:4.10.1). If the change could affect conduct from the start, find the first choice or transition it could alter. Even an unused allowance can change the strategy. To reuse a prefix, establish that the starting conditions and the behaviour up to the point needed support the same inference under the revised plan. Keep the original observations for what they still establish.
+
    Give the recipient the conclusion the report supports about the named methods, work or arrangements. When practice extends beyond the benchmark tasks, explain the relation that carries the conclusion to that practice, or delimit the result to the conditions compared. The distinction matters empirically: a systematic review of language-model benchmarks found widespread gaps in how their tasks and scores were related to the capabilities they claimed to measure. [Bean et al., 2025](https://proceedings.neurips.cc/paper_files/paper/2025/hash/1967e0fc3aa6cbbace562f5cb8e3954e-Abstract-Datasets_and_Benchmarks_Track.html)
 5. **Emit telemetry for refresh when produced.** Publish the telemetry pins or events used for refresh. Treat the values as report-only unless a CAL policy promotes them and its ID is recorded.
 
 #### G.9:4.3a — Worked parity slice
 
-**Ordinary case: compare two pump-triage method rows.** The team from the G.5 example wants a reproducible comparison of the two exact selector-row editions, not a claim that one Method is universally better. Both rows use the same scheme, units, and ReferencePlane, so no normalization or crossing branch is needed.
-
-```text
-ParityPlanRef = <PumpTriageParity, E2>
-targetRefs = [<ThresholdTrendReview-local, R3>,
-              <SpectralResidualReview-local, R2>]
-entityOfConcernRef = absent
-groundingHolonRef = PumpMaintenanceProgram-H1
-referencePlaneRef = PumpVibrationTriage-RP1
-claimScopeRef = PumpFleet-F7-VibrationTriageClaims-E1
-EvaluationWindow = 2026-08-01T00:00Z .. 2026-08-07T23:59Z
-BaselineSet = [<ThresholdTrendReview-local, R3>,
-               <SpectralResidualReview-local, R2>]
-BaselineBindingRef = PumpTriageBaselineBinding-E1
-FreshnessWindows = { sensorSeries: at-most-24h-old-at-run,
-                     evidencePath: at-most-72h-old-at-run }
-CNSpecRef.edition = PumpCN-E2
-CGSpecRef.edition = PumpCG-E4
-ComparatorSpecRef.edition = PumpTriageComparator-E3
-TaskSignatureRef = PumpVibrationTriage-T1
-TaskMapRef = absent                         // this G.5 case uses no G.4 CAL gate
-ParityPinSet = [PumpCN-E2, PumpCG-E4, PumpTriageComparator-E3, PumpVibrationMeasureSpec-E2]
-EvidenceGraphId = PumpTriageEvidence-E5
-PathId[] = [PumpReadings-P7]
-PathSliceId = PumpParitySlice-S2
-EvidenceRequirements = readings, comparison inputs, outcomes and paths, including stops
-PortfolioMode = Archive (G.5 default)
-requested selector output = unordered Shortlist if selection is supported
-```
-
-The plan explicitly says that `BaselineSet` and `targetRefs[]` contain the same two row refs. `EvaluationWindow` bounds the observations and results included in the comparison. `FreshnessWindows` asks a different question at run or reuse time: whether each required input and evidence path is still recent enough to rely on.
-
-For this example the team requests an unordered shortlist. The comparison report carries `parityPlanRef=<PumpTriageParity, E2>`, `BaselineBindingRef=PumpTriageBaselineBinding-E1` and the actual harness and policies, including `Archive`, and paths for the readings and comparison (`ComparatorRun-P3`). Applying G.5 determines whether a shortlist is warranted and which rows qualify. Naming the requested form in the plan settles neither question. If the commission ends with comparing these rows, deliver the established comparison relation.
-
-**Conditional specialization case.** Loop-engineering parity may add further pins after the ordinary comparison boundary above is complete. An evaluation program, benchmark script, or dashboard is part of the evaluation or comparison procedure; it is not the Characteristic being improved.
-
-- Two agentic search setups both claim bounded specialization on the same declared task family.
-- Hold the target, checking schedule, budget, available assistance, relevant exposure and entry conditions fixed. Setup A passes at the first check. B passes only at a later check. This establishes the order of observed passes. At the retention check only B passes, and only B succeeds on the specified unpractised tasks. Establish any attribution of transfer to training separately.
-- Their `ParityReport` names the controls, evidence and telemetry. With A and B the only eligible alternatives, a Pareto frontier on earlier observed success and better later performance retains both. The comparison still needs its subject, scope, windows, baseline binding and comparator editions.
+For a comparison alone, stop with the justified relation. For a choice, apply the selection rule to the whole eligible field. [Compare the effect of adding a candidate in §8](https://fpf.tools/G.9:8), then follow the pump comparison from its plan to the requested shortlist.
 
 #### G.9:4.3b — Conditional causal method rung parity
 
@@ -496,7 +462,7 @@ The extensions specify only the pins, references, policy IDs, triggers and links
 | Interface                          | Consumes                                                                                                                                         | Produces                                                                                        |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | **G.9‑1 `Plan_Parity`**            | exactly one subject branch—one `EntityOfConcernRef` or exact `targetRefs[]` under their existing kinds and editions—plus `GroundingHolonRef` when empirical grounding is used, `ReferencePlane`, `ClaimScope`, `EvaluationWindow`, `BaselineSet`, `BaselineBindingRef`, `FreshnessWindows`, `Budgeting?`, `EpsilonDominance?`, `CNSpecRef.edition`, `CGSpecRef.edition`, `ComparatorSpecRef.edition`, mode-specific measurement or normalization editions when used, `SCPRef.edition?`, `MinimalEvidenceRef.edition?`, `UNM_id?`, `NormalizationMethodId[]?`, `NormalizationMethodInstanceId[]?`, for G.5 `TaskSignatureRef` and with G.4 gates `TaskMapRef`, applicable portfolio and dominance settings, `ParityPinSet`, `EvidenceRequirements`, `EvidenceGraphId?`, `PathId[]?`, `PathSliceId?`, `PlannedFillingRows[]?` | one immutable `ParityPlan` WorkPlan edition and its `ParityPlanRef` |
-| **G.9‑2 `Run_Parity`**             | `ParityPlanRef` and comparison inputs; **G.5‑3 Select** only for a selector-facing result, using the plan's `TaskSignatureRef` and conditional matching `TaskMapRef` | parity/comparison result refs and, when selected, G.5 outcome refs; DRR and SCR pins with `PathId[]` and, when needed, `PathSliceId` |
+| **G.9‑2 `Run_Parity`**             | `ParityPlanRef` and comparison inputs. For a selector-facing result use **G.5‑6 DeclareSetResult** on a current inclusion decision or **G.5‑3 Select** for a new selection. For that branch use the plan's `TaskSignatureRef` and conditional matching `TaskMapRef` | parity/comparison result refs and any resulting G.5 outcome refs. DRR and SCR pins with `PathId[]` and, when needed, `PathSliceId` |
 | **G.9‑3 `Publish_ParityReport`**   | `ParityPlanRef`, parity-run trace refs, and active pins                                                                                   | `ParityReport` carrying the same plan ref and baseline binding (UTS publication record; emits canonical RSCR ids) |
 | **G.9‑4 `Expose_ParityTelemetry`** | Telemetry deltas (archive changes, coverage/regret signals, etc.)                                                                                | Telemetry events carrying `PathSliceId?`, policy‑ids, and edition pins for refresh wiring       |
 
@@ -573,6 +539,52 @@ G.9 conforms only if it satisfies the **effective** set of `CC‑GCORE‑*` decl
 * **AP‑7 Hidden DHC replay drift.** Remedy: carry every active field of the C.21 replay basis and verify comparability. A changed observation may be just what the comparison asks about. An unresolved or incompatible meaning prevents the comparison that requires it. Register refresh tests only for a named receiver that consumes those changes.
 
 ### G.9:8 — Archetypal grounding
+
+**Which comparison changes when a candidate enters?** Under componentwise minimization, A=(8,3) and B=(10,2) trade cost against time. An admitted comparison can return the singleton `{A ∥ B}`. If A and B are all eligible candidates, both are nondominated. Add C=(7,2) and the frontier becomes `{C}` while the relation between A and B stays the same. Under a comparator that admits intervals, take A=(8,[3,4]) and B=(10,2). Every allowed value for A’s time still gives incomparability. With A’s time in [1,4], A may dominate B or the two may trade off.
+
+**Compare two pump-triage method rows.** The team from the G.5 example wants a reproducible comparison of the two exact selector-row editions, not a claim that one Method is universally better. Both rows use the same scheme, units, and ReferencePlane, so no normalization or crossing branch is needed.
+
+```text
+ParityPlanRef = <PumpTriageParity, E2>
+targetRefs = [<ThresholdTrendReview-local, R3>,
+              <SpectralResidualReview-local, R2>]
+entityOfConcernRef = absent
+groundingHolonRef = PumpMaintenanceProgram-H1
+referencePlaneRef = PumpVibrationTriage-RP1
+claimScopeRef = PumpFleet-F7-VibrationTriageClaims-E1
+EvaluationWindow = 2026-08-01T00:00Z .. 2026-08-07T23:59Z
+BaselineSet = [<ThresholdTrendReview-local, R3>,
+               <SpectralResidualReview-local, R2>]
+BaselineBindingRef = PumpTriageBaselineBinding-E1
+FreshnessWindows = { sensorSeries: at-most-24h-old-at-run,
+                     evidencePath: at-most-72h-old-at-run }
+CNSpecRef.edition = PumpCN-E2
+CGSpecRef.edition = PumpCG-E4
+ComparatorSpecRef.edition = PumpTriageComparator-E3
+TaskSignatureRef = PumpVibrationTriage-T1
+TaskMapRef = absent                         // this G.5 case uses no G.4 CAL gate
+ParityPinSet = [PumpCN-E2, PumpCG-E4, PumpTriageComparator-E3, PumpVibrationMeasureSpec-E2]
+EvidenceGraphId = PumpTriageEvidence-E5
+PathId[] = [PumpReadings-P7]
+PathSliceId = PumpParitySlice-S2
+EvidenceRequirements = readings, comparison inputs, outcomes and paths, including stops
+PortfolioMode = Archive (G.5 default)
+requested selector output = unordered Shortlist if selection is supported
+```
+
+The plan explicitly says that `BaselineSet` and `targetRefs[]` contain the same two row refs. `EvaluationWindow` bounds the observations and results included in the comparison. `FreshnessWindows` asks a different question at run or reuse time: whether each required input and evidence path is still recent enough to rely on.
+
+For this example the team requests an unordered shortlist. The comparison report carries `parityPlanRef=<PumpTriageParity, E2>`, `BaselineBindingRef=PumpTriageBaselineBinding-E1` and the actual harness and policies, including `Archive`, and paths for the readings and comparison (`ComparatorRun-P3`). If the commission ends with comparing these rows, deliver the established comparison relation.
+
+**Which rows can the planner retain?** Suppose `PumpTriageEligibility-E1` in [G.5 §0.5](https://fpf.tools/G.5:0.5) still covers this use. Both Methods can review the specified 24-hour series within 30 minutes. The decision keeps both and gives no preference. Apply `DeclareSetResult` to return the unordered shortlist of ThresholdTrendReview-local R3 and SpectralResidualReview-local R2 with those conditions and that decision as its basis. The request in the plan alone would not justify this result.
+
+For a new selection, use G.5 S3 with the current task and evidence. If the additional calibration rule of [G.5 §0.6](https://fpf.tools/G.5:0.6) applies and calibration evidence is missing, that rule requires abstention. The plan above imposes no such rule by itself.
+
+**Conditional specialization case.** Loop-engineering parity may add further pins after the ordinary comparison boundary above is complete. An evaluation program, benchmark script, or dashboard is part of the evaluation or comparison procedure; it is not the Characteristic being improved.
+
+- Two agentic search setups both claim bounded specialization on the same declared task family.
+- Hold the target, checking schedule, budget, available assistance, relevant exposure and entry conditions fixed. Setup A passes at the first check. B passes only at a later check. This establishes the order of observed passes. At the retention check only B passes, and only B succeeds on the specified unpractised tasks. Establish any attribution of transfer to training separately.
+- Their `ParityReport` names the controls, evidence and telemetry. With A and B the only eligible alternatives, a Pareto frontier on earlier observed success and better later performance retains both. The comparison still needs its subject, scope, windows, baseline binding and comparator editions.
 
 **Show-A — Multi-tradition parity for decision systems.**
 Decide whether two reported methods were compared on the same decision problem. Suppose one report measures the error in predicting tomorrow’s failure; another measures the downtime after choosing whether to intervene. A common week of observations does not turn prediction error into downtime. To compare interventions, specify the two decision rules, common outcome and exposure conditions, then establish or calculate that outcome for both. The two original reports can still answer their own questions. ParityPlan pins the evidence window and comparator references. ParityReport publishes what the comparison established and the supporting evidence. A commissioned selection adds its declared outcome. Preference-learning comparators, causal decision pipelines, offline-RL evaluation pipelines and robust BO-style selectors remain illustrative families until a G.2 SoTA pack or named current source identifies the family actually compared.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MP.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
-line_start: 88584
-line_end: 88835
+line_start: 93808
+line_end: 94066
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -81,13 +81,13 @@ Build the Method representation profile from the current MethodDescription or ca
 
 Existing claims and matching observations can suffice; new user Work is selected only for a use-changing question worth its attainable whole burden. Retain the complete basis where later profile use needs it, without a second C.37 copy.
 
-**Local mantra.** *One receiver, one action, one qualified selection. Relate uses through the Method's shared claims and dependencies.*
+**Local mantra.** *What must each user decide? Which claim connects their decisions? What can each leave out? When one instruction changes, which results can the others still use?*
 
 #### C.37.MP:4.1 - Pattern-Use Unfolding
 
 1. **Name one Method-related use.** State the receiving System, decision about the Method or enactment-support action, and situation, with the qualification window or stop needed for that use. Another action has its own `C.37` use account even when the user, carrier or Method is unchanged. Reuse unaffected grounds and reconsider the dependencies changed by that action.
 2. **Fix the Method subject and source account.** Name the admitted Method or candidate status and the current MethodDescription or candidate-account edition. Use A.3.2.DE when the needed Method claims are absent or not current enough.
-3. **Recover the claims needed by the action.** Select only the needed purpose, input/result, performer, capability, tool or resource, action or Work specification, variation point, guard, evidence, authority, support, feedback, or stop claims. Keep their subjects and statuses.
+3. **Recover the claims needed by the action.** Work back from what the receiver must do or decide. At each choice, including a stop, vary what the proposed account leaves open ([C.37 §4.1](https://fpf.tools/C.37:4.1)). Which purpose, input, operation, result, performer, capability, tool, resource, evidence, authority, support or feedback would change the answer? Who must be able to obtain that information in time? Keep the subject and status of each claim.
 4. **Recover every candidate through its direct governor.** Use `C.2.1` for the claim-bearing episteme, `E.17.0` for a view with its own conformance relation, the applicable domain result for a mathematical object and correspondence, with `C.29` when a separate representation, transfer, or reliance question remains, `E.24.PUB` for publication, and `A.22` for a selected structure. A title, layout, Method label, carrier, or profile row supplies none of those results.
 5. **Complete the use-bounded selection.** For the receiver and action, recover the applicable basis in §4.2 and resolve any missing required subject, reliance or receiving condition at its owner. Use qualified inputs to construct the receiving result; that eventual result is not a universal prerequisite to input selection. Use the direct exit when one owner already supplies the complete answer. Otherwise apply C.37; retain its basis once in the owning profile row only when later use needs it.
 6. **Compose the Method profile without flattening.** Connect the completed rows to one MethodDescription or candidate account. Record cross-use correspondences, conflicting omissions, edition dependencies, and keep-separate decisions. Use §4.4 to construct a missing correspondence and follow its dependencies. Shared profile membership creates no composite Method, super-view, collection, selected structure, or new description edition.
@@ -127,16 +127,22 @@ Begin with a claim that two uses must interpret together: an input identity, an 
 
 1. **Recover what each expression asks its user to do or conclude.** Read the expression with its legend, surrounding instructions and source edition. Identify the subject, input or result, operation, condition and stop that affect this use. A table cell such as “ready” may abbreviate several conditions; a diagram edge may assert that one condition is sufficient. Recover those meanings before matching words or shapes.
 2. **Establish the common referents and interpretation.** Determine which Method claim, input or result each expression concerns. Use the applicable naming, measurement or domain rule to resolve different labels, units, reference times or levels of detail. State the mapping and the evidence or definition that supports it. When an essential meaning cannot be recovered, name the missing interpretation and return to its source or responsible practitioner. Keep the other supported correspondences.
-3. **Compare what the two instructions let their users do.** Recover the action, reference time and conditions in each instruction. For one pending job, apply both to the established facts and compare the decisions. To replace one instruction with the other for future jobs, check the rules across the conditions in which the replacement will be used, including every exception that can change the decision. One admissible disagreement defeats a claim of identical decisions. A different decision may still achieve the required effect. Check which promise the replacement has to keep. Selected trials can reveal a disagreement. Equivalence needs a reason the comparison covers every relevant input or class of inputs. Observing a user or testing an implementation answers a further question.
-4. **Separate correspondence from dependence.** Two accounts may agree without one being derived from the other. For each result that could need refreshing, identify the source claim used and how it contributes: for example, a readiness cell abbreviates two conditions jointly, while a performer instruction states the actions needed to satisfy them. An independently maintained rule needs its own basis. A tool's label or a person's correct answer does not show which rule its calculation implements.
+3. **Compare what the instructions let their users do.** For a pending job, apply both at the required time to the established facts. If the applicable edition is unknown, try each admissible edition. Agreement on the required answer can settle this job while the historical question of which edition was used stays open.
+
+    For future jobs, take a condition in either instruction. Where can crossing it change a decision? Set the other conditions so that this change can affect the answer, if possible. Compare the two instructions there, including what each requires at the boundary and when information is missing. Repeat for combined conditions and exceptions. One permitted disagreement defeats identical decisions. To establish agreement, show how the conditions divide the whole intended range into classes within which neither decision varies and verify each class, or give another argument covering that range. For equivalent results the actions may differ. Check their consequences. Observing use or testing an implementation answers a further question.
+4. **Separate correspondence from dependence.** Which source supplied the rule or observation in each use? Try changing it while leaving an independently maintained account alone. Agreement today can disappear on the next revision. Trace a result [from the work that produced it to the work that used it](https://fpf.tools/E.18.NET:4.7). Did the builder settle the rule or leave the operator a choice? Which rule did they apply? What did the recipient use?
 5. **Return a usable cross-use result.** Relate the shared claim and its supported interpretation to each affected use row. Preserve useful omissions: a supervisor may need the readiness condition without the operator's detailed steps, provided that omitted detail is not needed for the supervisor's action. Record an unresolved correspondence and name its missing input rather than treating every row as equivalent or unusable.
-6. **Follow a substantive change through the result it changes.** Replace the changed premise in each known dependent explanation or calculation and determine which action, result or stop changes. Revise that owned result and reconsider the use that consumes it. F.0.2.RC:4.4 develops this refresh and the return when dependency reach is unknown; A.3.1.CC handles a contradicted maintained claim. Repeat the affected boundary case after repair. Preserve another result only because its own basis still supports its declared use, not because it is in another file.
+6. **Follow a substantive change through the result it changes.** Replace the changed premise in each dependent explanation or calculation. Reconsider the action, result, stop and grounds in each use. A conclusion may still hold for a different reason. Check whether a previously harmless omission now changes another participant’s decision. If decisions must fit together, [check the combinations allowed by what each participant sees](https://fpf.tools/C.32.LCA:4.4). F.0.2.RC:4.4 develops this return when dependency reach is unknown. A.3.1.CC handles a contradicted maintained claim. Revise the affected accounts, repeat the affected comparison and preserve results whose grounds still hold.
+
+**Can we still use an answer already issued?** Which editions can meet in work still under way? What did the earlier answer establish? To use it now, try to satisfy that claim while defeating the one the recipient needs. Allow for changes of subject and time. If this is impossible, the earlier claim suffices. For a positive answer, could the old condition hold while the new one fails? To carry over a known failure, reverse the test. Could the new condition hold where the old one failed? A refusal for lack of evidence may leave the condition itself unknown.
+
+If two cases with the same old answer now require opposite answers, compare the inputs on which they differ ([C.37 §4.5](https://fpf.tools/C.37:4.5)). Which of those can the recipient recover in time? Before the inputs disappear, could the producer supply the missing distinction or apply the new rule? An edition number alone cannot separate two cases from the same edition. Preserve the earlier judgement under the rule that applied then.
 
 Use C.37.CF when the question becomes whether the revised content or its form improves the reader's action. Use A.3.1.MV when the proposed instruction changes reusable operations, dependencies or conditions of the Method. These questions can arise from the same comparison but need different answers.
 
 ### C.37.MP:5 - Archetypal Grounding - EC-417 Method Material for Four Uses
 
-Four people need to act on the same proposed release method. The release decision maker compares possible trials. The safety reviewer needs to know which checks a changed pinout affects. The support builder must configure access to the material for those checks. After the trial, the method engineer must decide which findings warrant revising the proposal. Start each account with the action its recipient must take. Work back to the instruction, comparison or evidence that could support that action, then trace the premises the accounts share. This is how to discover the rows of a profile for a different method.
+Four people need to act on the same proposed release method. The release decision maker compares possible trials. The safety reviewer needs to know which checks a changed pinout affects. The support builder must configure access to the material for those checks. After the trial, the method engineer must decide which findings warrant revising the proposal.
 
 The EC-417 team holds candidate whole `C-EC-Release-v2`, its current candidate-account edition, and trial WorkPlan `WP-EC417-B2-Trial-1`. A.3.2.DE has supplied the bounded claims needed for the proposed B2 trial: purpose, A/B/B2/R alternatives, evidence entry, Work order, allocations, authority, confidentiality, recovery, and stops. C.37.MP does not admit the candidate as a Method or turn the WorkPlan into Work.
 
@@ -196,7 +202,7 @@ The prototype displays green for today's 20-day certificate and completed fixtur
 
 Now the Method owner changes the allowed age to 14 days for future inspections. The changed reusable entry condition belongs to the A.3.1.MV variant or revision question; the new document alone supplies no effectiveness evidence. A 20-day certificate now distinguishes the two rules.
 
-Revise the maintained definition, the table's derived age condition and the operator guidance, then repeat the preparation question under the 14-day condition. Reconsider any implementation claim that consumed the earlier rule. The fixture condition remains supported by its unchanged source; no change to it follows from the shorter calibration interval.
+For an inspection now governed by the 14-day rule, an earlier “current” can mean 10 or 20 days at that same planned time. Obtain the date or a fresh determination. A known age over 30 still fails. Revise the glossary, table and operator guidance together. Which rule does the display apply? The fixture condition has an unchanged independent source.
 
 An assessor's archived account records that an earlier inspection used a 20-day certificate under the then-current 30-day rule. Preserve that historical claim and its evidence. It does not become a 14-day inspection by relabelling it. A teaching card used only to distinguish preparation from authorization states neither age limit and returns eligibility questions to the current instruction; its declared use remains supported. These retained differences are useful results of the profile.
 
@@ -220,6 +226,7 @@ If the glossary had instead said only “current means valid”, with no recover
 - [ ] Every row names one receiving System, Method-related action or decision and situation, with any qualification window or stop needed for that use.
 - [ ] Every row carries the complete applicable C.37 selection basis defined in §4.2.
 - [ ] A later use that needs retention can recover the complete selection basis once in its owning result; an immediate sufficient answer requires no new record.
+- [ ] Where a result passes between users of different editions, what it established then suffices for the conclusion drawn now, or the missing grounds are identified.
 - [ ] Each representation kind is established by its direct FPF governor rather than by layout, title, carrier, or profile membership.
 - [ ] Each row preserves the subject and status distinctions defined in §4.2; the carrier does not supply a missing governed result.
 - [ ] Project, process, and case accounts retain their recovered direct subjects; co-use for one action has its own complete C.37 basis, and every claimed view has its own conformance result.

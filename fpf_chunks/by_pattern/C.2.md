@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
-line_start: 54543
-line_end: 54687
+line_start: 56828
+line_end: 56974
 dependencies:
   - "A.1"
   - "A.10"
@@ -117,11 +117,13 @@ Let **Γ_epist** compose epistemes `{Eᵢ}` for one declared claim and use. B.1.
 * **G (Claim scope).** Intersect the conditions that required premises place on the same slice. For successive stages, trace the reachable outputs into the next stage. To guarantee delivery, show how the participants can choose and finish with the information, means and authority they will have, meeting any promised deadline (A.2.6 §7.2). Keep the grounds for each supported area. Use `SpanUnion({G_path})` for independently supported areas under A.2.6 §7.3 and C.2.2's type-before-scope rule. Stronger support on the same slices leaves G unchanged. Exclude unsupported slices. Identify any gains and losses (§4.2).
 * **CL (Congruence).** Keep each traversed mapping and the ordered meaning of its declared CL visible. A chain minimum is usable where that relation's congruence rule justifies it. A notation, scope-translation, kind, plane, source-local, model-use, or evidence-reuse relation contributes only its own warranted loss. A numerical Φ needs its receiving model; a monotone table or clipped output does not supply one.
 
-For example, two independent conditions, each with probability 0.9, hold together with probability 0.81. If both are necessary, this gives an upper bound on the probability of success. If together they also suffice, success has probability 0.81.
+When both conditions are necessary for success, their joint probability bounds the probability of success **from above**. Every success lies in the overlap. If the two conditions together suffice, every occasion in the overlap is a success. [B.1.3 §4.3](https://fpf.tools/B.1.3:4.3) derives the bounds when dependence or sufficiency is uncertain. For two independent conditions of probability 0.9 each, the overlap has probability 0.81.
 
 A limited complementary source need not weaken existing grounds. Reconsider affected conclusions in light of contrary evidence. A proof of `A ⇒ P` can stand when evidence against A defeats its application.
 
-**What if a premise changes?** Find each inference that directly used it. What can the recipient establish from the remaining sources? Follow the effect into each use, keeping the grounds of each alternative together ([B.5.RR §4.3](https://fpf.tools/B.5.RR:4.3)). If they will have to produce those grounds after losing access, try the change with just what they will receive. An unchanged conclusion can take a different argument (§5).
+**What if a premise changes?** Find each inference that used it. Follow the effect into each use, keeping the grounds of each alternative together ([B.5.RR §4.3](https://fpf.tools/B.5.RR:4.3)). A conclusion can survive on different grounds.
+
+**Which grounds must travel with the conclusion?** Start with what the recipient must be able to produce. If a change only withdraws support, cross out every argument that needs a lost premise, including all uses of a shared source. For each request, group the changes the recipient cannot distinguish in time. Can they still give one answer warranted throughout that group? If they must also give reasons, a proof by cases can work. Establish that the cases exhaust the possibilities and show how the answer follows in each. If they must produce a particular kind of evidence, find an eligible item they can select and supply throughout the group. The proof by cases may still stand when no such item exists. To find which source to check or which reports to retain, use [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2). If a change introduces contrary evidence, reconsider the force of the surviving arguments too.
 
 Γ respects holon identities and boundaries. Assess permission to act and the value of further inquiry separately.
 

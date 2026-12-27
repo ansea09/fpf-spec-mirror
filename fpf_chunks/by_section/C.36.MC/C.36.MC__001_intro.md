@@ -6,12 +6,12 @@ section_id: "C.36.MC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:intro — Intro"
-line_start: 102360
-line_end: 102366
+line_start: 111664
+line_end: 111670
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -27,5 +27,5 @@ keywords:
 > **Type:** Method pattern
 > **Status:** Stable
 
-> **Primary working result:** a bounded cultural account and a warranted `continue`, `revise`, `branch`, `replace`, `stop`, or `unknown` decision. It retains the admitted-Method or status-preserved candidate/observed-practice branch; names the generation, transmission, recognition, selection, memory, retention, or loss claim with its participants, applicability, evidence, and interval; and separates that claim from its episteme and practitioner consequences. Sufficient current grounds can complete the account. Credible action-changing rivals remain visible; a new intervention or observation is selected only when its contribution, whole burden, feasibility, and authorization warrant it.
+> **Primary working result:** an account of how a way of working arose, spread, changed or disappeared in a particular practice. It can establish what people or technical agents took from others and what they worked out for themselves, or show which histories the evidence still allows. When deciding the future of the practice, use that account to judge whether to continue, revise, branch, replace or stop. Either question can remain open while the other is settled.
 

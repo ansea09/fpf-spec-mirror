@@ -6,12 +6,12 @@ section_id: "C.40.OD:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__007_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:6 — Bias-Annotation"
-line_start: 98689
-line_end: 98694
+line_start: 106329
+line_end: 106334
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

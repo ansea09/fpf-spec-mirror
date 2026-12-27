@@ -6,12 +6,12 @@ section_id: "C.40.OCN:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:7 — Conformance Checklist"
-line_start: 96448
-line_end: 96456
+line_start: 104061
+line_end: 104069
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -31,7 +31,7 @@ keywords:
 - The subject, receiving use or exploratory question, horizon and protections are recoverable.
 - The proposed contribution is distinct from the problem and its evidence.
 - Materially different directions retain their operative support conditions.
-- Joint reachability uses qualified premises for the same holder and horizon.
+- Do the situations in which the contribution would matter overlap those in which it can be supplied? What can the holder keep open until the need is known?
 - The return distinguishes a qualified candidate, conditional possibility, rejected direction and gap.
 - A useful stop or discriminating next question follows without inventing advice or commitment.
 

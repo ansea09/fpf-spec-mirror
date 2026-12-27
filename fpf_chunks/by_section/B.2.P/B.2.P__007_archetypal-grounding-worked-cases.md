@@ -6,12 +6,12 @@ section_id: "B.2.P:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__007_archetypal-grounding-worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:5 — Archetypal Grounding (Worked Cases)"
-line_start: 46907
-line_end: 46958
+line_start: 48599
+line_end: 48650
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -73,9 +73,9 @@ When a physical specimen or observed performance is used as a model, distinguish
 
 What changed in the function, the functional view, the method or its performance? What capability does the evidence support, for whom and under what conditions?
 
-For example, two teams report “Together we generated a method neither team could produce alone.” Who supplied parts? Who chose the combination? Compare what each could construct with the same starting material, permissions, time and outside help. For each team find a way to produce the method or a necessary contribution beyond its reach. One failure can leave this open.
+Two teams report “Together we generated a method neither team could produce alone.” Which team supplied operations? Who knew which combinations to try? The reported success leaves the separate alternatives open (§4.1).
 
-If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To learn whether they can devise a rule, preserve their first attempt before showing one.
+If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To see whether the teams devised a rule themselves, recover the attempt before anyone showed them one. Can they devise one? Give them a fresh combination problem with the usual means of working together. Observe their first attempt before revealing a rule or a worked solution. Check whether their rule works on another combination.
 
 Return to the claim about functioning. Use A.6.F, A.2.2, C.16, A.3.4, C.30.TFS-REL, A.15 or the relevant architecture pattern. Use B.2.4 only if the change raises a question about which whole to identify.
 

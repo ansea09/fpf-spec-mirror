@@ -6,12 +6,12 @@ section_id: "A.6.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:4 — Solution"
-line_start: 19717
-line_end: 19837
+line_start: 20603
+line_end: 20729
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -37,6 +37,12 @@ keywords:
 #### A.6.3:4.1 - Identify both epistemes independently
 
 When Y is still to be written, identify X, its subject and the reading under which its claims hold. What differences would change the recipient’s conclusion? Select or combine the premises that retain those differences. Before using claims from different sources together, establish the correspondence their joint use needs. Two claims about one system can describe different configurations. Where alternatives remain possible, keep them distinct if they give different answers. Formulate Y with the conditions its claims inherit. If the sources can support only part of the requested result, return that part and the distinction still needed.
+
+**Could any permitted summary serve the next decision?** Consider one report delivered in time under a fixed rule. Reporting leaves the available actions, rights and other evidence unchanged. Which cases must yield the same report? Link cases the author cannot distinguish in time. Also link cases whenever the terms require identical reports. Follow the links in either direction. Equality carries along a chain even if the author can tell its ends apart ([A.15.11 §4.3](https://fpf.tools/A.15.11:4.3)).
+
+Inside each connected group, separate cases by what the recipient will know independently. If one suitable action suffices, find one that works and is both available and permitted in every case left together. If the recipient must keep every choice, [compare the full sets of actions](https://fpf.tools/F.19:4.3.1), including who can make each choice and which choices can be combined. For an exact answer, check that all those cases require the same answer. If the required test fails, even identifying the group would leave the recipient short of what the task requires. Trace the links responsible. Which observation could the author obtain earlier? What could the recipient check directly?
+
+If the test passes, try to express each group distinctly using claims supported throughout it (§4.3). If permitted and understood, those reports let the recipient identify the group and recover the required answer, a suitable action or the full choice, as agreed. When groups share a report, repeat the recipient’s test on their union. For finite lists try assigning each group a report the author can produce in time. Check the terms and support for the whole assignment. Trying all such assignments covers every deterministic reporting rule because each must give one report per group. With several recipients of the same report, one assignment must serve them all. For interdependent actions [check the choices together](https://fpf.tools/C.32.LCA:4.4). If the message itself changes what the recipient may do, [rebuild the choices under its actual terms](https://fpf.tools/A.6.B:4.5).
 
 For a proposed viewing with both endpoints available, identify each episteme under C.2.1 by its
 
@@ -121,7 +127,7 @@ Each requirement rules out `N − nᵢ`. Together the exclusions can remove at m
 
 **Which combinations can we promise?** Suppose a catalogue pools the requirements met by a finite nonempty set of fixed configurations. A configuration qualifies exactly when it meets every requirement in a request. What will be known when it must be chosen?
 
-If the supplier learns the request first, each permitted request can use a different configuration. In a finite family, test the requests that no other strictly contains (C.29.PO §4.2.1). Their solutions cover their subsets. One failure defeats the promise. For a choice in advance, test the union of all possible requests. With partial notice test the union still possible on each signal. One configuration must cover that whole union since it must work whichever request follows. Recover the links to find it (§5.5).
+If the supplier learns the request first, each permitted request can use a different configuration. In a finite family, test the requests that no other strictly contains (C.29.PO §4.2.1). Their solutions cover their subsets. One failure defeats the promise. For a choice in advance, test the union of all possible requests. With partial notice test the union still possible on each signal. One configuration must cover that whole union since it must work whichever request follows. A proof of coverage may leave the supplier unable to name a configuration. To supply one, keep or recover the links that let the chooser identify it in time (§§4.1, 5.5).
 
 #### A.6.3:4.6 - Keep mathematical construction, work, production, and publication distinct
 

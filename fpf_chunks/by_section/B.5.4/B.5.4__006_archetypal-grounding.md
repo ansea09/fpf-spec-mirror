@@ -6,12 +6,12 @@ section_id: "B.5.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:5 — Archetypal Grounding"
-line_start: 54020
-line_end: 54043
+line_start: 56299
+line_end: 56322
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -40,7 +40,7 @@ If A and C also need the same observer throughout and the observer can attend on
 
 **Would a second fixture let A and B run together?** Return to the original graph. Yes, if the fixture was their only conflict and both tests can use the new arrangement. Suppose instead an observer has to supervise A and B one at a time. C needs no observer. We would have drawn exactly the same graph. Now the second fixture leaves AB in place.
 
-What must we learn while we can still inspect the laboratory? Each cause is a failed condition for sharing a slot. If any one cause can be removed independently without other effects, mark the edge with its sole cause or “several”. For up to `k` removals in any combination with no other effects, apply [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2). At `k + 1` distinct causes mark “survives”. With fewer, keep the complete set. The edge disappears exactly when all its causes go. To distinguish two such sets remove the smaller, or either in a tie.
+For one independent removal, keep the sole cause of each edge or mark it “several”. The second fixture can remove the edge only when the conflict it resolves was the only one (§4).
 
 **Where does the graph fail?** Now let the only constraint be one 5 A supply. Each test draws 2 A. Every pair fits. The empty graph misses the overload when all three run. Keep the currents and the capacity constraint for each slot.
 

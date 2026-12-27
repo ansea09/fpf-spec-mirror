@@ -6,12 +6,12 @@ section_id: "A.20:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.20/A.20__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
   - "A.20:4 — Solution"
-line_start: 42526
-line_end: 42637
+line_start: 44057
+line_end: 44172
 dependencies:
   - "A.10"
   - "A.15"
@@ -99,6 +99,8 @@ Optional results do not change the summary unless a separately accepted use deci
 
 Use these families as prompts. For each applicable constraint establish the edition, assumptions and case facts under its own rule. A counterexample gives `violated`. If the evaluation succeeds but the facts together leave the answer open, use `unknown`. Missing evidence counts as a violation only if the constraint makes it one. A bound may settle a threshold. If the evaluator cannot complete the test correctly, report `error` (§4.2).
 
+Derive the required outcome from the constraint. Recover what happened independently, or find the joint range of outcomes consistent with the observations and the operation used. Establish that at least one account fits. For a claim about the actual outcome, test whether any compatible account permits a violation and whether any permits satisfaction. A mix leaves the actual verdict open. For a guarantee over a declared domain, one established admissible violation defeats the guarantee even if it never occurred in this run. An outer bound that extends beyond a limit need not contain an attainable violation.
+
 | Constraint family | When to ask | What establishes satisfaction here? |
 | --- | --- | --- |
 | Type, domain, range | The subject consumes or produces typed values. | Each input and result used in the claim belongs to its declared type, domain and range. |
@@ -124,6 +126,8 @@ A performer may defer an expensive required check after a blocking result if the
 For a `StructuralReinterpretation` use, receive the A.6.4 arrow r and q, a C.2.1 bounded-use assertion about r. q's ClaimGraph states the invariant, visible loss, named receiving use, conditions, and affirmative or negative polarity. A.20 opens only when that proposition is the named internal constraint. The separate A.6.4 current-case judgement compares current facts with q and returns `satisfies`, `fails`, or `cannot decide`; it is not the A.20 result. If an operation application is also current, identify and test it separately.
 
 A.20 returns only a `ConstraintValidityResult` for that named internal constraint. That result may enter the case basis for the separate A.6.4 current-case judgement; the current facts remain separate, and the result reidentifies neither r nor q and records no application. It leaves `EntityOfConcernRef` as an entity reference and adds no `KindBridge` or UTS row. An isomorphism or lens, including reverse `put` and Put-Get or Get-Put laws, enters only as a separately current reversibility claim under its own governor.
+
+When several inputs receive one description, first find the answers each input allows. If any input admits no answer, even the full input cannot settle that case. Resolve the conflict or provide the missing means first. If each admits an answer but none works throughout the group, the description alone loses a distinction the use requires. If an answer is common to the group, can the receiving operation produce it? Compare its actual returns with the allowed intersection. Where the operation can give a common answer, correct a wrong return without refining the description. A separate requirement to reconstruct the source may still demand a finer one.
 
 Use F.9 separately only when the current claim also needs an obtaining semantic correspondence between two F.17 local senses. Keep its bounded-use claim, optional `CL`, evidence, and reliance separate; A.20 creates none of them.
 

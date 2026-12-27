@@ -6,12 +6,12 @@ section_id: "A.0:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.0/A.0__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
   - "A.0:5 — Archetypal Grounding"
-line_start: 2749
-line_end: 2767
+line_start: 2875
+line_end: 2893
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -56,7 +56,7 @@ keywords:
 ---
 
 ### A.0:5 - Archetypal Grounding
-*Informative. The cases below illustrate different uses of the generative terms.*
+*Informative.* **What did the buyer miss?** A buyer needs to compare delivery dates. A service keeps the first offer per model. Submit two offers for the same model separately. Both pass. Submit them together with the later delivery date first. The service drops the earlier date as a duplicate. Reverse the order and the earlier date survives. Neither order gives the buyer both offers. Return to [§4.3](https://fpf.tools/A.0:4.3).
 
 **Show‑A - SRE capacity plan (selector returns a set).**
 *Frame.* The service team will choose how to raise Q4 headroom while meeting its latency commitment. This search is commissioned to keep alternatives available for that later choice.

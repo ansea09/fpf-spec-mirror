@@ -6,12 +6,12 @@ section_id: "B.5.MPC:End"
 section_title: "B.5.MPC:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__014_b-5-mpc-end.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:End — B.5.MPC:End"
-line_start: 50682
-line_end: 50683
+line_start: 52557
+line_end: 52558
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -21,6 +21,7 @@ dependencies:
   - "B.3.3"
   - "B.5"
   - "B.5.4"
+  - "B.5.MPC.IC"
   - "C.11.DUA"
   - "C.16"
   - "C.29"
@@ -28,6 +29,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.39"
+  - "C.39.INV"
   - "C.40"
   - "U.Dynamics"
 keywords:

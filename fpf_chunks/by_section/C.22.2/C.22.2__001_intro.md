@@ -6,12 +6,12 @@ section_id: "C.22.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:intro — Intro"
-line_start: 68112
-line_end: 68135
+line_start: 70936
+line_end: 70959
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,7 +66,7 @@ keywords:
 
 **Use this when** a signal, anomaly, drift, risk, stakeholder demand, hypothesis, retained alternative, idle capability, changed constraint or environment, opportunity or proposed remedy raises a question about what to work on. Make a `ProblemCard` when someone needs a formulation they can use and challenge before typing a task, seeking a method, planning, evaluating evidence or deciding what to authorize.
 
-**First result.** Take one concern to a justified next use (§2.1). It may be ready as input to Principles-to-Work (P2W) or selection. It may need investigation first. If an outside claim decides the matter, identify it and the pattern that governs it (§2.3). For an ordinary discussion with no further use, skip the card. For the actual Problem go straight to C.22.PFR, for task typing to C.22 and for a decision already posed to the methods in §§2.3, 22–23.
+**First result.** Take one concern to a justified next use (§2.1). It may be ready as input to [Problem-to-Work (P2W)](https://fpf.tools/E.18.1:4.0) or selection. It may need investigation first. If an outside claim decides the matter, identify it and the pattern that governs it (§2.3). For an ordinary discussion with no further use, skip the card. For the actual Problem go straight to C.22.PFR, for task typing to C.22 and for a decision already posed to the methods in §§2.3, 22–23.
 
 **C.2.1 constitution.** One ProblemCard is one `U.Episteme` constituted by one ClaimGraph, one independently identified joint `EntityOfConcern`, and one effective reference scheme. `U.ClaimScope`, assumptions, horizons, qualification windows, viewpoints, and receiving uses qualify only the claims and direct relations that need them. No setting, carrier, organization, card id, or publication is a fourth constitution component or identifies an actual Problem.
 

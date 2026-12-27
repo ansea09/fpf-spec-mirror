@@ -6,12 +6,12 @@ section_id: "A.6.RCD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:4 — Solution"
-line_start: 23653
-line_end: 23832
+line_start: 24820
+line_end: 25009
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -75,13 +75,21 @@ A constructor probe is usable only when the selected substrate defines its input
 | --- | --- | --- |
 | typed restriction | the base predicate, restricted participant kind or condition, and scope | a narrower claim is not automatically a new relation kind |
 | participant permutation or converse | participant correspondence, polarity, and whether the direct subject ontology treats the inverse reading as the same occurrence | syntax does not decide occurrence identity |
-| composition | the two or more base predicates, exact shared participant, order or direction, and intermediate witness policy | a hidden intermediate does not disappear from semantics because a query projects it away |
+| composition | the base predicates, direction, order and exact shared participant at each join. Can all the links hold together under the required conditions? | A query can hide the intermediate participant. Check whether the law also works backwards before inferring a chain from its conclusion. |
 | projection | the source claim, retained participants, hidden participants, and existential or other projection law | projection can yield claim content without yielding an occurrence-identity rule |
 | conjunction | all conjuncts, their common applicability, and one truth condition for the compound claim | co-truth does not create a cross-subject relation kind |
 | negation or complement | the substrate's closed-world, open-world, constructive, probabilistic, or other negation law | absence of a base assertion is not automatically a negative relation fact |
 | transitive or path closure | admitted edge relation, direction, path rule, zero-length policy, cycle policy, and subject structure | a graph path is a representation or witness; it is not the obtaining relation occurrence |
 | aggregation | the population or collection, grouping rule, aggregated value, aggregation operator, empty or duplicate treatment, scope, and applicability | an aggregate or scalar summary does not silently become a relation predicate or occurrence |
 | probabilistic operator | the event or sample space, random variables or events, probability operator or model, conditioning, threshold or decision rule, applicability, and uncertainty boundary | a probability, likelihood, or posterior does not silently become a relation predicate, and shared event labels do not bridge algebras |
+
+**Can I establish a route?** Fix the network and the path rule. Check that a proposed chain uses eligible links in the right direction and joins them at the same participants. If the facts are uncertain, show that the links of one complete chain can hold together in an admissible case. To claim a route exists whichever case obtains, check each remaining case. The route can differ.
+
+For ordinary directed reachability use [finite state exploration](https://fpf.tools/A.3.3.TR:4.4) on the eligible links. If a path of length zero counts, start at the source. If it takes at least one link, start at the ends of the eligible first links and keep those links when tracing a path back. The source itself can then be reached by a cycle. For a rule that depends on earlier steps include the relevant history in the state. The finite procedure requires finitely many such states and a way to find all successors.
+
+**How do I rule out every route?** Exhibit a set containing the permitted starts and closed under the allowed steps, with no target state inside. Every possible path stays in that set. This argument can work even with extra links included to cover uncertainty. A path using those extra links needs its own justification.
+
+**Must the route use this link?** First establish a route. Then exclude paths using the link, keeping the other conditions fixed. A surviving path avoids it. If none survives, every route needs it. To test a participant, exclude every visit to that participant, including any at an endpoint. Distinguish a necessary part of a route from evidence of an actual journey ([§5.3](https://fpf.tools/A.6.RCD:5.3)).
 
 **Cross-algebra claim-use boundary.** For a relation between claim contents, try a local derivation or §4.5a. To establish that a decision or Work used a result, apply its premise-use, reference-use, decision-use or other subject predicate to the facts. An actual operation application may instead use its A.6.1 argument binding. If the claim remains open, say why (§0.1). A decision record may document use. Co-publication, a shared topic and the presence of the record alone leave it open.
 
@@ -146,7 +154,9 @@ If neither the subject nor the reusable predicate definition is the `EntityOfCon
 - `derivedUsingRuleContent(dependentContent, baseContent)` requires an identified derivation claim and actual use of the specified nonempty base subgraph as a formal premise in deriving the dependent content under the declared inference rule or application.
 - `evaluatedAgainstRuleContent(dependentContent, baseContent)` requires an identified criterion-selection claim. Establish from the evaluation or its governing record which exact base was selected as the criterion for that bounded evaluation of the dependent content.
 
-**For example**, a specification and an earlier release may give the same expected answers on every input tested. Was the evaluator checking compliance with the requirement or looking for a change in behaviour? Inspect the instruction that set the expected answers and what the evaluator compared. Consultation, influence, provenance and a matching verdict leave that open. To establish who set the criterion, who ran the check and what the recipient can reconsider, follow the work separately (A.6.P.WMR §4.7).
+**Which rule was used?** Recover what fixed the expected answers for this evaluation and which comparison was made. If several instructions remain possible, ask whether every one selects the same exact criterion content. The content can be known while its source remains open. Where the criteria differ, even complete agreement on the tested inputs can leave the selection open. Seek the instruction, configuration or comparison record that distinguishes them. [Whether a proposed basis would suffice](https://fpf.tools/A.6.0:4.6b) is a further question.
+
+**Which checks ran?** For a compound criterion, follow the execution rule as well as the verdict. At each possible stop ask which steps must already have run and which could still be skipped. Establish that at least one course fits the evidence. A step common to all fitting courses ran if the execution rule was followed. Where they differ, look for a trace of the step on this occasion. Check separately which content served as a premise and [who did what with the result](https://fpf.tools/A.6.P.WMR:4.7). To [reconsider a rejection](https://fpf.tools/C.39.MC:4.4.1), find out whether the omitted steps could still change the answer ([§5.6](https://fpf.tools/A.6.RCD:5.6)).
 
 **When to stop.** For a comparison, replay, conflict or reliance question, try dispositions 1 and 2 first. A subject-local assertion may already identify the defining or constraining ClaimGraph. Use R7 when the question needs its parameterized semantics, even on the first application. Evaluate evidence and later sufficiency separately. Go beyond the definition only if the use needs to identify an obtaining occurrence, for example as a comparison object or participant.
 
@@ -182,7 +192,7 @@ Authors MAY publish under A.6.0 a `RelationSignature` whose `EntityOfConcern` is
 
 The ordinary branch can stop at a readable direct claim or one readable compound claim. It does not require a named substrate document, predicate-definition publication, new relation kind, signature, explicit occurrence, or designator when the receiving use consumes none of them.
 
-**Negative direct-claim case.** A staffing check asks whether Robot_7 is assigned as InspectorSystemRole for Cell_3 during Interval_T under the declared CellInspectorAssignment species of U.SystemRoleAssignment. The species is the relation kind, not an assignment occurrence. A.2.1 and the species definition supply participant meanings and the positive predicate for the holder, cell and interval; taxonomy and reference scheme are not participants. Suppose only an entry in this register can assign the role for that cell and interval. If the complete register for this cell and interval contains no such entry, a C.2.1 episteme can state non-assignment under disposition 1 without identifying an obtaining assignment. If a missing page could contain the entry, the question remains open. Failure to find a positive entry alone cannot establish non-assignment.
+To deny an assignment from the absence of an entry, check that every way of assigning the role would require the entry and that the record covers the holder, role, place and interval in question ([§5.2](https://fpf.tools/A.6.RCD:5.2)).
 
 **Check a compound claim or proposed definition.** DPF and FPF authors verify the applicable grounds below when authoring a compound claim, reusable predicate definition, or relation-kind admission candidate, including a durable local compound claim that stops at disposition 2:
 

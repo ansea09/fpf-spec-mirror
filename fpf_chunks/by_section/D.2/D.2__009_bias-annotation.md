@@ -6,12 +6,12 @@ section_id: "D.2:5.1"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__009_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:5.1 — Bias-Annotation"
-line_start: 103071
-line_end: 103079
+line_start: 112419
+line_end: 112427
 dependencies:
   - "A.1"
   - "A.15"

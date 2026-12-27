@@ -6,12 +6,12 @@ section_id: "C.40.CD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:1 — Problem frame"
-line_start: 95713
-line_end: 95722
+line_start: 103260
+line_end: 103271
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -21,18 +21,22 @@ dependencies:
   - "C.11.DUA"
   - "C.18"
   - "C.19"
+  - "C.39.INV"
   - "C.39.RO"
   - "C.40"
+  - "C.40.CD"
 keywords:
 ---
 
 ### C.40.CD:1 - Problem frame
 
-Use this pattern when developing a problem changes the way worth trying, and trying that way can change the next useful problem. A construction fails after a condition changes. A new operation makes a previously inaccessible question approachable. A partial result exposes a smaller answerable question while leaving the original need open.
+**How can changing the method suggest a better question? How could you pose the question so that solving it calls for a different method?** A successful construction can produce something useful you never set out to make. A change of conditions can expose a limit. A partial answer can reveal a smaller question you can settle now.
 
-The subject is the coupled development of problems and obtaining ways. Keep the sought result, conditions and available operations recoverable while changing them. The first useful result is an examined attempt that supports a receiving use or identifies the next worthwhile question and the operation it needs.
+Develop the problem and the method through the **same dependency**. Which operation makes the result possible? What else does it make possible? Change what you ask for and work back to the first operation you would have to change. You can finish with a solution, a supported limit or a more precise question and a way to investigate it.
 
-**First useful move.** Take one result, failed step or changed condition. Say which part of the problem it affects. Work out what the retained conditions already imply. Try a revealing case when its outcome could change the answer or the attempt itself is commissioned. If a conflict prevents a two-session assignment, its structure can support a question about the least number of sessions; the original two-session requirement remains visible.
+You can finish today's job, including any required trial, and decide separately whether to pursue a new possibility. If you choose or have agreed to keep developing the method, which comparison might you lose by committing the material now (§4.5)? You may have to change what you make today to leave that comparison possible.
 
-This Method is for practitioners who can perform, obtain or construct the relevant subject operations. It connects those operations across problem changes. Use an adequate existing answer directly. C.40's ordinary variation is sufficient when only the material needs changing under an unchanged question.
+**First useful move.** If a step failed, find what the remaining conditions still let you do (§4.2). After success, take a difference the old method could ignore. Keep the grounds for its choice fixed and vary that difference. Would it still make the right choice? Now try the converse. What could you change in the way you work while keeping the old answer right? Where would that change make a difference worth asking about? Even if the method works, what task could help you invent a better way to do the same job (§4.6)?
+
+Use the subject operations you can perform, obtain or construct. If one answer you already have meets the whole need, use it. To vary the material under a fixed question, [C.40 §4.1](https://fpf.tools/C.40:4.1) may suffice.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.CM.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
-line_start: 105193
-line_end: 105686
+line_start: 114891
+line_end: 115398
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -38,7 +38,7 @@ keywords:
 
 ### E.4.CM:1 - Problem frame
 
-Use this when you author or maintain FPF or a domain principle framework and its readers can find relevant patterns but have to invent how to use their methods, rules or results together in a recurring situation. They may need one composite Method or an explanation of relations among independently usable Methods. A source synthesis, worked solution or practical-use card may contain part of the construction; independently developed methods may leave its connections to be built.
+Use this when you author or maintain FPF or a domain principle framework and readers need several contributions together. Which methods do they choose separately? What do they need to recognise and choose as a whole? The question arises both when readers have to invent the connections and when a source synthesis, reference, worked solution or practical-use card already explains them. Start with the job readers need to recognise. If you already have the full explanation, go to §§4.4–4.5 to decide where it belongs.
 
 The broader work is developing Methods for useful action. C.39:4 supplies the general way to construct, connect, explain and change them without assuming framework authorship or a pattern format. This pattern applies that way to a public framework explanation. It adds comparison with the available framework supply, choice of a maintained public owner, the content functions and form of E.8, and preservation of direct uses and shared explanations under E.11.PFP:4.7.
 
@@ -46,7 +46,7 @@ The gain is that later practitioners can perform, combine and adapt the Methods 
 
 **First useful move.** Start with the practice the recipient needs to understand, carry out or design. What result must the explanation enable, and which choices must the recipient still make? Identify the practice at issue. The Method for designing a practice can have different constituent Methods from the one its practitioners perform. Where composition matters, establish what is part of what for each relevant kind of whole. Does the explanation need a rule that holds at each scale, an inference from one scale to another, or the result that the constituents can produce together? At each scale choose what the model must distinguish for this reader’s work. Use an available account or attempt to establish a needed relation. If it settles one step, follow that contribution back to the whole entrusted work. Develop the missing connection through C.39:4.2–4.6 and place it where the practitioner needs it.
 
-An adequate public Method can be used directly. Use C.39 alone when the result is an ordinary practical way or description with no framework-publication need. A private one-off solution need not become a maintained pattern. Repair discovery when the complete explanation already exists and only its entry is missing. E.4.CM requires neither a new primitive operation nor a new framework for each useful composition. C.32.MWA supplies a related architecture account when the practical decision concerns Methods together with performance, support and development.
+An adequate public Method can be used directly. Use C.39 alone when the result is an ordinary practical way or description with no framework-publication need. A private one-off solution need not become a maintained pattern. If the full pattern already serves that job but readers cannot find it, repair the entry. A useful composition can belong in the same framework and use only familiar operations. C.32.MWA supplies a related architecture account when the practical decision concerns Methods together with performance, support and development.
 
 ### E.4.CM:2 - Problem
 
@@ -99,7 +99,13 @@ This connected account is ordinary content about Methods and their uses. Call it
 
 Use C.39:4.3 to work backward from the reader's needed result and forward through a proposed connection. Its difficulty/remedy account in C.39:4.3.2 covers incompatible intermediate results, whole conditions, missing useful applications, hidden assistance, replacements, unavailable coordination, unclear returns, mistaken distinctions and unwarranted sequence. Work on the failure you found, using the contribution that supplies its remedy when you need it. The table need not be traversed for every framework contribution.
 
-If an operation or relation is missing, construct it with the relevant professional methods. If its authors know how but readers have to invent it, recover the authors' contribution through C.39:4.5 and [E.8 §4.2.1.1](https://fpf.tools/E.8:4.2.1.1). A reader's invention suggests a repair. It gives no evidence that the existing explanation taught it.
+**Which results can the recipient use together?** Work back from the intended action to the conditions on the combination. For each required equality, match the contributions it connects. They need not all share one key. Keep every partial match that could still be completed. Apply the remaining conditions to the combinations. Choosing a representative too soon can lose the only usable combination. Two records can refer to one unchanged value even if neither gives it. Where both agreement and disagreement remain possible, seek evidence that distinguishes them before accepting or excluding the match. If the receiving condition changes, [reconsider which candidates the earlier selection left out](https://fpf.tools/C.40.CD:4.3).
+
+**Can one check serve several uses?** For each recipient, take a possible report and the other information available at the decision. Across all inputs compatible with both, what decisions would meet that recipient’s obligation? Keep the decisions that work throughout. If none remains, take a set of inputs with no common answer. Could a finding separate those inputs in time or [make a common response possible](https://fpf.tools/SIE.9:4.1)? For each proposed check, repeat the comparison for every possible report and the responses it would allow. If even one known input defeats every available response, another description of that input alone cannot help. Can the examiner obtain and convey all the distinctions the recipients need by one permitted procedure in time? Where several recipients share means, [choose their responses together](https://fpf.tools/C.43:4.3) while respecting what each will know.
+
+Share a check where its condition has the same meaning for the same object, version and occasion and each use can rely on that one performance. Apply each further condition and failure response where it belongs. Even identical questions can require independent observations. Before dropping a repetition, follow [what it would still change in the work](https://fpf.tools/C.42:4.1).
+
+If the connection needs an operation no supplier offers, try supplying the intermediate result provisionally. Which effect does the recipient actually use? [Look for that effect in what available operations already do](https://fpf.tools/C.39.INV:4.2), then test the connection without the provisional help. If the authors already know how to make the connection but readers have to invent it, recover the authors' contribution through C.39:4.5 and [E.8 §4.2.1.1](https://fpf.tools/E.8:4.2.1.1). A reader's invention suggests a repair. It gives no evidence that the existing explanation taught it.
 
 Follow the construction into use. Who can perform it, with what preparation, means and access? A missing observation or fact, a mistaken distinction, an unknown operation and incompatible demands call for different repairs. Several can occur at one connection. Name any contribution still missing.
 
@@ -125,7 +131,7 @@ If a diagram uses “vertical” for Method composition and “horizontal” for
 
 #### E.4.CM:4.4 - Compare the proposed contribution with what readers already receive
 
-Apply E.8:4.1.3 to the same difficulty with comparable preparation. Where does the proposed account first change what the user can do, obtain, detect, or stop having to reconstruct? If the existing source already explains the joining rule, fix access. If only an expert can supply it, develop the rule.
+Apply E.8:4.1.3 to the same difficulty with comparable preparation. Where does the proposed account first change what the user can do, obtain, detect, or stop having to reconstruct? If only an expert can supply the joining rule, develop it. If a source already explains it, reuse that work. In both cases ask what practitioners need to recognise, choose and apply as a whole (§4.5). Repairing access alone suffices when the explanation and its placement already serve that use.
 
 **What can the edition now omit?** [Try the omissions together](https://fpf.tools/C.39.SMS:4.4). Replace repeated proofs with the local premises and the application of the shared result. Repeat the comparison from those shortened passages, including the cost of reaching and using the result. Keep a local derivation where it does useful work the connection cannot supply economically. A newly explained interaction can earn its place even when it replaces nothing.
 
@@ -133,13 +139,21 @@ If neither account suffices, identify the gap. For a consequential audience, sup
 
 #### E.4.CM:4.5 - Choose the public owner by problem and scale
 
-What can practitioners now do? Complete an existing pattern if the contribution fills out its promised result. Give a distinct recurring problem with its own remedy a pattern when practitioners can recognise and select it independently. Its constituents can remain patterns too. Apply this at each useful scale, regardless of novelty, length or file boundaries.
+**Go back to the choice of method.** Put aside the names of the parts. What would lead the practitioner to reach for this way of working? Starting with what they know at that point, work out how to choose, combine and revise the operations. Change the material or the performer while keeping the difficulty. Which decisions and grounds carry over together? A skilled practitioner may already be making those decisions, even when every operation has its own pattern. What would a colleague need to recognise and apply again?
 
-For instance, assembling compatible answers, deciding what to ask next and revising dependent answers can itself be a method. Compare its whole problem, action and result with the proposed owner even if the ingredients are familiar and one can teach them in several orders.
+A shared result can matter to several users who each have a method for deciding whether to rely on it. Explain which conditions each needs. If someone must devise a way to serve those uses together, start again from that person’s choice. Which conditions must a single proposal satisfy? What would force a change to the way the result is produced? Compare that job with the ones the existing patterns teach.
+
+When practitioners can recognise a distinct recurring problem and choose a method for it in its own right, give that method a full pattern. The choice can arise before they know which operations to combine. Reuse a pattern for that job and complete it where needed. Explain the cue for choosing it and develop the reasoning through the whole job. A long mantra can help the reader recall that reasoning. Give a constituent its own pattern when it too is independently useful. The whole can qualify even when none of its parts does. Apply this at each useful scale, regardless of novelty, length or file boundaries.
+
+**Several questions lead to one pattern. What can someone take on separately?** Start from each [difficulty in the work](https://fpf.tools/E.11:4.5.1). Take the requirements for one contribution as given, along with the inputs others can supply. What must the practitioner still decide? When could they stop with a useful result? Compare what would prompt them to choose this way of working, how they would adapt it and what it would secure. Different inputs or interest in different conclusions of the same argument can warrant several entries to one pattern. If the work calls for a method that practitioners can select on its own, give them direct access to its pattern even where it also serves as a constituent.
+
+**What remains for the whole?** Give the practitioner all the methods for the parts. Which results, each acceptable on its own, could fail together? Work back from the required effect to the choice of contributions (§4.2). Change what one can supply and follow the consequences for the others. A method for assembling compatible answers, deciding what to ask next and revising the affected choices can itself warrant a pattern. Compare the whole problem, action and result with what an existing pattern offers, even when every operation is familiar.
+
+Where the whole has its own pattern, could someone follow the [long mantra](https://fpf.tools/E.11.PFP:4.7.2) and miss a choice that closes off a needed continuation? Restore the question while the choice is still open. From there show when to use a constituent method, what to take to it and how its result changes the next decision. A direct entry to that method also serves readers who need only that contribution (§5.4).
 
 **What belongs in the Architectural Reference?** Explain why the language is organised this way. For independently usable methods show entry, results used by others, composition where present, independent branches, changed conditions and returns (E.11.PFP §4.7). An explanation or worked application of an existing method can stay here. Name its pattern. If a distinct recurring method is available only here, give it a full pattern. Preserve the reasoning in the move and retain the rationale and useful applications here.
 
-**What if one synthesis runs through several patterns?** [Locate the common argument](https://fpf.tools/E.4.PFAD:4.1.1). Test its use from each pattern. Keep the reusable explanation at a stable public address. Readers must be able to act without the private decision or source notes. Put transdisciplinary guidance in FPF and field contributions in the relevant DPF. Shared parts alone justify neither a parent DPF nor a Suite. Using one method in several DPFs need not make them parts of a Suite. Return unresolved placement, field or cross-framework decisions to E.4.PFAD.
+**What if one synthesis runs through several patterns?** [Locate the common argument](https://fpf.tools/E.4.PFAD:4.1.1). Test its use from each pattern. Where practitioners select the synthesis itself as a Method, teach it in its own pattern. Otherwise keep the shared explanation at a stable public address. Readers must be able to act without the private decision or source notes. Put transdisciplinary guidance in FPF and field contributions in the relevant DPF. Shared parts alone justify neither a parent DPF nor a Suite. Using one method in several DPFs need not make them parts of a Suite. Return unresolved placement, field or cross-framework decisions to E.4.PFAD.
 
 #### E.4.CM:4.6 - Apply the pattern functions to the developed explanation
 
@@ -158,7 +172,7 @@ For an account of several Methods, apply the corresponding questions to their ma
 
 Choose the expression that makes those answers usable: prose, notation, reading order, media and publication location. Each declared pattern keeps E.8's body form; the whole account keeps E.11.PFP's publication form. Those conventions govern the framework publication. An ordinary Method description can use any form that serves its readers. A translation or short entry can preserve the Method; omitting an applicability condition can change it even when every Solution step remains.
 
-Develop a complete receiving case. Show which consequential conditions can change and why the conclusion follows over the range you claim. The general grounds can occur inside the example. For a choice assigned to the reader, start at the point before the example supplied its answer. Can the reader use the published explanation, their preparation and available support to make that choice? A heading, a form or a supplier may already have made it for them. Preserve the resulting work and use C.39.GA:4 to restore the missing step when the commission includes design. A different case can reveal a hidden restriction. An argument covering the allowed variation can settle the general question directly. Distinguish a change to the Method, another execution and a revision of its description. Reuse the branches and evidence whose conditions still hold.
+Explain how a practitioner obtains the combined result. Which conditions can vary, and why does the conclusion follow over the stated range? Try the entire method without the worked application. Begin before each choice assigned to the reader. Can they make it with their preparation, the explanation and the help available then? A heading, a form or a supplier may have made it for them. Keep the work it supplies and use C.39.GA:4 to restore a missing design step. Now develop a complete receiving case that makes a difficult connection visible. A different case can reveal a hidden restriction. Distinguish a change to the Method, another execution and a revision of its description. Reuse the branches and evidence whose conditions still hold.
 
 Keep the grounds connected as C.39:4.5 requires: need, nature of the proposal, development choices, the content supplied and claims. The framework adds a publication concern: the arrangement described and examined must be the one its readers receive, with necessary source reasoning and support still accessible. A local repair belongs at the source of the connected omission. Short cards, headings and source lists cannot close an absent public explanation.
 
@@ -170,7 +184,7 @@ For a new pattern-quality or admission conclusion, apply E.21 and E.19 at their 
 
 A practical-use card or long mantra can remind a reader how to use one composite Method or several connected Methods. It should lead to their developed public explanation. E.11 selects when that entry is useful. A card that only helps choose among methods can remain navigation.
 
-Discover useful combinations from recurring situations as well as from named patterns. Follow a result that readers repeatedly struggle to use, or a connection they repeatedly invent. Compare the methods, rules and worked constructions supplied by independently developed patterns and earlier treatments. Reuse a complete available construction; where none exists, develop the missing joins through §§4.1–4.6. A combination need not have been assembled in one source before the author can construct it. Conversely, co-occurrence in a source or a long list of relevant patterns does not establish a useful combination.
+Discover useful combinations from recurring situations as well as from named patterns. Follow a result that readers repeatedly struggle to use, or a connection they repeatedly invent. Compare the methods, rules and worked constructions supplied by independently developed patterns and earlier treatments. Reuse a complete construction. Develop any missing connection through §§4.1–4.3. In either case choose where readers need the explanation (§§4.4–4.6). A combination need not have been assembled in one source before the author can construct it. Conversely, co-occurrence in a source or a long list of relevant patterns does not establish a useful combination.
 
 Choose a short form when it helps a reader recognize or perform the Method. A reminder can point to a full explanation available at the moment of use. A separately issued assignment must itself preserve the work entrusted to its reader, the choices it leaves open and the information available when those choices are made.
 
@@ -320,7 +334,7 @@ Recoverable source decisions make it possible to localize reconsideration when a
 
 The production problem begins before language architecture because authors may still need to establish the source meaning their readers can use and decide where that contribution belongs. E.8.ML consumes those results to construct independent entries and material relations; C.39.MC uses an available answer under current conditions. Keep the full production explanation directly accessible here. Readers who need only language architecture or situated continuation can use E.8.ML or C.39.MC respectively without repeating adequate source recovery. They can also return to this specialization at a later missing result.
 
-The existing C.39/E.4.CM construction, documentary and Work-account recovery, F.0.2.MA allocation, A.3.2.DE description, E.8.ML language construction and F.0.2.RC reconstruction supply the actions and material joins used here. Their connected use is the selected answer; a further independently selectable Method would need an additional action or whole condition that changes this same receiving use.
+The existing C.39/E.4.CM construction, documentary and Work-account recovery, F.0.2.MA allocation, A.3.2.DE description, E.8.ML language construction and F.0.2.RC reconstruction supply the actions and material joins used here. For authors already developing a framework contribution, §4.8 explains how to do that work from sources. To decide whether the combination also needs a pattern of its own, ask what recurring problem would lead a practitioner to choose the whole independently. If there is such a choice, give that Method its own pattern (§4.5), even when both the actions and the way to join them are already known.
 
 Situational Method Engineering (SME) contributes situation dependence and deliberate construction of reusable ways of working. The production construction keeps both premises and selects an arrangement in which patterns expose problems, forces, actionable contributions and useful relations, while Method identity and composition remain separately governed. The reuse unit is therefore not indiscriminately a source slice: it can be an independently qualified smaller Method, a description contribution or a neighboring non-Method answer.
 
@@ -363,7 +377,7 @@ The available data are T1=(error, S1, warm), T2=(acceptable, S1, cool), T3=(erro
 
 The author locates a composition difficulty: the producer's grouping key is weaker than the receiver's eligibility rule. The repair groups by setup and temperature, returns T3–T4 as eligible and states that no S1 comparison is available. Comparison then uses the eligible pair; it cannot claim a result for S1. A request for another record is warranted only if that unresolved use matters.
 
-C.40.CD:5.1 develops this comparison. E.4.CM therefore selects reuse of that explanation rather than another pattern for these same operations. If a proposed card merely lists grouping and comparison, it should point to the available construction instead of asking the reader to invent the missing key.
+[C.40.CD §4.3](https://fpf.tools/C.40.CD:4.3) explains when we can filter earlier results. Here grouping by setup returned every candidate needed before applying the temperature condition. C.40.CD §5.1 illustrates this use. A card for repeating the comparison can point to the rule and supply the two fields. Design of the comparison requires deriving those fields from the receiving question (§4.2).
 
 Now change the receiving rule to require a shared instrument revision too. Temperature matching alone no longer answers eligibility. Matching revision identifiers can establish the new condition. A qualified record that the same instrument kept its revision throughout both observations can also establish it, even if the identifier is unknown. Evidence that the revisions differ rules out that pair. When both a match and a mismatch remain possible, leave its eligibility open and preserve any other pair already supported. This change illustrates what the public explanation must teach: derive the joining rule from the receiving condition and preserve partial results. It does not establish causality from one matched pair.
 
@@ -389,7 +403,7 @@ For the readings R1=(42, °C, current), R2=(42, °F, current), R3=(120, °C, cur
 
 Now the calibration use changes its upper limit to 50 °C. Use B.1.5.RS to follow the replacement through both receiving uses. Retain the shared 0–100 check for intake and add the narrower condition on the calibration branch; that branch now retains only R1. Changing the common threshold to 50 would incorrectly remove R4 and R5 from intake. Alternatively, keep separate checks when different observation versions, meanings or required failure responses prevent sharing their result.
 
-The constructive choice is to identify the identical predicate and input, preserve each distinct obligation, and reconnect their results to the two receivers. It integrates the overlap without flattening the Methods into one stronger admission rule. No additional pattern is needed merely to give these checks a second name.
+Here the team already knows which checks to perform. It uses §4.2 to share a result. If practitioners repeatedly have to design what different recipients can decide from one check, apply §4.5 to that design problem even when the individual tests are familiar.
 
 #### E.4.CM:5.4 - Apply the general studio construction to a framework publication
 
@@ -401,11 +415,11 @@ For example, suppose you are developing a movement-analysis DPF. In C.39:5.3, pr
 
 Under that basis, one prepared recording meets analysis at 3 ms and viewing at 8 ms. At 2 ms, analysis fails for every constant correction of these offsets, while viewing retains its previous qualification. Preparation, analysis, viewing and method development remain distinguishable. Calculation both precedes editing and participates in encompassing preparation when it is performed; the account gives these different relations their own meanings.
 
-**Decide what the framework adds.** The author compares a smaller alternative: links to the existing four method bodies. Those links allow an expert to reconstruct the joins but leave the interval basis, distinct receiving tolerances and selective return unexplained. A shared public account would supply that missing explanation. Its useful difference lies in those relations, not in a new primitive operation or a claim that the four Methods constitute one whole.
+**What must readers choose?** Suppose the analysis and viewing methods have already been chosen. Readers need to know which can use this preparation after a change in tolerance. Each user can compare the bound for their interval with their own tolerance. Tightening one tolerance leaves the other use intact on its original grounds. Links to the four method descriptions leave the reader to recover the interval, the two tests and what to revise. Explain those relations in the DPF’s Architectural Reference.
 
-Prepare that account for publication in the DPF's Architectural Reference, with direct returns from the affected patterns and a short Readme entry. Keep the arithmetic and general change explanation with C.39:5.3/C.39.RO:5.1 and the professional operations with their qualified suppliers. Explain the domain interpretation and receiving conditions in the DPF.
+Now suppose a practitioner has to design one preparation that will serve several uses. Which corrections meet each tolerance over its required interval? A single preparation has to meet all those conditions together. If none can, keeping the old copy for viewing still leaves the shared task unresolved. Would separate copies be acceptable? Compare the proposed design method with the existing preparation pattern (§4.5). If the pattern promises that design, complete it. If practitioners can choose the design method independently and it lacks a pattern, give it one. Analysis and viewing can still be selected separately. Keep direct entries from the affected patterns and a short Readme entry.
 
-For example, its practical instruction can say: “Establish a bound on the recording's timing error over the relevant interval. Compare it with the tolerance for each use. Where the bound suffices, use the recording. If the available evidence leaves it open whether the recording meets the tolerance, seek a tighter bound or obtain the missing evidence. If the preparation method cannot meet a tolerance, develop another preparation for that use.” The earlier preparation explanation supplies how the qualification is obtained; this paragraph supplies how the receivers use it.
+To decide each use, establish a bound on the timing error over each receiving interval. Compare it with that use’s tolerance. A bound within tolerance suffices. An upper bound above tolerance alone leaves the decision open. Seek a tighter bound or evidence of an error beyond tolerance. If one constant shift cannot serve analysis, [find where the shift could change](https://fpf.tools/C.39.RO:4.5.1). Check the timing between markers and across each change before relying on the edit ([C.39 §5.3](https://fpf.tools/C.39:5.3)). Keep the arithmetic and general construction with those methods. The DPF needs professional grounds for the tolerances and for using the corrected recording.
 
 **Apply the content functions rather than infer a Method from a template.** The construction supplies much of the explanation; applying E.8 and E.11.PFP also exposes a domain-source question that it cannot answer:
 
@@ -427,7 +441,7 @@ To complete the SoTA function, obtain current domain sources for acquisition and
 
 Under E.8:11, state the best-known line, the alternative's action-changing defect or the deliberate trade-off, and each source's role and limits. Show how the comparison retains, narrows or changes the preparation, qualification or receiving rule, including the 2 ms return to development. Reopen if a change in the source or tolerance, or an observed failure, undermines that choice. E.4.CM:11's method-engineering sources do not supply these domain claims.
 
-The answers can use connected prose with references to the passages that supply each answer. They do not require twelve new headings in the Architectural Reference. If a separately recognizable recurring difficulty needs a new Method pattern, that pattern uses E.8's canonical body form and receives its own developed Solution and limits. Here the shared account and existing suppliers answer the missing-joins question; pattern creation is not forced by the number of Methods.
+Answer these questions in connected prose, referring to the passages that supply each answer. The Architectural Reference can explain why a change affects only one of the two uses without adding twelve headings. If the design method warrants its own pattern, give it the full E.8 form, including its own developed Solution and limits.
 
 A short reminder can say: “Recover the receiving uses; construct and qualify preparation; apply each use's conditions; return the failed connection to development and preserve qualified branches.” In the resulting publication it returns to the full explanation, including the domain comparison and its limits. Reading the reminder in order requires neither development during every use nor a sequence between the independent receivers.
 
@@ -447,8 +461,8 @@ An expert author can forget how much synthesis they supplied between references.
 - Whole conditions change constituent actions where required; Method scale is not reduced to sequence order.
 - Each reused description supplies the contribution claimed for it.
 - The same-situation comparison preserves a useful remainder without copying complete suppliers.
-- The public owner contains the explanation needed without private development material.
-- The receiving case exposes the choices entrusted to the practitioner, the grounds that extend across the claimed conditions and any further use that needs evidence.
+- Where do practitioners learn each Method they select in its own right for a recurring problem? Check for a full pattern at the scale of the whole as well as for independently selected parts. Can readers start with an independently useful constituent? Can someone pursuing the whole recognise when to use it and what to reconsider on return? Readers can use the explanation without private development material.
+- With the illustrations set aside, the explanation and its available sources show how to make each choice entrusted to the practitioner and why the method works over the stated range. The receiving case illustrates a difficult connection. State what further use would need evidence.
 - Construction, fit for the receiving result and practical worth have proportionate grounds. Constituent, repertoire and whole-Method claims keep their own limits; necessary training, tools and support remain visible.
 - The need and its basis, nature of the proposal, consequential development decisions, relied-on content and each asserted consequence are connected to their grounds. Evidence concerns the described arrangement and intended use; a missing ground is supplied, the construction is revised or the dependent claim is narrowed.
 - A short entry preserves the work entrusted to its reader. It gives or leads to the grounds needed when the reader must act, develop the explanation or design the Method.
@@ -457,12 +471,12 @@ An expert author can forget how much synthesis they supplied between references.
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “All parts exist, so nothing remains to publish” | Compare the whole's connections and the reader's required reconstruction. |
+| “All parts exist, so nothing remains to publish” | Start before the parts are chosen. Which recurring job calls for the whole, and which pattern teaches it? |
 | “The full account is in a Reference, so it needs no Method owner” | Identify the recurring action and result supplied by that account; give a separately selectable Method an ordinary pattern owner. |
 | One unlabeled axis for composition, generality, disciplines and frameworks | Recover each structure's participants and relations. Name what each arrow represents before using the diagram's vertical or horizontal direction as shorthand. |
 | One new pattern for every row or action | Select independently recognizable recurring difficulties; combine inseparable contributions. |
 | A mandatory tour through all suppliers | State branch conditions and stop when the useful result is supplied. |
-| A card as the only explanation | Develop the reusable Method in a normal public owner, then derive the card. |
+| A card as the only explanation | Give the independently selectable Method a full pattern, then derive the card. |
 | A successful expert trial silently completes the text | Identify the rule the expert added and either supply it or delimit the required preparation. |
 | A source summary placed directly in a pattern | Reconstruct practitioner actions, conditions and results; retain provenance and theoretical limits. |
 

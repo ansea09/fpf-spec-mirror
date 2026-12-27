@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:5"
 section_title: "Worked Repair Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__006_worked-repair-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:5 — Worked Repair Cases"
-line_start: 86076
-line_end: 86091
+line_start: 91215
+line_end: 91230
 dependencies:
   - "A.10"
   - "A.13"
@@ -68,7 +68,7 @@ C.32.FAIL is a repair-entry pattern. It takes a recognizable warning cue and ret
 
 **Can the temperature-estimator model be used as an installed module?** A model file is being treated as a module in a product architecture. The repair cue names the candidate module-interface relation, blocks the file-equals-module overread, and recovers interface behavior, admissible-use conditions, change policy, and evidence-decay boundary. Safety assurance follows only through its subject pattern. “This file describes the proposed temperature estimator. To substitute it for the installed module, I need an implementation accepted at the controller’s input and output interfaces under its timing limits.” If the file itself is executable, the reviewer can test that implementation with the relevant interface and timing conditions.
 
-**Why are delivery exceptions increasing?** Local records show shorter delivery effort and more exceptions requiring evidence. Check which variants were delivered and which obligations created the exceptions. If a new contract requires an on-site check under either design, keep that check in both candidates. If variant-specific fields repeatedly force reviewers to reconstruct common evidence, a qualified shared rule and a local check may remove that work. Compare those changes through C.32.MLAO for the affected deliveries. The count still serves a request for the number of recorded exceptions even while their cause is open.
+**Why are delivery exceptions increasing?** Local records show shorter delivery effort and more exceptions requiring evidence. Check which variants were delivered and which obligations created the exceptions. If a new contract requires an on-site check under either design, keep that check in both candidates. If variant-specific fields repeatedly force reviewers to reconstruct common evidence, a qualified shared rule and a local check may remove that work. Use [C.32.MLAO](https://fpf.tools/C.32.MLAO:4) to develop alternatives and establish what the comparison must cover for the affected deliveries. The count still serves a request for the number of recorded exceptions even while their cause is open.
 
 **What happens to coordination costs when responsibility moves?** A stream-aligned team improves local delivery flow, but release testing and evidence responsibility remain shared. Trace a release through the shared test. Who now supplies its evidence? Whose wait or recheck changed? Relate the change in coordination to the affected teams, module interfaces and evidence requirements. A proposed responsibility retargeting names its direct predicate, the current and proposed participants, and the occurrence to replace. Return `missing-governor` only when no applicable predicate governs the relation; leave an unestablished application premise unresolved. Ordinary work organization, Method or plan structure, local kind, separate System-classification judgment, assignment, enactor relation, and actual Work network remain separate. C.32.CONWAY supplies only the architecture-influence synthesis frame or qualified pair row; it supplies none of those other facts.
 

@@ -6,12 +6,12 @@ section_id: "E.11.FIND:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:4 — Solution"
-line_start: 116754
-line_end: 116849
+line_start: 126551
+line_end: 126646
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -99,7 +99,7 @@ Keep the useful part of an answer while looking for what it lacks. If each contr
 
 **What would I do with a better answer?** Compare looking further with acting on present grounds, taking a smaller reversible step or waiting. Allow for the cost of reading, learning, asking and responding, and for what each participant would forgo. Get required checks done. For an optional inquiry, what could you learn or make possible in time that would justify those costs (C.11.DUA:4.2)? A specialist’s time may be better spent showing you one choice than finding a whole manual.
 
-If you need a dependable answer, work back from the **last moment when you can still use it**. Would the same conclusion with the same grounds serve every situation you still have to cover? If so, you needn’t tell them apart. Otherwise:
+If you need a dependable answer, work back from **when you could still use it**. Would the same conclusion with the same grounds serve every situation you still have to cover? If so, you needn’t tell them apart. If the conclusion or its grounds must differ, find out how to make the distinction in time.
 
 1. Where could you get enough information to choose? Consider a sequence of questions or a chance to arrange access, even when one reply alone would settle nothing.
 2. Which first move can you make with what you know now? After each possible reply, including a delay or silence where possible, what could you **still** do? You may have to ask two people while both are available. Check that asking one doesn’t cost the chance to ask the other.

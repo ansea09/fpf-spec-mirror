@@ -6,12 +6,12 @@ section_id: "C.27:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:3 — Solution"
-line_start: 71494
-line_end: 71593
+line_start: 74702
+line_end: 74811
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -56,7 +56,7 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 
 1. Recover the temporal claim from the available account, keeping its subject, quantity or condition and relevant time explicit. Cite an exact episteme or ClaimAddress when that identity is consumed by the use.
 2. Resolve what the timing means: a dated observation, elapsed duration, order, recurring cadence, validity condition or another temporal property. Use `C.27.TA` if this is unclear; a separate temporal-aspect artifact is unnecessary when the claim already states it adequately.
-3. Classify the claim as Dyn0, Dyn1 or Dyn2. For timing specified by a proposed schedule, derive the interval from the scheduled events. To establish when the events occurred, use observations that cover them. Two dated counts of the same stock under the same counting rule can establish its net change. If duplicate entries were removed between counts, establish how much of the recorded change came from the correction before crediting it to completed work. The same endpoints can follow a steady decline or a rise followed by a sharper fall. To check the path between them, try §3.5. To attribute a change to an action, compare what the relevant quantity would do under that action and under its alternative.
+3. Classify the claim as Dyn0, Dyn1 or Dyn2. For a schedule, derive the interval from the events it specifies. To establish when the events occurred, use observations that cover them. Two dated counts of the same stock under the same counting rule can establish its net change. Separate corrections to the record from changes to the stock. To infer one flow from a net change, account for the other flows across that boundary (§3.1). The endpoints alone need not determine the course in between (§3.5). To attribute a change to an action, compare what the relevant quantity would do under that action and under its alternative.
 4. For Dyn0 or Dyn1, return an adequately grounded snapshot, duration or rate when that answers the question. An agreed start and finish time can settle whether one completed case met its deadline. When a shared window or end-to-end guarantee must be derived from the activities, use C.27.TA to relate their timings and handovers to the time promised for the whole. Use C.16 when the measurement is still in question.
 5. For Dyn2, connect the proposed input to the claimed temporal effect. Recover the baseline, relevant window and resistance or cost; identify whether the basis is observation, a planning assumption, a model consequence or a causal result. Reuse adequate grounds. When the effect is the unresolved causal question, use C.28 and its construction or mechanism-replacement method as needed.
 6. Return the supported conclusion. If resistance or another premise is unknown, narrow the result or keep the question open. Stop when the remaining detail cannot change the answer.
@@ -65,7 +65,15 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 
 A compact account states the input, proposed temporal change, relevant window, resistance or cost and grounds. Its length follows the explanation needed by the receiving use.
 
-For example, will two extra reviewers increase completions in the next two weeks? Suppose they can run more reviews independently but every case still needs shared approval. How much extra work can that step pass in time? Until that is known, the gain in completions remains open.
+**Would a higher rate here suffice?** Start from the condition due at the end of the interval. For a backlog, add new entries and returns to the starting count. Subtract items leaving by other routes and the permitted remainder. The positive part is the number of completions required for those flows (C.29.BB). Use one counting rule and flows possible together. Counting every permitted withdrawal gives only a lower bound if some may never occur. Recalculate for the proposed intervention if it changes who enters, which work returns or what qualifies as complete.
+
+**When must the work be ready?** Take a shared stage with a finite schedule of free slots that can all be used together. Each slot can finish one item by the deadline. Any item ready by its start can take it. Ready items can wait. To finish at least `n` distinct items, take the last `n` slots in order of start. Fewer than `n` rules out the target. By the start of the `i`th of those slots, at least `i` items must have become ready, including those already taken. At a tie test the last position with that start. Only `n − i` slots start later, so fewer ready items would leave too few completions. These conditions suffice too. Assign the first `n` items in order of readiness to the chosen slots.
+
+**How many items must become ready sooner?** Let `N ≥ n` be the number of items, including those now due too late. By each tested start count how many would already be ready on the present plan. Subtract that count from the number required by then. Take the greatest shortfall, or zero if all counts suffice. At least that many items must move forward. One changed date can add at most one to the count at the worst shortfall.
+
+Suppose we can freely advance any dates without delaying anything else. Take that many items with the latest readiness dates and have them ready by the first chosen start. At each tested start we gain the full number unless fewer items were due later. In that case all `N` are now ready by then. So the greatest shortfall suffices. Advancing one item can cover shortfalls at several starts ([§4.1](https://fpf.tools/C.27:4.1)). With limits on preparation, different qualifications or competing demands, try the actual feasible assignments (C.39.SA). The shortfalls still give necessary counts for those slots.
+
+Bring these requirements back to planning (C.43 §4.1.1). Can a change still release enough work by the affected starts, or would you have to move the slots themselves? Compare the possible completions under each plan. A forecast returned in time to alter the plan can prevent the predicted shortfall. To attribute the difference to the change, recover what would have happened under the earlier plan (C.28).
 
 The optional record below is useful when separately identified claims must be referenced or reviewed:
 
@@ -91,7 +99,7 @@ Identify resistance such as lag, stored work, queue pressure, coordination cost 
 
 #### C.27:3.2 - Readable Actor and Intervention Boundary
 
-Ordinary practitioner prose may say, for example, “the engineer slowed the rollout” when it recognizably names the System acting in the situation.
+Name the acting system in terms the practitioner can recognize. When the wording attributes a change to someone, separate the evidence of what they did from the grounds for attributing that effect to it ([§4.2](https://fpf.tools/C.27:4.2)).
 
 If the receiving claim relies on performed Work, identify the actual System actor, recover its A.13 core, and independently admit the dated Work under A.15.1. Add F.6 afterward only when the temporal claim also needs precise assignment-bound attribution.
 
@@ -103,7 +111,7 @@ For a non-system input, name its actual direct relation to the temporal behavior
 
 Observed cadence can remain Dyn1. Explaining how effort, coordination or recovery changes the rhythm is Dyn2, even when nobody proposes to intervene.
 
-For coasting, ask what continues after effort changes or stops, why it may continue, over which window, what use that reading supports, and what change reopens it. Possible bases include habit, automation, stored work, queue pressure, learned capability, commitment momentum, social norm, physical inertia, or unknown.
+For coasting, find what can keep the work going after the input changes and for how long. Separate what the work could already draw on at the change from what would still arrive afterwards. If each completion consumes one prepared unit, then by any date completions cannot exceed the initial stock plus replenishment less other withdrawals. At the first date the proposed output exceeds that bound, sustaining it requires another supply or a different method. To test whether output could have continued without replenishment, set replenishment to zero and check the bound again at every date, including intermediate withdrawals. Failure at any one date rules out coasting on that stock alone. If the bound holds, check what else could have limited the work. When practice or skill sustains the rhythm, establish what preserves or erodes it and what would distinguish its contribution from remaining prompts or commitments.
 
 Keep coasting and debt distinct. Coasting describes continued movement or stability. Debt or hysteresis describes what remains and how costly reversal or recovery is. A claim may need both. Rework, service demand, quality loss, burnout, hidden queues, risk, or coordination cost can appear after acceleration. Reversibility may be unknown; that bounds use.
 
@@ -134,7 +142,7 @@ Identify the assessment's subject as in §3.1. In `activeNeighborResults` give e
 
 Suppose an error must stay at or below `B`. It can change in either direction by at most `Lh` in any elapsed time `h`, with `L > 0`. Take a finite record. Each reading at time `s` places the error in a closed range `[l,u]` ([C.16.IR](https://fpf.tools/C.16.IR:4)). Use the same time reference, units and subject throughout. If the reference signal jumps, check both sides and use the rate bound only where it holds.
 
-**First check that the readings fit together.** Start with the first range. At the next reading, extend the surviving range down and up by `L` times the elapsed time and intersect it with the new range. Repeat in time order. An empty intersection calls for checking the records and the model. Otherwise each surviving value can be reached from some earlier one by a straight segment. With simultaneous readings take their intersection. This test suffices for consistency when those ranges and the rate bound are the only restrictions on the curve. For a nonnegative error keep the ranges nonnegative. With a common unknown calibration offset, for instance, check that one offset works throughout.
+**First check that the readings fit together.** Start with the first range. At the next reading, extend the surviving range down and up by `L` times the elapsed time and intersect it with the new range. Repeat in time order. An empty intersection calls for checking the records and the model. Otherwise each surviving value can be reached from some earlier one by a straight segment. With simultaneous readings take their intersection. This test suffices for consistency when those ranges and the rate bound are the only restrictions on the curve. For a nonnegative error keep the ranges nonnegative. If a calibration parameter is unknown but constant across readings, require one value that works throughout.
 
 **Mark the time each reading covers.** Use each report’s own upper end `u` here. Intersections check consistency. A tighter bound derived from several reports needs its premises whenever you use it. At time `t` the error is at most `u + L|t − s|`. For every reading with `u ≤ B`, mark the interval
 
@@ -146,7 +154,9 @@ If the marks cover the required period, the limit held. Include both ends. Sort 
 
 **Was a breach unavoidable?** Use the highest lower bound `maxₛ(lₛ − L|t − s|)` and include zero among the bounds for nonnegative error. By the same argument this is a possible curve below or equal to every compatible history. Over a closed period each term peaks at the point nearest its reading time. If any such bound exceeds `B` there, even a reading outside the period can force a breach. Otherwise the lower curve stays within the limit and a gap leaves both answers possible. Check both curves against any additional restrictions before relying on them.
 
-**Example.** A printer checks the alignment of two colours. The absolute error can change by at most one micrometre per second. The limit is 10 micrometres. Exact readings of 6 and 8, six seconds apart, cover four seconds from the left and two from the right. The limit held throughout. Using only the larger reading and the distance to the nearest sample gives 11 and leaves the question open. Change the last reading to 9. A straight rise from 6 to 9 fits. So does a rise at unit speed to 10.5 at 4.5 seconds followed by a fall at unit speed to 9.
+**Is reaching the limit itself a failure?** If the error must stay strictly below `B`, use the same two curves. Now each reading with `u < B` covers only the open interval `(s − R, s + R)`. That reading’s upper bound reaches `B` at either end. Check the ends of the required period and every point where two open intervals just meet. Unless another reading covers it, even one uncovered instant admits failure. If the lower curve reaches or exceeds `B` anywhere in the period, failure is certain. Otherwise that curve still gives a possible pass.
 
-**Back to the work.** A later observation can settle what happened earlier. To find out how long the operator could justify continuing at the time, keep only reports usable by the choice and allow for how long it takes to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)).
+Compare two possible histories in [§4.5](https://fpf.tools/C.27:4.5). What extra reading could rule one of them out?
+
+**Back to the work.** A later observation can settle what happened earlier. To find out how long the operator could justify continuing at the time, keep only reports usable by the choice and allow for how long it takes to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). Follow the same readings into [the operator’s choice](https://fpf.tools/C.27.RTA:5.2).
 

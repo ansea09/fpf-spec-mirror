@@ -6,12 +6,12 @@ section_id: "C.40.OP:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:2 — Problem"
-line_start: 97935
-line_end: 97942
+line_start: 105563
+line_end: 105566
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -28,9 +28,5 @@ keywords:
 
 ### C.40.OP:2 - Problem
 
-A current ranking can discard an opportunity that preserves a valuable later route. Conversely, retaining everything creates a costly collection with no reason to revisit or discard anything. A “roadmap” can make a conditional sequence look committed before its dependencies are qualified.
-
-Path descriptions introduce another error: every later step is compared with the original situation. Earlier benefits are counted again, transition costs disappear, and the next step inherits capabilities, access, or evidence that have never been established. A preliminary inquiry can be called a stepping stone even when no supported link connects it to the later option.
-
-The practitioner needs a small, revisable set in which retention has a reason, each step begins from its own configuration, and uncertainty does not become an implied choice.
+A current ranking can conceal the only way to continue under changed conditions. Yet keeping everything consumes support that the work itself may need. Which alternatives could we lose together? Which earlier step would we then wish we could still take?
 

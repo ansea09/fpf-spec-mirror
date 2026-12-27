@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OC.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
-line_start: 96757
-line_end: 97049
+line_start: 104364
+line_end: 104670
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -34,19 +34,11 @@ keywords:
 
 Which characteristics would change this opportunity inquiry?
 
-Use this pattern when a person, organization, community arrangement, AI configuration, engineered system, facility, research programme, episteme, or another subject is described by a maturity label, Method list, role name, benchmark, dashboard, or one score, but the opportunity depends on more specific current, intended, protected, or unknown characteristics. The first useful result is a bounded change-relevant characterization with the unknown or limitation that matters to this inquiry. Identify any measurements already required. Weigh the value of any optional measurement, comparison or source request against its full cost.
+Use this method when a maturity label, role, list of methods, benchmark or total score could hide a difference that matters for the work. Which result could fail while that description still looks right? What would the recipient do differently if they knew?
 
-Use it after `C.40.OI` when the subject, receiving use, and horizon were loose, or enter directly when those are already clear. It can serve either opportunity construction or bounded advising. It does not diagnose every property of the subject, choose a direction, prove capability, authorize intervention, or establish that development occurred.
+Return the characteristics that matter to that question. Show what is known now, what is sought, what must remain protected and what the uncertainty leaves open. The same account can inform an exploration or a request for advice. If the subject, use or horizon is still unclear, start with C.40.OI.
 
-**Cheap exit.** Reuse an existing characterization when it covers the same subject and configuration, receiving use, horizon, characteristic meanings and scales, applicable time and evidence conditions, protected conditions, and current question. If one domain practice already supplies the complete adequate characterization, use that result and retain its qualification.
-
-**Ordinary non-use boundary.** Do not build a characterization merely because a dashboard exists. Stop optional characterization when no further reading could affect the answer, its grounds or the next action. Complete measurements still owed. Characterizations of populations, lineages, cultures, organizations, people, AI models, and engineered systems rely on different domain owners and evidence; similar metric labels do not justify transfer.
-
-Development talk often compresses a subject into “junior,” “mature,” “ready,” “high potential,” “advanced,” “safe,” or a composite score. A list of methods or technologies can create the same illusion: possession or use is treated as proof of the needed capability or useful change.
-
-An opportunity needs a more selective account. The practitioner must know which characteristics can reverse the worthwhile problem, proposed contribution, supported direction, reachability claim, portfolio position, advice, or protected condition. The account must preserve distinct result, resource, affected-System or distributional, and explicitly protected coordinates rather than hiding them inside a single number.
-
-This pattern governs that inquiry-relative characterization. Measurement, diagnosis, capability, architecture, safety, financial, legal, professional, organizational, engineering, research, and other domain claims retain their owners.
+Reuse a qualified account where the configuration, meanings, scales, time window, protections and evidence still support that use. Complete measurements already owed. Stop optional measurement when it can no longer change the answer, its grounds or the next action. Domain specialists establish the facts needed for measurement, diagnosis, capability and intervention.
 
 
 ### C.40.OC:2 - Problem
@@ -78,23 +70,31 @@ The resulting direction may sound specific while remaining unmeasurable, incompa
 
 ### C.40.OC:4 - Solution
 
-Build a characteristic account sufficient for this inquiry, exposing every material unknown and protected coordinate.
+*Which decision could change? → What could go differently under the same description? → Which reading would reveal that difference in time? → What follows when the readings are taken together? → Which distinction might the next user need?*
 
 #### C.40.OC:4.1 - Bind the characterization to one subject, use, and horizon
 
-Name the subject and configuration for each claim. If a conclusion needs several, distinguish the Method being designed, the Work that enacted it and the result it produced. Connect their accounts through the relevant use, configuration or occasion, or through a warranted transfer. For an AI case, distinguish model, data, scaffold, tools, oversight, access, and surrounding operating arrangement when their differences matter. For an organization, name the organization or bounded arrangement rather than treating its chart or provider as the subject. For a person, name the person and relevant later-Work context.
+Name the subject and configuration for each claim. If a conclusion needs several, distinguish the Method being designed, the Work that enacted it and the result it produced. Connect their accounts through the relevant use, configuration or occasion, or through a warranted transfer. Which performer or arrangement did we observe? Which part did each source of help play? Vary what the account leaves unspecified. Would it still describe the subject well enough for the proposed use (§§5.1–5.3)?
 
-State the receiving use, horizon and scenarios. Include the time stance and evidence window needed to interpret or rely on the selected readings; a reported measurement retains its measurement-specific temporal basis. A characterization for today's incident-review Work is not automatically valid for a future management role. A model benchmark in one configuration does not characterize another configuration with the same product label.
+State the receiving use, horizon and scenarios. When did each observation apply, and when must the claim hold? Retain the time basis of each measurement and the evidence window needed to interpret it. A common name can persist through a change of work or configuration. For the grounds needed to carry a reading across the change, see §4.5.
 
 If those boundaries are missing, use `C.40.OI` and return only after they are adequate for the current question.
 
 #### C.40.OC:4.2 - Select characteristics by decision difference
 
-Start with required measurements. For an optional characteristic, could a different reading, aim, preference or uncertainty change the problem, proposed contribution, direction, reachability, protection, advice or next question?
+Start with required measurements. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace a result to the first step that uses it. Hold the recorded success fixed and vary when it arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
 
-Consider combinations that can actually occur. Can two arrangements have the same reported values yet call for different action because their parts work together differently? Identify the missing relation or observation. When two readings each determine the other, either might suffice. To drop both, show how the remaining information still supplies the distinctions you need. Apply the same test to a larger reduction. If the answer or its grounds could still change, keep the distinction or state the limit on the inquiry.
+**Which readings would suffice?** Work with the situations that can actually arise. Include relations between parts where their separate readings leave the whole undetermined. Count what the recipient already knows and what else they can learn by the decision. For each possible report, including missing readings, which situations could still look alike to that recipient?
 
-Start from several directions when useful:
+* For a definite answer, look for two such situations requiring different answers. Which readings would separate them? With a finite list of situations and fixed exact readings, list the possible separators for each conflicting pair. Keep at least one from every list. This suffices because any situations still reported alike now require the same answer. An empty list exposes a missing distinction.
+* When several actions could work, group the situations consistent with **each** report. Does at least one action work throughout that group ([C.43 §4.2](https://fpf.tools/C.43:4.2))? [A choice for each pair](https://fpf.tools/C.45:5.3) can leave the full group without a common choice ([C.29.1 §4.4.3](https://fpf.tools/C.29.1:4.4.3)). With uncertain readings use all situations compatible with the joint report, retaining shared sources of error.
+* To **choose** readings for one decision from a finite set of actions, take one situation ruling out each action. These situations together admit no common action. Try every such collection still possible on the recipient’s other information. With fixed exact readings, keep at least one reading that varies within each collection. Otherwise one report could still describe all its members. Conversely, any remaining report with no common action would let you form just such a collection. With uncertain readings check which joint reports remain possible for every member. If none do, the readings separate that collection. See [C.45 §4.2](https://fpf.tools/C.45:4.2) for a choice that can include a further inquiry.
+
+For each proposed set, include the other readings that must accompany it. Who can make, interpret and act on the observations? Check that they can obtain and use the readings together in time. Include the cost of access and interpretation. If the set cannot be obtained, try another that distinguishes all the necessary cases. If taking one changes what you can observe or do next, compare feasible sequences and their consequences. A summary may suffice to act while omitting grounds the recipient owes. Apply the question to the intended use of the grounds too. When readings determine one another, either may suffice. Recheck the whole remainder before dropping both.
+
+**Must the recipient be able to devise another comparison?** Ask which changes of task or method the recipient must still be able to try. Seek a change under which two ways of succeeding would part company ([C.40.CD §4.2](https://fpf.tools/C.40.CD:4.2)). Could the recipient obtain the alternatives, make that change and observe the difference? Before discarding material, check what the recipient could still construct from everything left together ([C.40 §4.12.2](https://fpf.tools/C.40:4.12.2)). If someone selects the material, ask which comparison that selection has already supplied. An account of the earlier result can survive the loss of that ability (§5.1).
+
+Where might a change matter?
 
 - the receiver's required result or acceptance expectation;
 - resources and burdens needed to obtain it;
@@ -104,7 +104,7 @@ Start from several directions when useful:
 - prerequisites, complements, constraints, interactions, and transition conditions; and
 - uncertainty or information whose resolution could change the next action.
 
-A generic capability, maturity, readiness, quality, or performance catalogue is a source of questions, not an automatic closed set.
+Use a catalogue to suggest other questions. A difference earns its place through what it can change or an independent requirement to report it.
 
 #### C.40.OC:4.3 - Define each selected characteristic and reading
 
@@ -136,7 +136,11 @@ Keep four coordinate families visible:
 
 State required authority separately as a condition for proceeding. Include the time, fees or other resources needed to obtain or maintain permission when they matter, without treating permission itself as a consumed quantity.
 
-For a Pareto improvement, establish that the proposed state is at least as good on every coordinate of the declared complete comparison and better on at least one. An incomparable pair fails the first test. An unknown comparison can leave the question open. Keep the grounds for any value judgement separate. Keep the four families visible and avoid averaging incompatible scales. A comparison leaves selection open.
+**Which losses could a summary hide?** For any proposed score, ask what improvement could offset a loss on another characteristic. Would the people whose interests are at stake accept that exchange? Test each protected condition on the underlying readings. Keep it separate unless the result reported already settles it on every compatible combination (§§4.8, 5.2).
+
+**Can we claim a Pareto improvement?** Compare the same alternatives on all the relevant coordinates. Establish that the new arrangement is at least as good on every one and strictly better on at least one. Incomparability on a coordinate defeats the first condition. Failure to establish a comparison can instead leave the claim open.
+
+For a guarantee under uncertainty, first check that some circumstances fit the evidence. Carry each such possibility through both alternatives ([C.40 §4.8.2](https://fpf.tools/C.40:4.8.2)). Seek any circumstance with a loss or incomparability on one coordinate. Also seek one in which all coordinates tie. Either defeats the guarantee. If we can rule out both throughout the supported range, a strict gain must occur somewhere in each circumstance. Which coordinate improves can vary. To promise one particular gain, establish it throughout (§5.2). Keep the grounds for value judgements explicit. These comparisons need no averaging across unlike scales. The comparison leaves the decision with its holder.
 
 #### C.40.OC:4.5 - Return characteristic meaning and evidence to owners
 
@@ -150,9 +154,13 @@ Use the practice that owns the substantive characteristic:
 - measurement meaning and work use `C.16`; and
 - evidence reliance, provenance, and currentness use their FPF owners.
 
-Record an available MethodDescription as a way a result might be obtained, not as the result. Mark a source-qualified unknown when measurement, access, or currentness is insufficient.
+Keep the method of measurement, what was actually measured and the result attributed to the subject distinct. Say what is still unknown, on whose evidence and why.
 
-When a reading was established for a different bearer or configuration, rely on it only when the practice that owns the receiving characteristic supplies a qualified transfer basis covering the receiving bearer and configuration, characteristic meaning, scale, intended use, evidence window, and uncertainty. Without that basis, keep the receiving reading `unknown` and limit the affected opportunity claim. This may complete an account of what is known. If the commission calls for measuring the new configuration, that measurement is still due. For a proposed extension, use A.15.9 and C.11.DUA to weigh what the evidence would establish against the cost of specifying, obtaining, checking and using it, including delay and displaced work.
+**What carries over?** Start with the characteristic the recipient will rely on. What was observed, on whom or what, with which help, instrument and procedure? Which of those conditions made the difference you plan to use observable? Which might have produced it? Ask the practice responsible for the receiving measurement to establish the relation to the new subject, conditions, meaning, scale, use and time window, including the uncertainty left after transfer. Without those grounds keep the new reading open. Restrict the dependent claim and retain independently supported results (§§5.1–5.3).
+
+**Did the work change or did our way of reading it change?** If both changed, try applying the new procedure to the earlier work. Can it still be observed under the required conditions? On a scale that admits differences, [recover the intermediate reading](https://fpf.tools/C.16.IR:4.4). Its difference from the old reading gives the effect on the reported value of changing the procedure on the old work. Compare it with the new reading to assess the difference between the two performances under the new procedure. Reversing the order can give a different split. Choose the intermediate reading for the question asked. If no such comparison is warranted, keep the contributions unresolved.
+
+Carry common sources of error through the comparison. What could the [jointly compatible readings](https://fpf.tools/C.16.IR:4.2) still be? Can the difference reverse, vanish or cross the limit for action? Agreement between two instruments under one condition alone gives no assurance about a new range or a changed subject (§5.2). A survey of available evidence can be complete with an unanswered question. Obtain any new measurement owed. For optional work use A.15.9 and C.11.DUA to compare what it could settle with the burden of specifying, obtaining, checking and using it, including delay and displaced work.
 
 #### C.40.OC:4.6 - Write the bounded characterization
 
@@ -182,7 +190,7 @@ ChangeRelevantCharacterization@Context:
   stopOrReopenCondition:
 ```
 
-Include only fields that serve the receiving use; an inactive request needs no field or explanation. This local form is not a universal characteristic space, measurement result, diagnosis, criterion verdict, capability profile, decision, or authorization. Several selected characteristics may use different scales and result epistemes.
+Keep entries that support this work. Several characteristics can have different scales and sources. A complete form still leaves the actual measurements and judgements to those responsible for them.
 
 #### C.40.OC:4.7 - Choose the next result
 
@@ -200,13 +208,15 @@ Continue to `C.40.NU` when material opportunity-generating dimensions are now vi
 
 #### C.40.OC:4.8 - Reopen the smallest affected scope
 
-Reopen when the subject or configuration, receiving use, horizon, scenario, characteristic meaning, scale, polarity, measurement method, evidence window, protected condition, or decision-relevant unknown changes. Trace that change to the smallest affected opportunity, comparison, or advice claim.
+At a change of subject, configuration, use, horizon, measurement procedure, evidence or protection, trace which distinctions the decision now requires. Preserve readings whose meanings and grounds still hold. If a scale, polarity or weight changes, apply the revised rule to the combinations still possible on all the evidence the recipient can use together by that decision. Check first that at least one fits.
 
-Do not discard unaffected readings merely because one characteristic changed. Do not retain a composite maturity score when its underlying meaning or weighting changed.
+**What can we still tell from an old total?** For an exact new score make sure the rule is defined and gives the same value throughout. Keep only those changes in weights or scale that the responsible practice can justify. Try moving a contribution between components without changing the old result ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). If an admissible move changes the score, find the distinction it uses. For a threshold decision, look for a combination on each side of the decision, counting equality as the rule requires. The new score can vary while the decision stays fixed (§5.2). To preserve the ability to choose weights later, repeat that test for each permitted choice. If the **same** later choice gives two situations different verdicts, that difference must still be recoverable when the choice is applied.
+
+If the answer can change, can you recover the distinction from existing evidence? If the original material is about to disappear, keep what the later comparison needs while access is still possible (§4.2). Otherwise limit the claim. A new trial can inform the next choice while leaving the earlier performance unknown (§5.1).
 
 #### C.40.OC:4.9 - What changes in practice
 
-The practitioner replaces “more mature,” “AI-ready,” “senior,” or “platform-capable” with the characteristics that alter this inquiry. Current, intended, protected, and unknown readings stay distinct. Missing evidence limits the affected reading; a worthwhile further contribution becomes a directed request. Later comparison retains benefits, burdens, affected Systems, distribution, and protections on their own scales.
+The recipient can now tell what a reported difference permits, what could reverse the comparison and which observation might settle it. A change of use can justify recovering a distinction that the earlier summary safely omitted.
 
 ### C.40.OC:5 - Archetypal Grounding
 
@@ -216,17 +226,27 @@ Mira has four months to improve what an incident reviewer can hand on to the nex
 
 Observations of past handoffs support judgements about explanation quality and workload. Mira lacks comparable evidence for transfer or detection of unsupported answers. These remain unknown. She wants earlier detection while protecting explanation quality, confidentiality and sustainable workload. If asked only for an account of current evidence, she can stop here. To assess her capability, look for performance on the intended work with the help she will be allowed. If asked to observe both incident classes, she still owes those observations. Neither a course recommendation nor a transfer claim follows.
 
+Mira compares two independent reviews of the same incident. Both reviewers found the same gap and gave the same explanation. For one, an earlier message had already named the missing check. The other identified it before seeing the message. The trainer had given both reviewers a file whose title singled out the suspect reference. That choice could have suggested the comparison even to the reviewer who worked before the message. To learn who noticed the need unaided, Mira needs evidence about the first attempts and the help then available (§4.2). If the timing has been lost, a fresh incident can show what someone can do now. Neither handoff establishes readiness for a future management role (§4.8).
+
+What if a successor must devise a check for the second incident class? In the old files, the source always agreed with the model’s citation. Reading either gave the same answer. Can the successor arrange a permitted trial in which the cited passage ceases to support the claim while the citation and the model’s answer stay fixed? Someone who checks the passage could then detect a gap that someone checking only the presence of a citation would miss. If only the old verdicts remain, can the successor obtain suitable material elsewhere or construct it anew? To find out who devised the comparison, recover who first proposed the change and what help they had already received ([OCE.18 §4.3](https://fpf.tools/OCE.18:4.3)).
+
 #### C.40.OC:5.2 - Organization without one maturity score
 
 An engineering organization is called “low maturity” because releases are slow. To characterize twelve months of reliable product-family delivery, follow a late release to the users who depend on it. Would delivering sooner help if customers then experienced more interruptions or rework? Could work saved by sharing a platform use up the one specialist who serves several teams? These questions lead the investigator to compare release lead time, rework, service interruption, platform reuse, security exposure, scarce-specialist attention, team autonomy and the distribution of effects among customers.
 
-Lead time has a lower-is-better quantity scale under a stated window. Team autonomy has an ordinal scale and no ratio arithmetic. Security exposure uses separately governed risk results. A shorter lead time could come with greater specialist demand or security exposure. Return the known readings and the resulting limits. If the recipient must choose between arrangements, ask which unresolved premise could change that choice and obtain grounds for that premise from the relevant practice. A question confined to the observed lead time can already be answered from its own evidence.
+The subject is the delivery arrangement. Its supplier’s organization chart alone cannot tell us how the teams share the specialist. Lead time has a lower-is-better quantity scale under a stated window. Team autonomy has an ordinal scale and no ratio arithmetic. Security exposure uses separately governed risk results. A shorter lead time could come with greater specialist demand or security exposure. Return the known readings and the resulting limits. If the recipient must choose between arrangements, ask which unresolved premise could change that choice and obtain grounds for that premise from the relevant practice. A question confined to the observed lead time can already be answered from its own evidence.
+
+Suppose teams establish that a shared platform never lengthens lead time or increases rework, and strictly improves at least one of the two in every case. Every other coordinate ties in every supported case. The organization can report a Pareto improvement (§4.4). It cannot yet promise customers an earlier release. If the specialist also has to work longer in one possible case, the increase in that burden defeats even the guarantee of a Pareto improvement.
+
+**What if the timing procedure changed too?** Measured to the same point of receipt, one release took nine hours by the old rule and the next took six by the new one. The old clock started at approval. The new clock starts at dispatch. An independent dispatch record and the earlier receipt time put the first duration at seven hours under the new rule. Of the three hours’ apparent gain, two come from timing the first release from dispatch instead of approval. One hour separates the releases on the new basis (§4.5). To compare from approval we would need the second approval time or grounds for inferring it. What if the two durations measured from dispatch can each be wrong by up to one hour? If both include the same additive error and no other error, it cancels in the difference. If any two errors within the limits are possible, the second delivery could have taken an hour longer than the first. Neither calculation establishes that the platform caused an improvement.
+
+**Can the old summary still settle a new question?** Two teams each made ten releases. Fourteen met the agreed deadline. The two teams agree to reassess the same releases under a new rule. The organization now awards two points per on-time release for the first team and one for the second. Every split consistent with the counts remains possible. If the first team supplied `x` successes, the score is `14 + x`. With at most ten on either side, `x` ranges from four to ten. A threshold of at least 18 is met. To decide whether the score reaches 21, it suffices to learn whether the first team supplied at least seven. To protect a minimum of six for **each** team, we must establish `6 ≤ x ≤ 8`. A score of 24 would fail that protection. Should the organization keep only the answer about seven? A split of seven and seven and a split of ten and four both give “yes”. Only the first keeps the promise to both teams (§§4.4, 4.8).
 
 #### C.40.OC:5.3 - AI arrangement and configuration identity
 
-A team wants to “improve the model.” The subject is a model edition with a retrieval corpus, tool permissions, evaluator, human escalation path, and operating environment. Can a wrong answer trigger an action through a tool before anyone can intervene? Compare escalation and response time with the time still available. Include the false-action rate. The team also examines task success under the declared evaluation, explanation adequacy, data exposure, compute use, operator workload, and robustness to changed inputs.
+A team wants to “improve the model.” The subject is a model edition with a retrieval corpus, scaffolding, tools, access permissions, evaluator, human escalation path, and operating environment. Can a wrong answer trigger an action through a tool before anyone can intervene? Compare escalation and response time with the time still available. Include the false-action rate. The team also examines task success under the declared evaluation, explanation adequacy, data exposure, compute use, operator workload, and robustness to changed inputs.
 
-A benchmark from the bare model does not characterize the deployed arrangement. Human learning evidence does not establish model adaptation. The next question is whether the current evaluation covers the intended tool-enabled configuration and protected safety/security conditions.
+A benchmark from the bare model does not characterize the deployed arrangement. Human learning evidence does not establish model adaptation. The next question is whether the current evaluation covers the intended tool-enabled configuration and protected safety/security conditions. Two services can carry the same product label and run the same bare model. If only one can act before a human reviews the answer, the benchmark omits the very difference that matters here (§4.1).
 
 #### C.40.OC:5.4 - Already adequate characterization
 
@@ -276,31 +296,25 @@ A conforming characterization or companion account:
 
 ### C.40.OC:9 - Consequences
 
-Practitioners gain a characterization that is smaller than a full diagnosis yet strong enough to guide opportunity construction, source requests, finite comparison, or advice. Several scales and unknowns can coexist without being presented as one score. Protected conditions become visible before selection, and later premise changes can reopen only the claims that depended on them.
-
-The cost is that a familiar word such as *maturity* may unfold into several claims with different owners and evidence windows. Some apparently precise numbers become conditional or unusable. Completing the account may require measurements or specialist results that the current inquiry cannot afford.
-
-The characterization supports the inquiry. Obtaining a measurement, diagnosing a condition or changing the subject requires the applicable operation and evidence.
+A selective account can support an early choice while full diagnosis remains open. The cost can be several measurements with different owners and evidence windows. Some precise-looking numbers may lose their use. Where a needed result is unaffordable, restrict the claim that depends on it.
 
 ### C.40.OC:10 - Rationale
 
-The common contribution is not one cross-holder scale. It is the action of selecting and orienting characteristics for one subject, receiving use, horizon, and opportunity question, then returning their substantive meanings and evidence to owners.
-
-In opportunity construction, use the characterization to vary opportunity-generating dimensions and specify finite candidate changes. In advising, use it to recover premises that can reverse a comparison or recommendation.
+A description is adequate for a particular decision when all the variation it hides still admits the answer the recipient needs. Asking which variations remain lets us use the same reasoning across subjects while retaining different evidence, scales and actions.
 
 ### C.40.OC:11 - SoTA-Echoing
 
-**Practice question.** How should practitioners replace a development maturity label or isolated score with a characterization that can guide a finite opportunity decision without inventing one universal scale?
+**How much of the evidence can the next decision use?** A maturity rating or a weighted score is cheap to communicate and can be enough for a fixed question. What if the measurement procedure, permitted support or the trade-offs change?
 
-**Contributing Methods.** FPF [`C.16`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) supplies the measurement chain: measurand or subject, Characteristic, Scale, method, model, calibration, dated Work, attributed result, uncertainty, and bounded later use. [`C.11.CRC`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) supplies the finite-change orientation: actual `S0`, finite `Δ`, realizable `S1`, complete result/resource/affected-System/distributional/protected coordinates, interactions, transition basis, uncertainty, and option effects. This pattern **adapts** those lines at `C.40.OC:4.2`–`4.7` by selecting only characteristics that can change one opportunity inquiry and by returning holder-specific meaning and evidence outward.
+We **adapt** [C.16](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) §§5.4–5.6 on measurement, comparability and scoring, and [C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) §4 on comparing a feasible change with the actual alternative. §§4.2–4.5 recover the distinctions that can change the inquiry and the conditions for using each reading. Even a complete account of the measurements leaves authorization and the domain judgement with those responsible for them.
 
-**Alternative or default.** A maturity model or composite readiness score can provide a compact summary when its construct, scale, weighting, evidence, and decision use are already qualified. When such a summary hides a distinction that can change the present inquiry—scale legality, trade-offs, protected coordinates or transfer—retain the separate coordinates. They keep those distinctions inspectable, at the cost of a less compact headline and a possible indeterminate result.
+**Can a gain compensate for a loss?** We **adapt** the [OECD and JRC *Handbook on Constructing Composite Indicators* (2008), pp. 33–34](https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/08/handbook-on-constructing-composite-indicators-methodology-and-user-guide_g1gh9301/9789264043466-en.pdf#page=35) on trade-offs in aggregation and sensitivity to weighting. In §§4.4 and 4.8 we also ask the inverse question. Once only the old summary remains, can we decide under the revised rule? Retaining detailed readings takes effort and may require permission. Where all compatible combinations give the same verdict, that question alone does not require the detail (§5.2).
 
-For organization and campaign cases, [ISO 56008:2024](https://www.iso.org/standard/78485.html) is a current opportunity/innovation measurement source and supports explicit measurement and portfolio review. It is an organization-scope comparator, not a universal person, AI, or engineered-system characterization Method and not effectiveness evidence.
+**Which uncertainty matters to the organization?** We **adapt** [ISO 56008:2024](https://www.iso.org/standard/78485.html), Introduction and clauses 6 and 8. The decisions to investigate a particular opportunity and to change the mix of initiatives can need different evidence. In §4.2 work back from who will use the results and when, including demands several initiatives can make on the same resource (§5.2). This organizational guidance cannot qualify a measurement of individual ability or establish the effectiveness of a proposed intervention.
 
-**Source roles and limits.** `C.16` and `C.11.CRC` supply measurement and finite contribution comparison. ISO 56008 is a bounded normative comparator. Holder, domain, safety, professional, legal, and evidence practices supply the characteristic meanings and results; this pattern does not outrank them.
+**Did two measurements of the same quantity agree?** [JCGM VIM, 2.47, note 2](https://jcgm.bipm.org/vim/en/2.47.html) points out that correlation affects the uncertainty of a difference. We **adopt** that caution for quantity measurements in §4.5. Check the measurand before interpreting agreement. For a change of definition, first ask whether a comparison on a common basis is available. When no such basis survives, a precise old reading can still leave the new question open.
 
-**Reopen condition.** Reopen this stance if a current alternative demonstrates a lower-burden characterization that preserves subject/configuration identity, scale and uncertainty, the complete coordinate set, protected conditions, holder-specific ownership, and local reopenability, or if a relied-on measurement or finite-comparison pattern changes those obligations.
+Reopen the comparison when a change in use or method makes previously hidden variation consequential, or a less demanding account would retain the needed distinctions, uncertainty, protections and grounds for transfer.
 
 ### C.40.OC:12 - Relations
 

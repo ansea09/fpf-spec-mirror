@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:11 — SoTA-Echoing"
-line_start: 84557
-line_end: 84570
+line_start: 89050
+line_end: 89069
 dependencies:
   - "A.10"
   - "A.12"
@@ -43,19 +43,31 @@ dependencies:
   - "G.5"
   - "U.Structure"
 keywords:
+  - "Conway’s law"
+  - "architecture influence"
+  - "correspondence"
+  - "design organization"
+  - "mirroring"
+  - "qualified pair"
 ---
 
 ### C.32.CONWAY:11 - SoTA-Echoing
 
-These source contributions guide the correspondence question and its candidate changes. The source family supports architecture practice; it does not decide actor identity or make a relation obtain.
+**How should we organize design work to make a desired architecture possible?** A direct assignment of each module to its own team can give clear responsibility at low cost when stable agreements settle all dependencies between modules. A chart of assignments alone misses both an interface nobody can revise and a dependency that only the designers’ exchanges reveal. In [§4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1) we therefore compare the decisions that have to agree with the ways designers can actually reach agreement. Start with a consequential design choice. Where existing agreements settle it and no relevant alternative is in doubt, the cost of mapping every exchange may be unwarranted.
 
-| Source to inspect | Why this source is load-bearing here | Transfer into C.32.CONWAY | Blocked overread |
+Conway already asks which alternatives the organization can pursue. Here we hold the groups and the module assignments fixed, find the decision the designers would need to reopen and locate the first point at which they lose that opportunity. Compare ways to restore it, including their costs and what production or acceptance would still require. In [§5.1](https://fpf.tools/C.32.CONWAY:5.1) the same two groups and the same division of modules allow different designs once the groups can reconsider the interface. Revisit the arrangement when a proposed change crosses a boundary the groups cannot question, an agreement ceases to suffice or recurrent coordination undermines the autonomy sought. The wider comparison in [§5.3](https://fpf.tools/C.32.CONWAY:5.3) tests production constraints on their own grounds.
+
+| Source | What it contributes to the choice | What to use in §4.1.1 | Limit |
 |---|---|---|---|
-| Melvin Conway, `How Do Committees Invent?` (`https://www.melconway.com/Home/Committees_Paper.html`) | Original source for pressure between communication arrangements and the structure of designed systems. | Treat communication and organization architecture as influence on candidates. | The organization or its architecture is not inferred to be the acting system; candidate pressure is not a universal Conway relation. |
-| MacCormack, Rusnak, and Baldwin 2012 mirroring hypothesis (`https://doi.org/10.1016/j.respol.2012.04.011`) and Colfer and Baldwin 2016 exceptions survey (`https://www.hbs.edu/ris/Publication%20Files/16-124_7ae90679-0ce6-4d72-9e9d-828872c7af49.pdf`) | Empirical and theory line for product-architecture and organization-architecture mirroring and exceptions. | Use mirroring as a correspondence hypothesis over selected structures and an evolution window. | Mirroring does not establish adequacy, actor equality, relation occurrence, or an entire network. |
-| DORA, [loosely coupled teams](https://dora.dev/capabilities/loosely-coupled-teams/), updated 2025-10-20 | Software-delivery contribution connecting team independence with testing, deployment and coordination dependencies. | Inspect external approvals, coordinated releases, shared testing and waits; consider compatible interfaces and verification arrangements when they address the observed dependency. :4.1.1 connects this kind of inquiry to candidate construction. | These practices do not establish every domain's permissible separation, a causal effect in the current case, or an obtaining architecture-influence occurrence. |
-| Team Topologies key concepts (`https://teamtopologies.com/key-concepts`) | Organization-design family for fast flow, interaction modes, cognitive load, platform teams, and evolving boundaries. | Use team types and interaction modes as candidate influence sources, not acting kinds. | Team-topology vocabulary creates neither a system-role kind or assignment nor Work, module relation, authority, or decision claims. |
-| Current FPF `A.12`, `A.2.1`, `A.15.1`, `F.6`, `A.3.4`, `A.3.4.P`, `E.18`, `E.18.NET`, `A.6.M`, `C.29`, `C.30`, `C.32`, `C.32.MLAO`, and `C.32.FAIL` | Current ontology for acting Systems, declared system-role-assignment species and their obtaining occurrences, Work, performed-under-assignment attribution, bounded transformation, flow structures and networks, module repair, lens use, architecture relations and claims, candidate synthesis, residual reduction, and failure repair. | Recover participants and relations before using Conway wording. | No root Conway kind, universal correspondence relation, acting architecture, modal architecture promoted to actuality, or bypass around decision, Work, evidence, or network selection. |
+| Melvin E. Conway, [How Do Committees Invent?](https://melconway.com/research/committees.html), 1968 | Delegation narrows the alternatives designers can pursue. Conway maps subsystems to their designers and discusses how to organize for changing communication needs. | **Adapt** the correspondence argument. Trace interface decisions and ask which alternatives the organization could develop. | The mapping can merge subsystems. Its direction differs from the direction of the proposed influence. |
+| James D. Herbsleb and Rebecca E. Grinter, [Splitting the Organization and Integrating the Code](https://faculty.cc.gatech.edu/~beki/c10.pdf), 1999 | In §4.2.4 some developers report limiting their edits because a failure would be hard to repair across sites. Distribution can also reduce informal contact. | **Adopt** the inquiry into how designers notice and resolve unplanned dependencies. Find out which changes they avoid attempting and why. | A declared channel alone does not demonstrate use. |
+| Manuel E. Sosa, Steven D. Eppinger and Craig M. Rowles, [The Misalignment of Product Architecture and Organizational Structure in Complex Product Development](https://stuff.mit.edu/people/eppinger/pdf/Sosa_MS2004.pdf), 2004 | Known interfaces and observed interactions can differ in either direction. In the engine study, teams investigated loads transmitted through other parts (pp. 1686–1687). | **Adopt** the two directions of comparison. Investigate missing and unexpected exchanges, including indirect ties. | Neither discrepancy by itself establishes a design error. |
+| Thoughtworks, [Inverse Conway Maneuver](https://www.thoughtworks.com/en-us/radar/techniques/inverse-conway-maneuver) | Organizing teams to favour a desired architecture. | **Adapt** the maneuver. Work from the intended design to the decisions people have to make together. Trace who can question an interface and who can approve a revision. | The intervention gives people an opportunity. The resulting architecture still needs to be established. |
+| Anatoly Levenchuk, *Systems Management* (R10), ch. 7, “The work of organization designers” and the exercise that follows | Work from each module to the group doing most of its design, then look for parts it leaves to others and work it does on other modules. | **Adopt** the comparison in both directions. Distinguish who sets and explains the interfaces, who designs the organization and who checks for work that bypasses those interfaces. | Assignments tell us where to look for design work. Actual contacts and the resulting choices need investigation. |
+| [MacCormack, Baldwin and Rusnak, 2012](https://doi.org/10.1016/j.respol.2012.04.011) and [Colfer and Baldwin, 2016](https://www.hbs.edu/ris/Publication%20Files/16-124_7ae90679-0ce6-4d72-9e9d-828872c7af49.pdf) | The first study compares the propagation of dependencies in five matched pairs of software products. The review finds substantial support for mirroring in firms and industries, much less in open collaborative projects. | **Reject** automatic one-to-one matching. **Adopt** a conditional comparison. Test the correspondence at a stated scale and time. Consider who needs knowledge beyond their assigned work to explore a different architecture. | Neither comparison settles why one project took its present form. |
+| DORA, [Loosely coupled teams](https://dora.dev/capabilities/loosely-coupled-teams/) | Software teams may depend on other teams for testing, deployment or approval even where the services look separate. | **Adapt** the test of independence. Identify the step where another group must intervene. Compare alternative interfaces, access and verification arrangements. | Testability and deployment can change without a change in who designs the system. Establish the required checks in the field of use. |
+| [Team Topologies, Key concepts](https://teamtopologies.com/key-concepts) | Joint exploration, service provision and temporary help with learning address different dependencies and impose different burdens. | **Adapt** the choice of interaction to the open decision, the work and the knowledge each team can maintain. Revisit it when the interface settles or must change. | The names of the teams cannot establish which agreement they reached, what work they performed or who had authority. |
+| C.30, A.3.4, A.13 and A.15.1 | An architecture claim, a change, a performer and the work performed have different grounds. | **Adopt** these distinctions in §§4.1–4.3 when explaining what happened. | The identification of actual participants alone cannot establish why an alternative remained unexplored. |
 
 **Source-currentness boundary.** When the referent, performer basis, influence relation, architecture pair, selected structure, window or source premise changes, reconsider the row uses that depend on it. If the source no longer supports the selected local pressure, lower it to background lineage; do not preserve a technical claim by name alone.
 

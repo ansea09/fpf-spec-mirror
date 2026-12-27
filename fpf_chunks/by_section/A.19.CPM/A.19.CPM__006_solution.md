@@ -6,12 +6,12 @@ section_id: "A.19.CPM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:4 — Solution"
-line_start: 41825
-line_end: 41970
+line_start: 43350
+line_end: 43497
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -104,7 +104,7 @@ A.6.1 governs binding identity and continuous extent within the application; res
 
 These calculation intervals can occur after, and can be repeated for, the same evaluationTime. A trace identifier only designates an established episode. Ordinary comparison mathematics creates no dated U.Work claim.
 
-For example, an admitted Pareto comparison takes supplier A with cost 10 and quality 0.8, and B with cost 12 and quality 0.9, under declared lower-cost/higher-quality criteria. Neither dominates the other. Two separate invocations for the same procurement evaluation interval can return the same incomparability token set, while each has its own application and result binding. A stored compatible set does not determine which invocation returned it; the claimed binding requires that invocation's return. Describing the first comparison twice still identifies one application.
+To attribute a stored result to a particular invocation, establish what that invocation returned. Two accounts of the same invocation still describe one application. Separate invocations can return the same tokens ([§5.1](https://fpf.tools/A.19.CPM:5.1)). Given an established return, [which comparator could have produced this result](https://fpf.tools/A.15.3:4.5)?
 
 * **LawSet** (minimum; set-valued comparison, no hidden scalarization):
 
@@ -168,4 +168,6 @@ With a declared total order the comparison can return a single relation. Keep th
 **Did they tie?** For a preorder ask in both directions, “Is this one at least as good as the other?” If both hold, the options tie under that rule. If both are false, the options are incomparable. If exactly one holds, it establishes a strict preference. Missing evidence may leave the answer open. If neither strictly dominates, a preorder alone allows a tie or incomparability. Under a total preorder that same finding establishes a tie.
 
 **Does the order hold throughout the range?** When any smaller value wins, test `A < B` across the nonempty set of jointly possible pairs. Where differences are admissible, a negative upper bound on `A − B` suffices. Use shared constraints on the pair. Overlapping marginal intervals alone establish neither strict order. For probabilistic bounds retain their target and coverage.
+
+**Can we already rule out dominance?** Under a Pareto rule requiring a candidate to be at least as good on every criterion, establish one strict advantage for each side on a criterion that counts. Each advantage defeats the opposite dominance claim, however the remaining values turn out. This settles that comparison if both alternatives are eligible and the criteria fixed. It leaves their standing against other alternatives open. If a criterion has been added, [recover which earlier exclusions still hold](https://fpf.tools/PSDA.8:4.5).
 

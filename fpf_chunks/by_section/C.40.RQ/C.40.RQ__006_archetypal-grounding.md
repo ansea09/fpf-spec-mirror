@@ -6,12 +6,12 @@ section_id: "C.40.RQ:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:5 — Archetypal Grounding"
-line_start: 98312
-line_end: 98359
+line_start: 105954
+line_end: 106007
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -40,21 +40,27 @@ The data steward supplies a qualified change: external processing of class B is 
 
 For this update, preserve the manual arrangement, retire the prohibited broad route and leave class A conditional until performance and transition are established. Suppose a class-A evaluation is optional. Compare what it could establish with the full cost of adding it to the work of continuing from `S1`. C.40.JF qualifies the revised joint conditions when that question is pursued.
 
+What can we still learn from earlier trials (§4.3)? Suppose we may use the old aggregate and an authorised count from the data steward. Eight of ten trials succeeded. Seven trials concerned A and three concerned B. Did at least six trials of A succeed? There could have been five, six or seven successes in A. At most two successes may lie in B for the answer to be yes. Ask whether any trial in B failed. One failure suffices. If all three succeeded, only five successes remain for A. Neither answer predicts performance after replacing the model or taking B out of the retrieval corpus (§4.1).
+
 If a probe was already authorized or begun, the responsible operational owner applies the applicable permission and protection rules. The adviser does not infer continued authority from the earlier recommendation. If no decision or implementation evidence exists, those remain unknown.
 
-The update can close with the short return in `:4.4`. The narrowed branch is retained as a possibility while its qualification is missing; the realized manual arrangement is not silently reverted.
+The new permission settles the question of processing class B externally. The value of a narrower offer remains open.
+
+Could the unit still compare both classes (§4.2)? A local comparison was dropped before anyone tried to devise it because the unit expected to be able to process both classes externally. Now the analyst proposes to use the existing manual index to locate the test behind each claim and compare the configurations locally. That could recover a comparison of the claims. To compare retrieval methods the analyst would still need a permitted way to run each method on suitable material. Recover the purpose of the old comparison before counting the substitute as a success.
+
+**Could the change also delay work on B?** Under the original manual arrangement all cases were reviewed locally. Suppose the unit tries the narrower design. Disputed answers on A must reach the same local reviewers who still handle B. There is enough total time over the week, but the proposed design releases disputes only after that day’s last review slot. A dispute is possible and must be resolved that day. The unit cannot promise timely resolution even with a perfect estimate of the weekly workload. If the unit advances the release, which reviews of B would now compete for the earlier slots? Compare them together with the disputes they could actually coincide with (§§4.1, 4.3). The permission to review B locally has stayed the same.
 
 #### C.40.RQ:5.2 - A corrected source can change use even when the world did not change
 
 In a constructed case, a human-development report's corrected edition states that a performance result concerned supported review, not independent review. The person's performance history has not changed. The correction changes which claims the report can support.
 
-The known opportunity account used the independent-performance premise to qualify a later step. That step now lacks its transfer basis; the supported-performance result can remain useful within its proper conditions. A new course is not inferred from the correction.
+The earlier account relied on independent performance. Which part now lacks support? If the tutor named the problem, the report cannot establish that the person would have noticed it unaided. The person might still have devised the comparison. Recover who proposed the change and what the tutor had already supplied ([OCE.18 §4.5](https://fpf.tools/OCE.18:4.5)). Keep any supported result under the conditions that warrant it. Reconsider the step that required independent recognition. This correction alone gives no grounds to prescribe a new course.
 
 Several other possible receivers are not fully known. Under A.10.1, the responsible practitioner bounds discovery to the current opportunity inquiry's opportunity notes and issued advice, excluding unrelated historical projects. Source-oriented search finds the cited report; receiver-oriented inspection also finds an uncited independent-performance assumption.
 
 One note merely lists the report as background. Another uses its corrected claim in a path. A private recipient-held copy cannot be inspected. The outcomes differ: the background mention supplies no affected use; the path needs its human-capability and opportunity qualification; the private copy remains a named coverage gap, not an unaffected result.
 
-The opportunity return can finish with the locally blocked path, supported-review result and unresolved recipient-copy question. Subject qualification is still required before asserting a restored independent-performance claim. If an adviser needs a common overview, it cites these supported results and groups the irrelevant background mentions; no separate exclusion note is needed. Neither return claims complete no-impact coverage.
+The adviser can correct the known use now and report how far the search reached. If the unsupported path had been the only serious rival to the recommended programme, check which comparisons and reasons were sent to the recipient. Correcting a source note alone would leave the recipient with the original comparison (§4.5).
 
 #### C.40.RQ:5.3 - Changed service terms leave technical evidence distinguishable
 
@@ -62,7 +68,7 @@ In a constructed organization engagement, the consultant discovers a material pr
 
 The applicable professional engagement Method now reopens whether this adviser can provide the requested recommendation and on what terms. The professional result may require narrowed scope, an independent recommender, or referral. That service outcome does not by itself refute the technical comparison. The applicable advice-follow-up Method receives the affected advice-use question if advice was already returned.
 
-At the planned three-month follow-up, no capable observer or permitted source is available. That gap supplies no evidence that conditions stayed favourable. If the advice depended on that observation, return the missing observation and its reliance effect now. Existing professional contact or protection duties still follow their basis.
+At the planned three-month follow-up, no capable observer or permitted source is available. That gap supplies no evidence that conditions stayed favourable. If the advice depended on that observation, return the missing observation and its reliance effect now. Existing professional contact or protection duties still follow their basis. Before renewing that advice, ask when a change of interest could first affect a decision and who could detect it before then (§4.6).
 
 #### C.40.RQ:5.4 - Take the cheap stop for unchanged meaning
 

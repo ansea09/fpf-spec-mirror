@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.9.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
-line_start: 136684
-line_end: 137327
+line_start: 146538
+line_end: 147183
 dependencies:
   - "A.10"
   - "A.13"
@@ -132,7 +132,7 @@ For F.9, **semantic bounded context** is a Plain practice name for the local int
 
 Two expressions under the same projection remain with ordinary designation and scope operations. Different projections make a Bridge question possible but do not make a Bridge obtain.
 
-When the two cells are from different semantic contexts, declare one relation-semantic `BridgePredicateProfile` and test it against their current meanings. Shared spelling, different schemes, a mapping implementation, a card, a registry entry, evidence, an assessment score, or publication establishes none of those facts by itself.
+When the two cells are from different semantic contexts, [identify whether the senses belong to the same family and which relation to test](https://fpf.tools/F.9:6), declare one relation-semantic `BridgePredicateProfile` and test it against their current meanings. Shared spelling, different schemes, a mapping implementation, a card, a registry entry, evidence, an assessment score, or publication establishes none of those facts by itself.
 
 #### F.9:4.1 - Direct Bridge relation
 
@@ -238,6 +238,8 @@ For inclusion use §4.2 to check which finding can travel. Reversing direction m
 #### F.9:6.2 - Cross-family relation kinds
 
 These kinds state semantic correspondence across different `senseFamily` readings. They explain a connection; they do not create substitution, evidence authority, policy force, or a receiving occurrence.
+
+**How do I find the correspondence?** Recover [what each source says](https://fpf.tools/F.0.1:4.1) about its subject. Which action, property, participant or condition in one meaning has a counterpart in the other? State the conditions under which the subjects or their properties correspond. Which condition could fail while both expressions still apply in their own sources? Use that difference to bound the correspondence. For a rule and an activity, recover who would be bound to do what and when. Can the activity still fit its description while falling outside the rule? Give grounds from both sources for the connection within that scope. Then use §4.2 to decide which conclusion can travel.
 
 6. **Design-spec-to-run-occurrence** - a design sense corresponds to a run-time occurrence sense while remaining different in temporal and realization status.
 7. **Measurement-evidence-for** - a measurement sense corresponds to the measured aspect of another sense. The kind is semantic; actual evidential support remains with A.10 or B.3.

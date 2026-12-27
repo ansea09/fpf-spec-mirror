@@ -6,12 +6,12 @@ section_id: "A.1:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__013_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:11 — SoTA-Echoing"
-line_start: 3300
-line_end: 3314
+line_start: 3436
+line_end: 3450
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -32,20 +32,28 @@ dependencies:
   - "E.24.UK"
   - "G.11"
 keywords:
+  - "U.Discipline"
+  - "U.Episteme"
+  - "U.Method"
+  - "U.System"
+  - "U.Work"
+  - "boundary crossing"
+  - "delimitation"
+  - "identity"
 ---
 
 ### A.1:11 - SoTA-Echoing
 
-A.1 draws on current constructional-ontology, applied-foundational-ontology, and physics-side construction traditions for different questions. None of these sources admits an FPF kind, establishes a candidate's construction, or replaces the direct patterns that define or constrain part relations, work, evidence, or publication.
+**What makes this the same whole, and could it enter a larger one?** A list of parts may settle the identity of a set. Even an unchanged result can conceal replacement of the unit that produced it. Use the extra construction and history checks in §§4.2–4.3 when that difference matters. Stop at §4.1 for reference alone.
 
 | Current source and practice answer | Use in A.1 | Adoption status and blocked overread |
 | --- | --- | --- |
-| Florio and Linnebo, [*Introduction to Constructional Ontology*](https://philarchive.org/rec/FLOITC-3), 2024, distinguish constructors, constructor inputs, constructional processes, and the identity consequences of construction choices. | A.1 requires constituents, obtaining constructive part relations, assembly, reidentification, and a composition-grounded characteristic of the whole before recognizing a candidate whole. | **Adapt.** A.1 adopts construction-sensitive identity but keeps public-kind admission with `E.24.UK` and direct subject facts with their own patterns; a construction description or selected constructor does not make the candidate a holon. |
-| Borgo and Righetti, [“Towards Applied Constructional Ontology”](https://journals.sagepub.com/doi/10.3233/FAIA250480), FOIS 2025, show that applying constructional ontology still requires explicit choices about mereology, dependence, and identity. | A.1 requires A.14 for part-relation vocabulary and C.13 for constructive grounding, preserves a separate reidentification rule, and uses B.3.5 only when assurance grounding is current. | **Adopt.** The demand for explicit applied choices is adopted; A.1 rejects the shortcut that a constructional-ontology label already settles constituents, parthood, whole identity, or warrant. |
-| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439), 2012, and Deutsch and Marletto, [“Constructor theory of time”](https://arxiv.org/abs/2505.08692), 2025, treat possible transformations through substrate attributes and constructor conditions rather than through a written task alone. | A.1's larger-assembly component requires the candidate's actual boundary, interfaces, relevant characteristics, and identity-preservation conditions to satisfy the applicability and compatibility conditions of a governed construction method or rule. | **Adapt.** The modal discipline is adopted for candidate recognition; a task, rule episteme, drawing, or evidence item does not create applicability, compatibility, possibility, work, or assembly. |
-| Partridge, [*BORO Ontology*](https://borosolutions.net/boro-ontology), C-FORS 2025, supplies a current 4D extensional and unrestricted-composition comparator. | A.1 makes identity through change and actual construction explicit, while using A.14 and C.13 before relying on a part-whole claim. | **Reject wholesale; retain the identity test.** A.1 rejects unrestricted composition and import of BORO's category system, while retaining pressure to state the candidate, extent-sensitive reidentification, and construction facts. |
+| Florio and Linnebo, [*Introduction to Constructional Ontology*](https://ceur-ws.org/Vol-3882/foust-5.pdf), 2024, §§1–3, distinguish inputs, constructors and conditions for identifying outputs. A sufficient identity test may fall short of a full criterion. | **Adapt.** Test alternative constructions and changes against the candidate’s own reidentification rule (§4.2, §5.1). | A description can specify a construction without establishing that the components were assembled. Public kind admission belongs to E.24.UK. |
+| Borgo and Righetti, [*Towards Applied Constructional Ontology*](https://journals.sagepub.com/doi/10.3233/FAIA250480), 2025, §4.3, explore recovering a domain through relations including dependence, participation and parthood. | **Adopt** the distinction between the relations. Trace a dependency back to a possible constituent, then establish the part relation under A.14 and the construction under C.13 (§§4.2.1, 4.8). | An indispensable outside contribution can give the same result (§5.1). Use B.3.5 separately when assurance is at issue. |
+| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439v1), §1.1, and Deutsch and Marletto, [*Constructor theory of time*](https://arxiv.org/abs/2505.08692), pp. 4–5, ask which transformations are possible given the attributes of the substrates and the conditions on the constructor. | **Adapt** the possibility question. In §4.2.1 test the candidate’s actual boundary, interfaces, characteristics and persistence against at least one admissible larger construction. | Local compatibility gives a more limited conclusion than physical possibility in constructor theory. It leaves actual installation and the choice available to the installer open. |
+| Partridge, [*BORO Ontology*](https://research.borosolutions.net/boro-ontology/), C-FORS 2025, slides 19, 22–24 and 28, uses four-dimensional extent and unrestricted composition. | **Adapt** the extent question to track the individual through change. **Reject** the existence of a fusion as sufficient for holon recognition. | For a skid, even a complete inventory on a pallet leaves the requisite connections unestablished (§5.5). |
 
-For the Pump #37 and scientific-theory cases in A.1:5, the practical consequence is the same: recover the candidate and its subject-side construction first; use a governed method or rule only to test larger-assembly compatibility; keep evaluation, evidence, assertion, description, and publication as separately governed neighboring objects.
+Reopen the judgment when the history, allowed replacements or available assemblies change. In §§5.1–5.2, ask what survives incorporation. Neither use of a finding nor reuse of a number suffices to incorporate the work or the argument that produced it.
 
 
 

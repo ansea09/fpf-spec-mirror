@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.12.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
-line_start: 148956
-line_end: 149229
+line_start: 158974
+line_end: 159249
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -174,7 +174,9 @@ DashboardSlice := <
 1. When new coordinates are required, obtain their C.16 measurement results and coordinate-result epistemes with the active C.21 replay basis. Identify the Method used and the dated measurement Work, and the MethodDescription, model, and calibration basis required for that measurement use. Keep these objects separate. G.12 creates none of them from a dashboard row.
 2. When the receiving use needs one series episteme, assemble or revise the `DHCSeries` ClaimGraph from exact coordinate-result refs and windows. If a series episteme is unnecessary, construct the local view over the result refs. Series assembly may be dated Work; its resulting episteme remains separate from the Work or work record.
 3. Apply A.18 and the A.19/G.0 rules used for comparison, normalization, distance or aggregation. Nominal and ordinal values remain non-arithmetic unless an explicit lawful transformation creates another Scale.
-4. Construct the `DHCRow` and `DashboardSlice` representations. Keep each displayed claim linked to its result and replay basis. Label a reported rate with the population it actually describes. If the user needs a decision about a wider population, show the range or estimate supported for that population and whether it settles the decision. A filter can change the question the panel answers (§11).
+4. Construct the `DHCRow` and `DashboardSlice` representations. Link each displayed claim to its result and replay basis. Label a reported rate with the population it describes. A filter can change the question the panel answers (§11).
+
+   **Can the view settle a question about a wider population?** Use the basis for extending the result in C.21:4.2. Show the range or estimate and whether it settles the decision. Retain the assumptions and uncertainty of an estimate. For a definite verdict from incomplete counts, establish that at least one account of the population fits the records. With that account in hand, keep the displayed facts fixed and seek an admissible account that reverses the verdict (C.29.1:4.4). Vary eligibility and outcomes together where the same fact affects both. Two such accounts establish that the view leaves the decision open. To settle it, rule out the opposite verdict. A bound wholly on one side of the threshold can do that. A bound spanning both sides may be too loose. If no account fits, report the conflict. If consistency is still in doubt, say which facts a reader can use independently.
 
 **Stage C — Publish or refresh only when required**
 
@@ -289,7 +291,7 @@ An embedding, prediction, change-point, or drift panel needs its selected method
 
 ### G.12:7 — Bias-Annotation
 
-G.12 counters screen-first, “latest”-by-default, scalar-winner, and publication-as-truth bias. An uncluttered view can hide incompatible definitions, while a dense technical record can make a simple trend unreadable. Use the intended judgement to select the relevant exact result claims, show the smallest sufficient view, and give readers a way to reach replay and refresh details without crowding the view.
+G.12 counters screen-first, “latest”-by-default, scalar-winner, and publication-as-truth bias. An uncluttered view can hide incompatible definitions, while a dense technical record can make a simple trend unreadable. Try removing a result or qualification. Can the reader still make the intended judgement and reach the grounds for replay and refresh using only what remains? Repeat from that reduced view. The result can be sufficient even if a different arrangement would take less space.
 
 ### G.12:8 — Consequences
 
@@ -316,7 +318,7 @@ G.12 counters screen-first, “latest”-by-default, scalar-winner, and publicat
 
 ### G.12:11 — Worked Micro-examples
 
-**Decision-making dashboard.** Can a dashboard showing 60% adoption among respondents settle whether at least half of all eligible units adopted the practice? The portfolio owner needs a conclusion about the eligible population. Recover how many units replied, how many were eligible and which period the row covers. Use an established C.21 result for that population. When deriving the verdict from incomplete counts, first establish that at least one assignment of statuses fits the population and the evidence used. If the records are jointly inconsistent, report that conflict. If feasibility is unresolved, say what the records still establish. For a nonempty set of admissible counts, if every count reaches the threshold, it is met. If every count falls short, it is missed. Two admissible counts on opposite sides leave the answer open. If only an outer bound crosses the threshold, report the limit of that calculation. A tighter calculation with the existing observations may settle the question. For example, suppose ten of twenty eligible units reply, six reporting adoption and four reporting non-adoption. Taking these reports as accurate, any total from six to sixteen adopters fits them. Four or more adopters among the ten nonrespondents would bring the total to at least ten. If separate records confirm adoption by four distinct nonrespondents in the same period, the half-population threshold is met even though the exact total remains open.
+**Decision-making dashboard.** Can a dashboard showing 60% adoption among respondents settle whether at least half of all eligible units adopted the practice? The portfolio owner needs a conclusion about the eligible population. Recover how many units replied, how many were eligible and which period the row covers. Use an established C.21 result for that population. Apply §4.2, Stage B. Suppose ten of twenty eligible units reply, six reporting adoption and four reporting non-adoption. Taking these reports as accurate, any total from six to sixteen adopters fits them. Four or more adopters among the ten nonrespondents would bring the total to at least ten. If separate records confirm adoption by four distinct nonrespondents in the same period, the half-population threshold is met even though the exact total remains open.
 
 **Evolutionary architecture dashboard.** Did a greater share of tested claims replicate this quarter? C.21 counts distinct claims under its stated protocol. Two teams testing one claim can add two attempts but only one claim to the denominator. Six of last quarter’s ten claims were confirmed. Confirmations arrive for two distinct claims among the remaining four. If both qualify within the original window, update that cohort’s result to 8/10. If both fall outside it, retain 6/10 for that window and report 8/10 at the later cutoff. To compare quarters, identify this quarter’s claims and give both cohorts comparable time for confirmation under the same rules. For a question about success per attempt, count attempts under a separate measure. The series orders results by their declared windows. E.24.PUB governs making it available.
 

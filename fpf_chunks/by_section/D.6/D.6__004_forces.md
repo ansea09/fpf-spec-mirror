@@ -6,12 +6,12 @@ section_id: "D.6:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__004_forces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:3 — Forces"
-line_start: 103895
-line_end: 103901
+line_start: 113324
+line_end: 113330
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"
@@ -22,6 +22,7 @@ dependencies:
   - "D.3"
   - "D.4"
   - "D.5"
+  - "D.7"
 keywords:
   - "collective action"
   - "conscience"

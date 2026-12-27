@@ -6,12 +6,12 @@ section_id: "A.10.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:12 — Relations"
-line_start: 29964
-line_end: 29984
+line_start: 31263
+line_end: 31283
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -35,7 +35,7 @@ keywords:
 **Coordinates with:**
 
 - `G.6` when an addressable evidence or provenance path slice is useful; graph representation remains optional and establishes no reliance.
-- `G.11` when currentness, decay, or the completed result justifies a refresh plan or report; G.11's result shape remains unchanged.
+- [B.3.4 §4.2](https://fpf.tools/B.3.4:4.2) for the period an argument supports and `G.11` for planning or reporting a refresh.
 - `E.15` as the specialization for changes to one FPF pattern edition, retaining Delta-Class, predecessor-function continuity, proportionate pattern checks, and its candidate-plus-change-account result.
 - `B.3` and every direct evidence, truth, causal, choice, authority, permission, gate, release, planning, and Work pattern governing the corresponding results.
 

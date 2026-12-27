@@ -6,12 +6,12 @@ section_id: "C.40.PC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:1 — Problem Frame"
-line_start: 97261
-line_end: 97270
+line_start: 104878
+line_end: 104885
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -26,11 +26,9 @@ keywords:
 
 ### C.40.PC:1 - Problem Frame
 
-**Use this when** a development lead names an attractive niche, technology, course, service, or provider promise, but the receiving use and the reason to change it remain unclear. Someone may say “we need AI,” “become a leader,” or “offer faster analysis” without identifying whose result is unsatisfactory, what difference matters, or what could be supplied.
+**Use this when** you have a proposal but cannot say whose work would improve, why the change would matter or what you could offer. You may be the eventual user yourself.
 
-Recover from the receiver's account or adequate existing evidence what is missing or foregone in one bounded use. Relate that problem to a proposed contribution and an inspectable acceptance expectation. The first useful result is a supported worthwhile problem or an unconfirmed problem hypothesis, together with the proposed contribution, its material limits and, when needed, a question that could confirm, narrow or reject it.
+Identify the result someone is missing, why it matters and what another contribution could change. Show how the recipient would recognise that contribution. You may find a problem worth tackling, a question to put to the recipient or grounds to drop the proposal. Who would have to develop a new ability? That can be someone other than the supplier or the eventual user.
 
-The subject that might develop and the receiver of its later contribution can differ. A person may explore their own future Work without an adviser; an organization may investigate a contribution for a client; a research programme may seek an epistemic contribution rather than a commercial offer.
-
-**Ordinary non-use boundary.** Reuse an adequate problem/contribution account when its receiving use, evidence, protections, and horizon remain current. Proceed to `C.40.DC` if only the way of obtaining that contribution is missing. Use an applicable problem-structuring Method when a bounded decision-support inquiry needs materially different problem formulations. This pattern does not establish a commitment, choose a direction, or justify intervention by itself.
+**When to start elsewhere.** Reuse a current account if it still covers the use, evidence, protections and horizon. Use C.40.DC to find ways to provide an agreed contribution. Use [problem structuring](https://fpf.tools/PSDA.1:4.2) to develop competing formulations for a decision.
 

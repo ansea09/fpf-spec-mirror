@@ -6,12 +6,12 @@ section_id: "C.40.PC:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:10 — Rationale"
-line_start: 97421
-line_end: 97426
+line_start: 105038
+line_end: 105041
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -26,7 +26,5 @@ keywords:
 
 ### C.40.PC:10 - Rationale
 
-Separating problem, proposed contribution, and acceptance expectation lets each be challenged without discarding the others. A receiving difficulty can remain valid when one delivery route fails. A contribution can be precisely described while its worth remains hypothetical. The distinction prevents both premature commitment and premature rejection.
-
-An explicit confirming question gives provisional value a practical use. It says what the next answer would change instead of treating uncertainty as either permission to promise or a reason for indefinite research.
+The step at which a contribution would be used connects the recipient’s difficulty with the supplier’s proposal. Working back from the step tells us what to ask for. Following it forward exposes the conditions on which the eventual gain still depends.
 

@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:4 — Solution"
-line_start: 58498
-line_end: 58630
+line_start: 60825
+line_end: 60959
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,10 +51,12 @@ keywords:
 
 1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings would lead to different actions, find the deciding convention or keep the question open.
 2. Identify the object or relation at issue, such as a graph path, an evidence relation or a reported value. Where that object itself answers the question, use it directly. For a separate representation claim, identify the relation and its target. Recover any source or publication relation and its participants when they matter.
-3. State the disputed inference. Is someone classifying, planning, authorizing or reporting an action? Apply the rule for that claim (§4.2). Keep the supported use. A graph can settle a comparison while permission remains unknown. Distinguish missing evidence from an actual prohibition.
+3. Work back from the proposed conclusion. Which relations would have to hold, between whom or what, and when? Apply the rule for that claim (§4.2). Hold fixed what the expression and its sources establish. Can the conclusion still change? Two admissible answers with the same evidence locate a missing distinction. Look for a record or observation of the relation on which they differ. An applicable prohibition settles a different question from lack of evidence.
 4. Stop when the repaired statement suffices or you have located the remaining question in its subject pattern. Reopen an inference if the source, correspondence or intended use changes in a way that can invalidate it.
 
-**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Could the same record survive a change in any of those answers? Find the earliest choice the developer must be able to vary. Can the developer reach it, obtain the alternatives and check a different result (§§4.5, 5.6)?
+**What did issuing the statement do?** Identify the act, its author, the recipients and the rule or practice in force at the time. Under what conditions does issuing or accepting it create an undertaking, confer permission or start work? Establish which conditions held. Separately trace what anyone had already done in reliance on the message. A proposal can be withdrawn while a commitment made in response still binds. To revise the plan, return those consequences to whoever can still change it ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)).
+
+**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Hold the task and input fixed when comparing ways of doing the same work. Find the earliest choice the developer must be able to vary. Can they still generate an alternative, select it and check what follows? A decision to exclude alternatives can depend both on a limit on what they could achieve and on the continued availability of something at least as good. Recheck both grounds under the proposed change ([C.18 §4.4.4](https://fpf.tools/C.18:4.4.4), §5.6).
 
 #### C.2.P.DR:4.1 - DeclarativeRepresentationRepair note
 
@@ -89,7 +91,7 @@ For a question about format, inspect the formation rules used for the constraint
 
 | If recovery shows... | Use this subject pattern | Keep this boundary |
 | --- | --- | --- |
-| graph object, graph path, `PathSlice`, crossing, flow valuation, transformation-flow structure relation, or graph expression over that structure | `E.18`, `E.18.2`, or `E.18.1` when P2W carry-through is current | Graph structure or path structure is not work route, method narrative, evidence result, or pattern dispatch by layout. |
+| graph object, graph path, `PathSlice`, crossing, flow valuation, transformation-flow structure relation, or graph expression over that structure | Use `E.18` for the structure or path and `E.18.2` for its mathematical description. Use `E.18.1` when an accepted claim about the problem affects how a linked record is used. | To infer a work sequence, method, evidence result or choice of pattern, identify the additional grounds for that claim. |
 | evidence use or provenance for a claim, effect, or reliance use | `A.2.4` for an episteme's evidence use; the direct pattern for the claim or relation; `A.10` when the source-to-use account must remain replayable | Evidence path is not approval, permission, gate passage, release, safety, work occurrence, or assurance by itself. |
 | state, status value, readiness, validity, or predicate-like value whose bearer and value frame is hidden | `A.19.SPR` or the direct status-value or state-value pattern | A predicate or state-like value is not a workflow, gate, or proof unless the subject pattern says so. |
 | publication face, source expression, generated explanation, dashboard face, publication unit, or source-chain relation | `E.17`, `E.17.EFP`, `C.2.P`, `A.15.4`, or source-use pattern named by value | Publication and source visibility do not create work, evidence, authority, release, or gate passage. |
@@ -159,7 +161,7 @@ Recover what the source is about and what it asserts:
 | evidence-use or provenance question for a claim | `A.2.4` for an episteme's evidence use; the direct pattern for a provenance relation; `A.10` when source-to-use recovery or reliance must remain replayable |
 | wording quoted from source with no FPF-governed use | quote-only source wording |
 
-**Cooling contrast.** A reusable cooling procedure can be `U.Method` only after the context-local way of doing, its transformation or enactment kind, transformed referent or structure, preconditions, and intended effects are recovered. “Required cooling effect” alone is claim content, not a method. If a later cooling episode changes the governed loop state, that occurrence remains a separate A.3.4 `U.Transformation` and needs its own changed referent, boundary, conditions, facts, and continuity or reidentification basis.
+To recover a Method from a statement of a desired change, identify the way of doing in context, the kind of transformation or enactment, what it acts on, its preconditions and intended effects (A.3.1). To establish a particular transformation, identify what changed, its boundary, the conditions and facts of the change and the grounds for tracing or reidentifying the subject through it (A.3.4). One can specify the desired effect while the way of obtaining it is still open.
 
 When the source label hides method, mechanism, formal-substrate, work, evidence, gate, result, or temporal claims, use `E.10.ARCH:3.1` to state the project concern in ordinary words, then identify each exact object and claim separately. Use this pattern to repair only the representation overread and name the subject pattern for the current claim; linked values remain under their own subject patterns rather than becoming one representation-repair claim.
 

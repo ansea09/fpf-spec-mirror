@@ -6,12 +6,12 @@ section_id: "C.26:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:4 — Solution"
-line_start: 69966
-line_end: 70200
+line_start: 72842
+line_end: 73085
 dependencies:
   - "A.10"
   - "A.15"
@@ -61,10 +61,14 @@ Application sequence:
 
 1. Name the ordinary FPF pattern that already carries the baseline question.
 2. Recover the subject, reference scheme, scope and relevant probe/model and comparison frames. Use an exact episteme, scope object, grounding relation or viewpoint only where the claim depends on that distinction.
-3. State the proposed inference: for example, reading pre-probe state from an output, combining local probabilities, exporting a state claim or using a coarsened representation. Identify the premise that is unsupported or contested.
-4. Test the premise with available observations, procedures or formal objects. For a proposed law on a finite set of joint outcomes, try a bound as in §5.1. In general assign a nonnegative weight to each admissible joint outcome. The weights must sum to one and, summed over extensions of each local outcome, reproduce its probability. A feasible assignment supplies the joint law. Inconsistency rules it out. Use this linear test directly when the joint representation is affordable. A failed search leaves existence open. For probe effects reconstruct the procedure and timing (C.26.1). For another obstruction use its definition.
+3. State the proposed inference. Which premise about the original state, simultaneous outcomes, transfer or reduction of detail would make it valid? Identify the unsupported or contested part.
+4. Test the premise with available observations, procedures or formal objects. For a proposed law on a finite set of joint outcomes, look for a bound on the number of local events that can hold together. If at most `m` can hold on any one joint outcome, their probabilities sum to at most `m`. The sum is the expected count. For shared binary answers on a closed chain, changes of answer must come in even numbers to return to the starting value. On an odd chain at least one neighbouring pair must agree (§5.1). In general assign a nonnegative weight to each admissible joint outcome. The weights must sum to one and, summed over extensions of each local outcome, reproduce its probability. A feasible assignment supplies one joint law. Inconsistency rules it out. Use this linear test directly when the joint representation is affordable. A failed search leaves existence open. For probe effects reconstruct the procedure and timing (C.26.1). For another obstruction use its definition.
 5. Return the supported result: an adequate ordinary account, an unresolved premise, or a named obstruction and its consequence. A QL-lite note can carry the last result in ordinary prose; the vocabulary alone supplies no argument.
 6. Identify what the result will be used to establish. Keep a short local explanation when it prevents a false reading. A mathematical consequence needs its definitions, assumptions and argument. A prediction, model adoption or comparative advantage needs the evidence appropriate to that use (§§4.3, 4.5 and 12b).
+
+**Could the choice still depend on what the separate accounts leave open?** For exact local probabilities on finite outcome sets, take the feasible weights in step 4. For a required event, sum the weights of joint outcomes where it occurs. Minimize and maximize this sum over those same constraints. The feasible set, if nonempty, is closed and bounded, so both extremes are attainable. Equality determines the event probability even when the joint law remains open. For a decision at a threshold, it can suffice that both extremes give the same decision.
+
+For two actions with a known payoff on each joint outcome, apply the calculation to their expected difference, using **the same weights for both**. Extremes for the two actions taken separately may require different laws. If opposite preferences are attainable, compare the two supporting assignments. What observation could distinguish them while leaving the comparison valid? With estimated probabilities account for joint uncertainty before excluding a law or claiming a preference. When order changes the subject, recover the observation process first ([C.26.1 §4.4.1](https://fpf.tools/C.26.1:4.4.1)). See §5.1 for a choice left open by complete agreement on every pair.
 
 **When checking the explanation**, try to recover the result with the ordinary account. Where it suffices, use it directly. Where it fails, identify the specific construction that fails and what the alternative supplies. Neither unfamiliar language nor a feedback loop settles that question. A conditional result may need a proof and still need no empirical claim.
 
@@ -90,22 +94,13 @@ The following questions can organize a retained QL use in ordinary prose or a re
 | Practical consequence | What conclusion or action changes because of the result? |
 | Remaining limit or question, if any | Which live use exceeds that result, and what subject work could resolve the gap? |
 
-Examples of the decision difference to recover, whether the ordinary account is sufficient or a residual QL obstruction remains:
-
-| False reading | Repair | Decision diff |
-| --- | --- | --- |
-| Dashboard passively shows release readiness. | The dashboard reports the recorded checks. Examine whether publication also changed how the work was performed or recorded. | Use checks that bear on the release decision. If reporting practices changed, establish which readings remain comparable. |
-| Workshop discovered the boundary. | Establish whether the workshop record contains a proposal or a decision by participants authorized to settle the boundary for this use. | An agreement can govern the cases within its scope. To establish earlier use, or the workshop’s effect on practice, examine the relevant work. |
-| Service is healthy because latency is green. | The latency reading meets its bound. The service commitment also covers the currency of information shown to customers. | Check that condition before confirming the joint commitment. A verified breach already settles a decision requiring both. |
-| Summary preserves architecture state. | The summary omits distinctions from the source. | Use it where the retained distinctions support the receiving decision; consult or reconstruct omitted detail when that decision depends on it. |
-
-For example, did DeliverySystem-12 meet all release checks at the end of W? The recorded decision to reprioritize work after publication and the work log showing its enactment during W explain the change of priorities (C.16 and A.15). To decide about release, match the timestamped results to the required checks at the required times. One failure settles this joint rule. Confirm a pass when every required condition is supported. Where both verdicts remain possible, look for evidence of the condition that could change the answer.
+**Which conclusion depends on the disputed premise?** Separate what was recorded, what the work established and what a decision requires. Locate the first step where applying the ordinary account would change the proposed reading. Follow both readings through the same decision rule. If the rule requires every condition to hold, one established breach suffices to refuse. Confirm fulfilment only when all the conditions hold together at the required times. Where both verdicts remain possible, identify the missing distinction while the evidence is still available (§5).
 
 **When can I stop?** A corrected reading, an unresolved premise with its consequence or a mathematical result may finish the job. Use C.11 if a choice remains. Weigh an optional inquiry against what its attainable result could change (C.11.DUA §4.2). A separate obligation to measure or report still stands. Drop QL wording when the ordinary account suffices.
 
 Retain the lens when **both** conditions hold. The argument identifies a remaining obstruction, such as incompatible probe algebras, no global section or an order-sensitive instrument result under the specified model. And the obstruction changes a permissible inference or action. A Bridge loss, feedback, locality, complexity, a graph or a short description alone establishes neither.
 
-Keep local results in their own algebras pending a justified comparison or joint construction. For example, two risk scores with the same name may have different comparison frames. Establish a common basis before ranking them. A shared diagram supplies no automatic grounding, joint probability space or crossing between structures.
+Keep local results in their own algebras pending a justified comparison or joint construction. Before ranking outputs, recover what each measures and establish a common basis for the ranking. A shared name or diagram supplies no automatic grounding, joint probability space or crossing between structures.
 
 #### C.26:4.1 - Inherited QL boundary
 
@@ -216,12 +211,12 @@ Evidence-use class scales by use:
 
 | Situation to investigate | First applicable pattern | Possible effect to establish before testing for a residual QL obstruction | Where to stop |
 | --- | --- | --- | --- |
-| Domain workshop changes the split | Direct boundary/Work patterns, then `F.9` for exact cross-local-sense interpretation and `C.26.1` only for a surviving probe obstruction | Did the workshop change the recommendation, alignment or local sense it was meant to reveal? | Do not replace DDD or direct relation law with QL; keep exact claim scope, reference scheme, local-sense endpoint, and bridge/export loss visible. |
+| Negotiating a proposed boundary | Direct boundary/Work patterns, then `F.9` for exact cross-local-sense interpretation and `C.26.1` only for a surviving probe obstruction | Did the workshop change the recommendation, alignment or local sense it was meant to reveal? | Do not replace DDD or direct relation law with QL; keep exact claim scope, reference scheme, local-sense endpoint, and bridge/export loss visible. |
 | Same label in different semantic localities | `F.9`, designation, and direct scope or model-use patterns | An admitted probe or export changes operational state, or the carried expression loses load-bearing local sense. | Same spelling is not same sense and does not establish a Bridge, grounding relation, joint algebra, or subject crossing. |
 | Organization acts from a latent decision | `A.15`, `A.10`, `B.3`, `C.26.2` | Which assignments and traces connect the participants’ actions? Did their accounts lose that connection? | Do not infer a group mind or timeless culture. |
 | Survey, dashboard, policy, or API read of culture | `C.16`, `A.10`, `F.9`, `C.26.1`, `C.26.2` | The probe may change the state it evidences, and the export may lose load-bearing structure. | Treat the output as carrier/probe, not as the state itself. |
 | Service boundary under load | `C.25`, `A.6`, `A.15`, `C.26.3` | Viability depends on changing caching, throttling, routing, staffing, protocol, Bridge, or selected model-use boundary. | Do not reduce viability to one green metric. |
-| Moving body or sensor to see the missing face | active or embodied inference accounts, `C.26:4.5` state-representation coarsening card | The system spends energy, time, risk, attention, or coordination to obtain a discriminating observation. | Do not call ordinary sensing or active inference quantum-like without a QL cue. |
+| Choosing an action to obtain an observation | active or embodied inference accounts, `C.26:4.5` state-representation coarsening card | Which observations would the action make possible? What resources would it consume and what could it change before the reading? | Do not call ordinary sensing or active inference quantum-like without a QL cue. |
 | Glass memory / hysteresis | `C.26.1`, `C.26.3`, `U.Dynamics` | Prior state constrains current response; state history or retained trace changes admissible reading. | Include dynamics variables only when the claim depends on them. |
 | Cell-like service or access analogy | `A.6.P:4.11a`, then only the exact boundary, interaction, Work, viability, repair, or other subject pattern needed by the claim | Cell-like criteria may suggest questions about boundary, controlled exchange, protected invariants, repair, state-continuity, or a resource analogue; they do not make those claims obtain together. | Retain the analogy only when one recovered direct claim changes the decision and an ordinary subject pattern does not already carry the residual QL issue. |
 | Suspect option menu | `B.5.2`, `C.40`, `C.18`, `C.19`, `A.19` | Current options may be products of the current measurement frame. | Recover what the measurement frame excludes. If needed, vary it and test which options become distinguishable. A QL use also requires the result in §4. |
@@ -282,7 +277,21 @@ Interchanging P and Q leaves it unchanged. Averaging over the same mixture prese
 
 **What if questioning stopped at the first no?** Write a and b for the respective first-yes probabilities in AB and BA, and u and v for the probabilities of two yeses among all starts. If the second answer after a first yes is always known, disagreement in AB lies between a−u and 1−u. The missing contribution comes from the first no, of probability 1−a. Likewise BA gives [b−v, 1−v]. Use this argument for a proposed complete questioning procedure only if continuing after no would preserve the observations you used. Disjoint intervals rule out the equality. Their overlap gives the possible common values under this equality alone. Other requirements of the model can restrict them further.
 
-**For example**, suppose A always gets yes when first. B gets yes half the time when first. The probabilities of two yeses are 1/2 in AB and 1/4 in BA. A fixed pair of answers cannot give both. The projective model can. Start on the yes axis of A and put the yes axis of B at 45 degrees to it in a plane. Each switch then gives the other yes with probability 1/2 after either answer. In AB the disagreement probability is 1/2. In BA the observed yes then no accounts for 1/4. To reach 1/2, no then yes must account for another 1/4. **Among those who first said no to B, half should say yes to A.** A rule that always answers yes to A after that no fits the same screened results and predicts all of them will.
+For a proposed common disagreement probability `s`, the missing probability of no then yes in BA must be `s − (b − v)`. Among those answering no to B first, the predicted share answering yes to A is therefore `(s − b + v)/(1 − b)` if `b < 1`. Apply the formula at both ends of the overlap to retain the entire range. When B always receives yes first, BA already supplies its disagreement probability and there is no such group to question.
 
-This gives a reason to obtain the previously omitted response if the difference matters. Arrange comparable fresh starts, assign order independently of preparation and ask both questions throughout when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
+**Would a respondent give the same answer again?** Two accounts can agree on every pair and on the QQ equality. Keep the same initial preparation, questions and projective update for a third question. Ask ABA and BAB, recording **all** answers even after a no. Let eₐ and eᵦ be the probabilities, over all starts in the respective orders, of changing the answer to the repeated question. For any particular pair of answers let x and y be their probabilities in AB and BA. Match answers **by question** when reversing the order. Under these assumptions,
+
+    2(√x − √y)² ≤ eₐ = eᵦ ≤ 2s(1 − s) ≤ 1/2.
+
+Here is how to obtain the test. For a unit starting vector ψ, a change from yes on A to no on A through yes on B has probability equal to the squared length of (I−P)QPψ. Through no on B the vector changes sign, giving the same probability. For the opposite change on A the corresponding vector is PQ(I−P)ψ. These two vectors are orthogonal. Their difference is (QP−PQ)ψ. Adding the four probabilities therefore gives twice its squared length. Exchanging the questions changes only its sign.
+
+For two yeses, √x and √y are the lengths of QPψ and PQψ. Their difference in length cannot exceed the length of the difference. Complementing either projector to test another answer pair changes at most the sign of QP−PQ.
+
+**Use disagreement to tighten the upper bound.** Put R = (P−Q)². This is exactly the operator above whose expectation is s. Put T = P+Q−I. Direct multiplication gives T² = I−R and T(P−Q) = QP−PQ. Thus the squared length of (QP−PQ)ψ is the expectation of (P−Q)(I−R)(P−Q) = R−R². The expectation of R² is at least s² because the squared length of (R−sI)ψ is nonnegative. Double the resulting bound s−s² to obtain the stated upper limit. For a mixture, stack the vectors for its components, each scaled by the square root of its weight. Squared lengths then give the mixture probabilities and the same argument applies.
+
+If only an interval for s is available, use its point closest to 1/2 for the largest possible upper bound. The expression 2s(1 − s) equals 1/2 − 2(s − 1/2)². Compare that bound with every available lower bound **before** seeking another answer. A contradiction rules out this projective account. Overlap need not imply a fit.
+
+**Choose the next observation.** A bound from a single pair can suffice, even when the other pairs were screened out. A pair whose probability changes on reversal requires some failures to repeat under this projective update. An ordinary rule can use the same tables for the first two answers and simply recall the first when asked again. Decide whether to recover an omitted second answer or to observe a third by comparing what these procedures would distinguish (§5.2). If the third question changes expectations from the outset, first establish which earlier probabilities still apply.
+
+Arrange comparable fresh starts, assign order independently of preparation and complete the chosen sequences when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
 

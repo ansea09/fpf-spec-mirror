@@ -6,12 +6,12 @@ section_id: "E.8.ML:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:5 — Archetypal Grounding"
-line_start: 110647
-line_end: 110674
+line_start: 120421
+line_end: 120458
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -51,4 +51,14 @@ The language is useful because the first result and return are visible at either
 The allocation relied on an argument now unavailable for a required new recheck. The earlier answer is preserved, but the dependent claim about current use has no recoverable basis. The reader returns only that claim and its source relation. A separately supported allocation and review remain usable.
 
 If the user's question changes from reviewing the description to authorizing publication, it is another receiving use. The language points to the applicable publication result; a completed review is not that authorization.
+
+#### E.8.ML:5.3 - Can either author shorten an instruction first?
+
+Suppose two instructions for arranging independent assessments each explain when to disclose the first verdict. A new coordinator consults both before disclosure and needs just one copy of the rule. You propose to put it in a shared pattern, with a recognizable question in each instruction directing the coordinator there. If both instructions omit the rule and the shared answer is inaccessible, the coordinator loses the rule. Yet each pair of these three choices occurs in a usable arrangement. Either instruction can omit the rule while the other retains it, and both can omit it once the shared answer is available.
+
+If separate groups must be free to [combine their options](https://fpf.tools/C.31:4.1.1) while preserving every supported arrangement, treat the two omissions and the availability of the shared answer as one joint choice. Splitting them would let someone omit both copies and withhold the answer.
+
+**Could we let the two groups adopt the shorter instructions in either order?** Start with both local copies and no shared answer. We want to end with the shared answer and neither copy. [Group the changes](https://fpf.tools/C.31.IA:4.3) so that neither removal can leave the coordinator without the rule. Three independent changes would allow both removals before the shared answer arrives. Putting just the removals together has the same defect. Give one group responsibility for making the shared answer reachable as part of shortening its instruction. If that group goes first, the shared answer covers the next removal. If the other goes first, one local copy remains. In that case make the shared answer reachable before withdrawing the remaining copy. Either group can take this responsibility if it has the means and authority. We have given up the freedom to withhold the shared answer when that group switches.
+
+If we can [prescribe the order](https://fpf.tools/C.32.MWA:4.3.1), we can keep all three changes separate. Make the shared answer reachable first, then shorten either instruction. If an assessor uses only the shortened instruction and cannot find the shared answer, even this order fails. Return to [§4.3.1](https://fpf.tools/E.8.ML:4.3.1) for that reader.
 

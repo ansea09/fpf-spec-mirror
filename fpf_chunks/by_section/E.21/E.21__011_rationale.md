@@ -6,12 +6,12 @@ section_id: "E.21:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.21/E.21__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.21 — FPF Pattern-Quality Evaluation CharacteristicSpace"
   - "E.21:9 — Rationale"
-line_start: 129236
-line_end: 129241
+line_start: 139057
+line_end: 139062
 dependencies:
   - "A.17-A.19"
   - "A.19.ECS"
@@ -38,5 +38,5 @@ keywords:
 
 `E.21` keeps the declared measurement structure simple: one checked-object class, one ordinal scale, one required coordinate set, one non-arithmetic `PatternQualityQBundle` result payload, one local status set, and one stop-condition form. All coordinates remain active. The evaluator applies them all, and the result episteme states what value the exact checked pattern edition and named evidence basis support under the declared use.
 
-The mature-pattern parity coordinate tests whether formally clean wording also carries the worked slices, source carry-through, lowering conditions, and transfer coverage selected from mature FPF patterns for the declared use. Carry those selected ingredients in the body or the neighboring pattern that governs the claim; length alone establishes none of them.
+A technique may be essential in one method and dispensable in another. Comparing what each lets its reader accomplish protects concise alternatives and reveals when the author made the one choice readers need to learn.
 

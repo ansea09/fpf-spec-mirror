@@ -6,12 +6,12 @@ section_id: "C.2.3:16"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__017_worked-examples.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:16 — Worked examples"
-line_start: 57013
-line_end: 57046
+line_start: 59314
+line_end: 59347
 dependencies:
   - "A.16"
   - "A.18"
@@ -53,7 +53,7 @@ A controller and plant model express discrete transitions, continuous evolution 
 
 A policy says that a request exceeds budget if its planned duration exceeds thirty minutes and meets this condition otherwise. For plan *p* with nonnegative real duration write `meetsBudget(p) iff plannedMinutes(p) ≤ 30`. This fixes the budget condition. **How can we automate it and later change the ceiling?**
 
-Suppose plans specify whole seconds *s* exactly. Compare *s* with 1,800. For a revised limit of *c* rational minutes compare *s* with `floor(60c)`, using arithmetic that can hold the operands and result. For a plan that already exceeded 30 minutes, a lower limit needs no new calculation. For a plan that passed, the old verdict cannot distinguish 29 from 30 minutes if the new ceiling is 29. A service retaining *s* and accepting new limits can answer both questions. The recipient might depend on that service.
+For plans specified in whole seconds *s*, compare *s* with 1,800. For a revised limit of *c* rational minutes compare *s* with `floor(60c)` (§4.5), using arithmetic that can hold the operands and result. A failure at 30 minutes settles failure at 29. A pass leaves both 29 and 30 minutes possible. A service retaining *s* and accepting new limits can settle that question.
 
 If instead the service rounds to the nearest second, 1,800 can represent both 1,799.9 and 1,800.1 seconds. The same program now accepts a plan the policy rejects. For a whole-second limit, ask the supplier to round the original duration **up** instead. The rounded duration exceeds the limit exactly when the unrounded duration does.
 

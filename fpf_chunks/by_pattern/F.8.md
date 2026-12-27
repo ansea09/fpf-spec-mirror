@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.8.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
-line_start: 136224
-line_end: 136683
+line_start: 146070
+line_end: 146537
 dependencies:
   - "A.11"
   - "A.15"
@@ -136,7 +136,13 @@ Treat mint-or-reuse as a decision about an already recovered subject, not a vote
 3. the subject pattern that defines or tests that value or relation; and
 4. the proposed naming use.
 
-If a fact is missing, recover it through the subject pattern. Compare adequate treatments by the effort of learning, resolving and maintaining the name. A gap in the vocabulary may call only for a local phrase. When independent authors must preserve the designation across documents, test whether an existing name or an alias carries the distinction there.
+Recover missing facts through the pattern that governs the subject. Where several expressions seem adequate, try each in the instructions and citations the readers will use. Can they still identify the right subject, distinguish its uses and find the grounds they need? Retain only treatments that preserve those distinctions. A local phrase may suffice.
+
+**When is a maintained name worth the work?** Compare the same expected uses over the same period. Count the work of settling the name once, learning it for each new reader who needs it, resolving ambiguity at each use, and finding and revising affected uses at each change. Include the cost of moving existing users to a different name. A shared definition can spare many explanations while adding work to keep its references current.
+
+For comparable effort, suppose a designation takes $A$ additional hours to introduce. Across $r$ revisions it adds $b$ hours per revision and saves $s$ hours per use, after accounting for learning by the readers involved. For $n$ uses it saves work overall when $ns>A+rb$. This calculation assumes constant differences and counts each contribution once. With uncertain frequency compare the savings at the plausible limits. If the choice reverses, identify which frequency would change it. When readers or revisions differ materially, sum their separate contributions. Where people cannot exchange time or a deadline binds, check who can actually do that work and when. Where costs cannot be compared, take the trade-off to whoever can decide it (C.11.CRC:4.1). Saving time gives no authority to publish a term.
+
+Choose the disposition that serves the proposed use.
 
 1. keep a local phrase;
 2. reuse an existing designation;
@@ -151,7 +157,7 @@ If a fact is missing, recover it through the subject pattern. Compare adequate t
 
 The ordinary result states the governed subject, proposed naming use, selected disposition and resulting name when any. Add a reopen condition when continued reuse needs it, and an explicit non-use boundary when F.19's grounded-contribution test warrants it.
 
-For example, when durable local use requires a name and no existing designation or alias serves: “Under `PatternReviewReferenceScheme-2026`, use `ReviewerRole` as the Plain designation of `ReviewerSystemRole` for local review-method prose; select `openDurableNamingSettlement` and revisit the decision if the naming use becomes public or cross-local.”
+If a name is needed for continuing local use, say where it applies and what change in audience or use would reopen the decision ([§7.6](https://fpf.tools/F.8:7.6)).
 
 The corresponding F.8 result labels are `localPhraseOnly`, `reuseExistingDesignation`, `aliasOnly`, `reuseDirectPatternName`, `reuseAdmittedTermRow`, `nameSystemRoleKindDescription`, `openDurableNamingSettlement`, `proposePublicTermRow`, `introducePolicyIdentifier`, and `blockOrLowerUse`. They are not new `U.*` kinds. A stronger result opens its subject pattern; it does not itself create a card, row, identifier, policy specification, or relation occurrence.
 
@@ -179,7 +185,7 @@ Use the following questions to recover an adequate disposition without hiding a 
 1. **Recover the four starting facts.** Name the expression, governed value or relation, its subject pattern, and the proposed use. If the value or relation is not available, stop and use its subject-recovery route; F.8 cannot establish it.
 2. **Decide what needs naming.** Several constituents may belong to one established whole, and several participants may enter one relation. If the recipient needs a name for that whole or relation, use its own identity and meaning. If the same expression would designate different objects or carry incompatible uses, distinguish the naming decisions the recipient needs. An ordinary heading can introduce several objects that the text keeps distinct.
 3. **State the naming locality.** Supply the naming reference scheme's designation and interpretation rules by value, and state the local-sense claim. Cite a `SchemeSenseCell`, an obtaining `LocalSenseBasisRelation`, or a selected bounded-model-use Structure only when the naming use needs that object.
-4. **Use the F.14 sufficiency test.** Keep its result for the same need. If local wording is the least burdensome sufficient choice, choose `localPhraseOnly` and stop. Reopen the choice if the audience or use changes what the wording must distinguish.
+4. **Use the F.14 sufficiency test.** Reuse its result while the audience, distinctions and costs still support the choice. If local wording is the least burdensome sufficient choice, choose `localPhraseOnly` and stop. Reopen the choice if the audience or use changes what the wording must distinguish.
 5. **Try an existing designation.** Reuse it only when the value, kind, scope, occurrence identity, local sense, and proposed use match.
 6. **Try an alias.** Use `aliasOnly` when the governed meaning is unchanged and lineage can expose the wording variation. An alias may not change kind, scope, occurrence identity, use, or authority.
 7. **Try the subject's existing name.** Use the name supplied for the governed subject. A.2 and C.3 govern a local system-role kind and F.5 governs its designation; use F.18 only for a durable settlement and F.4 only for a separately needed `SystemRoleKindDescription`. A.2.1 continues to govern any assignment. The name of a completed joint review may designate the commission's Work as a whole even if the author of one observation is unknown. Establish the A.13 performer at the scale claimed and the actual review under A.15.1. For a member's particular contribution under an assignment, check that link under F.6.
@@ -332,7 +338,7 @@ Use the table to check the decision. No particular notation or record is require
 | --- | --- |
 | The expression is present but the governed value or relation is not known. | Stop F.8. Use E.10 to resolve the expression or the subject-recovery route to identify the object; ordinary wording repair uses F.19. |
 | The expression, governed value or relation, subject pattern, and proposed use are present. | Choose the lightest disposition for that value and use. The naming decision neither establishes the value nor makes a relation obtain. |
-| A local phrase or existing designation is sufficient. | Stay local or reuse it. For a separate F.9 test resolve the two exact F.17 cells. |
+| A local phrase or existing designation serves the intended uses at no greater burden over the period considered. | Stay local or reuse it. For a separate F.9 test resolve the two exact F.17 cells. |
 | An alias is proposed. | Preserve the governed kind, scope, occurrence identity, admitted use, and lineage to the selected designation. |
 | The same spelling appears under another ReferenceScheme or local-sense claim. | Infer neither sameness nor an F.9 Bridge. Use a Bridge only when its predicate obtains between the relevant F.17 cells. |
 | `L` is proposed for a local system-role kind `K`. | A.2 and C.3 govern `K`; F.5 governs `L`; F.18 opens only for a durable settlement. F.4 is used only for a separately needed description `D`, while A.2.1 governs any assignment `A`. For Work claimed of that holder, apply A.13 to the holder and A.15.1 to the occurrence. Use F.6 if the name is meant to indicate performance under a particular assignment. |
@@ -355,6 +361,8 @@ The source label `PatternReview_2026` is not a context object. Before using the 
 If the recovered `ReviewerSystemRole` kind needs a durable local designation and no existing name or alias serves, F.8 returns `openDurableNamingSettlement`: A.2 and C.3 keep governing the kind, F.5 governs its designation, and F.18 supplies the settlement. The recovered kind is the governed subject; F.4 enters only for a separately needed description, A.2.1 for an assignment, and A.15.1 for performed review Work.
 
 The expression "review report has reviewer role" is a different case. `ReviewReport-82` is an episteme. An evidence, source, or publication relation may later use it for an adequacy claim about a reviewed pattern; the report is not a `U.System`, is not classified by the review-system-role kind, and cannot enter its assignment relation. Its title establishes neither evidence use nor publication authority.
+
+For the designation, its local use and the reasons to reopen it, see [§7.6](https://fpf.tools/F.8:7.6).
 
 #### F.8:7.2 - Actor Across BPMN and PROV
 

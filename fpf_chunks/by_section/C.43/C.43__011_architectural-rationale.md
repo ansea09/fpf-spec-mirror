@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.43"
-pattern_title: "Connect Observation, Choice and Action in Control"
+pattern_title: "Control a Process: Coordinate Planning and Correction"
 section_id: "C.43:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__011_architectural-rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
-  - "C.43 — Connect Observation, Choice and Action in Control"
+  - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:10 — Architectural Rationale"
-line_start: 101129
-line_end: 101136
+line_start: 109527
+line_end: 109534
 dependencies:
   - "A.12"
   - "C.11"
@@ -20,14 +20,17 @@ dependencies:
   - "C.30.LCA"
   - "C.32.LCA"
   - "C.40.OD"
+  - "C.43"
+  - "C.43.CT"
+  - "C.43.EX"
 keywords:
 ---
 
 ### C.43:10 - Architectural Rationale
 
-The recurring work is constructing and revising a connected control account. It has a selectable problem and result even when every component Method already exists. **C.11.CRC** supplies a finite contribution comparison; **A.15.7** selects an action within current work; **C.11.DBR** reopens a changed decision basis; **C.32.LCA** constructs a control arrangement. None is required to change its independent purpose to explain this encompassing use.
+Keeping a process under control calls for a choice that can survive its own consequences. Planning changes which deviations the regulator will face. Correcting them changes what the planner can still ask for. Waiting for the measured outcome before returning news of either decision can cost the next opportunity to act. That is why control calls for reasoning across these decisions even when different participants make them.
 
-The common construction belongs at the transdisciplinary level because its relations survive across different controlled systems and implementations. Their mathematical, economic, organizational and biological fillings retain their Methods and warranted conclusions.
+An estimate, a feasible plan and a well-tuned regulator can each rest on assumptions the others violate. Compare the proposed continuation of the process under their joint operation, including the time and means of steering. Preserve the subject constraints that make the comparison possible. The return of a binding commitment to a planner can serve a similar purpose to the return of an actuator command to an estimator. The terms that make a commitment binding and the dynamics that make a command effective require different grounds.
 
 The mantra makes the developed relations easier to retain while each operation remains usable at its point of need. A sufficient existing continuation can be kept; a changed dependency reopens the contribution that relied on it. The general explanation supports that selective use across the different subject constructions.
 

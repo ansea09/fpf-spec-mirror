@@ -6,12 +6,12 @@ section_id: "C.40.OD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:5 — Archetypal Grounding"
-line_start: 98653
-line_end: 98688
+line_start: 106287
+line_end: 106328
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -40,15 +40,21 @@ This inquiry is not automatically a scientific research programme. Existing prof
 
 The resulting way contains a conditional commitment, not an optimistic average of incompatible plans. Obtain and interpret the decisive source behavior; choose the compatible processing operation; qualify it for the receiving meaning; then commit the dependent work with its remaining assumptions. If source provision cannot support either acceptable route, return that restriction to the customer and direction choice. Protect unaffected current service while this work proceeds.
 
-The supplied contributions now have receiving uses. The episode gives problematisation a failed premise and its consequence. The revised question gives the specialist an interpretable inquiry. The qualified source result gives the lead a basis for selecting a processing way and commitment. The explanation of that selection supplies the learning work with the judgement to practise. The eventual project result is consumed by the customer; the lead's changed capability is a separate claim.
+The specialist settles what the records mean within the agreed scope. With that answer the lead can decide what to promise now. On another project, who will notice the need to reopen the question before a commitment? That is the judgement the company wants its leads to develop.
+
+Apply [§4.8](https://fpf.tools/C.40.OD:4.8). A table that already flags replacements can let the lead correct the total. If she lacks the flags next time, can she derive them from the source identifiers and the rule for revisions? Give her access to the permitted records and the rule, with no flags. Before naming any particular discrepancy, observe what she chooses to compare. Suppose she looks for two exports of the same order, predicts what should happen to the total on replacement and checks the result. Now withdraw access to all but the final export. If the earlier amount has disappeared, she may still know **how** to make the comparison while lacking the means. To support the next attempt, arrange to preserve the relevant histories or a way of recreating the change ([§4.9](https://fpf.tools/C.40.OD:4.9)).
 
 #### C.40.OD:5.2 - Preserve the construction under materially different conditions
 
 For independent practitioners, no employer can allocate every carrier's time or require disclosure. The same explanation and specialist return may be supplied by a publisher, association or service on acceptable terms; cultural continuation can occur without a communicating group.
 
-Consider a software agent acting as the test engineer on a weighing line. It can inspect calibration records, vary belt speed on a test rig and read a reference load. It separates a constant offset from variation during motion, constructs a test that distinguishes the two, and tries it on previously unused loads. To establish a gain in its diagnostic capability, compare its choice and conduct of the test with its earlier performance under comparable conditions. Record which measurements and assistance it used. If the supplier chose the test and the agent merely ran it, the run establishes execution. Releasing the changed production line is a further decision for whoever holds that authority.
+Suppose two schools use AI to allocate places on daytime courses. Both fill every place. Each receives one request for an evening class. Each applicant wants to meet someone at the other school who wants the same evening. Each local assistant sees only its own request. The other applicant could have chosen a different evening. With permission, a joint service can compare the two evenings and offer an introduction on a match. For that comparison the service needs to distinguish evenings, and for contact it needs a permitted way of reaching both people ([§4.3](https://fpf.tools/C.40.OD:4.3)). One applicant asks for a joint evening class. The other asks what keeps them from attending by day. They decide to try sharing a ride. Can they try it before places are assigned? An introduction afterwards leaves enrolment unchanged if neither school can reopen the allocation.
 
-For MIM's development, research can have an independently worthwhile scientific result as well as possible product uses. Developing a residence Method, preparing coordinators, running current cohorts and helping a participant develop are not one flow. A coordinator can contribute to all of them; their joint demand remains real. The typical construction supplies the joins to expose and develop, while strategic inquiry, research, human-capability development, comparison of competing undertakings under shared provision and the professional practice supply their substantive work. The MIM case neither converts all research into immediate client service nor establishes the Method's general boundary.
+**A different supplier, the same answer.** Until now, a coordinator at each school noticed an unmet need, asked the applicant for permission and requested a comparison. A new service will give exactly the same answers to requests. The schools withdraw the coordinators. If no one now notices an unmet need, the service can answer every request it receives and enable no introductions. The missing contribution comes before comparison. Could the schools let applicants initiate it? Could someone at each school still notice an issue and offer to help? A common service could compare permitted requests while each school keeps the decision to reopen an allocation. Check who can help people unable to initiate a request and how long they have to act ([§4.4](https://fpf.tools/C.40.OD:4.4)).
+
+Consider a software agent acting as the test engineer on a weighing line. It can inspect calibration records, vary belt speed on a test rig and read a reference load. It separates a constant offset from variation during motion, constructs a test that distinguishes the two, and tries it on previously unused loads. To establish a gain in its diagnostic capability, compare its choice and conduct of the test with its earlier performance under comparable conditions. Record which measurements and assistance it used. If the supplier chose the test and the agent merely ran it, the run establishes execution ([§4.8](https://fpf.tools/C.40.OD:4.8)). Releasing the changed production line is a further decision for whoever holds that authority. Suppose the supplier selected both the suspected causes and the tests. The agent may have authority to run the trials on the rig. Who could question the proposed causes if neither explains the result? Who could revise the diagnostic method for future trials? If the contract returns only a verdict, the engineer responsible for revising the method may lack the observations needed to challenge either explanation. Before agreeing the service, decide which observations that engineer must be able to obtain, and when (§4.4).
+
+In an education provider, research may yield a result of its own and a change to a programme. The same person may help develop the method, prepare other instructors and teach current participants. Time promised to one group is then unavailable to the others unless the same work can serve them together.
 
 #### C.40.OD:5.3 - An episteme, a Method and a discipline in development
 

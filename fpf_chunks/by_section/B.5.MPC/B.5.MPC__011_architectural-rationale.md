@@ -6,12 +6,12 @@ section_id: "B.5.MPC:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__011_architectural-rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:10 — Architectural Rationale"
-line_start: 50575
-line_end: 50626
+line_start: 52449
+line_end: 52500
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -21,6 +21,7 @@ dependencies:
   - "B.3.3"
   - "B.5"
   - "B.5.4"
+  - "B.5.MPC.IC"
   - "C.11.DUA"
   - "C.16"
   - "C.29"
@@ -28,6 +29,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.39"
+  - "C.39.INV"
   - "C.40"
   - "U.Dynamics"
 keywords:
@@ -43,7 +45,7 @@ The epistemological and methodological contributions meet in the use of a result
 
 The practitioner connects these contributions to obtain and apply knowledge, then uses an encountered limitation or a newly available operation to change the method or pose another question. Their detailed constructions give substance to the pragmatic question: which further work becomes possible?
 
-The robot makes the need concrete. Circumference, transmission ratio, integer rounding and signed-command semantics are separately intelligible. The useful command exists only when they refer to compatible motion and counts. A.3.3 can help recover state, C.29 can construct and transfer the mathematical consequence, and C.16 can interpret an observation. Their contributions enter the joint question through the dependencies explained in :4.
+A.3.3 can help recover state, C.29 can construct and transfer the mathematical consequence, and C.16 can interpret an observation. Their contributions enter the joint question through the dependencies explained in §4. Section 5.1 shows why the agreement of the physical and computational units matters even with correct arithmetic.
 
 B.5 provides the general inquiry method: recover the question, perform the missing contribution, make its result understandable, and settle or revise the inquiry. This specialization adds the recurring connections among physical account, mathematical interpretation, computational formulation and executing arrangement. The relation is specialization of inquiry coordination and composition with the constituent Methods.
 
@@ -69,7 +71,7 @@ An expression can help a practitioner perform a construction. Macbeth's account 
 
 These accounts support the operative expression step in :4.3. They do not establish that a notation improves every task or that a human learning effect transfers unchanged to AI. See [Macbeth, 2011](https://doi.org/10.1093/philmat/nkr006) and [Dutilh Novaes, 2012, §§3.2, 5.2 and 6.1](https://doi.org/10.1017/CBO9781139108010).
 
-Naming the count N in several expressions is useful only while its participant and operation remain recoverable. A gear graph helps reason about closed contact paths because its edge meaning and traversal rules are available. The four card states distinguish occupancy from reservation throughout entry and exit, where an undifferentiated “not free” count gives only a bound. These are changes to what the expression helps someone do, not merely choices of appearance.
+An expression earns its place by what its user can infer, construct or check with it. Sections 5.1–5.3 show how naming an operation, representing its participants or distinguishing the states it changes affects those inferences.
 
 A second alternative is to make one formal language carry the whole inquiry. This can help when a language expresses the required physical, mathematical and execution distinctions and its users can work with it. If it cannot express a necessary distinction, use another representation or develop the language. Retaining interpretable correspondences allows several forms to contribute without assuming that one form covers the whole problem.
 
@@ -81,7 +83,7 @@ AI can reduce the cost of obtaining a calculation, candidate proof or explanatio
 
 Deutsch's discussion of foundational theories treats their connections as sources of criticism across areas, rather than relying on a theory's foundational status to settle another question. This motivates examining how a claim about computation constrains a physical proposal and how physical knowledge constrains an executing arrangement. The correspondences require their arguments. See [Deutsch's interview on *The Beginning of Infinity*](https://beginningofinfinity.org/interview/).
 
-The same connection work can generate a worthwhile next problem. The robot account raises which observations distinguish rolling from slip. The gear witness raises which physically available contact change removes the obstruction. The card bound raises whether redistribution can reduce waiting while preserving the shared stock. Each continuation identifies an additional possible action and a construction or uncertainty that matters to it.
+The same connection work can generate a worthwhile next problem. In §§5.1–5.3 the assumptions that remain open, the physical source of an obstruction and the cost of enforcing a bound each direct a different continuation.
 
 A sufficient answer remains a stopping point when the use is complete. When inquiry development is selected, retain the useful connection and work a consequential change to the question or apparatus. A general invitation to keep exploring supplies less direction than the obstruction or newly available operation.
 

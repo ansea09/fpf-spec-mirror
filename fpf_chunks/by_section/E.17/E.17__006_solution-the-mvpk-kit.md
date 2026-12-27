@@ -6,12 +6,12 @@ section_id: "E.17:5"
 section_title: "Solution — the MVPK Kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__006_solution-the-mvpk-kit.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:5 — Solution — the MVPK Kit"
-line_start: 121745
-line_end: 122098
+line_start: 131556
+line_end: 131911
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -357,6 +357,8 @@ If a current use depends on organization among selected forms or among separatel
 **Intent.** Make publication-time numeric, comparison, evidence-reference, and crossing claims explicit and auditable without minting another public kind or importing geometric metaphors. Do not use “axis” as a generic name for a profile field. This is an optional formal branch. An ordinary publication form retains only the source pins needed to interpret claims used from it.
 
 **Reuse existing definitions.** Identify the measured Characteristic, its membership criterion and Scale. For several coordinates, identify the space from its ordered basis and the structure used on it (A.19:5.1.1.1).
+
+**Can the reader recover the quantity after shortening the text?** Remove all the proposed omissions together. Could the same remaining words and accessible references now support two readings that would change the value, comparison or action? Restore a distinguishing condition where the reader needs it. Two expressions can each look dispensable when the other still supplies the unit.
 
 A publication-profile field, abbreviated locally as a **PC field**, is only a field in the selected E.17 formal profile: it points to one of those admitted values or to another value or relation whose meaning is already defined. A PC field is not a `U.` kind, characteristic, evidence relation, comparator, bridge, or viewpoint by being present.
 

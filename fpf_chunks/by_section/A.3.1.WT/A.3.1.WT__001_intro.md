@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:intro — Intro"
-line_start: 11505
-line_end: 11509
+line_start: 11795
+line_end: 11799
 dependencies:
   - "A.10"
   - "A.15.1"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.DC.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
-line_start: 97452
-line_end: 97706
+line_start: 105069
+line_end: 105323
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -32,21 +32,15 @@ keywords:
 
 ### C.40.DC:1 - Problem Frame
 
-**Use this when** a worthwhile problem or proposed contribution is clear enough to explore, but the proposed direction is still “train,” “buy,” “automate,” “hire,” or “learn Pattern X.” Those labels omit the change, later Work, access, support, transition burden, and evidence that would make the contribution possible.
+**Use this when** you know what someone needs to be able to do but the proposal so far is to train, buy, automate, hire or learn a pattern. Which part of the work would change? How would the rest get done?
 
-Start by describing one finite change from the actual situation, together with the support needed to obtain the proposed contribution. Construct a materially different way when it could change the inquiry. The first useful result is an adequate contribution-bearing direction/support candidate, a set of materially different candidates, or a conditional candidate with a named missing premise.
+A *direction* here is a proposed change to what someone can contribute, how it is used or what makes it possible, over a stated period. You can develop one for yourself. Return a way to obtain the contribution, alternatives if needed, or a proposal conditional on a specific missing result.
 
-A *direction* here is a prospective change in contribution, capability, use, or enabling conditions over a declared horizon. Its description is not an obtaining arrangement, selected programme, WorkPlan, performed Work, or choice. A person exploring their own development can use it without asking for advice.
-
-**Ordinary non-use boundary.** Reuse adequate directions when only reachability or comparison remains. If the receiving problem or contribution is still missing, use `C.40.PC`; do not complete a training or tool configuration around an unexamined need. If a domain practice owns the whole configuration question, use it directly. Once one organization result, use, and acceptance premise are stable and whole obtaining arrangements are the decision, an applicable organizational Method supplies that comparison and its authorized return.
+**When to start elsewhere.** If the need or contribution is unclear, use C.40.PC. If a domain practice covers the whole task, use it. Reuse adequate directions for a feasibility or comparison question. For an organisation comparing complete arrangements for the same result, use C.38 and [C.32.MWA.PP §4.5](https://fpf.tools/C.32.MWA.PP:4.5).
 
 ### C.40.DC:2 - Problem
 
-A direction can sound concrete because it names a product, course, Method, or person. Yet the proposed intervention may address only one fragment of what makes the later contribution possible. Training alone does not establish access; naming a model does not establish evaluation or receiving-holder support; a provider offer does not establish a usable result or a continuing arrangement.
-
-Another failure compares fragments under different assumptions. One direction includes feedback and transition time while another is credited with its advertised benefit alone. A path compares every later step with today's baseline, hiding the configuration and costs that earlier steps create. “Learn this pattern” supplies no usable next development step when neither its complete contribution nor representative use is recoverable.
-
-The practitioner needs possible configurations that expose what changes, what must support the change, what may worsen, and what remains to be established before reliance.
+A decision about development can go wrong twice. First we attribute to a performer what others made possible, or blame the performer for what nobody could do there. Then we compare the full cost of repairing one arrangement with the advertised benefit of one ingredient of another. How do we build alternatives that reveal what each would take?
 
 ### C.40.DC:3 - Forces
 
@@ -62,7 +56,7 @@ The practitioner needs possible configurations that expose what changes, what mu
 
 ### C.40.DC:4 - Solution
 
-Construct whole-enough prospective directions around the receiving contribution. Preserve their finite changes, supports, consequences, and unresolved premises before asking which is reachable or preferable.
+*What must I or my successor be able to do? → Who made each choice, and when? → What could we use again? → Where would the work fail if that changed? → Who could supply what is missing? → What would they need in turn? → Could we still use the result and devise another way?*
 
 #### C.40.DC:4.1 - Recover the contribution and the actual starting condition
 
@@ -74,26 +68,36 @@ Use `C.40.OC` for the characteristic meanings, scales, current/intended/protecte
 
 #### C.40.DC:4.2 - Turn a label into a complete contribution
 
-For every serious proposal, explain what the subject or supported arrangement could contribute in the receiving situation. State the recognizable situation, useful move, first result, and stop or non-use boundary. Include the support and substantive conditions that change how the contribution is obtained.
-
-When a pattern is the proposed address, cite its complete current body and recover the action-bearing contribution from it. Do not substitute its title, PatternID, a summary card, or a list of topics for that contribution. Keep the body's relevant applicability, assurance, and stopping conditions; the direction need not copy the entire source.
+Take the proposed change into the later work. When would the performer start, what would they have to recognise and do, and what could the recipient first use? When could they stop, and when should they choose another way? For a proposal to learn or use a pattern, find the answers in the complete current text. Cite it and retain the conditions that matter to this work, including the grounds for relying on the result.
 
 If the receiving claim depends on a Method or MethodDescription, preserve its established relation under [A.3.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) and [A.3.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). A pattern is a MethodDescription only after A.3.2 establishes an already admitted Method as its EntityOfConcern and at least one substantive claim about that Method as a way of doing. Otherwise use its content as pattern guidance and leave that stronger relation unasserted. In neither case does reading or publishing the description establish the subject's capability.
 
-To specify what an agent needs to learn, start with the contribution in later Work. The agent may have to perform a prescribed calculation on supplied data. If the task includes choosing what to examine, who will have to notice that a specialist result is missing? Who will identify the result that could settle the question? Evaluating a report selected by a colleague and finding the relevant report call for different evidence. Reading A.15.9 alone establishes neither ability. For a claim about capability or transfer, obtain evidence from the relevant capability and subject practices for this agent, the later Work and the support permitted there.
+**What needs to be learned?** Recover the decisions from the first occasion to act up to the use of the result. Who noticed the occasion? Who decided which difference mattered? Who obtained and judged the evidence? Even the choice of what to put before the performer can settle one of those questions.
+
+Trace a ready answer or a cue back to whoever chose its content. What had the performer already worked out? What did they deliberately [leave for themselves to use later](https://fpf.tools/A.15.8:4.2.1)? Look for the earlier decision and what was available when they made it. Recovering one’s own choice, making a fresh choice and applying someone else’s choice can lead to exactly the same action. If the evidence cannot distinguish them, leave the origin open (§5.1).
+
+To find out what a person can now do, give them a [fresh opportunity to make the decision](https://fpf.tools/HCD.12:4.2) with the support permitted in later work. Observe the attempt before offering further help. A new attempt can answer that question even when it cannot recover what happened before. Apply the relevant capability and subject methods for any transfer claim.
 
 #### C.40.DC:4.3 - Construct materially different directions
 
-Vary the change that could make the contribution possible. Useful contrasts include developing a capability, making an existing capability usable through access or support, obtaining a qualified external contribution, changing the work or interface, or changing the proposed contribution itself. They are prompts, not mandatory candidate families.
+Work back from a required action to what the performer must be able to distinguish, decide and obtain in time. Compare that with what is actually available. Change the relation that failed and follow the effect in both directions ([C.40.CU §§4.3–4](https://fpf.tools/C.40.CU:4.3)).
 
-Where a proposal depends on the performer's own judgement, trace the choice back from the result. What had someone already selected by the time the performer faced that choice? A tool may flag the relevant difference during the work. A performer may retrieve an earlier comparison of their own. Judging the highlighted difference can still take skill. To learn who first identified it, trace the selection back to its source. For example, when the task involves choosing evidence, keep the task fixed and compare access to the permitted sources, a selection made by a colleague and a comparison already made by the specialist. At which point would the work first stall without that help? The answer can suggest better access, practice in making the judgement or continuing specialist support. Where a direction combines several changes, establish what each must supply and whether they can work together.
+* **Can the same performer do it with different support?** If they know what to request, try making it available without choosing for them. Compare access to the permitted material, help selecting from it and help interpreting the selection. Keep the task fixed. At which point does the work resume? What decision did the added help supply? If the performer can now make that decision, try returning it to them while keeping the means they need to act. For an assessment, allow for what they learned on earlier attempts ([HCD.12 §§4.3–4.5](https://fpf.tools/HCD.12:4.3)). A failure on one attempt leaves other explanations open.
+* **Can we move the decision?** Find where the necessary information, competence and authority could meet in time. Move the information to the decision, move the decision where permitted, or supply the missing capability there. When moving work to a provider, recover what the recipient must tell them and how the recipient would handle a delay, refusal or wrong answer.
+* **Can we remove the dependence?** Take the situations that look alike to the performer at the time of choice. For each, list the actions that would work. Which actions remain in every list? If none do, could an earlier change make one action work throughout, or let the performer distinguish enough to choose ([C.43 §4.2](https://fpf.tools/C.43:4.2))? Check that the change still serves everyone owed a result. For successive decisions, keep a common way to continue wherever the person making the next decision cannot tell which earlier choice was made. If none works, reconsider the earlier choices and what will be known by then.
 
-Distinguish two questions:
+**All our ways still work. What else could we devise?** Find a condition on which they all rely. Trace it back through the preparations that made it seem automatic ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1)). Vary who will do the work or what they can obtain. Keep the intended use fixed. Where would even the last remaining way break down? If different ways would work but the choice comes too soon, what could the performer learn in time, or what common start would leave those ways open?
+
+Keep the obstacle and challenge the premise that makes it decisive ([B.5.QD.CF §4.3](https://fpf.tools/B.5.QD.CF:4.3)). What effect does the next operation need from that condition? Look for another source or another operation that can use what remains ([C.39.INV §4.3](https://fpf.tools/C.39.INV:4.3)). If the available moves all preserve the obstacle, try changing what you work on ([C.39.PAR §4.2](https://fpf.tools/C.39.PAR:4.2)). Test the new way against the old ones both where the condition holds and where it fails. Would the difference change what we should keep or develop? A useful change can also make [another task attainable](https://fpf.tools/C.40.NP:4.2).
+
+**Who must invent the alternative?** Work back from the first decision you need the next performer to make. Let them encounter what could give them reason to question the old way. Give them the means to try a change and see its consequences. Which part would a warning, a prepared comparison or a proposed replacement already settle? Arrange the help so they can still make the intended choice. Preserve any protection that cannot wait. If the work itself must take precedence, find another occasion for the attempt (§5.1). A way to supply the result may close the very opportunity to learn how to produce it. Where that matters, carry both requirements back to [the proposed contribution](https://fpf.tools/C.40.PC:4.1).
+
+Now compare what the recipient would get.
 
 - **Different contribution premises:** directions address different worthwhile problems, results, uses, or acceptance expectations. Preserve those differences for the receiving comparison.
 - **Different ways of obtaining one contribution:** candidates hold the result premise stable but vary the supporting arrangement. For organization-change decisions, use an applicable organizational comparison Method when that whole same-result question is current.
 
-For a separately selected decision-design inquiry, an applicable alternative-generation Method can develop a set of decision alternatives from the directions returned here. That Method can retain alternatives for different live formulations; same-result parity is not its universal entry condition.
+When the decision itself is open, use the relevant decision design method to develop alternatives. Keep competing formulations where the choice depends on what to achieve.
 
 Retain the actual baseline, a smaller repair, a staged direction, or no new development when each answers the inquiry. No change still carries continuing Work, resource use, and exposure. State when an alternative is missing; do not invent a weak candidate to make a preferred one win.
 
@@ -108,9 +112,11 @@ For each retained direction, state the finite change `Delta` and candidate confi
 - what can be reversed, at what burden, and what remains irreversible; and
 - later options that the change could open, close, delay, or preserve, with the basis and uncertainty of those claims.
 
-Describe how the proposed performers, supports, and relations fit together under these conditions. A feedback provider needed by two candidates may have capacity for only one. A combined model-and-human arrangement may add review or recovery Work that neither component proposal named.
+Trace each required contribution back to what is already available. Where several providers are waiting for one another, look for a first part someone can supply, a joint operation or an outside source. [C.40.JD §4.2](https://fpf.tools/C.40.JD:4.2) derives which requests can let the work start and finish when contributions persist and steps do not compete. Try this for delivery, then include what the performer needs to devise and test the next change.
 
-Use direct holder, engineering, operations, organization, provider, safety, and other practices for their mechanisms and quantities. Unknown support does not establish realizability. Keep the direction conditional, identifying the result needed to construct a realizable candidate; reject or revise it when a qualified condition rules out its necessary support. Do not discard the worthwhile contribution merely because this way fails.
+Follow the change forward. Would a recipient have to redo the work to check it? Could they still notice a reason to intervene? Test [the proposed transfers together](https://fpf.tools/C.32.MWA.TR:4.4). What opportunities to try, learn and [revise the arrangement](https://fpf.tools/C.32.MWA.TR:4.6) would remain? Check what the people and tools working together could now do (§5.3). If several changes are needed, check when each must take effect. Can the same people supply the continuing service, provide support and still return decisions to the performer when promised?
+
+Keep the proposal conditional where a premise is unknown. Seek the missing answer from the responsible practice. If an indispensable condition fails, rule out that way of obtaining the result and retain the problem. Where demands compete, or someone can decline to help, establish [what can be counted on together](https://fpf.tools/C.40.JF:4.3).
 
 #### C.40.DC:4.5 - Preserve the complete finite-comparison basis
 
@@ -122,19 +128,15 @@ For a Pareto-improvement claim, establish that the change is at least as good on
 
 If reachability or another necessary premise is missing, give the conditional configuration and comparison question to `C.40.JF`; do not manufacture a complete comparison. A numerical or analytical result from elsewhere remains limited to the configuration and use its supplying practice qualified.
 
-For a later step, use its stage-specific `S_i`, finite `Delta_i`, and candidate `S_i+1`, not the original baseline by default. `C.40.OP` maintains the resulting finite path or branch account, including each step's burden, reversibility, option effects, and reopen condition. Neither the path nor its separate comparisons select a programme.
+Compare each step with the situation produced by earlier steps. State what it adds, uses up or makes unavailable. For the whole path compare with what would have happened over the same period without the path. Add changes only for quantities that compose that way. A recurring benefit counts for the periods in which it is obtained. A saving already in the starting position of a later step cannot be credited again as a gain from that step ([C.40.OP §4.3](https://fpf.tools/C.40.OP:4.3), §5.2 below).
 
 #### C.40.DC:4.6 - Return a usable candidate or identify what is missing
 
-An ordinary direction account can say:
+State the proposed change, who supplies each part, what its recipient can do with it and what can still prevent it. For each decisive unknown, show which answers would retain, narrow or rule out the direction. Before choosing a direction for development, ask what any trial actually settled. A successful test can leave the expense of continuing support or the value to the recipient open. Distinguish a fragment still missing a way to obtain the result from a complete proposal conditional on evidence. Where the remaining choice is already clear, take it directly to the practice that can settle it (§5.4).
 
-> For this receiving Work and horizon, change this part of the current configuration to obtain this contribution, with these supports and protected conditions. The material transition and consequences are these; this premise remains unknown, and its positive, negative, or narrower answer would change the candidate in these ways.
+Use C.40.JF for joint feasibility and C.40.OP for retaining a path or branch. Take the complete alternatives to the appropriate decision practice. When someone asks for professional advice, agree what the adviser is to do.
 
-Expand only what the next use needs. A complete enough direction may still be conditional; distinguish a qualified proposed configuration, a conditional direction with a named premise, an incomplete fragment, and a direction ruled out for the current use.
-
-Use `C.40.JF` for jointly necessary transitions and competing support. Use `C.40.OP` for retention or a finite path when that is the question. If comparison or advice is current, provide the direction and its qualified premises to the appropriate decision-support or domain use; the applicable professional engagement Method supplies the development-advice relationship boundary only when advice is requested.
-
-For human development, a direction choice may become an input to a programme-design Method, which composes and compares programme candidates without choosing. A programme-level advice request starts with those comparable candidates; it does not relabel an opportunity path as a programme. An applicable learning-material production Method supports realizing a Guide from an authorized selected programme and focal pattern contributions. A Guide is not produced by rearranging direction labels.
+For human development, a selected direction can inform programme design. Compare the programme candidates before recommending one. Once the programme has been chosen by the people responsible, use the relevant patterns to develop a Guide for that programme.
 
 Reopen only the affected contribution, support, transition, comparison, or downstream use under `C.40.RQ` when its premises change.
 
@@ -153,9 +155,13 @@ Where does a review stall? Mira may know what she needs and lack access to it. S
 | First result | A supported answer and its limit, a specific request for work due or worth adding, or an obstacle that prevents the review from proceeding. |
 | Stop/non-use | A qualified answer can finish the reviewer's inquiry. Check separately for an outstanding commitment. Use the specialist Method directly if the substantive specialist question is the whole task. |
 
-For example, suppose Mira correctly questions whether a test covers the proposed release. If a colleague has paired two reports whose only visible difference is the software version, the colleague has already singled out a difference to investigate. Mira may still have judged its significance. To find out which differences she would investigate herself, give her the release question and the ordinary permitted sources on a fresh case. Obtain her reasons before offering a selection. If she has already identified the needed test but cannot retrieve it, try providing access without selecting the evidence for her.
+Suppose Mira correctly questions whether a test covers the proposed release. If a colleague has paired two reports whose only visible difference is the software version, the colleague has already singled out a difference to investigate. Mira may still have judged its significance. To find out which differences she would investigate herself, give her the release question and the ordinary permitted sources on a fresh case. Obtain her reasons before offering a selection. If she has already identified the needed test but cannot retrieve it, try providing access without selecting the evidence for her.
 
-Use these differences to decide what to develop. Use the applicable capability and review practices to establish what Mira can do under the proposed conditions and what carries to later work.
+Now suppose exactly the same pair appears on Mira’s screen through a saved search. Who set it up? Her earlier request for these versions, made before anyone suggested the comparison, could establish that she had already chosen it. A search prepared by a colleague could leave her only the judgement about coverage. The display by itself tells us neither. In the first case, can she still run her search after the index changes? In the second, would she think of checking the version if the index stopped drawing her attention to it (§4.2)?
+
+What if Mira must also devise a check (§4.3)? All her comparisons so far have used reports that name the tested version. Now suppose a supplier omits it. The old comparison has lost an input. What did that input establish? The release decision needs a connection between the test run and the build offered for release. Could Mira follow the run number back to the lab’s build record and compare it with the release record? Check whether she can obtain both records, whether the run uniquely identifies a build and whether the build identity covers what matters for this review.
+
+Giving her that question leaves her to check the records. To find out whether she would devise the comparison herself, leave the choice of evidence open on another review. If the index always supplies the link, she may do excellent reviews without ever having to find another way. If the evidence is available but she stalls, offer the run number without suggesting a comparison. If she now works it out, the next practice can leave her to find the clue as well. Use the applicable capability and review practices to establish what carries to later work (§4.2).
 
 Two directions now differ materially:
 
@@ -170,7 +176,7 @@ Two directions now differ materially:
 
 The candidates do not yet share a qualified same-result comparison: the first proposes development of independent recognition; the second proposes supported result use. The next question is which contribution the receiving review needs and what human-capability or supplier result can qualify the corresponding transition. Combining them creates another candidate whose joint time and support need testing.
 
-The result is two conditional directions, not a learning programme or recommendation. If a selected direction calls for human capability development, an applicable programme-design Method can supply programme candidates and comparison. Within that branch, any requested programme recommendation and authorized programme choice remain separate; only then can an applicable learning-material production Method realize the appropriate Guide. The person can also stop now with the conditional directions and the support limits that matter; a support request is a further selected contribution.
+Mira can stop with these two conditional directions. To select practice material she would first need to know which decisions she should learn to make. If both prompt clearance and Mira’s own judgement matter, set a time for specialist intervention that protects clearance. Can she still attempt the decision before that time? If the interval is too short, arrange separate practice (§4.3).
 
 #### C.40.DC:5.2 - A faster retrieval candidate is not a cost-free improvement
 
@@ -184,7 +190,7 @@ This constructed example stipulates a service unit's manual qualification arrang
 | Affected-System distribution | Reviewers currently bear the recovery burden. | Some burden moves to the index maintainer. | The recipient of the time saving and bearer of the new burden differ. |
 | Protected conditions | Existing confidentiality and traceability basis. | The proposed index's custody and coverage are not yet qualified. | The protected-condition premise blocks a positive whole-configuration conclusion. |
 
-The finite change is adding and maintaining the index, not merely subtracting twenty minutes. Discarding the index could reverse its future use but would not recover spent setup time. A later model-assisted retrieval candidate would start from whichever configuration is then assumed, including its index-maintenance burden; it cannot reuse today's `S0` silently.
+Compare the whole change (§4.5). The estimate saves twenty minutes per package for reviewers and adds setup and maintenance for someone else. Discarding the index would end its use without recovering setup time. A later model-assisted retrieval proposal would start with whatever arrangement then exists. If that includes the index, compare the new proposal with continued use of the index.
 
 Check custody and use with the access owner. Can reviewers still account for the required claims and trace their support using the index? Can the unit provide setup, verification and maintenance while protecting ongoing work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
 
@@ -238,27 +244,21 @@ A conforming direction/support account:
 
 ### C.40.DC:9 - Consequences
 
-Practitioners obtain directions that another agent can inspect, challenge, and qualify. A capability-development route can coexist with a support repair or external contribution. The next inquiry becomes precise: which access, feedback, transition, resource, or protection premise changes this candidate?
-
-The cost is recovering the baseline and enough support detail to expose interactions. Some attractive labels become conditional fragments, and the comparison may remain indeterminate. A commitment may have to wait while the responsible practice supplies the necessary result.
-
-A constructed direction remains a possibility. Realization, authority, programme design, evaluation, and later observed effects retain their own requirements.
+The recipient can tell which part of a proposal to question and what could replace it. Recovering the real starting conditions and dependencies costs time. A commitment may have to wait for evidence from the people who would supply them.
 
 ### C.40.DC:10 - Rationale
 
-A contribution and its support jointly determine what a proposed change means. A course without representative practice, a model without permitted data, or a provider without a usable interface can be a relevant ingredient without being a way to obtain the contribution.
-
-Finite changes and stage-specific baselines make hidden burden visible. They let a receiver retain a useful possibility while identifying the condition that prevents a stronger claim, and they prevent a gain at one stage from being counted again in every later step.
+The contribution and its support determine what the proposal changes. Holding one fixed and varying the other reveals both hidden alternatives and hidden costs. Using the actual starting point of each step keeps earlier changes visible.
 
 ### C.40.DC:11 - SoTA-Echoing
 
-**Practice question.** How can a direction become a contribution-bearing possible change without treating a course, tool, or pattern label as a complete and reachable intervention?
+**What should change when the work stalls?** A catalogue can help find a known contribution with known support. Where it is unclear who made a choice, the same catalogue can suggest teaching something the performer already knows, or removing the very help that made the work possible.
 
-**Best-known line for this use.** Construct the contribution and support together, then apply finite configuration-relative comparison. The applicable organizational Methods supply whole-arrangement construction and comparison when one organization result premise is stable. C.11.CRC supplies actual `S0`, finite change, realizable `S1`, complete coordinates, transition basis, and option effects. This pattern **adapts** their contributions in `:4.3`–`:4.6` for development inquiries that may still retain different contribution premises. Human-capability and other holder practices retain the change mechanisms and evidence.
+**Who should make the next decision?** For human learning we **adapt** the contingent support, fading and transfer of responsibility in [van de Pol, Volman and Beishuizen (2010)](https://link.springer.com/article/10.1007/s10648-010-9127-6). In §4.3 vary what the helper decides and return a decision the learner can attempt. Reducing all support together could remove essential access. A teacher–student interaction gives no general rule for changing tools or for attributing a past decision.
 
-**When to use a catalogue.** A catalogue can help locate a known contribution once its required support is clear. In the Mira case two course brands would leave a prior question open. Does Mira need to develop the capability or obtain the means to use it? The answers call for different providers and evidence. When the contribution is settled, use the organisational method that compares complete arrangements for obtaining it.
+**Whose choice does the support carry?** We **adopt** the possibility that people arrange external reminders for their own intentions ([Gilbert and colleagues, *Outsourcing Memory to External Tools*](https://link.springer.com/article/10.3758/s13423-022-02139-4)). That evidence concerns remembering to act. In §4.2 we extend the inquiry to who selected the comparison. Trace the source of the selection before deciding whether to teach someone to make it, restore their access to it or keep a specialist involved (§5.1). This can require evidence from a much earlier occasion. When that evidence is missing, a new attempt addresses present capability.
 
-**Front-end boundary.** [ISO 56007:2023](https://www.iso.org/standard/75068.html) supplies normative guidance for opportunity/concept work before solution development and deployment. Here that boundary supports prospective configurations and gaps; it supplies no missing support, implementation, or effect evidence. A complete cited pattern contribution similarly supplies guidance, not holder capability.
+**What does the change cost as a whole?** We **adopt** the distinction between testing an idea and selecting it for development from [ISO 56007:2023, §4.1](https://www.iso.org/standard/75068.html) in §4.6. To compare ways of delivering the same result, we **adapt** [C.32.MWA.PP §4.5](https://fpf.tools/C.32.MWA.PP:4.5) and [C.11.CRC §4.2](https://fpf.tools/C.11.CRC:4.2). Reconstruct the whole arrangement, including the transition, starting each step with what its predecessor has actually left available (§§4.3–4.5). If a user also needs to develop a capability, keep the additional result explicit. Comparing delivery alone can reverse the choice.
 
 **Trade-off, limits, and reopen.** Recovering the contribution and support takes work; compare that burden with using an adequate existing direction or obtaining the fuller implementation detail needed by the receiving use. The constructed cases demonstrate distinctions, not comparative effectiveness. Reopen the affected move if current holder or configuration practice preserves the contribution, complete consequences, and necessary support with less burden; if a relied-on comparison or source changes; or if a real use reveals a consequential omitted interaction or transition.
 

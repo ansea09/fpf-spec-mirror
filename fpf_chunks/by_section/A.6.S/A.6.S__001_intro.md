@@ -6,12 +6,12 @@ section_id: "A.6.S:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:intro — Intro"
-line_start: 27305
-line_end: 27323
+line_start: 28503
+line_end: 28521
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -47,11 +47,11 @@ keywords:
 
 **Object boundary.** A.6.S admits no `U.SignatureEngineeringPair` kind or durable arrangement individual. The spelling is retired. `TargetSignature` and `ConstructorSignature` are use-specific designations for two independently identified `U.Signature` epistemes; neither designation adds another kind, constitution relation, or identity discriminator. Merely pairing two documents or naming both signatures establishes no relation between them.
 
-**Use this pattern when** a project already has, or needs, a reusable signature that declares how another signature is to be authored or revised, and at least one named receiving use needs that declaration to remain stable across applications, editions, or publishers.
+**Use this pattern when** you need to decide how to construct a declaration or which revisions to allow. What must remain possible for its users? Will you or someone else need the same rule to construct or check further declarations or revisions? [§4.1](https://fpf.tools/A.6.S:4.1) helps decide whether the operations themselves need a stable declaration across applications, editions or publishers.
 
 **Do not use this pattern** merely because an edit, direct assertion, view or carrier write occurred. Apply its direct rule. A single revision alone gives no reason to add a ConstructorSignature.
 
-**First useful move.** Say what changes in ordinary language: for example, `The editor added the refund law to PaymentBoundarySignature and issued edition 4.` Identify the changed signature episteme and, when current, the operation application, System, Work, result, or edition relation. Only then ask whether a later receiver needs a reusable declaration of the constructor operations.
+**First useful move.** Say what to construct or change in ordinary language ([§5](https://fpf.tools/A.6.S:5)). Identify the signature at issue and any change in what it declares. Distinguish the operation application, System, Work, result or edition relation when they matter to that account. Then ask who needs a reusable declaration of the constructor operations.
 
 **What goes wrong if missed.** At one extreme, the signature, the operation description, and the Work that changes or publishes it collapse into one “contract/editing” story. At the other, every small edit acquires a second signature, a pair object, two operation lexicons, and a full attribution package.
 

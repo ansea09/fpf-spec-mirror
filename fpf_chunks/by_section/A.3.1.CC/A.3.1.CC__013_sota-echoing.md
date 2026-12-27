@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__013_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:11 — SoTA-Echoing"
-line_start: 11968
-line_end: 11975
+line_start: 12302
+line_end: 12309
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -25,7 +25,7 @@ keywords:
 
 | Source | Contribution | Boundary and practitioner implication |
 | --- | --- | --- |
-| Ralyté, Koutsopoulos, and Stirna, [verification, validation, and evaluation of modeling methods](https://doi.org/10.1007/s10270-025-01304-2) | Keep verification, validation, and evaluation questions separate and use evidence to locate the claim under check. | The source is modeling-Method focused and does not supply one universal FPF owner map or prove practical worth. |
-| [ISO/IEC/IEEE 24774:2021](https://www.iso.org/standard/78981.html) | Use description elements, rules, views, and declared description-side conformance as selectable comparison bases. | The standard does not make description conformance a Method admission, fit, or performance result and is not imported as FPF ontology. |
-| Cash, Daalhuizen, and Hekkert, [method efficacy and effectiveness](https://doi.org/10.1016/j.destud.2023.101204) | Preserve the difference between internal or use-side adequacy questions and practical effect questions. | The contribution does not make one successful occurrence decisive. |
+| Ralyté, Koutsopoulos, and Stirna, [verification, validation, and evaluation of modeling methods](https://doi.org/10.1007/s10270-025-01304-2), §§3, 6.1.1 | **Adapt.** One exercise can reveal a defect in how the method was built and a limit on its use. Ask which claim each observation tests (§4.1, steps 4–8). | The authors describe overlap in practice. Assigning one name to the whole exercise can hide a second finding. Trace each finding to its own grounds before making a correction (§5). |
+| [ISO/IEC/IEEE 24774:2021](https://www.iso.org/standard/78981.html), scope | **Compare.** Where agreed, use the elements and rules for a process description and its views. Recover separately the criterion for following that process (§4.1, step 5). | The scope leaves performance and output assessment open. A description can meet its rules while a permitted order of work defeats the intended use. Test that order in §4.4. |
+| Cash, Daalhuizen, and Hekkert, [method efficacy and effectiveness](https://doi.org/10.1016/j.destud.2023.101204), §4.2, Fig. 3 | **Adopt** the search for the evidence and sample behind each claim (§4.1, step 8). The review found efficacy claims supported by reports that left the sample unclear. | Checking the selection costs more than collecting the verdicts. Where the claim extends beyond the observed work, [test the grounds for extending it](https://fpf.tools/A.3.1.FT:4.1) before ascribing a failure to the Method. |
 

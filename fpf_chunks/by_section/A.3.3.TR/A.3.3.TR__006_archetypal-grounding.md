@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:5 — Archetypal Grounding"
-line_start: 13977
-line_end: 14052
+line_start: 14359
+line_end: 14444
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -42,15 +42,19 @@ The four action rules are:
 | ReadB | pB = 0 | rB' = x; pB' = 1 | x, pA and rA retain their values |
 | WriteB | pB = 1 | x' = rB + 1; pB' = 2 | rB, pA and rA retain their values |
 
-The next step is any one enabled action. From pA = pB = 0, six complete histories respect the local orders. ReadA, WriteA, ReadB, WriteB and its A/B reversal finish at x = 2. In the other four, both reads precede either write; both saved values are zero, so the final value is one.
+The next step is any one enabled action. From pA = pB = 0 there are six complete histories respecting the local orders. ReadA, WriteA, ReadB, WriteB and its A/B reversal finish at x = 2. In the other four, both reads precede either write. Both saved values are zero, so the final value is one. In particular, after A writes 1, B can still write rB + 1 = 1 even though x + 1 would give 2.
+
+**What does x = 1 tell us?** If x was sampled after both writes had finished and these are the only operations, both reads must have preceded the first write. Which read came first is still open. A sample taken after the first write can arrive after the second. Then x = 1 in the report is even consistent with a serialized run ending at 2 ([§4.3.2](https://fpf.tools/A.3.3.TR:4.3.2), [§4.4](https://fpf.tools/A.3.3.TR:4.4)).
 
 The result identifies how interference defeats the intended total. Serializing the two read-and-write pairs or supplying an indivisible increment changes the transition rule and removes these lost-increment histories. If serialization introduces waiting, a claim of eventual completion still needs its scheduling conditions.
 
-The ordering rules already suffice to exhibit failure. If a scheduler chooses uniformly among enabled actions at each step, the two serialized histories each have probability 1/4 and the other four each have probability 1/8; the lost-increment probability is 1/2. Uniform choice among the six complete histories instead gives 2/3. Choose and justify a scheduler model when a likelihood estimate is needed.
+If the scheduler chooses uniformly among enabled actions at each step, a serialized history has probability ½ × ½ × 1 × 1 = ¼. Each history with both reads first has probability ½ × ½ × ½ × 1 = ⅛. The four together have probability ½. Drawing a whole history uniformly gives ⅔ instead. [A.3.3 §5.9](https://fpf.tools/A.3.3:5.9) shows why the second operation alone settles whether an update is lost.
+
+If this counter reports occupancy of a one-place buffer, a final value of one cannot prove that only one item was accepted. Clipping the count at one conceals overflow too. [Check](https://fpf.tools/A.3.3.TR:4.4) what prevents both writers from taking the last space or model what happens if both do.
 
 #### A.3.3.TR:5.2 - A fixed connection and two force equations determine acceleration
 
-This example compares two commissions for the same pair of carts. One asks for the acceleration of the pair. The other asks what force the connector must carry. Two carts of positive masses m1 and m2 move on an ideal frictionless straight track. A massless rigid connector keeps their positions q1 and q2 at q2 - q1 = L. Signed external forces along the track are F1 and F2. The connector exerts equal and opposite signed forces, written -lambda on cart 1 and +lambda on cart 2.
+Two carts of positive masses m1 and m2 move on an ideal frictionless straight track. A massless rigid connector keeps their positions q1 and q2 at q2 - q1 = L with L > 0. Signed external forces along the track are F1 and F2. The connector exerts equal and opposite signed forces, written -lambda on cart 1 and +lambda on cart 2. What is the acceleration? What load must the connector carry? Could a taut cord do the job?
 
 The positional constraint alone permits many common motions. Differentiating the constant-separation condition gives v2 = v1 and a2 = a1 = a for compatible motion. To predict that motion, draw the boundary around both carts and the connector. The connector forces cancel within it, so the net external force gives the centre-of-mass acceleration `a = (F1 + F2)/(m1 + m2)`. Rigidity makes this the acceleration of each cart.
 
@@ -61,15 +65,19 @@ For the load, draw a boundary around either cart. The respective force balances 
 
 Substituting `a` into either balance gives `lambda = (m2*F1 - m1*F2)/(m1 + m2)`. The split between the external forces matters to this answer even at the same total force.
 
-For m1 = 1 kg, m2 = 3 kg, F1 = 4 N and F2 = 0, the result is a = 1 m/s² and lambda = 3 N. If instead F1 = 0 and F2 = 4 N, the acceleration stays 1 m/s² while lambda becomes −1 N under the same sign convention. Start with q1 = 0, q2 = L and both velocities zero. While the forces remain constant, q1(t) = t²/2 and q2(t) = L + t²/2 in metres when t is in seconds; both velocities are t metres/second.
+For m1 = 1 kg, m2 = 3 kg, F1 = 4 N and F2 = 0, we get a = 1 m/s² and lambda = 3 N. Substitution gives 4 − 3 = 1 N on cart 1 and 0 + 3 = 3 N on cart 2. If F1 = 0 and F2 = 4 N, the acceleration stays 1 m/s² while lambda becomes −1 N. Both balances still hold. Start at q1 = 0, q2 = L with both velocities zero. Under either constant loading, q1(t) = t²/2 and q2(t) = L + t²/2 in metres for time in seconds. Both velocities are t metres/second.
 
-For changing forces, the whole-pair acceleration depends on the resultant at the time in question. Its time dependence, or a law for it and suitable initial conditions, can determine the motion. For the final velocity alone, the initial velocity and the net impulse over the interval suffice. Divide that impulse by the total mass and add the resulting change in velocity. A bound on the quantity in question can settle a threshold. For the signed connector load, use a component balance as above or other evidence that determines or sufficiently bounds the load. If the connector is elastic or has consequential mass, its constitutive and interaction account changes the rule. Choosing smaller numerical time steps cannot supply that missing physical relation.
+**Can the cord exert these forces?** A massless inextensible cord of length L can pull the left cart to the right, so −lambda must be nonnegative while taut. Under the second loading, tension of 1 N maintains the motion. Under the first, a rigid connector pushes the carts apart. A cord goes slack. Without the constraint the left cart accelerates at 4 m/s² and the right at zero, so their separation initially decreases. The calculation for constant separation found the force that would be needed and thereby identified when to give up that constraint ([§4.2](https://fpf.tools/A.3.3.TR:4.2)).
 
-For another state-change question, first name the observable the next decision needs. Hold the proposed model’s retained quantities fixed and vary the information it omits within the allowed conditions. Here shifting the same applied force from one cart to the other preserves whole-pair acceleration and changes the connector load. The whole-system balance suffices for the former question. The latter needs a component balance or other grounds establishing the internal force.
+**What if the forces vary?** The net external force determines the acceleration of the centre of mass. For its final velocity, divide the net external impulse by the total mass and add the initial velocity of the centre of mass. A bound may suffice to settle a threshold. For its trajectory, also obtain the initial position and how the resultant varies in time. While separation stays fixed, both carts share the velocity of the centre of mass. Once the cord slackens, each cart needs its own balance. If the connector stretches or has appreciable mass, include its behavior in the rule. A smaller numerical time step cannot supply that missing law.
+
+**Can I recover the load from the motion?** The two constant loadings on the rigid pair give identical trajectories and opposite signs for the connector force. Measuring F1 at the time of the acceleration reading gives lambda = F1 − m1·a. An earlier F1 reading can serve if we know it held until that instant. Otherwise follow its possible changes under [§4.3.2](https://fpf.tools/A.3.3.TR:4.3.2).
 
 #### A.3.3.TR:5.3 - Preserving a value and making progress require different arguments
 
-For nonnegative integers a and b with `a >= b > 0`, use integer division `a = k*b + r`, where k and r are integers and `0 <= r < b`. Take the transition `(a,b) -> (b,r)`. Every common divisor of a and b divides `r = a - k*b`; every common divisor of b and r divides `a = k*b + r`. The integer quotient makes both implications valid. The transition therefore preserves the common divisors and hence the greatest common divisor. At `b = 0`, stop and return a.
+**A failed proof of preservation.** Take states {0,1,2}, start 0 and transitions 0→0, 1→2 and 2→2. The step 1→2 defeats direct preservation of x ≤ 1. Starting at 0, [the search in §4.4](https://fpf.tools/A.3.3.TR:4.4) finds only 0 again. This gives the stronger invariant x = 0, which implies x ≤ 1. The permitted loop keeps it true forever.
+
+**A computation that must finish.** For nonnegative integers a and b with `a >= b > 0`, use integer division `a = k*b + r`, where k and r are integers and `0 <= r < b`. Take the transition `(a,b) -> (b,r)`. Every common divisor of a and b divides `r = a - k*b`; every common divisor of b and r divides `a = k*b + r`. The integer quotient makes both implications valid. The transition therefore preserves the common divisors and hence the greatest common divisor. At `b = 0`, stop and return a.
 
 From (30,18), the successive states are (18,12), (12,6), (6,0). The terminal result is 6. The second component is a nonnegative integer and decreases at every nonterminal step, establishing termination.
 
@@ -86,6 +94,8 @@ Start at T=19, OFF. The requested result is temperature and mode at 1.5 minutes.
 At minute 2, the upper-threshold event switches to OFF; the next segment uses T(t)=20-(t-2). This continuation follows from retaining the mode and restarting the evolution after each event.
 
 Keeping the initial OFF law through the whole first interval would give 17.5 degrees. Checking the switch only at the interval's end describes a controller that samples at those times, with different behavior from the supplied immediate-event model. A real controller's sampling or delay therefore belongs in its modeled timing.
+
+**Could the temperature have exceeded 19.5 degrees?** Suppose only the initial and final temperatures are known, both 19, 1.5 minutes apart. The OFF start above gives a minimum of 18 and never exceeds 19 in that interval. From an ON start, T reaches 20 after half a minute, then falls to 19 in OFF mode. Both histories fit. At minute 1 the temperatures are 18 and 19.5 respectively. Suppose the two endpoint readings are exact and the extra measurement affects neither temperature nor switching. Its possible readings separate the histories for any absolute error bound below 0.75 degrees. If errors of either sign up to 0.75 are possible, 18.75 fits both ([§4.4](https://fpf.tools/A.3.3.TR:4.4)).
 
 #### A.3.3.TR:5.5 - Example of a guarantee lost between readings
 

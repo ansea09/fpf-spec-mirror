@@ -6,12 +6,12 @@ section_id: "C.39.SQ:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 91498
-line_end: 91507
+line_start: 98256
+line_end: 98265
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -28,7 +28,7 @@ keywords:
 | Temptation | What to do instead |
 |---|---|
 | Give credit for the number of schools, applications or named concepts. | Identify the inference each changes. Look for an unrepresented objection. |
-| Remove a worked example wholesale to see whether a principle remains. | Preserve the grounds wherever expressed. Change the illustrative material and derive the answer. |
+| Let the demonstration supply an inference missing from the explanation. | Preserve the grounds and explain the inference where readers need it. Then try the explanation alone (§4.2). |
 | Count every return to a school as another confirmation. | Follow the claim to the observations and assumptions they may all share. |
 | Require the rival to use the author's favourite derivation. | Keep an independent solution that preserves the promised choices. |
 | Declare the new version better because all grades rose. | Compare what was attempted, who supplied the decisive moves, what became harder and what was left out. |

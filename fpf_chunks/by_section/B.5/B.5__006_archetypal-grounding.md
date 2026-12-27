@@ -6,12 +6,12 @@ section_id: "B.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:5 — Archetypal Grounding"
-line_start: 49544
-line_end: 49681
+line_start: 51328
+line_end: 51489
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -29,7 +29,7 @@ keywords:
 
 An engineer models pairwise incompatibilities with a finite simple undirected graph and asks, “Does connectedness let us divide the vertices into two groups with every edge crossing between groups?”
 
-The triangle serves as a counterexample to the proposed guarantee because it is connected and assigning two adjacent vertices to different groups forces the third to conflict with one of them. An engineer who also needs a way to make the division can now ask a further question. **What obstruction prevents the partition, and how can we return either the partition or a witness of failure?**
+The triangle serves as a counterexample to the proposed guarantee (§4.1) because it is connected and assigning two adjacent vertices to different groups forces the third to conflict with one of them. An engineer who also needs a way to make the division can now ask a further question. **What obstruction prevents the partition, and how can we return either the partition or a witness of failure?**
 
 Build the tree by keeping an ordered waiting list. The neighbours of a vertex are the vertices joined to it by an edge.
 
@@ -74,9 +74,11 @@ For the next physical inquiry, ask: which temperature differences are possible u
 
 The mathematical argument exposes the lost information. For physical use, justify the two-temperature approximation. A more accurate fit to the same mean cannot settle that lost distinction. The first useful return is the changed quantity and representation question plus the physical premise that would distinguish the continuations.
 
+To assess the engineer’s judgement (§4.5), give the proposed model and the question about the cabinet before anyone suggests comparing states with the same mean. Can the engineer notice what the mean leaves open? Explaining the comparison after seeing it and revising the physical theory of the cabinet are further, different tasks.
+
 #### B.5:5.3 - The hypothesis-led route remains short
 
-A service has unexplained latency spikes. B.5.2 supplies a qualified backup-interaction conjecture and serious rivals. Derive an observable contrast between backup and comparison intervals, accounting for traffic and other relevant conditions. If the requisite observations exist, compare them under the domain's inference Method. A qualified conjecture and a specified missing test can finish a request for a hypothesis. An investigation already commissioned still needs its result or the grounds that prevent completion.
+A service has unexplained latency spikes. B.5.2 supplies a qualified backup-interaction conjecture and serious rivals. Derive an observable contrast between backup and comparison intervals, accounting for traffic and other relevant conditions. Did the timing method remain comparable across the two kinds of interval (§4.1.2)? If the requisite observations exist and support the comparison, compare them under the domain's inference Method. A qualified conjecture and a specified missing test can finish a request for a hypothesis. An investigation already commissioned still needs its result or the grounds that prevent completion.
 
 A separately qualified operational workaround may answer the immediate service question. Using it does not require pretending that the causal explanation is established or rerunning a sufficient result through every reasoning contribution.
 
@@ -96,13 +98,15 @@ With five hours instead, the same argument gives V <= 7.5 + 0.5x <= 8. The choic
 
 A planner can use assisted optimization while specifying whole jobs, recovering the constraints solved and deciding whether an answer is attainable. Developing the optimization Method also calls for construction and proof. For an assessment, change the window or divisibility rule. Who chose the formulation this time? If the service chose it, the learner can still explain the bound. To observe the learner’s own choice, leave it open.
 
+An AI-assisted report could supply the requested optimum and proof while leaving open who found the proof. A service could use a specialist and a checker, or an automated prover. To attribute the reasoning, recover the work that produced the argument (§4.5).
+
 #### B.5:5.5 - Understand which composition a theory permits
 
 A practitioner wants one input to feed two operations. Let `X`, `Y` and `Z` be distinct atomic types, with available operations `f: X → Y` and `g: X → Z`. A cartesian account supplies copying, `Δ_X(x) = (x,x)`. The composite `(f × g) ∘ Δ_X` returns `(f(x),g(x))` from one input.
 
 Compare an account generated by `f`, `g`, identities, serial composition, tensoring and exchange of factors. Here `f ⊗ g` runs the two operations on separately supplied inputs, `X ⊗ X`. Every permitted generator preserves the number of atomic factors; composition and tensoring preserve that property. Therefore those operations cannot construct `X → Y ⊗ Z`. A second supplied input changes the task to one on `X ⊗ X`. To get both results on the original input, adding a permitted copying operation would suffice.
 
-Check which inputs or further operations the receiving practice permits. [Baez and Stay, §2.3](https://arxiv.org/pdf/0903.0340) distinguishes cartesian and monoidal structure. The construction above shows where the distinction affects feasibility.
+Check which inputs or further operations the receiving practice permits. [Baez and Stay, §2.3](https://arxiv.org/pdf/0903.0340) distinguishes cartesian and monoidal structure. The construction above shows where the distinction affects feasibility. Here marking each output separately would miss the requirement for two copies of the input in the second account (§4.2).
 
 #### B.5:5.6 - Model the heat path before commissioning a calculation
 
@@ -116,7 +120,9 @@ Model the case as losing heat only to that air through temperature-driven transf
 
 Suppose the steady readings are 80 °C at the component, 25 °C at the case attachment and 20 °C in the surrounding air. Take these values as exact for the first conditional calculation. The component–case difference is 55 °C. Under the proposed model it remains 55 °C when only external cooling changes. Even ideal cooling of the case to the 20 °C air therefore leaves the component at 75 °C. Improving only this part of the heat path cannot meet the 65 °C target under those assumptions.
 
-This result redirects the design question toward the component–case path, a new direct heat path or reduced heating. It also identifies what could invalidate the estimate: airflow onto the component changes the assumed path, while temperature-dependent heating or conductance changes the fixed-difference argument. For the real device, check measurement uncertainty and those assumptions before relying on the bound.
+This result redirects the design question toward the component–case path, a new direct heat path or reduced heating. It also identifies what could invalidate the estimate: airflow onto the component changes the assumed path, while temperature-dependent heating or conductance changes the fixed-difference argument. For the real device, check measurement uncertainty and those assumptions before relying on the bound. If the load can vary, establish whether the constant heating assumed in the calculation covers the conditions of use (§4.1.2).
+
+Suppose a test rig permits a trial of the stronger fan at the same load and air temperature. Before the trial the engineer predicts the same 55 °C difference once temperatures settle (§4.2). Suppose the new difference is 50 °C and the two measurements of the difference each have an error of at most 1 °C. The ranges 54–56 and 49–51 °C do not overlap. That rules out a constant difference within those error bounds. Did the heating power change, did some heat bypass the pad or did the path itself change? Check power and the heat paths before using the old bound for this setting. A matching difference would also fit a change in power and conductance in the same proportion.
 
 A useful specialist request is now: 'Given this assembly and load, can the component stay below 65 °C after improving its contact to the case; which additional observations would settle that?' The engineer can request that model and calculation without first specifying its equations.
 
@@ -144,6 +150,8 @@ The data documentation also describes a stable participant identifier, making a 
 
 For this correction, the identifier must track the participant for the relevant period, and the receiving leader must be permitted to see the resulting information. Those are questions for the data owner and the arrangement. If the owner is unavailable today, the analyst can inspect the transformation and prepare a proposed change; that work supplies neither the missing qualification nor permission.
 
+Suppose the owner might be available. The analyst can request help now. A qualified reply establishing both conditions could let the analyst use the revised report. If the same silence could mean either that the owner is away or that the identifiers fail the check, the analyst cannot rely on the identifiers in either event on that evidence alone (§4.1.2).
+
 A qualified manual source may support today's contact decision, or the dependent decision may have to wait. The total attendance count can remain usable if it is all the recipient needs and its conditions hold.
 
 Suppose the owner establishes that no displayed name is shared by different participants. This settles the question of collisions between people. To group one participant’s work across the period, also establish a stable name or a reliable correspondence between that person’s names. For the contact decision, compare who was expected at each session with evidence of attendance at that session, accounting for possible recording gaps. Adding an enrolled participant who never attended can change the contact list while leaving every attendance record unchanged. When only a count of attendances is required, a complete record with one entry per attendance can suffice. Comparing those claims prevents both an unwarranted release and unnecessary work.
@@ -159,4 +167,20 @@ In this case the reconstruction finds that the display subtracts a reference val
 The next useful contribution is to compare the reference-update record and raw readings with the display at that event, accounting for timing and measurement conditions. If those records do not exist, arranging to retain them in a later observation may make the distinction testable. B.5.2 and the domain research Method govern rival explanations and their assessment.
 
 Had the software exposed no such operation, the inspection could finish with a more precise measurement account and an unresolved question. Further work would need an attainable contribution and grounds. The value of the initial inspection was its plausible access to the measurement process at modest cost, not advance knowledge of the reference update. The inquiry's result concerns understanding; an operational change need not follow.
+
+#### B.5:5.10 - Find the first operation in a construction
+
+A stand specification calls for a portable display. Its assembly rules allow a compatible upright to be joined to a base and a compatible panel to be attached to that upright. These rules identify the connections to check. To find the assembly order, ask which intermediate assembly each fitting operation needs. If fitting the panel requires the upright to be secured to the base, fit the upright first. If either connection can be made first and the other remains accessible, both orders are candidates. Check the resulting design against the specification's portability requirement.
+
+If the supplied panel does not fit, the next contribution is a compatible panel, an adapter with its connection rules, or another assembly design. The construction result here is the assembly design. Whether the erected stand is stable needs its physical-design argument. Check the order again if attaching one part blocks access to the other fitting. Both connections could be possible separately and the proposed order still fail (§4.2).
+
+#### B.5:5.11 - What can a successor recover?
+
+A fitter asks which pump to disconnect. Its unique designation “P” can settle that question. At another installation a successor needs the mass of liquid delivered to the user. Here is how the first engineer might explain the discovery (§4.3).
+
+“My meter gave the mass discharged by P. Could the unit deliver different amounts with that same reading? Where could liquid go between this meter and the customer’s outlet? I followed the installed pipe and found a branch. With the valves in their operating positions it carried some liquid back to the pump. I checked the rest of the run. There was no other inlet or outlet and the amount in the pipes stayed constant.”
+
+Subtract the amount returned from the discharge over the same interval. The successor must establish the paths in use and any change in storage at the new site. With the same two outlets, no other inflow and a pipe filling during that interval, subtract the increase in its contents as well. A diagram showing a return line alone leaves open whether anything flowed through it.
+
+Suppose the team expects to recover the pipe layout because a backup of the drawing exists. The handover requires the right data in a readable format and an available way to read them. If the backup is encrypted and the team lacks the key, check whether the team can obtain authorized access to the key or another readable copy. The existence of the backup leaves that prerequisite open (§§4.1.2, 4.3).
 

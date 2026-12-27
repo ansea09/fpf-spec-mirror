@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.RQ.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
-line_start: 98193
-line_end: 98429
+line_start: 105837
+line_end: 106073
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -31,21 +31,15 @@ keywords:
 
 ### C.40.RQ:1 - Problem Frame
 
-**Use this when** something relied on by an opportunity, direction, path, or advising engagement changes, and a practitioner needs to know what can still be used. The change may concern the subject, receiving use, horizon, characteristic, contribution, support, resource, permission, evidence, or an enabling step.
+**Use this when** something you relied on changes. Which options are still open, which claims can you still support and who might now act on outdated advice?
 
-Begin with the changed premise and the opportunity claim that used it. Compare the earlier and current conditions and return the useful result they support. Identify any reassessment already required. Consider an additional check when its likely contribution warrants the cost. The first useful result is an unchanged, narrowed, blocked, revised, or retired contribution for a stated use, with its affected downstream return.
+Start where someone would use the earlier result. Recover the change that matters there. You can often answer for that use while another remains open. Check for work already due before commissioning an additional inquiry.
 
-This is application-specific requalification shared by Construction and Advising. A changed recommendation returns to its advice owner for the affected follow-up question; changed source-currentness or publication work retains its owner.
-
-**Ordinary non-use boundary.** Reuse a current result when no material premise or receiving use changed. A new filename, link, date label, or layout alone does not require reconstructing opportunities. If the current question is only one source's currentness, use G.11; if it is one already-known evidence reliance, use the subject guidance and retain the support needed for that use. Apply A.10 when the source-to-use account remains implicit or must be replayable. Do not create an indefinite monitoring service to answer a bounded change.
+**When to start elsewhere.** A move to a new address may need only a reference update if the content, access and use are unchanged. Use G.11 for source currency and A.10 to recover the grounds for relying on a source. A single update need not initiate a monitoring service.
 
 ### C.40.RQ:2 - Problem
 
-Practitioners can respond to change too broadly or too narrowly. They repeat every assessment because a source version changed, or merely replace a link while the supported use has narrowed. They discard an independent manual route when one AI configuration loses permission, or carry an old whole-use estimate into a smaller data class.
-
-Another error rewrites the past. A revised opportunity description makes a previous recommendation seem different from what was delivered. A later step is treated as implemented because it was retained in a path. A missed observation is interpreted as evidence that nothing changed.
-
-The practitioner needs a local account of what changed, what depended on it, what is now supported, and who must act on the resulting question.
+A withdrawn premise can leave the answer intact for a different reason. Conversely, a result can remain true and lose its use because the recipient can no longer act on it. How do we find the claims and decisions that have to change, including those that depended on an unspoken assumption?
 
 ### C.40.RQ:3 - Forces
 
@@ -60,7 +54,7 @@ The practitioner needs a local account of what changed, what depended on it, wha
 
 ### C.40.RQ:4 - Solution
 
-Trace the change to the smallest opportunity-specific result whose use can change. Qualify that result through its governing practice before reporting the stronger conclusion as restored.
+*Where was this used? → What has to hold there now? → Which earlier reasons still suffice together? → What could we try now that we had ruled out? → What could the recipient do differently? → Who could notice the next change in time?*
 
 #### C.40.RQ:4.1 - Identify what changed and what the current use requires
 
@@ -76,31 +70,39 @@ Distinguish the relevant kinds of change:
 | A reliance window expired or a necessary observation is missing | Whether current reliance is still supported; absence of a new adverse report is not a favourable result. |
 | Only representation or access to a source changed | The identity, availability, or one-use reliance question, if material; otherwise take the cheap stop. |
 
-One event may contain several changes. A model replacement can change the actual configuration and invalidate an evaluation's applicability. A corrected report can change warranted belief even when the represented world stayed the same.
+One event may change several premises. Establish separately what happened to the subject and what the evidence now supports. A change to the subject can put it outside the scope of an earlier evaluation (§5.1). A correction can change the warranted belief about an unchanged past (§5.2).
+
+**Whose work would now be different?** Follow the output into the next decision. Who used to receive an answer, who now receives it, and what happens to the work that no longer goes through that route? Check the participants’ actual access, workload and opportunity to question the answer before acting. A change can affect people outside the newly declared scope by shifting work onto the means they rely on. Test that dependence in §4.3 even when the retained cases are unchanged ([§5.1](https://fpf.tools/C.40.RQ:5.1)).
 
 If a credible change indicates a possible protection breach, follow the existing applicable protection or escalation rule at its required speed. Identify that rule and its authorized owner. A routine requalification account neither suspends an applicable duty nor creates a new intervention authority.
 
 #### C.40.RQ:4.2 - Establish the affected use, not just a connection
 
-For one opportunity, ask which contributions, comparisons or commitments rely on the changed premise. Take concurrent changes together. Two sources could each replace the other and both lose coverage at once. Would the conclusion survive? What about the reason handed to a successor? An uncited assumption can matter more than a listed source.
+Work in both directions. From the changed condition, follow what it made possible. From the recipient’s action, recover what it needs. Include previous exclusions. Removing a restriction can bring back an alternative that never appeared in the final comparison. Could it now change the choice or the reason given for it?
+
+At which step did the earlier search stop? Recover what prevented the next step. Apply all the changes together. If a sufficient reason for rejection remains, you can still exclude that option for this use. Otherwise return to the first unsettled question, including checks the earlier rejection spared you ([STR.2 §4.2](https://fpf.tools/STR.2:4.2)). If the restriction prevented the construction of alternatives, repeat the affected part of the search with the newly available means ([C.40.OCN §4.4](https://fpf.tools/C.40.OCN:4.4)). Reconsider what the earlier choice depended on, including which comparisons it left open (§5.1).
 
 Use [A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a101---revalidate-affected-uses-when-a-relied-on-source-changes) when a changed source claim may affect several receiving uses or some of the uses must still be found. It supplies the bounded search frame, complementary source- and receiver-oriented discovery, coverage limits, direct-reliance test, and a way to establish which receiving conclusions or actions could change. Do not substitute a link scan for that result.
 
-Keep the returned discovery conclusions distinct from the opportunity judgement. A confirmed dependent use needs a supported subject judgment or scoped blocker; an adequate existing result may supply it. The direct return can finish the question. Add a common account only when a receiver needs that overview, and group equivalent irrelevant mentions without separate exclusion records. An unresolved use or inaccessible source remains a gap. Do not call an uninspected branch unaffected or extend a local negative search result beyond its covered frame.
+**Which conclusions survive?** Recover a complete set of grounds sufficient for each use. Apply concurrent changes together. Do all parts of one sufficient set still hold and still support the intended inference? Then preserve that conclusion within its scope. If the recipient needs the grounds too, supply the surviving argument. A request to keep a choice of methods can require more than one surviving way ([C.40 §4.12.2](https://fpf.tools/C.40:4.12.2)).
 
-Follow an established dependency only while a receiving action or claim can change. Include a combined recommendation when its ranking used the affected comparison, but stop before a separate result whose inspected basis is independent.
+If one ground fails, look for an independent derivation. If none is known, mark the gap. To rule out a result, show why every permitted way fails. Trace a change into later claims while it can affect what someone can infer, do or justify. Stop at a use whose grounds survive independently. Where you cannot separate the dependencies, reconsider the combination. Keep inaccessible or unexamined uses open.
 
 #### C.40.RQ:4.3 - Obtain the result that changes the opportunity claim
 
 Use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a159---use-or-request-a-bounded-result-from-another-practice) to establish what available evidence covers for the present subject, configuration, use and time. Keep the narrower finding it supports. Has the change triggered a required reassessment? If so, establish what procedure or fresh judgement is due. For an optional request, weigh the expected gain against the full cost under C.11.DUA. Follow any prescribed procedure and leave the specialist the choices entrusted to them.
 
-Return to the opportunity contribution that the change affects. A changed receiving need may reopen C.40.PC's problem/contribution account. A changed support or finite configuration may require C.40.DC and C.40.JF. A defeated enabling relation may retire a C.40.OP stepping-stone claim while leaving the candidate's independent contribution useful. A changed recipient, conflict, consent, or disclosure condition reopens the advising engagement and its service boundary. Preserve an independently qualified domain result within its established scope, and reconsider a domain claim whose qualification itself depended on the changed condition.
+Recover the receiving problem if the need changes (C.40.PC), the alternatives and their joint feasibility if support changes (C.40.DC and C.40.JF). If an early step no longer enables a later one, ask what the step still contributes by itself (C.40.OP). For a change of subject or configuration, use the relevant practice to establish what carries over ([C.40.OC §4.8](https://fpf.tools/C.40.OC:4.8)).
 
-Do not transplant the earlier qualification to the new subject or configuration. A model name, similar job title, same provider, or narrower dataset is insufficient. Use the practice's qualified transfer basis where it applies; otherwise preserve the receiving reading as unknown under C.40.OC.
+**What if the change narrows the use?** A guarantee for each member still holds for any subset under the same conditions. An average for all members can leave the answer for a subset open. Can the old total already settle the decision?
 
-Narrowing a candidate also reopens the quantities and comparisons that depended on the broader use. A guarantee for every member carries to a subset under the same conditions. A combined average alone can leave each class’s average open. If an earlier path step has become actual, use that configuration and inherited obligations as the next starting point. If it remains prospective, keep its resulting state conditional.
+Suppose the records describe the same fixed population of `N` cases, with `s` successes. Among any `m` retained cases the number of successes is at least `max(0, s − (N − m))` and at most `min(s, m)`. At most `N − m` successes can lie outside. At most all `s` can lie inside, and only `m` fit. With only those counts known both limits are possible by placing successes outside first or inside first. Compare the limits with the number required. If they straddle the decision, seek the missing association between membership and outcome.
 
-Use C.11.CRC for the changed finite comparison: complete result, resource, affected-System/distributional, and protected coordinates, each with its scale and polarity on a common basis. Use C.40.JF for the changed joint conditions. A request for either result is not the completed result.
+Treat inclusion in the new scope and success as [two conditions on the same completed work](https://fpf.tools/C.2.2:4.3). If at least `t` retained cases must have succeeded and there were `s` successes in all, at most `s − t` successes may lie outside. Subtracting the outside successes leaves exactly the number inside. With `s < t` the target is impossible. If at most `s − t` cases were excluded, it is assured.
+
+If those checks leave the answer open, how much more must we learn? Suppose we know the outcomes of some excluded cases. Let `a` count their successes and `u` count the remaining excluded cases with unknown outcomes. The number of outside successes ranges from `max(a, s − m)` to `min(a + u, s)`. For any whole number in that range we can place the extra outside successes among the unknown cases and the rest inside. This assumes no other restrictions on placement. An empty range signals inconsistent premises. Stop as soon as the whole range lies at or below `s − t` or wholly above it (§5.1). For a change of weights see [C.16.IR §4.4.1](https://fpf.tools/C.16.IR:4.4.1). These conclusions concern the original records. Changing the work can change outcomes even for the same people.
+
+Use C.11.CRC for the changed finite comparison. Consider the results, resources, effects on other systems and their distribution, and protected conditions on a common basis. Keep the scale and direction of each. What other work falls on the same means over the same interval? [Test the combined demand](https://fpf.tools/C.40.JF:4.3) after the change. If an earlier plan left the recipient a later choice, [check that the choice survives](https://fpf.tools/C.40.JF:4.4). A request for either result leaves it open until the answer is available.
 
 #### C.40.RQ:4.4 - State the smallest warranted disposition
 
@@ -114,27 +116,23 @@ Write what can now be used and which earlier scope no longer has support.
 | Revised | A changed contribution, configuration, path, or engagement has been described. State which parts are qualified and which remain candidate or conditional. |
 | Retired for this use | A supported reason ends this opportunity or retention claim, such as a disappeared need, prohibited route, or defeated enabling connection. Preserve its history and any separately supported use. |
 
-These are scoped returns, not a universal state machine. One change can leave a baseline unchanged, retire one route, and open a revised conditional alternative. “Revised” does not mean “validated,” and “blocked” does not mean the subject lacks every possible direction.
-
-An ordinary return can be short:
-
-> The indexed manual route remains supported for its inspected use, but the earlier retrieval direction no longer has permission for data class B. Retire that broad route and retain the class-A direction only as a new conditional candidate; use an applicable prior result, a justified bound or a new evaluation to establish what the permitted narrower use can deliver at its incremental burden.
+A change can leave one use intact and end another. Explain the difference through the premise each needed. Keep a revised proposal conditional where the new evidence is still missing.
 
 #### C.40.RQ:4.5 - Return affected advice and action questions to their owners
 
-Make the changed contribution and its scope available to those who use it, under the disclosure and service conditions. Preserve the earlier opportunity or recommendation as an account of what was returned under the earlier basis. Record a correction where needed without silently rewriting that history.
+Who could act on the earlier conclusion, and when? Preserve what they received and the basis then available. Distinguish a later observation from a correction of an earlier error. Work back from the last decision each recipient can still change. Send the revised conclusion and its scope by a permitted route they can still use in time. Keep any gaps in whom you could reach visible.
 
-When a recommendation or follow-up question is affected, return the qualified change to the responsible advice owner. Keep the observation, interpretation, earlier advice, established decision and implementation distinct, and obtain only the affected professional return. A later recommendation is a separate result when needed. An applicable follow-up Method and a recommendation Method can supply those distinct results for a separately selected decision-design engagement.
+Recover any actual decision or work already begun. Even an acknowledged recommendation leaves the recipient’s action open. If the decision is unknown, say so. Apply the relevant decision or protection rule for changes in operation. Bring affected advice to the person responsible for follow-up.
 
-A recommendation, its delivery, and its acknowledgement establish neither the recipient's choice nor an implemented change. If an operational action must change, recover the applicable authorized decision or protection rule. If the receiving choice is unknown, say so rather than treating the old advice as a standing instruction.
+**Does the advice need to change?** Establish what someone actually observed, what it warrants and which premise of the earlier advice that affects. Even if the favoured option still works, could a newly available or newly burdened alternative change the comparison? Reconsider any combined recommendation that depended on it. Conversely a change in the grounds may call for correcting the explanation while leaving the advice usable. For a decision-support engagement, [recover what was advised, decided and done](https://fpf.tools/PSDA.15:4.1), [interpret the new evidence](https://fpf.tools/PSDA.15:4.5) and [return the affected judgement](https://fpf.tools/PSDA.15:4.6). Before giving fresh advice, establish [who can recommend what to whom](https://fpf.tools/PSDA.14:4.1) (§5.3).
 
-A change in professional scope or disclosure can restrict the service return while leaving a qualified technical result intact. Contact, referral, confidentiality, and closure depend on the relationship. Do not expose protected material merely to make the update easier to explain.
+A change in recipient, conflict of interest, consent or disclosure terms can restrict who may advise or receive the result while leaving a technical conclusion intact. For development advice [check competence and applicable duties](https://fpf.tools/PSDA.19:4.2). Use the agreed conditions for contact, confidentiality, referral and closure.
 
 #### C.40.RQ:4.6 - Close the bounded update and keep a feasible reopen condition
 
-Close this update when the inspected use has a supported disposition or an explicit blocker and its material coverage limits are visible. A compatible source-link repair can finish. Name the next receiver only when further action needs one; neither branch requires a duplicate common account. Keep an independent unresolved branch open as such; do not hold every resolved branch unfinished.
+Close each bounded question once the inspected use has an answer or a specific obstacle, with the limits of coverage. A direct answer can suffice. Give a common account when the recipient needs one.
 
-For a continuing use, state the observation or condition that would reopen its result and identify any responsibility on which that use relies. A completed reference repair needs no new observation arrangement. If later advice depends on future evidence, the observation, interpretation, access, timing, burden, and receiving response must be feasible under the advice and observation arrangement. A missed or late observation is a present reliance limit when that evidence was necessary.
+**Could we notice the next change?** Start from the last decision that could still be revised. Allow time to respond, interpret the indication and obtain it. Find who has access early enough. What would that person observe if the premise failed? Could the failure itself silence the indication? If so, look for an independent source, arrange a check when the indication is overdue or limit reliance to what remains justified without it ([C.44 §4.3](https://fpf.tools/C.44:4.3)). Check who can act, who has agreed to watch and what that costs. A missed observation matters now if continued reliance required it. See §5.3.
 
 Use [G.11](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for source currentness, decay, scoped refresh planning, or reporting. It does not decide the new domain result or replace the opportunity judgement. If the guidance itself fails across applications, return the bounded failure to its maintainer; a changed fact about one subject normally changes only that application.
 
@@ -158,21 +156,27 @@ The data steward supplies a qualified change: external processing of class B is 
 
 For this update, preserve the manual arrangement, retire the prohibited broad route and leave class A conditional until performance and transition are established. Suppose a class-A evaluation is optional. Compare what it could establish with the full cost of adding it to the work of continuing from `S1`. C.40.JF qualifies the revised joint conditions when that question is pursued.
 
+What can we still learn from earlier trials (§4.3)? Suppose we may use the old aggregate and an authorised count from the data steward. Eight of ten trials succeeded. Seven trials concerned A and three concerned B. Did at least six trials of A succeed? There could have been five, six or seven successes in A. At most two successes may lie in B for the answer to be yes. Ask whether any trial in B failed. One failure suffices. If all three succeeded, only five successes remain for A. Neither answer predicts performance after replacing the model or taking B out of the retrieval corpus (§4.1).
+
 If a probe was already authorized or begun, the responsible operational owner applies the applicable permission and protection rules. The adviser does not infer continued authority from the earlier recommendation. If no decision or implementation evidence exists, those remain unknown.
 
-The update can close with the short return in `:4.4`. The narrowed branch is retained as a possibility while its qualification is missing; the realized manual arrangement is not silently reverted.
+The new permission settles the question of processing class B externally. The value of a narrower offer remains open.
+
+Could the unit still compare both classes (§4.2)? A local comparison was dropped before anyone tried to devise it because the unit expected to be able to process both classes externally. Now the analyst proposes to use the existing manual index to locate the test behind each claim and compare the configurations locally. That could recover a comparison of the claims. To compare retrieval methods the analyst would still need a permitted way to run each method on suitable material. Recover the purpose of the old comparison before counting the substitute as a success.
+
+**Could the change also delay work on B?** Under the original manual arrangement all cases were reviewed locally. Suppose the unit tries the narrower design. Disputed answers on A must reach the same local reviewers who still handle B. There is enough total time over the week, but the proposed design releases disputes only after that day’s last review slot. A dispute is possible and must be resolved that day. The unit cannot promise timely resolution even with a perfect estimate of the weekly workload. If the unit advances the release, which reviews of B would now compete for the earlier slots? Compare them together with the disputes they could actually coincide with (§§4.1, 4.3). The permission to review B locally has stayed the same.
 
 #### C.40.RQ:5.2 - A corrected source can change use even when the world did not change
 
 In a constructed case, a human-development report's corrected edition states that a performance result concerned supported review, not independent review. The person's performance history has not changed. The correction changes which claims the report can support.
 
-The known opportunity account used the independent-performance premise to qualify a later step. That step now lacks its transfer basis; the supported-performance result can remain useful within its proper conditions. A new course is not inferred from the correction.
+The earlier account relied on independent performance. Which part now lacks support? If the tutor named the problem, the report cannot establish that the person would have noticed it unaided. The person might still have devised the comparison. Recover who proposed the change and what the tutor had already supplied ([OCE.18 §4.5](https://fpf.tools/OCE.18:4.5)). Keep any supported result under the conditions that warrant it. Reconsider the step that required independent recognition. This correction alone gives no grounds to prescribe a new course.
 
 Several other possible receivers are not fully known. Under A.10.1, the responsible practitioner bounds discovery to the current opportunity inquiry's opportunity notes and issued advice, excluding unrelated historical projects. Source-oriented search finds the cited report; receiver-oriented inspection also finds an uncited independent-performance assumption.
 
 One note merely lists the report as background. Another uses its corrected claim in a path. A private recipient-held copy cannot be inspected. The outcomes differ: the background mention supplies no affected use; the path needs its human-capability and opportunity qualification; the private copy remains a named coverage gap, not an unaffected result.
 
-The opportunity return can finish with the locally blocked path, supported-review result and unresolved recipient-copy question. Subject qualification is still required before asserting a restored independent-performance claim. If an adviser needs a common overview, it cites these supported results and groups the irrelevant background mentions; no separate exclusion note is needed. Neither return claims complete no-impact coverage.
+The adviser can correct the known use now and report how far the search reached. If the unsupported path had been the only serious rival to the recommended programme, check which comparisons and reasons were sent to the recipient. Correcting a source note alone would leave the recipient with the original comparison (§4.5).
 
 #### C.40.RQ:5.3 - Changed service terms leave technical evidence distinguishable
 
@@ -180,7 +184,7 @@ In a constructed organization engagement, the consultant discovers a material pr
 
 The applicable professional engagement Method now reopens whether this adviser can provide the requested recommendation and on what terms. The professional result may require narrowed scope, an independent recommender, or referral. That service outcome does not by itself refute the technical comparison. The applicable advice-follow-up Method receives the affected advice-use question if advice was already returned.
 
-At the planned three-month follow-up, no capable observer or permitted source is available. That gap supplies no evidence that conditions stayed favourable. If the advice depended on that observation, return the missing observation and its reliance effect now. Existing professional contact or protection duties still follow their basis.
+At the planned three-month follow-up, no capable observer or permitted source is available. That gap supplies no evidence that conditions stayed favourable. If the advice depended on that observation, return the missing observation and its reliance effect now. Existing professional contact or protection duties still follow their basis. Before renewing that advice, ask when a change of interest could first affect a decision and who could detect it before then (§4.6).
 
 #### C.40.RQ:5.4 - Take the cheap stop for unchanged meaning
 
@@ -223,25 +227,21 @@ Ask what action-changing claim differs and what inspected evidence supports each
 
 ### C.40.RQ:9 - Consequences
 
-A change can now produce a small useful correction rather than a global restart or a cosmetic source update. Practitioners can retain independently supported routes, revise a conditional branch, and explain which premise would restore a stronger claim.
-
-The cost is recovering the earlier use and enough current evidence to distinguish dependence from proximity. Some coverage may remain unresolved, and an urgent operational or professional duty can continue while the opportunity update is incomplete. A local closure claim has support only within the inspected conditions.
+An earlier conclusion can survive a correction, or an alternative can return to consideration. Finding out which takes access to the earlier grounds and receiving work. Some uses may remain beyond reach while an urgent duty still requires action.
 
 ### C.40.RQ:10 - Rationale
 
-An opportunity's use depends on contributions and premises, not on everything stored beside it. Local requalification preserves this useful structure while allowing a changed need or configuration to have wider effects when the dependence warrants them.
-
-Keeping the earlier return, current qualification, and later authorized action separate also prevents history from being rewritten to fit a new recommendation. The practitioner can learn from the change without pretending it had already been known or acted upon.
+A change matters through the inference or action that used the earlier premise. Tracing that dependence explains why two uses of the same source can need different responses. Preserving the earlier grounds lets the next practitioner tell what was knowable at the time.
 
 ### C.40.RQ:11 - SoTA-Echoing
 
 **Practice question.** How can an opportunity inquiry respond to changed premises without either replaying every result or preserving unsupported opportunities and advice?
 
-**Best-known line for this use.** Qualify the claim-sized change, establish reliance, and return the affected question to its owner. This pattern **adopts** A.10.1's bounded source-to-use discovery only for that source-change question in `:4.2`, and **adapts** the professional follow-up distinction among observation, interpretation, advice, decision, and implementation in `:4.5`–`:4.6`. C.40.PC, C.40.DC, C.40.JF, C.40.OP and the applicable professional engagement Method supply the opportunity-specific result being reconsidered; G.11 retains currentness and refresh work.
+**Adopt** [A.10.1](https://fpf.tools/A.10.1:4) in §4.2 for finding and reconsidering uses of a changed source within a stated reach. A reference search can recover the citation while missing an uncited assumption. In §5.2 the known use can be corrected even though the recipient’s copy remains beyond inspection. A search result identifies where a judgement is due. The supplying practice still has to establish what applies there.
 
-**What needs rechecking?** Recheck the whole when the affected grounds cannot be separated. The manual route in §5.1 has independent permission. In §5.2 updating the citation alone would miss the change to the claim it supported. Trace the affected premise into use. Where the search has limits, report what remains open.
+**What needs rechecking?** Reconsider the whole argument where its grounds cannot be separated. When one conclusion stands independently, preserve it and recheck the comparison that used the others. In §§4.5–4.6 **adapt** [PSDA.15 §§4.1–4.6](https://fpf.tools/PSDA.15:4.1) to distinguish observation, interpretation, advice, decision and implementation. In §5.3 a limit on who can advise leaves an independent technical result available. G.11 addresses source currency and refresh. Return a changed opportunity to the relevant work in C.40.PC, C.40.DC, C.40.JF or C.40.OP.
 
-**AI-specific source return.** The current [NIST AI RMF Playbook, MAP 1.1](https://airc.nist.gov/airmf-resources/playbook/map/) emphasizes receiving context, assumptions, operational requirements, and downstream effects of system changes. This pattern **adapts** that line in `:4.1`, `:4.3`, and `:5.1`: a changed configuration or use requires qualification of the receiving contribution, not merely a fresh product label. The source does not supply the client's evaluation, permission, or causal result.
+**Adapt** the [NIST AI RMF Playbook, MAP 1.1](https://airc.nist.gov/airmf-resources/playbook/map/). Start with the actual setting, the people affected and how a change in system performance could alter subsequent decisions. A narrower evaluation can miss consequences for work routed elsewhere. In §§4.1 and 4.3 follow the displaced work through shared resources to the people still relying on them (§5.1). Check those effects even if the name of the product and the terms for the other users are unchanged. The Playbook prompts that inquiry. Evidence for permission, performance and causal effect must come from the use in question.
 
 **Limits and reopen.** The cases are constructed probes of the distinctions, not evidence of field effectiveness. Reopen the relevant requalification rule when actual uses reveal missed dependence, an inadequate discovery frame, unaffordable burden, or a stronger direct-domain method. Changes to the guidance itself go to its maintainer.
 

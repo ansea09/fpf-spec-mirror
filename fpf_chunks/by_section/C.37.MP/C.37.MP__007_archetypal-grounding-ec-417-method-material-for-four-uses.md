@@ -6,12 +6,12 @@ section_id: "C.37.MP:5"
 section_title: "Archetypal Grounding - EC-417 Method Material for Four Uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__007_archetypal-grounding-ec-417-method-material-for-four-uses.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:5 — Archetypal Grounding - EC-417 Method Material for Four Uses"
-line_start: 88697
-line_end: 88764
+line_start: 93927
+line_end: 93994
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.37.MP:5 - Archetypal Grounding - EC-417 Method Material for Four Uses
 
-Four people need to act on the same proposed release method. The release decision maker compares possible trials. The safety reviewer needs to know which checks a changed pinout affects. The support builder must configure access to the material for those checks. After the trial, the method engineer must decide which findings warrant revising the proposal. Start each account with the action its recipient must take. Work back to the instruction, comparison or evidence that could support that action, then trace the premises the accounts share. This is how to discover the rows of a profile for a different method.
+Four people need to act on the same proposed release method. The release decision maker compares possible trials. The safety reviewer needs to know which checks a changed pinout affects. The support builder must configure access to the material for those checks. After the trial, the method engineer must decide which findings warrant revising the proposal.
 
 The EC-417 team holds candidate whole `C-EC-Release-v2`, its current candidate-account edition, and trial WorkPlan `WP-EC417-B2-Trial-1`. A.3.2.DE has supplied the bounded claims needed for the proposed B2 trial: purpose, A/B/B2/R alternatives, evidence entry, Work order, allocations, authority, confidentiality, recovery, and stops. C.37.MP does not admit the candidate as a Method or turn the WorkPlan into Work.
 
@@ -84,7 +84,7 @@ The prototype displays green for today's 20-day certificate and completed fixtur
 
 Now the Method owner changes the allowed age to 14 days for future inspections. The changed reusable entry condition belongs to the A.3.1.MV variant or revision question; the new document alone supplies no effectiveness evidence. A 20-day certificate now distinguishes the two rules.
 
-Revise the maintained definition, the table's derived age condition and the operator guidance, then repeat the preparation question under the 14-day condition. Reconsider any implementation claim that consumed the earlier rule. The fixture condition remains supported by its unchanged source; no change to it follows from the shorter calibration interval.
+For an inspection now governed by the 14-day rule, an earlier “current” can mean 10 or 20 days at that same planned time. Obtain the date or a fresh determination. A known age over 30 still fails. Revise the glossary, table and operator guidance together. Which rule does the display apply? The fixture condition has an unchanged independent source.
 
 An assessor's archived account records that an earlier inspection used a 20-day certificate under the then-current 30-day rule. Preserve that historical claim and its evidence. It does not become a 14-day inspection by relabelling it. A teaching card used only to distinguish preparation from authorization states neither age limit and returns eligibility questions to the current instruction; its declared use remains supported. These retained differences are useful results of the profile.
 

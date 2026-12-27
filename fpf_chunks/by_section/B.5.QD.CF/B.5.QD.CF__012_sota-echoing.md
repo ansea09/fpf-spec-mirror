@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:11 — SoTA-Echoing"
-line_start: 53060
-line_end: 53075
+line_start: 55286
+line_end: 55305
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -26,6 +26,10 @@ keywords:
 ### B.5.QD.CF:11 - SoTA-Echoing
 
 For the question **“How can incompatible demands reveal an alternative means?”**, **adapt** the Theory of Constraints move from a required outcome to its assumed necessary means. Against choosing a side before examining that necessity, the selected method asks for a replacement that supplies the retained outcome. Sections :4.2–:4.4 and :5.2 carry this difference. Goldratt's [Letter #5](https://www.toc-goldratt.com/index.php?cont=787) gives the original method argument; the [ProConCloud account](https://www.goldrattresearchlabs.com/proconcloud-method) includes conditional and alternative changes. They are method proposals, not independent evidence of this pattern's effectiveness.
+
+**How can I construct the replacement?** [Rizzo](https://www.metodolog.ru/triz-journal/archives/1997/05/a/index.html) proposes using the assumptions exposed in a conflict to direct an invention search. **Adapt** [Altshuller, ARIZ‑85C, steps 2.1–2.3, 3.3 and 5.3](https://matriz.org/wp-content/uploads/2025/09/Altshuller_ARIZ-85-C_en.pdf#page=9) and [Table 2, items 1–5](https://arvindvenkatadri.com/teaching/1-play-and-invent/modules/1000-triz-documents/TRIZ-related/ariz85c_en.pdf#page=32). In §4.3 locate the demands in time, in the paths through which an effect reaches its users, and in the relation between parts and whole. For a physical change look for a means available where the conflict arises. For a division of work, the ability and agreement to take over can decide whether the separation works.
+
+**Which gain?** [Ge et al.](https://doi.org/10.1017/S0890060425100097) found more proposals with brainstorming and greater elaboration with TRIZ in their design comparison. [Čok et al., §§5–6](https://doi.org/10.1017/pds.2026.10409) found no consistent improvement in solution quality on difficult problems from adding language model assistance to the TRIZ contradiction matrix. These comparisons do not isolate the moves above. Compare arrangements on what the recipient can actually do under the same constraints. When the proposed change creates extra work, compare what it displaces with the gain.
 
 **Reject** a guarantee of preserving every demand and a mandatory experiment for every case. The selected return to retained requirements can cost more than choosing a side, but is warranted when another construction could change that choice. Reopen this comparison if a stronger method finds such constructions with less burden or reveals a missing class of consequential assumptions.
 

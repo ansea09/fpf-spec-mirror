@@ -6,12 +6,12 @@ section_id: "C.40.PC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:5 — Archetypal Grounding"
-line_start: 97357
-line_end: 97380
+line_start: 104970
+line_end: 104999
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -32,19 +32,25 @@ Suppose an engineering services unit has ninety days for its inquiry. The accept
 
 The initial offer was to use a model for long records. For one class of package, can the reviewer identify the claims under review, their support and any missing grounds? A limited review can identify the subset it covers. An index compiled by hand and retrieval assistance could both help.
 
-No result yet establishes faster approval or representative model accuracy. The first useful return preserves the worthwhile qualification problem while marking the processing route as conditional on purpose-specific access and evaluation. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible; the original representative-use claim remains unsupported.
+Suppose the reviewer can follow a claim only when they have both the test number and permission to read the corresponding report. Neither is available. The manual index would give them the number. The permission alone would leave them unable to find the report. For these packages, supplying both lets the reviewer reach the report (§4.5). The reviewer still has to establish what the test supports. If the supplier proposes to remove the number as soon as the link opens, can the reviewer still show an independent assessor which report was used (§4.4)?
 
-A rival lead concerns shift exceptions and the next authorized handoff action. That is a different receiving problem, not a second implementation of the same qualification account. The two remain distinct for later direction construction.
+Suppose the approver came at once. The reviewer would still lack the report. Supply both the index and access instead. An absent approver could still delay the decision, even after a sound review. Check when the last missing evidence reached the reviewer and when someone with authority could act. If approval must also come sooner, find which wait could still defeat that aim. Authority to grant approval remains a separate matter.
+
+During a trial, the next shift uses the index to pick up an unfinished case. Does the next reviewer need to reconstruct the grounds after the link expires? Ask before commissioning faster retrieval. If reconstruction is required, try the manual index again with a stable reference and authorised later access (§4.5). If the unit also wants its reviewers to spot omissions themselves, a supplier who flags every gap may satisfy the immediate request. To test the additional claim, let a reviewer try a fresh package with the usual records before anyone points out a gap (§4.1).
+
+No result yet establishes faster approval or representative model accuracy. Using the model still calls for access and evaluation for this purpose. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible. The original representative-use claim remains unsupported.
+
+Choosing who may act on a shift exception poses a further problem. Even perfect reconstruction of the grounds could leave the next shift without that authority (§4.2). Keep the two questions separate when [looking for ways to provide the contribution](https://fpf.tools/C.40.DC:4.1).
 
 #### C.40.PC:5.2 - Receiver inquiry rejects a supplier lead
 
 A supplier offers a dashboard to a small unit as an “AI transformation.” In this constructed case, the unit's current result meets its acceptance needs, its receivers identify no consequential unmet result at the proposed scale, and the proposal adds review burden. No independent protected or foregone-result concern is established.
 
-The inquiry rejects this lead for the current use. It does not claim that the technology is universally useless. Retaining the idea for a different receiving question would require that question and a retention reason, not relabelling the rejected proposal as a worthwhile opportunity.
+With no additional benefit on the stated terms, even a free dashboard leaves the unit worse off by the extra review burden (§4.3). The inquiry rejects this lead for the current use. It does not claim that the technology is universally useless. Keeping the idea for a different use requires a reason to pursue that question.
 
 #### C.40.PC:5.3 - A research problem remains a hypothesis
 
 A research group suspects that an evaluation loses important failure cases when several task types are pooled. The proposed contribution is a reproducible comparison between the pooled and separated analyses, with explicit limits on what any difference would establish.
 
-First establish what the group wants to know. If it needs a conclusion for this dataset, return the two analyses and explain whether pooling changed that conclusion. If the separated analysis reproducibly reveals an important failure that pooling concealed on an admissible dataset, that dataset establishes that such a loss is possible. A change in the numerical summaries alone can leave every important failure visible. Agreement on that dataset leaves the possibility open elsewhere. A claim about how often the loss occurs needs evidence about the population of datasets. If the requested comparison answers the group's question, the work can end there. The group can choose a further inquiry when its answer would matter.
+First establish what the group wants to know (§4.4). If it needs a conclusion for this dataset, return the two analyses and explain whether pooling changed that conclusion. If the separated analysis reproducibly reveals an important failure that pooling concealed on an admissible dataset, that dataset establishes that such a loss is possible. A change in the numerical summaries alone can leave every important failure visible. Agreement on that dataset leaves the possibility open elsewhere. A claim about how often the loss occurs needs evidence about the population of datasets. If the requested comparison answers the group's question, the work can end there. The group can choose a further inquiry when its answer would matter.
 

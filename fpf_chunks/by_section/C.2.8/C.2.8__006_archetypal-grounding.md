@@ -6,12 +6,12 @@ section_id: "C.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:5 — Archetypal Grounding"
-line_start: 58300
-line_end: 58358
+line_start: 60613
+line_end: 60685
 dependencies:
   - "A.17"
   - "A.18"
@@ -60,7 +60,7 @@ Both expressions expose the same claims; the described architecture is unchanged
 
 “Reports read the Replica” locates the source. Someone following the diagram alone could say this without knowing why the designers rejected queries to the Store. To test discovery, leave the choice of what to investigate open. To test the reason directly, ask what failure the design was intended to prevent. Look for the link between report bursts and delayed writes.
 
-Suppose readers demonstrate three relations with prose and four with the combined expression. Name the additional relation. Did readers see a source paragraph only before the second reading? Did the same reader see both versions? Assistance or prior reading could explain the difference.
+Suppose readers demonstrate three relations with prose and four with the combined expression. Name the additional relation. Did readers see a source paragraph only before the second reading? Did the same reader see both versions? Assistance or prior reading could explain the difference. If the diagram aligns the parts to compare, use a fresh dependency problem without that alignment to see whether a reader now chooses the comparison. Evidence about who first thought to make it on this job must come from this job (§§4.3, 4.5).
 
 **Can they use the relations together?** Tighten freshness to one second while bursts can still delay writes. Can the reader reopen the update design without assuming direct queries are safe? Changing only a decorative arrow colour should leave the decision intact. A reader might recover the trigger and the reason separately but drop the reason on reopening. The count of four would miss that loss.
 
@@ -83,7 +83,11 @@ Account E gives four edges. Form F lists each directed edge once, one per line, 
 
 Changing the order can also give O just the other path. Which one will a successor need? If the writer knows and can choose the order, two lines suffice. If either path may be requested after reading stops and access ends, **even raising the budget to three lines cannot suffice**. Each path needs both its lines and they share none. With four lines, both expressions work.
 
-In general, for this procedure and a list of required two-edge paths present in the account, mark every edge they use. Any adequate prefix must contain all the marks. A writer free to reorder can put those distinct edges first, so their count gives the minimum. If the writer has to preserve the order, read through the last required edge. If the observer can infer unreported facts, revisit necessity (C.2.7 §4.1.2).
+Apply §4.4. The two paths require four distinct statements. An observer able to infer omitted facts needs a new assessment of which readings suffice (C.2.7 §4.1.2).
+
+Now change the task and the list of edges (§4.4). Can the observer establish reachability from A to each of three destinations, one request at a time? It can follow any complete path in the lines read. The graph has nine distinct vertices. Each destination has a two-edge path from A through its own intermediate vertex. Two further vertices B and D give another route to each destination via A→B→D. From D one edge leads to each destination. There are no other edges.
+
+The three short paths together take six lines. The longer ones take just five. Could four suffice? Any selection needs an incoming edge for each destination. If it uses a path through D, it also needs A→B and B→D. Otherwise it needs all six edges of the short paths. Put the five edges of the shared routes first. If the writer knows the request before choosing the order, two lines suffice for that destination.
 
 These results follow from the reading algorithm. Human comprehension and a Finzi estimate need their own evidence.
 
@@ -92,4 +96,14 @@ These results follow from the reading algorithm. Human comprehension and a Finzi
 A framework maintainer has several individual pattern-quality results and needs to decide what they establish about the framework as a whole. E.4.FPF:3–4 explains the different questions: E.21 evaluates a pattern; E.2.DA evaluates whole-FPF Pillar adequacy. The selected structure is this relation between the two scopes and the corresponding return.
 
 For a reader who can already use those evaluation questions, the existing rationale and direct links may be sufficient. A less prepared reader may need the questions explained before the links are useful. An ESI comparison checks recovery of that scope distinction and next return under stated preparation and access. Counting the account's headings would not answer it.
+
+#### C.2.8:5.5 - Who chose the cases and who supplied the criteria?
+
+A teacher and a learner arrange a lesson. Either can make either of two choices, with exactly one person making each choice. Record who chose the cases (A) and who supplied the criteria (B). For each lesson we can also ask whether the same person did both (S). Match the two choices by lesson before answering. A record of who taught the lesson alone would leave all four assignments open under these rules (§4.3).
+
+**What if I can inspect two fields?** Any two of A, B and S determine the third. Compare A and B to obtain S. Given A and S, keep the person in A if S says “same”, otherwise take the other person. Given B and S, apply the same rule starting from B to recover A. With more participants, “different” may leave several candidates. If the third question concerned an independent choice with two possible answers, all eight lists could occur. Two bits together would then fail even though the possible answers to each pair of questions look exactly as before (§4.6).
+
+**What if I can read just one bit for the question asked?** I need three fields for guaranteed answers to all three questions. Suppose I have room for two. Each assignment is equally likely and the request is independent of the assignment. Reading A or B alone leaves the chances of “same” and “different” equal. Storing A and S instead of A and B saves `Pr(S asked) − Pr(B asked)` bits per question on average under §4.6. I would keep B in preference to S if asked about B more often.
+
+For the question about S alone, **adding** S to A and B lowers the best one-read loss by one bit. Allow the reader to compare A and B and that gain falls to zero. Neither reading tells us whether the learner could have chosen the criteria without help.
 

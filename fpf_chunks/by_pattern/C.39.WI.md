@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WI.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
-line_start: 92808
-line_end: 93214
+line_start: 99764
+line_end: 100204
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -61,11 +61,13 @@ Discover a consequential limitation from work, estimate its relevant consequence
 
 #### C.39.WI:4.1 - Find consequential work from the current position
 
-Use an occasion already available: planning an undertaking, reviewing a service result, renewing a resource commitment, examining repeated failures, or completing a useful change. Follow the result into its receiving use. Ask where participants repeatedly spend effort reconstructing a way, obtaining missing inputs, waiting, negotiating incompatible commitments, checking, correcting or repeating work.
+Start with a decision or a result you already have. Who depends on it and what do they do next? Where must people reconstruct the way of working, find missing inputs, wait, negotiate incompatible commitments, check and repair? On an undertaking that occurs only once, look inside it for an operation people have to repeat. At either scale ask what useful work could be done with the same means.
 
 Look beyond reported failures. Examine a successful result whose preparation or support remains expensive, a recurring difficulty treated as normal, and an important contribution nobody can yet obtain. The last case may have no hours recorded because the work was abandoned or never attempted. State that opportunity and its basis; do not assign it an invented cost.
 
-Recover the affected work population and horizon. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use records of the work, invoices and participants’ accounts. A sample can reveal a mechanism or supply a rough bound without establishing its prevalence.
+Recover the affected work population and horizon. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use records of the work, invoices and participants’ accounts. When a change also affects which occasions get reported, look for an independent way to find the work that could have needed help. A sample can reveal a mechanism without establishing its prevalence.
+
+**How much could omissions matter?** If you know the total number of occasions and have distinct, correctly classified findings for some, count the observed occurrences of the difficulty. When each occasion counts at most once, the total lies between that count and the count plus the number unexamined. Both ends are possible if nothing constrains the missing cases. To compare the rates for two periods, divide the bounds by the respective positive population sizes. Subtract the earlier upper rate from the later lower one and the earlier lower rate from the later upper one. Could the sign reverse? Where the same omissions or obligations link the periods, compare only combinations that could hold together. These are bounds on what happened. Attribution needs further grounds (§§4.4.1, 4.6). See the comparison in §5.4.
 
 Collect only enough serious possibilities to make the present choice. Do not convert this into a taxonomy exercise or an exhaustive audit. A broader survey earns its cost when plausible unseen alternatives could change an important allocation and the narrower basis cannot answer it.
 
@@ -73,7 +75,7 @@ Collect only enough serious possibilities to make the present choice. Do not con
 
 Describe the incumbent and proposed alternatives over the same receiving result and horizon. Retain any material difference in quality, uncertainty, accepted demand, service conditions or participant protection. A cheaper result with a different acceptance boundary is a different offer, not automatically a more efficient way.
 
-For recurring human effort, an initial estimate can use occasions multiplied by participants and effort per occasion. Split roles when their participation differs. A repeated-failure estimate can separate occurrence frequency, failure fraction and additional recovery effort. Label assumptions and use ranges where variation matters. These calculations locate a possible improvement; they do not prove which share is avoidable.
+For recurring work add the effort of each participant on each occasion, including time spent switching tasks and recovering the work. With uniform participation and effort, multiply the number of occasions by the number of participants and the effort per participant. If larger groups also need longer, multiplying separate averages can understate the effort. For recovery work use the additional effort on each failure. For a forecast, estimate how often failure occurs and how much effort recovery takes under those conditions. Separate roles and use ranges where the choice depends on them. Only part of the total may be avoidable.
 
 Keep distinct:
 
@@ -84,11 +86,13 @@ Keep distinct:
 - accepted output, reliability, exposure and other consequential results;
 - the future capability or reusable means acquired.
 
-Count each burden once. The same hour may appear under a goal review, coordination and capability development; these are overlapping descriptions, not three hours.
+Count each burden once, however many purposes the same work serves (§5.2).
 
 Do not add an opportunity-cost deduction when the comparison already includes the foregone contribution. Distinguish gross work from work added by the change: a new conversation may replace an older meeting.
 
 Trace every claimed gain to its consequence. Released salaried time is not an avoided payment merely because it has a labor rate. It may enable another useful result, protect recovery time or remain unused. Reduced per-use charges or a contract not renewed can change cash even if throughput stays the same. A less burdensome method can be valuable on human grounds without fabricating a monetary return.
+
+**How much of the burden would we have to remove?** Suppose the existing work takes H hours over the chosen period. A change would remove a fraction f of those hours and add C hours of introduction, support and other new work over that period. Make sure the new work is feasible when due. A later saving cannot supply time needed for the first change. On effort alone it breaks even when fH = C. For H > 0 the required fraction is C/H. If even removing every hour the change can affect would save less than C, look elsewhere for a gain. To compare with another feasible change saving S hours net, ask whether fH exceeds C + S. Compare on the same work and period. With variable participation or a later start, find the work the change would reach. Express the fraction and the hours on the same basis. With a known reachable share r, removing a fraction g of the reachable work saves grH hours. For rH > 0, compare g with C/(rH). If rH = 0, there is no saving from that work (§5.2).
 
 Use C.11.DUA for the value and burden of further inquiry and C.11.MV for a consequential Method comparison. OPS.14 supplies an operating financial comparison when that is the current use; the appropriate professional practice supplies other cost, service or risk accounts.
 
@@ -97,6 +101,12 @@ Use C.11.DUA for the value and burden of further inquiry and C.11.MV for a conse
 Identify the whole result whose accepted output, completion time or conditions might change. Ask whether the proposed remedy acts on a currently limiting relation, changes the load reaching it, protects it from rework, or only changes another contribution.
 
 The operating constraint for sustained output, the conditions determining a deadline and the resource-constrained critical chain of a project need not select the same action.
+
+**Would a quicker response be early enough?** Trace the delay from the event through noticing, interpreting, deciding and acting to the first effect the recipient needs. Which waits overlap? Can a change of permission or policy remove a wait? Does an earlier answer leave the recipient able to act earlier?
+
+For a fixed finite network with no cycles, suppose the only restrictions are known durations and required predecessors. Include transfers. All steps are required. Start each as soon as all its predecessors finish. From a common start add durations along each path to the required finish. At every join take the latest arrival. Thus the longest path gives the earliest finish ([C.27.TA §4.4](https://fpf.tools/C.27.TA:4.4)).
+
+If only one step can be shortened, find the longest time A on paths through it and B on paths avoiding it. Cutting its duration by x moves the earliest finish from max(A, B) to max(A − x, B). Without an avoiding path the full cut counts. If an avoiding path exists, finishing by D is possible this way exactly if B ≤ D and you can cut at least max(0, A − D). For several cuts, each path that exceeds D must lose at least its excess. This suffices when the cuts can be achieved together and all other conditions hold. If the change introduces new work or competition for the same resources, recover the feasible schedule first (§5.1).
 
 When accepted demand and a limiting relation are adequately supported, compare the useful effect of relieving it. A faster nonlimiting operation does not by itself increase the whole's output. Do not count extra intermediate products as accepted throughput or remove protective capacity solely because it is not fully occupied.
 
@@ -125,11 +135,13 @@ Use the distinction that changes the remedy:
 | Adequate guidance and means were available, but the action departed from them | Examine the selection and execution conditions, including attention, incentives and competing obligations; repair the supported cause. |
 | The result is adequate but a newly feasible way offers a better combination of consequences and burden | Compare the current and new arrangements without first manufacturing a failure. |
 
-Several rows can apply. For example, an agent may recover a correct rule yet select another action because its task directs it toward a narrower result. Repairing retrieval alone will not change that action.
+Several rows can apply. Ask which condition each proposed change would leave in force. Even after repairing access, check which instruction actually directs the choice (§5.3).
 
 Conversely, a newly available agent can make a professional result obtainable without teaching every recipient its production Method. Preserve an intended human mastery result when that is what the undertaking promises.
 
-For a source or framework adequacy question, recover the source's substantive difficulties, remedies, conditions and constructive organization before distributing them among familiar owners. Compare those contributions with the available explanations and intended reader preparation. Derive distinguishing cases from that recovered scope.
+For a source or framework adequacy question, recover the source's substantive difficulties, remedies, conditions and constructive organization before distributing them among familiar owners. Compare those contributions with the available explanations and intended reader preparation. Which conclusions and choices can the reader recover from the common explanation? Set the illustrations aside. If the reader still has to invent a connection, work out how the contributions fit. When practitioners choose the combination as a method in its own right, [give the whole its own pattern](https://fpf.tools/E.4.CM:4.5).
+
+**What would reveal a lost contribution?** Derive a test from a distinction the source needs. Find the first decision it changes. Construct situations in the assigned range that look alike under the proposed explanation. Vary the condition the source uses, with its necessary consequences. Can the practitioner still choose or explain what is needed in each? Include a use outside a proposed restriction if the source still covers it. When several responses are allowed, test for a common acceptable one across all situations the practitioner cannot distinguish. Check separately any promise to preserve every option or explain the difference. Restore the missing distinction where the choice is made. [Repeat the comparison](https://fpf.tools/C.39.SQ:4.5) with the old and new accounts (§5.2).
 
 A few successful cases support those cases; they cannot establish that an assigned field or source repertoire is covered. Known constituent Methods also do not settle whether a new domain framework or a better organized explanation would improve use.
 
@@ -153,7 +165,7 @@ Opening a document establishes access; a retrospective account from an AI agent 
 
 Keep unavailable history unknown and obtain a comparable present observation when it can distinguish the remedies.
 
-Locate the earliest supported loss while preserving later contributions that remain valid on their own grounds. A correct comparison can use an incorrectly narrowed assignment. Repairing the final comparison alone would leave that narrowing in place. When the assignment or acceptance criterion is disputed, recover how it was selected and what supported that choice.
+Locate the earliest supported loss while preserving later contributions that remain valid on their own grounds. When the assignment or acceptance criterion is disputed, recover how it was selected and what supported that choice. A sound operation applied later to a narrowed assignment can still leave part of the original work undone.
 
 **Find what directed production, checking and the earlier correction.** Compare the governing operation with the instructions, examples, tool behavior and criteria available at the consequential decision. Trace a contributing input to its maintained source and to the working form used.
 
@@ -163,7 +175,7 @@ If the result passed a check or returned after repair, include those interaction
 
 A shared mistaken criterion can direct both production and checking. A corrected source may never reach the working template. A previous intervention may reach its user yet address a different cause.
 
-Ask what would have interrupted the failed transition and whether the earlier correction could provide it under the observed conditions.
+Ask what would have interrupted the failed transition and whether the earlier correction could provide it under the observed conditions. Before attributing an omission to a performer, establish who was expected to act, on what occasion and with what means. If nobody had the duty, examine the allocation of responsibility. If someone did, investigate what made the omission possible and how the missed action could have affected the result (§5.4).
 
 When repeated authoring and checking share a disputed interpretation, obtain a separately formed account of the original question and relevant subject grounds before supplying that interpretation as the answer. This can reveal an omitted operation or an unjustified criterion.
 
@@ -175,7 +187,7 @@ Select further inquiry through C.11.DUA. Existing evidence may settle the choice
 
 If the surviving accounts support the same sufficient repair, preserve that uncertainty and proceed.
 
-If they require incompatible actions, obtain the discriminating contribution or state which choice remains unsupported. The recurrence makes the earlier repair a matter to explain; it does not require a survey of every possible cause.
+If the repairs conflict, trace the first predicted difference to a record, action or response that could still reveal it. Can you recover it before intervening? [Design a comparison or work out what one repair would have to do in all the remaining situations](https://fpf.tools/C.39.INV:4.3.1). Keep the choice open if neither route settles it. Give priority to explanations that would change the repair.
 
 **Change the contributing condition and make the change usable.** Choose the object of repair from the supported account. Use C.39 for a missing way or explanation; A.15.8.MS for method-use support; and the responsible provider for missing capability, inputs, resources or authority. A.15.10 helps restore lost continuation meaning, and A.15.11 brings an applicable Method into consideration. Use an already sufficient contribution.
 
@@ -215,17 +227,17 @@ If use contradicts the proposed explanation, return to the affected relation and
 
 Compare materially different remedies for the same receiving need. Include continuing current practice where admissible; removing or reducing work that the receiving result does not require; a repair or better use of existing means; developing a missing explanation or Method; changing the performance/provision arrangement; and deferral where timing changes the comparison. Include only real alternatives.
 
-Estimate the whole burden of reaching and sustaining the useful result: discovery, source recovery, construction, qualification, introduction, learning, coordination, publication where needed, recurring support and later refresh. The relevant unit is a usable change with its coupled dependencies. Two lines can require a costly release; a large coherent explanation can remove repeated reconstruction. Text size settles neither value nor the release boundary.
+Estimate the whole burden of reaching and sustaining the useful result. Include discovery, source recovery, construction, qualification, introduction, learning, coordination, publication where needed, recurring support and later refresh. Compare usable changes with their coupled dependencies. For a change to an explanation count both the cost of putting it into use and maintaining it and any repeated reconstruction it would spare.
 
-Compare expected and adverse consequences at the strength the evidence permits. Where ranges reverse the choice, identify the uncertainty and ask which affordable observation could discriminate it. Where the same choice survives the plausible range, avoid a measurement exercise that cannot change it. For noncommensurable gains, state the trade-off and the responsible decision instead of hiding it in an arbitrary score.
+Compare expected and adverse consequences at the strength the evidence permits. Use common assumptions for the alternatives. Compare their differences under each credible condition. A high cost for one and a low cost for the other may be impossible together. If the choice reverses, identify what could tell you which conditions apply while you can still act. Where the same choice survives the plausible range, avoid a measurement exercise that cannot change it. For noncommensurable gains, state the trade-off and the responsible decision instead of hiding it in an arbitrary score.
 
-When a change is worthwhile, choose one whose required conditions can be met when the work needs them. A decision today can secure a later window if there are grounds for relying on the required performers, means and permissions by the relevant dates. Identify who will do the work, who will use its result, what must remain protected and which commitments still depend on confirmation. If the choice is deferred, carry the date or event that calls for a decision in the existing programme or decision account. A comparison can also settle the commission now, for example when the only remaining use ends before the change could repay its cost. Give the recipient the grounds for that conclusion.
+When a change is worthwhile, choose one whose required conditions can be met when the work needs them. A decision today can secure a later window if there are grounds for relying on the required performers, means and permissions by the relevant dates. Identify who will do the work, who will use its result, what must remain protected and which commitments still depend on confirmation. If the choice is deferred, carry the date or event that calls for a decision in the existing programme or decision account. If a justified upper bound on the gain over the remaining uses falls short of the required return even on the most favourable admissible terms, give the recipient the grounds to stop now.
 
 #### C.39.WI:4.6 - Follow the change into use and renew the search
 
 Develop, introduce and qualify the chosen contribution through the Methods governing its subject. Readable guidance and training can help. To assess recognition, observe what the recipient notices before a prompt. To assess execution, examine the recipient’s or provider’s performance with the intended support. Check the effect and its worth in the receiving work.
 
-Observe the effect at the promised scope, including new burdens and displaced problems. Reuse existing service or work observations where adequate. Do not require another study merely to repeat a known result, and do not declare success from a proxy that improved while the receiving result deteriorated.
+Observe the effect at the promised scope, including new burdens and displaced problems. Where possible compare the same unit of effort and the result it buys before, during and after the change. Count the work of obtaining the evidence and any change of behaviour it induces. Fewer reports may mean that fewer problems were noticed (§4.1). A record of compliance can establish use while leaving the effect open (§5.4). Reuse adequate observations. If the reported indicator improves while the result deteriorates, reopen the comparison.
 
 Return a missing operation, explanation, provision or execution mechanism to its supported owner. Keep a successful local remedy local when transfer is unsupported. When a reusable contribution is warranted, carry its reasons, limits and consequential variations into the maintained repertoire. E.4.CM supplies the framework-publication form when a public pattern is the selected receiving product.
 
@@ -273,29 +285,48 @@ Return to the successful first arrangement. A later request for thirty-four acce
 
 The earlier saving supplies resources and a changed starting position; it does not establish which new remedy is adequate. This is a new useful comparison, not a scheduled repeat of the completed improvement survey.
 
+**Could we make the decision sooner (§4.3)?** One package needs an answer within seven hours. From notice of a discrepancy the analysis takes six hours, then the decision takes two. An independent check starts at the notice and takes eight hours. Both results are required and can be used immediately. Saving two hours on the analysis still leaves an eight-hour wait. Even bringing the decision down to zero would leave that wait. Saving an hour on each path suffices if the two changes can be made together. If policy allows the answer without the independent check for this class of package, saving an hour on the analysis now suffices on its own.
+
 #### C.39.WI:5.2 - A costly goal cycle exposes a methodology question
 
-A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. In a hypothetical organization, a scenario calculation places those activities between 3,847 and 7,793 human hours a year. The range comes from chosen participation, frequency and duration assumptions; it is neither a measured organizational total nor proof that the work is waste.
+A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. An hour spent reviewing goals, coordinating work and coaching the team counts once in the total. Model a workforce of 100 over 40 weeks. Assume that the following activities take separate time. The two columns describe alternative schedules, with hours per participant unless otherwise indicated.
+
+| Activity | Shorter schedule | Longer schedule |
+| --- | ---: | ---: |
+| Individual preparation each quarter | 100 × 4 × 2 | 100 × 4 × 4 |
+| Team agreement each quarter | 100 × 4 × 2 | 100 × 4 × 4 |
+| Weekly update | 100 × 40 × 10/60 | 100 × 40 × 20/60 |
+| Progress review every other week | 100 × 20 × 0.5 | 100 × 20 × 1 |
+| Quarterly retrospective | 100 × 4 × 1 | 100 × 4 × 2 |
+| Agreement across teams | 10 delegates × 4 × 2 | 10 delegates × 4 × 4 |
+| Support and data work, total hours | 100 | 300 |
+| Annual person-hours, rounded | 3,847 | 7,793 |
+
+The totals estimate the effort of these schedules. To estimate what adopting one would add, subtract the work it would actually replace and add transition and learning. To decide what an improvement could save on a schedule already in use, find which activities it reaches (§4.2).
 
 The first proposal is to shorten review meetings. Following a representative goal into work instead reveals disputed outcome indicators, unprovided shared contributions, ambiguous aspirational versus committed goals, and revisions made after feedback. Shorter meetings could remove necessary decisions while leaving their causes intact.
 
 A search finds general goal-setting and monitoring Methods. The maintainer can use their adequate operations, but this does not settle the requested professional account. The source literature may explain how to negotiate cross-team commitments, distinguish learning from delivery goals, change an inadequate measure, introduce the practice gradually and separate development conversations from remuneration decisions.
 
-Recover those contributions and their conditions from the assigned sources, then compare the full receiving work with the current framework. Do not make the four initially visible difficulties define all useful content in the sources.
+Recover those contributions and their conditions from the assigned sources, then compare the full receiving work with the current framework. What distinction could “reduce repetitive work” have hidden (§4.4)?
+
+Consider two activities, each taking an hour a week. An operator manually restores a production setting after each automatic reset. A script could do it. The operator must interrupt other work to keep up with the resets. This keeps the service running, has no lasting effect and takes twice as long for twice as many installations. A manager spends the hour setting and grading team goals. Under the SRE definition used here the first goes into the toil estimate and the second into overhead (§11.1). Both hours could merit attention under WI. Neither the duration nor the fact of repetition tells us which remedy to try. In the service, investigate why the setting resets and whether anything depends on that reset. For the goals, ask which later choice would suffer if the meeting vanished.
 
 The possible results differ. An unavailable joining operation calls for construction. A privately understood but unwritten way calls for a developed explanation. An adequate public method with no allocated participant time calls for provision. A mandated but unnecessary weekly update calls for examining the authority and rationale of that demand. A new framework grouping can improve independent use and maintenance even if many constituent Methods remain unchanged.
 
-A proposed 10% reduction of the scenario's hours means 385–779 gross hours before transition and continuing support. It is a sensitivity calculation, not an expected effect.
+**How large a saving would matter (§4.2)?** Suppose the change takes 200 person-hours in all, including support and any extra coordination. On the two schedules it would have to remove about 5.2% and 2.6% of the respective totals to break even on effort. A 10% reduction across the whole would save about 385 or 779 hours gross.
 
-If a fully supported change requires 200 hours, its hour-only break-even reduction is about 2.6–5.2% under the corresponding endpoints. Quality, displaced work, availability and other consequences decide whether to proceed. One poorly formulated goal can also misdirect much more work than the goal-setting hours.
+Now suppose only progress reviews and retrospectives can be shortened. They take 1,400 or 2,800 hours. Saving 10% of those hours costs us 60 hours net on the shorter schedule and saves 80 hours net on the longer one. We need to save one seventh of the reachable hours on the first schedule or one fourteenth on the second to break even. Before commissioning the change, find out how many hours actually go to those meetings and whether participants can still make the necessary decisions. A saving of 10% was an assumption.
 
-The figures establish the scale at which an improvement could repay its cost. To choose the improvement, establish which difficulty actually interferes with the practitioners' work and how the proposed change would reach it. If the needed operation exists and people can use its account but have no time to perform it, the next decision concerns provision. If the operation is missing, construct it. The savings estimate can inform either decision.
+If only an improvement in goal choice could warrant the effort, trace a disputed goal through the later work it directs. Which different decision would the proposed change enable before commitment?
+
+The same burden can warrant developing an operation, explaining one already known or making time to use it. That depends on where the practitioners lose the choice.
 
 #### C.39.WI:5.3 - Less agent activity, better development work
 
 An AI-assisted author repeatedly starts new source searches after it already has a supported answer to a bounded question. The search and subsequent reconciliation consume time and context, delaying an assigned explanation. A proposed remedy shortens the instruction to “do less research.”
 
-The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis.
+The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
 
 On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when its answers would leave the decision unchanged? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
@@ -311,6 +342,8 @@ The maintainer recovers the rejected passages, authors' recorded revisions, revi
 
 These observations connect production of the defect, its acceptance by review and the ineffective repair: improving the examples left the criterion that had induced and approved the extra text in place.
 
+Who was supposed to update the template? If nobody had been assigned to maintain it, appointing someone with the means to change it would address that gap. If the editor already had that duty, ask what prevented the update. The meeting record alone cannot distinguish the two (§4.4.1).
+
 The maintainer changes the criterion at its maintained source: inspect whether a credible mistaken use changes the reader's action or result, and require the corresponding caution when it does. The release form displaying that item is regenerated and compared with the source.
 
 Another meeting would add effort while preserving the known contradiction; deleting every caution would remove the two independently warranted overwrite instructions. The supported change repairs the criterion and its working form while retaining the useful subject judgements.
@@ -321,7 +354,7 @@ The corrected five guides reach customer distribution. An additional guide used 
 
 At the next release in the constructed case, the reviewer applies the corrected criterion to a navigation instruction and to an import that overwrites settings. The first needs no caution; the second retains its overwrite instruction. This establishes a corrected source, restored affected guides and use of the new criterion in that release.
 
-Whether later releases require less rework remains a further question for ordinary release observations.
+Whether later releases require less rework remains open. Suppose in two later releases there are ten new instructions each. Using the same criterion throughout, the provider inspects all ten in the first release and finds three needing rework. In the second it inspects six and finds one. Between one and five instructions in the second release need rework (§4.1). Exactly two of the four unexamined instructions would have to need rework to match the earlier three. Finding three such instructions would establish an increase even without inspecting the fourth. Even a complete count would leave the reason for the change open.
 
 **Change the source-use relation.** Suppose the maintained template already agrees with the rule, but a pinned link opens an obsolete copy. The same visible demand for generic cautions calls for repairing that access route and following the uses of the obsolete copy. Rewriting the correct source criterion would leave the failed relation unchanged. The affected set now follows use of that copy, so the earlier five-guide boundary must be reconsidered.
 
@@ -378,10 +411,11 @@ The same construction can support an enterprise practice, a domain repertoire or
 
 | Source or established line | Retained contribution and boundary |
 | --- | --- |
-| Google SRE, [Eliminating Toil](https://sre.google/sre-book/eliminating-toil/), historical practitioner account | Recurring production burden can justify engineering investment. Its local definition separates toil from overhead, including goal work; its time allocation is not a universal target. The present Method also covers expensive nonrepetitive decisions and missing useful work. |
-| SRE Workbook, [Eliminating Toil](https://sre.google/workbook/eliminating-toil/), 2018 developed practitioner method | The nearest developed alternative for discovering and selecting improvements to production toil. The comparison below determines which route to use and what the wider Method must add. |
+| Google SRE, [Eliminating Toil](https://sre.google/sre-book/eliminating-toil/), “Toil Defined” | Adopt the local distinction between recurring production work of this kind and overhead when deciding what to count in §5.2. Apply §§4.1–4.2 also to overhead, a costly single choice or work nobody could perform. Their value cannot be inferred from a service team's time target. |
+| SRE Workbook, [Eliminating Toil](https://sre.google/workbook/eliminating-toil/), “Measuring Toil” and “Migrations” | Adopt the cost of switching tasks and the search for repeated work within a single undertaking. Adapt measurement across the transition to the decision at stake (§§4.1, 4.2, 4.6). See §11.1 for the choice between the methods. |
 | ACCA, [Throughput accounting and the theory of constraints, part 1](https://www.accaglobal.com/middle-east/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/throughput-constraints1.html), professional exposition of the established TOC line | Retain the whole-system consequence and the distinction between local efficiency and economic result. Apply the cost and demand assumptions through OPS.14; this exposition is not evidence about a present organization's constraint. |
-| TOCICO, [Focus and Flow in the Age of AI](https://learningcenter.tocico.org/courses/Focus-and-Flow-in-the-Age-of-AI), presentation synopsis accessed 27 October 2026 | The proposed connection between reaction delay, policy and AI investment is a relevant current comparator. The synopsis supplies no independent effect measurement or verified publication date. Its reservation of purpose decisions to humans is not adopted as a universal capability rule. |
+| Mark Stemberger, [Focus and Flow in the Age of AI](https://learningcenter.tocico.org/courses/Focus-and-Flow-in-the-Age-of-AI), TOCICO presentation synopsis | Adapt the analysis of reaction time in §4.3. Before investing in the longest delay, test whether another condition will still hold up use. The synopsis supplies a proposal for where to look, without independent effect measurements. Its advice to reserve purpose decisions for humans leaves the grounds for assigning authority and judging capability in each practice to be established. |
+| Hendrickson, [Project Management for Construction, §§10.2–10.3](https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html) | Use the longest paths to test a proposed reduction and derive the needed cuts in §4.3. The deadline test in §5.1 requires all the paths to fit. A change in shared resource use can require rescheduling. |
 | C.11.DUA, C.11.MV, C.39, C.39.MF, C.40.NP and the relevant professional Methods | Reuse inquiry worth, Method comparison, construction, focus and continuation. The added contribution is their explained use for repeated discovery and selection of worthwhile method improvements, not a claim to have invented continuous improvement. |
 
 #### C.39.WI:11.1 - Compare the developed toil method at the receiving use
@@ -409,7 +443,7 @@ Reopen a relied-on empirical or capability premise when the proposed performer, 
 
 C.28.CM supplies causal alternatives and discriminating consequences; B.5.RR revises reasoning whose grounds changed; A.3.1.MI:4.5 separates delivery, mechanism and context when selecting an adaptation. Use their sufficient results. Section 4.4.1 connects those results for a failure that survives correction: explain production, checking and the earlier repair, change the operative condition and restore the results dependent on the rejected basis.
 
-The [RCA² guidance, Appendix 6, p.39](https://www.ihi.org/sites/default/files/RCA2_ImprovingRootCauseAnalysesandActionstoPreventHarm.pdf), requires a causal explanation beyond naming an error or procedural violation. The [NHS Safety Action Development Guide, pp.13–19](https://www.england.nhs.uk/wp-content/uploads/2022/08/B1465-Safety-action-development-v1.1.pdf), develops action selection and testing, separates introduction, actual use and effects, and includes unintended consequences and observation cost.
+From the [RCA² guidance, Appendix 6, p.39](https://www.ihi.org/sites/default/files/RCA2_ImprovingRootCauseAnalysesandActionstoPreventHarm.pdf), rules 3–5, adopt the inquiry into conditions preceding an error or procedural violation. Adapt the question about prior duty to distinguish a missing assignment from failure in carrying it out (§4.4.1). From the [NHS Safety Action Development Guide, pp.13–19](https://www.england.nhs.uk/wp-content/uploads/2022/08/B1465-Safety-action-development-v1.1.pdf), adopt the distinction between introducing an action, using it and obtaining its intended effect. Look for unintended effects and the costs of observation. Sections 4.1 and 5.4 develop the return from a lower count of reports to the work still unexamined.
 
 These are established professional contributions. Their clinical investigation and reporting arrangements remain specific to that practice.
 

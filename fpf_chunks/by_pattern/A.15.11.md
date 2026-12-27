@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.11.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
-line_start: 35636
-line_end: 35908
+line_start: 37123
+line_end: 37407
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -19,6 +19,9 @@ dependencies:
   - "C.11.DUA"
   - "C.40"
   - "C.40.CD"
+  - "C.43"
+  - "C.44"
+  - "C.45"
   - "E.11"
   - "E.23.CAE"
   - "E.23.CDI"
@@ -66,6 +69,8 @@ Prompting creates its own problem. Frequent recommendations interrupt work, cons
 
 ### A.15.11:4 - Solution
 
+*What might the performer miss? → What would the method contribute? → Where will they look while they can still act? → What could the cue itself reveal? → What will they still need to do?*
+
 Choose an occasion in the work, show how the method could help and make the operation accessible. What would justify keeping this arrangement?
 
 For optional inquiry, stop if what you know rules out a worthwhile gain. Seek a countercase or run a trial when it could change the choice and warrants the effort. Carry out any separately required trial.
@@ -80,9 +85,9 @@ Before a question arises, arrange a chance to compare a result with its use. Dev
 
 If the benefit is unclear, examine a small, permitted sample with a practitioner or consult a relevant source. What could another way make possible? Use C.40 or C.40.CD to develop the question or method. Check what the method could contribute before installing a standing prompt.
 
-**What can I leave until the cue appears?** Suppose I follow my own cue in time. If I can still get and use the original evidence in time, a pointer may suffice. If access might lapse, could two cases then look alike but call for different conclusions? If so, when could I last tell them apart? I could compare them then, save the evidence or arrange another source.
+**What can I leave until the cue appears?** Suppose I follow my own cue in time. If I can still get and use the original evidence in time, a pointer may suffice. If access might lapse, could two cases then look alike but call for different conclusions? If so, when can I still tell them apart? Allow time to compare them, save the evidence or arrange another source.
 
-Try each prospective question with what you plan to keep and what you will learn by then. If two cases will still look alike but call for different answers, save what distinguishes them or establish which question matters while you can still answer it. Failing both, say which answers you cannot promise. For several acceptable responses use [C.39:4.3.4](https://fpf.tools/C.39:4.3.4).
+Try each prospective question with what you plan to keep and what you will learn by then. If two cases will still look alike but call for different answers, save what distinguishes them or establish which question matters while you can still answer it. Failing both, say which answers you cannot promise. For several acceptable responses use [C.39:4.3.4](https://fpf.tools/C.39:4.3.4). Test the retained information against every question the recipient remains free to choose (§5.2).
 
 #### A.15.11:4.2 - Explain the relevance relation
 
@@ -92,23 +97,33 @@ A useful cue can take this form:
 
 > This feature of the work makes this question worth considering. This method could obtain this contribution, provided these conditions hold.
 
-Use the language of the work. For example: “Before estimating the extra report, compare what decision it would improve with the report we already have.” Naming a pattern can provide access after this relation has become clear.
+Use the language of the work. Which choice would following the cue help the performer make (§5.1)? Naming a pattern can provide access after this relation has become clear.
 
-Check a plausible false match that would change your advice. An existing observation may suffice. If the cue recommends the method there too, refine the condition or make the suggestion tentative.
+A shared word can bring a method to mind. What made the operation work in the familiar setting? Which parts of the present task play those roles? Trace a condition the operation needs back to a feature the performer could already encounter. Could the condition also hold under another name?
 
-A shared word can suggest a method. What would it do here?
+**When would the cue mislead?** Keep the feature in view and change a condition the method needs. Could the same sign occur when the method would fail or a different choice is due? Check a plausible case that would change your advice. An existing observation may suffice. If the cue would still recommend the method, what could the performer check in time to tell the cases apart? Refine the cue or offer the method as a possibility.
 
 #### A.15.11:4.3 - Place the cue where it can be encountered
 
-**A cue inside the source I would never open.** A reader cannot use it to decide to look. [Would a search change what they could still do?](https://fpf.tools/C.39:4.3.4.1) Follow an ordinary attempt to the [last useful choice](https://fpf.tools/B.5.PI:4.1). Place the cue where someone already looks. A visible comparison, a specialist at a meeting or an event sent to an AI agent may suffice.
+**A cue inside the source I would never open.** A reader cannot use it to decide to look. [Would a search change what they could still do?](https://fpf.tools/C.39:4.3.4.1) Follow an ordinary attempt to [a choice the performer can still change](https://fpf.tools/B.5.PI:4.1). Place the cue where someone already looks. Can the performer recognise the occasion through a feature already in view? If someone else must draw attention to it, check what that participant can tell in time (§§5.1–5.3).
 
-**How selective can the cue be?** Who can recognise the need in time? At the last chance to send the only cue, silence risks a miss wherever the issuer cannot rule out a need. What else could the issuer notice without the recipient’s help? Could the source itself signal a change? Could we wait for better evidence or [let either participant initiate contact](https://fpf.tools/C.44:4.2)? Can the recipient act on so many cues? If the cue settles the choice, try pointing to an earlier decision shared by different answers. Check what the recipient already knows.
+**How selective can the cue be?** Suppose only a prompt could bring the method to mind and there is just one opportunity to send it in time. Which occasions require it? To cover them all, prompt also on any occasion the issuer cannot distinguish from a required one. Otherwise the same decision to stay silent would miss a required prompt. Can the recipient act on so many cues? What else could the issuer notice in time? Could the source signal a change or [either participant initiate contact](https://fpf.tools/C.44:4.2)? With several opportunities, [when can the issuer wait for better evidence](https://fpf.tools/C.43:4.6)?
 
-A short [checklist](https://fpf.tools/C.41:4.2) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](https://fpf.tools/B.5.PI:4.3) even before you can put them into words (B.5.EA). Use a pause or quiet pointer where explanation would disrupt a movement. Stay within authorised access.
+A short [checklist](https://fpf.tools/C.41:4.2) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](https://fpf.tools/B.5.PI:4.3) even before you can put them into words (B.5.EA). If explaining would disrupt performance, use a pause or a quiet signal (§5.3). Stay within authorised access.
 
-**Could the occasion itself give away the answer?** Take a yes-or-no question. What can the performer already tell? Where both answers are possible, would both remain possible after any signal, including its timing or silence by a deadline? Even then the odds may change.
+**Could the occasion itself give away the answer?** A performer may still have to think yet be able to skip an observation you meant them to make. Include what they can infer from seeing the preparation, receiving the cue at a particular time or hearing nothing by a deadline. Start with what the performer already knows. For a yes-or-no question where both answers remain possible, would both still be possible after each signal the performer could observe? If a signal settles the choice, try prompting at an earlier step shared by different answers.
 
-Suppose the cue follows a known rule. Among the situations the performer sees as alike, just one requires “no”. If the signal there is fixed, every other signal reveals “yes”. To keep both answers open, use that same signal throughout. Reverse the answers and repeat for other performers. Where two groups each require a constant signal and overlap, a signal observed alike by both performers must be the same throughout both groups. If they see different parts of a message, check what each can tell. If necessary, offer common help or [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
+Suppose the performer knows the fixed rule for issuing cues. The sources together settle the answer. The performer can consult them separately in any order without changing the work.
+
+**Which sources would they still need?** Leaving the answer open can still let the performer skip a source. To keep one source necessary for an exact answer in every case, set it aside. Hold fixed what the performer already knows and everything the other sources could tell them. Group the remaining possibilities by the signal they would see. Each group must still allow different answers. With only one answer they could deduce it without looking. With different answers even reading all the other sources would leave the choice open. Repeat for each source you want to keep necessary. If the answers were already the same before the signal, withholding a hint cannot restore the need to look.
+
+**Design the signal.** Suppose only two possibilities remain before the signal, with different answers. Link them. The signal has to be the same in both. When only one possibility gives “no” and all the rest give “yes”, link each “yes” to that “no”. Any other signal would reveal “yes”. Reverse the answers as needed. For a single common signal, also link situations the issuer cannot distinguish in time. Follow the links through overlaps. A prompt required anywhere along a chain must reach the whole chain. If it is forbidden elsewhere on that chain, change the occasion or the help.
+
+More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If people see different parts of a message, only the part seen by the performer making the check must match across that pair. Test the message as a whole against all those requirements.
+
+An open answer can still become much more likely. The cue can even supply the idea of making the comparison. Would the performer still have to invent what to vary or how to observe the difference (§5.2)? If needed, [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
+
+**Would following the suggestion still let them check?** A cue can leave the answer open and close off the way to find it. When the cue changes what the performer could observe, [follow each likely reading into the work](https://fpf.tools/C.45:4.3). What could show that the method would fail here? If the evidence would survive but the performer would never look for it, bring the contrast into a step they already take. If acting on the cue would erase the evidence, put the check first or preserve what they will need. What will they be able to decide then?
 
 #### A.15.11:4.4 - Make the next operation attainable
 
@@ -124,7 +139,7 @@ Run a required trial. For an optional one, check what it could still change in t
 
 Include a condition that defeats the proposed match when a plausible false recommendation could change the outcome.
 
-Retain intended aids. Describe any extra coaching or added context for an AI assistant among the conditions of success. To claim performance without them, examine that different arrangement.
+Retain intended aids. Describe any extra coaching or added context for an AI assistant among the conditions of success. To claim performance without them, examine that arrangement on work where it is safe and permitted. Give any help already due.
 
 **Who devised the cue?** A service may display a question its recipient invented. Return to the work before that choice. What did the performer notice? Which questions did they consider? Who selected the question? Who chose when to show it? An independent choice then can support an assisted response now. To assess invention, start before the choice of what to preserve. To assess use, start with the aid available.
 
@@ -156,7 +171,7 @@ The cases below are constructed examples of the method, not measurements of its 
 
 A team estimates six hours to add a chart to a weekly report. The existing report already supports the current staffing decision. Their planning sheet asks only how long the addition will take, so that estimate is taken as a reason to start implementation.
 
-A planner adds one question beside the estimate: “Which decision becomes better with this addition, compared with the report we already use?” The linked instruction explains how to compare an attainable addition with the current arrangement. For this example, adding and using the question takes ten minutes.
+Before anyone starts building the chart, the planner puts a question beside the estimate. “Which decision would this addition improve compared with the report we already use?” The planner links an instruction that explains how to compare an attainable addition with the current arrangement (§4.2). For later additions the team can ask the same question before estimating the work. Preparing and using the question takes ten minutes.
 
 For this staffing use, the team finds no improved decision and keeps the current report. Under the stated estimates, preparing and using the cue takes five hours and fifty minutes less effort than adding the chart. Who can use the time saved, and when? A different benefit of the chart would reopen the comparison.
 
@@ -186,11 +201,11 @@ Beside the export command I put the question “Which answers could I still give
 
 **Could the prompt let the assistant skip a report?** Before export, ask how many of reports A and B say “below 5”. All four pairs of marks are possible. A service sees both marks and uses a fixed rule known to the assistant. Before opening either report, the assistant knows whether the service sent a prompt or chose silence. The assistant has no other clue to the marks.
 
-How can we keep both reports necessary in every case? With A fixed, changing B changes the count. If it also changes the signal, the assistant can infer B from A and the signal. So keep the signal the same when only B changes. For the same reason keep it the same when only A changes. Changing one mark at a time connects all four pairs. To keep the count open after either first report, prompt the same way on all four or on none.
+How can we keep both reports necessary? With A fixed, changing B changes the count, so link the two possibilities for B (§4.3). Do the same with B fixed. Changing one mark at a time connects all four pairs. Prompt the same way on all four or on none. What if the assistant knows that B is an exact copy of A? With a constant prompt the count could still be either zero or two. Reading either report settles it. No choice of prompt can make both readings necessary for that answer.
 
-Now suppose the assistant has already read A and only the need to check B matters. You could prompt just when A says “below 5”. Giving that prompt before either reading would reveal A’s mark, so the assistant could get the count from the signal and B alone.
+Return to the four possible pairs. Now suppose the assistant has already read A and only the need to check B matters. You could prompt just when A says “below 5”. Giving that prompt before either reading would reveal A’s mark, so the assistant could get the count from the signal and B alone.
 
-**Back to arranging the encounter.** Arrange the cue before evidence disappears so that someone can still save it. When the later cue brings the evidence back, can the recipient tell which question it answers? To observe independent work, find what choice remained open and what the performer actually used. Having to find out more does not show how they did it.
+**Back to arranging the encounter.** Arrange the cue before evidence disappears so that someone can still save it. When the later cue brings the evidence back, can the recipient tell which question it answers? To observe independent work, find what choice remained open and what the performer actually used. Having to find out more does not show how they did it. Asking for the pair count supplies the question. The assistant may still notice what the export loses and devise a comparison. To attribute either choice, recover what the assistant did before anyone suggested it (§4.5). To find out who first thought to ask for the count, go back to the work before that question was put to the assistant.
 
 #### A.15.11:5.3 - A teacher distinguishes noticing from movement capability
 
@@ -227,7 +242,7 @@ For a consequential use, inspect the arrangement and the resulting work:
 - Can the recipient recover the applicability relation and a condition that would defeat it?
 - Is the cue encountered through the intended means, with the needed access and authority?
 - Does the next operation have its necessary capabilities and supports, or does the result identify what is missing?
-- What did the timing, presence or absence of help already tell the performer? Does the claim about success include any extra aids or explanations provided?
+- What did the preparation, timing, presence or absence of help already tell the performer? What could they still discover by following the cue? Does the claim about success include any extra aids or explanations provided?
 - If the performer prepared the cue, what did they work out then and what did they still have to discover when they used it?
 - Does the comparison include the cue's burden and its effect on the encompassing task?
 - Can a useful dismissal, revision or removal count as success?
@@ -263,13 +278,13 @@ The general contribution is the construction of an encounter and a usable releva
 
 The method combines arranging an encounter, showing relevance, enabling use and comparing the cost and result with leaving the work alone. No study below establishes the whole method across domains.
 
-**Consider what the helper selected.** In [Shafto, Goodman and Griffiths (2014)](https://doi.org/10.1016/j.cogpsych.2013.12.004), §6, learners’ judgements depended on how they believed examples had been selected. Section 4.3 asks what selecting the occasion can disclose. Its deduction concerns possible answers under a known rule. It does not predict what a recipient will infer.
+**Consider what the helper selected.** [Shafto, Goodman and Griffiths (2014)](https://doi.org/10.1016/j.cogpsych.2013.12.004) varied both how category examples were chosen and how the choice was described to learners (§8, Figs. 8–9). Both affected how broadly learners generalised in that task. In their causal learning task (§10, Figs. 13–14), only the group that had first chosen interventions to teach someone else showed the predicted differences for both surprising events. Those participants chose what to show without seeing the outcome of those interventions. Section 4.3 asks what the choice of occasion can disclose under a known rule. That deduction limits the possible answers. What the recipient actually inferred requires separate evidence.
 
-**Adapt relational comparison; reject a hint as proof of spontaneous use.** Gick and Holyoak's [Schema Induction and Analogical Transfer](https://doi.org/10.1016/0010-0285(83)90002-6) (1983) remains a historical experimental anchor for this distinction. Their comparison of example structures informs §4.2; their prompted and unprompted conditions inform §4.5. A principle or diagram added to one story did not reliably produce the same benefit as their richer comparisons.
+**Compare the relations and distinguish spontaneous use from use after a hint.** In Gick and Holyoak’s [Schema Induction and Analogical Transfer](https://doi.org/10.1016/0010-0285(83)90002-6) (1983, Experiment 4, Table 5), all participants were asked to compare two stories. Of those given two analogues, 45% reached the target solution before a hint to apply the stories to the new problem, compared with 21% of those given one analogue and a control story. The comparison of problem structures informs §4.2. The authors’ record of solutions before and after a hint informs §4.5. Adding a principle or diagram to one story gave no reliable advantage in Experiments 2–3. The authors found benefits with two analogues in Experiments 5–6.
 
-These bounded tasks do not prescribe an example quota or establish transfer to all work. Relational comparison is worth its added effort when a simple pointer leaves applicability unclear.
+These bounded tasks establish neither a required number of examples nor transfer to all work. Where a simple pointer leaves applicability unclear, what choice could a comparison change? Weigh that gain against the work it takes (§4.6).
 
-**Adapt cue placement and cost comparison.** Tsai and Gilbert's [Strategic reminder setting for time-based intentions](https://doi.org/10.3758/s13421-025-01708-x) (2025) examines short laboratory intentions, reminder effort and cue visibility. It informs §§4.3 and 4.6: an external cue changes both the remembering task and the ongoing work. The alternative is using the support already available.
+**Adapt cue placement and cost comparison.** Tsai and Gilbert's [Strategic reminder setting for time-based intentions](https://doi.org/10.3758/s13421-025-01708-x) (2025) examines short laboratory intentions, reminder effort and cue visibility. In [Experiment 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12589243/), reminders improved accuracy on the ongoing task when participants had to reveal the clock. With the clock always visible that gain was not established. In §§4.3 and 4.6 keep the usual aids available and check both timely action and ongoing work.
 
 These experiments concern known intentions and cannot establish discovery of an unnoticed method. Use their contribution after identifying a candidate occasion; do not generalize their brief delays or participant exclusions into everyday guarantees.
 

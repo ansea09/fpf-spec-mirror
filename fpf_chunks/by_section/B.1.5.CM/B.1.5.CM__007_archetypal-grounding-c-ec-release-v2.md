@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:5"
 section_title: "Archetypal Grounding — C-EC-Release-v2"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__007_archetypal-grounding-c-ec-release-v2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:5 — Archetypal Grounding — C-EC-Release-v2"
-line_start: 46056
-line_end: 46098
+line_start: 47729
+line_end: 47777
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -63,4 +63,10 @@ Suppose an earlier design use asks whether this release-coordination proposal pr
 If the assignment is instead to devise a release procedure, start from what the release decider must establish at closure. Early integration from provisional information leaves a possible difference from the signed edition. Work back to the need to detect that difference, determine which checks it affects and supply their results before authorization. Use §4.1 to identify the observations still usable in that comparison. Repeat every check required at closure even where its result is predictable. Waiting for signed evidence can remove the provisional-to-signed comparison while changing the time available for integration. Choose an arrangement that satisfies the applicable time, access and authority conditions. State which evidence can be supplied from outside the Method and which verification the proposed rule requires within it.
 
 A later opportunity with useful obtainable observations can warrant implementation or a trial and its coordination plan. The already selected three-release case above retains its WorkPlan, observations and stops.
+
+#### B.1.5.CM:5.2 - Can we reuse a result after a change to the test generator’s inputs?
+
+A test generator consulted the approved requirement because it found no local override. Adding an override can change the generated test even though the approved text is intact. By §4.1 the earlier negative finding was one of the inputs. Run the search with the override in place. Which test inputs and expected answers would the generator now supply? If only the latter changed and the program ran independently of them, compare the recorded responses again. If the program itself changed, establish which responses carry over separately.
+
+Suppose the override lowers the permitted delay from ten seconds to eight. It leaves the stimulus and the program’s response unchanged. A recorded nine seconds changes the decision from pass to fail. A record that says only “passed” leaves the new decision open. Both seven seconds and nine would have passed. Recover the earlier timing or derive what that run established. Otherwise leave its revised verdict open. Run another trial if the decision can use a new observation (§4.1).
 

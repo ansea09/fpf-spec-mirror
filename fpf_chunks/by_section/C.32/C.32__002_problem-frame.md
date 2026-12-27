@@ -6,12 +6,12 @@ section_id: "C.32:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:1 — Problem frame"
-line_start: 81859
-line_end: 81987
+line_start: 86111
+line_end: 86239
 dependencies:
   - "A.10"
   - "A.15"
@@ -56,10 +56,8 @@ keywords:
   - "CandidateArchitecturePalette@Project"
   - "architecture candidate synthesis"
   - "architecture characteristics"
-  - "candidate configurations"
   - "retained alternatives"
   - "selected structures"
-  - "selected-structure contribution rows"
   - "trade-off front"
 ---
 

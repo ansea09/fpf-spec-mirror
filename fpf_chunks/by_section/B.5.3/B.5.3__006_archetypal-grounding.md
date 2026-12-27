@@ -6,12 +6,12 @@ section_id: "B.5.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.3/B.5.3__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
   - "B.5.3:5 — Archetypal Grounding"
-line_start: 53920
-line_end: 53959
+line_start: 56195
+line_end: 56234
 dependencies:
   - "A.13"
   - "A.15"
@@ -63,7 +63,7 @@ The reports may concern the same engine. The gas and the gas with the piston are
 * Processing stays at 6 ms and the rest grows from 2 to 34 ms.
 * Processing grows from 6 to 38 ms and the rest stays at 2 ms.
 
-The change in processing time plus the change in the rest of the trip is 32 ms. If the rest of the trip grew by less than 32 ms, processing took longer. An upper bound of 32 still admits the first account. Before asking why processing slowed, recover the events timed and what limits the rest of the trip.
+Here the increase is 32 ms. An upper bound below 32 ms on the increase in the rest would establish slower processing. A bound of 32 ms still allows the first account.
 
 **Conformance Checklist**
 

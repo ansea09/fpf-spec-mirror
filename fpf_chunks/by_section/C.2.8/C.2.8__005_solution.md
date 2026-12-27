@@ -6,12 +6,12 @@ section_id: "C.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:4 — Solution"
-line_start: 58196
-line_end: 58299
+line_start: 60501
+line_end: 60612
 dependencies:
   - "A.17"
   - "A.18"
@@ -38,7 +38,7 @@ keywords:
 
 #### C.2.8:4.1 - Recover the structural question
 
-Use the structure given or work back from what the reader must do, decide or explain. Which distinctions and connections support that answer? Could readers recover every one and miss a condition that changes the answer or its grounds? Include the condition and its effect, such as reversing the order of two actions.
+Use the structure given or work back from what the reader must do, decide or explain. Which distinctions and connections support that answer? Could readers recover every one and miss a condition that changes the answer or its grounds? Include the condition and its effect (§5.1).
 
 If readers must decide what to model, include what guides that choice. Even with a given model they may have to choose how to reason. Whose decision is it? Which way should they follow the dependency? What warrants the next operation? [The same structure can support different lines of reasoning](https://fpf.tools/A.6.3.RT.OE:4.3.1). Researchers can also select a family of structures without assigning task utility.
 
@@ -66,7 +66,7 @@ Where notation helps, write `ESI_C(E, X, O)`. C fixes the selected structure, co
 
 E.24.PUB:4.1–4.2 distinguishes the expression X, reusable publication form F and carrier. When a comparison relies on F, identify its rules and how the selected X conforms to them. Several different expressions can follow the same F and yield different recovery results. A conclusion about a reusable form requires a stated selection of expressions and grounds for extending their results to that form. An unpublished draft can also supply X for an ESI comparison; identify the expression and available access directly.
 
-Changing only expression can retain E. Adding, omitting or changing substantive claims can identify another episteme; use C.2.1 and the applicable source-to-target rule for that claim. In an explanation use, E.17.EFP's first screen distinguishes those branches when the difference matters. To isolate the effect of form, identify both expressions, hold the claims fixed and account for choices the form leaves open, including statement order (§5.3).
+Changing only expression can retain E. Adding, omitting or changing substantive claims can identify another episteme; use C.2.1 and the applicable source-to-target rule for that claim. In an explanation use, E.17.EFP's first screen distinguishes those branches when the difference matters. To isolate the effect of form, identify both expressions, hold the subject and claims fixed under the [same rules of interpretation](https://fpf.tools/C.2.1:4.1.1) and account for choices the form leaves open, including statement order (§5.3).
 
 The presentation carrier belongs in the access conditions when rendering, resolution, searchability or availability affects extraction. Changing access can change the qualified result while E and X remain the same. Attribute that difference to the changed access conditions. Ordinary references to a page, diagram or file are sufficient when they identify the required account and expression without ambiguity.
 
@@ -76,7 +76,9 @@ Recover the relation’s participants, predicate, polarity, modality and consequ
 
 A reader can correctly recover an unsupported assertion. To count warranted relations about the subject we need grounds in that subject. Credit a correction from memory to the reader. Prior knowledge also supplies vocabulary, notation and inference. ESI includes familiar structure the expression exposes. For attribution preserve the first response, actual help and returns to source.
 
-**Does a clearer presentation leave the intended choice open?** A table may make two columns easy to compare and supply the choice of columns. To assess the comparison, credit what the reader recovers. To assess who found the distinction, [return to the work before the columns were supplied](https://fpf.tools/Library.Reference:9.3.2.2). Improving one result can remove the occasion for observing the other.
+**What can the reader recover without the illustration?** Set the demonstration aside. Starting with the information the work provides, recover how to select the relevant relation, apply it and justify the result. Follow any explanation the reader is directed to and can use. Where did a required step come from? If the demonstration alone supplies it, express the step and the conditions that warrant it in the general account. Restore the demonstration to show how to recognize or apply that step. To judge how much it helps readers, compare actual readings under §4.5.
+
+**Does a clearer presentation leave the intended choice open?** Work back to the first selection the reader should make. Who supplied the material, paired the items and proposed the comparison? If the arrangement already selects what to compare, observe what the reader can do with that selection. To assess who found the distinction, [return to the work before the selection](https://fpf.tools/Library.Reference:9.3.2.2). Improving one result can remove the occasion for observing the other (§§5.1, 5.5).
 
 #### C.2.8:4.4 - Positive direction and scale choice
 
@@ -84,7 +86,9 @@ Keep track of **which relations** the reader recovers correctly. Under comparabl
 
 **What can I measure on the next reading?** Choose the required distinctions before seeing the responses. For each, find a change that matters and a nearby change that should leave the inference intact. Check the participants, direction, condition and consequence recovered. If the reader needs relations together, include the combined inference as a separate question. Count it once even when repeated.
 
-**Who knows the question while choosing the material?** To assess one selection for several requests, keep it fixed as requests change (§5.3). A supplier choosing afresh each time may need less.
+**Who knows the question while choosing the material?** To assess one selection for several requests, keep it fixed as requests change. Suppose the reader takes the first statements up to a limit, and each requested result needs a known set of statements which together suffice. Each statement occurs once. Mark the union of those sets. Every adequate prefix must contain all the marks. A writer free to reorder can put them first, so their number gives the minimum. With fixed order, read through the last mark or stop immediately if none are required. If the writer knows the request in advance, mark only what that request needs (§5.3). If another derivation is possible, check necessity again.
+
+For several possible derivations, find the sufficient sets the reader can actually use. Assume extra statements are harmless, each costs one line, and the reader can use any completed set in the prefix. With free order and no further restrictions, choose one set for each request and mark their union. Choose a smallest union and put its statements first. Taking the shortest derivation for each request separately can lose a chance to reuse a statement. With fixed order, find the earliest end of a sufficient set for each request, then take the latest of these ends. Both constructions work because every adequate prefix must support at least one derivation per request. Check that the reader can select and complete it within the remaining budget (§5.3).
 
 Count distinct relations established. With `s` established, `u` unresolved and `n > 0` required, the fraction lies between `s/n` and `(s+u)/n` before further constraints. Report false additions separately. A missing reply may settle delivery while leaving extraction unresolved.
 
@@ -102,7 +106,9 @@ For unaided recognition keep the first response before helping. For a cold readi
 
 For each reader and expression record which distinctions they recovered. Compare expressions for equally prepared readers doing the same work with comparable access. To compare preparation, hold expression, work and access steady. If one reading teaches the next, compare first readings in similar groups or study the sequence as a lesson.
 
-Recovering all four of four required relations attains the maximum for that reading. One success alone cannot establish reliability across readers. A failed attempt leaves untried alternatives open. Derive bounds from the procedure where possible. For transfer or robustness seek a derivation or comparison covering the variation. Obtain a further reading if commissioned or still needed. Success with help establishes only the assisted result.
+If access to help is at issue, compare the same difference in assistance at each level of relevant prior knowledge. Keep track of what the help supplied. Did it supply a missing premise, make a connection visible or teach a way to seek it? To assess the last claim, look for use of that way on fresh material. Distinguish a change of particulars from a change in the relation the reader has to recognise (§5.1).
+
+Recovery of every required relation reaches the upper limit for that reading. One success alone cannot establish reliability across readers. A failed attempt leaves untried alternatives open. Derive bounds from the procedure where possible. For transfer or robustness seek a derivation or comparison covering the variation. Obtain a further reading if commissioned or still needed. Success with help establishes only the assisted result.
 
 #### C.2.8:4.6 - Relation to epiplexity and MDL
 
@@ -122,15 +128,17 @@ Ties favour the shorter program. Its length `S_T(D)` is the structural informati
 
 Total code length, text length and model size alone cannot supply ESI. Compare descriptions directly where ordinary field methods suffice. Learning to recover a structure from a short call can shorten a rival account too (C.39.SMS §4.4). For programs on one source, equal expected data lengths cancel. Otherwise include their difference. Neither program length nor preference establishes comprehension. Predict which further relation this reader can recover on fresh material. Where does that prediction differ from one based on prior performance, time and help alone? Which errors would change what you teach or supply?
 
-**Can we make a relation usable without adding facts?** A lesson record distinguishes choosing material from supplying criteria. Suppose the teacher or the learner can take either role. Who chose the cases (A)? Who supplied the criteria (B)? Did the same participant do both (S)? Allow all four possibilities. Knowing any two answers gives the third. Compare A and B, or use A and S to recover B. With more participants, “different” can leave several alternatives.
+**What must I enable the reader to use together?** For exact answers from fixed fields, take each possible request. Group the accounts by what the reader can obtain together for it, including prior information. Different required answers in one group defeat a guarantee. If the answer is constant in each group, the group determines it. Can the reader actually derive it within the budget? Try another selection of fields, give the reader time to combine them or work out the missing relation before they ask (§5.5).
 
-Write two bits before learning which question will be asked. Let the question alone determine which bit to read. Writing A and S instead of A and B makes S readable but leaves B out of reach in one read. Each field can settle at most one question. Any two answers can vary independently, so they need four distinguishable readings. For exact recovery of all three, keep a third field or enable the reader to use both together. Can the writer compute S? Check the match by lesson first.
+Suppose the writer knows the answers to a finite list of questions before learning which one will be asked. Each answer is binary. Only the request selects the field to read. The reader has no other evidence. Which questions could share one binary field? List the joint answers possible for those questions. At most two distinct lists can fit, since each field value must determine a whole list. Conversely, give each of at most two lists its own value. For a free choice of encoding, assign the questions to groups meeting this test and give each group its own field. If a question has a constant answer it needs no field.
 
-**Which question should we make easy?** Suppose all four cases are equally likely. Draw a question independently with known probabilities. Score the assigned probability of the right answer by its negative base-two logarithm. Reading the answer permits zero loss. With either other answer alone both possibilities are equally likely, so the best predictor spends one bit. Replacing B by S therefore saves `Pr(S asked) − Pr(B asked)` bits per question on average.
+For `m + 1` questions with `m ≥ 1`, suppose each pair of answers can occur in all four combinations. Then no pair can share a field. With just `m` fields a guarantee fails. What if the reader can use all the fields together? Now count the distinct complete lists of answers. At most `2^m` lists fit. If the count stays within that limit, give each list its own bit string. This works when the writer and reader can implement that code. Pairwise variation alone leaves this count open when there are at least three questions (§5.5).
 
-Can any two binary fields do better than storing the two most requested answers? Two questions must share a field. Their answers together carry two bits of entropy. One field removes at most one bit. Their best expected log losses are the separate conditional entropies. These sum to at least the joint remainder ([chain rule and conditioning](https://web.stanford.edu/class/ee377/lecture-notes.pdf#page=22)). Weighting each loss by at least the smallest question probability gives that probability in bits as a lower bound. Storing the two most requested answers attains it.
+**Which question should we make easy?** Keep the one-field limit. Suppose each pair has four equally likely combinations. Draw the question independently with known probabilities. Score a forecast by the negative base-two logarithm of the probability assigned to the right answer. With unrestricted probability forecasts from the selected field, the conditional distribution minimizes expected loss. The excess from a different forecast is the expected relative entropy, which is nonnegative.
 
-**What would adding S do?** For the question about S, adding that field to A and B reduces the best one-read loss by one bit. That is [conditional predictive V-information](https://aclanthology.org/2021.emnlp-main.122.pdf#page=9) for predictors that read one field and can ignore extra inputs. For readers able to compare A and B the best loss is already zero. Neither figure measures epiplexity. A trained predictor may miss the optimum. Count encoding, learning and reading effort separately.
+The two answers sharing a field have two bits of joint entropy. The field removes at most one bit. Their separate conditional entropies sum to at least the joint remainder ([chain rule and conditioning](https://web.stanford.edu/class/ee377/lecture-notes.pdf#page=22)). Thus expected loss is at least the smallest request probability times one bit. Store the `m` most requested answers if the writer can obtain them. These incur zero loss. The omitted answer is equally likely either way given any single stored answer, so predicting equal chances attains the bound. Joint independence of all the answers is unnecessary.
+
+**What would an added field contribute?** Fix the prediction task, its distribution and a family of predictors that can ignore inputs. Find the greatest lower bound (infimum) of expected log loss with the original inputs. Compare it with the infimum for the same family given the extra input as well. When both are finite, the first minus the second gives [conditional predictive V-information](https://arxiv.org/pdf/2109.09234#page=9). The difference cannot be negative because every earlier prediction remains available. A family need not attain its infimum, and training may fall short even of an attainable optimum. Replacing a field can make prediction worse. Neither loss measures epiplexity. Count encoding, learning and reading effort separately (§5.5).
 
 #### C.2.8:4.7 - Articulation, effort and useful change
 

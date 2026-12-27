@@ -6,12 +6,12 @@ section_id: "A.8:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.8/A.8__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.8 — Universal Core Principle: Test a U-Kind Across Domains"
   - "A.8:0 — Use This When"
-line_start: 28923
-line_end: 28947
+line_start: 30182
+line_end: 30206
 dependencies:
   - "A.11"
   - "C.3"
@@ -49,5 +49,5 @@ Typical moments:
 
 - If the issue is C.3 typed claim quantification, use `C.3` and `C.3.1`.
 - If the issue is whether the public `U.*` spelling should survive at all, use `E.24.UK`.
-- If the candidate can be expressed by composition, dependent value, slot relation, or direct subject pattern, use `A.11` and the direct pattern before A.8.
+- If the candidate can be expressed by composition, dependent value, slot relation, or direct subject pattern, use `A.11` and the direct pattern before A.8. A method using those existing concepts can still warrant [its own pattern](https://fpf.tools/E.4.CM:4.5) when practitioners choose it as a whole.
 

@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:7 — Conformance Checklist"
-line_start: 45694
-line_end: 45702
+line_start: 47327
+line_end: 47335
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -27,7 +27,7 @@ keywords:
 - Can the reader identify the action and actual or proposed work being explained?
 - Is each claimed encompassing connection explained through performed or proposed organization, rather than timing or importance alone?
 - Do the selected actions, enclosing work and any external contributions explain the result at the scope requested? A common organizing rule may cover several connections.
-- Where the question involves a change, does the account explain the dependency in the required direction between constituent action, coordination and encompassing Work? Where control matters, can the recipient distinguish a missed reference, an infeasible demand and a reference that no longer serves the purpose?
+- Where the question involves a change, does the account explain the dependency in the required direction between constituent action, coordination and encompassing Work? Where a forecast guides planning, which proposal did it concern and which decision used it? Where execution is controlled, can the recipient distinguish a missed reference, an infeasible demand and a reference that no longer serves the purpose?
 - Are result dependencies and relevant external support retained?
 - Does the result identify a useful continuation without claiming that recognition establishes success or assurance?
 

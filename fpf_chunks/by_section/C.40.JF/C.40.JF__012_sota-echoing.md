@@ -6,12 +6,12 @@ section_id: "C.40.JF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:11 — SoTA-Echoing"
-line_start: 97893
-line_end: 97904
+line_start: 105523
+line_end: 105534
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -27,11 +27,11 @@ keywords:
 
 **Practice question.** How can a practitioner qualify a direction's joint reachability without mistaking individually credible ingredients for a realizable combination?
 
-**Best-known line for this use.** Reuse holder-qualified results, then test their finite configuration and joint constraints. This pattern **adopts** A.15.9's single result-acquisition method in `:4.2` and **adapts** C.11.CRC's finite-change, interaction, transition, and option-effect analysis in `:4.3`–`:4.4`. The supplying domain retains the feasibility model and evidence. This division makes the resource conflict visible without requiring a second domain investigation.
+Use an existing analysis if it answers the joint question. Otherwise **adopt** [A.15.9 §4.1](https://fpf.tools/A.15.9:4.1) to establish what each result warrants for this use. Individual answers can all hold and still rely on the same scarce means. **Adapt** [C.11.CRC §4, steps 7–8](https://fpf.tools/C.11.CRC:4) to trace the effects of a finite change on interactions, transition work and later choices (§§4.3–4.4). Compare what remains attainable under the same external conditions. A different preparation for each possible outcome may keep every method feasible in isolation while making a later choice impossible (§5.3).
 
-**How far to develop the comparison?** Listing separate qualifications leaves the shared demand open. Counting the two separate reviews against the same two hours rules out the combination (§5.1). When deciding how to implement a feasible direction, use a suitable domain schedule or feasibility analysis. Reuse its answer where it covers the joint question.
+**How far should the comparison go?** A bound on unavoidable work may already exclude the combination (§5.1). A guarantee may require a common preparation and rules for later decisions. The cost of pursuing the alternatives is justified when some allocation, agreement or timely observation could change the answer. Leave the specialised estimates and the grounds for them with the supplying practice.
 
-**AI-specific source return.** The current [NIST AI RMF Playbook, MAP 1.1 and MAP 4.1](https://airc.nist.gov/airmf-resources/playbook/map/) provides guidance for mapping receiving context, non-AI alternatives, third-party components, and continuing support risks. This pattern **adapts** that line in `:4.2` and `:5.3`: a model result and data access are ingredients whose receiving-use limits matter. Its AI risk guidance does not supply the missing client results or establish a common human/AI development mechanism.
+**Adapt** the [NIST AI RMF Playbook, MAP 1.1 and MAP 4.1](https://airc.nist.gov/airmf-resources/playbook/map/). MAP 1.1 asks about the setting of use and alternatives without AI. MAP 4.1 directs attention to outside suppliers, their changes and the continuity of support. In §4.2 trace the means of the alternative as well. In §5.3 a manual method can escape a model failure yet depend on the same supplier for access. Checking that relationship can change what we reserve before the answer is known. The Playbook suggests the inquiry. The receiving organisation must establish the actual conditions. This guidance gives no general account of how people or AI systems develop.
 
 **Limits and reopen.** The cases are constructed demonstrations, not evidence of intervention success. Reopen the affected move when domain practice supplies a less burdensome account preserving the same joint constraints and protections, a real use reveals a missed interaction, or a relied-on holder, configuration, evidence, or source meaning changes.
 

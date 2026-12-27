@@ -6,12 +6,12 @@ section_id: "A.9:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.9/A.9__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
   - "A.9:5 — Archetypal Grounding"
-line_start: 29140
-line_end: 29158
+line_start: 30419
+line_end: 30437
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"
@@ -41,7 +41,7 @@ These six cases are constructed model checks, not empirical performance reports.
 | Reorder or repartition disjoint exact additive resource contributions | Exact addition permits the stated reorder and regrouping. That argument establishes neither arbitrary floating-point regrouping nor independence of repeated-source evidence. Check the numerical and source conditions when they matter. |
 | Independence is no longer warranted. The decision requires a joint success probability of at least .70, with success probabilities .9 and .8 over the same trials. | The two failure probabilities are .1 and .2. The probability of either failure is at most their sum, .3, so both succeed with probability at least .70. Accept that threshold. Joint success is at most .8, so a threshold of .85 would fail. The earlier .72 and .98 calculations for joint and alternative success lose their independence premise. |
 
-For the reliability rows, suppose two probe channels feed one data logger. In this model the logger records a pair exactly when both channel reports arrive in the sampling window, and its indicator lights exactly when at least one arrives. Assume the logger applies those rules without another loss or trigger. The arrival events for the two channels are independent in that window, with probabilities .9 and .8. The logger’s **pair rule** therefore gives .9 × .8 = .72. Its **indicator rule** gives 1 − (.1 × .2) = .98. The two conclusions differ because the logger uses the same channels in two ways.
+A data logger records a pair exactly when both probe reports arrive in the sampling window. An indicator lights exactly when at least one arrives. For independent arrivals the first two reliability calculations give the chances of a record and a light on the same trial.
 
 For the additive construction, the singleton base case returns 2 from the one-element input `[2]`. It does not claim `2 + 2 = 2`. Nor does writing the same observation twice create two independent observations.
 

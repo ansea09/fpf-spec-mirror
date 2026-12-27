@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__004_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:2 — Problem"
-line_start: 85145
-line_end: 85156
+line_start: 89851
+line_end: 89862
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -29,7 +29,7 @@ For example, a box for “development” can stand for a Method, a team, a propo
 
 Separately plausible arrangements can conflict when combined. The same leader may be needed to run current work, help others and develop their own capability in the same hour. A local incentive to finish quickly can prevent the examination and revision the culture requires. A provider can complete its contracted activity without leaving a client able to continue. More capable AI can invalidate a human bottleneck assumption while leaving permissions, physical access or the learner's own practice unchanged.
 
-The recurring problem is to construct an arrangement whose contributions fit together across these relations and scales. When the commission requires a comparison, identify the allocations, groupings, means and Method connections that can vary. Trace the effect of those differences on the result. A change of remit goes to whoever can authorize it. A commission to decide or to put the arrangement into operation also requires the corresponding authority and conditions.
+The recurring problem is to construct an arrangement whose contributions fit together across these relations and scales. When comparing arrangements, identify the allocations, groupings, means and Method connections that can vary. Trace the effect of those differences on the result. A change of remit goes to whoever can authorize it. A commission to decide or to put the arrangement into operation also requires the corresponding authority and conditions.
 
 A one-stack account also mistakes Method composition for Work order and description layers. Different views of the same relations can be mistaken for architecture alternatives. The resulting decision can assert obtaining architecture before its relations exist or miss a first–then guard because everything is described as concurrent.
 

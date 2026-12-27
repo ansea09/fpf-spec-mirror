@@ -6,12 +6,12 @@ section_id: "B.5.MPC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:2 — Problem"
-line_start: 50203
-line_end: 50210
+line_start: 52051
+line_end: 52058
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -21,6 +21,7 @@ dependencies:
   - "B.3.3"
   - "B.5"
   - "B.5.4"
+  - "B.5.MPC.IC"
   - "C.11.DUA"
   - "C.16"
   - "C.29"
@@ -28,6 +29,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.39"
+  - "C.39.INV"
   - "C.40"
   - "U.Dynamics"
 keywords:
@@ -35,9 +37,9 @@ keywords:
 
 ### B.5.MPC:2 - Problem
 
-Individually correct contributions can fail to support a joint result. A physical model may concern accumulated wheel rotation, a mathematical variable may represent orientation modulo one turn, and a program may accept an absolute target. Each account can be consistent while their composition loses the displacement that the user requested.
+Individually correct contributions can fail to support a joint result. A mathematical variable can lose a distinction the physical explanation depends on. A program can keep the distinction but use an operation with a different physical meaning. Agreement on a number and even on its unit need not resolve either difficulty.
 
-The same difficulty occurs without numerical approximation. A graph can correctly encode a chosen contact list, and a program can correctly colour that graph, while the contact list omits a mesh. A count invariant can be proved while the proposed admission procedure creates two independent stocks of cards. Improving the proof or the program leaves the missing physical correspondence untouched.
+An exact proof about every input to a procedure still leaves two questions. Which physical arrangements can give those inputs? Does every permitted execution of the procedure preserve the relation on which the physical conclusion depends?
 
 A division into “physics first, mathematics second, implementation last” also fails when a later contribution exposes an earlier omission. The interface may require initial state that the first model discarded. A measurement may distinguish fewer cases than the calculation assumes. A mathematical obstruction may make further computation unnecessary. The practitioner needs a way to construct the dependencies, use an available contribution at its point of need, and return a failure to the contribution that can change it.
 

@@ -6,12 +6,12 @@ section_id: "C.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:5 — Archetypal Grounding"
-line_start: 60903
-line_end: 60957
+line_start: 63270
+line_end: 63340
 dependencies:
   - "A.10"
   - "A.13"
@@ -75,6 +75,8 @@ On this basis, A averages 5 misses, B averages 3.5 and C averages 4. If the team
 
 After a run, check the result and the means left. If the original calibration unexpectedly used up the part needed for C, the second-state reading can stand while the instruction to use C needs revision ([C.11.DBR:4.2](https://fpf.tools/C.11.DBR:4.2)). In [C.11.DUA §5.2](https://fpf.tools/C.11.DUA:5.2) both states can give the same instruction. Then keeping only that instruction could prevent a later revision.
 
+**When the object itself is at stake.** A test can establish that the only specimen met the specification while destroying it. That can settle a question about the specimen’s past and leave nothing to deliver. For a delivery decision, check whether an alternative test or a replacement still allows performance in time (§4.2.2).
+
 #### C.11:5.2 - Episteme grounding
 
 A planning team has three models for predicting restart delays. It needs one forecast for the staffing decision due tomorrow. For this use the team judges a model by its mean absolute timing error on comparable held-out shifts.
@@ -104,4 +106,18 @@ Depending on what the board establishes, it might record
 - `ChoiceResult = reroute to C.24 because the board has already chosen escalation and the next task is now treatment sequencing rather than local choice`.
 
 Record which comparison the board used, its conclusion and whether the board acted on it. When the ranking still depends on an unresolved framing choice, retain that uncertainty.
+
+**Whose agreement counts?** A member’s ranking and a board decision can differ. A witnessed vote can establish the decision when the board’s rule gives that vote effect. A rule requiring a signed record adds that condition. The board can decide for itself or act for a larger organization within a mandate. Compare a concert that requires two independently managed orchestras to agree. Establish what each orchestra decided. Their agreement can settle whether the concert will go ahead while leaving them two separate choosers (§§4.2, 4.5.1).
+
+#### C.11:5.4 - Is the set settled before we place an order?
+
+A team asks for all the undominated bids. A bid beats another if it improves on price or delivery time and does at least as well on the other measure. The team treats the same price and delivery time as a tie. It has set no priority between a lower price and earlier delivery. Two bids cost 100 each and promise delivery in three days. A third costs 120 and promises delivery in two. These are the only bids and all qualify. The first two tie. Each costs less than the third but takes longer, so each is incomparable with it. The requested set contains all three. If the team instead needs to place one order, breaking the tie between the first two would still leave the choice between price and speed.
+
+Now suppose the team knows only that the third bid either matches the first two or offers delivery in two days for 120. All three bids stay in the requested set either way. The team can report the set now. If the third bid matches, all three tie. Otherwise the third remains incomparable with the first two. The rule in §4.2.1a settles which bids to retain even though the team cannot say which comparisons are ties.
+
+#### C.11:5.5 - Can we shorten the report of a draw?
+
+Suppose two teams have equal claims to a place. They agree to give each a half chance by a draw with two equally likely results. Only a fixed instruction based on the reported draw is allowed. Either assignment of the two results to different teams works equally well. For either result we could find a best rule that gives the place to the first team. Giving it to that team on both results would break the agreement. Reporting only that the draw took place leaves no way to honour the agreement. The test in §4.2.2 fails because neither complete rule works on that report. If the chooser may instead make an equivalent independent draw, neither result of the original draw needs reporting.
+
+**Where may the draw take place?** Change the agreement. A tester establishes which team has priority or that they are tied. A team with priority must get the place. A tie requires equal chances. The chooser learns nothing else. Suppose only the chooser can draw. Three messages are necessary and sufficient. The chances of choosing the first team must be 1, 0 and ½ respectively. Now allow the tester to draw on a tie and send the winning team’s name. If that instruction carries the same authority and the agreement requires only those chances, two messages suffice. One cannot do, since the two priority decisions differ. Requiring the chooser to identify a tie as well restores the need for three messages.
 

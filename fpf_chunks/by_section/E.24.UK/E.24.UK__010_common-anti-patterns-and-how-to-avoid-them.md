@@ -6,12 +6,12 @@ section_id: "E.24.UK:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 133066
-line_end: 133077
+line_start: 142903
+line_end: 142914
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -51,5 +51,5 @@ keywords:
 | **Searchable title wins.** A memorable heading remains public even though the body governs a record, publication form, relation structure, or local frame. | Discoverability replaces ontology. | Keep the searchable phrase in entry or retrieval material if useful, and put the governed object in the public pattern name. |
 | **Dependent kind promoted.** A dependent distinction is admitted as an independent root U-kind, or a root reference is treated as proof of dependence. | FPF grows duplicate roots, hides the root-inclusion law, or claims an unidentified dependence. | For the same individual, state the dependent membership predicate and its implication to root membership. For a distinct individual, cite an already governed exact dependence relation and its discriminators; otherwise stop admission at the missing governor. |
 | **Structure identified by its label.** A model-use label is treated as sufficient to identify a structure or its specialization. | The A.22 four-discriminator identity or the specialization predicate is bypassed. | Identify the exact `U.Structure` under A.22 first. Add `BoundedModelUseStructure` only when its A.22:4.1c condition holds; apply the conditional crossing-analysis rule only after independently governed crossings and all four base discriminators exist. Otherwise retain the independently identified object under its defining or testing rule. |
-| **Participation alone decides admission.** A relation participant is given a durable U-kind without testing the receiving classification need, or classification is rejected because participation is temporary. | Membership at a slice, the criterion used to judge it, and the need for a public kind are conflated. | State the relation for a participation claim. Use C.3.2 for bounded classification by participation, and apply all eight conditions before admitting a durable public kind. For publication, use the example in section 5.0. |
+| **Participation alone decides admission.** A relation participant is given a durable U-kind without testing the receiving classification need, or classification is rejected because participation is temporary. | Membership at a slice, the criterion used to judge it, and the need for a public kind are conflated. | State the relation for a participation claim. Use C.3.2 for bounded classification by participation, and apply all eight conditions before admitting a durable public kind. For publication, apply the decision in §4.2c. Section 5.0 illustrates it. |
 

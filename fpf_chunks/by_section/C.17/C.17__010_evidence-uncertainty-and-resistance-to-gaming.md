@@ -6,12 +6,12 @@ section_id: "C.17:8"
 section_title: "Evidence, uncertainty, and resistance to gaming"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__010_evidence-uncertainty-and-resistance-to-gaming.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:8 — Evidence, uncertainty, and resistance to gaming"
-line_start: 64628
-line_end: 64656
+line_start: 67285
+line_end: 67313
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -58,7 +58,7 @@ Apply these anti-Goodhart guards:
 - when a preference or approval uses novelty, establish each further condition that the governing rule requires.
 - identify the editions of the corpus, encoder, model or Scale the result actually uses. A change to those grounds can require a new calculation.
 - keep Illumination as telemetry unless an explicit policy promotes it for a named use;
-- check delayed practical consequences, such as retention, maintenance burden, or cost-to-serve, before treating a proxy improvement as a practical gain;
+- follow the proxy back to the choices it rewards. Could a change improve it by excluding difficult work or postponing a burden? Compare eligibility, retained opportunities, maintenance and cost to serve over the horizon of the claimed gain, including earlier opportunities the new procedure would miss. Use [GOALS.10](https://fpf.tools/GOALS.10) to examine what the selection rule permits.
 - connect `DiversityOfSearch` to the declared experimentation allowance and report overspend;
 - retain primitive coordinates and sensitivity when a composite index is used.
 

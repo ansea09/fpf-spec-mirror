@@ -6,12 +6,12 @@ section_id: "C.36.RP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:7 — Conformance Checklist"
-line_start: 102288
-line_end: 102297
+line_start: 111589
+line_end: 111598
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -20,6 +20,7 @@ dependencies:
   - "C.19"
   - "C.2.8"
   - "C.36"
+  - "C.39.INV"
   - "C.40"
   - "E.10.INT"
   - "E.23.CAE"
@@ -30,10 +31,10 @@ keywords:
 ### C.36.RP:7 - Conformance Checklist
 
 - [ ] The receiving work or development opportunity explains what needs to remain obtainable.
-- [ ] The found gap names an operation, interpretation, access or capability that can change that work.
+- [ ] If something is missing, the account identifies the operation, interpretation, access or capability and what its absence prevents.
 - [ ] The arrangement makes each required contribution obtainable under the receiving conditions, including any dependence on the other contributions.
 - [ ] Acquisition, explanation or provision is suited to the participant and the required use.
 - [ ] Judge the handoff against the commission. Receipt of the agreed procedure and working access establish delivery when those are the promised results. A claim that the recipient used the transmitted method identifies the use and its connection to the source. A proposal states what still has to be put in place.
-- [ ] Retained material and help support the intended later use or variation.
+- [ ] Retained material and help support the intended later use or variation. When the recipient must teach others, check what their own teaching will leave available. Could they tell when to use each of the continuations they need?
 - [ ] Continuation, renewal or stopping follows the work's value and remaining difficulty.
 

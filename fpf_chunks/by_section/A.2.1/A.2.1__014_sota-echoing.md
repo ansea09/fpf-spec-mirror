@@ -6,12 +6,12 @@ section_id: "A.2.1:12"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__014_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:12 — SoTA-Echoing"
-line_start: 5845
-line_end: 5852
+line_start: 6090
+line_end: 6097
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -38,7 +38,7 @@ keywords:
 
 | Practice line | Source and status | FPF mutation | Practical consequence |
 | --- | --- | --- | --- |
-| Current foundational ontology distinguishes role-like classification, relation aspects, and explicit relation occurrences. | Almeida, Guizzardi, Sales, and Fonseca, [gUFO](https://arxiv.org/abs/2603.20948), 2026 preprint; current comparator, not imported hierarchy. | Keep local system-role kinds, direct assignment species, SlotKinds, and performed Work distinct under FPF identity laws. | The same system can receive several assignments without becoming several systems. |
-| Relation modeling distinguishes a family from concrete relation signatures with different participant laws. | Current A.6.0, A.6.5, and A.6.REL line. | Let directly declared species carry the exact participant and predicate law while the family provides the common ValueKind used by receivers. | A commission-sensitive appointment remains usable by F.6 without a duplicate generic relation. |
-| DDD makes interpretation local to an actual model-use organization. | Evans, *Domain-Driven Design Reference* (2015) and current context-mapping practice. | Cite a selected `BoundedModelUseStructure` only in a receiving claim it changes, unless a separately admitted species requires it. | Ordinary physical and organizational assignments gain no fabricated context participant. |
+| Does the same role name imply one appointment? | Almeida et al., [gUFO](https://arxiv.org/html/2603.20948v1), §§4.2.3, 5.1, distinguish relationally dependent types and individuals that mediate relations. | **Adapt** the distinction. Keep classification, the assignment relationship and actual work separate (§§4.1–4.5). FPF uses the declared participants and uninterrupted tenure to count occurrences. | A system can hold simultaneous commissions or resume after a break. Revisit the participant rule if two appointments still collapse. The continuity rule here is FPF’s. |
+| How much of the appointment must the reader recover? | [W3C ORG §2.2](https://www.w3.org/TR/vocab-org/) supports both a direct membership statement and an explicit membership with further qualifications. | **Adapt.** The projection in §4.4 is enough for an existence claim. Under A.6.0, A.6.5 and A.6.REL a species declares any participants needed for a stronger claim. | Recover them for precise attribution in F.6. This costs more than a holder lookup but preserves the choice between commissions (§5.5), without requiring an organization for a motor (§5.3). |
+| Which contribution does a shared term denote? | Evans, [*Domain-Driven Design Reference*](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf), pp. 2, 29, on the limits of a model and actual exchanges. | **Adapt.** Recover the two meanings before relying on a common title (§§4.9, 5.4). Cite the joint organization only if it changes the interpretation. | Check again when the task or the translation changes. An assignment gains a participant only through the rule of its own species. |
 

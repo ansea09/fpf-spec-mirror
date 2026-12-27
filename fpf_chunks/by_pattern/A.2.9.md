@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.9.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
-line_start: 9660
-line_end: 10100
+line_start: 9948
+line_end: 10388
 dependencies:
   - "A.10"
   - "A.13"
@@ -137,7 +137,7 @@ For example, a museum registrar can approve a loan before the conservator has cl
 
 To find out where the recipient got the rule, go back to the first choice it could have changed. Recover the message as it reached the recipient then, what the recipient already knew and what they used. The recipient might have applied a supplied rule, recognized a use for a familiar rule or devised one from the facts. A later success can leave all three accounts open. The same holds when you return to your own notes (A.15.8:4.2.1). If the question concerns a reusable method, use A.3.1.DR for a method proposed in documentation and A.3.1.MR for what the evidence of performance supports. C.39:4.3.4 and C.40:4.2 show how to investigate the first new proposal.
 
-**What if an instruction changes while work continues?** Establish when the change took effect, when the performer could have learned of it and what reached the performer before the last opportunity to act (C.27.RTA). If notice could arrive late, can the performer still act in a way that meets every version that could be in force? If the choice depends on which version applies, can the performer find out and respond in time? If neither is possible, reconsider the work or the rule for when changes take effect. To assess a reminder, include occasions when none came. Did the recipient already intend to check, did they remember what to check, and did the check still leave time to respond (C.44)?
+**What if an instruction changes while work continues?** Establish when the change took effect and when the performer could have learned of it. What actually reached them, and when? At each opportunity to act, which information could they use in time (C.27.RTA)? If notice could arrive late, can the performer still act in a way that meets every version that could be in force? If the choice depends on which version applies, can the performer find out and respond in time? If neither is possible, reconsider the work or the rule for when changes take effect. To assess a reminder, include occasions when none came. Did the recipient already intend to check, did they remember what to check, and did the check still leave time to respond (C.44)?
 
 Find a feasible repair. Would changing the wording still leave the recipient without access, time or preparation? Address the obstacles together and check the intended use again. If it remains blocked, say why. Judge earlier communicative Work against the use stated for that occurrence. A revised use applies to later communication or to a separately named reevaluation; it does not turn the earlier response into achievement of the earlier declared use. Authority, consent, permission, and ethical or institutional admissibility remain separate questions.
 

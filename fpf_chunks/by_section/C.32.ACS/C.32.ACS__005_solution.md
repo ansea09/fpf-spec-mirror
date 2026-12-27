@@ -6,12 +6,12 @@ section_id: "C.32.ACS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:4 — Solution"
-line_start: 83756
-line_end: 83824
+line_start: 88154
+line_end: 88224
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,7 +55,7 @@ Construct or reuse criteria from the project improvement question, architecture 
 
 `ArchitectureCharacteristicCriteriaSet@Project` is a C.32.ACS-local project working record: it holds criteria-row references and use classifications for improvement work. Each `draftProjectCriteriaRows` entry is another local record form, not the referenced `U.Characteristic`, Q-Bundle slot, scale, predicate, measurement result, eval program, or eval result. The set and rows create no new `U.*` kind and replace none of those objects.
 
-A characteristic matters to an architecture decision when it can admit or exclude a design, distinguish eligible designs, or protect a result at risk. The same constraint can reject every candidate examined. A 10 A limit rules out two designs that each require 12 A, even though their current demands are equal. Conversely, a fixed interface can leave only one permitted design to check. Identify the bearer, conditions and architectural dependence. A proposed change in a characteristic needs grounds in that dependence before it can count as a gain.
+A criterion can exclude a design, distinguish eligible designs or protect a result at risk. It can still matter when every candidate fails or when other constraints leave only one design to check. Identify the bearer, conditions and architectural dependence. How could changing the arrangement affect this characteristic? What else might the same change affect? Follow the consequences into use before claiming an improvement ([§5](https://fpf.tools/C.32.ACS:5)).
 
 A C.25 Q-Bundle is the structured form for a composite quality family. A scale row binds one characteristic or Q-Bundle slot to a bearer, scale form, use class, and receiving use. A row whose scale form exposes exception growth, interface variation, or another scale-sensitive characteristic remains a criterion row; a preference between architecture alternatives over a declared scale window is a separate `C.31.ASAP` claim. An architecture-characteristic eval program belongs to `C.32.ACE`; it frames evaluation of one declared row, coupled rows, Q-Bundle slots, or C.32 candidate palettes while each typed result remains under the pattern that defines and tests that result.
 
@@ -64,22 +64,24 @@ A C.25 Q-Bundle is the structured form for a composite quality family. A scale r
 Work in this order:
 
 1. Name the described holon, architecture use, and improvement cycle or one-pass eval use. Connect the receiving role and situation to a needed result, the quality that matters, the structures or binding constraints that determine it, and an observation, justified bound or existing result that can answer the criterion. Keep a Method, its description, a performed Work occurrence and the performing System distinct when choosing that bearer. For every admitted row, bind the claim scope and relevant context slices, effective reference scheme and applicable plane, with any qualification or evaluation window required by the criterion or receiving use. Preserve every declared slice selector. A proposed row can retain a missing binding as an explicit question until admission. Designate a selected A.1.1 `BoundedModelUseStructure` only when it independently changes that row's interpretation.
+
+   **Where does the limit come from?** Work back from the result needed in use. Vary what the proposed design contributes, keeping dependencies intact. Which values still allow that result with the other contributions? For a guarantee cover the promised range. Use a limiting combination only when it bounds the others. If the boundary depends on another property, keep that [relation](https://fpf.tools/C.25:4.4) in the criterion. Test both properties when a change that helps one could harm the other.
 2. Use C.32.HCS when a family starting point is needed. Directly recoverable project pressure or adequate existing criteria can supply the starting point. Source catalogues supply possible heads whose project bindings need examination.
 3. Build draft project criteria rows. There may be dozens of draft rows when broad scanning is needed, but each row must have a possible bearer, use reason, and pattern for the next question.
 4. For each source or starter head, decide whether it is one architecture characteristic, one C.25 Q-Bundle, one Q-Bundle slot, or only source vocabulary.
-5. Narrow the optimization indicators where this preserves the choice. Could alternatives agree on the retained rows and still change order under an applicable preference? Could dropping a row reverse a trade-off? Preserve those distinctions, every binding constraint and the necessary guardrails. Three to five indicators can be a starting point for discussion.
+5. Narrow the optimization indicators where this preserves the choice. Could alternatives agree on the retained rows and still change order under an applicable preference? Could dropping a row reverse a trade-off? Preserve those distinctions, every binding constraint and the necessary guardrails. When dropping several rows, repeat the comparison with earlier omissions still in force.
 6. Classify remaining admitted rows as `monitoredGuardrail` or `contextOnly`. A guardrail protects a binding condition or guards against a loss caused by optimizing another row; a context-only row helps interpretation but does not drive optimization now.
 7. Bind each admitted row to its bearer or selected structure, scale form, applicable polarity, current reading or no-reading reason and receiving use. Examine material proxy risk and protect the characteristics or constraints it could compromise. Add a source-return condition when returning to omitted source detail can change that use.
-8. Reference `C.32.ACE` only after the row exists and an eval program is needed for current characterization, candidate comparison, monitoring, or preparing inputs for `A.19.SelectorMechanism`.
+8. Which observations can answer several of these questions? Compare the effort of obtaining and renewing the evidence for the set, allowing for shared data. Keep an unanswered criterion visible if the affordable observations miss the distinction it needs. Use [C.32.ACE](https://fpf.tools/C.32.ACE:4) to develop an evaluation for the declared rows, including inputs to `A.19.SelectorMechanism`.
 9. Reopen the criteria set when the holon family changes, a B.2 whole reidentification changes the bearer, a guardrail degrades, an eval program no longer fits its use conditions, including a parity frame when the inference relies on one, or the source-currentness relation changes the acceptable trade-off.
 
 #### C.32.ACS:4.3 - Row use classes
 
-Use `optimizationIndicator` when the quantity guides a proposed change or distinguishes eligible alternatives under the current preference (§4, step 5).
+Use `optimizationIndicator` when the quantity guides a proposed change or distinguishes eligible alternatives under the current preference (§4.2, step 5).
 
 Use `monitoredGuardrail` when the row protects a binding condition or guards against a loss caused by optimizing another row. Guardrails can have readings and eval results, but they do not define the cycle's optimization direction.
 
-One quantity can serve both decisions. If the service must respond within 100 ms and faster service is preferable among qualifying designs, use one row for admission and a second for the preference, with the same applicable latency measure. A lower price cannot compensate for breaching the hard limit. Identify whether that limit applies to every request, to a specified proportion or to the declared aggregate.
+When one quantity serves both purposes, give the binding condition and the preference separate rows. Apply the limit to the unit it governs. Does it concern every use, a specified proportion of uses or an aggregate? For selection, apply the preference among qualifying designs ([§5](https://fpf.tools/C.32.ACS:5)).
 
 Use `contextOnly` when the row helps interpretation but should not drive improvement, comparison, or selection in the current cycle.
 

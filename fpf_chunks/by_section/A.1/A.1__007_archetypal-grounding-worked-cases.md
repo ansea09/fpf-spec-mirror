@@ -6,12 +6,12 @@ section_id: "A.1:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__007_archetypal-grounding-worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:5 — Archetypal Grounding (Worked Cases)"
-line_start: 3159
-line_end: 3228
+line_start: 3287
+line_end: 3364
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -32,6 +32,14 @@ dependencies:
   - "E.24.UK"
   - "G.11"
 keywords:
+  - "U.Discipline"
+  - "U.Episteme"
+  - "U.Method"
+  - "U.System"
+  - "U.Work"
+  - "boundary crossing"
+  - "delimitation"
+  - "identity"
 ---
 
 ### A.1:5 - Archetypal Grounding (Worked Cases)
@@ -57,13 +65,17 @@ For the larger-assembly test, `CW-Install-1` is the case's governed plant-instal
 
 These facts supply one larger-assembly witness: CW-Install-1's conditions are satisfied and its construction preserves the pump as a constituent. Together with the identified candidate, components, assembly, reidentification rule, response of the whole, and acting eligibility, they establish the A.1 criterion for this illustrative `U.System` case. A classification evaluation given these inputs returns `true`; a separate C.2.1 assertion may state that result.
 
-The candidate-side facts and the available evaluation inputs remain distinct. If the mass fact is withheld and no other input resolves the compatibility question, evaluation returns `unknown`; withholding that fact changes neither the pump nor whether the criterion holds. Replacing S37 by the specified S38 preserves Pump #37 through the admitted maintenance phase. Replacing C37 instead requires identifying the resulting assembly as another candidate under this case's rule.
+Withhold the mass. If no other input settles compatibility and the facts still admit both answers about compatibility with any larger assembly, evaluation returns `unknown`. The pump has not changed. Now suppose only two configurations remain possible, one weighing 35 kg and the other 45 kg. Both available supports fit the known mounting pattern. One works only for loads of 30–40 kg and the other only for 40–50 kg. Both matched installations meet all remaining conditions. We can establish condition 6 before weighing the pump. If we can order only one support, we must distinguish the two masses before ordering ([§4.2.1](https://fpf.tools/A.1:4.2.1)).
+
+Compare two repairs that restore exactly the same flow. Replacing S37 by the specified S38 preserves Pump #37 through the admitted maintenance phase. Replacing C37 ends its identity under this rule. The flow reading cannot settle which pump returned to service ([§4.2](https://fpf.tools/A.1:4.2)).
 
 If the intact candidate instead has a mass of 45 kg, CW-Install-1 cannot supply the sixth component because its support limit is 40 kg. A coupling, load-envelope, or boundary-interface violation likewise defeats that installation rule even when the drawing and rule-description episteme are current. Failure of this one rule does not settle the existential larger-assembly condition: the candidate fails that component only if none of the governed larger-assembly constructions has conditions satisfied by its actual facts. Evaluation returns `false` when its inputs determine that failure, and `unknown` when the searched methods or available facts do not settle it. Renaming or republishing the cited criterion pattern does not change Pump #37 or those facts; any change to the episteme's designation, edition, or currentness remains separately governed.
 
 Separate direct relations then state that Pump #37 fills the holder-system slot of its cooling-water circulation `U.SystemRoleAssignment`, has a flow-rate capability envelope, and participates in the water-moving transformation.
 
 A separate inspection account may identify `WO-1842 : U.Work`, but the cooling-water assignment does not make Pump #37 its performer: the inspector System must have its own A.13 core, the Work must be independently admitted under A.15.1, and F.6 is added only if that account needs precise assignment-bound attribution through the inspector's same obtaining assignment. Pump #37 remains the inspected or participating subject unless another direct performer basis establishes otherwise.
+
+**Does the overhaul include inspecting the seal?** Suppose the overhaul Method requires the seal-inspection Method and uses its finding to decide whether to replace S37. This makes inspection a submethod under [§4.3](https://fpf.tools/A.1:4.3). The crew opened the pump and called the inspector for that step. Under the overhaul procedure the inspector examined S37, repeated a doubtful reading at the crew’s request and gave the finding the crew used. The inspection made up the seal check in this overhaul. The same finding could have come from a separate job running at the same time. Now change the procedure. It calls only for consulting an existing inspection report. The crew reads yesterday’s finding and makes the same replacement. Consulting the report now belongs to the procedure. If yesterday’s inspection was a separate job, it remains separate even when the crew could not have decided without its result ([B.1.5.EW §4.2](https://fpf.tools/B.1.5.EW:4.2)).
 
 No omnibus participation or candidate-classification relation is added. The pump can have selected structures; its maintenance model may participate in a separately selected `BoundedModelUseStructure`, but that structure neither identifies the pump nor makes it a holon.
 
@@ -82,6 +94,8 @@ For a theory, supply the constituent identities and an independently obtaining d
 
 A system under a `U.SystemRoleAssignment` may explain, publish, compare or use this episteme. Use the applicable Work and relation patterns to establish each act separately from the assignment. If a revision changes the claim content, identify the resulting episteme under C.2.1 and test any edition relation separately. Reprinting the same claims with the same meaning on different pages can leave the theory intact.
 
+**What entered the larger account?** A table can give just the ratio ¼. A worked explanation can include the entire argument for that ratio. Suppose the selected edition also specifies how to combine the pulls of several bodies. The argument about two masses can leave that claim out. Can we recover that rule and its conditions from the part included in the larger account? Compare [the entire set of claims and their connections](https://fpf.tools/C.2.1:4.1.1). Suppose a wider explanation of mechanics uses this complete treatment as its account of gravitation. Within that account the claims, their subject and the way the terms refer to that subject all remain the same. If the rule for composing the wider explanation makes that account a constituent, the selected theory enters intact. Apply [§4.2.1](https://fpf.tools/A.1:4.2.1) separately to the argument and to the theory.
+
 #### A.1:5.3 - Fleet As Collection Or Acting Collective
 
 A fleet register supports the claim that a vehicle belongs to the fleet only under its registration rule. In the register-only case the fleet is not thereby established as a holon: no vehicle-to-whole assembly or composition-grounded characteristic is claimed. Fleet availability is a separate collection characteristic. A fleet-coordination organization that coordinates vehicles, drivers, rules, and Work can be an acting collective `U.System` only after all six A.1 components, including its constructive relations and assembly, have been recovered.
@@ -98,9 +112,11 @@ Who chose the feed? A machinist could have set it or used a program in which som
 
 #### A.1:5.5 - Stop Before A Whole Is Constructed
 
+For [§4.1](https://fpf.tools/A.1:4.1) the workshop can already point to the pallet, a component number, a batch, a reading, a clause in the purchase order, the order itself or a claim about delivery. A reference settles which item the workshop means. What would it take to claim an assembly?
+
 A pallet holding an unconnected pump, motor, baseframe, and manifold is a collection of entities. The list and physical proximity do not supply the fastening, coupling, enclosure, connection, assembly, or reidentification facts needed to recognize a skid holon. A construction drawing is an episteme about a possible assembly.
 
-A selected `BoundedModelUseStructure` may organize model-applicability, delimitation, maintenance, and crossing relations for an engineering use. It remains dependent `U.Structure`; selecting it, naming it, or drawing it supplies no part relations, characteristic of the whole, acting eligibility, or B.2 whole reidentification.
+For an engineering decision, a selected `BoundedModelUseStructure` can bring together a model’s applicability, its actual use and the coherence of an expression with that model ([A.1.1 §4.2](https://fpf.tools/A.1.1:4.2)). Account separately for maintaining the model and for crossings between such structures. It remains a dependent `U.Structure`. Selecting, naming or drawing it establishes no part relations, characteristic of the whole, eligibility to act or B.2 whole reidentification.
 
 Mounting, wiring, and fluid-connection changes may each be `U.Transformation` occurrences. Their participation in one work episode or one flow description does not identify a composite transformation. Without a direct transformation-composition governor, retain the separate changes and stop before transformation parthood, composite identity, or A.1 holon recognition. This stop does not say that the changes are atomic or have no finer parts.
 

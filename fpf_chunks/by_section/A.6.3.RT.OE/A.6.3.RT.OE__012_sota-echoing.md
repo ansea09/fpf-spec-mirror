@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:11 — SoTA-Echoing"
-line_start: 21578
-line_end: 21609
+line_start: 22551
+line_end: 22582
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -28,7 +28,7 @@ keywords:
 
 **Practice question and selected answer.** How can available content be made usable in a notation for an operation? Prepare the participating parts, their common relations and a workable reference; try the subject operation and repair the expression.
 
-**When maintaining the expression (§4.5)** adapt the distinction between a dependency known beforehand and one discovered during the work ([Mokhov, Mitchell and Peyton Jones](https://simon.peytonjones.org/assets/pdfs/build-systems-jfp.pdf)). Ask when updating has the effect of a fresh computation ([Acar, Blume and Donham](https://arxiv.org/abs/1106.0478)). A fresh derivation need not recover the original evidence.
+**Which correction could matter next?** We **adapt** the distinction between dependencies known beforehand and those discovered while computing ([Mokhov, Mitchell and Peyton Jones, §§2.2, 3.5](https://simon.peytonjones.org/assets/pdfs/build-systems-jfp.pdf)). Updating only the sources named last time can miss a new one. In §4.5 we recover the selection itself. Checking it costs work even when the answer stays the same (§5.6). [Acar, Blume and Donham, §3, Theorems 1–2](https://arxiv.org/abs/1106.0478) establish consistency and correctness for their computation model. We **adapt** the comparison with a fresh evaluation and give grounds for the finite case here. Revisit the comparison if the user needs effects of performing the work, which path was taken or the evidence originally available.
 
 **A comparison for the phrase/cycle use.** Consider a performer who knows the syllable-duration and hand-cycle conventions of :5.3 but still needs to locate the cycle boundaries within this phrase. Pulse-labelled syllables and a joint phrase/cycle expression are both available under the same pulse, duration assignments and six-pulse preparation. The compact syllable notation preserves the phrase and its durations; the performer must derive where the cycle boundaries occur. The joint expression adds the three boundary cues developed in :5.3: hold the first group's `ki` at pulse 12, begin the second group's `ṭa` at 24 and complete the final syllable as the next cycle begins at 36.
 
@@ -36,7 +36,7 @@ Choose those additional cues when locating that relation is the current difficul
 
 **Adapt** Nelson's comparison of verbal instructions, pulse annotations and joint phrase/tāḷa notation (printed p. 17). It supplies the preparation-sensitive choice, rather than a measured universal improvement. The comparison governs the shared-reference operation in :4.3, the interpretation check in :4.4, the boundary cues in :5.3 and the sufficient-stop rule in :4.6.
 
-**Scope and the work done by a representation.** [The Stanford Encyclopedia of Philosophy entry on ambiguity](https://plato.stanford.edu/entries/ambiguity/) discusses scope readings. **Adapt** the contrast between readings in §4.1 to discover which choices can vary. [Zhang and Norman, *Representations in Distributed Cognitive Tasks*](https://pages.ucsd.edu/~scoulson/203/zhang.pdf) vary the distribution of rules between internal and external representations. **Use** that distinction in §4.5 to ask which part of an operation the arrangement now supplies. Establish the effect on a particular practitioner from their use of the arrangement.
+**Scope and the work done by a representation.** [The Stanford Encyclopedia of Philosophy entry on ambiguity](https://plato.stanford.edu/entries/ambiguity/) discusses scope readings. **Adapt** the contrast between readings in §§4.1 and 5.5 to discover which choices can vary. [Zhang and Norman, *Representations in Distributed Cognitive Tasks*](https://pages.ucsd.edu/~scoulson/203/zhang.pdf) vary the distribution of rules between internal and external representations. **Use** that distinction in §4.5 to ask which part of an operation the arrangement now supplies. Establish the effect on a particular practitioner from their use of the arrangement.
 
 **Prepared parts and fruitful combination.** Danielle Macbeth's [“Seeing How It Goes: Paper-and-Pencil Reasoning in Mathematical Practice”](https://doi.org/10.1093/philmat/nkr006) (2011, pp. 16-18 and 36-42) analyzes geometric regrouping and preparation of expressions for combining content. **Adapt** the shared-part and preparation operations in :4.2-4.5. The Euclidean case develops her account of a segment used as a radius and as a triangle side. Her historical-philosophical comparison motivates these operations; it supplies neither a universal notation-design procedure nor a measured effect for the present Method.
 
@@ -50,7 +50,7 @@ David Kirsh's [analysis of external representations in problem solving](https://
 
 The sufficient existing log remains the lower-burden alternative when it already supports the same operation.
 
-For §4.3.1, the [RDF distinction between a graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) and [Rendel and Ostermann on printing and parsing](https://www.informatik.uni-marburg.de/~rendel/unparse/rendel10invertible.pdf) support comparing what can be reconstructed with what was expressed. [From Graph to Text and Back (2026)](https://aclanthology.org/2026.acl-industry.140/) uses graph recovery as a check on generated accounts. To explain a method, also try different operations on that same graph. The example uses [backward induction](https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/mit14_126_s24_lecture_2_refinements.pdf#page=9) under perfect information.
+For §4.3.1, the [RDF distinction between a graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) and [Rendel and Ostermann on printing and parsing](https://www.informatik.uni-marburg.de/~rendel/unparse/rendel10invertible.pdf) support comparing what can be reconstructed with what was expressed. [From Graph to Text and Back (2026)](https://aclanthology.org/2026.acl-industry.140/) uses graph recovery as a check on generated accounts. To explain a method, also try different operations on that same graph. The example in §5.7 uses [backward induction](https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/mit14_126_s24_lecture_2_refinements.pdf#page=9) under perfect information.
 
 [Recent Trends in Inverse Rendering (2026)](https://doi.org/10.1111/cgf.70592) discusses different scenes consistent with a single image and the use of additional observations. [eRST](https://aclanthology.org/2025.cl-1.3/) and [DM Doppelgangers (2026)](https://aclanthology.org/2026.codi-1.6/) distinguish discourse relations from explicit or inferred ways to signal them. Across these practices ask which readings a form permits and what would distinguish them. The means of distinguishing them differ. A syntax rule can settle a grouping. To establish what lies behind an occluding surface you may need another observation. For a reader's actual use, check what the reader could recover under the conditions of that use (C.2.8).
 

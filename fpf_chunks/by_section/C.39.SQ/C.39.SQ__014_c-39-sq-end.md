@@ -6,12 +6,12 @@ section_id: "C.39.SQ:End"
 section_title: "C.39.SQ:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__014_c-39-sq-end.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:End — C.39.SQ:End"
-line_start: 91536
-line_end: 91537
+line_start: 98294
+line_end: 98295
 dependencies:
   - "A.19.ECS"
   - "C.16"

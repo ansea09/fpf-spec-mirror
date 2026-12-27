@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.A.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
-line_start: 59974
-line_end: 60490
+line_start: 62321
+line_end: 62839
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -128,7 +128,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **What is promised at the join?** To accept every permitted output, establish compatibility over the whole promised output domain. A proof for one batch covers that batch. Restricting a universal claim (§4.1) uses the other direction. Scope widening cannot fix a mismatch. Declaration compatibility alone classifies no actual output.
 
-A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3). For acceptance of actual work match what was due to what was produced (Annex C §C.2).
+**Could the join lose a result?** A filter can make every forwarded output acceptable by [forwarding nothing](https://fpf.tools/C.3.A:9) (E3). Start with what is due for each required input. Work back from that result through B to what A must supply and by when. Include rejection, delay and rework. For feasibility exhibit a permitted execution that gets there. For a guarantee, consider each possible outcome at each choice. Which responses can still secure delivery? Where the participant making that choice cannot yet distinguish the outcomes, retain a response available to them that works across those cases. Include the time, authority and means to use it. For several decision makers, check their rules together on the information each will have in time. For simultaneous results, check the joint use of resources ([C.43 §4.3](https://fpf.tools/C.43:4.3)). At the first unmet condition return to the choice that could still change it. For acceptance match what was due to what was actually produced (Annex C §C.2).
 
 #### C.3.A:4.4 - Guard_MaskedUse — exact RoleMask use
 
@@ -392,7 +392,7 @@ A matrix can make declarations and slices jointly inspectable. A sufficient ordi
 | --- | --- | --- |
 | exact signature editions of kinds or subkinds, or RoleMask editions | exact slices with all declared selectors, including versions and any `Gamma_time` | actual candidates and §3 results where relevant, evidence units, support relations, freshness, bridge and assertion references, receiving use |
 
-A proof of a universal claim may stay at declaration level. For tests and monitoring identify the candidates actually exercised. An empty cell alone tells you neither what was tested nor the outcome.
+A proof of a universal claim may stay at declaration level. For tests and monitoring identify the candidates actually exercised. Work back from a possible in-scope failure. Would selection include that case, would the observation reveal the failure and would it reach the recipient assessing the claim? If the failure could go unnoticed at any stage, check whether the same set of passing reports could still reach that recipient. If so, those reports cannot rule out the failure. To extend a result to unexamined cases, establish why the relevant property must carry over or limit the conclusion. For a statistical estimate justify the population and sampling assumptions separately. An empty cell alone tells you neither what was tested nor the outcome.
 
 
 
@@ -488,7 +488,9 @@ Apply A.13 when the claim concerns scale-free agency. If the receiving use also 
 
 Method–Work use has two different boundaries.
 
-**Prospective entry.** Check whether the holder's capability, method, `U.WorkPlan`, JobSlice and inputs support starting. Keep the actual ability distinct from statements and currentness assessments about it. Fit, plan, slice and entry decision are separate. None establishes performance.
+**Prospective entry.** Check whether the holder's capability, method, `U.WorkPlan`, JobSlice and inputs support starting. Distinguish the ability itself from statements about it and assessments of their currency. The entry decision concerns the proposed execution. The work of preparing and revising the plan may already have occurred.
+
+During planning, use §4.3 to project what the proposed execution would require of others and what it could prevent. Return any threatened obligation and its grounds while the responsible participant can still change the proposal ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). If that exchange itself commits resources, include the commitment when reassessing entry. Establish any work already set in motion on its own grounds.
 
 **Actual result or acceptance.** Identify `W : U.Work` under A.15.1 as an independently grounded, dated 4D occurrence. Distinguish W from its kind and from a log or assurance episteme whose content designates W.
 
@@ -500,7 +502,7 @@ A conforming Method–Work check SHALL:
 4. for every actual input candidate and, after execution, every actual output candidate relied on, check admissibility and evaluate the four-input judgment under its pinned expected declaration only when admissible, preserving all three values;
 5. use exact RoleMask declarations and masked judgments when procedural tailoring is used;
 6. apply any justified bridge consequence to R, then check capability measures, qualification/currentness, and fit as separately governed predicates before deciding entry or acceptance;
-7. before execution, return only an entry disposition and keep W absent;
+7. for prospective entry, return only the entry disposition for the proposed execution and keep W absent. Account separately for the forecast and any work already done.
 8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to all obligations in step 1, including any required input-to-result relation. A check confined to submitted outputs can pass even when a required result is absent (§4.3);
 9. keep W, inputs, outputs, JobSlice, capability, plan, logs, and assertions distinct; and
 10. refuse the affected use when a requirement fails or remains unestablished. Preserve the actual finding (E-04).

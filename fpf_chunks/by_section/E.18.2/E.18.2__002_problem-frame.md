@@ -6,12 +6,12 @@ section_id: "E.18.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:1 — Problem frame"
-line_start: 126049
-line_end: 126099
+line_start: 135862
+line_end: 135912
 dependencies:
   - "A.10"
   - "A.15"
@@ -84,6 +84,6 @@ The practitioner can tell which inferences the mathematical expression supports.
 - one A.22-selected CGUS whose E.18.3 qualification uses an independently identified E.18 substrate is the EntityOfConcern; use `E.18.3`;
 - one bounded transformation is the EntityOfConcern; use `A.3.4`;
 - the claim is general mathematical-lens adequacy outside transformation-flow structures; use `C.29`;
-- the claim is a publication face or view publication; use `E.17` and the relevant view or architecture-description pattern;
+- the question concerns the publication form, how the expression is presented to a reader or the publication of a view. Use `E.17` and the relevant view or architecture-description pattern;
 - the claim is work planning, performed work, evidence, assurance, gate fit, gate decision, release, decision, or architecture adequacy; use the applicable row in §4.4 and keep the plan, Work, evidence relation, assurance result, gate result, release claim, choice, or architecture result returned there.
 

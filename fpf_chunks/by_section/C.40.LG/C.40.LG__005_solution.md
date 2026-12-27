@@ -1,0 +1,113 @@
+---
+chunk_kind: "child"
+pattern_id: "C.40.LG"
+pattern_title: "Establish What Learning Would Add"
+section_id: "C.40.LG:4"
+section_title: "Solution"
+source_path: "FPF-Spec.md"
+output_path: "by_section/C.40.LG/C.40.LG__005_solution.md"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+heading_path:
+  - "C.40.LG — Establish What Learning Would Add"
+  - "C.40.LG:4 — Solution"
+line_start: 106643
+line_end: 106735
+dependencies:
+  - "C.40"
+  - "C.40.JD"
+keywords:
+---
+
+### C.40.LG:4 - Solution
+
+*Who must obtain what again? → What can we provide once? → Which new demands defeat it together? → Would a different design, observation or operation suffice? → Who can learn what is missing? → What can we pass on? → What must we find out before giving up the means of trying? → What gain remains? → Which change would send us back to the design or the test?*
+
+#### C.40.LG:4.1 - Name what would change for whom
+
+Work back from the next use. To [repeat a transformation](https://fpf.tools/PHY.3:4.1), what must the equipment still be able to do afterwards? Can you restore what the operation consumes or alters? You may only need the ability to repeat it. To reproduce the equipment itself, find who can still make and qualify another unit. To change its design, include the choice of what to make and how to check it. To keep developing the way of designing, ask who could change that choice again.
+
+Identify the performer whose learning is at issue and the work they would be able to do as a result. Include when they must do it and with what support. What could they do at the start? What experience could change how they do it? Look for a resulting change they can use on a later decision. The interval may be as short as the time between two choices in one job. When the claim concerns learning a relation, name what would count as using it under a change of conditions.
+
+Separate three proposals. Is the gain from **finding out** which conditions hold, **acquiring a way** to use those conditions to design, or **keeping** a result for later use? If the means and evidence to infer the relation will still be available, repeating the inference can replace storing its result. Count that work each time. Over a finite range of histories, a table prescribing the same actions could agree with the inference on every job. The actions alone would not distinguish the two. Check which evidence the performer actually used, what they retained and how they obtained the next answer (§5.2).
+
+#### C.40.LG:4.2 - Find the limit of one preparation
+
+**Give the ready way its best chance.** Try supplying the design. Then try a rule for choosing from a range of designs or for computing one from the order. Allow adjustment, search, help, tests and their combinations on the terms actually available to the proposed learner. Count the time to run them. A prepared rule may itself learn. To test the case for learning locally, allow it to use what others have learnt. To ask whether anyone needs to acquire the relation, compare with ways that do without that acquisition anywhere in the work you are considering.
+
+**Can a selector do it?** Find orders that call for different designs and a feature we could obtain in time to choose between them. Try choosing on that evidence, including the cost of obtaining it. How was the rule prepared? Charge for the runs used to learn which design to recommend, including inconclusive ones. Which missing result could change the choice of rule? Try the candidates there first. Where short trials suffice, reserve the longer ones for unresolved comparisons. A time limit can establish lateness without telling us which candidate would eventually give the better result. Return to all orders covered by the promise, including those no one ran.
+
+For a guarantee, take the jobs and conditions covered by the promise. For each demand, keep every preparation that could meet it. Include the equipment, stock and **complete rule for using later information**. Where two courses of events still look the same to a participant when they have to decide, require the same decision in both. If that participant can forget an earlier observation, [link the decisions that must agree again](https://fpf.tools/MMP.16:4.5.1). If you leave several actions open, specify how the participant will choose or establish that any permitted choice works.
+
+Which preparations remain in all the sets? You can install any one of these and follow its rule. Conversely a preparation that guarantees the work has to belong to every set. Choosing different preparations as if the orders were known earlier can turn a failure into an apparent success.
+
+Count shared preparation once. If one job changes what the next can use, take whole sequences as demands. For concurrent orders include their combined load on each shared resource. To supply several sites, include what can be distributed together and any support they can call on at the same time.
+
+**Which promise makes the difference?** First check the original work. With successively stronger requirements keep each earlier one and find where the last common option disappears. If several new demands together defeat every preparation, set aside one addition at a time whenever the rest still defeat them all. For a finite list one pass suffices when the alternatives and conditions stay fixed: a preparation that would work without a particular demand still works after further removals. Every addition left matters to this conflict. A different order of removal can expose another conflict.
+
+For a large class derive a common construction or a limitation shared by all its members. If the only grounds for failure are that the search stopped, say which ways you ruled out. Try [building a rule from the operations already available](https://fpf.tools/C.39:4.3.4.5) before treating a gap in the catalogue as a need to learn.
+
+#### C.40.LG:4.3 - Find where learning could make a difference
+
+Take the conflicting demands back to the choice of design. Relax one restriction at a time to locate the difficulty. Restore the actual conditions before concluding that a repair works.
+
+- **Could any design do the job?** Give the designer exact knowledge of the conditions in time. If no design in reach can work even then, better recognition alone will not help. Which constraint excludes the last candidate? Change the construction, the means of making it or the requirement. Distinguish the limits of the proposed designs from a [physical limit on an entire class](https://fpf.tools/PHY.3:4.2).
+- **Could the performer obtain that design?** Hand over a suitable design. Can the recipient build, check and use it? If so, take back the answer but supply the way of deriving it. Where would the derivation run out of time, skill or resources? Could an earlier calculation, a prepared tool or practice on that operation close the gap?
+- **Which design should they use?** Restore the actual information. For each set of conditions the performer cannot distinguish, look for one design that works throughout. If every set admits a choice, check that the choices can be made together. If a set admits none, try [making one design serve it](https://fpf.tools/C.39.INV:4.4), splitting it by an accessible observation or preparing the missing step while the difference can still be seen.
+
+A performer may learn to recognise when a familiar design will do, or to generate a design they could not obtain before. To separate their contributions, make the condition known and compare the ways of designing. Then supply the way of designing and compare ways of recognising the condition. If recognition and generation must change together, test their combination. A design tolerant of a wider range can eliminate the need to recognise the condition at all.
+
+**Did the performer recognise a familiar task or learn a new correspondence?** Keep the presentation, inputs and available answers alike, but change which answers go with which inputs in the demonstrations. Choose a further use on which the possible correspondences require different decisions. Make sure the demonstrations distinguish them without supplying the answer to that use. Then keep the correspondence and change the cues to familiarity. Compare the combinations too. A familiar cue can help use the demonstrations or lead the performer to disregard them. Check which correspondences prior experience could already supply.
+
+What changed between decisions? A recurrent network can adapt through its changing state with the same trained weights. Where possible compare retaining the intervening experience with returning to the same prepared start, keeping other information and opportunities alike. A difference can reveal reliance on that experience. It need not identify how the answer was obtained (§5.2).
+
+Follow the proposed change back to §4.2. Did it make one preparation possible for the whole promise, or only remove the conflict you started with? Check whether the trial that promises the missing fact leaves the means to use it (§5.1).
+
+#### C.40.LG:4.4 - Could one workshop learn for all?
+
+Start with a capability that a workshop has already acquired. What can that workshop now do again without further learning? Whose learning would we save by passing the capability on? Can the recipients obtain every required result under all the intended conditions without having to acquire that ability themselves? If the acquisition in question is the operator’s, the supplied tool may still learn locally. Include what that takes. Can you supply the capability, with [what it still needs to work](https://fpf.tools/C.22.1:7.1), to all the recipients within the allowance? If so, compare this ready alternative with local learning by the recipients (§4.6), including who will be able to revise the rule.
+
+If the first workshop has yet to learn, a single possible successful outcome gives only a conditional alternative. For a guarantee from the start, include every possible outcome of training. What could you supply or do instead in each case, with what you would then know and have left?
+
+That each site can learn locally does not establish that one site can supply the others. Locate the failed condition.
+
+- If different sites require different settings, could you supply a range of settings and a way of choosing? Can someone tell which one to send before dispatch? If only the site can tell, would a measurement and the supplied rule suffice?
+- If the trial itself adjusts the local equipment, sending the reading leaves that adjustment to be made. Could a prepared part or a local operation do it?
+- If a skill cannot travel with the instructions, can the skilled performer serve several sites? When demands overlap, check that the same service can meet them together. Otherwise compare changing the work with enabling local performers to acquire the skill.
+
+**What can still be done before the difference disappears?** Find the first choice that needs an early fact and a later input. While the fact is accessible, [prepare a rule for the remaining choice](https://fpf.tools/C.39:4.3.4.4). For each later input keep a response that works in every situation still possible with that fact and input. If several responses will do or preparation changes which one works, [design the preparation and rule together](https://fpf.tools/C.39:4.3.4.13). Can one arrangement implement all those responses? Install it where it will act on the right job, with permission and in time.
+
+Which earlier situations could share a message? Combine them at each later input and seek a common response. Check the entire group. Different pairs can share different responses without one working for all. An installed setting can carry the difference even with the same spoken message. Look at everything the recipient can use. See §5.1.
+
+#### C.40.LG:4.5 - Choose what to learn and keep before the trial
+
+Work back from the choices that the available evidence still leaves in conflict. Which results of a trial could leave a common response in each remaining group? Include the time, stock, changes in the subject and permissions left by the trial. An observation can be useful by enabling a further trial. Where would the means to repeat it come from? If you both test and design, [which trial leaves you a way to fill every possible order](https://fpf.tools/Foundational.Reference:7.5)?
+
+If the designer will see only your report and the order, [choose the tests and what to report together](https://fpf.tools/MMP.16:4.5.1). Agree in advance how to choose a design from each such pair. Before the order arrives you can stop when **one report you can send now** will work for every possible order and every condition still consistent with that order and what you know. For a bounded number of tests work back from zero, when a sufficient report is essential. If you cannot stop, try a test you can complete in every remaining case. After each outcome you can distinguish, can you finish with one fewer test under the same agreement? Any successful first test must allow this. If you remember what you knew initially, your choices and what you learnt, you can follow the corresponding continuation. If you might forget, link the decisions that must agree again (§4.2). Compare other agreements before asking for more tests. [Could a different design save a test, or a shorter report cost one?](https://fpf.tools/Foundational.Reference:7.5)
+
+**How much of this experience will still be needed?** For a single future decision try a shorter record and combine the histories the performer can no longer tell apart. Keep one admissible response per group if they can all be implemented. If work continues, a common first action can lead to incompatible later requirements. Ask what the performer will observe after acting, what can then be remembered and which further choices have to agree across histories. Use only the distinctions available to each participant at the time.
+
+- To preserve the comparison of available actions by their consequences, [derive the next retained state](https://fpf.tools/MMP.8.SD:4.3) from the previous one, the action and what can be observed. Check which differences in consequences, including costs, can still matter.
+- To keep **one way of doing the work** through successive revisions, each new request must admit a response that leaves this same possibility again. For a finite set of situations and requests requiring one successful operation per revision, with time and means to read and update the agreed record each time, [work out which records can keep serving](https://fpf.tools/C.39:4.3.4.17). If the writer and the next performer see different things, check what the writer can actually pass on and what the recipient can [reconstruct and change](https://fpf.tools/C.36.RP:4.6.1).
+
+Repeat the comparison with the proposed operation. An optional operation leaves the old guarantee intact if all its conditions survive. To keep an **improvement**, however, retain only responses that achieve it. The old record can now fail: an operation meets the new requirement after one history and fails after another. Conversely a new tool can serve both and spare the distinction. Return to the first affected test before giving up a sample, a record or the means of repeating it.
+
+#### C.40.LG:4.6 - Decide whether to invest in learning
+
+**Show how experience could close the gap.** Which earlier outcomes would change the relation the performer uses, or the operation they can perform? How could they obtain that change? What warrants using it on the later jobs? Follow the performer from the opportunity to learn through to a result they can obtain with the remaining means. If all their evidence still fits situations requiring incompatible responses, processing the same evidence differently cannot by itself guarantee success. Look for an indirect observation, a different construction or another occasion to learn.
+
+**Which contribution earns the gain?** Allow the same initial equipment, records, trials, rights, time and help on both sides. Charge each side for the means it actually uses. In particular, give neither side the result of a costly trial just because it appears in the other side's history. Compare the best ways within the declared limits.
+
+To ask whether learning is **necessary for the gain**, exclude the acquisition in question and let the participants choose all other provisions afresh. Would any feasible combination still secure the gain? If so, compare it with the proposed learning. If none can and the complete proposal succeeds, learning is necessary within those alternatives. Removing it from a fixed plan tests only that plan. Apply the same argument to each provision in question. Two provisions may each be dispensable yet one indispensable when the other is absent. Check what can be omitted together (§5.3).
+
+Keep the arrangements that meet all binding requirements. Compare development effort, delay, performance, cost per use and the ability to revise again. An affordable route to a known design can be the gain.
+
+Where the decision turns on likelihoods, compare [expected consequences](https://fpf.tools/C.11.DUA) even if no arrangement can handle every possible order. What happens on a failure or refusal? Include those consequences. A rare conflict can defeat a guarantee without deciding this comparison. Work back from the expected volume and distribution of orders to where shared preparation would pay.
+
+**How often will the saving recur?** For alternatives meeting the same commitments, compare their costs over the same work and period. Subtract each extra cost of use and support from the work actually saved, in comparable units. Sum the differences over the jobs and compare the sum with the extra preparation cost. A strict advantage requires more than recovering that cost. Include the next preparation whenever the old one stops serving. If jobs interact, compare whole sequences or concurrent loads (§4.2). The cost of a shared operation disappears only when none of its other uses still requires it.
+
+With a fixed extra outlay, a constant positive saving on each qualifying job and no cost difference on the other jobs, divide the outlay by the saving. Equality recovers the outlay. For a strict advantage take the smallest whole number **above** the quotient. How many such jobs could the preparation serve before it must change (§5.3)? An increase in the support charge can put that count beyond the useful life of the preparation. With no positive saving, repetition cannot pay for an extra outlay. Stop comparing when [further inquiry cannot repay its cost](https://fpf.tools/C.11.DUA:4).
+
+If supplying a reading removes the difference, establish how to get it. If supplying an acquired method removes it, ask who still has to acquire it and how often. If training changes what gets selected for later development, trace [what passes to the next generation](https://fpf.tools/C.40.EV:4.3).
+
+A failure of all the ready ways in the stated class rules out only that class. Establish the feasibility and advantage of the proposed learning separately. To say what **was** learnt, follow the available evidence of what the performer could do before, what they experienced and what changed for their subsequent choices. Where the help also changed, [separate its effects](https://fpf.tools/C.40.JD:4.3).
+

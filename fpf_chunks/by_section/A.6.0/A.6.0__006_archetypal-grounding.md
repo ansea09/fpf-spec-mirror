@@ -6,12 +6,12 @@ section_id: "A.6.0:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:5 — Archetypal Grounding"
-line_start: 18394
-line_end: 18469
+line_start: 19243
+line_end: 19322
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -83,7 +83,7 @@ Suppose the original criterion requires the learner’s final diagnosis and choi
 
 **Change which responses count.** Suppose instead that the assessor must judge the first answers in both cases. In each case the learner was free to revise the first answer and could have changed it from wrong to right or from right to wrong. Neither final verdict determines the new result. Look for the first submissions, including any response that a service replaced. If the entry shows only a service’s correction, establish what the learner actually submitted before crediting the learner. A fresh exercise can test performance now. To recover a lost first answer, look for another record of the original attempt.
 
-**For other criteria**, ask which earlier outcomes force an answer under the new rule. For the remaining outcomes, find out whether the missing distinction was ever observed.
+**Would the learner have succeeded without the offer of help?** Even a learner who received no hint might have tackled the problem differently if no hints had been available. The record can settle the delivery question while leaving that prediction open. For the next assessment, decide whether to withhold the offer, preserve the first answers or record the times of delivery. Each serves a different question. For other criteria, [find the earlier findings that force an answer](https://fpf.tools/A.6.0:4.10.1) and check whether anyone observed the remaining differences.
 
 #### A.6.0:5.4 - Formal work: length-indexed zero-vector operation
 
@@ -107,13 +107,17 @@ A comparison result may show that the residual is below the chosen tolerance. Th
 
 Practical payoff: the physical principle remains reusable while the measurement setup, comparator, run decision, and cross-scheme transport can change or fail independently.
 
-#### A.6.0:5.6 - Reduced ordinary-use case
+#### A.6.0:5.6 - Which assignment covered the inspection?
 
-The sentence `During Shift-17, Robot-7 is assigned as inspector through InspectionAssignment-17` is enough for a task that only reports whether the direct `MaintenanceInspectionAssignment` predicate holds for its participants during that episode. Stop there.
+`During Shift-17, Robot-7 is assigned as inspector through InspectionAssignment-17.` When the direct `MaintenanceInspectionAssignment` predicate holds for these participants, this A.2.1 assertion about one occurrence of a species of `U.SystemRoleAssignment` suffices to [report the assignment](https://fpf.tools/A.6.0:4.8).
 
-If a staffing assertion and an F.6 Work-attribution consumer must reuse the same participant meanings and assignment laws, cite that direct species' existing `RelationSignature`.
+If a staffing assertion and an F.6 attribution need the same participant meanings and assignment laws, cite the species’ [RelationSignature](https://fpf.tools/A.6.0:4.3). It declares `HolderSystemSlot` and a local `AssignedSystemRoleKindSlot` with `MaintenanceSystemRoleKindDomain` as ValueKind and `ByValue` as refMode. In this occurrence the holder is `Robot-7` and the assigned-kind value is `InspectorSystemRole`. Supply values for any other participants required by the species. Another assertion can use [the same slots](https://fpf.tools/A.6.0:4.4) with a different holder.
 
-A count of assignments depends on the A.2.1 continuity rule. In A.6.REL §5.1.1 the evidence establishes at least two assignments even though each pair of extracts could concern the same one. To attribute particular inspection work to Robot-7 under `InspectionAssignment-17`, establish the link between that work and that assignment (F.6).
+Does a later roster entry for the same robot and role establish reassignment? With all participants unchanged, look for an interruption. Under A.2.1 a later resumption begins another assignment. A row that merely identifies another assertion leaves continuity open. In [A.6.REL §5.1.1](https://fpf.tools/A.6.REL:5.1.1) the evidence establishes at least two assignments even though each pair of extracts could concern the same one. To attribute particular inspection work to Robot-7 through `InspectionAssignment-17`, establish which assignment covered that work and the link required by F.6.
 
-A roster row that merely points to the assertion settles neither question. Each answer can stop once it supplies what the recipient needs.
+#### A.6.0:5.7 - A validator starts accepting warnings. Could a graph now fail?
+
+Use the December 2026 SHACL draft (§11). Validate a single node against one outer shape. The inner shape has no targets of its own. The outer shape’s sole constraint, `sh:not`, reports a `sh:Violation` if the node conforms to the inner shape. Assume validation completes without a processing failure. Under the default rule a warning makes the inner check fail. The outer shape therefore passes if the inner check produces just one `sh:Warning`. It also passes if the inner result is one `sh:Violation`.
+
+Keep the shapes and data fixed in each case. Now let the engine disallow only `sh:Violation`. This setting applies inside the check too. With the warning alone the node now conforms to the inner shape, so the outer shape fails. With the inner violation the outer shape still passes. An old report showing only the outer pass cannot settle the new judgement. Even the old inner verdict was the same. Recover the severity of the inner result or rerun the revised check on the original data and shapes. [Trace how each result enters the decision](https://fpf.tools/A.6.0:4.10.1).
 

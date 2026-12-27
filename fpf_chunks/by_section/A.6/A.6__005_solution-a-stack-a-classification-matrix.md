@@ -6,12 +6,12 @@ section_id: "A.6:4"
 section_title: "Solution — A stack + a classification matrix"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__005_solution-a-stack-a-classification-matrix.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:4 — Solution — A stack + a classification matrix"
-line_start: 15327
-line_end: 15631
+line_start: 15758
+line_end: 15990
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,12 +58,16 @@ keywords:
 
 ### A.6:4 - Solution — A stack + a classification matrix
 
+*What must someone decide at this boundary? What is defined? What admits the action? Who is bound or entitled to act, and on what grounds? What happened and how could we tell? If a claim changes, who can still rely on what?*
+
 #### A.6:4.1 - What depends on what in the Signature Stack?
 
 The **Signature Stack** arranges boundary claims by their dependence on reusable declarations. To decide what can change, follow the dependencies in both directions.
 
 * From a claim about a particular implementation or observation, find the public declaration it relies on. Which definition, law or condition matters to this use?
 * From a proposed change, find the claims that would need new grounds. An implementation or a way of collecting evidence can change while the declaration stays in force. Check which constraints the replacement must still meet (§4.7).
+
+**Where could a different implementation start?** Pick a constraint that the current implementation observes. Can you trace it to a boundary claim? Consider removing it. Trace the change through every promise that depends on it. Can you meet those terms another way, or would you have to change them? Even if they all hold, a client may rely on a convention the terms leave open. To keep that use working, preserve the convention or find how to adapt the client (§§4.7, 5.2).
 
 The first four positions below classify boundary claims; the final two distinguish their actual subjects and publication uses:
 
@@ -87,7 +91,7 @@ The first four positions below classify boundary claims; the final two distingui
 
 6. **Publication faces.** MVPK selects exact epistemes and publication forms for audience-specific face uses. A selected episteme has `U.View` membership only when E.17.0 conformance to the exact viewpoint episteme obtains; any A.6.3 source-to-receiving construction remains separate. The face designator, publication occurrence, form, rendering, and carrier are not the `U.View`.
 
-When specifying evidence carriers and correlation rules, traces/spans, logs/log records and metric time series provide examples of carrier schemas and join keys. Choose the forms needed by the evidence claim.
+Choose carrier schemas and correlation rules from the evidence the reader needs. Which occurrences must a reader be able to distinguish or join? Recover the conditions under which the keys are assigned, reused and retained. Check their adequacy at the reader’s point of use (§§4.1.1, 5.5).
 
 ##### A.6:4.1.1 - AssuranceLane skeleton (informative)
 
@@ -102,28 +106,17 @@ Minimal content (suggested):
 
 An `AssuranceLane` explains adjudication. Add a new boundary claim to its governing source before using it in that face; a permission-looking claim needs its selected `A6-AW-*` object and basis.
 
-**Example of checking a claim about one request.** In the header example in §4.2, suppose a request register (`Carrier.AuthorizationRecord`) lists each attempt and whether it carried header `X`. Within one trace the register assigns each attempt a distinct `requestId`. The audit log uses the same identifiers. The auditor checks for an entry bearing that pair of identifiers and the required code. The policy’s `D-LOG-1` requires logging `NotAdmissible` for every attempt lacking `X`, even one admitted in error. `D-RET-1` governs retention.
+**What could be missing from every record we inspected?** Derive the population at issue from the conditions that bring the rule into force. Work back before the first selection that could have dropped a case. Use grounds independent of the records under examination to establish which cases arose. Where the population is uncertain, retain the possibilities. For each possible course of events, follow the traces it would produce through recording, combination, retention and access by the decision time. Keep cases with no matching trace. Where matches are ambiguous, fit them together under the actual rules for sharing and duplication. Check the matches jointly. A record that could meet any one of several demands need not meet them together. Establish that at least one account fits the evidence. If none does, resolve the conflict in the records or assumptions before inferring compliance, breach or absence.
 
-```
-AssuranceLane:
-  viewRef: <ViewId>
-  viewpointRef: <ViewpointId>
-  boundaryRef: <BoundaryId>
-  version: <SemVer or revision>
-  evidence:
-    - E: E-OBS-1
-      carrierRefs: [Carrier.AuthorizationRecord, Carrier.AuditLogEntry]
-      measurement:
-        conditions: "on every request lacking header X (A-AC-1)"
-        vantage: "Operator and auditor pipeline"
-        correlation: ["traceId", "requestId"]
-      adjudication:
-        check: "For each attempt lacking X, look for NotAdmissible with the same traceId and requestId."
-        criteriaRef: "D-LOG-1 (apply to the request in E-OBS-1, §4.2)"
-      references: [A-AC-1, D-LOG-1, D-RET-1, Mechanism.AuditObservability]
-```
+**What would the recipient actually see?** Start with the effect or reply owed to that recipient. A transport acknowledgement can confirm delivery yet leave the content wrong. Distinguish the recipient's request from each internal attempt. Determine when the recorder assigns an identifier, which activities it records, which records it selects for export and which arrive intact. An identifier can survive without a recording and a recording without an export. For each aggregation recover the population, interval and operation. Can different underlying observations yield that same summary but different decisions under the claim? If so, obtain observations that distinguish the cases requiring different decisions before that difference becomes inaccessible. If you cannot obtain that distinction in time, limit the conclusion.
 
-Two attempts in one trace could both lack `X` while only one has a log entry. Matching on `traceId` alone would associate the entry with both. Start with all requests lacking the header, including any the system failed to reject. Keep attempts without a match in the comparison. If no entry matches, could sampling, delay or loss explain its absence? Before concluding that the system failed to log the event, show that any such entry would have been visible to the auditor. To claim complete coverage, also establish that the register covers every relevant request.
+**Must the verifier recover the whole distribution?** To check that a value at rank k in increasing order falls strictly below a limit, count the eligible values strictly below that limit. For a valid rank starting at one, the k-th is among them exactly when the count is at least k. For disjoint parts covering the population, add those counts. Add the part sizes too if k depends on the total. Separate values at local ranks may not reveal how many qualify. [What can a service summary establish?](https://fpf.tools/A.6:5.6)
+
+An absent trace rules out an event only when every otherwise possible way for it to occur would have left a trace visible here by now. A duty to record it supplies a test of compliance. The very breach under investigation may explain the silence. If silence leaves different decisions possible, find where the histories differ and when that difference would still be observable. Can the person who must act obtain that distinction in time? Use [C.41.OF §4.1](https://fpf.tools/C.41.OF:4.1) to arrange for it while planning. For a proposed negative finding, see §5.5.
+
+When a trace is present, try each account of its origin still consistent with the evidence. To attribute the trace to a particular event, exclude the alternatives that would make the attribution wrong. To check a requirement over the whole population, ask instead whether every remaining account meets it. If none does, establish where each fails. A violation can be certain even if the affected individual cannot be identified. Where neither conclusion follows, specify the missing observation or limit the claim.
+
+**How many entries must be missing?** Suppose a known set of n events each requires its own entry. All entries actually made in the period are visible, and their number is finite. Each event can account for at most one entry, and each entry can belong to at most one event. Join each event to its possible entries. If these pairings are the only constraints and entries can also be unrelated, find the largest number m of disjoint pairs ([C.39.SMS §4.3.3](https://fpf.tools/C.39.SMS:4.3.3)). At least n − m events lack an entry, since every account induces such pairs. Exactly that many can lack one: use a largest pairing and leave the rest unmatched. Even m = n establishes only possible coverage. To attribute an omission to a particular event, rule out **every** feasible account that supplies its entry. If some records have known origins or several entries go together, enforce those conditions in every account before taking the minimum. See [§5.5](https://fpf.tools/A.6:5.5).
 
 Default placements (quadrant → stack layer / section):
 
@@ -144,7 +137,7 @@ This placement supports change through the dependencies:
 
 #### A.6:4.2 - Boundary Discipline Matrix: classify by A.6.B (the Boundary Norm Square)
 
-A.6.B defines the matrix and cross-quadrant reference rules. Use the following summary to classify a claim and the examples to distinguish a source clause from added case assumptions.
+A.6.B defines the matrix and cross-quadrant reference rules. Apply it first to what the source actually says. Keep any premises you add to settle an ambiguity distinct from those clauses (§§5.5–5.6).
 
 The matrix distinguishes four jobs in a boundary account: defining meaning, declaring admission conditions, stating normative content or a deontic position, and reporting occurrences or evidence. Classify the claim by that job, then recover the conditions that settle it under A.6.B.
 
@@ -152,13 +145,13 @@ A declared admission predicate and its evaluation have separate jobs: the predic
 
 Operational summary (quadrant → canonical claim layer in the stack):
 * **L** (Laws & Definitions) → `Signature.Laws` (truth‑conditional semantics, in‑description)
-* **A** (Admissibility & Gates) → the canonical source of the governing admission rule: `Mechanism.AdmissibilityConditions` for mechanism applications; the applicable profile rule for A.21 gates. A predicate may consume an exact grant or finding selected by `A.6.B:8.4.1`, but it neither creates nor resolves that object.
+* **A** (Admissibility & Gates) → the canonical source of the governing admission rule: `Mechanism.AdmissibilityConditions` for mechanism applications; the applicable profile rule for A.21 gates. A predicate may consume an exact grant or finding selected by `A.6.B:4.5`, but it neither creates nor resolves that object.
 * **D** (Deontics) → generic-prescription or individual-duty A.2.8 claims and `A6-AW-NORM-GRANT`
 * **E** (Work-Effects & Evidence) → actual-occurrence, evaluated-finding, and evidence claims, including the applicable E-side `A6-AW-*` row
 
 Atomicity rule:
 
-If a sentence mixes logical jobs, for example “MUST” plus a gate predicate plus an effect claim, it is **not classifiable** as a single statement. Per **A.6.B**, split it into **atomic** claims so each one has exactly one quadrant and, ideally, an identifier you can reference.
+If a sentence mixes logical jobs, it is **not classifiable** as a single statement. Per **A.6.B**, split it into **atomic** claims so each one has exactly one quadrant and, ideally, an identifier you can reference. Preserve the alternatives, conditions and exceptions governing the parts. When one of several actions would suffice, splitting the descriptions must not make every action obligatory. A split that loses the link between a trigger and its consequence changes the claim.
 
 Micro‑template: **Atomize → Classify → Place → Identify EntityOfConcern → Register when useful**
 
@@ -170,75 +163,21 @@ Micro‑template: **Atomize → Classify → Place → Identify EntityOfConcern 
 
 If a Work or reliance claim lacks its required source, narrow it to what the available source supports or hold the dependent use. A local or reversible use may proceed on its own adequate grounds once its stopping condition is stated.
 
+**What did the source leave open?** For each proposed reading ask which subject, party, act, criterion and time it commits the reader to. Can you change any of these without contradicting the source? Compare the resulting claims for the intended use. Where the answer changes, seek the missing ground. A classification under an added premise is conditional on that premise. A general rule about behaviour does not report any particular occurrence. See the separation of rule, duty and observation in §5.5 and of performance, measurement and enforcement in §5.6.
 
-> **Informative example: mixed → atomic.**
-
-*Before (mixed, not classifiable yet):* “Clients **MUST** include header `X`; otherwise the request is invalid and the system logs `NotAdmissible`.”
-
-*Recovered source clauses:*
-
-* “Clients **MUST** include header `X`.”
-* “If a request lacks header `X`, the request is invalid.”
-* “If a request lacks header `X`, the system logs `NotAdmissible`.”
-
-Recover the intended invalidity/admissibility meaning before fully classifying the second clause. The third clause states a generic logging rule; it reports no particular observed request.
-
-*Additional hypothetical illustration.* Suppose a separate boundary policy defines invalidity here as failure of the entry condition below and adds an implementer duty to the quoted Clients duty. Also suppose the observation stated in `E-OBS-1` occurred in this hypothetical case:
-
-* `A-AC-1` (Quadrant A, Mechanism.AdmissibilityConditions): `hasHeader(req, "X")` is a necessary entry condition.
-* `D-CL-1` (Quadrant D, Norms-and-commitments): “Client implementers **MUST** include header `X` in each request to this boundary (`A-AC-1`).”
-* `E-OBS-1` (Quadrant E, Evidence-and-carriers): “For the selected request `req` lacking header `X` (`A-AC-1`), the system logged `NotAdmissible`; the observer recovered its `AuditLogEntry{code="NotAdmissible"}` in the audit stream.” For the logging rule and how to check other requests see §4.1.1.
-
-> **Informative example: guarantee, SLA, measurement and enforcement.**
->
-> *Before (mixed contract prose):* “The service **guarantees** 99.9% availability per calendar month and **MUST** keep p95 latency under 200ms; breaches are penalized; operators **SHALL** alert on violations.”
->
-> *Recovered source clauses:*
->
-> * “The service **guarantees** 99.9% availability per calendar month.”
-> * “The service **MUST** keep p95 latency under 200ms.”
-> * “Breaches are penalized.”
-> * “Operators **SHALL** alert on violations.”
->
-> Recover the guarantee's meaning and bearer, the measurement and acceptance basis, and the breach trigger, penalty and applicable parties. Use **A.6.C** for the unresolved contract meanings and **A.6.B** to classify the resulting atoms. The split alone does not settle them.
->
-> *Additional hypothetical illustration.* Suppose a separate policy identifies Provider and the service being measured, states the exclusions and workload `W`, defines the availability and latency metrics, and sets the two criteria in `D-SLA-1`. It requires paging within five minutes of a breach. The following E-claims assume that the stated evaluations and observation occurred in this hypothetical case; the alert observation concerns a separate violation case.
->
-> * `D-SLA-1` (D). Under the stated exclusions Provider **SHALL** maintain monthly availability of at least 99.9% and p95 latency below 200 ms under `W`.
-> * `E-SLA-AVAIL-1` (Quadrant E, Evidence-and-carriers): “The evaluation of the observed calendar month `T` reported `availability ≥ 0.999`, with measurements recorded in carrier `UptimeProbeSeries` from viewpoint `VP.ExternalMonitor`.”
-> * `E-SLA-LAT-1` (Quadrant E, Evidence-and-carriers): “The evaluation under workload `W` reported `latency_p95 < 200ms`, with measurements recorded in carrier `LatencyMetricSeries` from viewpoint `VP.Client`.”
-> * `D-OPS-ALERT-1` (D). Operators **MUST** page within five minutes of either `D-SLA-1` breach.
-> * `E-ALERT-1` (E). A separate breach record identifies the incident and breach time. `AlertEvent{incidentId,ruleId,firedAt,target}` names that incident, when the rule fired and its intended target. Compare the operator’s page time with the breach time. Firing alone establishes neither paging nor receipt.
->
-> These added policy and observation premises do not resolve the original guarantee, duty bearer or penalty clause.
+**Does a statistical separation settle the boundary?** When a source invokes a Markov blanket or an active inference model, recover the variables, distribution and proposed conditional independence ([C.29 §4.2b](https://fpf.tools/C.29:4.2b)). With the separating variables fixed, would further knowledge of the outside variables change the conditional distribution of the inside ones? If not, the outside adds nothing to that prediction under the model. Find out whether the intended observer can obtain the separating values. For a proposed physical interface, component, local dynamics, description or agency threshold, identify the separate claim and [what would establish it](https://fpf.tools/A.1:4.6).
 
 See **A.6.B:4–A.6.B:6** for the normative square, quadrant form constraints, and explicit cross‑quadrant link patterns (notably: **D→A**, **E→A**, **D→E**, and **A/E→L**).
 
-##### A.6:4.2.1 - Authority-wording split examples
+##### A.6:4.2.1 - Separate the grounds for acting from reports of approval
 
-These examples are informative. They separate authority wording from the evidence, assurance, commitment, gate-passage, or Work claim being made.
+What would the reader rely on the approval to do? Trace the assertion back to its direct object. Distinguish what the reader saw from any decision, right, undertaking or finding the display might report. Identify the issuer, governing rule, participants, covered action and period wherever the answer depends on them. If the act of making or publishing an entry changes the position, establish the rule giving that act its effect and whether its conditions were met. Compare the resulting scope with the intended use (§5.7).
 
-*Before (mixed):* "This API is approved for production use and guarantees safe rollback."
-
-*Recovered source clauses:*
-
-* “This API is approved for production use.”
-* “This API guarantees safe rollback.”
-
-Recover the approval's direct object and ground under the applicable `A6-AW-*` row, and the rollback subject and safety predicate. Both source claims remain unresolved until that meaning is supplied.
-
-*Additional hypothetical illustration.* Assume supplied signature vocabulary defines the API operation and rollback terms; a separate boundary policy gives the request-admission predicate, policy window and exclusions. It requires the provider to enforce that predicate. Suppose the reviewer also saw the approval badge. For `E-API-1`, additionally assume that a named evaluation of an independently identified rollback occurrence reported success under a stated success criterion and observation basis:
-
-* `L-API-1` (Quadrant L): the API operation and rollback terms are defined in the supplied signature vocabulary.
-* `A-API-1` (Quadrant A): a request is admissible only under the named subject, action, object, context, and policy-version predicate.
-* `D-API-1` (Quadrant D): the policy requires the provider to enforce `A-API-1` within the stated window and exclusions. If the claim is instead that one actual provider or operator bears this duty, cite its separately instituted A.2.8 commitment.
-* `E-API-1` (Quadrant E): the named evaluation reported rollback success under its stated success criterion. Possible evidence inputs include the named work traces, audit records, or metrics. A gate decision carrier may support the gate-passage claim; rollback execution needs its own occurrence and evidence basis.
-
-In this additional case, `A-API-1` applies `A6-AW-GATE`. The observation of the approval badge is an `A6-AW-SOURCE` claim; any further approval claim needs separate classification and grounds. The original production approval and safe-rollback guarantee remain unresolved. A success result alone does not establish the unspecified safety claim.
+Can the same observed approval coexist with failure of another claim the reader wants to rely on? If so, seek a separate ground for that claim. Even when the rule connects them, check its premises for this subject and occasion. Separate the evidence that an action was allowed from evidence of what the action achieved.
 
 For a filled grant/exercise/evidence case and its near-misses, use `A.6.B:8.4.5.4`. It applies `A6-AW-NORM-GRANT`, `A6-AW-EXERCISE`, and the separate A.10 evidence claim by value.
 
-Then:
+Which further judgement does the reader need?
 - if appearance hides the prerequisite for action or reliance, enter `A.15.4`; use `A.15` for enactment alignment;
 - if evidence, currentness, or provenance is live, attach the `A.10` evidence relation;
 - if a named assurance claim is current, use `B.3` for its exact target claim, argument, bounded assurance use and `AssuranceResult`; otherwise keep trust, readiness, compliance or release questions with their direct patterns;
@@ -250,6 +189,10 @@ Then:
 
 Policy engines, credentials, registers, provenance, and attestations can supply policy decisions, source claims, currentness, or evidence. Classify the observation of a visible permit, badge or registry value under `A6-AW-SOURCE`. Classify any further claim by what it asserts and check the required grounds for its named direct object and participants.
 
+**May we use the same access decision again?** Recover the principal, action, resource and version, context and validity period. Which policy, facts about the participants and relations among them governed the answer? Reconstruct how the applicable rules combine, including what an error or the absence of a matching rule does. Check the reasons and diagnostics, not just the verdict. Follow the decision to the party who arranges access and to the point of enforcement. What was actually applied?
+
+For the next use, establish which changes could alter the answer or end the authority to reuse it. Which readings does the rule allow you to combine? If a resource version requires one consistent state of the relations no older than a specified change, check that all facts used together belong to one permitted state at or after that change. Individually recent readings could combine facts that never held together. A lower bound on freshness does not require the latest state unless the rule says so. If reuse cannot be justified, obtain a decision on the new grounds. [What if the badge stays the same?](https://fpf.tools/A.6:5.7)
+
 #### A.6:4.3 - View membership needs exact viewpoint conformance
 
 `MultiViewDescribing` makes the candidate episteme and exact viewpoint episteme explicit. The candidate has `U.View` membership only when E.17.0 conformance obtains. A projection or query may participate in an A.6.3 construction, but that construction does not establish membership. MVPK separately uses publication face designators (`PlainView`, `TechCard`, `InteropCard`, `AssuranceLane`) and their E.17 profiles. E.17:5.2 specifies the declared `publication-face kind` values.
@@ -258,14 +201,18 @@ The stack therefore requires:
 
 * Every published face use identifies the selected episteme and its separate reader/use declaration. Name the exact viewpoint episteme through `U.ViewpointRef` when `U.View` membership or viewpoint identity is used; name the publication occurrence, form, and carrier when those identities change publication or reliance. The face designator is not any of those objects.
 * Calling the selected episteme a `U.View` requires E.17.0 conformance; a face label, viewpoint reference, projection history, or publication does not establish it.
-* Per **E.17** (“no new semantics”), a face **MUST NOT** introduce a new semantic commitment or any new object or claim selected through `A6-AW-*`. A face **MAY** add informative explanation, examples, and cross-references that preserve the source claims. Normative face prose cites the canonical L/A/D/E claim ID or location and direct object; it may faithfully paraphrase the claim. Add any new boundary claim to its canonical source before publishing it on a face. Use verbatim text when exactness is critical or disputed.
-* Per **E.17** and **publication-face and publication-form discipline** (face‑kind closure), a publication package that claims MVPK alignment **MUST NOT** introduce additional MVPK face kinds (e.g., “EvidenceCard”, “NormsCard”) as if they were first‑class kinds; if you need local headings, keep them as sections within the selected faces.
+* Per **E.17** (“no new semantics”), a face **MUST NOT** introduce a new semantic commitment or any new object or claim selected through `A6-AW-*`. A face **MAY** add informative explanation, examples, and cross-references that preserve the source claims. Normative face prose cites the canonical L/A/D/E claim ID or location and direct object; it may faithfully paraphrase the claim. Add any new boundary claim to its canonical source before publishing it on a face. Use verbatim text when exactness is critical or disputed. For a protocol and its carriers see §5.3.
+* Per **E.17** and **publication-face and publication-form discipline** (face‑kind closure), a publication package that claims MVPK alignment **MUST NOT** introduce additional MVPK face kinds as if they were first‑class kinds; if you need local headings, keep them as sections within the selected faces.
+
+**Could two valid descriptions disagree?** Recover what each reader must be able to conclude and which claims have to agree. Align the subject, version, circumstances and actual publications in use. Trace each answer to its source. Where one answer no longer follows, look for a missing condition, an added commitment or a change of subject ([A.6.3 §4.3](https://fpf.tools/A.6.3:4.3)). Where the relation between views matters, [state and check the correspondence](https://fpf.tools/E.17.0:4.10). [See §5.3](https://fpf.tools/A.6:5.3).
+
+At a crossing between local vocabularies, name each party's meaning, the direction of communication and the actual translation. Which distinctions can the recipient lose without changing the answer or the permitted work? [Justify this use separately](https://fpf.tools/F.9:4.2). If readers may edit through a view, determine what remains available from the original. Read back each accepted edit: does it give the requested view? Return the view unchanged: does the source stay the same? Merely being able to produce the view supplies neither guarantee. For [further edits and a choice of what to remember](https://fpf.tools/C.37.MM.IE:4.1), state which of these guarantees the editor owes.
 
 #### A.6:4.4 - Recover the separate claims in contract wording
 
-When “the API contract” leaves a consequential ambiguity, use **A.6.C** to ask only the live questions: what was promised, what was said or instituted, what governance position obtains, and what happened. Use `A.15.1:4.6` to separate any dated Work from the result, production, delivery/transfer, evidence, or acceptance claims made. Clear wording, including a semantic guarantee or recoverable ordinary metonymy, needs no unpacking record.
+When a statement about a contract leaves a consequential ambiguity, use **A.6.C** to ask only the live questions: what was promised, what was said or instituted, what governance position obtains, and what happened. Use `A.15.1:4.6` to separate any dated Work from the result, production, delivery/transfer, evidence, or acceptance claims made. Clear wording, including a semantic guarantee or recoverable ordinary metonymy, needs no unpacking record.
 
-* **Promise content (promise content; `U.PromiseContent`, A.2.3):** what is promised to be made available to eligible consumers — **a promise, not execution** (`U.Work`).
+* **Promise content (`U.PromiseContent`, A.2.3):** what is promised to be made available to eligible consumers — **a promise, not execution** (`U.Work`).
 * **Utterance and publication:** identify what is stated and published in the boundary descriptions or faces. Identify any actual speech-act Work under A.2.9 when that occurrence or its instituting effect is claimed; publication alone does not establish such an act.
 * **Commitment (individual deontic relation; `U.Commitment`, A.2.8):** whether one actual admitted System or other party is obligated, recommended-as-duty, or prohibited from doing something under an exact constitutive rule and required instituting basis. A system-role kind or assignment may help satisfy that rule's applicability conditions; neither is the duty bearer or the commitment relation. A commitment does not establish responsibility, which needs its own direct domain predicate or a missing-governor result.
 * **Permission-looking claim:** do not make `Permission` a bundle part or quadrant. Use A.6.B §4.5 to select one `A6-AW-*` row for each atomic claim and cite its direct object.
@@ -279,42 +226,19 @@ In A.6 terms:
 * Deontic claims use A.2.8 for generic prescriptions or separately obtaining individual duties and commitments, and `A6-AW-NORM-GRANT` for the current norm/grant branch. Other permission-looking claims keep the placement and object named by their selected row.
 * Classify each atomic operational “guarantee” claim as **L** (truth-conditional law), **A** (entry predicate), **D** (generic prescription, individual commitment, or current right), or **E** (actual exercise, evaluated result, work effect, or measured property with evidence).
 
-**Optional-object example.** `SVC-DEPLOY-1` states promise content. Admitted system `ReleaseManager-4` performs `SA-4711 : U.SpeechAct` under `ReleaseManager-4@ReleaseShift`; the exact policy may institute `COM-4711 : U.Commitment` or `PER-4711 : GrantedPermissionRelation@Context`. Later admitted system `Operator-7` performs `DeployRun-4711 : U.Work` under its covering assignment.
-
-If the application returns `ReleaseArtifact-4711`, cite the exact A.6.1 result binding or an already governed `WorkResultRelation`; if that artifact is delivered, cite a separately obtaining transfer relation defined by its subject pattern; if acceptance is claimed, cite the criterion, evaluation result, and acceptance relation; identify dated evaluation Work only when the claim depends on that occurrence.
-
-An A.10 path may support whichever one of those claims is relied on. Omit every absent object: the Work can occur without a result, delivery, acceptance, or evidence-use claim.
+To follow the same subject through these claims, start at the consequence the reader needs. For each link back to the undertaking, ask what would establish that link for the same occurrence, parties and terms. Check which later claims a change to this link would defeat. Obtain a separate basis for each effect the performer could have failed to bring about while still doing the Work. See §5.8.
 
 Use **A.6.C — Contract Unpacking for Boundaries** for the expanded account and the same `A.15.1:4.6` dispatch.
 
-#### A.6:4.5 - Where statements go (classification examples)
+#### A.6:4.5 - Where statements go
 
-> **Informative.** Classification examples for learning the discipline; they do not add requirements beyond A.6:7.
+**What settles the claim? What is its subject?** Before choosing a home for a statement, say what would settle it. Is it fixed by a definition or law, evaluated as an entry condition, established by a governing rule or instituting act, or determined from an occurrence or evidence? Place the claim where the responsible party can check and amend it on those grounds. Use the references in §4.2 for dependencies across the stack. The [classification table in §5.9](https://fpf.tools/A.6:5.9) applies this distinction.
 
-The table below uses near‑everyday spec phrases. The same visible words appear in different quadrants depending on what they *do*.
+Ask separately what the claim is about. Which item could change and thereby make the claim false or inapplicable? Compare revisions that affect the item, its description and the carrier of the description. If the claim concerns the description or its carrier, identify that subject explicitly. The quadrant does not supply the EntityOfConcern. For a claim with a missing referent, keep the classification if it is warranted but leave the application open.
 
-The `A.7 primary layer` field below identifies the claim's EntityOfConcern, with its kind when needed; it is not a layer selected from the quadrant. The concern may itself be a Description episteme or publication carrier and remains separate from the episteme carrying the claim.
+Check the placement by changing the wording while preserving the claim. Express the relation explicitly so that its kind need not be guessed from a modal verb alone. Conversely, the same verb can express claims that depend on different grounds. In case of doubt, return to the intended action and the source of the constraint (§§4.2.1, 4.4).
 
-| ID | Example statement (typical wording) | Matrix quadrant | Put it under… | A.7 primary layer |
-| --- | --- | ---: | --- | --- |
-| `L-1` | “`op f` is **defined iff** `P(x)` holds.” | L | Signature → **Laws** (`Definition:`) | Operation `f`; the relation of `x` to `f` is unresolved |
-| `L-2` | “For all requests, `idempotencyKey` is **unique** per subject.” | L | Signature → **Laws** (`Invariant:`) | Requests' `idempotencyKey` values; the request population and `subject` are unresolved |
-| `A-1` | “The mechanism may be applied only if `tokenValid`.” *(rewrite as predicate: `admissible(req) implies tokenValid(req)`)* | A | Mechanism → **AdmissibilityConditions** (entry gate) | Entry predicate `admissible(req) implies tokenValid(req)` |
-| `A-2` | “A request is admissible only if header `X` is present.” | A | Mechanism → **AdmissibilityConditions** (mechanism entry case) | Request-entry predicate requiring header `X` |
-| `D-1` | “Client implementers **MUST** include header `X` in each request (`A-2`).” | D | Generic prescription. An individual duty additionally requires the bearer and commitment under A.2.8. | The rule requiring `X` even on requests that would be rejected. |
-| `D-2` | “Authors **MUST** publish a versioned MVPK face for this boundary.” | D | Conformance Checklist and publication norms (authoring plane) | Normative rule requiring authors to publish this boundary's versioned MVPK face |
-| `D-3` | “Operators **SHOULD** rotate keys every 90 days.” | D | Norms: state the prescription; if an individual duty is claimed, identify its actual bearer, direct A.2.8 predicate, and any separately obtaining system-role assignment used only for applicability | Normative rule recommending that operators rotate keys every 90 days |
-| `D-4` | “Implementers **MUST** expose audit‑log carriers via endpoint `/audit`.” | D | Norms-and-commitments (exposure duty) *about carriers* | Normative rule requiring implementers to expose audit-log carriers via `/audit` |
-| `D-5` | “The vendor commits to `99.9%` availability over window `T` (SLA).” | D | Commitments and SLA: identify the actual admitted vendor System or other A.2.8 party as duty bearer, the direct commitment predicate, constitutive rule, required basis, window, and exclusions; any system-role assignment is only a possible applicability ground | The vendor's individual availability commitment |
-| `E-1` | “`LedgerBalance-L17` changed from 80 to 65 across interval `T` under the stated account-continuity rule.” | E | A.3/A.3.4 actual transformation claim; no Work is inferred from the delta alone | Change of `LedgerBalance-L17` across `T` |
-| `E-1-EVID` | “`AuditRecord-L17` evidences `E-1` for audit use under the stated source, window, and A.10 path.” | E | Evidence relation and carrier for the already named change | A.10 support relation from `AuditRecord-L17` to claim `E-1` for audit use |
-| `D-6` | “Operators **MUST** retain audit‑log carriers for 30 days.” | D | Retention policy (deontic) *about carriers* | Normative rule requiring operators to retain audit-log carriers for 30 days |
-| `E-2` | “`latency_p95 ≤ 200ms` under workload `W` using measurements recorded in carrier `LatencyMetricSeries` from collector `C`.” | E | Measured-property claim with measurement conditions; subject unresolved | Entity whose latency is measured: unresolved; `LatencyMetricSeries` is the measurement carrier, not that missing referent |
-
-Notes:
-
-* The classification is not just about modal verbs. “Shall” can be D (a duty) or A (a gate behavior). “Guarantees” can be D (a commitment) or E (a measured property). The matrix forces disambiguation.
-* If a sentence combines a duty with an entry condition, split it into (A) a gate predicate (`A-*`) and (D) either a general prescription or a claim about one exact `U.Commitment` borne by an actual System or other admitted party (`D-*` referencing the gate by ID or canonical location). When observability matters, add an E claim only on a separate actual observation or result basis. A policy instructing operators to retain logs is D. An investigator may need a log to establish what happened. That need alone assigns no retention duty. Use the actual record for a claim about what was observed. A system-role kind or assignment may establish applicability only through an independently obtaining rule; neither bears the duty.
+* If a sentence combines a duty with an entry condition, split it into (A) a gate predicate (`A-*`) and (D) either a general prescription or a claim about one exact `U.Commitment` borne by an actual System or other admitted party (`D-*` referencing the gate by ID or canonical location). When observability matters, add an E claim only on a separate actual observation or result basis. A need for evidence does not assign a duty to retain it. A system-role kind or assignment may establish applicability only through an independently obtaining rule; neither bears the duty.
 * When something needs to be enforceable but is mathematical, prefer predicate blocks rather than deontic language in the L/A blocks, per E.8’s deontics vs admissibility guidance.
 
 #### A.6:4.6 - Classification sanity rules (informative, concept-level)
@@ -323,9 +247,9 @@ These are *writing diagnostics*, not tool requirements.
 
 - **An RFC keyword is used as an obligation operator inside a Definition, invariant or admissibility predicate** → separate the D obligation from the L/A claim; write the definition or entry condition as a predicate.
 - **`E-*` with no exact actual occurrence or evaluated predicate, or with a carrier but no evidence relation for the claimed use** → incomplete effect/evidence claim. Ground Work through A.15.1 only when it obtains; otherwise use A.3/A.3.4 or the exact interaction or causal-use pattern. A carrier supports the claim but does not create the effect.
-- **A duty to “satisfy `A-2`”.** What must the bearer do? Rejecting a request without `X` respects the gate. It does not supply the header. State the required action and cite the `A-*` condition and any `L-*` definition by ID or canonical location. Repeating them risks changing the rule.
+- **A duty expressed only by reference to an entry condition.** What must the bearer do? Enforcing the condition and supplying what it calls for are different actions (§5.5). State the required action and cite the `A-*` condition and any `L-*` definition by ID or canonical location. Repeating them risks changing the rule.
 - **A face adds a claim.** Classify it and add it at its canonical source before publishing the face. Put definitions in L, entry predicates in A, duties and rights in D, actual decisions, exercise and findings in E. Commentary can explain existing claims.
-- **“The system or service SHALL …” where the phrase does not name a direct behavior claim, general prescription, or exact individual commitment with its actual bearer and constitutive basis** → unresolved subject and modality. Recover the System or other party, state an actual `E-*` behavior claim separately only when its basis is supplied, and for a normative reading recover the prescription or the actual A.2.8 commitment. A service label, system-role kind, or assignment proves none of these claims.
+- **A requirement attributed to a system or service without distinguishing a direct behavior claim, general prescription, or exact individual commitment with its actual bearer and constitutive basis** → unresolved subject and modality. Recover the System or other party, state an actual `E-*` behavior claim separately only when its basis is supplied, and for a normative reading recover the prescription or the actual A.2.8 commitment. A service label, system-role kind, or assignment proves none of these claims.
 
 #### A.6:4.7 - Use the claim dependencies to judge a boundary change
 
@@ -333,31 +257,35 @@ Start with the receiving use: which clients, operations and observations must co
 
 1. **Recover what the receiver relies on.** Include the meaning of inputs and results, admitted inputs, relevant interaction order and state changes. Add a duty, grant or evidence requirement when this use depends on it. Preserve the conditions and exceptions attached to each claim.
 2. **Identify what changes.** Distinguish changing a definition, an admission condition, normative content, an implementation or an observation method. A change can affect several of these. Use the claim references to follow the consequences to the receiving use, including an A predicate that consumes a current D grant or E finding under A.6.B:6.4.
-3. **Compare the old and proposed behavior in that use.** For a replacement offered to existing clients, determine whether previously admitted inputs remain admitted and whether the results, interactions and state changes still satisfy the old claims. When representations differ, state the correspondence used for this comparison. A stronger entry condition can exclude an old valid call; a weaker result condition can remove a property its client needs. Preserving a protocol or mutable state also requires its own sequence, history and progress conditions.
-4. **Establish the affected claims on their own grounds.** A declaration comparison can establish a conditional compatibility argument. Claims about an actual implementation, obtained grant, observed result or retained evidence need their corresponding grounds. A changed telemetry format can leave the operation semantics intact while breaking the auditor's ability to check a result. When several providers can change their reports, use §4.7.1 to decide how to divide the work of preserving the evidence.
-5. **Choose and communicate the continuation.** Preserve the old boundary, adapt the receiver or supply an adapter with a justified correspondence, or expose a changed contract and its affected uses. Reuse unaffected claims and evidence while their conditions hold. Keep an unresolved compatibility premise explicit.
+3. **Compare the old and proposed behavior in that use.** For a replacement offered to existing clients, determine whether previously admitted inputs remain admitted and whether the results, interactions and state changes still satisfy the old claims. When representations differ, state the correspondence used for this comparison. A stronger entry condition can exclude an old valid call; a weaker result condition can remove a property its client needs. Preserving a protocol or mutable state also requires its own sequence, history and progress conditions. See §5.2 for changes to input and result conditions.
+4. **Establish the affected claims on their own grounds.** A declaration comparison can establish a conditional compatibility argument. Claims about an actual implementation, obtained grant, observed result or retained evidence need their corresponding grounds. A change to the means of observation can defeat a required check without changing the operation. When several providers can change their reports, use §4.7.1 to decide how to divide the work of preserving the evidence.
+5. **Choose and communicate the continuation.** Preserve the old boundary, adapt the receiver or supply an adapter with a justified correspondence, or expose a changed contract and its affected uses. Reuse unaffected claims and evidence while their conditions hold. Keep an unresolved compatibility premise explicit. If the goal survives but the old request does not, [can the client issue a different request?](https://fpf.tools/A.6.1:4.8)
 
 Keep a concise description that carries these dependencies. For one operation whose meaning and use are already clear, its existing preconditions, postconditions and invariants can supply the comparison. A protocol specification can carry the interaction constraints; a policy and its evaluation interface can carry an authorization decision. Add the L/A/D/E organization where connected semantic, admission, governance and evidence claims otherwise obscure what a change affects. The labels organize those claims; the relevant contract, protocol, policy or subject Method supplies the preservation test.
+
+**What would an old client see after a change of state?** Where the old terms govern a mutable object, relate each legal replacement state in scope to the state it represents for the client. Check that the old invariant holds there. For a live transfer, can you provide a replacement state for every starting state you undertake to carry over, with its outstanding obligations? Mapping new states back to old ones does not supply that transfer. Group the possible starting states by what the person or program doing the transfer can tell apart in time. For one transfer decision, retain in each group the instructions that can be used in every member and that preserve the required state and obligations in every allowed outcome. One such instruction per group suffices when these choices are independent. If none remains in a group, no choice based on that information alone can work. What must the person carrying out the transfer learn before committing?
+
+At each related state take any request the old terms admit. The replacement must admit it. Check every result it can give, including exceptions, and the resulting state against the old guarantee for that request. A runtime check reports on the calls and conditions it actually checked. It does not settle this comparison for all calls.
+
+**What may never change between observations?** A restriction on how one state can follow another is not just a condition on each separately. Include changes by other clients and operations unavailable through the old interface. For a requirement relating any earlier observation to any later one, retain the earlier value and follow all permitted intervening steps. When every intervening state has the required interpretation and the relation is reflexive and transitive, it suffices to establish it across every step: the comparisons then compose. Otherwise compare the two ends even when every neighbouring pair passes its own check. [What could a new operation invalidate?](https://fpf.tools/A.6:5.2)
+
+**Can a change of handler or message order break the comparison?** On each old input, which effects can escape to the caller, which handler takes control and what work has already been done? Follow the continuation after a declared operation. Can it be abandoned, resumed or resumed again? Which handler will see the next operation? Compare the resulting work, including failures and side effects, with what the old terms allow. A restriction to at most one resumption does not ensure even one, nor does it rule out another invocation of the whole operation.
+
+For a protocol, recover who can choose the next message and what each participant can know by then. At a branch, a recipient must be ready for every alternative still available to the sender. A sender substituting for another may not introduce an alternative its peer cannot handle. Narrowing the sender's choice can itself break a promise to leave that choice to a client. [Trace the client’s choice all the way to its effect](https://fpf.tools/A.6.S:4.1), including on a retry. Check each continuation under the actual rules for delivery and buffering. When relying on a global description, establish how each participant's behaviour conforms to its part in it.
+
+**What kind of progress is promised?** At each reachable stage check for a message the recipient cannot accept, for a stop with work still pending and for a pending action that a continuing run can postpone forever. These are different failures. In a finite graph of complete states, mark one pending request and follow transitions that leave that request pending. Without scheduling restrictions, a reachable cycle in that part can repeat forever. Conversely, any infinite postponement there revisits a state, so such a cycle must exist. Check for a stop with that request still pending in the **full** graph. A state whose only exit fulfils it is not such a stop. Repeat for each protected request. Under a scheduling assumption, establish which infinite runs are allowed. Eventual communication between two parties need not deliver a particular answer or meet a deadline. [Compare retries in §5.2](https://fpf.tools/A.6:5.2).
 
 ##### A.6:4.7.1 - Which sources of evidence can change independently?
 
 A recipient may need several reports to establish one fact. Replacing any one report while keeping the rest can preserve that ability. Could several replacements together destroy it? Before choosing implementations, decide which differences to preserve and where.
 
-**Find the cases the recipient must still be able to tell apart.** Fix the question, the possible cases and the deadline. Consider changes to reporting that leave the underlying cases unchanged. If reporting affects how the system operates, first derive the possible runs under each rule (A.3.3 §4.4.1).
+**What did the earlier observations let someone establish?** Start with a case where they settled a question. Which other cases would defeat that finding or make the test inapplicable? Keep those alternatives even if the old evidence did not settle the question in them ([A.4 §4.2](https://fpf.tools/A.4:4.2)). Could one of those alternatives now give the same evidence by the recipient's deadline? If so, an observation the client relied on may have been lost even though the operation still works. Repeat for each finding the client relied on. Set aside alternatives the client can already rule out in time without these reports.
 
-Take one case in which the old evidence established an answer. Pair it with every case in which the answer differs or the conditions for applying the test fail, even if the old evidence was inconclusive there (A.4 §4.2). Repeat for every case the old evidence settled. Set aside pairs the recipient can still distinguish by the deadline without any of the reports under review.
+First establish that the changes leave the relevant cases and the recipient’s other evidence fixed. If they do not, [derive the possible runs](https://fpf.tools/A.3.3:4.4.1) and observations again. If the change could erase evidence about the original state or action, [find the last chance to recover it](https://fpf.tools/C.28.IE:4.2). Check the resulting behaviour against §4.7. To [judge an earlier performance under a changed rule](https://fpf.tools/A.6.0:4.10.1), use what can still be established about that performance.
 
-**Test independent replacements.** Suppose each source has a known set of allowed versions. All combinations are allowed in every case. Fix the case and the version of one source. What the recipient gets from that source is then determined, whatever versions the other sources use. Include silence by the deadline as a possible report. By then the recipient knows which version each source used and how it encodes its report.
+**To preserve the answer or the earlier findings**, ask: can each source choose any replacement independently in every case? In each case, does that choice fix what arrives from that source? Can the client identify each contribution and its version in time? Under [these conditions and the others in A.6.RO §4.3](https://fpf.tools/A.6.RO:4.3), find which source can keep each distinction through all its replacements. Otherwise [compare the evidence across possible combinations](https://fpf.tools/A.6.RO:4.2) before [deciding which to allow](https://fpf.tools/A.6.RO:4.5).
 
-1. Take one pair of cases. For each source, which of its versions give the same report in both cases?
-2. If every source has such a version, choose one such version at each source. This gives an allowed combination in which the recipient gets identical evidence in both cases. The recipient can no longer establish the old finding in the first case.
-3. Otherwise at least one source distinguishes the pair in **every** one of its versions. Find such a source for each pair. Different pairs can rely on different sources.
+**To enable action**, [find a permitted move](https://fpf.tools/A.6.RO:4.2) that works throughout each group the client cannot distinguish in time. This can succeed even when some earlier finding is lost. Establish which results and choices the client was entitled to rely on.
 
-**Why step 3 works.** Consider any case that would contradict an old finding or make the test inapplicable. Either the recipient can already rule it out using other information, or the source found in step 3 rules it out whatever versions the providers choose. To recover the answer, keep the cases consistent with everything received in time, using the reporting rules for the versions in use. If none fit, recheck the evidence and the model. Otherwise give an answer only if it holds in every remaining case.
-
-**Use the result in design.** For a pair that could still be confused, find a provider able to observe the difference in time. Specify what its reports must distinguish in every allowed version, or restrict which versions may run together. Check the proposed reporting rules against all the pairs (§5.4). Can the recipient actually make the comparison in time? If the recipient must keep using a particular program, also check that it can recover the answer from the new reports. If the argument relies on what a provider has promised, check which options the terms leave open (A.6.C §4.3.1).
-
-**When choices are linked or versions are unknown.** With restrictions on combinations, look for an allowed combination composed entirely of versions that fail to distinguish the pair. If versions can be hidden, deliveries can vary or sources can affect one another, list the possible **joint** reports for each case (C.29.1 §4.4). Include what the recipient can tell about the versions. Could the same evidence arrive in both cases, even under different combinations of versions? If so, the old finding is at risk.
-
-**What if the recipient only needs to act?** Several actions may be acceptable. Look for one that works across the whole group of cases still possible (A.3.3.CC §4.3.1).
+Take the surviving choices back to §4.7. Can the client still use the reports in time, with the program or procedure they must actually use? Check the terms that would keep the choices within that range ([A.6.C §4.3.1](https://fpf.tools/A.6.C:4.3.1)). See §5.4 for a loss detectable only when the replacements are tried together.
 

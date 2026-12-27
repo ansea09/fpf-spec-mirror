@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:intro — Intro"
-line_start: 45749
-line_end: 45753
+line_start: 47382
+line_end: 47386
 dependencies:
   - "A.3.1"
   - "B.1.5"

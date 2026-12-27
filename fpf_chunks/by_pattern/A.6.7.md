@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.7.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
-line_start: 26486
-line_end: 26940
+line_start: 27684
+line_end: 28138
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -274,7 +274,7 @@ SuiteSpecPins := ⟨
 
 A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. A shared edition constrains the combination but leaves the order open.
 
-**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? Carry their actual or guaranteed outputs forward, checking joint conditions as you go. A cycle of promises may supply no starting input. Where a step can be skipped or a guard can abstain, follow what remains possible. State when the protocol can still deliver the promised result and when it stops short.
+**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? A cycle of promises may supply no starting input. Carry each possible outcome to its uses. When two steps use the same result, vary it once for both. Retain joint restrictions on the other outcomes. Follow permitted skips and any branch where a guard abstains or requires a change. Which requirements would still be met? A later choice can depend on the outcome only to the extent that the chooser [can tell what happened in time](https://fpf.tools/C.43:4.2). For a finite protocol, where you can prescribe a response, [choose one for each history distinguishable to the participant](https://fpf.tools/C.45:4.2). Follow all branches reachable under those rules, including every permitted exercise of a choice left to another participant. Any failure rules out that combination for a guarantee. Try the alternatives, keeping each participant’s response the same wherever their own information is the same. To check a particular run, recover the outcomes and choices it actually used.
 
 The protocol description:
 
@@ -302,7 +302,7 @@ ProtocolStep := ⟨
 
 #### A.6.7:4.5 - SuiteAuditConditions
 
-What will someone later need to establish about the joint operation? Specify which source references let that person reconstruct the inputs, decisions and results. Check the actual values when examining a run. The references can include:
+What will someone later need to establish about the joint operation? Specify which source references let that person reconstruct the inputs, decisions and results. [Could two different inputs have led to the same decision](https://fpf.tools/A.7:5.5)? If the distinction matters, preserve it where the input is still available. Check the actual values when examining a run. The references can include:
 
 * required `UTS` + `Path` pins,
 * required crossing-surface visibility pins for any crossing relevant to suite use,

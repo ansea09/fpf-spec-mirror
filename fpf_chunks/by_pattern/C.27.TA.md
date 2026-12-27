@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.TA.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
-line_start: 71811
-line_end: 72037
+line_start: 75039
+line_end: 75294
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -80,7 +80,7 @@ The same word can call for a simple calendar reference in one task and a measure
 
 #### C.27.TA:4.1 - Definition
 
-A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Its temporal reference and extent must make that property interpretable: these may be a dated interval, a duration from an event, or a relation among recurring event types. For example, "each approval follows its corresponding review" specifies relative order without selecting a calendar window. A separate adequacy judgement under `C.27` is needed only when its answer could change the receiving use.
+A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Recover its temporal reference and extent. For relative order, identify the corresponding occurrences. For duration, identify the events that start and end the interval and the basis for comparing their times. For recurrence, specify what recurs, the rule and when it applies. A calendar window is needed only if it affects the claim ([§5.4](https://fpf.tools/C.27.TA:5.4)). Use C.27 for a separate adequacy judgement when its answer could change the receiving use.
 
 Typical predicates and qualifiers include `timeWindow`, `duration`, `latency`, `freshness`, `currentness`, `validityWindow`, `cadence`, `rhythm`, `synchronization`, `trajectory`, `recoveryTiming`, `stabilizationTiming`, `effortOverTime`, `inertiaOrResidue` and `refreshOrReopenCondition`.
 
@@ -134,9 +134,17 @@ Add the remaining fields only when their values change the claim or receiving ac
 
 #### C.27.TA:4.4 - Rhythm, Cadence, And Synchronization
 
-A rhythm or cadence claim needs its bearer, recurrence or ordering property and timing reference. An empirical assertion such as a weekly cadence observed during R14 also needs that observation window. A planned rule such as "run a review every Friday while this plan applies" can state its recurrence and applicability directly. Add phase, synchronization, entrainment or other cross-bearer relations when the claim depends on them.
+A rhythm or cadence claim needs its bearer, recurrence or ordering property and timing reference. For an observed cadence give the observation window. For an intended one give the plan’s recurrence rule and period of applicability. Add phase, synchronization, entrainment or other cross-bearer relations when the claim depends on them ([§5.1](https://fpf.tools/C.27.TA:5.1)).
 
-Choose the timing rule by what the recipient needs. An average number of occurrences per week, at least one occurrence in each calendar week, and a maximum seven-day gap answer different questions. For weekly coverage, place dated events in their reporting weeks. For a gap limit, check successive events, including gaps across either end of the period if the agreement covers them. When a missing record is meant to establish a missed occurrence, check which events the recording procedure covers. A plan supplies the intended timing and can be used to schedule work.
+Choose the timing rule by what the recipient needs. An average rate can leave all the events clustered. For coverage of each calendar period, assign dated events to their periods. With successive periods of equal duration and events allowed anywhere in them, the gap can approach twice that duration. Put the first event as early as possible in one period and the next as late as possible in the following period. For a maximum gap, check elapsed time between successive events, including across the boundaries the agreement covers. Additional events can only shorten those gaps. A series of recorded events can therefore establish coverage despite omissions. To infer a violation from a blank, establish that the record would have shown any qualifying event in that interval.
+
+For synchronization, pair the events that belong together and state which times of one allow the other. Equal rates allow different offsets. For a promise from request to receipt, follow the same request through its waits, transfers and processing. Add delays along a sequence. When the parallel results are all required, each remains usable and nothing else is missing, the last arrival determines readiness. Include resource conflicts and count a common delay only once along each path. Separate upper bounds may secure the deadline even if they cannot all occur together. One permitted late outcome refutes a guarantee for that plan. To rule out even a possible timely completion, exclude a timely finish on every feasible course (C.43 §4.5). Compare [two ways of timing the same work](https://fpf.tools/C.27.TA:5.4).
+
+**Was it available before the choice?** Identify the event that made the result usable by this participant. A chain of established dependencies can tell you the order without dates. Connect each sending to the receipt of that very message. Follow the order within each process and the transfers between them. Would a link still hold if the recipient used an earlier copy? Try the other [possible matches](https://fpf.tools/A.6.REL:4.2.1). For order alone, see [B.1.4 §4](https://fpf.tools/B.1.4:4).
+
+**Must the clocks agree?** With calibrated rates in one time unit and an unknown fixed origin per clock, add each reading to its clock’s origin to obtain the event time. The origin cancels in a difference on the same clock. Take events A and B with exact readings a and b on different clocks. Subtract the two event times. The delay from A to B is `b − a` plus the second origin minus the first. Subtract `b − a` from both limits on the delay to bound that difference of origins. For a single event observed by both clocks, set the delay to zero. With rounded readings, bound each event time relative to its origin by the interval the reading represents. Give a clock a new origin after a reset.
+
+For finite sets of closed rational bounds on time differences, check consistency and [find the latest possible readiness relative to the choice](https://fpf.tools/C.44:4.5). Use the choice as time zero. A negative upper bound proves strict precedence. Zero suffices if simultaneous readiness counts. A possible late arrival defeats the claim only if it fits **all** the evidence. Take each possible matching in turn. Check that some account fits and the conclusion holds in every one.
 
 Optional reference-bearing form:
 
@@ -155,25 +163,39 @@ RhythmAspectClaimContent:
 
 The optional fields appear only when the receiving use relies on them. A PatternID citation identifies the rule used to judge a claim; it is not the coupling relation.
 
-A plain "release cadence" or "workshop rhythm" may remain ordinary prose. It needs C.27.TA when cadence or rhythm changes transformation, work planning, benchmark, source, assurance, coordination, or claim-use decisions.
+Use this account when cadence or rhythm affects transformation, work planning, comparison, source selection, assurance, coordination or reliance on a claim. When the recipient already has the timing information needed, use it directly.
 
 #### C.27.TA:4.5 - Currentness, Freshness, And Validity Window
 
-**Which report is freshest?** A delay can reverse the order. Suppose an observation made at noon arrives at 12:08. One made at 12:03 arrived at 12:05. At 12:09 the latest arrival concerns the older observation. If updates were generated at observation, the freshest received update is six minutes old.
+**Which report is freshest?** Among comparable updates already received, find the latest generation time. The time elapsed since then is the age of the freshest received update. A late delivery of an older update cannot reduce this age. When a report draws on an earlier observation, date that observation separately. Its age matters for what could have changed since.
 
-**Which report still supports the decision?** Fix what it must establish and until when. In [C.27 §3.5](https://fpf.tools/C.27:3.5), suppose the noon reading leaves twelve minutes of cover. The later, less precise reading leaves seven minutes from 12:03. At 12:09 the older one still covers three minutes ahead. The newer one covers only one. To act on either, check when it became usable by the person or device choosing and how long the action takes (C.27.RTA §4.4.1).
+**Which report still supports the decision?** Fix what it must establish and until when. Start from the time its information describes. Allow for uncertainty there and for the changes possible up to the required effect. Find the times through which those grounds still hold ([C.27 §3.5](https://fpf.tools/C.27:3.5)). Intersect the supported times for acting with the times the chooser can actually use the report, allowing for the delay to the effect ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). An older, more precise reading can give longer cover ([§5.2](https://fpf.tools/C.27.TA:5.2)). A forecast can already guide planning. Reconsider it when the proposal it describes changes (C.43 §4.1.1).
 
-Return to the intended use. A registry entry confirmed on 3 June may need a validity rule or a fresh check for 4 June. Name a source, edition, validity period, condition for review or refresh when the conclusion depends on it. Establish provenance, benchmark parity or actual updating separately.
+**Can several reports keep one decision open?** If a result can expire or be withdrawn, locate the choice between the start and end of usable access. Both comparisons must hold in the same history. A different report in each history can suffice when the recipient automatically gets a usable result and can act on it. If the recipient has to choose a source first, which one can they rely on given what they know then? If they must judge which reports to trust, [restore what they can tell apart](https://fpf.tools/C.27.RTA:4.4).
+
+**Could all the reports fail the same choice?** Consider finitely many reports that could each justify the action on their own. Each becomes usable once and stays usable through an expiry time. Take the choice as time zero. A report can fail by starting too late or by expiring too early. Try one reason per report. Could all those reasons hold together? If so the set gives no guarantee. If every assignment is impossible, at least one report covers the choice in every history.
+
+There is a shorter test for a fixed assignment of reasons when the possible schedules are closed under taking the earlier time of each event in two schedules and also under taking the later time of each event. This holds when compatible bounds of the form `B ≤ A + d` describe the schedules exactly. For the later times, use the schedule that supplied the later B. Its A can only move later. For the earlier times use the schedule that supplied the earlier A. Its B can only move earlier ([C.44 §4.5](https://fpf.tools/C.44:4.5)).
+
+1. Establish that a schedule exists. Check that each assigned failure is possible. Then pair each late start with each early expiry. For every pair, is there one schedule in which both failures occur?
+2. If any test fails, reject this assignment. If all pass, take one late start. Combine its paired schedules by taking the earlier time of each event. That start stays late in every one, so even its earliest time is late. Every assigned early expiry now occurs.
+3. Do the same for each late start. Combine these resulting schedules by taking the later time of each event. Every assigned start is now late and all the early expiries remain early. If the failures are all of one kind, combine their individual schedules directly, taking later times for late starts or earlier times for early expiries.
+
+This proves sufficiency of the pair tests for these reasons under the stated closure conditions. Rejection of one assignment leaves the others to check. Use the actual endpoint rule for each comparison. With several modes, repeat within each mode covering the possible histories. With dependence outside these conditions, a different matching of messages or a missing report, test joint failure on the allowed histories ([§5.2](https://fpf.tools/C.27.TA:5.2)).
+
+A rule may independently require a particular edition, a current authorization or a fresh check. Establish provenance, benchmark parity or actual updating separately.
 
 #### C.27.TA:4.6 - Recovery, Stabilization, Inertia, And Effort Over Time
 
-For recovery, stabilization, inertia or effort over time, identify the bearer and property, then recover the relevant starting event, timing reference and duration or observation interval. State the extent supported. Use C.27 when an unresolved question about the claim's adequacy changes the receiving action; a sufficient temporal-aspect claim can finish here.
+Which condition counts as recovery? Distinguish return to service from sustained service. For a required stay of duration `h`, find the times from which the condition holds throughout the next `h`. Keep the earliest such time if there is one. If the interval of eligible starts excludes its lower endpoint, give the bound and say whether any proposed start works. A later loss within the required stay rules out a start. With a record ending too soon, return may have occurred while persistence remains open (C.27 §3.5). For total disruption, measure the union of the intervals when the service failed its condition. Establish these intervals from what the parts could supply together. Overlapping local losses can cause a single interruption or leave enough service throughout ([§5.3](https://fpf.tools/C.27.TA:5.3)).
 
-Add the disturbance or starting condition, measured reading, effort, resistance, residue, inertia relation, rule citation, or direct-relation reference when the receiving use needs that distinction.
+For effort or inertia, identify when the input could first change the work. Which commitments made earlier still govern what follows? Keep them in the account of actual performance. To assess the effect of changing a rule, compare the courses it could still alter (C.27 §3.3, C.28).
 
 ### C.27.TA:5 - Archetypal Grounding
 
 #### C.27.TA:5.1 - Release Cadence
+
+“Run a review every Friday while this plan applies” states the intended workshop rhythm. To establish what actually happened, find the relevant dates and occurrences. Apply [§4.4](https://fpf.tools/C.27.TA:4.4) to a release cadence.
 
 Suppose R14 comprises four full reporting weeks, Monday through Sunday. Operations needs at least one release in each week. Four dated release events, one in each week, establish that requirement for R14. A total of four alone establishes an average of one per week and leaves their distribution open. A week with no releases defeats the weekly requirement. A blank in a log establishes that absence when the log covers every release in the week.
 
@@ -184,6 +206,10 @@ A support agreement might instead limit the elapsed time between releases to sev
 A benchmark comparison uses a model report from April and a competitor report from June.
 
 Identify what each report needs to be current about for the comparison, the relevant date or edition, and any period over which validity is claimed. April versus June publication dates alone establish neither staleness nor comparability. If no currentness basis is available, retain only the supported dated-report claim. `G.9` and the applicable source, evidence and benchmark patterns govern the separate parity, provenance and reliance questions.
+
+**Which update matters now?** An observation made and reported at noon arrives at 12:08. One made and reported at 12:03 arrives at 12:05. At 12:09 the report received a minute ago describes a nine-minute-old observation. The observation in the earlier arrival is six minutes old. If the first observation supports the limit for twelve minutes from noon and the second for seven minutes from 12:03, the older one covers three minutes ahead and the newer only one.
+
+**Can we rely on the two updates together?** In a separate arrangement a dispatcher must decide at 12:10. One report is usable from 12:08 through 12:10, the next from 12:10 through 12:12, except that both windows can shift together by up to one minute either way. Both endpoints count. The service automatically supplies a valid report whenever either works. No fixed report suffices. With a late shift the dispatcher needs the first, with an early shift the second. Can the first expire too early and the second start too late? That would require the same shift to be both early and late. The two reports together suffice. If the first window could shift earlier while the second shifts later, that guarantee would be lost. With either arrangement return to [§4.5](https://fpf.tools/C.27.TA:4.5) if the dispatcher must name the source before learning the shift.
 
 #### C.27.TA:5.3 - Architecture Recovery Timing
 
@@ -210,6 +236,8 @@ TemporalAspectStatementClaimContent:
 ```
 
 #### C.27.TA:5.4 - Work Rhythm
+
+“Each approval follows its corresponding review” states relative order even without a calendar date ([§4.1](https://fpf.tools/C.27.TA:4.1)). A deadline adds a different constraint.
 
 A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same submission from receipt through the handoff to the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first stage starts at submission, each stage takes at most one elapsed day, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the agreed submission and delivery times can give the duration directly.
 
@@ -250,6 +278,7 @@ If the agreement instead gives each reviewer two days from receipt, assess the t
 | Source family | Contribution to C.27.TA | FPF decision |
 | --- | --- | --- |
 | [Yates et al., *Age of Information*](https://arxiv.org/abs/2007.08564) and [Liška et al., *Report Actionability Lifetime*](https://doi.org/10.3390/computation14120331) | The age of the freshest update uses its generation time. How long a report helps depends on uncertainty, change and the decision. | Keep both questions in §4.5. For a guarantee derive the time from supported bounds. A distribution of lifetimes answers a different question. |
+| [Lamport, *Time, Clocks, and the Ordering of Events in a Distributed System*, pp. 558–559](https://lamport.azurewebsites.net/pubs/time-clocks.pdf#page=2) and [Dechter, Meiri and Pearl, *Temporal Constraint Networks*, §3](https://cse.unl.edu/~choueiry/Documents/DechterMeiri-AIJ.pdf#page=9) | Process order and message transfers establish precedence. Bounds on time differences can establish how late an event could have occurred. | In §4.4 establish the event matches first. Carry the same clock origin through every reading it governs. Neither kind of order by itself establishes use. |
 | Control and model-predictive practice | Horizons, constraints, update intervals, and feedback timing are distinct from the controlled object and the control law. | Express temporal aspects as predicates or qualifiers in claim content; use `A.3.3`, evidence, and control-related patterns for models and control claims. |
 | David Deutsch and Chiara Marletto, "Constructor theory of time" (`arXiv:2505.08692v3`). | A task or transformation specification need not itself specify duration or the internal course of performance; duration and dynamics can be recovered through timer and clock relations among attributes. Reopen this row if a later version changes the task/duration/timer/clock separation used here. | Require C.27.TA temporal aspects to name bearer and temporal reference. Use `A.3.4` for the transformation, `A.3.3` for dynamics episteme, and C.27 for an unresolved temporal-adequacy question that changes the receiving use. |
 | Dynamic treatment regimes and policy evaluation | Intervention timing, follow-up interval, policy window, and outcome window must be separated before causal or policy claims are made. | Use C.27.TA for temporal windows; use `C.28` and evidence patterns for causal-use and policy claims. |

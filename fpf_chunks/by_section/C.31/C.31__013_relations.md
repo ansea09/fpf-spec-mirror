@@ -6,12 +6,12 @@ section_id: "C.31:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:12 — Relations"
-line_start: 81004
-line_end: 81023
+line_start: 85049
+line_end: 85068
 dependencies:
   - "A.10"
   - "A.17"
@@ -27,6 +27,7 @@ dependencies:
   - "C.30.ASV"
   - "C.31"
   - "C.31.ASAP"
+  - "C.31.IA"
   - "C.31.RSA"
   - "C.32"
   - "C.32.P2S"

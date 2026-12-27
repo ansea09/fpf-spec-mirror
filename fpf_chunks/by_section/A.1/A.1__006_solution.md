@@ -6,12 +6,12 @@ section_id: "A.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:4 — Solution"
-line_start: 3014
-line_end: 3158
+line_start: 3140
+line_end: 3286
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -32,6 +32,14 @@ dependencies:
   - "E.24.UK"
   - "G.11"
 keywords:
+  - "U.Discipline"
+  - "U.Episteme"
+  - "U.Method"
+  - "U.System"
+  - "U.Work"
+  - "boundary crossing"
+  - "delimitation"
+  - "identity"
 ---
 
 ### A.1:4 - Solution
@@ -57,7 +65,7 @@ This is not a classical taxonomic ladder. `E.24.UK` is the pattern for public U-
 
 When observations may concern the same continuing entity and the next use depends on that identification, use A.1.RI. It constructs and compares connections under the entity's continuation criterion and the applicable subject and observation rules. An adequate available identification can be used directly.
 
-Use `U.Entity` when the current move only needs to point to something—for example, a number, claim, named product, material batch, data value, legal clause, local system-role kind, reference, document, or another object under concern.
+Use `U.Entity` when the current move only needs to point to something. What, if anything, must you establish about its constitution for the next move ([§5.5](https://fpf.tools/A.1:5.5))?
 
 Do not apply holon aggregation, part-whole grounding, acting-system roles, or architecture claims to a bare `U.Entity` unless its actual construction satisfies the A.1 criterion for `U.Holon` or a kind-specific criterion for another already admitted public holon kind.
 
@@ -72,7 +80,7 @@ To establish positive recognition, recover the following six constructive compon
 1. **Candidate.** Identify one `U.Entity` under its direct identity rule.
 2. **Constituents.** Identify the entities claimed to constitute this candidate. Nearby entities, members of a set, sampled points, and arbitrary slices are not constituents by inclusion or wording.
 3. **Constructive part relations and assembly.** Recover the obtaining part-relation occurrences under their direct patterns and the assembly by which those constituents compose this candidate. A list, diagram, or shared boundary does not establish those relations.
-4. **Reidentification rule.** State the rule that distinguishes this whole and says which constituent, relation, boundary, or phase changes preserve or end its identity.
+4. **Reidentification rule.** State the rule that distinguishes this whole and says which constituent, relation, boundary, or phase changes preserve or end its identity. Try two constructions that give the same result. Which differences in origin, connections or subsequent history would count under that rule? Follow the candidate through the changes. If the rule gives only a sufficient test for continuity, failure of that test leaves identity open ([A.1.RI §4](https://fpf.tools/A.1.RI:4)).
 5. **Composition-grounded characteristic of the whole.** Recover at least one characteristic whose value or state is produced or sustained by the composition and is not attributable to one constituent alone.
 6. **Possible participation in a larger constructive assembly.** Recover the candidate's actual boundary, interfaces, relevant characteristics, and identity-preservation conditions. Those facts must satisfy the applicability and compatibility conditions of at least one governed larger-assembly construction method or rule under which an admissible construction would include this candidate as a constituent while preserving its identity. An episteme may describe that method or state that rule and its conditions.
 
@@ -80,11 +88,13 @@ Name the already admitted holon kind and its direct kind-specific pattern separa
 
 Dated classification work belongs to `A.15.1`. When a reusable typed recognition-evaluation operation is current, `A.6.1` governs its declared arguments and result plus the actual application bindings. The evaluation returns `true` when its governed inputs determine satisfaction, `false` when they determine failure, and `unknown` when missing evidence or an unavailable dependency prevents either determination. `unknown` is an evaluation result, not a third candidate state: the same candidate can satisfy or fail the criterion while the current evaluation remains unable to determine which.
 
-When another use must inspect or cite the judgment, identify an optional C.2.1 classification-assertion or evaluation-result episteme whose EntityOfConcern is the candidate. State the kind, criterion, evaluation frame, judgment and its grounds. A positive assertion needs the six components and the kind-specific condition. For `false`, show why the requirements cannot all hold for this candidate. A failed condition suffices. Evidence can also exclude every admissible way they could hold together while leaving open which individual condition failed. For `unknown`, identify what remains unresolved and how it limits the judgment.
+Check first that the observations and background constraints admit at least one account of the candidate. If they conflict, resolve or report the conflict before drawing a conclusion from them. On each remaining account test **all** the conditions together. Can you establish the classification on every account, rule it out on every account or still get both answers? You can sometimes rule it out without identifying a single condition that fails throughout.
+
+When another use must inspect or cite the judgment, identify a C.2.1 classification assertion or evaluation result about the candidate. State the kind, criterion, evaluation frame, judgment and grounds. For `unknown`, give the unresolved difference and its effect on the decision.
 
 The agent responsible for the next decision can rely on the judgment, decline to rely on it, defer the decision or reopen the question. Evidence and assurance relations support or warrant assertion claim content. Use G.11 to test whether the selected assertion edition is current. `B.2` addresses the different question whether the existing whole is no longer the right EntityOfConcern for a receiving use. A.1 recognition alone does not establish a B.2 whole-reidentification claim or select B.2.
 
-Return the judgment to the original decision. Recognition can supply the systemhood premise for a project. If that premise is required and unestablished, the recipient can withhold reliance while membership remains open. A negative classification is warranted once the grounds exclude joint satisfaction. The identity of a particular missing component may remain open. Materialize an assertion only when the downstream task must inspect or cite it. A.1.STM takes up the separate project question.
+Return the judgment to the original decision. If the project relies on this entity being a system, the recipient can withhold reliance while membership remains open. [A.1.STM §4.1](https://fpf.tools/A.1.STM:4.1) takes up the project question.
 
 **Historical read path.** Older FPF writing may use `super-holon`. Under `F.13`, read it either as the larger system of which `S` is an admitted part under one part-whole relation, or as the rejected inference that interaction, change, control, teaching, measurement, or repair alone makes such containment obtain. Current FPF does not use that historical expression as a head. `Environment` means the external referents and crossing relations made relevant by a stated system delimitation and use; a medium is named as such only when that medium is the subject. Neither denotes a generic `Context` or identifies a containing whole. A containing-system claim names the larger system and the obtaining part-whole relation.
 
@@ -92,21 +102,21 @@ Return the judgment to the original decision. Recognition can supply the systemh
 
 *Where does the result come from? → What has to work together? → Which contributors belong to this whole? → What could change while it remains the same whole? → Where could the whole itself serve as a part?*
 
-**From a result to its possible sources.** Trace the result back to the contributions that could produce it together ([B.1 §4.4](https://fpf.tools/B.1:4.4)). Where two arrangements could give that result, try moving a contribution across the proposed boundary. Could an outside source supply it? If so, what would distinguish that exchange from including the source itself? Use the construction rule for this kind of whole. Find a connection or event the rule requires for inclusion and check whether it obtains. If it could be missing while the result stays the same, the result alone leaves the composition open. For a Method, its construction can admit an alternative submethod no one has used yet. To count work as part of a particular performance, establish how the actions combined to make up that performance (§4.3, B.1.5, B.1.5.EW). Even an indispensable input can come from separate work.
+**From a result to its possible sources.** Trace the result back to the contributions that could produce it together ([B.1 §4.4](https://fpf.tools/B.1:4.4)). Where two arrangements could give that result, try moving a contribution across the proposed boundary. Could an outside source supply it? If so, what would distinguish that exchange from including the source itself? Use the construction rule for this kind of whole. Find a connection or event the rule requires for inclusion and check whether it obtains. If it could be missing while the result stays the same, the result alone leaves the composition open. For a Method, its construction can admit an alternative submethod no one has used yet. To count work as part of a particular performance, establish how the actions combined to make up that performance ([§4.3](https://fpf.tools/A.1:4.3), [B.1.5 §4.1](https://fpf.tools/B.1.5:4.1), [B.1.5.EW §4.2](https://fpf.tools/B.1.5.EW:4.2)). Even an indispensable input can come from separate work.
 
 **From this whole to a larger one.** Start with a contribution the candidate could make. Find a larger whole that could use it. Under what rule would the larger whole incorporate the candidate itself? Work back from that rule to what the candidate and the other parts must allow. Follow the proposed assembly forward. Do those conditions hold together, and does this very candidate survive as a part? If the construction calls for a substitute, ask which condition forced the substitution and look for another way to meet it.
 
-One admissible construction establishes possibility for condition 6. To rule out participation, find a condition every such construction needs that the candidate cannot meet, or account for all alternatives and show why each fails. A failed attempt rules out only the possibilities its grounds cover. If the evidence leaves several cases open, a construction in each can establish possibility throughout. To commit to a way of assembling before learning which case holds, find one that works across the cases or show how to learn enough and adapt in time. To claim actual inclusion, establish which part relation holds.
+One admissible construction establishes possibility for condition 6. When an attempt fails, rule out just the constructions that fail for that reason. To exclude participation, account for every admissible way of assembling the larger whole, including other possible wholes. One missing condition can settle this if every construction requires it. If several cases still fit the facts, each may admit its own construction. That can settle condition 6 even when the choice of construction is open. To commit in advance, find one that works across those cases or a way to learn enough and adapt in time. To claim actual inclusion, establish which part relation holds ([§5.1](https://fpf.tools/A.1:5.1)).
 
 #### A.1:4.3 - Admitted Holon Kinds
 
-Current accepted holon-kind examples are:
+**Which relation must you establish?** Start with the whole whose composition matters. To go up one scale, take that whole as the proposed part and apply the construction rule of the *receiving* whole. Which conditions would incorporate this very part? Check its continued identity under its own rule ([§4.2.1](https://fpf.tools/A.1:4.2.1)). The admitted kinds give different places to look.
 
-- `U.System`, used here for a physically embodied acting holon;
-- `U.Episteme`, used here only for a non-agentive claim-bearing holon, identified under C.2.1 by claim content, EntityOfConcern, and effective ReferenceScheme, with constitution, empirical grounding, and edition kept as distinct direct relations;
-- `U.Work`, admitted under `A.15.1` for a dated 4D occurrence holon;
-- `U.Discipline`, defined in `C.20` as a field-level practice-and-knowledge holon;
-- `U.Method`, defined in `A.3.1`. A seal-inspection Method serves as a submethod of a pump-overhaul Method when the overhaul procedure calls for inspecting the seal and uses the inspection result to decide whether to replace it. `B.1.5` governs this composition.
+- `U.System` is a physically embodied acting holon. Establish which connections integrate the candidate component into the system’s organization. For a system entering a larger one, can it make the required connections and continue as the same operating unit under the changes its rule allows ([§5.1](https://fpf.tools/A.1:5.1), [C.13 §4.1](https://fpf.tools/C.13:4.1))?
+- `U.Episteme` is a non-agentive claim-bearing holon. Recover the semantic parts and how their combination sustains what the whole asserts or explains. For inclusion in a wider argument, establish how the argument incorporates that content. Does it preserve the claims, EntityOfConcern and effective ReferenceScheme that identify this episteme under C.2.1? Establish constitution, empirical grounding and edition separately ([§5.2](https://fpf.tools/A.1:5.2)).
+- `U.Work` is a dated 4D occurrence holon under A.15.1. For an operational part, identify both performances. What governed the choice, execution and correction of the proposed contribution? Did the participants carry out a step of this very job or supply it with a result of separate work? Timing and use of the result alone leave both open ([§5.1](https://fpf.tools/A.1:5.1), [A.15.1 §4.1a](https://fpf.tools/A.15.1:4.1a)).
+- `U.Discipline` is a field-level practice-and-knowledge holon. Follow knowledge into the practices it guides and findings from practice back into the evaluation of that knowledge. If a wider field draws on the result, does its own assembly incorporate the continuing discipline with that coupling? Test the contribution and the interval over which the connection holds ([C.20 §4.2](https://fpf.tools/C.20:4.2), [§5.1 there](https://fpf.tools/C.20:5.1)).
+- `U.Method` is defined in A.3.1. Which operation does the encompassing Method require or admit as an alternative for a required contribution? Establish how its result or effect enters the reusable action under that rule ([B.1.5 §4.1](https://fpf.tools/B.1.5:4.1)). The rule can establish inclusion before any performance ([§5.1](https://fpf.tools/A.1:5.1)).
 
 A project-local holon classification names its concrete C.3 `U.Kind`, the A.1 criterion, any kind-specific criterion, and the direct patterns for the construction facts it uses. A proposed public `U.*` holon kind first passes `E.24.UK` and gains one subject pattern. Before relying on a claim that depends on the candidate being a holon, recover its candidate-side criterion.
 

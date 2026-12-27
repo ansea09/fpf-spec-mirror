@@ -6,12 +6,12 @@ section_id: "C.32.ACE:7"
 section_title: "Conformance requirements"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__008_conformance-requirements.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:7 — Conformance requirements"
-line_start: 84077
-line_end: 84092
+line_start: 88507
+line_end: 88522
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -37,7 +37,7 @@ dependencies:
   - "E.23"
   - "G.5"
 keywords:
-  - "architecture fitness-function source wording"
+  - "architectural fitness functions"
   - "architecture-characteristic eval program"
   - "comparison input"
   - "current-architecture evaluation"

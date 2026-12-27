@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CPM.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
-line_start: 41779
-line_end: 42088
+line_start: 43304
+line_end: 43617
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -149,7 +149,7 @@ A.6.1 governs binding identity and continuous extent within the application; res
 
 These calculation intervals can occur after, and can be repeated for, the same evaluationTime. A trace identifier only designates an established episode. Ordinary comparison mathematics creates no dated U.Work claim.
 
-For example, an admitted Pareto comparison takes supplier A with cost 10 and quality 0.8, and B with cost 12 and quality 0.9, under declared lower-cost/higher-quality criteria. Neither dominates the other. Two separate invocations for the same procurement evaluation interval can return the same incomparability token set, while each has its own application and result binding. A stored compatible set does not determine which invocation returned it; the claimed binding requires that invocation's return. Describing the first comparison twice still identifies one application.
+To attribute a stored result to a particular invocation, establish what that invocation returned. Two accounts of the same invocation still describe one application. Separate invocations can return the same tokens ([§5.1](https://fpf.tools/A.19.CPM:5.1)). Given an established return, [which comparator could have produced this result](https://fpf.tools/A.15.3:4.5)?
 
 * **LawSet** (minimum; set-valued comparison, no hidden scalarization):
 
@@ -214,6 +214,8 @@ With a declared total order the comparison can return a single relation. Keep th
 
 **Does the order hold throughout the range?** When any smaller value wins, test `A < B` across the nonempty set of jointly possible pairs. Where differences are admissible, a negative upper bound on `A − B` suffices. Use shared constraints on the pair. Overlapping marginal intervals alone establish neither strict order. For probabilistic bounds retain their target and coverage.
 
+**Can we already rule out dominance?** Under a Pareto rule requiring a candidate to be at least as good on every criterion, establish one strict advantage for each side on a criterion that counts. Each advantage defeats the opposite dominance claim, however the remaining values turn out. This settles that comparison if both alternatives are eligible and the criteria fixed. It leaves their standing against other alternatives open. If a criterion has been added, [recover which earlier exclusions still hold](https://fpf.tools/PSDA.8:4.5).
+
 ### A.19.CPM:5 - Archetypal Grounding — informative
 
 #### A.19.CPM:5.1 - Tell
@@ -225,6 +227,8 @@ Two methods take (2, 2) and (4, 1) minutes on two workloads. Shorter is better. 
 Return to the rule the recipient needs. If evidence is missing, ask whether the policy admits a narrower comparison (§5.2). A trade-off needs grounds of its own.
 
 The `Compare` result is a set of relation tokens. It can express a tie, an ordering, incomparability or the partial result allowed by the rule under uncertainty. Preserve its connection to the application so another team can repeat the comparison. To decide which options to retain, use the selection rule. To act on that choice, establish the applicable authority.
+
+**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** In an admitted Pareto comparison, supplier A costs 10 with quality 0.8 and B costs 12 with quality 0.9. Lower cost and higher quality are better. Each supplier wins on one criterion. Two runs for the same procurement interval can therefore return the same incomparability tokens. Each run has its own result binding. To count two runs we need evidence of two invocations. For what a return can tell us about the rule used on the workloads above, see [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
 
 #### A.19.CPM:5.2 - Show (U.System) — comparing two supplier options without faking a total order
 

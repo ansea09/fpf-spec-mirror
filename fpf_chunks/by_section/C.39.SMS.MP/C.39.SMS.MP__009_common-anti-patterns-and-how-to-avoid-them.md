@@ -1,0 +1,31 @@
+---
+chunk_kind: "child"
+pattern_id: "C.39.SMS.MP"
+pattern_title: "Decide Which Models to Supply and Whom to Teach"
+section_id: "C.39.SMS.MP:8"
+section_title: "Common Anti-Patterns and How to Avoid Them"
+source_path: "FPF-Spec.md"
+output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__009_common-anti-patterns-and-how-to-avoid-them.md"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+heading_path:
+  - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
+  - "C.39.SMS.MP:8 — Common Anti-Patterns and How to Avoid Them"
+line_start: 97961
+line_end: 97968
+dependencies:
+  - "C.22.1"
+  - "C.3.3"
+  - "C.39.SMS"
+  - "C.40"
+  - "E.23.CDI"
+keywords:
+---
+
+### C.39.SMS.MP:8 - Common Anti-Patterns and How to Avoid Them
+
+**Credit each course with the whole saving.** Count an avoided charge once, when the obligation to pay ends. Stopping some orders can save their individual cost while leaving the standing charge due.
+
+**Reserve as if you had to deliver.** Distinguish keeping help available from disclosing it. Even the timing of an offer can tell a learner where to look.
+
+**Preserve the catalogue.** After teaching, ask whether supplying a smaller part would let the group make a better revision of its own.
+

@@ -6,12 +6,12 @@ section_id: "C.40.CU:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:12 — Relations"
-line_start: 96169
-line_end: 96183
+line_start: 103798
+line_end: 103812
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"

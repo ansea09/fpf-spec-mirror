@@ -6,12 +6,12 @@ section_id: "C.39.SMS:End"
 section_title: "C.39.SMS:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__014_c-39-sms-end.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:End — C.39.SMS:End"
-line_start: 91308
-line_end: 91309
+line_start: 97798
+line_end: 97799
 dependencies:
   - "B.5.MR"
   - "C.36"

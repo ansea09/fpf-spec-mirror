@@ -6,12 +6,12 @@ section_id: "C.27.RTA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:12 — Relations"
-line_start: 72250
-line_end: 72256
+line_start: 75565
+line_end: 75571
 dependencies:
   - "A.1.STM"
   - "A.15.8"

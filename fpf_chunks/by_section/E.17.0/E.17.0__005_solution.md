@@ -6,12 +6,12 @@ section_id: "E.17.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:4 — Solution"
-line_start: 120311
-line_end: 120724
+line_start: 130120
+line_end: 130535
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -243,6 +243,8 @@ When the structured branch is triggered, Q carries these eight organization cons
 8. **No circular view admission.** No admitted-kind constituent may depend on `U.View` membership or the same conformance judgment being established. Every mutually dependent group needs one named joint-interpretation method or fixed-point criterion.
 
 Replay mutually dependent groups through stratified or witnessed joint/fixed-point semantics. Without that witness, the candidate fails the A.22 selection criterion for the named use. A graph, strongly connected component, iteration syntax, or fixed-point diagram is at most a C.29 representation of already judged occurrences and semantics; it is not the witness, criterion, or selected structure.
+
+For a cycle, write the condition that each participant must satisfy given the others. [Solve the conditions together](https://fpf.tools/C.37.MM:4.2). Substitute a proposed solution back into every condition and check it against the selected semantics. If several solutions qualify, retain a conclusion common to all when it suffices. Identifying the solution actually used requires evidence of that choice.
 
 An identified System uses the applicable A.22 structure-selection method over C, the obtaining occurrences `r_1,...,r_n`, the applied Q constraints, and the admissible-use frame. The symbols `r_1,...,r_n` are local notation, not an O object or collection kind. The selection yields S under A.22; C remains the C.13 collection, and each r retains the predicate and occurrence identity defined by its relation pattern.
 

@@ -6,12 +6,12 @@ section_id: "B.1.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:4 — Solution"
-line_start: 44371
-line_end: 44429
+line_start: 45919
+line_end: 45985
 dependencies:
   - "A.1"
   - "A.10"
@@ -68,26 +68,34 @@ The selected structure is non-agentive. Selecting it does not establish systemho
 
 Which external contribution does the system need? What can the recipient specify and what may the provider decide? Identify the endpoints, the relation and the conditions of provision. Distinguish an obligation, a working means of fulfilling it and an actual delivery. Apply §4.1 when choosing whether to expose a crossing, give it a namespace, bring the work inside, exclude it or keep the current arrangement. Who will meet each obligation and deliver the information to the right endpoint?
 
-**Can the recipient still secure what the job requires?** Suppose the recipient knows the job and can make just one request. Characterize the possible outcomes of each available request. Use a list for a small menu. Otherwise try the intended request first. A bound covering its entire range can establish the guarantee. A possible violating outcome defeats it. A wider estimate containing a violation may leave it open. Count items delivered together as one outcome. Include late or missing delivery where possible. Each list must be nonempty.
+**Can the recipient secure what the job requires?** Suppose the recipient knows the job and can make just one request. For each available request find what the provider might deliver, including late or missing delivery where possible. Count items delivered together as one outcome. Use nonempty lists for a small menu. For a larger one try the intended request first. A bound covering its entire range can establish a guarantee. A bound that allows a violation leaves the question open until we know whether the violation can actually occur.
 
-Mark the outcomes that meet the job's requirement. Can the recipient choose a request whose entire list is marked? A possible outcome known to fail defeats that request’s guarantee. An unresolved outcome leaves it open unless another ground settles it. To compare arrangements across all such jobs, apply B.1.1 §4.4. For each old request find a new one whose possible outcomes are all on the old list. If none works, a job accepting exactly the old list exposes the loss. Check whether that job matters here.
+Mark the outcomes that meet the requirement. A request secures the result if its whole list is marked. One possible failure defeats its guarantee. A missing fact about an outcome matters if it could change the answer.
 
-**How many requests must the service distinguish?** With a finite menu and every set of acceptable outcomes possible, retain one request per distinct minimal list. This is the least number that keeps exactly those guarantees (B.1.1 §4.4). If the supplier can already tell which job it is, check whether the same request still has the same possible outcomes across jobs.
+**What must we agree before committing the whole?** Work back from each promise to the outside contributions it needs and when. Keep alternative ways of meeting the promises together (B.1 §4.4). For requests drawing on one supply, ask the provider which combinations it can accept and which deliveries can result together. Include capacity already held for other work and any change triggered by the requests themselves. A guarantee for each request made alone leaves their joint fulfilment open.
 
-**Example.** A team can order one executable test, choosing input 9 or 10. Each test includes an independently derived expected answer. Under a new agreement the team can still order one test, but the supplier chooses the input. Either test may still arrive and either will exercise the runner. Of these two inputs, only 10 distinguishes the rule “accept 10 and above” from “accept strictly above 10”. The team can no longer count on getting the test at 10. To secure either input on demand, the service must distinguish two requests, one for each input. Restoring the team's right and means to specify the input restores the choice without changing the parts of either system.
+Which histories are possible under the same proposed rules? Start with the last decision. For each possible joint delivery, which actions would meet all the promises? Keep only actions that work across all deliveries the decision maker could still confuse at that point. Work back through earlier choices, keeping a choice only if it leaves a way to proceed after every possible response (C.43 §4.3). When the next decision maker may have forgotten an earlier choice or never learnt it, bring the possible histories together again by what that person can tell. Require the same instruction wherever they cannot distinguish histories that remain possible together. If none works, reconsider earlier choices you can still set. An earlier rule may prevent the conflict. If the choice belongs to someone else, keep all the alternatives they must be free to take. Check the instructions together, including decisions made separately by several parties ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)).
 
-**Back to the decision.** The comparison holds for fixed sets of possible outcomes per request and requirements on the outcome alone. For a sequence of requests, follow how each response affects the next choice (B.1.5.RS §4.3). To assess the recipient's own ability, identify which choices it must make without supplied answers (A.2.2 §2.1). To credit actual work, follow who chose the rule, what was ordered and delivered, and who used the result (A.22 §4.5).
+Where no choice remains, find why. If an allowable delivery rules out every action, identify the shortfall and the terms that permit it. If the difficulty is deciding in time, group deliveries by the action that would work. Can the provider commit to one such group or tell us in time which group covers the delivery? Return the consequence to both parties while they can revise the proposal. Check what the revision would leave for the other promises (C.43 §4.1.1).
+
+**Would a change of supplier preserve every guarantee?** For fixed outcome lists and jobs defined by acceptable outcomes, apply B.1.1 §4.4. For each old request find a new one whose possible outcomes are all on the old list. If none works, a job accepting exactly the old list exposes the loss. Check whether that job matters here. A supplier can retain the full range of deliveries and lose a guarantee by taking over the choice between them ([§5.0](https://fpf.tools/B.1.2:5.0)).
+
+**How many requests must the service distinguish?** Suppose the recipient can choose any one request from a finite menu, each has a fixed nonempty list of possible outcomes and every set of acceptable outcomes can define a job. Keep one request per distinct list that contains no other list as a proper subset. Each discarded list contains a retained one, so a retained request can meet every job the discarded one secured. Conversely, each minimal list defines a job of its own. A new service with exactly the same guarantees must offer a request confined to that list. Any strict reduction would give a new guarantee, so it must offer the list itself ([B.1.1 §4.4](https://fpf.tools/B.1.1:4.4)).
+
+A narrower commission can cost less. For each available request find all the required jobs it secures. Choose a set of requests that covers every such job and compare the costs of complete covers. If the provider already knows something about the job, a single request may secure different results under different information. For each job, check the full range of outcomes still possible under the provider’s rule and what each party can know in time ([§5.0](https://fpf.tools/B.1.2:5.0)).
+
+For a sequence of requests, follow how each response affects the next choice (B.1.5.RS §4.3). To assess the recipient's own ability, identify which choices it must make without supplied answers (A.2.2 §2.1). To credit actual work, follow who chose the rule, what was ordered and delivered, and who used the result (A.22 §4.5).
 
 #### B.1.2:4.4 - Characteristics of the Whole
 
 Infer a characteristic of the system from those of its constituents only after the bearer, characteristic relation or assignment, scale, and aggregation or inference rule are selected under their subject patterns.
 
-Useful families include:
+Use the way the constituents contribute to decide what to calculate (B.1 §4.4).
 
-- additive quantities such as mass, cost, energy stock, or material amount;
-- limiting quantities such as pressure rating, weakest connector, safety class, or availability bottleneck;
-- logical or capability claims such as emergency-stop availability or vulnerability exposure;
-- architecture characteristics that depend on selected structure.
+- For an additive quantity, identify what contributes once and what contributes on each use. Add non-overlapping contributions to the same total ([§5.1](https://fpf.tools/B.1.2:5.1)).
+- For a limiting quantity trace what each indispensable element must withstand or supply to support the proposed performance. Where all must carry the same load, the smallest rating bounds it. Where the load can be shared, find a feasible distribution.
+- For a logical property such as emergency stop availability, which combinations of states make it hold? Can any admissible combination defeat it? For a capability, find which sets of functions suffice together. A common dependency can disable several alternatives at once. Establish who can select and engage a working alternative in time.
+- For an architecture characteristic identify which change in connections or allocation could alter the result even with the same parts.
 
 Use C.16 and A.19 for the characteristic, scale and aggregation rule. Retain the assumptions, correspondence and limits of any mathematical lens (C.29). For capability, check the whole's coordinated performance conditions (A.2.2 §8). Reconsider whole identity under B.2 only if changed facts leave that question open and consequential.
 

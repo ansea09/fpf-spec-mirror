@@ -6,12 +6,12 @@ section_id: "A.6.B:6"
 section_title: "Cross‑quadrant link discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__008_cross-quadrant-link-discipline.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:6 — Cross‑quadrant link discipline"
-line_start: 16455
-line_end: 16553
+line_start: 16976
+line_end: 17065
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -90,18 +90,13 @@ These patterns are valid (and common). The square becomes operational when these
 
 ##### A.6.B:6.2.1 - (D → A) Prescription-or-duty-to-gate linkage
 
-When governance says that a gate must be satisfied or enforced:
-
-* generic `D-*` — “`Policy-P` requires covered providers to reject each request lacking `X` (`A-*`).”
-* individual `D-*` — “Bearer `S` has commitment `C` to reject each request lacking `X` (`A-*`).”
+Identify the `A-*` predicate and who, if anyone, has to satisfy or enforce it. For a generic `D-*` claim cite the applicable prescription and whom it covers. For an individual `D-*` claim name the bearer and establish the commitment ([§8.2](https://fpf.tools/A.6.B:8.2)).
 
 This separates **what is admissible** (A) from generic normative content and any separately instituted individual duty (D). If responsibility is also claimed, state its admitted direct domain predicate or missing governor rather than inferring it from the duty.
 
 ##### A.6.B:6.2.2 - (E → A) Evidence-for-gate linkage
 
-When a claim reports actual observability of a gate decision:
-
-* `E-*`: “For the stated rejection or acceptance due to `A-*`, carrier `C` was produced or observed under conditions …”
+For an `E-*` claim about observing a decision, identify the decision, the `A-*` predicate it applied and which carrier was produced or observed under what conditions ([§8.2](https://fpf.tools/A.6.B:8.2)).
 
 This separates **gate semantics** (A) from the **actual observation or result** (E).
 A prescription to produce or retain a carrier belongs in D; an expectation or
@@ -109,11 +104,7 @@ plan alone supplies no actual E result.
 
 ##### A.6.B:6.2.3 - (D → E) Prescription-or-duty-to-evidence linkage
 
-When governance prescribes evidence production, retention, exposure, or a
-measured property and a separate `E-*` claim states the related result:
-
-* generic `D-*`: “`Policy-P` requires covered subjects to retain or expose carrier class `C` used by `E-*` …”; or
-* individual `D-*`: “Actual bearer `S` has commitment `CMT` to meet the criterion evaluated by `E-*` under the stated exclusions …”
+For a `D-*` claim about evidence production, retention, exposure or measured performance, trace the generic prescription to its policy or the individual duty to its bearer and commitment. Identify the separate `E-*` claim that reports what happened. Does it cover the required subject, criterion, period and exclusions? [Compare the observation with the undertaking](https://fpf.tools/A.6.B:8.4.3.2).
 
 This separates a **generic prescription or individual duty** (D) from its **adjudication** (E).
 
@@ -135,7 +126,7 @@ This keeps governance text from accidentally redefining semantics in prose.
 
 ##### A.6.B:6.2.6 - (A → D/E) Normative or evaluated input to a gate
 
-When entry depends on a current grant or a separately established finding, reference that D or E claim and state how its subject enters the predicate. For example, `A-CAL-01` in §8.4.5.4 requires the grant stated by `D-CAL-01` to cover the plan and time, together with the required conflict finding. The grant, finding and entry decision retain their own obtaining conditions. A changed input reopens the admission evaluation that consumed it.
+When entry depends on a current grant or a separately established finding, reference that D or E claim and state how its subject enters the predicate. The grant, finding and entry decision retain their own obtaining conditions. A changed input reopens the admission evaluation that consumed it ([§8.4.5.4](https://fpf.tools/A.6.B:8.4.5.4)).
 
 #### A.6.B:6.3 — The “triangle decomposition” for mixed sentences
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.F.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.F — Function and Functional Precision Restoration (RPR-FUNCTION)"
-line_start: 24858
-line_end: 25276
+line_start: 26048
+line_end: 26466
 dependencies:
   - "A.10"
   - "A.15"
@@ -333,7 +333,7 @@ The note records only the local function-flow-module alignment and boundary. Its
 
 #### A.6.F:4.7 - Composability and compositionality
 
-**Can we assemble the parts?** Establish the structure or use claim. **What follows for the whole’s performance?** Identify the whole, what you will measure and how its parts interact. Use the applicable claim forms. For example, the two readings below require different grounds.
+**Can we assemble the parts?** Identify the structure and the interactions needed for this use. For proposed modules, [compare what each side can do with what the others can accept at that point](https://fpf.tools/A.6.M:4.2). **What follows for the whole’s performance?** Identify the whole and the property at issue. Trace what each part requires, changes and leaves available for the others. Derive the effect of those dependencies on the property. For elapsed time, [identify which preparation the next operation can reuse](https://fpf.tools/B.1.5.RS:4.3) before adding durations. The two claims have different grounds.
 
 ```text
 Composability:

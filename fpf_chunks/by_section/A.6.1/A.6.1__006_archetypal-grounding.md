@@ -6,12 +6,12 @@ section_id: "A.6.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:5 — Archetypal Grounding"
-line_start: 18953
-line_end: 19069
+line_start: 19825
+line_end: 19955
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -56,9 +56,11 @@ keywords:
 
 A physical-modeling team repeatedly uses a thermal connector operation family. The mechanism episteme declares named temperature and heat-flow argument and result meanings with their ValueKinds, connection operations, equality and conservation laws, application identity and extent rules, and admission conditions for unit compatibility and steady-state conduction. Applicability names a `U.ClaimScope` over the modeled systems, the use interval, selected `CHR:ReferencePlane = conceptual` for these model-side connector claims, and the steady-state conduction condition; a component port is a modeled participant or locus, not a `CHR:ReferencePlane` value.
 
-One equation-based model can realize that declaration for simulation use. The model remains distinct from the physical heater and pipe systems it represents. Solver Work, validation measurements and a connection diagram retain their own Work, measurement, evidence-use and representation relations.
+Take three ports at one ideal junction, with compatible units and positive flow into the junction. In the model the three temperatures must agree and the signed heat flows must sum to zero. With no other constraints and one temperature supplied, all three temperatures are determined. A flow of 12 W into the junction fixes the sum of the other two flows at −12 W. It leaves their split open. If the second flow is −5 W, the third must be −7 W. If the third is also fixed, at −8 W, no assignment fits. Return to the [result the operation has to supply](https://fpf.tools/A.6.1:4.2) before choosing a solver.
 
-Practical payoff: another model can be compared against the same operation and law declaration without treating equation order, solver choice, or a diagram as mechanism identity.
+One equation-based model can realize that declaration for simulation use. Compare a second model against the same operations and junction laws even if its equations appear in another order or it uses another solver. The model remains distinct from the physical heater and pipe systems it represents. Solver Work, validation measurements and a connection diagram retain their own Work, measurement, evidence-use and representation relations.
+
+For sizing at equilibrium, a steady heat balance can suffice. To predict how long warming will take, check whether the component descriptions include energy storage and whether initial conditions and inputs are available. Two bodies can have the same heat loss at the target temperature and store different amounts of energy on the way there. Which junction laws still apply during warm-up? An ideal junction with no storage may still satisfy both laws while the connected bodies store heat. Revise the steady-state restriction before using the declaration for that interval. What evidence would justify relying on the prediction? If that calls for a heating test on the assembly, compare the predicted and measured times under matching conditions.
 
 #### A.6.1:5.2 - Clinical work: dose-adjustment operations
 
@@ -79,6 +81,8 @@ One clinician's treatment occurrence is work only when the A.15.1 occurrence bas
 
 The dose-range result binding relates the application to the range it returned. A prescription and any materialized result episteme require their own governing claims.
 
+Let `BridgeDoseTerms-7` be the obtaining F.9 Bridge between cells `WardDoseValueCell` and `ProtocolDoseValueCell` under its `BridgePredicateProfile`. The separate C.2.1 claim for reusing the protocol mechanism in the ward-to-protocol prescribing direction is negative because the use rule cannot meet the ward's zero tolerance for changing the dose unit or scale. That reuse stops before reliance ([§4.3](https://fpf.tools/A.6.1:4.3)).
+
 Practical payoff: protocol presentation, one treatment occurrence, and the declared calculation laws can change independently.
 
 #### A.6.1:5.3 - Manufacturing: fixture selection
@@ -87,7 +91,7 @@ A machining team declares a fixture-selection mechanism. Its operations filter c
 
 The machinist's setup method and the dated setup work remain separate. A fixture is a system. A selector implementation may realize the mechanism for a stated scope and interval.
 
-**Positive realization in plain terms.** `FixtureSelectorRuntime-12-E3` realizes mechanism episteme `FixtureSelectionMechanism-E3` for `Cell7FixtureSelection-Q3` during `[2026-07-01T08:00Z, 2026-07-19T14:32Z)`. During that interval the independently identified runtime provided `filterCandidates`, `compareLoadingEnvelopes`, and `returnNonDominatedSet`. It admitted a proposal only after verifying that it met the conditions on current workpiece geometry, machine envelope and measurement qualification. Its results preserved the declared unit and constraint-partial-order laws.
+**Positive realization in plain terms.** `FixtureSelectorRuntime-12-E3` realizes mechanism episteme `FixtureSelectionMechanism-E3` for `Cell7FixtureSelection-Q3` during `[2026-07-01T08:00Z, 2026-07-19T14:32Z)`. During that interval the independently identified runtime provided `filterCandidates`, `compareLoadingEnvelopes`, and `returnNonDominatedSet`. It admitted exactly the proposals satisfying the declared entry rule, checking current workpiece geometry, machine envelope and measurement qualification. Its results preserved the declared unit and constraint-partial-order laws.
 
 | Realization position or test | Filled value |
 |---|---|
@@ -105,9 +109,19 @@ A missing audit-log segment for E3 instead reopens evidence and warrant under A.
 
 **Did the team compare every proposed fixture?** Suppose the cell needs to accommodate several load cases. Among otherwise eligible fixtures, one dominates another if it accommodates every case the other does and at least one more. The team requests every nondominated fixture among three eligible proposals. X covers cases a, b and c. Y covers b, c and d. Z covers a and b. The service reports X and Y.
 
-X dominates Z. The same return would follow if the service received only X and Y. To establish whether the team compared Z, check which fixtures entered each comparison. The filter could have removed Z from an initial list of three. If a previous comparison of X and Z was available for reuse, did this calculation use it? Distinguish using that result again from comparing the fixtures again.
+X dominates Z. The same return would follow if the service received only X and Y. To establish whether the team compared Z, check which fixtures entered each comparison. The filter could have removed Z from an initial list of three. If a previous comparison of X and Z was available for reuse, did this calculation use it? Distinguish using that result again from comparing the fixtures again. A failed call might even have left the previous result on display. [Check the input and return bindings](https://fpf.tools/A.6.1:4.5.1).
 
 Now suppose X becomes unavailable. Y and Z each cover a case the other cannot, so both belong on the revised front. Rerunning the calculation on the former result alone would lose Z. C.18 §4.4.1 shows which exclusions to reconsider. If the planning service displays only Y, the machinist can accept Y without ever seeing the choice between Y and Z. Who set that display rule? To learn who decided what to install, compare the instructions with what each participant saw and did.
+
+**What if the selector defers comparison?** Suppose measurement qualification must hold when the selector compares loading envelopes. One selector checks qualification on submission, returns a request identifier and postpones comparison until the machinist asks for the result. Submit before expiry and ask after it, with no renewal. Proceeding on the original check fails [§4.6](https://fpf.tools/A.6.1:4.6). A selector that compares before expiry and later displays its answer meets this timing condition. Whether the result may still guide setup is a further question.
+
+For n eligible fixtures, comparing every pair once takes n(n−1)/2 comparisons. Each fixture has n−1 partners and we counted each pair twice. At most two seconds per comparison means at most six seconds of sequential comparison for X, Y and Z, two for Y and Z. To promise completion before expiry allow for other work and waiting too. An unrestricted wait defeats the promise even for one pair ([§4.2](https://fpf.tools/A.6.1:4.2)).
+
+**Which request can the machinist make?** A new service accepts one request naming two fixtures. At evaluation it omits unavailable ones and certifies all nondominated members of the remaining set. The machinist needs certification of the entire front for the three proposals and no other fixtures. Only X may be unavailable. Assume all other conditions for timely comparison hold. With X available only {X, Y} works. Without X only {Y, Z} works. No single pair works before the news arrives. If the machinist learns about X in time to submit and finish setup, choosing the pair then restores this use. The earlier three-fixture call remains unavailable ([§4.8](https://fpf.tools/A.6.1:4.8)).
+
+**Is this an edition?** Suppose the team changes `FixtureSelectionMechanism-R1` to allow only a pair. The revised declaration `FixtureSelectionMechanism-R2` is another episteme. Suppose the continuity rule permits this change while requiring the same operation family, constraint order and interpretation of loading envelopes. Recover the source use and revision work. If all the rule’s conditions hold, `EpistemeEditionRelation(FixtureSelectionMechanism-R1, FixtureSelectionMechanism-R2)` lets G.11 follow the lineage. Keep earlier evaluations tied to R1. Test proposals and realizations against R2 on its own terms.
+
+An independent `FixtureSelectionMechanism-Alt1` that fails the continuity rule can still serve the machinist who knows about X in time. Check its own admission rule and certification conditions. For an unresolved history, leave continuity open ([§4.11](https://fpf.tools/A.6.1:4.11)).
 
 **Back to the declaration.** The team can replace the implementation while preserving the partial-order law. It can reject an implementation that bypasses admission even when the returned set looks right. Establishing coverage of the proposals in one run also requires the link from those proposals to the inputs used in that run.
 
@@ -129,7 +143,7 @@ An engineer states, "this conversion is admitted only for values in the calibrat
 
 #### A.6.1:5.7 - Recognition evaluation: Pump #37
 
-How can a project reuse a recognition rule when the evidence for a particular candidate may be incomplete? Separate what the operation always takes and returns from the candidate, evidence and result of this application. In this case one bounded evaluation act applies the selected A.1 holon-recognition criterion to Pump #37 and returns `true`, `false`, or `unknown`.
+An engineer calls Pump #37 a mechanism. The assembly is the candidate for recognition as a `U.System`. The reusable `U.Mechanism` declares the operation used for the evaluation. [What will a different evaluation use again?](https://fpf.tools/A.6.1:4.1) Here one bounded act applies the selected A.1 holon-recognition criterion to Pump #37, returning `true`, `false` or `unknown`.
 
 For this replay, resolving `HolonRecognitionMechanism-E1_Ref` under its effective reference scheme returns mechanism episteme `HolonRecognitionMechanism-E1`; neither label nor suffix establishes an edition relation. That episteme has `SubjectKind = U.Entity`, `RangedValueKind = RecognitionJudgmentValue`, no separate `ResultKind`, and operation `recognizeAdmittedHolonCandidate`.
 

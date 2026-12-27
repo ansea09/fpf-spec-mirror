@@ -6,12 +6,12 @@ section_id: "C.39.QR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:12 — Relations"
-line_start: 91829
-line_end: 91837
+line_start: 98653
+line_end: 98661
 dependencies:
   - "C.11.DUA"
   - "C.39"

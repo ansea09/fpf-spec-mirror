@@ -6,12 +6,12 @@ section_id: "A.22:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:4 — Solution"
-line_start: 43097
-line_end: 43436
+line_start: 44637
+line_end: 44978
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -346,9 +346,11 @@ StructuralCoarseningDescription@Context ::= {
 
 What would you do differently in two arrangements that the shorter account shows alike? A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices.
 
-**For example, who can change a test?** The same report can come from a service that builds tests from a requirement or one that runs tests supplied ready-made. Follow one expected answer back to the work that put it in the test. Who chose the rule? Who built the means of applying it? Who ran the test? If the tested program supplied its own expected answer, agreement can hide the fault. Who received the actual answer and could check it against the requirement? Trace what the reviewer concluded and who acted on it. The next developer may need access to the builder even when the service can repeat every run.
+**Who can change the way the work is judged?** Follow the requirement to the rule and the rule to the test. Follow the work to the observation used in that test. Where the two paths share a source, could one mistake change the expected and observed answers together and leave them in agreement? Return to the [requirement and the actual result](https://fpf.tools/A.20:4.3). If the difference is in the original material, who could read it without relying on that source? If it never reached the material, who could still observe the effect in use? A shared influence can also be exposed by [changing how it affects one of the observations](https://fpf.tools/RMP.12:4.2).
 
-**To change views**, keep the work and the particular result fixed as you go from performers to methods and back (E.18.NET §4.7). Where could a different choice still have been made (A.3.1.MR §4.2.1)? Establish separately who made it then and who has the means and authority to change it now.
+**To change views**, keep the work and the particular result fixed as you go from performers to methods and back (E.18.NET §4.7). Who selected the rule, built the means of applying it, ran the test, received the result, judged it and acted on that judgement? At which point could a different choice have been made (A.3.1.MR §4.2.1)? Establish separately who has the means and authority to change it now.
+
+For example, the same report can come from a service that builds tests from a requirement or one that runs tests supplied ready-made. If the program under test supplied its own expected answer, agreement can hide the fault. To revise the test, a developer may need access to the builder even when the service can repeat every run.
 
 #### A.22:4.6 - Relation to architecture
 `StructuralAspectDescription@Context` describes one selected structural aspect under A.22. It is not an `ArchitectureStructureKindRef` by itself. `ArchitectureStructuralView@Context` is a C.30.ASV view over the architecture claim or selected architecture-relevant structures. An asserted architecture relation is an independently obtaining C.30 `ArchitectureRelation` between a holon and a selected structure.

@@ -6,12 +6,12 @@ section_id: "C.39.RO:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__011_architectural-rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:10 — Architectural Rationale"
-line_start: 92599
-line_end: 92604
+line_start: 99543
+line_end: 99548
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -26,7 +26,7 @@ keywords:
 
 ### C.39.RO:10 - Architectural Rationale
 
-Recovery tells us how it was done. A reusable operation lets us do it with changes. Parameterising exposes a choice, composing connects contributions and replacement restores a needed step. The receiving work determines what can travel together. Extreme offsets bound residuals on any recording’s markers. A workshop organiser can group compatible activities without preserving their order. An editor needs consecutive groups. A dispenser operator needs grounds for steady flow.
+The reason for the old choice tells the next user which changes it can withstand. Expose what can vary, preserve the dependencies and locate the first limit a revised input would violate. The same local alternatives can support different whole results. A requirement to keep consecutive positions together limits regrouping. A deadline for approval can require preparing several variants before the recipient knows which one to use.
 
 Whatever the expression, recover what it means and who can perform it. For formal classifications see §1.
 

@@ -6,12 +6,12 @@ section_id: "C.2.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:4 — Solution"
-line_start: 57797
-line_end: 57845
+line_start: 60100
+line_end: 60150
 dependencies:
   - "A.10"
   - "A.16"
@@ -75,11 +75,13 @@ For example, an alert can be computed from a measurement, delivered in a report 
 
 **Can one observation serve several uses?** For each use, work back from the claim to the observation that supports it. If the claim has to be certain, try to explain how the same reading could arise if the claim were false. Keep the other facts known to the recipient fixed. For certainty establish that the evidence fits at least one account and excludes every admissible failure. If both explanations fit, look for an observation that would tell them apart. A reading can settle one question while leaving another open. Even when it settles both, check what each recipient asked someone to do.
 
-For example, two analysts can each calculate the mean temperature at the sampling times from the same readings without seeing the other analyst's calculation. Comparing their answers can expose a calculation error. If the thermometer reads two degrees high throughout, both analysts can compute the mean of the readings correctly and still overestimate the mean temperature by two degrees. To check that offset, obtain a comparison with a suitable independent reference. Repeating the calculation or taking more readings with that thermometer alone will not supply that comparison.
+**What could survive every repeat?** Trace two answers back to the point where their production separates. A repeat after that point can expose a difference in the later operations. To examine an earlier step they share, ask which other inputs and errors could have left its output unchanged. Would they change the claim? Seek a comparison whose result would differ under those accounts ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). If a source turns out to concern a different subject, use an established relation between the subjects at the relevant time to bound what follows for the intended one (§13.3).
+
+For example, two analysts may calculate the same mean from readings with a constant offset. Averaging retains that offset because every term carries it. A comparison with a suitable independent reference can expose it.
 
 **Return to the work agreed for each use.** Keep the evidence that still supports each claim. Which operation, if any, has to be performed again, and by whom? Separate judgements can share observations. If the agreed task includes making a fresh observation, answering the question from earlier evidence leaves that operation undone. For work already done, establish what actually took place (A.15.1, B.1.5.EW:4.2). To credit one performance against several plan items, check that the applicable rule provides for it (A.15.2:4.5). If the rule is unknown, distinguish what the evidence shows from what can be credited.
 
-If the record contains only the answer to an earlier check, work back through the rule that produced it (C.41.UA:4.1). For a new question about a past episode, recover what you can from the traces that remain. When arranging a later check, find the last opportunity to secure those traces as well as the occasion to use them (A.15.8:4.2.1). Library.Reference §1.1.5 works out what to keep when the next question is still open.
+If the record contains only the answer to an earlier check, work back through the rule that produced it (C.41.UA:4.1). For a new question about a past episode, recover what you can from the traces that remain. When arranging a later check, find when you can still secure those traces and when you can use them (A.15.8:4.2.1). If a forecast could prompt the recipient to [revise a plan](https://fpf.tools/C.43:4.1.1), look for evidence of the earlier intention produced before that message. Asking for it can itself prompt revision. A later statement about the new plan alone leaves the earlier intention open. Library.Reference §1.1.5 works out what to keep when the next question is still open.
 
 #### C.2.6:4.2 - Contribution boundary
 

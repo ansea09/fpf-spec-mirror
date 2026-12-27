@@ -6,12 +6,12 @@ section_id: "C.39:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 90574
-line_end: 90585
+line_start: 96371
+line_end: 96382
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -35,9 +35,9 @@ keywords:
 
 | Misuse | Repair |
 | --- | --- |
-| “Use AI” stands in for an obtaining way. | Explain the missing operation on the receiving material and what could defeat it. |
+| “Use AI” leaves the division of work open. | What must the AI do on this material and where could it fail? Follow its answer into the next decision. Who supplied the distinction that made the answer useful? If the recipient must make it next time, what will let them do so? |
 | Finding a similar case is treated as applicability. | Inspect the action and conditions, then examine the proposed target correspondence. |
-| A decomposition tree stands in for explanation. | Follow only the unresolved contribution that can change the whole answer. |
+| A decomposition tree stands in for explanation. | Trace how the operations achieve the result together. Which missing contributions would make it attainable (§4.4)? |
 | A sufficient way is kept open until a second rival appears. | Finish this search; enter same-result comparison only when that question is live. |
 | A candidate correction is described as an achieved result. | State the candidate and missing support separately, as in the timing case. |
 | A description format is treated as the way of developing every Method. | Construct and explain what the receiving use requires, then select the necessary form. |

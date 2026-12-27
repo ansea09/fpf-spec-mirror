@@ -6,12 +6,12 @@ section_id: "C.37:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:5 — Archetypal Grounding"
-line_start: 88477
-line_end: 88507
+line_start: 93701
+line_end: 93731
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -51,7 +51,7 @@ Under C.11 the result `CR7` is `choose now`: retain the current edition for WP4.
 | Workflow diagram in `MethodDescription-MD5`, edition 5 | A.3.2 identifies the MethodDescription and its proposed order of work. Path `P-MD5` supports reading that order (`pass`). | `decline` as a premise for choosing on budget. The engineer can use the diagram to prepare an eligible trial. Revisit the estimate if a change of order changes the work it covers. |
 | `WorkRecord-W19` about the earlier `Work-W19` | A.13 and A.15.1 establish the earlier assignments and Work. The record identified under C.2.1 reports rework in those conditions. Path `P-W19` supports that observation within its comparability limit (`degrade`). | `decline` for the budget comparison. The record explains why the change was proposed. It supplies neither the new setup estimate nor evidence that MC7 prevents the old breakdown. |
 
-Raise the ceiling to five hours with the estimates unchanged. MC7 now meets the budget rule. If the engineer was asked only whether the trial fits, they can answer yes on the estimates. Choosing it over the current edition would require a reason to prefer it among the eligible options. For a deadline, include start time, availability, ordering and waits. A permitted plan with an upper bound on finish time no later than the deadline can guarantee completion. A lower bound later than the deadline across all permitted arrangements rules it out. A five-hour upper bound against a three-hour limit leaves open the possibility of finishing sooner. An estimate alone settles neither claim.
+Raise the ceiling to five hours with the estimates unchanged. MC7 now meets the budget rule. To prefer it to the current edition the engineer needs a further reason. If five hours were an upper bound on elapsed time, it would still leave open whether the trial could finish in three hours (§4.6).
 
 #### C.37:5.2 - Failed diagram use
 
@@ -65,5 +65,5 @@ If the direct release gate or permission pattern instead returns a negative resu
 
 The engineer can finish the current comparison by giving the planning rule, the estimates and the resulting choice. The source of the four-hour estimate matters even though the workflow diagram and the earlier work record have identifiable editions. Neither supplies that estimate.
 
-For the earlier **eligibility**, recover estimates and coverage, the rule then in force and the alternatives. For the **decision**, did the rule settle it? Otherwise recover the authorised choice. For its **grounds**, establish which estimates the holder used. An independent estimate could give the same answer. To explain the **proposal**, recover the earlier rework evidence and its comparability limit. One record can supply several of these answers.
+For **eligibility**, recover the estimates, their coverage, the ceiling and the alternatives still on offer. At three hours the rule settles which option qualifies. At five it admits both. For **the engineer’s reasons**, which estimate entered the comparison? A second estimate of four hours would yield the same exclusion at three hours. For **the proposal**, trace the use of the earlier rework report. It can explain why the engineer proposed the trial even if it played no part in ruling it out.
 

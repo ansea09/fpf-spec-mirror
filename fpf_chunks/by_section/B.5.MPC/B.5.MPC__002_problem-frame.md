@@ -6,12 +6,12 @@ section_id: "B.5.MPC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:1 — Problem frame"
-line_start: 50189
-line_end: 50202
+line_start: 52037
+line_end: 52050
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -21,6 +21,7 @@ dependencies:
   - "B.3.3"
   - "B.5"
   - "B.5.4"
+  - "B.5.MPC.IC"
   - "C.11.DUA"
   - "C.16"
   - "C.29"
@@ -28,6 +29,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.39"
+  - "C.39.INV"
   - "C.40"
   - "U.Dynamics"
 keywords:
@@ -35,13 +37,13 @@ keywords:
 
 ### B.5.MPC:1 - Problem frame
 
-**Use this when** a physical question needs contributions from mathematics and computation, and their results do not form an interpretable answer together. You may be choosing a robot command, determining whether a gear arrangement can turn, or organizing entry to a room with a finite stock of cards. The difficulty is to connect what the physical arrangement does, what the mathematical result establishes, and what the procedure and its execution produce.
+**Use this when** a physical question needs mathematics and computation, but a correct calculation does not yet tell you what will happen or what you can do. You need to connect what the physical arrangement does, what the mathematical result establishes and what the procedure and its execution produce.
 
-Begin with the difference the answer should help you understand or make possible. Take one available contribution and explain what it would have to mean, and what else would have to hold, for that contribution to answer the question. Work the first missing connection far enough to obtain a consequence or locate the next missing contribution. For a motion command, this might reveal that the supplied count concerns motor revolutions while the distance model concerns wheel revolutions.
+Begin with the difference the answer should help you understand or make possible. Take one available contribution and explain what it would have to mean, and what else would have to hold, for that contribution to answer the question. Work the first missing connection far enough to obtain a consequence or locate the next missing contribution.
 
 The result is a connected solution, a useful conditional consequence or bound, or a missing connection that directs the next inquiry. This pattern specializes B.5's choice and connection of inquiry contributions for this joint physical, mathematical and computational difficulty. It governs the reasoning that connects those contributions. Physical laws, mathematical constructions, algorithm design and the engineering of an executing arrangement supply their respective subject content.
 
-**What can we know and what can we make happen?** For a prediction connect the derivation to the physical conditions and the way the outcome can be observed. For action, find what the arrangement can do to meet the requirement. If the choice depends on an observation, work back from where each action succeeds to what you still need to distinguish in time (§4.3). A limitation in one discipline can change the work in another.
+**What can we know and what can we make happen?** For a prediction connect the derivation to the physical conditions and the way the outcome can be observed. For action, find what the arrangement can do to meet the requirement. If the choice depends on an observation, work back from where each action succeeds to what you still need to distinguish in time (§4.3). If you can change both what the instrument reports and how you give the order, [choose them together](https://fpf.tools/B.5.MPC.IC:4). A limitation in one discipline can change the work in another.
 
 A practitioner needs enough preparation to recover the question, follow the meanings of the important quantities and operations, and recognize where specialist help is needed. The worked cases explain their elementary algebra, graph and counting constructions. A more demanding application can require additional physical theory, mathematics, computation or measurement expertise; obtain that contribution with its explanation when it is missing.
 

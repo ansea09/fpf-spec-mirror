@@ -6,12 +6,12 @@ section_id: "B.3.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:4 — Solution"
-line_start: 48514
-line_end: 48589
+line_start: 50268
+line_end: 50347
 dependencies:
   - "B.3"
   - "C.13"
@@ -26,6 +26,10 @@ The Working-Model and Assurance layers name E.14's presentation order: the claim
 To choose the relations, ask which changes could leave your statement true while altering the reader’s decision. Holding an item’s registration fixed, it can move from a warehouse into an assembly. Holding the assembly fixed, responsibility for maintaining it can pass to another operator. Follow the part relations of the system, the constituent operations of a Method or the parts of performed Work as far as their arrangement affects the requested answer. Establish links between these accounts by the facts they assert, such as who performed the installation and which installed equipment the record describes. A direct fact about one relation can already settle a request confined to that relation.
 
 Choose the distinctions to publish from the same question. Can the reader reach the required decision, with its grounds, in all the arrangements the model describes alike? Keep a missing distinction in the statement or in a grounding account accessible when it is needed. If the commissioned conclusion uses several assertions together, establish their compatibility for the items, times and uses it covers.
+
+**Which occurrence does the claim concern?** Start from the rule that makes the relation obtain. Recover the participants and what begins, changes or ends the relation. A later occurrence with the same participants may establish that the relation holds now while leaving continuity open. To reconstruct a complete collection from events, account for every entry and exit that could change its membership during the interval in question. For continuity of one membership, check that occurrence for possible endings. For a claim about one date, a source covering that date and participant may already suffice.
+
+**Where did the contribution enter?** Follow the receiving inference or operation to the result it used. Does the receiving argument include the derivation, use its conclusion as a premise, or just cite the source? To establish a contribution, identify the step it supplies. To show that the answer depends on it, establish what the available alternatives would yield without it.
 
 CT2R-LOG distinguishes an optional link between relation designations from the grounding link and validation flag required for each covered assertion:
 
@@ -56,11 +60,11 @@ The applicable branch above selects the allowed modes and grounding targets. The
 
 When a constructive trace, Working-Model relation and target kind or logical representation must be used together, state the question and the direction of the inference. Consider the permitted source arrangements that a target description can represent. If it describes two different arrangements alike, see whether that difference could change the required answer. A dated entry certifying the installation of a pump of an approved class can establish that class for the installation. If it omits the unit identifier, several individual pumps may still fit the entry. For a claim about that unit, find its binding to the installation or give the narrower conclusion. A difference lost in the mapping can be immaterial to another question. An argument covering the relevant arrangements settles whether the inference holds.
 
-**Can the next developer reuse a trial after changing one operation?** If an argument covers every method in a family, establish that the revised method still qualifies and the trial conditions fall within its scope. A register of candidates (G.5) alone supplies no such argument. For a prediction from a particular run, follow the answer to what produced it.
+**Can the next developer reuse a trial after changing one operation?** For an argument covering a family of methods, establish that the revised method and trial conditions still qualify. For a prediction from a particular run, recover the histories that fit the observation. What led to the returned answer in each? Where that path and its inputs are preserved, [derive the answer from the unchanged operations](https://fpf.tools/B.1.5.CM:4.1). From the first possible departure, derive what the revised method would do, including any new requests and possible replies. Specify what can be held fixed across the change. Include failure to return an answer when possible. If at least one history fits, the argument covers all continuations of every such history under the revision and all warrant the same conclusion, the evidence suffices for that prediction. If two predictions disagree, look for a fact that distinguishes their paths or a way to test the changed operation.
 
 For example, both versions of a method prescribe a fallback on timeout. Only the fallback changes. Predict what the revised method would have returned on the old input with the same external replies and timing. The former trial returned 10. The primary service might have answered in time, or the old fallback might have supplied the same 10. One description of the old method and its family, even with the final answer, fits both histories. In the first, the answer carries over if the same request and timely reply still determine it. In the second, find what the new fallback would return. If the two histories lead to different predictions, seek the old timing and source. Protect the opportunity to test the new fallback if the present choice needs it (B.3.4:4). A new run alone cannot identify the earlier path.
 
-**Back to the relation claim.** Distinguish inclusion in a collection, `methodPartOf` in a reusable Method (B.1.5), and what a performer actually did (A.15.1). A Method can include a submethod that a performer skips on a particular input. Even an invocation may leave the answer unaffected. Establish the dependence needed for the prediction (B.1.5.CM §4.1). Under this profile the collection’s `set` trace serves the inclusion claim. Keep submethods and their performances out of structural component trees (A.14).
+**Back to the relation claim.** Inclusion in a collection, `methodPartOf` in a reusable Method (B.1.5) and participation in performed Work (A.15.1) can each answer a different question. A Method can include a submethod that a performer skips on a particular input. Even an invocation may leave the answer unaffected. A register of candidates (G.5) establishes only what its rule for inclusion warrants. Under this profile the collection’s `set` trace serves that inclusion claim. Keep submethods and their performances out of structural component trees (A.14).
 
 The optional block records the correspondence and its limits. Use `A.22.CGUS` for a remaining question about potential continuations and their conditions.
 

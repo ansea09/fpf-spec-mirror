@@ -6,12 +6,12 @@ section_id: "E.4.PFAD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFAD/E.4.PFAD__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
   - "E.4.PFAD:4 — Solution"
-line_start: 106099
-line_end: 106339
+line_start: 115811
+line_end: 116051
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -145,7 +145,7 @@ Identify who pays and who benefits: an aggregate saving can leave the intended u
 
 One field may make another's findings usable as evidence while retaining a different explanation. Preserve how to make that inference even if no shared method follows. Conversely, one argument may let two practitioners revise their methods without ever exchanging results. [Choose what needs a pattern](https://fpf.tools/E.4.CM:4.5) and [what changes the field](https://fpf.tools/E.4.DPF:4.0) separately.
 
-**Who can change what?** A common idea, a reused description and a running service introduce different dependencies. Change a domain criterion, prerequisite, tool or required outcome for one use. Which explanations, interfaces, decisions and release commitments does this affect? Compare one supplier with a limited interface, independent variants and deliberate repetition. Split where the resulting burden outweighs the saving or prevents a necessary independent change. Include exceptions, migration, compatibility and joint releases. Separate files can still force joint change. One file can carry independent results. Use [C.31](https://fpf.tools/C.31:4.1.1) for the relevant comparisons and E.4.PFR for reliance on an edition.
+**Who can change what?** A common idea, a reused description and a running service introduce different dependencies. Change a domain criterion, prerequisite, tool or required outcome for one use. Which explanations, interfaces, decisions and release commitments does this affect? Compare one supplier with a limited interface, independent variants and deliberate repetition. Split where the resulting burden outweighs the saving or prevents a necessary independent change. Include exceptions, migration, compatibility and joint releases. Separate files can still force joint change. One file can carry independent results. Use [C.31](https://fpf.tools/C.31:4.1.1) for freedom to combine design choices and E.4.PFR for reliance on an edition. When different readers can move to a new edition at different times, [which changes can they adopt independently](https://fpf.tools/C.31.IA:4)? Follow a [shared explanation](https://fpf.tools/E.8.ML:4.3.1) through the combinations of editions they could actually use.
 
 **Spend the next effort where it could change the choice.** Try the smallest consequential uncertainty: can the intended reader find the contribution; can the intended reader recover a necessary connection from the available public explanation; can a user complete a supported case; does a changed premise force unrelated variants to change?
 

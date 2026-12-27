@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
-line_start: 72259
-line_end: 73048
+line_start: 75574
+line_end: 76460
 dependencies:
   - "A.10"
   - "A.15"
@@ -94,7 +94,7 @@ Assessing the evidence may finish a review. An explanation also needs a mechanis
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** Suppose teams choosing method A completed more tasks than other teams. Report the association. Could task difficulty or prior capability explain both uptake and success? Find a design or evidence distinguishing those accounts before crediting A.
+**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. Which difference in the explanations would matter to the recipient? What observation or argument would settle it (§5.1)?
 
 That answer can stand alone. For separate references use:
 
@@ -155,6 +155,8 @@ Observation, intervention and comparison with the same case under another action
 ### C.28:4 - Solution
 
 Recover the question and subject. Assess the offered claim, check threats and add only the required specialist results. Reuse adequate prose directly. A card can help when the question needs a separate reference. Supply a referenced conclusion through `CausalUseSupportResult` when required.
+
+*What would we change, for whom and when? What would happen otherwise? Who would still be observed under each course? Could the same evidence support another account with different consequences? What can we conclude or decide across those accounts?*
 
 #### C.28:4.0 - Public contract and support components
 
@@ -220,7 +222,7 @@ CausalityLadderRung =
 - interventional: an outcome distribution or effect under a specified intervention, experiment or policy;
 - counterfactual: a joint comparison across alternative interventions, or an intervention outcome conditioned on the factual history of the same case.
 
-Potential-outcome notation alone does not select the third rung. The population average effect `E[Y(1)] - E[Y(0)]` uses two interventional marginals and can be a second-rung question. A joint claim such as `P(Y(1) > Y(0))`, or what would have happened to this case given its observed history, needs the corresponding third-rung information. See [Yang and Bareinboim, §2](https://causalai.net/r130.pdf) for the hierarchy's distinction among those distributions.
+Potential-outcome notation alone does not select the third rung. The population average effect `E[Y(1)] - E[Y(0)]` uses two interventional marginals and can be a second-rung question. To obtain `P(Y(1) > Y(0))` we need to relate the two outcomes for each case. That joint claim and an alternative outcome conditional on the same case’s factual history need the corresponding third-rung information (§§5.1–2). See [Yang and Bareinboim, §2](https://causalai.net/r130.pdf) for the hierarchy's distinction among those distributions.
 
 Bridge rungs by an identification argument, bound or other checkable result. The rung concerns the *question*. Abstraction levels (`B.5.MR:4.3`) concern what the model specifies. The same model can support questions on all three rungs. Naming an intervention leaves its execution and effect open. Even a documented action needs outcome evidence to establish what followed.
 
@@ -299,7 +301,9 @@ Its identity and reference follow C.2.1. A receiving decision consumes it under 
 
 #### C.28:4.3 - Common causal-validity screen
 
-Which threat could overturn this answer? Use an existing specialist result where it settles the question. Until the concern is resolved, restrict the conclusion it affects. A referral alone leaves it open.
+**What could change the answer?** Describe both courses from just before they could first differ. Separate making an intervention available from taking it up. Could participants change their plans in anticipation ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? Recover the population eligible before that first change, including work later withdrawn. To assess an action after receipt, establish which cases could reach that choice and what the recipient could still do then. Comparing only actions carried out can lose precisely the effect of preventing an action (§5.1).
+
+Trace what led to each choice and what produced the recorded outcome. Where could the proposed comparison select different work, change the meaning of the outcome or move the burden to someone else? Assess revision and withdrawal on the same basis as proceeding. An outcome defined only on completion may require a different question. To compare the cases that would finish either way, ask what establishes membership of that group (§4.4). Use an existing result that settles the question. [Trace the paths of dependence](https://fpf.tools/C.28.CM:4.4) and [look for a consequence that distinguishes the accounts](https://fpf.tools/C.28.CM:4.5). Restrict the conclusion wherever a remaining difference can overturn it.
 
 ```text
 CommonCausalThreatScreen:
@@ -316,9 +320,7 @@ CommonCausalThreatScreen:
   resultingSupportBoundary
 ```
 
-**Ordinary effect case.** A randomized treatment study records `interventionWellDefinedOrConsistency=clear`, `temporalOrdering=clear`, `positivityOrOverlap=clear`, `interferenceOrSpillover=notApplicable`, `selectionCensoringOrMissingness=clear`, and `measurementErrorOrConstructShift=clear` for its declared target and window. The screen points to the trial and estimate results; it does not repeat them.
-
-**Countercase.** An observational cohort has the right rung label and a plausible estimand, but records `exchangeabilityOrConfounding=liveThreat` and `positivityOrOverlap=liveThreat` because severity is unmeasured and one treatment region has no comparator. The claimed effect remains `unsupported` until a suitable design or new evidence closes those threats; a suitable bound can instead support a correspondingly bounded claim. “Observational data” was classified correctly; that label does not establish validity.
+For each threat that could change the answer, identify what rules it out or limits its effect. What do the assignment, observations and follow-up establish for this population, comparison and window? A missing comparison can prevent an exact answer while leaving a useful bound. Refer to the design and estimate where they supply the grounds (§5.1).
 
 #### C.28:4.4 - Identification result
 
@@ -345,24 +347,32 @@ CausalIdentificationResult:
 
 An `identified` label without an identifying expression or derivation is incomplete. A `bounded` result cites the bound. A `nonidentified` result exposes the obstruction or failure witness. Identification is neither a numerical estimate nor direct physical sampling.
 
-**Adjustment for the population effect.** For `treatment_effect_in_population_P` suppose the measured pre-treatment variables `AdjustmentSet_Z` meet the back-door criterion ([C.28.CM §4.4](https://fpf.tools/C.28.CM:4.4)). Match treatments and outcomes to the target and check support for both treatments wherever the target has weight. Within each Z group, justify why the outcomes actually observed under each treatment after selection represent what the entire target group would average under that treatment. For discrete Z take the treated minus untreated mean in each such group and weight the differences by the target shares. In `backdoor_adjustment_derivation_7` retain the data regime, grounds and changes in confounding or overlap that reopen this result. Random assignment with full follow-up under the design conditions can instead support a comparison by assignment. Selective receipt can undo comparability by treatment received.
+**Adjustment for the population effect.** Suppose the measured pre-treatment variables Z meet the back-door criterion ([C.28.CM §4.4](https://fpf.tools/C.28.CM:4.4)). Match treatments and outcomes to the target and check support for both treatments wherever the target has weight. Within each Z group, justify why the outcomes actually observed under each treatment after selection represent what the entire target group would average under that treatment. For discrete Z take the treated minus untreated mean in each such group and weight the differences by the target shares. Retain the data regime, grounds and changes in confounding or overlap that reopen this result. Random assignment with full follow-up under the design conditions can instead support a comparison by assignment. Selective receipt can undo comparability by treatment received (§5.1).
 
-**Replayable nonidentified case.** In a constructed binary treatment/outcome example, the observed law is `P(X=0,Y=0)=0.5` and `P(X=1,Y=1)=0.5`. Two models allowed by the stated assumptions reproduce that same law:
+**What can we still decide without a comparison group we trust?** Take two well-defined alternatives 0 and 1. Suppose each case has an outcome in `[L,H]` under each alternative, and its observed outcome `y` is the one under the alternative actually taken. Preserve the target population and its weights. To bound the mean gain from 1 over 0, first bound that difference for each case.
 
-- Model M0 has an unobserved fair binary input U, `X=U` and `Y=U`. Replacing X by either constant leaves `P(Y=1)=0.5`, so the average intervention contrast is 0.
-- Model M1 has the same U and `X=U`, but `Y=X`. Replacing X by 1 gives Y=1; replacing X by 0 gives Y=0, so that contrast is 1.
+* Where action 1 was taken, subtract the possible outcome under 0 from `y`. The gain lies in `[y − H, y − L]`.
+* Where action 0 was taken, subtract `y` from the possible outcome under 1. The gain lies in `[L − y, H − y]`.
 
-The two compatible models give different values of `E[Y|do(X=1)]-E[Y|do(X=0)]`. An exact value therefore cannot be identified in a class admitting both. More observations of that same joint law cannot settle which effect is correct.
+Average the lower ends and the upper ends separately. If those are the only restrictions, both limits are attainable. Set each missing outcome to the endpoint giving the corresponding limit. If outcomes are linked, impose the links before claiming attainability. Keep cases with neither outcome recorded at `[L − H, H − L]` when both are defined and only their range is known. To use a sample for a population claim, account for selection and sampling uncertainty. A bound wholly on one side of the decision threshold can suffice without a point estimate. [Manski, 1990, pp. 319–321](https://ipcid.org/evaluation/outros_temas/Manski%20-%20Nonparametric%20Bounds.pdf).
 
-The same information does settle a weaker decision. Assume binary outcomes for the same target population under two well-defined assignments, with consistency: the outcome under the assignment actually received equals the observed outcome. In this *stipulated population law*, everyone receiving 0 had outcome 0, so switching such a person to 1 could leave the outcome unchanged or raise it to 1. Everyone receiving 1 had outcome 1, so switching such a person to 0 could leave the outcome unchanged or lower it. In both groups the contrast “outcome under 1 minus outcome under 0” lies between 0 and 1. The population mean contrast has those same bounds. M0 attains 0 and M1 attains 1. These premises rule out a negative mean effect. They leave open whether the mean improves by at least 0.25. For an empirical sample, establish what its distribution supports about the target population before using this bound there. This calculation uses the bounded outcomes for each assignment to put limits on the unobserved contrast. [Manski, 1990, pp. 319–321](https://ipcid.org/evaluation/outros_temas/Manski%20-%20Nonparametric%20Bounds.pdf).
+**What if the action changes who finishes?** Take two courses A and B for the same starting population. Suppose success can be assessed only on completion. Use the shares that would finish under each course, a and b, and the shares that would finish successfully, s and t. All four are fractions of the starting population. Establish them on intervention grounds. Rates among those who happened to choose each course may differ from these rates.
 
-For a supplied causal model, C.28.MR derives the consequence by replacing the selected mechanism, retaining the other mechanisms and input law, and solving the relations needed by the query. The following case illustrates that operation and its difference from observation.
+What can we say about the gain in success rate from A over B among cases that would finish either way? Let h be the share of those cases. Because the union has share `a + b − h` at most one, and the intersection fits inside each group,
 
-**Replayable sensor case: observation and intervention.** Let `H` denote binary high load and `S` a binary alarm. Stipulate `P(H=1)=0.5`, `P(S=1|H=1)=0.9` and `P(S=1|H=0)=0.1`. Bayes' rule gives `P(H=1|S=1)=0.9` and `P(H=1|S=0)=0.1`. These are observational questions about the stated joint distribution.
+`max(0, a + b − 1) ≤ h ≤ min(a,b).`
 
-For the query `P(H=1|do(S=0))`, additionally specify a structural model: H is determined by an exogenous random input; S is a noisy measurement of H with separate independent noise; S has no influence on H. Replacing the S mechanism by the constant zero preserves the H mechanism and its input distribution, giving `P(H=1|do(S=0))=0.5`. This derivation is an identified model-based result under those assumptions. The [corrected Pearl, Glymour and Jewell primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf) explains the mechanism-replacement operation.
+If `min(a,b) = 0`, the comparison group has zero share and no success rate can be formed. Stop here if no positive h is possible. If both zero and positive shares fit, the comparison is conditional on a positive share. For each possible positive h, at most `a − h` of the successes under A can fall outside that group. At most all s and at most h can fall inside it. Thus the success rate there under A lies between
 
-If the alarm controls cooling, specify the intervention time and the subsequent load mechanism before answering a later-load question. [F.0.2:5.5][fpf-f0-2-5-5-ref] uses this distinction when comparing source theories for an explanation.
+`max(0, s − (a − h))/h` and `min(s,h)/h`.
+
+Use b and t in place of a and s for B. For the lower bound on the gain subtract B’s upper rate from A’s lower rate at the **same h**. Reverse the choices for the upper bound. The lower rates cannot decrease as h grows, since each has the form `max(0, 1 − (a − s)/h)`. The upper rates cannot increase. The widest bounds therefore occur at the smallest admissible positive h if there is one. If admissible positive shares have no smallest member, take the limits as h decreases to their infimum through admissible values. That infimum can be zero.
+
+With only these margins and freely assignable probability mass, every such h and both bounds at it are attainable. Place shares `h, a − h, b − h, 1 − a − b + h` in the four completion groups. Allocate each course’s successes first inside or first outside the intersection as required. The two allocations can overlap freely. For equally weighted finite cases use counts and whole cases. Further connections between the outcomes or known memberships can narrow the range. Apply sampling uncertainty separately (§5.1).
+
+**Can the evidence settle the claim?** Hold fixed the laws supplied by the observations and experiments and every justified assumption. First establish that at least one model fits. If none does, resolve the conflict in the premises. Is the target defined in every compatible model? If it is undefined in some, identify the missing condition or agree a question that applies throughout. For a defined target, try to construct two permitted models that agree on these laws and differ on the target. One such pair defeats identification. More observations of the very same laws cannot separate them. To establish point identification, show that the target has the same value in every compatible model. For a threshold, ask whether compatible answers could fall on opposite sides, including equality on the side specified by the rule (§5.2).
+
+For a supplied causal model, [derive the consequence by replacing the selected mechanisms](https://fpf.tools/C.28.MR:4.3). Keep the other mechanisms and joint input law. Solve the relations needed by the query and [compare the alternatives within each account](https://fpf.tools/C.28.MR:4.5). Observing the output can change which inputs we consider possible. Forcing that output changes how it is produced. See §5.2 and [F.0.2:5.5][fpf-f0-2-5-5-ref] for the use of that distinction when comparing explanations.
 
 #### C.28:4.5 - Counterfactual sampling realizability
 
@@ -436,7 +446,7 @@ TargetTrialMappingResult:
 
 Every mapping field identifies the mapping. `protocolToDataGapAccountRef` points to one account that lists the observed gaps or states that none was found within the declared source and window. The residual-confounding and sensitivity fields remain present even when their bounded result is favourable. Reporting completeness is not a risk-of-bias, identification, or estimate verdict.
 
-**Constructed target-trial mapping.** `HypertensionEmulationMap-2025` maps `HypertensionTargetTrial-1` to `ClinicRecords-2022-2024`: age and diagnosis fields implement eligibility; prescription records distinguish the two treatment strategies; the prescription date supplies assignment and time zero; encounter records map the twelve-month follow-up; and the recorded systolic-pressure field maps the outcome. `GapRecord-17` states that adherence after prescription is not observed, `ResidualConfoundingAssessment-17` retains unmeasured severity as a live threat, and `SensitivityMap-17` points to the negative-control and quantitative-bias analyses. The result supports construction and review of this emulation. It does not by itself establish identification, low bias, or a transportable effect; new severity or adherence data reopens it.
+For each condition in the target protocol, establish what the records actually reveal and at what time. Which assigned strategies remain indistinguishable in those records? Could eligibility or measurement depend on receiving the strategy or staying under observation? Trace any mismatch to the comparison it changes. Revise the mapping, restrict the conclusion or obtain what is missing (§5.3).
 
 **Estimation.**
 
@@ -456,11 +466,11 @@ CausalEstimateResult:
   unsupportedUse
 ```
 
-At least one identification or explicit design-based basis is required before the estimate supports a causal use. Use `methodSpecificDetailRefs` for the choices the estimator relies on, such as the orthogonal score, nuisance models and cross-fitting in a [DML Method](https://academic.oup.com/ectj/article/21/1/C1/5056401). `estimationConsistencyResultRef` points to the consistency result defined by the selected estimation Method or its direct evaluation pattern.
+At least one identification or explicit design-based basis is required before the estimate supports a causal use. Use `methodSpecificDetailRefs` for the choices the estimator relies on, including the orthogonal score, nuisance models and cross-fitting when required by the chosen [DML Method](https://academic.oup.com/ectj/article/21/1/C1/5056401). `estimationConsistencyResultRef` points to the consistency result defined by the selected estimation Method or its direct evaluation pattern.
 
 **Counterfactual fairness.** Before D.5 uses a counterfactual-fairness support result, its C.28 components cite the identification result and the extra assumptions needed to connect the available data to that counterfactual question. When the fairness conclusion depends on an estimate, they also cite the estimate and its `estimationConsistencyResultRef`. Without those conditions, return `bounded` or `unsupported`; more data, even an unlimited amount of the same data, does not repair missing counterfactual identification or an inconsistent estimator. Associative or interventional fairness claims use their own rung and do not inherit this stronger branch by label.
 
-**Constructed non-DML estimate.** A randomized trial cites `random_assignment_identification_4`, `trial_data_8`, `DifferenceInMeansMethod_2`, `standard_error_result_5`, and its attrition sensitivity check. It needs no orthogonal-score, nuisance-model, or cross-fitting fields. The estimate supports only the declared population, outcome, assignment, and follow-up window.
+When the study design supplies the grounds for identification, check whether the estimator still compares the assigned groups under the stated treatment of missing outcomes. Give its uncertainty on the scale and over the follow-up used in the claim (§5.3).
 
 **Transport.** For the first-moment population-measure problem under covariate shift, use [Boughdiri, Berenfeld, Josse and Scornet, *A Unified Framework for the Transportability of Population-Level Causal Measures*, 2025, §§2–4](https://proceedings.neurips.cc/paper_files/paper/2025/hash/795679e4056817ee71d37680939e980f-Abstract-Conference.html) with its internal trial-validity, overlap and selected exchangeability conditions. Other endpoint changes need their own identifying result.
 
@@ -529,7 +539,7 @@ CausalVariableRepresentationRecord:
 
 When the outcome is an aggregate, establish how its constituents contribute to the outcome the question asks about. When the intervention itself is specified on an aggregate, establish which changes to its constituents count as implementing it. Follow the permitted implementations to the requested outcome under the retained mechanisms. If their answers differ, identify the intended implementation, justify the distribution over implementations, or give the supported range. If every permitted implementation meets the required threshold, that bound can answer the question. State the interventions and queries for which the representation preserves the required conclusion.
 
-**Constructed representation case.** `WardStateRepresentation-4` derives three state variables from monitor traces through `WardStateAbstractionMethod-2`. Its intervention-validity result covers dosage interventions, its invariance result covers the two hospitals in the training and hold-out comparison, and its query-preservation result passes the declared one-step counterfactual query but fails the long-horizon query. Use the representation for that first query. Performance under a policy still needs identification and evidence for the target. Recheck preservation for a new hospital, sensor scheme or intervention family.
+To challenge an abstraction, keep the proposed representation fixed. Can a difference it hides alter an admissible intervention, the response along a later path or the answer at a longer horizon? Recover that difference or limit the representation to the questions it preserves (§5.3).
 
 #### C.28:4.7 - Graph and calculus names
 
@@ -595,9 +605,9 @@ CausalUseEvidenceDesignRecord:
   unsupportedUseWithoutFurtherEvidence
 ```
 
-The three optional specialist refs are included only when an existing target-trial mapping, off-policy evaluation, or causal-variable representation result shows what additional evidence could change the support boundary. Before execution, cite a MethodDescription or WorkPlan only when used. A meter's authenticated log can establish a reading when its calibration, configuration and time match the question, even if the operator is unnamed. To report a new observation, obtain it. To report a named observer's contribution, establish what that observer did. When the question requires independent observations, trace how each was obtained. Two reports copied from one reading share an observation. For an explicit Work claim, cite the dated occurrence under A.15.1. Use A.13 for the performer identified in an attribution claim and F.6 for a claim about a precise assignment. If performed counterfactual sampling is used as evidence, also cite the resulting sample or data through `evidencePathRefs`; Work without output data and data without its Work and provenance path each remain incomplete for that claim. Do not copy performer-kind, assignment, or occurrence mechanics into this record unless one of those facts changes causal validity, safety, authorization, or supported use.
+The three optional specialist refs are included only when an existing target-trial mapping, off-policy evaluation, or causal-variable representation result shows what additional evidence could change the support boundary. Before execution, cite a MethodDescription or WorkPlan only when used. An observation can be adequately documented even when the observer is unnamed. Check the conditions of production, interpretation and timing against the question. To report a new observation, obtain it. To report a named observer's contribution, establish what that observer did. When the question requires independent observations, trace how each was obtained. Count each shared observation once (§5.3). For an explicit Work claim, cite the dated occurrence under A.15.1. Use A.13 for the performer identified in an attribution claim and F.6 for a claim about a precise assignment. If performed counterfactual sampling is used as evidence, also cite the resulting sample or data through `evidencePathRefs`; Work without output data and data without its Work and provenance path each remain incomplete for that claim. Do not copy performer-kind, assignment, or occurrence mechanics into this record unless one of those facts changes causal validity, safety, authorization, or supported use.
 
-Additional evidence is worth planning only when it can change a material causal statement or downstream decision enough to justify cost, risk, and delay, or when the commission or a governing rule requires it.
+For each live alternative explanation, identify a difference that can reach the observer before it disappears. Could [obtaining the evidence itself change that difference](https://fpf.tools/C.28.CM:4.6.2)? Establish separately what the participant knew, how it entered the choice and what would have happened otherwise (§5.1). When both help and an investigation are due, [choose their order while both are possible](https://fpf.tools/C.28.IE:4.2). If several studies share the same uncertainty, use [RMP.12 §4.2](https://fpf.tools/RMP.12:4.2) to decide what to vary and what to keep comparable. Additional evidence is worth planning only when it can change a material causal statement or downstream decision enough to justify cost, risk and delay, or when the commission or a governing rule requires it.
 
 #### C.28:4.9 - Support is not authority
 
@@ -616,18 +626,16 @@ For `undecided`, consider seeking evidence, abstaining or using a non-causal res
 
 In causal order let `X°` be the action the ordinary mechanism would select at the current step. The allowed prior information Z excludes descendants of this and later actions. Following Maiti and Bareinboim, [*Sequential Causal Games*](https://causalai.net/r145.pdf#page=5), Definitions 2.3, 2.5, 2.7–2.8:
 
-| Class | What selects the action? | Example for X° = 0, 1 |
-| --- | --- | --- |
-| `naturalBehaviorPolicy` | The ordinary mechanism | Follow it → 0, 1 |
-| `interventionalPolicy` | Replace it with `X = g(Z)`, possibly randomized | Always use 0 → 0, 0 |
-| `counterfactualPolicy` | May observe X° and use `X = g(Z, X°)` | Reverse it (`1 - X°`) → 1, 0 |
-| `mixedPolicy` | Both the natural and interventional alternatives are available | May follow the ordinary choice or use a specified replacement |
+* `naturalBehaviorPolicy` follows the ordinary mechanism.
+* `interventionalPolicy` replaces it with `X = g(Z)`, possibly randomized.
+* `counterfactualPolicy` may observe X° and use `X = g(Z, X°)`.
+* `mixedPolicy` makes both natural and interventional alternatives available.
 
-The union in Definition 2.8 specifies available alternatives. For an actual mixture give the components, when each choice is made and the law of selection. An independent fair coin might choose between following and always using 0. Choosing **by the value** of X° can require the wider counterfactual family, which also contains the identity and rules ignoring X°. Give the simplest adequate classification and any further restrictions.
+The union in Definition 2.8 specifies available alternatives. For an actual mixture give the components, when each choice is made and the law of selection. Choosing **by the value** of X° can require the wider counterfactual family, which also contains the identity and rules ignoring X°. Give the simplest adequate classification and any further restrictions. See §5.4 for the actions each rule selects.
 
 ##### C.28:4.10.1 - What would reversing every choice achieve?
 
-Consider **one binary choice** at fixed Z with no interference between jobs. For each case let N = X° and let Y₀, Y₁ be outcomes under the two actions. Use one target population, outcome, horizon and subsequent regime. Each action must be possible. Its consequences for that case must be the same however it was assigned. For example, stopping the work to ask for a proposal can break this condition.
+Consider **one binary choice** at fixed Z with no interference between jobs. For each case let N = X° and let Y₀, Y₁ be outcomes under the two actions. Use one target population, outcome, horizon and subsequent regime. Each action must be possible. Its consequences for that case must be the same however it was assigned. Include any effects of interrupting the work or delaying a decision when checking that condition.
 
 Use the ordinary mean n = E[Y_N] and the two intervention means m₀ = E[Y₀], m₁ = E[Y₁]. Obtain each on its own grounds (:4.4–:4.6). The mean among those who chose 0 can differ from the mean if everyone used 0.
 
@@ -641,31 +649,42 @@ These are all four deterministic rules using N alone. Independent mixing average
 
 If you request a proposal, call the reply R. Even an unchanged reply can take time to obtain and leave less time for action. To assess reversing R, use the mean when following R and both fixed-action means under the same request. Reuse earlier means where they still apply. For the case-by-case argument, the reply for each job must be the same under both following and reversing. Obtain it before the rule can affect it, checking for earlier clues, or establish why it would stay the same. The same argument applies: following and reversing R cover both actions once per case. If the rule could change the reply, the two rules might select the same action for that job. In that case, or if assignment affects the outcome beyond which action is taken, compare the actual procedures ([C.28.CM:4.6.2](https://fpf.tools/C.28.CM:4.6.2)).
 
-**Example.** Two repair routes each work for half the jobs if always used. With ordinary routing a quarter succeed. Reversing would give three quarters. To achieve that rate in expectation, the dispatcher needs each ordinary proposal in time to send the job the other way. [C.28.CM §5.3](https://fpf.tools/C.28.CM:5.3) illustrates how eliciting a proposal can change the answer.
+If reversal is worth considering, compare the cost and effect of obtaining each proposal in time with the benefit attainable under the actual procedure (§5.4).
 
 ##### C.28:4.10.2 - Which changes to a choice rule can the totals settle?
 
 **When can we evaluate a switch without recording individual choices?** Take one choice among K actions (K > 1) under the conditions of §4.10.1. For each job, the proposal must be the same whether we follow it or switch. Let n be the mean when following it and mₐ the mean if everyone took action a. Use the same conditions for all these means, including any request for a proposal. For each job, sum the outcomes under all K actions and subtract the outcome under its proposal. This leaves the sum for the K − 1 other actions. Give each of them the same chance on this job, drawing independently of their outcomes. The expected outcome for that job is their average. Averaging over jobs gives `(Σ mₐ − n)/(K − 1)`. This also works when several actions could succeed. Carrying out this rule still requires knowing which action to exclude.
 
-For a different draw based on the same proposal, multiply the outcome under each action on a job by the chance of choosing that action there. Sum these products and average over jobs. Could the higher outcomes belong to actions the rule would seldom choose for those jobs? Vary the outcomes within the known constraints. If two admissible assignments preserve the totals but change the weighted average, the totals leave the answer open. The bounds below use this reasoning for rules that choose one action for each proposal.
+For a different draw based on the same proposal, multiply the outcome under each action on a job by the chance of choosing that action there. Sum these products and average over jobs. Could the higher outcomes belong to actions the rule would seldom choose for those jobs? Vary the outcomes within the known constraints. If two admissible assignments preserve the totals but change the weighted average, the totals leave the answer open. The bounds below use this reasoning both for fixed choices and for draws conditional on the proposal.
 
-**Example. Why does the draw matter?** With three routes, suppose equal shares initially take each route, none succeed and always using any one route would succeed on a third of all jobs. Arrange the routes in a circle. Each job might succeed only on the next route, or only on the preceding one. The same totals allow moving everyone one place forward to succeed on all jobs or none. Yet switching uniformly to one of the other two gives one half for every compatible account.
+**Which rules can we always evaluate from these means alone?** Before collecting any further data, write down the chances of choosing each action for each proposal. Keep the conditions above. The chances can depend on the proposal, and the draw must be independent of the potential outcomes given the proposal. Take one column per action a. When a was **not** proposed, is the chance of using it the same for every other proposal? If so in every column, the K fixed-action means and the mean from following suffice.
 
-**Bound the gain of one rule g over another h.** Keep the single-choice conditions above. For binary success, suppose we also have the ordinary shares pᵢ choosing i and dᵢ choosing i **and** succeeding, both out of all jobs. Picture one row per proposal i and one column per action a. A cell is the share of all jobs in row i that would succeed under a. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
+* Call that common chance in column a `cₐ`. Each row sums to one, so the chance of taking the proposed action i is `cᵢ + d`, where `d = 1 − Σ cₐ` is the same for every proposal. For each job the expected outcome is the sum of `cₐ` times its outcome under a, plus d times its outcome under the proposal. Thus the population mean is `Σ cₐ mₐ + d n`. The coefficient d may be negative.
+* To see why the column condition matters, let two different proposals other than a give a different chance of choosing a. Take equal positive shares of jobs with those proposals. Let just one share succeed under a. Exchange the two shares’ outcomes under a, leaving all else fixed. This preserves each fixed-action mean and the mean from following. It changes the mean under the proposed rule by the exchanged share times the difference in chances, up to sign.
 
-Use shares throughout. For B equally weighted jobs, multiply all margins and capacities by B, including B(1 − pₐ) outside the diagonal. Require integer counts with row counts summing to B. Keep the signs +1, 0, −1, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
+Thus the condition is also necessary for a guarantee across all populations admitting arbitrary proposal shares and binary outcomes, even if we know the shares. For a particular population, empty groups, extreme totals or linked outcomes may settle more. When comparing two rules, run the same test on **differences** in their chances. Each row then sums to zero, so use `d = −Σ cₐ`. The difference can be determined even when neither mean is.
 
-1. In column a give a row coefficient +1 if only g sends it to a, −1 if only h does and 0 otherwise. The weighted sum of cells over all columns is the difference in success rates.
+To design **one** rule we can evaluate, use its actual chances again. When d is nonnegative, follow with probability d and assign each fixed action a with probability `cₐ`. When `d = −b < 0`, each `cₐ` is at least b because `cₐ − b` is a probability. With probability `(K − 1)b` switch uniformly among the other actions. Assign each fixed action a with the remaining weights `cₐ − b`. These weights sum to `1 − (K − 1)b`, and the switch restores b to each action except the proposal. Check whether the resulting procedure is permitted and what information it needs to run (§5.4).
+
+**Bound the gain of one rule g over another h.** Keep the single-choice conditions above. Use one way of obtaining the proposal throughout. Take the ordinary choice N or the reply R under one specified request, available before the choice of rule can influence it. Use that same procedure for the proposal shares, the means n and mₐ and the gains Δ below. Equal frequencies of N and R can conceal different outcomes from following them ([C.28.CM §5.3](https://fpf.tools/C.28.CM:5.3)). For binary success, let pᵢ be the share proposing i and dᵢ the share proposing i **and** succeeding when that proposal is followed, both out of all jobs. Picture one row per proposal i and one column per action a. A cell is the share of all jobs in row i that would succeed under a. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
+
+Use shares throughout. For B equally weighted jobs, multiply all margins and capacities by B, including B(1 − pₐ) outside the diagonal. Require integer counts with row counts summing to B. Keep the coefficients below unchanged, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
+
+1. In column a subtract the chance of choosing a under h from the chance under g for each proposal row. Use that signed difference as the row coefficient. Under deterministic rules the coefficient is +1 if only g sends the row to a, −1 if only h does and 0 otherwise. For draws, keep the independence condition above. Multiplying each cell by its coefficient and summing over rows and columns gives the difference in expected success rates.
 2. Count the diagonal with its coefficient. The remaining success share `mₐ − dₐ` must lie between 0 and `1 − pₐ`. Also check `0 ≤ dₐ ≤ pₐ` and that the pᵢ form a distribution. If n is given, check that the dᵢ sum to n. Resolve inconsistent inputs before using the bounds.
-3. To maximize the difference, fill +1 rows to capacity first, then 0 rows, then −1 rows, excluding the diagonal. Reverse this order to minimize. Sum the contributions across actions.
+3. To maximize the difference, allocate the remaining successes by decreasing coefficient outside the diagonal, filling each row up to its capacity before starting the next. Under deterministic rules the order is +1, 0, −1. Reverse the order to minimize. Sum the contributions across actions.
 
-Moving any possible share to a higher coefficient improves the sum. Both limits are attainable given only these constraints. Within each row the same jobs can succeed under several actions, so successful subsets for different columns can overlap freely. Additional restrictions such as exactly one workable route can couple columns. Then the limits still enclose the answer but may be loose.
+Moving an equal share of successes from a lower coefficient to a higher one with space left increases the sum by that share times the difference in coefficients. Within a tie it preserves the sum. Any allocation can thus be brought to the stated order without reducing its value. Both limits are attainable given only these constraints. Within each row the same jobs can succeed under several actions, so successful subsets for different columns can overlap freely. Additional restrictions such as exactly one workable route can couple columns. Then the limits still enclose the answer but may be loose.
 
 **When do the totals settle the difference exactly?** For probabilities or equally weighted jobs, ignore empty rows and the known diagonal in each column. A zero residual, a full residual capacity or equal coefficients on the remaining rows fixes its contribution. Otherwise take one job from each of two rows with different coefficients. Give one a success and the other a failure under this action. Both are available, so the rest fits. Exchange their outcomes. All supplied totals stay fixed and the difference changes. For probabilities exchange two equal positive shares small enough to fit both rows and the available success and failure masses. Given only these margins, one such column keeps the answer open.
 
-For two given deterministic rules, accumulate the off-diagonal + and − capacities in one pass over rows. Each differing row adds to at most two columns. The remainder of `1 − pₐ` has coefficient zero. This takes linear work and space in K for indexed actions. If the limits straddle the decision threshold, look for a row whose allocation differs between the extremes in a column that affects the comparison. Can we establish the effect of assigning that action there? In the circle example, assigning the next route within one known group and observing success or failure separates the two proposed accounts, given exact outcomes. Other accounts may remain.
+For two given deterministic rules, accumulate the off-diagonal + and − capacities in one pass over rows. Each differing row adds to at most two columns. The remainder of `1 − pₐ` has coefficient zero. This takes linear work and space in K for indexed actions. If the limits straddle the decision threshold, look for a row whose allocation differs between the extremes in a column that affects the comparison. Can we establish the effect of assigning that action there? Look for a possible observation whose answers under the two accounts cannot coincide. Distinguishing one pair can still leave other accounts open (§5.4).
 
-**What can I pass on before the next rule is known?** If the effects are established, keep the gain Δ(i,a) over following N from changing just proposal group i to action a. Include the group share in each gain. Set Δ(i,i) = 0. Then `gain(g,h) = Σᵢ (Δ(i,g(i)) − Δ(i,h(i)))`. Groups partition the jobs. If the recipient can ask about any such rule, each single change can itself be requested. The answers must then allow recovery of every Δ. Bounds on them can share a constraint. Optimize the difference jointly as above.
+**What will let someone else compare rules?** If the effects are established, keep the gain Δ(i,a) over following the proposal under that same procedure from changing just proposal group i to action a. Include the group share in each gain. Set Δ(i,i) = 0. For deterministic rules `gain(g,h) = Σᵢ (Δ(i,g(i)) − Δ(i,h(i)))`. For draws, sum each Δ(i,a) times the difference in the two chances of choosing a on proposal i. Groups partition the jobs. If the recipient can ask about any such rule, each single change can itself be requested. The answers must then allow recovery of every Δ. Bounds on them can share a constraint. Optimize the difference jointly as above.
+
+**Which proposals must the person acting be able to tell apart?** Suppose a message about the proposal is all they can use to choose the action directly. For a fixed deterministic rule, group the possible proposals by the action required. If any permitted rule can be chosen independently of the proposal after the message, split each group wherever one such rule prescribes different actions. Stop when every permitted rule gives one action per group. Reporting the group suffices if the sender can identify it and the recipient learns the rule in time. Merge any two final groups and some rule would require different actions on the same report. When the rule itself can tell the recipient something about the proposal, compare only combinations that can actually occur ([A.15.7 §4.2](https://fpf.tools/A.15.7:4.2)).
+
+**Would more detail improve the result?** Now suppose we can choose any action separately for each group in a proposed report. For each action sum its established gains Δ(i,a) over the proposals in one group. Choose an action with the greatest sum. Revealing the individual proposals would let us sum the separate maxima instead. The two values agree exactly when some action is best for every proposal in the group. Otherwise every common action loses on at least one and can gain on none. Thus even a report that preserves the best attainable result can prevent a particular switch. [Compare the gain with the cost of asking](https://fpf.tools/C.43:4.4). If the request or the new rule changes how proposals arise, [rebuild the comparison from that change](https://fpf.tools/C.28.MR:4.3).
 
 **Whole jobs of unequal weight.** Use one unit in which all job weights are positive integers. Use shares of **weight** throughout, with W the weight of all jobs. Check the consistency conditions in step 2 above and require Wpᵢ, Wdᵢ and Wmₐ all to be integers.
 
@@ -675,12 +694,7 @@ For two given deterministic rules, accumulate the off-diagonal + and − capacit
 
 **What if we have the weights but lost the assignments?** The same assignment to proposal rows must work for **all** columns. On a short list, try placing jobs in rows within their capacities. Discard assignments that fail any check above. Take the least and greatest over the survivors. If none survive, check the margins and assumptions. For J jobs there are at most `K^J` assignments. First try the outer bounds allowing weights to split if you have grounds that the reports are consistent. Where they leave the choice open, can you trace the proposal on a job that would distinguish the rival assignments?
 
-**Example.** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Ask which route the dispatcher proposed for that job.
-
-* Change just the weight of successes under B to 1. Only the lightest job can supply either success. Its proposal cannot be B or C since all ordinary outcomes were failures. It must be A. The extra margin settles the gain without asking the dispatcher.
-* Instead keep B at zero and let fixed C succeed on weight 3. Even knowing A contains the first two jobs leaves gains of both 3/10 and zero possible. The successes could be the first pair or the job weighing 3. Evidence of success or failure under C on any of those three would distinguish the accounts. A new trial supplies it only if its result transfers to that job.
-
-Return to the proposed change. Can the dispatcher obtain the original proposal in time to act on the rule?
+If whole jobs cannot be divided, a change in one column’s total can settle a question about another column. Compare assignments that still give different answers. Can they all accommodate the changed total with the same job weights in each row? Before asking about individual jobs, check whether any disagreement survives that constraint. A new trial can distinguish the assignments only to the extent that its result transfers to the jobs in question (§5.4).
 
 #### C.28:4.11 - Neighbor selection
 
@@ -698,17 +712,9 @@ Return to the proposed change. Can the dispatcher obtain the original proposal i
 | method dispatch | `G.5` | causal method-use classification and support refs |
 | benchmark parity | `G.9` | rung, estimand, support-component, transport, and support-result parity |
 
-#### C.28:4.13 - Examples of bounded results
+#### C.28:4.13 - Give the strongest conclusion the evidence supports
 
-| Case | Plain bounded result |
-| --- | --- |
-| association only | “Association established. Effect open.” |
-| temporal change only | “Change recorded. Cause open.” |
-| non-causal simulation | “The simulator produced these traces.” |
-| simulation used causally | “The validated model supports this conditional comparison. We have no field or intervention evidence from it.” |
-| metric-only fairness | “Disparity measured. Causal fairness open.” |
-| logged policy | “Evaluation covers these policies and overlap. Optimality open.” |
-| cross-rung benchmark | “Questions differ. Publish the bridge and loss, qualify parity or abstain.” |
+Identify the recipient’s proposed use. Which part of the claim follows on the evidence under the stated assumptions? Keep its population, comparison, conditions and horizon. To narrow a claim, locate the first unsupported inference. What can the recipient establish using only the steps up to that point? Can a bound still settle the required choice (§4.4)? Check any separate obligation to estimate, explain or test. Give the ground that would reopen the stronger use (§5.5).
 
 #### C.28:4.14 - Payoff check
 
@@ -718,18 +724,11 @@ Keep only fields that change the supported statement, block an overclaim, change
 
 When only wording inside one publication unit is unclear, use the publication and wording patterns. Open C.28 only when the wording is relied on causally.
 
-#### C.28:4.16 - Examples of unsupported causal claims
+#### C.28:4.16 - Find why a proposed causal claim could fail
 
-| Case | Result |
-| --- | --- |
-| “Users who received X improved, so X works.” | Comparable before and after observations permit within-group change. Comparing by receipt requires variation in receipt. Attribution also needs a warranted alternative. |
-| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, justify the target conditions. |
-| “The simulator shows what would have happened.” | Exit to model reporting or supply the validation, assumptions and limits in :0 and :4.13. |
-| “The trial was randomized, therefore the estimate is valid.” | What was assigned? Check the intended contrast, interference, attrition, measurement, adherence and analysis (§4.4). |
-| “The observational estimand is identified.” | For `identified` give the expression or derivation, for `bounded` the bound, for `nonidentified` the obstruction or witness. |
-| “The fairness metric improved, therefore the intervention is fair.” | Report the metric. For counterfactual fairness apply :4.6 before D.5. |
-| “Logged replay says this policy is optimal.” | Limit support by both policies, overlap, confounding, transport and uncertainty. |
-| “Method A beats Method B causally.” | Compare rungs, estimands, support components, endpoints and windows in G.9. Apply :4.13 to mismatches. |
+Try to preserve the evidence while changing what the claim says would happen. Follow assignment and observation through the possible loss of a comparison (§4.3). For a specified effect, check identification and the support for any estimate separately (§§4.4, 4.6). When relying on a model or an earlier result, what carries its conclusion to the target? If the claim compares methods, do their questions, outcomes and windows support the same comparison? For a fairness claim establish which rung the judgement needs before drawing on the result (§4.6).
+
+Distinguish an obstacle to the offered justification from evidence against the claim itself. Report the part that survives (§4.13). If two answers remain possible, what information could still discriminate between them, and by when could it be used (§§4.8–9, 5.5)?
 
 ### C.28:5 - Archetypal Grounding
 
@@ -748,6 +747,104 @@ When only wording inside one publication unit is unclear, use the publication an
 **Transport.** Care environment and measurement can change for the same population. Give both environments and data-generating regimes, assumptions and transfer formula.
 
 **Benchmark.** Comparing an observational predictor, intervention optimizer and counterfactual policy in G.9 may yield a set or abstention after :4.16.
+
+#### C.28:5.1 - Who would finish under either course?
+
+**Ordinary first result.** Suppose teams choosing method A completed more tasks than other teams. Report the association. Could task difficulty or prior capability explain both uptake and success? Find a design or evidence distinguishing those accounts before crediting A. Comparing teams that finished after method A with teams that finished without it could change who enters the comparison (§4.3).
+
+**When could a warning change the work?** One choice is whether to make a forecast available during planning. Another is what to do on receiving it. A person already expecting a warning may have changed the proposal. For the first question recover the work eligible before that expectation, including proposals later withdrawn. For the second, establish what still lay within the recipient’s power when the warning arrived. If a forecast may have prompted revision, keep the earlier proposal, the grounds for the forecast, what reached the chooser, their reasons and the revision when the question requires them. These can establish that the warning informed the choice. To establish its effect, derive or bound the outcome under the alternative procedure (§4.8).
+
+**Can the apparent advantage reverse?** Suppose we know what each of two procedures A and B would achieve for a population of ten equally weighted jobs. Eight would finish under each. Seven would succeed under A and six under B. Of those that finish, A has the higher fraction of successes. What about the jobs that would finish either way?
+
+At least six jobs belong to both groups (§4.4). Suppose exactly six do. A can put two successes outside the six and five inside. B can put all six successes inside. On those same six jobs A would then do worse by one success. At the opposite extreme A puts six successes inside and B only four. With no further constraints the difference in success rates within the common group ranges from a loss of one sixth to a gain of one third. A larger overlap cannot widen the bounds. If all eight finishers are the same, A gains one success in eight. Which grounds would let us use that last comparison?
+
+**What supports the comparison?** For `treatment_effect_in_population_P`, a study using `AdjustmentSet_Z` records the data regime, adjustment argument and conditions for reconsidering confounding and overlap in `backdoor_adjustment_derivation_7` (§4.4).
+
+**Ordinary effect case.** A randomized treatment study records `interventionWellDefinedOrConsistency=clear`, `temporalOrdering=clear`, `positivityOrOverlap=clear`, `interferenceOrSpillover=notApplicable`, `selectionCensoringOrMissingness=clear`, and `measurementErrorOrConstructShift=clear` for its declared target and window. The screen points to the trial and estimate results; it does not repeat them.
+
+**Countercase.** An observational cohort has the right rung label and a plausible estimand, but records `exchangeabilityOrConfounding=liveThreat` and `positivityOrOverlap=liveThreat` because severity is unmeasured and one treatment region has no comparator. The claimed effect remains `unsupported` until a suitable design or new evidence closes those threats; a suitable bound can instead support a correspondingly bounded claim. “Observational data” was classified correctly; that label does not establish validity.
+
+#### C.28:5.2 - Which change would separate the explanations?
+
+**Replayable nonidentified case.** In a constructed binary treatment/outcome example, the observed law is `P(X=0,Y=0)=0.5` and `P(X=1,Y=1)=0.5`. Two models allowed by the stated assumptions reproduce that same law:
+
+- Model M0 has an unobserved fair binary input U, `X=U` and `Y=U`. Replacing X by either constant leaves `P(Y=1)=0.5`, so the average intervention contrast is 0.
+- Model M1 has the same U and `X=U`, but `Y=X`. Replacing X by 1 gives Y=1; replacing X by 0 gives Y=0, so that contrast is 1.
+
+The two compatible models give different values of `E[Y|do(X=1)]-E[Y|do(X=0)]`. An exact value therefore cannot be identified in a class admitting both. More observations of that same joint law cannot settle which effect is correct.
+
+For this stipulated population law with consistency and binary outcomes, every observed 0 under action 0 gives the interval `[0,1]`. So does every observed 1 under action 1. The mean gain therefore lies in `[0,1]`, with M0 and M1 attaining the endpoints. This rules out a negative mean effect but leaves open whether the mean improves by at least 0.25.
+
+An intervention changing X in the same target population would separate the predictions of M0 and M1. To establish what evidence we could obtain, check assignment, measurement and whether the intervention would preserve the other mechanisms (§§4.3–4.4).
+
+**Replayable sensor case: observation and intervention.** Let `H` denote binary high load and `S` a binary alarm. Stipulate `P(H=1)=0.5`, `P(S=1|H=1)=0.9` and `P(S=1|H=0)=0.1`. Bayes' rule gives `P(H=1|S=1)=0.9` and `P(H=1|S=0)=0.1`. These are observational questions about the stated joint distribution.
+
+For the query `P(H=1|do(S=0))`, additionally specify a structural model: H is determined by an exogenous random input; S is a noisy measurement of H with separate independent noise; S has no influence on H. Replacing the S mechanism by the constant zero preserves the H mechanism and its input distribution, giving `P(H=1|do(S=0))=0.5`. This derivation is an identified model-based result under those assumptions. The [corrected Pearl, Glymour and Jewell primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf) explains the mechanism-replacement operation.
+
+If the alarm controls cooling, specify the intervention time and the subsequent load mechanism before answering a later-load question. [F.0.2:5.5][fpf-f0-2-5-5-ref] uses this distinction when comparing source theories for an explanation.
+
+For the same past episode, conditioning on the alarm that actually sounded and then considering forced silence leaves a high-load probability of 0.9 under these mechanisms ([C.28.MR §5.1](https://fpf.tools/C.28.MR:5.1)). That comparison adds a condition about this episode to the question in §4.1.
+
+#### C.28:5.3 - What do the records establish?
+
+**Constructed target-trial mapping.** `HypertensionEmulationMap-2025` maps `HypertensionTargetTrial-1` to `ClinicRecords-2022-2024`: age and diagnosis fields implement eligibility; prescription records distinguish the two treatment strategies; the prescription date supplies assignment and time zero; encounter records map the twelve-month follow-up; and the recorded systolic-pressure field maps the outcome. `GapRecord-17` states that adherence after prescription is not observed, `ResidualConfoundingAssessment-17` retains unmeasured severity as a live threat, and `SensitivityMap-17` points to the negative-control and quantitative-bias analyses. The result supports construction and review of this emulation. It does not by itself establish identification, low bias, or a transportable effect; new severity or adherence data reopen it (§4.6).
+
+**Constructed non-DML estimate.** A randomized trial cites `random_assignment_identification_4`, `trial_data_8`, `DifferenceInMeansMethod_2`, `standard_error_result_5`, and its attrition sensitivity check. It needs no orthogonal-score, nuisance-model, or cross-fitting fields. The estimate supports only the declared population, outcome, assignment, and follow-up window.
+
+**Constructed representation case.** `WardStateRepresentation-4` derives three state variables from monitor traces through `WardStateAbstractionMethod-2`. Its intervention-validity result covers dosage interventions, its invariance result covers the two hospitals in the training and hold-out comparison, and its query-preservation result passes the declared one-step counterfactual query but fails the long-horizon query. Use the representation for that first query. Performance under a policy still needs identification and evidence for the target. Recheck preservation for a new hospital, sensor scheme or intervention family.
+
+An authenticated meter log can establish a reading when calibration, configuration and time match the question, even if the operator is unnamed. Two reports copied from that reading share one observation. Which additional fact would we need to attribute the reading to a named operator (§4.8)?
+
+#### C.28:5.4 - Which change of policy can we evaluate and carry out?
+
+| Class | What selects the action? | Example for X° = 0, 1 |
+| --- | --- | --- |
+| `naturalBehaviorPolicy` | The ordinary mechanism | Follow it → 0, 1 |
+| `interventionalPolicy` | Replace it with `X = g(Z)`, possibly randomized | Always use 0 → 0, 0 |
+| `counterfactualPolicy` | May observe X° and use `X = g(Z, X°)` | Reverse it (`1 - X°`) → 1, 0 |
+| `mixedPolicy` | Both the natural and interventional alternatives are available | May follow the ordinary choice or use a specified replacement |
+
+An independent fair coin might choose between following and always using 0. A choice based on the value of X° would require checking the rule against the distinctions in §4.10.
+
+**Reversal (§4.10.1).** Two repair routes each work for half the jobs if always used. With ordinary routing a quarter succeed. Reversing would give three quarters. To achieve that rate in expectation, the dispatcher needs each ordinary proposal in time to send the job the other way. [C.28.CM §5.3](https://fpf.tools/C.28.CM:5.3) illustrates how eliciting a proposal can change the answer. Stopping the work to ask could itself alter the outcome.
+
+**Example. Why does the draw matter?** With three routes, suppose equal shares initially take each route, none succeed and always using any one route would succeed on a third of all jobs. Arrange the routes in a circle. Each job might succeed only on the next route, or only on the preceding one. The same totals allow moving everyone one place forward to succeed on all jobs or none. Yet switching uniformly to one of the other two gives one half for every compatible account. Assigning the next route within one known group and observing success or failure would separate the two proposed accounts under these exact outcomes. Other accounts may remain (§4.10.2).
+
+In the rule that moves one place forward, route A gets probability one after one of the other proposals and zero after the other. That is the column that fails the test. With uniform switching every route gets probability one half whenever another is proposed. Here each `cₐ = 1/2` and `d = −1/2`. Subtracting half the ordinary mean from half the sum of the three fixed means recovers one half. Suppose the alternative rule instead gives equal chances to moving forward and to following the proposal. The gain of moving forward over this alternative would be half the unknown gain over following. In each column the two remaining groups have coefficients ½ and 0. Each can hold all the successes in that column. Filling the higher coefficient first gives a gain of ½ across the three columns, and filling the lower first gives zero. To compare two rules whose difference *is* determined, keep the same chance of moving forward in both and spend the remaining chance on following in one and on always using A in the other. With equal chances, the first minus the second gives `(n − m_A)/2 = −1/6` in both accounts.
+
+**Unequal weights (§4.10.2).** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Ask which route the dispatcher proposed for that job.
+
+* Change just the weight of successes under B to 1. Only the lightest job can supply either success. Its proposal cannot be B or C since all ordinary outcomes were failures. It must be A. The extra margin settles the gain without asking the dispatcher.
+* Instead keep B at zero and let fixed C succeed on weight 3. Even knowing A contains the first two jobs leaves gains of both 3/10 and zero possible. The successes could be the first pair or the job weighing 3. Evidence of success or failure under C on any of those three would distinguish the accounts. A new trial supplies it only if its result transfers to that job.
+
+To switch A to C the dispatcher need only know whether B was proposed. Both other proposals lead to C. To retain the option of following the original proposal too, distinguish A from C as well.
+
+#### C.28:5.5 - How far can the conclusion travel?
+
+**What could we report now (§4.13)?**
+
+| Case | Plain bounded result |
+| --- | --- |
+| association only | “Association established. Effect open.” |
+| temporal change only | “Change recorded. Cause open.” |
+| non-causal simulation | “The simulator produced these traces.” |
+| simulation used causally | “The validated model supports this conditional comparison. We have no field or intervention evidence from it.” |
+| metric-only fairness | “Disparity measured. Causal fairness open.” |
+| logged policy | “Evaluation covers these policies and overlap. Optimality open.” |
+| cross-rung benchmark | “Questions differ. Publish the bridge and loss, qualify parity or abstain.” |
+
+**What would it take to defend the stronger claim (§4.16)?**
+
+| Case | Result |
+| --- | --- |
+| “Users who received X improved, so X works.” | Comparable before and after observations permit within-group change. Comparing by receipt requires variation in receipt. Attribution also needs a warranted alternative. |
+| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, justify the target conditions. |
+| “The simulator shows what would have happened.” | Exit to model reporting or supply the validation, assumptions and limits in :0 and :4.13. |
+| “The trial was randomized, therefore the estimate is valid.” | What was assigned? Check the intended contrast, interference, attrition, measurement, adherence and analysis (§4.4). |
+| “The observational estimand is identified.” | For `identified` give the expression or derivation, for `bounded` the bound, for `nonidentified` the obstruction or witness. |
+| “The fairness metric improved, therefore the intervention is fair.” | Report the metric. For counterfactual fairness apply :4.6 before D.5. |
+| “Logged replay says this policy is optimal.” | Limit support by both policies, overlap, confounding, transport and uncertainty. |
+| “Method A beats Method B causally.” | Compare rungs, estimands, support components, endpoints and windows in G.9. Apply :4.13 to mismatches. |
 
 ### C.28:6 - Bias-Annotation
 

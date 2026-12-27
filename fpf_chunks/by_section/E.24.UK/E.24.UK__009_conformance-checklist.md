@@ -6,12 +6,12 @@ section_id: "E.24.UK:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__009_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:7 — Conformance Checklist"
-line_start: 133036
-line_end: 133065
+line_start: 142873
+line_end: 142902
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -58,7 +58,7 @@ keywords:
 | `CC-E24UK-3d` | Only when both a new ontic and a new public kind are independently needed does an atomic E24FamilySettlementDecision return separate results from common inputs, with neither used as prior evidence and both provisional while a required branch is unresolved. A justified no-additional-ontic conclusion uses U-kind-only and the existing direct-use or bounded-coordination disposition; it never admits an empty connected unit. |
 | `CC-E24UK-4` | A same-individual dependent kind states its root kind, direct membership predicate, and the implication from dependent to root membership for the same individual. An identity-dependent kind states an already governed two-place dependence relation to one exact root-kind individual plus every additional discriminator; a root reference alone never closes either case. |
 | `CC-E24UK-4a` | `U.MethodDescription` preserves C.2.1 identity and uses the stable A.3.2 membership condition: one admitted `U.Method` is the EntityOfConcern and at least one substantive claim concerns that method as a way of doing; mention-only content, use adequacy, representation, publication occurrence, expression, reusable form, carrier, approval, and work do not establish membership. `U.Viewpoint` and `U.View` likewise preserve C.2.1 identity and use the stable E.17.0 membership predicates; structure selection, bundle membership, a describing use or its selected viewpoint, direct authoring, A.6.3 construction, form, carrier, publication, query execution, evaluation, and work do not substitute for those predicates. |
-| `CC-E24UK-4b` | `E24UK-NAR-EPUB-01` rejects `U.EpistemePublication` for the availability-only use in section 5.0. Plain `published episteme` states participation and identifies or permits recovery of the exact `EpistemePublicationRelation` occurrence; it is neither a reference nor a designator and does not resolve. A receiving classification use follows C.3.2 and the admission tree; changing membership alone does not decide admission. |
+| `CC-E24UK-4b` | `E24UK-NAR-EPUB-01` rejects `U.EpistemePublication` for the availability-only use as established in §4.2c and illustrated in §5.0. Plain `published episteme` states participation and identifies or permits recovery of the exact `EpistemePublicationRelation` occurrence; it is neither a reference nor a designator and does not resolve. A receiving classification use follows C.3.2 and the admission tree; changing membership alone does not decide admission. |
 | `CC-E24UK-4c` | For positive admission follow the `E24UK-AR-*` reference to the direct test and grounds, including the subject passage for reconstructed results. Check `E24UK-NAR-*` for the stated non-admission and its limits. A missing prerequisite keeps the dependent claim open. Follow the ontic result where required. The U.Kind R5 root result stands independently of the additional-ontic decision. |
 | `CC-E24UK-4d` | Under the effective reference scheme, `ViewpointId i` designates the viewpoint episteme P and resolving `U.ViewpointRef r` that uses i yields P; i, r, and P remain distinct, and neither designation nor resolution grants membership. Membership follows only from E.17.0's predicate. A named describing use may select P, but the use and selection remain separate from designation, reference resolution, conformance, and membership. |
 | `CC-E24UK-4e` | Bootstrap co-decision `E24-CO-UONTIC-BOOT-01` returns distinct outputs `E24-OS-UONTIC-BOOT-01` and `E24UK-AR-UONTIC-BOOT-01` without presupposing an admitted `U.Ontic` or making the schema, pattern, decision episteme, or kind an ontology-unit instance. Any prerequisite kind without a resolvable accepted result remains in the open table. |

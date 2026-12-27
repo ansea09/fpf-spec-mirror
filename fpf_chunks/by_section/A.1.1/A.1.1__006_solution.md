@@ -6,12 +6,12 @@ section_id: "A.1.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:4 — Solution"
-line_start: 3614
-line_end: 3871
+line_start: 3750
+line_end: 4004
 dependencies:
   - "A.1"
   - "A.14"
@@ -47,6 +47,10 @@ A later model edition has another C.2.1 episteme identity; continuity across it 
 
 #### A.1.1:4.1 - Select structure, not another holon
 
+**What must hold together?** For each decision, match the model edition, the subject and conditions it covers, the use made of it and the expression relied on. Which facts must hold together, which in succession? An application within scope at one site and use at another leave it open whether that use was within scope.
+
+Hold each local verdict fixed. Could a different pairing of the cases, editions or decisions defeat the proposed use? Recover the missing connection. Where the decision needs one model across several uses, check them together under the applicable constraints. Keep the independent decisions available ([§5.1](https://fpf.tools/A.1.1:5.1)).
+
 Use the four A.22 identity discriminators. The following sketch is a description of the selected organization, not the structure itself and not a relation signature:
 
 ```text
@@ -71,7 +75,7 @@ BoundedModelUseStructure : U.Structure
 
 A selection-use frame is the exact plain value formed by the question, admissible action, and stop or return condition; it is not a new kind, card, or record. A phrase such as *current use*, *appropriate structure*, or *bounded-model-use frame* does not fill it. Changing one of those three values changes that identity discriminator.
 
-The structure depends on its constituents and selected relation organization. It is not a holon whose parts are the substrate systems, Work, methods, or epistemes. Their identities, direct part relations, and any construction or whole-reidentification questions remain separately governed.
+The structure depends on its constituents and the selected organization of relations. Its selection leaves the systems, Work, methods and epistemes under their own identity and part rules. A claim that they also compose a holon requires a separate construction. What incorporates them into one whole? What could change while it remains that whole ([A.1 §4.2](https://fpf.tools/A.1:4.2), [C.13 §4.1](https://fpf.tools/C.13:4.1))?
 
 #### A.1.1:4.2 - Recover the direct relations
 
@@ -87,6 +91,8 @@ The two named temporal-extent ValueKinds below are local to A.1.1, not U-kinds. 
 While each of these two relations continues to hold, its interval extends. When applicability or use ends, the corresponding occurrence ends. Resumption starts another. A gap in the record can leave continuity unresolved (§4.3). `ModelExpressionCoherenceRelation` has the participant-determined identity declared below, with no temporal-extent discriminator. Correcting an assertion about an occurrence changes the assertion alone.
 
 **`ModelApplicabilityRelation`.** Its participants are one model episteme, one exact holon, and one declared claim scope. Its predicate asks whether that model applies to that holon over the exact `U.ContextSlice` values delimited by that scope. The model episteme's C.2.1 effective reference scheme supplies the interpretation basis; it is not a fourth participant.
+
+**Can we make the next decision with the same model?** Work back from the consequence the decision depends on. Which differences in the subject or in its use could change that consequence? Compare the conditions the proposed work can reach, including those the decision itself would create, with the conditions under which the model supports that inference. To carry the guarantee on the old grounds, show that they cover every reachable condition in which the inference relies on that model. A single uncovered condition in that set defeats this argument for transfer. You can sometimes restrict the work to the supported scope or obtain the missing conclusion independently. Then check what this leaves you able to decide. Where the two practices describe the conditions differently, use [A.2.6 §7.5](https://fpf.tools/A.2.6:7.5).
 
 | SlotKind | ValueKind | refMode | Participant meaning |
 |---|---|---|---|
@@ -106,6 +112,7 @@ The occurrence is reidentified from the actual identities of the model episteme,
 
 **`ModelUseRelation`.** Its participants are one exact system-role-assignment occurrence, one model episteme, one performed Work occurrence, and one exact use-locus holon. Its predicate is actual use of that model content by the assignment holder while that system performs the same Work concerning that holon.
 
+
 | SlotKind | ValueKind | refMode | Participant meaning |
 |---|---|---|---|
 | `ModelUserSystemRoleAssignmentSlot` | `U.SystemRoleAssignment` | `U.RelationRef` | The system-role-assignment occurrence paired with the Work by exact F.6 `performedUnderAssignment`. |
@@ -119,7 +126,7 @@ The Work designation denotes one independently identified A.15.1 occurrence `W`,
 
 The occurrence is reidentified from the four participant identities and the derived maximal continuous `ModelUseInterval`.
 
-**Where did the model enter the work?** Pick a distinction the model makes. Where could the performer have applied it? What reached that operation in time? If a service made the distinction, follow its result into the performer's work. Did the performer use the model to make the distinction, act on a supplied conclusion or do both (A.15 §4)? Mentioning the model or providing access to it leaves that open.
+**Where did the model enter the work?** Which distinction, prediction or rule did the performer use in deciding how to proceed? What reached the performer in time? Follow a supplied conclusion back to whoever derived it. Did the performer apply the model, act on an answer or do both (A.15 §4)? Check what each contributed before any combination or correction. Use in planning can leave use in execution open.
 
 To find a revealing test, vary that distinction between two model editions while keeping other relevant conditions fixed. In what case would following one edition call for a different response? Examine that choice before any retry or correction. A difference in a rehearsal shows what the change can affect. To establish use on the original occasion, return to the evidence from that occasion. A later correction can even give the same final response as a correct first attempt (§5.1).
 
@@ -156,6 +163,10 @@ The Bridge profile carries relation semantics only. Comparison direction, use-sp
 
 One occurrence is participant-determined by `<M,E,P,R>`; it has no temporal-extent discriminator and no later recurrence for the same tuple. Changed claim content identifies another episteme and tuple. Changed predicate value or comparison scheme likewise changes the tuple. Changed evidence, bounded-use claim, reliance result, card, publication, evaluator, or timestamp does not.
 
+**Can the expression preserve the required responses?** Where the model allows a set of responses to each case, group cases the expression has to treat alike. Each group needs at least one common permissible response. Test what the expression actually prescribes, including every alternative it leaves open. If choices are linked, test the combinations as well. Use the criterion’s own scope, comparison scheme and loss rule.
+
+Try to break the comparison. Which allowed input would expose an omitted distinction or a reversed response? Can the tests generate that case and retain it through selection? Would the checker detect a deliberately wrong response? Test these steps separately. After a change derive the expected responses again. Check delivery of any assumed input in use separately from what the expression prescribes if it arrives ([§5.1](https://fpf.tools/A.1.1:5.1)).
+
 Each claimed maintenance episode is a separate dated Work individual: recover each performer through A.13 and let A.15.1 independently admit the occurrence. The A.13 basis includes the assignment in force. If the maintenance account or its user needs to know whether the performer did this work under that assignment, apply F.6. Failure to establish that link alone leaves the Work intact. Recheck any grounds for admission that the finding calls into question. The maintenance Work's affected-referent, resource, parameter, premise, method-enactment, and operation-application facts use their direct relations or A.6.1 bindings. C.2.1 identifies any report or repaired episteme separately; only an exact A.15.PROD entity-inception claim may relate that episteme's first existence to the performed maintenance.
 
 An evaluator may separately be recovered through A.13 and perform independently admitted evaluation Work, with F.6 added only for a consumed precise attribution. C.2.1 identifies any result episteme asserting whether the coherence predicate holds, and only its exact A.15.PROD inception basis may relate its first existence to that performed Work. Neither that result episteme nor its provenance is the coherence occurrence.
@@ -164,9 +175,7 @@ Failed maintenance work remains actual work even when the changed episteme tuple
 
 `BoundedModelUseStructure` selects obtaining participant-determined `ModelExpressionCoherenceRelation` occurrences. Maintenance methods and Work remain separate objects even when they change the receiving decision; if their organization must itself be selected, that is a distinct A.22 structure and does not enter this bounded-model-use identity.
 
-**Coherence-work stress cases.** Coherence can obtain before any selected maintenance episode. Successful maintenance that leaves both episteme identities fixed leaves the same participant tuple; maintenance that changes expression claim content gives another C.2.1 episteme and a different tuple to evaluate. Failed maintenance may leave a changed expression episteme and a separately identified evaluation result while the new tuple has no obtaining coherence occurrence. Automated integration work and non-software maintenance use the same separation among fixed-content correspondence, work, result, evaluation, evidence, and provenance.
-
-**Occurrence-identity stress case.** F.6 `performedUnderAssignment(InspectionWork-42, InspectorAssignment-17)` obtains, and its holder `Robot-7` uses `DefectModel-3` concerning `Pump-6` during that work. Suppose the operating history establishes uninterrupted use from 09:00 through 10:00. The observation at 10:00 concerns the same occurrence. Observations at the two endpoints alone could also fit an intervening stop and restart. If model use stops at 10:15 and resumes at 10:30 during the same work occurrence and assignment attribution, the resumption begins a second model-use occurrence. Correcting an assertion's timestamp without evidence of a world-side gap changes only that assertion.
+Coherence can hold before any maintenance. Changing either episteme, the predicate or the comparison scheme calls for assessment of a different tuple. With all four identities fixed, successful or failed maintenance, automated or otherwise, leaves the same coherence question. New observations can change what we can establish about it ([§5.1](https://fpf.tools/A.1.1:5.1)).
 
 **Use guidance — unsupported crossing.** First identify both endpoint `BoundedModelUseStructure` values without the crossing and state source, target, direction, required fit, permitted loss, and claim scope. **Well-formedness constraint `WF-A1.1-CROSS`.** A positive cross-structure member exists only when a current direct pattern supplies compatible endpoint SlotKinds, an obtaining crossing predicate, an occurrence-identity rule, and all four A.22 discriminators; the proposal, F.9 sense Bridge, label, diagram, or card supplies none of them. Otherwise preserve the six-part proposal, omit it from both endpoint identities and every positive cross-structure member, and return `missing CROSS-LOCALITY-BRIDGE governor`.
 
@@ -218,42 +227,32 @@ When the question is local meaning rather than joint model-use organization, rec
 | Which unit or measurement reading is local? | one C.16 measurement basis naming bearer, characteristic, scale, coordinate or level, the measurement unit when applicable, polarity, and evidence stub | C.16 | Return to the C.16 measurement basis when only a displayed label or value is available. |
 | How is an episteme used as evidence, or how is a status consumed? | the exact episteme or status bearer, target claim, scope, polarity or status value, relevance window, provenance constraint, and intended use | A.2.4 and A.10 for evidence use; F.10 for status family and status use; B.3 only for assurance | Return to the exact evidence or status relation when only its presentation is known. For a permission, gate, or assurance claim, use its own subject pattern. |
 | Can a field, department, technology, or shared spelling choose the local semantics? | no; restate the live question and recover its exact model-use structure, scheme and sense cells, system-role kind or assignment, rule or status, or Bridge from the corresponding row above | the pattern selected by that question | Restate the live question and use its corresponding row; a broad label alone leaves the selection unresolved. |
-| Which admitted holon grounds a description's empirical claims? | one exact C.2.1 `EpistemeEmpiricalGroundingRelation` | C.2.1 | Return to C.2.1 until the grounding relation is recovered. |
+| Which holon grounds each empirical claim in a description? | The C.2.1 `EpistemeEmpiricalGroundingRelation` for each covered set of claims and grounding holon | C.2.1 | Return to the mapping of each claim to the observation, intervention, measurement or test required for it. |
 | Does one joint model-use organization change this decision? | an independently selected `BoundedModelUseStructure` with all four A.22 discriminators | A.1.1 and A.22 | omit `modelUseStructureRef` when one direct value or relation answers the question |
 
 For movement between local meanings, resolve the exact source and receiving F.17 sense cells and then apply F.9. An obtaining Bridge states correspondence between those readings; the separate bounded-use claim states direction, rule, and tolerance. A.10 handles ordinary reliance; B.3 adds a bounded result only when a named assurance claim is at issue. The Bridge is not the rule, unit, status use, inference, or receiving action.
 
 If a subject pattern still asks for a generic `U.BoundedContext` or `BoundedContextRef` instead of the exact values above, do not fabricate that participant. Preserve the exact value or relation already recovered and stop at the unresolved interface in the subject pattern. The transfer is not complete merely because A.1.1 names a destination.
 
-##### A.1.1:4.4.1 - Semantic-locality examples
+##### A.1.1:4.4.1 - Can the same expression serve both uses?
 
-**Hospital operating-room case.** Could the surgeon for today’s operation also be admitted as its independent auditor? The following table applies the hospital’s rule to the assignments for this case, then follows the operation into the billing office’s records.
+Fix the readings under their respective schemes. For an overlap claim, what counts as one member of the comparison population? Establish a member common to both meanings and one exclusive to each ([F.9 §6.1](https://fpf.tools/F.9:6.1)). If one reading concerns work and the other a claim about it, find what the claim describes. Comparing the work covered by two rules and establishing a correspondence across kinds are different tasks ([F.9 §6.2](https://fpf.tools/F.9:6.2)).
 
-| Distinction | Direct move and first result |
-|---|---|
-| Local vocabulary | C.2.1 identifies the operating-room policy episteme and its effective scheme; F.17 resolves the local senses of *case*, *time-out*, and *independent auditor*. |
-| Local rule and inference | The hospital’s C.2.1 policy claim forbids the surgeon to audit that same case. A.2.7 supplies the local kind incompatibility under its conditions. Recover `SurgeonAssignment-12` under A.2.1 and `performedUnderAssignment(SurgicalCaseWork-42, SurgeonAssignment-12)` under F.6. The proposed `IndependentAuditorAssignment-13` names that very holder for this case. In dated `AuditorAdmissionCheckWork-43 : U.Work`, `SurgicalAdmissionService-4 : U.System` applies `IndependentAuditorAdmissionMethod-3 : U.Method` to the actual assignment and the proposal. `AuditorAdmissionCheckResult-43` records `reject`. No auditor assignment need have taken effect. |
-| Evidence and status use | A sterility-audit episteme is used for one named claim only through A.2.4/A.10 with scope, polarity, window, and provenance. A `Ready` status is separately typed by F.10 for its exact target and use; neither item grants release permission or assurance. |
-| Cross-setting approximation | First ask whether the local meanings correspond at all. `OperatingRoomCaseSenseCell` means one surgical episode governed by the operating-room policy; `BillingCaseSenseCell` means one billable service record. In this replay, `OperatingRoomCaseBillingBridge` obtains under F.9 as a `Partial-overlap` relation between those cells, independently of any coding use. Separate C.2.1 claim `HospitalCaseCodingUseClaim` proposes coding the named surgical episode as one billable service record; its content names the operating-room-to-billing direction, a rule requiring the same patient, encounter, performed procedure, and date, a tolerance that permits omission of internal time-out and auditor-assignment detail from the billing record but no patient or procedure change, affirmative polarity, and `HospitalCodingScheme-2026` as the effective scheme. A.10 states whether ordinary reliance passes; when a named assurance claim is at issue, B.3 supplies its bounded result for the same use. If a later claim says coding occurred, recover the exact coding Work and resulting billing assertion, publication, or operation application under their subject patterns. A different operating-room-to-staffing sense pair needs its own Bridge profile and use claim. Changing only either use claim leaves the Bridge identity unchanged. Establish any required coding authorization separately. |
-
-This replay selects no `BoundedModelUseStructure` unless one exact model's applicability, assigned-Work use, fixed-content coherence, applied constraints, and selection-use frame also become current.
-
-**Two further uses.**
-
-| Use | Direct result | Stop |
-|---|---|---|
-| Special relativity | Can an engineer use Newtonian momentum for a particle moving at `0.01c` if the relative error must stay below `0.1%`? Compare Newtonian `mv` with relativistic `γmv` for the same rest mass, speed and reference frame. Relative to `γmv`, the error is `1 − √(1 − v²/c²)`, about `0.005%` at `0.01c`, so `mv` meets the requirement. At `0.1c` the error is about `0.50%`, so `mv` fails. A different approximation can still qualify. For example, at that speed `mv(1 + v²/(2c²))` differs from `γmv` by about `0.0038%`. F.9 identifies which readings correspond. The C.2.1 bounded-use claim adds the approximation rule, direction and error budget, which A.10 can use to judge reliance. | Apply the bound to momentum in that frame. A calculation of kinetic energy calls for the error of its own approximation. |
-| FPF pattern quality | Start with the bearer and evaluation frame under C.16.Q. For example, *first-use affordability* of this exact pattern edition for a named practitioner and task is the E.21 `UseAffordabilityAndApparatusProportionality` coordinate, not a free quality label. C.2.1 identifies the pattern edition and any separately authored `PatternQualityEvaluation` result episteme; E.21 governs that evaluation record, its coordinates, and declared use; A.2.4/A.10 governs evidence use and F.10 any status use. If bare *quality* is still ambiguous, C.16.Q first distinguishes pattern quality from a product-reliability characteristic or C.25 bundle, a C.16 manufacturing-yield characteristic and measurement, B.3 safety assurance, a service-satisfaction characteristic or bundle, and ordinary praise. Resolve exact senses before any F.17/F.9 cross-scheme relation. | The word *quality* supplies neither a bearer, evaluation frame, shared characteristic, evaluation result, assurance claim, manufacturing-yield reading, nor cross-setting substitution. |
+Work back from the receiving decision. Which distinctions and values must survive a substitution, in which direction and relative to what reference? Find where the loss stays within the permitted tolerance. Check the proposed use on that range and repeat the comparison if the quantity, rule or use changes ([F.9 §4.2](https://fpf.tools/F.9:4.2), [§5.2 below](https://fpf.tools/A.1.1:5.2)). A rule that permits an inference may still leave a separate question of authority to act.
 
 #### A.1.1:4.5 - Keep descriptions and publications separate
 
 A bounded-context description is a `U.Episteme`. Under its C.2.1 declaration, the description's `entityOfConcernRef` designates the exact EntityOfConcern named by the description's claims. `EntityOfConcernSlot` is the SlotKind in that declaration; it does not itself point to the world-side object. A meta-description designates that description episteme through ordinary C.2.1 recursion.
 
-When a description claim needs empirical grounding, recover one exact C.2.1 `EpistemeEmpiricalGroundingRelation` between the description episteme and the admitted grounding holon. `GroundingHolonSlot` is only the signature-local participant meaning in that relation's declaration; a `groundingHolonRef` in a card or description designates the participant. The selected structure cannot fill that participant because it is not a holon. Viewpoint, claim scope, effective reference scheme, publication use, rendering, and presentation carrier remain separately governed.
+For each empirical claim, establish what observation, intervention, measurement or test connects it to which holon under the effective scheme. Use the corresponding C.2.1 `EpistemeEmpiricalGroundingRelation` for that coverage. Another claim in the same description can require another holon. `GroundingHolonSlot` is only the signature-local participant meaning in that relation's declaration; a `groundingHolonRef` in a card or description designates the participant. The selected structure cannot fill that participant because it is not a holon. Viewpoint, claim scope, effective reference scheme, publication use, rendering, and presentation carrier remain separately governed.
 
 A stale description can remain the same episteme while failing to describe the current model-use structure. A changed description edition or currentness claim does not by itself change that structure or its world-side relations.
 
 #### A.1.1:4.6 - Recover DDD context mapping by direct object
+
+**Where does the model boundary run?** Start at a receiving decision. Trace each distinction it uses back across the exchange. Who chose the categories or rule, who applies them and who checks or translates the reply? Change one distinction at its source. Where would the receiving decision change? Where would anyone catch the difference? Repeat for other distinctions crossing the same interface. The direction of a call alone cannot tell you whose terms the parties follow.
+
+Map what happens now before comparing designs. Who can get a rule changed? Who must adapt and who will know to repeat the check? For the part both sides can agree to maintain together, compare the work of frequent joint integration and testing with the work and losses of translating at each handover. Where one side sets the terms, check which distinctions the other can preserve through its own translation. Revisit the division if the receiving decision would lose one it needs ([§5.1](https://fpf.tools/A.1.1:5.1)).
 
 Start with three questions: what reusable way of mapping was used, what work actually happened, and what claim-bearing product resulted? Identify that product under C.2.1. Call the same episteme a view only after it passes one exact E.17.0 viewpoint-conformance test. Keep the relation structure it describes and every diagram, page, or publication separate.
 
@@ -269,9 +268,7 @@ Start with three questions: what reusable way of mapping was used, what work act
 | candidate product called `Context Map` | one independently identified C.2.1 episteme whose EntityOfConcern is the proposed or described crossing organization while a direct crossing governor or A.22 base identity is missing; only after both are established may a corresponding episteme designate the exact structure admitted by A.22's conditional cross-structure rule; either episteme has dependent `U.View` membership only when exact E.17.0 `EpistemeViewpointConformanceRelation` obtains |
 | visual or interactive expression and availability of an already admitted Context Map view | the representation and its correspondence to the described organization, rendering work, publication occurrence, particular expression, any selected reusable publication form, and physical or digital carrier remain separate; C.29 applies when the representation is used as a mathematical lens |
 
-**Code/schema split.** Start from the claim, not the source phrase. Claim-bearing source-code or schema content such as `PressControllerCode-18` is a C.2.1 episteme with an exact EntityOfConcern and effective scheme. A particular expression of that content, any reusable publication form it follows, and the repository, file, or other carrier whose actual state yields the expression remain under their direct representation/publication/carrier patterns. A deployed controller, database, or software organization remains an actual system or selected structure under its subject pattern. The phrase *code base or database schema* grants none of those identities and never supplies one universal kind.
-
-Positive case: the fixed claims expressed by `PressControllerCode-18` can participate as the expression episteme in `ModelExpressionCoherenceRelation`. Near misses: `PressControllerRepository-2` is only the repository or carrier being referred to, and `DeployedPressDatabase-4` is the deployed database system or structure. Neither near miss may fill an episteme participant merely because source practice calls it a code base or schema.
+**Code/schema split.** Start from the claim, not the source phrase. Claim-bearing source-code or schema content is a C.2.1 episteme with an exact EntityOfConcern and effective scheme. A particular expression of that content, any reusable publication form it follows, and the repository, file, or other carrier whose actual state yields the expression remain under their direct representation/publication/carrier patterns. A deployed controller, database, or software organization remains an actual system or selected structure under its subject pattern. The phrase *code base or database schema* grants none of those identities and never supplies one universal kind. See [§5.1](https://fpf.tools/A.1.1:5.1).
 
 This dispatch table is a reading aid for selecting the governing FPF object and pattern. Only that direct pattern supplies object identity, relation obtaining, or dependent-kind membership. If a separately current claim says that the candidate episteme first existed through the performed mapping Work, apply A.15.PROD only to that exact local inception claim. If an earlier episteme participates as source, use C.2.P to recover the exact source expression and route the source-use relation to its direct governor. Evaluation Work and any result episteme remain separate. None of those facts, and no product name, representation, rendering, publication occurrence, form, or carrier, grants `U.View` membership.
 
@@ -287,7 +284,7 @@ A diagram, prose account, or interactive representation may show the structure o
 
 #### A.1.1:4.7 - Preserve the lightweight path
 
-When one direct claim answers the task, state the participant, semantic-locality value, assignment or relation it concerns and the grounds for the answer. For example, a comparison under the required scheme can show that the fixed code omits a distinction required by the fixed model. That result rules out a structure requiring coherence of this pair even if the operating-use history is incomplete. If the comparison itself cannot be interpreted, report coherence as unresolved. Apply the receiving release rule to that result.
+When one direct claim answers the task, state the participant, semantic-locality value, assignment or relation it concerns and the grounds for the answer. Failure of a required condition rules out that selection even when other facts remain open. An unresolved comparison can leave the selection open. What may the recipient do in either case ([§5.1](https://fpf.tools/A.1.1:5.1))?
 
 Select and expose `BoundedModelUseStructure` only when the joint organization of independently governed model applicability, actual model use, fixed-content model-expression coherence, exact applied constraint claims, and the named frame changes the next engineering move. Keep each claim scope solely in its applicability occurrence unless a distinct applied constraint proposition refers to it.
 

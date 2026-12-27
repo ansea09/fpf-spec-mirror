@@ -6,12 +6,12 @@ section_id: "A.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__008_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:6 — Bias-Annotation"
-line_start: 3229
-line_end: 3242
+line_start: 3365
+line_end: 3378
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -32,6 +32,14 @@ dependencies:
   - "E.24.UK"
   - "G.11"
 keywords:
+  - "U.Discipline"
+  - "U.Episteme"
+  - "U.Method"
+  - "U.System"
+  - "U.Work"
+  - "boundary crossing"
+  - "delimitation"
+  - "identity"
 ---
 
 ### A.1:6 - Bias-Annotation

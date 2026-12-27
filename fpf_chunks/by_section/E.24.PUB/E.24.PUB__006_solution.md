@@ -6,12 +6,12 @@ section_id: "E.24.PUB:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.PUB/E.24.PUB__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.24.PUB — Episteme Publication: Availability, Form and Carrier"
   - "E.24.PUB:4 — Solution"
-line_start: 132237
-line_end: 132436
+line_start: 142072
+line_end: 142273
 dependencies:
   - "A.6.3"
   - "A.6.3.RT"
@@ -183,6 +183,8 @@ If everyone must use one carrier, identify a carrier accessible to all as requir
 For a joint log, identify the agreed record and its accepted starting version. Check who may enter or merge changes and whether the intended readers can see the agreed entries when needed, including how competing edits are resolved. A shared read-only file and disconnected personal annotations allow reading but leave the joint entries unavailable. Authorized replicas that reconcile by 18:00 can serve an end-of-shift log. A team that needs the changes at noon must establish visibility by noon. Require one physical log only if that is part of the job.
 
 One established route suffices wherever it meets the joint requirement, even with an unknown backup. A failover guarantee with established starting conditions, capacity and transitions can cover the interval, including the switch. If only unverified alternatives remain and no other grounds settle coverage, leave it open for the affected reader and time. Established failure of every allowed route for that reader at that time refutes continuous access for everyone. Retain the readers, uses and times for which access is established.
+
+**Can the readers switch in time?** For each possible failure, work back from when access is required. Who can notice the failure, initiate a switch and make the alternative usable? Allow for detection, permission, waiting and transfer. If the routes must be chosen before failures can be distinguished, [find a choice for each participant](https://fpf.tools/C.32.LCA:4.4) that works across the situations that participant cannot yet tell apart. Check the choices together against the shared capacity. For uninterrupted access the replacement must be usable by the time the previous route ceases to serve. An alternative available after a delay may still meet a deadline.
 
 Availability establishes an opportunity to act. If actual delivery, receipt, reading or amendment is commissioned, establish the specified event. For an agreed final log, verify the specified content in the accepted version. If a particular edit or author matters, check the amendment and any required attribution. These cases use the ordinary publication relations without a new kind.
 

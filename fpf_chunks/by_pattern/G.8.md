@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.8.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
-line_start: 146950
-line_end: 147454
+line_start: 156954
+line_end: 157460
 dependencies:
   - "A.10"
   - "A.21"
@@ -273,6 +273,8 @@ Use `EvidencePathRefs` to cite the relevant `PathId[]` or `PathSliceId[]` when t
 #### G.8:4.5 - Publish the evidence used by the rule
 
 Start with the work for which the family might be used. What finding about that work will someone else need to look up or reuse? A `MethodFamily.AdmissionEvidenceDescription@Context` identifies the exact `MethodFamilyRowRef`, any `GeneratorFamilyRowRef` used, evidence profile, claim scope and selected slices, qualification window, reference plane, intended use, finding and its resolvable sources. Cite its edition using `AdmissionEvidenceRef`. Several findings can apply together. The rule and ledger may also cite a sufficient study, observation or calculation directly. The applicable G.4 AcceptanceClause sets the threshold and says how to handle uncertainty.
+
+**When does the evidence cover the combination?** [Trace each handover](https://fpf.tools/B.1.5.CM:4.1) in the range of uses claimed. Do the operations concern the required subjects, and can the next operation use what the previous one actually supplies under the same conditions? Include the effect of joint demands on shared means. Separate findings can support the whole when the grounds for these connections complete the inference. If the rule requires independent replication of the complete method, locate evidence of that performance. Replicating each part with independently prepared inputs can leave the actual handovers untested.
 
 Suppose a catalogue service recommends a method that transcribes a record and reconciles it with an index. Each operation has been replicated with prepared inputs. The combined method also depends on whether the entries actually produced by transcription meet the reconciliation conditions. A rule covering that handover may settle compatibility. A purchaser requiring independent replication of the complete method needs evidence of that replication, which an existing applicable study can supply. For the transcription task alone, the narrower finding can suffice.
 

@@ -6,12 +6,12 @@ section_id: "E.18:7"
 section_title: "Conformance Checklist — Unified checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__009_conformance-checklist-unified-checklist-normative.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:7 — Conformance Checklist — Unified checklist (normative)"
-line_start: 125164
-line_end: 125234
+line_start: 134995
+line_end: 135065
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -73,7 +73,7 @@ The whole table remains available when a use combines many branches. Where one C
 | **CC-E18-17 — Assurance operations on connections** | ConstrainTo, CalibrateTo, CiteEvidence and AttributeTo annotate connection(q) for its declared use under 5.4. Resolve q to r and name a participant subject when required. They preserve CtxState and r. | Recover the distinct rule, calibration, evidence or provenance basis; an annotation cannot hide a CtxState change or substitute for a gate decision. |
 | **CC-E18-17a — Assurance operation meanings** | ConstrainTo restricts the declared use region/policy; CalibrateTo cites the applicable calibration and target; CiteEvidence cites identified evidence for the claim; AttributeTo cites the provenance of its subject. A cut requires named affected q values or a separate aggregate rule. A penalty requires its applicable policy, rule application and any authority relation consumed. | Verify those arguments and direct bases. An empty constrained region is allowed. A changed applied selection constraint reopens S; a changed plane, units, edition or locality binding retains its from/to basis and any required crossing. CL alone supplies no penalty. |
 | **CC-E18-18 — Valuation identity and complete dependent refresh** | nu has the declared tagged connection/cut domain, channels and regime of 5.2. Several valuations share S only while O/R/C/F remain unchanged. Apply 5.13 to every actual dependent use, branch, join and consuming face; address all needed PathSlices and re-emit a dependent face when its current claim or required publication status changes. | Reconsider the outcome on its available grounds and preserve any separately required fresh application. A changed assessment is distinct from a replaced actual occurrence. A shared calibration reopens both branches and their join, even across slices; independent uses remain available. Independently identified members and cross-boundary occurrences use E.18.NET. |
-| **CC-E18-18a — Position and subflow identity** | FlowPositionRef is <TFS ref, local position id>. SubflowRef names that parent, included positions, selected internal relation occurrences and boundary positions. All occurrence participants remain resolved in the parent. A valuation or drawing adds no identity field, but changing a selected constituent or occurrence first reopens A.22 identity. | Resolve every address and participant. Keep an internal portion parent-relative; use heating and brewing as E.18.NET members in §5.2b when separately identified, with preparation located within brewing. |
+| **CC-E18-18a — Position and subflow identity** | FlowPositionRef is <TFS ref, local position id>. SubflowRef names that parent, included positions, selected internal relation occurrences and boundary positions. All occurrence participants remain resolved in the parent. A valuation or drawing adds no identity field, but changing a selected constituent or occurrence first reopens A.22 identity. | Resolve every address and participant. Keep an internal portion parent-relative. Use E.18.NET for independently identified members with established relations across their boundaries (§5.2b). |
 | **CC-E18-19 — Γ_time on compare and launch** | Every current compare or launch publication face pins `Γ_time`; no implicit *latest*. | Face audit shows the pin. A stale result changes the gate only through the applicable check and current profile mapping. |
 | **CC-E18-19a — Γ_time pin shape (normative)** | The `Γ_time` pin is `snapshot(t)`, closed `interval[t1,t2]`, or `policy(Γ_timeRuleId)` resolved to one of those. An A.20 result records its evaluation window; when A.21 consumes it, the `GateDecisionResult` cites that result and the resolved gate time without widening either. A current publication or optional `DecisionLog` cites the same values. | Resolve the A.20 evaluation window and gate-time reference; reject missing, implicit, or widened time. |
 | **CC-E18‑20 — Lean publish‑mode ≠ weaken** | `AssuranceLane‑Lite` changes publication faces only; required GateChecks for the active profile remain intact. | Gate in Lean or Core shows minimal pins; GateChecks list unchanged. |

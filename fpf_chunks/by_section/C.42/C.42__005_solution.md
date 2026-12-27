@@ -6,12 +6,12 @@ section_id: "C.42:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:4 — Solution"
-line_start: 100257
-line_end: 100415
+line_start: 108320
+line_end: 108506
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -26,9 +26,7 @@ keywords:
 
 Work back from the result to the effort it requires. Locate an avoidable demand. Construct changes and compare complete ways of obtaining the result, including continuing as before where feasible. Reject a cut that is not worthwhile and compare remaining alternatives (§4.5). Return the commissioned comparison or recommendation. For introduction establish the conditions and judge the effects in subsequent work. End discretionary inquiry when further gains no longer warrant it.
 
-A recall cue is:
-
-**Keep the needed result; remove unneeded work; prevent avoidable rework; distinguish waiting from processing; change a cause worth changing; carry the change into the next performance.**
+**Keep the needed result → find what could cease → prevent avoidable rework → separate waiting from processing → compare whole ways to change the cause → make the saving available in the next performance.**
 
 This is an order of explanation, not six compulsory gates. Enter at the question whose answer is missing. A new technology can remove rework, waiting and processing together. An independently supported change can proceed while another cause remains unknown. The dependency is between the grounds and the decision that uses them, not between positions in the mnemonic.
 
@@ -36,15 +34,17 @@ This is an order of explanation, not six compulsory gates. Enter at the question
 
 Name the result in its receiving use: who or what will use it, for which action or judgement, under which conditions and over what relevant horizon. Include a later use when the proposed saving can affect it. A result can be usable equipment, a decision, knowledge, an explanation, a capability or a maintained condition. These are not interchangeable successes.
 
-Recover the conditions the recipient relies on. For a dataset, values may be insufficient without units and source identity. For a maintained service, ordinary output may be insufficient without recovery from a foreseeable failure. For learning, a correct answer from a helper may be insufficient when future independent performance is the purpose.
+For each use, ask which properties the recipient must be able to rely on. What else must they know to interpret a result or establish where it came from? What must the provider or recipient be able to do if the normal way fails ([§5.1](https://fpf.tools/C.42:5.1))? If someone must acquire an ability, what must they be able to do later, with what help ([§5.3](https://fpf.tools/C.42:5.3))?
 
 Establish those conditions from the governing terms, the relevant professional judgement or the agreement the work requires. A projected saving alone supplies no ground for changing them.
 
-Follow a proposed deletion through its actual uses. Ask what would become unavailable, unreliable or more burdensome if this contribution ceased. Reuse a supplied contribution where it remains sufficient.
+**Before cutting a report, follow what changed on the way to a decision.** Start with the proposal as it stood before the first report. Which consequences did the participants foresee? Recover what the recipient could have learnt in time from other sources. What did the report change about the risks they could detect, the preparations they could make or the action they took? What might not have happened precisely because the report arrived? Seek evidence of that contribution in the decision and its effects (§4.4). Establish what the recipient could still detect and prevent without it. [Keep the return to the plan](https://fpf.tools/C.43:4.1.1) wherever it matters. Which later deliveries, if any, add nothing to that decision or any other required use ([§5.1](https://fpf.tools/C.42:5.1))?
 
 When a local action belongs to several larger undertakings, B.1.5.EW helps recover those encompassing uses; B.1.5.RS evaluates a replacement against what each affected whole relies on.
 
-Decide which work can cease. To omit an operation on one job, establish what each affected recipient can obtain on that job without it. To remove the operation from a recurring method, say which jobs would proceed without it. One eligible job in which a recipient would lose a required result rules out that proposal as written. A narrower change may still work if the performer can recognize the exceptions in time and keep an adequate way to serve them. Follow consequential indirect uses. If several steps can each replace another, check what recipients can obtain with all proposed cuts made together.
+**What can cease?** For each affected use, recover what would remain available, when, how reliably and at whose expense. For a single job check that job. For a recurring change include every job it covers. When the promise must hold throughout, one eligible failure rules out that scope. For an agreed risk limit, assess the changed pattern of failures against the limit. A narrower cut can work if someone can recognise and serve the exceptions in time using what remains after the cut. Where several steps can replace one another, check the whole proposed cut (§4.4).
+
+**Who selects the work and when?** If a later choice determines which results must be justified, find when we could still obtain each ground for that judgement ([§5.1](https://fpf.tools/C.42:5.1)). What will we know about the selection in time to act? If selection still leaves enough time and access, we need to secure these grounds only for the work selected. Where waiting would lose evidence, work back from the jobs still eligible when we must act. What can we retain or make recoverable now that will let us answer for any of them? Check that we can secure the needed evidence together. If two histories would then look alike but require different explanations, could a common source still supply the distinction for the right edition? If offering help would change what we can learn, [decide what to establish before giving advice](https://fpf.tools/C.11.DUA:4.2.2).
 
 Separate three conclusions:
 
@@ -61,9 +61,13 @@ Apply the obligation on its current terms, including any expiry, alternative or 
 
 Use a recent representative occurrence, an already available account, or another source sufficient for the decision. Follow the work from its initiating need to the recipient's usable result. Recover consequential actions, handoffs, corrections and support.
 
+**Where should we look first?** Ask the performers what keeps coming back as demand grows. For each source estimate how often it calls for work and the extra effort per occurrence, including resumption. Over the same period, multiply each count by its mean extra effort and check for shared work before adding. For waiting, find which delays actually reach the recipient. Look first where a feasible change could release something needed. A costly recurrence may be largely unavoidable and a rare one may put the result at risk.
+
 Include failures and exceptions whenever omitting them could change the comparison.
 
-Distinguish active work from elapsed time. A request can spend two hours in processing and three days awaiting an input or decision. Do not add those days to labour hours or treat elapsed-time reduction as a reduction in labour without a further argument. Also distinguish resource occupancy from attention: a device can remain occupied while its operator does other work.
+**What takes time?** For each contribution, find the interval from the need to a usable result. Within it, when is a person working? When does the work occupy a resource that could otherwise serve someone else? When does the recipient have to wait? Count the time of each person or resource on its own terms. Concurrent contributions can add to labour without increasing elapsed time. A wait can tie up equipment without occupying its operator. Work back from a proposed saving to the activity that would stop, the resource that would become free or the result that would arrive earlier ([§5.2](https://fpf.tools/C.42:5.2)).
+
+Follow interruptions back into the work they displaced. What did the performer have to recover, repeat or postpone on returning? For comparisons over time, choose a unit whose relation to the work will survive the change. If the change affects that relation, measure the work behind the count on both sides. Observe on comparable terms before, during and after the change. Include the cost of finding out.
 
 Locate the condition that makes an occurrence wait. It might lack usable input, permission, a decision, an available resource or the result of another operation. Trace a consequential dependency until there is a condition someone can change or a justified limit. If the condition is shared, examine the combined demands: a proposed earlier slot is not available merely because each request separately fits it.
 
@@ -81,37 +85,53 @@ Use the distinction that changes the proposed intervention. The following cases 
 | A necessary operation consumes substantial processing effort. | Can another method, means, allocation or reusable result obtain the same contribution more economically? |
 | Corrective work recurs. | Can the condition producing the recurrence be changed, or is a better bounded response the worthwhile option? |
 
-Examine configuration-related rework. If an accepted instruction requires one edition while the performer uses another, recover which edition was required, how the performer obtained the used one, and where the mismatch could have been prevented.
+**Did the work use the right configuration?** Establish which configuration the commitment required at that time. Trace what reached the performer, how they identified it and which configuration they used. Locate the first difference that mattered for the result.
 
-An authoritative source, usable retrieval, recognition of the required edition and a proportionate check can form a preventive change. Its added effort belongs in the comparison.
+To prevent recurrence, identify where the performer could obtain the right configuration, distinguish it from the others and check it before use. What makes that source authoritative and accessible? What check would justify reliance for this use at a cost the change can bear? Include the added work in the comparison ([§5.1](https://fpf.tools/C.42:5.1)).
 
-A failed hypothesis is not automatically failed work. If the intended research result was a distinction between explanations, a well-grounded negative answer can supply it.
+**Did the work fail?** For an inquiry, judge success by the knowledge it had to yield. Which possibilities did a negative result rule out and what remains open? Before repeating the inquiry, ask which remaining uncertainty could change the conclusion, whether a further observation could resolve it and whether independent confirmation is itself owed. A second answer that agrees with the first may meet that last requirement.
 
-Likewise, repeated practice can produce a capability even when it produces many similar outputs.
+For repeated practice, [find out who performed the operation](https://fpf.tools/C.40.JD:4.3) that the learner will have to perform. Who selected the material and interpreted the result? If noticing the occasion is part of the task, observe before anyone draws attention to it, including through that selection. What opportunity to [acquire or retain the ability](https://fpf.tools/C.40.LG:4.6) would the proposed cut remove?
 
-Recover the intended result and the actual contribution before classifying that effort as avoidable. Repeating an invalid measurement may be wasteful; learning why it was invalid may supply valuable knowledge.
+To test the revision, leave out the disputed work where permissible. Compare what the performer can do before and after on fresh, comparable tasks with the same help that will remain available. Changing the help tests a different arrangement. To attribute a difference to the cut itself, compare with what would have happened with that practice retained (§4.7).
 
-For waiting, distinguish an unavailable prerequisite from an ordering problem among already feasible actions. Making an earlier decision, preparing an input in advance, changing batching or allocating an available resource can shorten the path.
+Separate the work of obtaining a usable result from the work of explaining why an attempt failed. Which of those contributions is still needed ([§5.3](https://fpf.tools/C.42:5.3))?
 
-Each candidate needs its receiving conditions. Starting more items can increase contention; moving a compulsory decision to the end can create extensive unusable work. A shorter first completion and greater sustained throughput are different improvements.
+**Can finishing an operation sooner advance delivery?** Work back from use. For each way of delivering on time, work back through the preceding operations. For each proposed start, when must each input, permission and resource be ready? Keep together the starts that can be staffed and supplied together. Now work forward. With fixed slots, prerequisites that stay ready and other assignments fixed, use the first slot that fits the operation, its constraints and the remaining work. Faster preparation alone advances that start only if it puts every prerequisite within reach of an earlier free slot. If none is available ([§5.2](https://fpf.tools/C.42:5.2)), consider making one available, changing who may act or obtaining authority to change the requirement.
 
-For processing, construct a different obtaining operation. Explain what the tool or performer receives, what it does, how the recipient obtains an adequate result and what happens outside its supported cases. Reuse, delegation and automation are possible means.
+If everything needed was already available, what did the performer choose to start instead? Try changing the order. Work done before a decision may be lost if the decision goes against it. Would deciding earlier still allow a sound decision? Compare the complete schedules. A different allocation may release one result sooner by delaying another. Opening an earlier slot and advancing readiness may help only together. Check what happens to other commitments and to the rate of delivery under continued demand.
+
+**When should work wait so that several jobs can share one preparation?** For a known finite sequence that must keep its order, try each possible last batch: a final stretch of consecutive jobs. When will they all be ready? Can the same preparation serve them all? Allow for the work on each job and check every delivery, including the first. A longer batch can save a preparation and lose a deadline.
+
+Suppose one performer works on one batch at a time without interruption, can wait freely between batches and releases the entire batch on completion. Each job has a fixed ready time, duration and deadline. Any consecutive group can share one preparation. It takes the same positive time for each batch and starts only once all its jobs are ready. Start with no jobs and the time from which the performer remains continuously available. For successively longer initial stretches of the sequence, find the earliest finish with each possible number of batches.
+
+For each proposed last batch, take the earliest finish of the preceding jobs with one fewer batch. Skip a division if those jobs cannot be finished with that count. Wait until all the remaining jobs in this stretch are ready, add preparation and their durations, and discard a finish later than any of their deadlines. For each count keep the earliest remaining finish and the division that gave it. If none remains, that count is impossible. Every feasible division has one of these last batches. An earlier finish before it can reproduce any later start by waiting. If any division works, the smallest feasible batch count at the end gives the least work spent on preparation ([§5.2](https://fpf.tools/C.42:5.2)). With fixed bookings use the earliest free interval that fits the whole batch after the preceding work and all the necessary inputs are ready. The same reasoning applies if waiting remains free. If waiting consumes scarce capacity, releases occur separately or the order is itself open, compare the schedules on those terms.
+
+For processing, trace what information or transformation the recipient actually uses. Can the source supply it once for several uses? Can the recipient act on a simpler result? For the remaining work, compare what a different tool or performer takes in, how it produces the contribution and who handles the exceptions.
 
 #### C.42:4.4 - Construct an intervention through the condition it changes
 
 Work backwards from the desired difference: what would have to be different for this effort to cease or decrease without losing the required contribution? Then work forwards from a feasible action: what changes, how does that affect the operation or dependency, and why does the needed result remain obtainable? Reconcile the two explanations.
 
-For example, repeated copying between incompatible records may cause mismatches. Removing one copy, using a common interpreted source, checking correspondence, or redesigning the receiving operation are different interventions. Compare how each would preserve the required contribution and what support it would need. If the proposed action merely moves the copying to the recipient, it has transferred work rather than removed it.
+If all the proposals add work, ask separately what the participants could stop doing. Give them time to reconsider and a way to report an unwelcome option. Did nobody think of removal, did someone decide against reporting it, or did the group consider and reject it? If it matters who could find the option unaided, observe the first attempt before prompting.
+
+**Try removing the need for the operation.** Which condition makes it necessary? Can an earlier step supply the right input directly or prevent the defect that triggers correction? Could several users rely on one performance? Could the recipient work from a simpler result? Compare eliminating the demand, changing how it is met and adding protection where a costly failure can still occur. If the operation passes to another participant, carry it into that participant's work before judging the saving ([§5.1](https://fpf.tools/C.42:5.1)).
+
+**How far can we automate?** Ask the current performer what would make them stop or change course. Which of those conditions could the proposed means detect before acting, with the information then available? Where the proposed system cannot tell, supply the missing observation, restrict the permitted actions or refer cases for timely review. If a condition calls for review, include every case in which the system cannot yet rule it out. Can the reviewer obtain the missing distinction? A common way of submitting requests can already reduce clarification while a person still decides how to respond. Before automating more, check what the new form conceals, what the checks themselves consume at full demand and whether the people handling exceptions can still cope. [§5.1](https://fpf.tools/C.42:5.1) returns to a hold before release.
+
+**Which cuts can we combine?** For each use, find out which operations together would still suffice. Include the work needed to secure that way of serving it. Now try one way per use. Can they all work together, including their demands on people and equipment and any decisions due before we know which use will arise? Where several ways rely on the same performance, establish that it covers them all. Mark everything needed by this combination. What could we withdraw outside the marks without invalidating that argument?
+
+For a finite choice among existing operations, suppose a cut only removes operations, continued availability of an unused operation imposes no burden, and each way of serving all the uses remains effective when operations outside it are removed. One intact combination suffices because we can still perform all of it. If the alternatives are exhaustive, a cut that breaks every combination is too large. When each required performance has a fixed cost and these costs add, total the costs of the performances each complete combination requires on the same workload. The least sum among these combinations leaves the greatest saving from the same original total. Shared performances count once. Choosing the cheapest way for each use separately can miss a dearer one whose work also serves the others ([§5.1](https://fpf.tools/C.42:5.1)). If a cut changes demand or what the remaining operations can do, construct and compare the changed arrangements afresh. For the choice of what to transfer while retaining the means to intervene see [C.32.MWA.TR §4.4](https://fpf.tools/C.32.MWA.TR:4.4).
 
 Where a causal claim matters, use C.28.CM to state the intervention and outcome, develop the relevant causal explanation, challenge plausible rivals and preserve its limits. Several causes can coexist or interact. A useful intervention can affect several at once; a single root-cause label is not a required result.
 
-Keep causal explanation and protection distinct. Suppose a wrong edition could arise either from a stale local copy or from an incorrect retrieval index. A supported comparison with the authoritative edition may protect the next use under both explanations.
+**Must we know the cause to protect the next use?** For each explanation still open, find what would protect the next use. If one response works across them at acceptable cost, it can settle that decision. If different causes call for different preventive changes, work back from the choice of change to the first observation that could distinguish them in time.
 
-Use that protection when its conditions and burden warrant it. Decide separately whether distinguishing the causes would change a worthwhile preventive action. The protection's success alone would not prove which explanation was true.
+Look for evidence from the first place the rival explanations predict different outcomes. Can the performer obtain it before the choice? Does protecting the next use change what they could observe ([§5.1](https://fpf.tools/C.42:5.1))? If so, plan [intervention and observation together](https://fpf.tools/C.28.IE:4).
 
 Construct a complete candidate only as far as the decision requires. Include an unchanged adequate way when it remains an option, a small correction when available, and removal or replacement when those could win. C.39 develops a missing operation or join; C.38 constructs comparable whole ways when the proposed alternatives are disconnected ingredients. An existing adequate alternative needs no new construction.
 
-A changed purpose requires a new comparison basis. Ending an unwanted report and producing the same report faster do not obtain the same result.
+If the purpose changes, compare ways to serve the new purpose. Does a proposal save work on the same result or retire the result itself? See [§5.1](https://fpf.tools/C.42:5.1).
 
 Establish the remaining use and the conditions now governing the commitment, including any authorized change the proposed reduction requires. Compare ways that satisfy those conditions.
 
@@ -123,61 +143,69 @@ Compare the whole burdens that can change the choice. They can include preparati
 
 Determine who bears each burden and when. Separate a transfer accepted by its bearer from an unprovided condition. A recipient's capacity limit can make a locally cheap alternative infeasible.
 
-Use compatible quantities where a calculation is useful. Compare the ways under the same relevant external demand and commitments. Where the Method itself changes the number or mix of jobs, recover the jobs, repeats and exceptions that would arise under each arrangement and compare their totals. A common set of jobs answers a question about effort per comparable job. A sufficient bound may settle either choice. For a fixed number of repeated uses, a simple account can compare initial effort plus recurring effort, with separately stated exceptions and uncertainty.
+Compare ways under the same external demand and commitments. When the change alters which jobs start or recur, derive the mix of jobs, repeats and exceptions under each way. A common list answers the narrower question about effort on comparable jobs. Can the new method deliver the old mix and quality at that volume? If it cannot, justify the [fixed-output estimate](https://fpf.tools/ECO.10:4.1) separately or leave the split between the saving at fixed output and the effect of the response open. We can still compare the two attainable totals. Use compatible quantities.
+
+**How many uses would repay the change?** On one additive measure, subtract the initial effort of continuing or adopting the alternative from the proposed initial effort. Call the difference `B`. With a constant saving `s` per completed use, the net saving over `n` uses is `n × s − B`. If `B ≥ 0` and `s > 0`, the change covers its extra outlay when `n ≥ B / s`. A strict saving starts at the first whole number above `B / s` ([§5.1](https://fpf.tools/C.42:5.1)). If `s ≤ 0`, repetition cannot repay a positive extra outlay. If the change costs less to start but more to run, the initial advantage lasts only while `n × (−s) < −B`. Count uses on which the saving can actually be made. Include the extra work the change imposes on other uses. With varying savings, accumulate the differences as they arise, including exceptional costs. An early gain can disappear later.
 
 Do not add labour time, elapsed delay, money, failure severity and future capability into an unexplained total. C.11.CRC develops a comparison when several contributions and shared constraints make those interactions consequential.
 
-Establish what the combined change preserves and what it saves. If a common source both removes copying and prevents the resulting correction, distinguish the effort categories so the same minutes are not saved twice. Include remaining failures; complete elimination is a claim needing grounds, not a consequence of installing the change.
+For a combined change, trace each difference to the work it adds or removes. Count each performance once, even if several changes would have removed it or it served more than one use. Include failures that remain. To credit one intervention with an additional saving, compare the arrangements with and without it, holding the other changes fixed where feasible. If the changes must be made together, compare the feasible combinations. Their difference alone cannot tell us what either change would save by itself. To claim complete elimination, show why the cause cannot still operate or how its effects are prevented, and what covers other causes ([§5.1](https://fpf.tools/C.42:5.1)).
 
-Check the horizon and the cost of reversal. An expensive preparation may be justified by many future uses and unjustified by a single remaining occurrence. A simpler manual way can win when volume is low, conditions change rapidly or exception handling dominates.
+Check the horizon and the cost of reversal. An expensive preparation may be justified by many future uses and unjustified by a single remaining occurrence. Before paying to automate a repeated operation, find how often the preparation can be reused before conditions change and what effort remains for exceptions.
 
-When the demand or horizon is uncertain, establish whether variation within the supported range could reverse the choice and what would do so. Obtain more information only when it can change a worthwhile decision.
+For uncertain demand, compare both ways in each circumstance still possible. A positive lower bound on the net saving establishes a reduction on this measure. If the bounds straddle zero, look for attainable circumstances that reverse the order. Separate extremes for the two ways may be incompatible. Seek better information only where the distinction could justify its cost.
 
-At a later decision, compare what each feasible continuation would require from the current situation. Already incurred effort is not charged again and does not by itself justify continuing.
+At a later decision, compare what each feasible continuation would require from the current situation. Already incurred effort is not charged again and does not by itself justify continuing ([§5.1](https://fpf.tools/C.42:5.1)).
 
 It remains in any account of the undertaking's total effect. Include new costs of withdrawal, restoration and lost capability; an available tool and one needing construction are different starting conditions.
 
-Preserve required margins and later ability. Unused capacity can support recovery or demand variation. Human practice can preserve a needed capability. Deleting either may reduce present activity while increasing future vulnerability.
+Which spare capacity or recurring practice preserves readiness for later demand, recovery or independent performance? Include what it would take to regain any ability the change could remove ([§5.3](https://fpf.tools/C.42:5.3)).
 
 Establish the needed reserve or capability from its use; do not preserve every idle resource or repetition merely by naming possible future value.
 
 When one candidate preserves the same needed conditions and is no more burdensome on any relevant coordinate, with at least one strict reduction, it is preferable for this comparison.
 
-When gains conflict, make the trade-off explicit, such as accepting more setup effort for earlier availability, or retain alternatives until the participants with authority for that choice can settle it. A binding safeguard is not converted into an optional cost by this comparison.
+When gains conflict, identify whose additional burden buys which improvement for whom ([§5.2](https://fpf.tools/C.42:5.2)). Apply the agreed comparison or retain alternatives until the participants with authority for that choice can settle it. A binding safeguard is not converted into an optional cost by this comparison.
 
 Choose a supported change, a bounded trial, a narrower use, continued operation, or no further improvement work. A new safeguard can be part of the lighter whole. Worth is not equivalent to the fewest operations.
 
 #### C.42:4.6 - Introduce the change without substituting a document for practice
 
-Make the selected change usable where the next affected work occurs. Identify the performers and support providers; obtain the necessary permission or agreement, access and available resources. Resolve simultaneous demands rather than assigning the same scarce support twice.
+[Return the forecast to the participants](https://fpf.tools/C.41.OF:4.1) while they can still change the proposal. Ask where the first change in preparation, demand or support would occur. Who must act, with what access and agreement? Resolve competing uses before assigning the same capacity twice. Include any work set in motion by announcing the change. Revise the forecast for the plan the participants can actually carry out. Secure the permissions, access and support needed for the first use in time for it.
 
 If the work remains beyond current capability, obtain an adequate performer or develop the missing capability. If capability is already sufficient, an additional course is not required.
 
 Use A.3.1.MI to distinguish the proposed way, introduction strategy, preparation, introduction and later work. Keep an adequate existing instruction where it suffices.
 
-Where an error recurs, change the conditions that allow it at the point of use: withdrawing an obsolete copy, supplying the correct source, making an exception route usable or providing the missing decision can matter more than another announcement.
+Where an error recurs, locate the first choice at which a performer could prevent it. What makes the old action still available or necessary? Can we remove that condition or make the needed distinction and alternative available there ([§5.1](https://fpf.tools/C.42:5.1))? Establish who can supply a missing decision and how the performer can still act if it does not arrive.
 
 Choose a trial when the value of its attainable answer for adoption or scope warrants its full cost (C.11.DUA). Choose cases that expose the disputed condition, including consequential exceptions, and preserve the necessary result during the attempt. Establish when to continue, restrict, revise or stop. A known adequate correction may be introduced under the applicable rules.
 
-Plan recovery appropriate to the subject. A previous software configuration may be restorable; lost trust, interrupted service or a person's acquired experience cannot be undone by replacing a file.
+**What would give us grounds to extend the change?** For the smallest trial that can answer the question, predict what will happen at the receiving end and what work it will take. Decide who can observe both, and when. Compare what actually happened with the prediction. Look for unexpected effects. Locate any departure in the work or its conditions, including help that ordinary users will lack. Revise the change or its explanation where the comparison calls for it. For a further test choose a condition still in doubt that could reverse the decision ([§5.1](https://fpf.tools/C.42:5.1)).
+
+Before extending, establish how far the evidence applies under the loads, exceptions and support of the proposed use. Arrange for the continuing work and decisions to have performers, means and time after trial support ends. What instruction, access and practice will a replacement need? Check how the work proceeds without special support (§4.7).
+
+What can we restore? Distinguish a previous configuration from the effects of having used it or its replacement. Determine what can still be recovered for each affected participant and what would be irreversibly lost or acquired. Check the means of recovery before committing to the change ([§5.1](https://fpf.tools/C.42:5.1)).
 
 Use limited exposure, retained alternatives, parallel provision or another suitable protection where reversibility is limited. Include these costs in the choice.
 
 #### C.42:4.7 - Judge later performance and return to the consequential question
 
-Compare the intended difference with what occurs in the receiving work. Was the needed result obtained, with its safeguards and support? Did whole effort or relevant delay decrease, for whom, and under which conditions? Include transition work and exceptional cases at the scope of the claim.
+Compare the forecast for the plan actually used with what occurred. Start from the need, including work the changed arrangement may have stopped anyone noticing. Could the same records arise if that need went unmet? Look for evidence at the receiving end, before selection if necessary. Was the result obtained with the required safeguards? Whose effort or delay fell, under what conditions? Include the transition and exceptions.
 
 The decision about work still to come uses the cost comparison in §4.5. Keep the grounds for two conclusions distinct. To retire a step across a class of work, establish what happens to the need it served. The output may have no further use. A change at the source may prevent the difficulty that required correction. If a recipient still needs what the step supplied, establish how they will obtain it throughout that class. A checked property of a common source may settle that question. Where exceptions are possible, establish how the performer recognizes them before reliance and what the recipient can then use. A hold is adequate only for a use that permits it. To claim a saving in ordinary use, compare the work that actually recurs, including exceptions and work transferred to others, over the period claimed. The replacement can preserve every required result and still cost more to run.
 
-Distinguish a useful result from its explanation. Observed improvement can support keeping a local arrangement while leaving causal attribution uncertain. If the claimed advantage depends on attributing the effect to one intervention, C.28.CM supplies the further causal question. A.3.1.MI keeps introduction, contextual support and the later performance claim separate.
+Distinguish a useful result from its explanation. Observed improvement can support a provisional local decision to continue while monitoring, even if causal attribution remains uncertain. Before making the change permanent under IHI’s implementation criterion (§11), establish from suitable data and analysis that it produced the intended effect under the relevant conditions. For attribution to one intervention, use [C.28.CM](https://fpf.tools/C.28.CM:4) to compare it with the relevant alternative. A.3.1.MI keeps introduction, contextual support and the later performance claim separate.
 
-Return to the part whose grounds changed. A newly required output reopens the purpose comparison. Recurrent mismatch reopens the preventive construction. A longer support queue reopens the whole-burden comparison. An unhandled input reopens the permitted scope or fallback. Preserve earlier answers that hold; one exception does not require rebuilding every unchanged part.
+Return to the part whose grounds changed. A new use reopens the purpose comparison. Recurrent failure reopens the intervention. A change in waiting or support can alter the comparison of complete alternatives. An unhandled case reopens the supported range or the fallback. Which earlier answers still hold ([§5.1](https://fpf.tools/C.42:5.1))?
 
-Keep the change when the supported gain remains worthwhile. Restrict or replace it when only some uses remain adequate. Restore a suitable earlier way when the new one loses a needed condition. End this improvement undertaking when its useful result has been obtained or further work is not worthwhile. Review again on an action-changing event, such as changed demand, lost support, a new receiving use or evidence that the preserved condition no longer holds.
+Keep the change when the supported gain remains worthwhile. Restrict or replace it when only some uses remain adequate. Restore a suitable earlier way when the new one loses a needed condition. End this improvement undertaking when its useful result has been obtained or further work is not worthwhile. Review again on a change in demand, support, receiving use or evidence that could change a decision.
 
 #### C.42:4.8 - Continue development without turning economy into its only purpose
 
-A worthwhile reduction can release attention, capacity or resources. Establish what has become available before promising it elsewhere. Then ask whether that changed position makes another useful problem, investigation or capability attainable. C.40.NP develops this continuation from an obtained result.
+**Can the saving be used elsewhere?** Locate the released intervals, equipment or attention. Which commitments and recovery reserves still have to be covered? Fit the proposed work into what remains, with the people, rights and means it needs together. If the intervals are too short, find which other work can move to make a usable interval. Check the displaced obligations again. A reduction in total hours can leave every required appointment out of reach. Where interchangeable hours in one period are the only limit, compare [what remains even under the heaviest demand](https://fpf.tools/MA.2:4.2) for each plan. Otherwise check the actual occasions for use ([§5.2](https://fpf.tools/C.42:5.2)). C.40.NP develops a new opportunity from what has actually become available.
+
+**Did we have to change the method to take that work?** Try the arrangements we could have used before the change, including ones we passed over. If one could have met the same commitments, the improvement may still have made the work cheaper. It did not open that possibility. [Work back from a proposed order](https://fpf.tools/MA.10:4.2.1) when you need to know what to reduce. If a lower cost changes who uses the service or how often, [recalculate the total burden](https://fpf.tools/ECO.10:4.2) before offering the time elsewhere.
 
 The next undertaking may change the problem, create knowledge, expand a capability or improve the way future changes are obtained. It can require more current work. Judge that contribution in its own right. This method governs economy of obtaining a result; it does not define all development as obtaining the same result more cheaply.
 

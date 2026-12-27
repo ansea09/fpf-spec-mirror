@@ -6,12 +6,12 @@ section_id: "B.5.RA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:11 — SoTA-Echoing"
-line_start: 51476
-line_end: 51503
+line_start: 53614
+line_end: 53641
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -45,7 +45,7 @@ Treat their term-matching and layout rules as search aids, not universal inferen
 
 **Limits of a question catalogue.** Hernández's [*Disentangling Critical Questions from Argument Schemes* (2023), §§2–5](https://doi.org/10.1007/s10503-023-09613-w), contests the idea that scheme questions supply a complete evaluation. Adapt its attention to the question–answer exchange and the counterargument it can produce. The article proposes, but does not solve, a comparison of argument strength. The present synthesis keeps schemes useful for recovery while requiring contextual grounds for an evaluative conclusion; it adopts no score based on counting failed questions.
 
-**Bounded method choice.** Compare line-by-line paraphrase, full proof validation and use-directed recovery on the same short argument. Paraphrase can retain the odd-sum formula while missing the equal-increment reason. Full validation answers correctness, but may spend effort inside usable lemmas. Recovering the main reason together with the needed transitions gives the explanation or changed-use basis sought here.
+**Bounded method choice.** If a reader can restate the conclusion but cannot use it under a changed condition, recover the inference that consumes that condition and what relies on it. Open a supporting lemma when its meaning, conditions or justification matter to this use. A separate request to validate the proof can require checking the lemma even when its application is clear.
 
 Select it when that is the unresolved task; retain full validation when correctness of the complete argument is the required conclusion. The drawing-recovery case extends the dependency method to a practical inference without treating mathematical proof as the sole form of reasoning. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
 

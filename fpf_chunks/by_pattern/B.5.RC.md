@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RC.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
-line_start: 50920
-line_end: 51130
+line_start: 53024
+line_end: 53264
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -33,9 +33,9 @@ Use this pattern when a description points to a result you need, but you cannot 
 
 Here, a **construction** is a way of obtaining an object by applying operations to given objects. In a mathematical construction, those operations form mathematical objects. In an assembly method, they may produce a design or a physical assembly; identify which result the description promises. The relevant practice supplies the operations and their application conditions.
 
-**First useful move.** Name the result needed for the next use. Find an operation that could produce it and follow its prerequisites back to available starting material. Work forward on the actual inputs or on a smaller case that preserves the missing connection.
+**First useful move.** What must the recipient be able to use? Find where the description first takes that result for granted. Go back to the last point where it was missing. What changed between those two points, and which operation could make that change?
 
-This method needs access to the description and enough subject knowledge to interpret its objects and rules. Use an adequate known construction. If the task is to invent a method where no usable account is available, use C.39 for that development; a missing operation discovered here can become its input.
+This method needs access to the description and enough subject knowledge to interpret its objects and rules. Use an adequate known construction. If you must invent a method, start from the first effect the missing operation must supply ([C.39.INV §4](https://fpf.tools/C.39.INV:4)).
 
 ### B.5.RC:2 - Problem
 
@@ -59,11 +59,13 @@ The result is a recovered construction that can be performed for the intended ca
 
 Work backward from the required result to its prerequisites, then forward from the available inputs. Keep the needed property in view. Return to an earlier operation when a missing condition changes the construction.
 
+*What do we need to make? What do we already have? What has to be available together? What does each step leave for the next? Who can choose which result we get? Can we finish with any result they can give us?*
+
 #### B.5.RC:4.1 - Fix the result and starting situation
 
-Say what the next user needs to obtain and what they will do with it. Recover the conditions that distinguish a usable result: for example, a triangle on a supplied side, a display design that uses the supplied fittings, or data in the format required by a calculation.
+Say what the next user needs to obtain and what they will do with it. Vary the starting material, the way of making the object and the form of the result in turn. Which changes would prevent that use or violate the commission? Keep the corresponding conditions (§§5.1–2).
 
-Identify what the task supplies and what it leaves you to construct. For an exact reproduction, recover which objects, operations or resulting features must be the same. When an equivalent result is allowed, work back from the property its recipient needs. For a display stand, two panels that fit the same upright may put different loads on its base. Follow that difference as far as it affects the requested design. If proving existence settles the question, the proof can finish the work. If a particular object is due, locate the operation that can produce it.
+Identify what the task supplies and what it leaves you to construct. For an exact reproduction, recover which objects, operations or resulting features must be the same. When an equivalent result is allowed, work back from the property its recipient needs. Follow a proposed substitution through every operation that uses the changed object. A substitute can fit one operation and defeat another. If proving existence settles the question, the proof can finish the work. If a particular object is due, locate the operation that can produce it.
 
 Use the actual input when it exposes the missing operation. A smaller case is useful when it retains the troublesome dependency and makes the operation easier to recover.
 
@@ -79,19 +81,25 @@ This information can appear in a definition, diagram, earlier construction or co
 
 In a mathematical account, include the formation and equality rules that the construction uses. A rule for forming an object and a claim about its properties do different work: the first supplies an object for a later operation, while the second may justify applying that operation. Both can be needed.
 
-Use the rules of the account being recovered. For a physical assembly, a joining operation may require compatible fittings and available components. For a mathematical expression, using one value at two places depends on the rules of that expression. Recover the relevant condition where the construction relies on it.
+Use the rules of the account being recovered. Can you put the inputs together in the form required? If two operations need the same object, what permits the second use? In a mathematical expression, check the rules for using a value in more than one place ([B.5 §5.5](https://fpf.tools/B.5:5.5)). For a physical operation, check compatibility and what will remain available (§5.2).
 
 #### B.5.RC:4.3 - Follow prerequisites backward
 
-Start with an operation that produces the required result. Ask what must be available just before it can be applied. Repeat for any prerequisite not supplied.
+At the step where the result is needed, recover what is already available. Compare it with the inputs to that step. For each missing object look among the source’s operations for one whose output can fill that role. Match its output to the required object and read the conditions this imposes on its inputs. Repeat for the inputs you still have to produce. Which operation turns a solution of the earlier problem into what we need here? Try going the other way if you need the earlier result back. A construction can establish existence even when the statement of existence gives no way to construct an instance.
 
-Keep **joint prerequisites** together: drawing a segment between two points requires both points. Keep **alternative constructions** separate: either one complete construction or another may produce an acceptable result. Where several later steps use an intermediate object, retain that shared dependency and check what remains after each use. If the object is consumed, can you supply enough for the steps together or change the construction?
+Keep **joint prerequisites** together. Supply every input of the same operation under conditions that can hold together. Keep **alternative constructions** separate. One complete construction may suffice even if the others fail. Where several later steps use an intermediate object, retain that shared dependency and check what remains after each use (§5.1). If the object is consumed, can you supply enough for the steps together or change the construction?
 
 Stop tracing a branch when it reaches an available input or an understood subconstruction whose starting inputs are available. The resulting dependency structure may have shared parts and alternatives. Draw it when that helps retain them; the structure does not have to be expressed as a graph.
 
 If tracing returns to a result that it requires, examine the source. It may describe an iterative construction with a starting value and stopping rule, a simultaneous problem with a separate solving method, or an omitted prerequisite. Recover that method or prerequisite before treating the circular description as executable steps.
 
-A missing operation gives a focused question: “How is this intermediate object obtained under these conditions?” Return to the relevant source passage or specialist with that question. When you propose an operation yourself, treat it as a contribution to the construction and establish the conditions for using it.
+If the description leaves a gap, ask the source or a specialist how to obtain that intermediate object from the inputs at hand. If you can propose a step, identify it as your contribution and establish its conditions. To develop one, start forward from the available material. Which permitted operation supplies even part of the needed effect? At the point where its output falls short, work back from the receiving operation to what could make the two fit ([C.39.INV §4.3](https://fpf.tools/C.39.INV:4.3)).
+
+**Which inputs could we add to finish with nothing to spare?** First try the construction with what you have ([B.5 §4.2](https://fpf.tools/B.5:4.2)). Suppose that the possible results, operations and additional inputs are finite. Each operation is available whenever its inputs are present. It gives definite outputs and leaves all earlier results available for reuse. Extra inputs can be ignored. Use [the calculation for sufficient premises](https://fpf.tools/B.5.RR:4.3.1) with “we can supply this result” as the claim. An operation gives the rule from all its inputs to its output. Include a final step requiring everything to be delivered together.
+
+For each result keep the alternative sets of additions that would supply it. Begin with the empty set for what you have and the corresponding single addition for each input you could obtain. Give everything else no sets yet. At a step take one set per input and form their union. Try all combinations and all ways to supply the same result. Drop duplicates and strict supersets. Repeat until no list changes. Each change makes at least one more selection of inputs sufficient for some result. There are only finitely many such selections and results. Keep the steps that justify each retained set so you can carry out the construction. Conversely, every finite construction starts from these inputs and at each step uses at least the additions in one retained set. A cycle without a starting contribution supplies none.
+
+One empty set at the finish means you need nothing extra. No sets means even all the listed additions would fail. Otherwise each set tells you what would suffice with nothing to spare. If only certain offers are available, find those that include at least one such set. For the fewest additions, count the items in each sufficient offer. For the least expense, compare their full costs. A larger offer can cost less. For help that might take a choice away from the learner, [check the opportunity to make the choice](https://fpf.tools/C.40.JD:4.2) as well as the delivery. If the supplier makes a choice, return to §4.4.1.
 
 #### B.5.RC:4.4 - Carry the construction forward from its inputs
 
@@ -99,7 +107,7 @@ Begin with the available inputs. Apply an operation when its prerequisites and c
 
 If the construction uses a notation you can read but cannot operate with, use A.6.3.RT to prepare a usable expression under its rules. If interpreting the notation remains the difficulty, obtain that missing preparation. A more legible expression helps only when it preserves the relation required by the operation.
 
-If the source guarantees existence, can you obtain a suitable object? Use one you already have if it meets today's need. To repeat the construction, look for a choice hidden in the example. Your own successful trial shows one way the author could have proceeded. For a whole class of inputs, recover what makes the construction work across the class.
+If the source guarantees existence, can you obtain a suitable object? For one use an object already at hand may suffice. To recover a repeatable procedure, look for the first choice made in a worked construction. Which features of the input direct that choice? Can the performer obtain them before choosing? Follow the proposed rule for an arbitrary permitted input. Establish that each step is available, that it preserves the conditions needed later and that the procedure reaches the promised result. A successful trial can suggest a rule while leaving its generality and the author's actual choice open.
 
 ##### B.5.RC:4.4.1 - Who gets to choose the result of an operation?
 
@@ -107,10 +115,22 @@ Substitute another result allowed on the **same input**. Where would the constru
 
 For a guarantee, start with a request you may make. Establish timely delivery or show how to finish without it. Can you use every permitted answer (C.39.SA §4.3)?
 
-* **Before asking**, what permits an unsuitable answer? Change the request to exclude the whole family that fails for that reason. Check authority, feasibility and every remaining answer against the original task.
-* **After receiving**, what does even an unsuitable answer give you? Look for an operation that preserves the required properties while changing the choice the service made. Can you reach a suitable result from **each** possible starting point? To find what else to keep, work backward from the completed construction. What could you recover from it that the service may discard?
+If you can choose how to ask, fix one way to form the request from what the sender will know. For each reply as the recipient will see it, collect the original tasks that could have produced it. Split this group only by other information the recipient will still have. Can you give the recipient a procedure that works for every task left in each group? Test every permitted form of the reply. A failed group rules out that way of asking with those resources. Another way of asking can change which tasks are grouped together (§5.1).
 
-You can change both request and conversion. Try changing the original input while keeping everything the recipient sees the same. Would one continuation still work throughout the group (C.39 §4.3.4)? If a change swaps the required answers, look for a distinction you could save **before** the reply that lets the recipient undo the swap (§5.1). Check sufficiency by constructing the result.
+* **Before asking**, what permits an unsuitable answer? Change the request to exclude the whole family that fails for that reason. Check authority, feasibility and every remaining answer against the original task.
+* **After receiving**, what does even an unsuitable answer give you? Look for an operation that preserves the required properties while changing the choice the service made. Can you reach a suitable result from **each** possible starting point? You can change both the request and the conversion.
+
+**Can we recover all the results from one?** Look for a change that preserves the defining conditions and takes one permitted result to another. Can the recipient perform it with what remains? For two results, retaining the reply and applying a known operation that exchanges them gives both from either. For a finite family of reusable results with decidable equality and a finite list of single-input transformations with decidable applicability and definite outputs, start with the reply. Apply each transformation to each newly obtained result, retaining only new results. This stops because each result needs processing once. A first missing result along any sequence would have been obtained when we processed its predecessor. The collection therefore contains everything reachable by these transformations. Does it exhaust the required family from every permitted start? Where operations consume their inputs, check that one execution can supply the required collection (§4.3).
+
+**What must we prepare before the reply?** Suppose one choice of extra inputs has to serve a finite list of possible replies, all distinguishable in time to choose how to finish. The preparation leaves the possible replies unchanged. Under the conditions in §4.3, find the alternative sets of additions for each reply. If one reply has no sets, that reply defeats the guarantee. Otherwise take one set for each reply and form the union, trying every combination. Again drop duplicates and strict supersets. Any preparation that works must contain one sufficient set for each reply, hence one of these unions. Covering a union suffices because the recipient can choose the corresponding construction on receiving the reply (§5.2).
+
+When the recipient must choose a step before distinguishing the replies, group the possible replies by what the recipient will know at that step. For each group find a single action that leaves a way to finish throughout the group. Check the choices together. If later the same person or a successor cannot tell which earlier path was taken, use one instruction wherever their information is the same. The availability of a different construction for each reply alone leaves this open ([C.39.SA §4.3](https://fpf.tools/C.39.SA:4.3)).
+
+**Can we count on finishing if we try again?** Suppose the list of situations is finite, the performer knows which situation holds at each step and each situation records everything that affects success, available steps and possible outcomes. Each offered step finishes and has at least one possible outcome. Mark the situations in which the required result is already in hand. In each round add those in which the performer can choose a step whose every allowed outcome was marked before this round. Keep such a step. Where the method dictates the step, test that step with all its possible outcomes.
+
+Following the recorded steps decreases the round number until the job is complete. Count finished situations as round zero. The first round in which we can mark a situation gives the fewest steps we can promise in the worst case. A shorter guarantee would have to start with a step that already qualified in an earlier round. When no new mark is possible, every step from an unmarked situation can leave us in one. We can get stuck or keep missing the result indefinitely if those choices remain possible. Include any limit on repetition or remaining time in the situation before drawing that conclusion (§5.1).
+
+**What do we have to keep before we ask?** Hold the reply and everything else the recipient can use fixed. Which original inputs could have led here? If no single continuation works throughout that group, some earlier distinction must survive or the request must change. To find a useful distinction, try recovering from a completed solution a quantity that would let you perform the missing operation. If the recipient can extract it from any solution, a way to construct a solution would also give a way to obtain that quantity. Now try the converse. Can you obtain that quantity before asking and use it with any reply to finish? For a choice that reverses when the input is reversed, look for a property observable in advance that singles out the required result among the alternatives. To check what to retain when other information will arrive later, [work out the rule each message must convey](https://fpf.tools/C.39:4.3.4.13).
 
 Separate any operation you devised from what the description supplied. Did the request prescribe this reply or did the supplier select it? Recover the actual request, available alternatives, selection rule and evidence of the choice (A.3.1.MR §4.2.1). Then follow the reply into the operation that used it. If the job permits occasional failure, assess the proposed procedure against that allowance.
 
@@ -135,7 +155,7 @@ An explanation to a collaborator should let them continue from the recovered res
 
 A reader has two distinct points A and B in the Euclidean plane and needs an equilateral triangle on side AB. The description says to draw two circles, each centred at an endpoint and passing through the other endpoint, and use an intersection as the third vertex.
 
-The reader recovers three operations: draw a circle with the given centre and radius; select a common point of the two circles; join two given points by a segment. The third vertex requires both circles. The final triangle requires that vertex together with A and B. The two circles share the segment length AB as radius.
+The reader recovers three operations: draw a circle with the given centre and radius; select a common point of the two circles; join two given points by a segment. Finding the third vertex requires both circles. Joining two points by a segment requires both points at once. Drawing the first segment leaves its endpoints available (§4.3). The final triangle requires that vertex together with A and B. The two circles share the segment length AB as radius.
 
 For a small case, place A at (0,0) and B at (2,0). The circles have equations x²+y²=4 and (x−2)²+y²=4. Subtracting gives x=1, and substitution gives y²=3. Thus the two common points are (1,√3) and (1,−√3). Selecting C=(1,√3) supplies the vertex above AB. Joining A to C and B to C completes the construction.
 
@@ -145,21 +165,29 @@ To see why the same two-circle construction works for any two distinct endpoints
 
 **Who chooses the vertex in this example?** A geometry service receives the two endpoints and returns either third vertex C. We need both. Calling twice can give C twice. Both vertices lie on the perpendicular bisector of AB, equally far from its midpoint M on opposite sides. Continue CM past M by the same length. The other vertex is `2M − C`. One reply and the midpoint suffice.
 
-With only C, compare the side from (0,0) to (2,0) with that from (0,2√3) to (2,2√3). Either can yield (1,√3). The missing vertices are (1,−√3) and (1,3√3) respectively. The recipient cannot always recover the pair. Any information that does suffice with C must also let the recipient recover M, the midpoint of that pair.
+Suppose the recipient keeps each answer but has no construction operations beyond asking for another vertex. If the service must give different answers on successive calls for this side, having one answer puts us one call from completion. From the start, two calls suffice and one cannot. If the service may keep repeating its answer, having one answer still allows a return to the same situation. No number of calls suffices for a guarantee (§4.4.1).
 
-**Now require the vertex on the left going from A to B.** Reverse A and B. The service may send the same C, and M stays fixed. The required vertex switches. Even the complete pair loses the direction we now need.
+Restore the geometric operations. What if the recipient gets only the coordinates of C? Compare the side from (0,0) to (2,0) with that from (0,2√3) to (2,2√3). Either can yield (1,√3). The missing vertices are (1,−√3) and (1,3√3) respectively. The recipient cannot always recover the pair. Any information that does suffice with C must also let the recipient recover M, the midpoint of that pair.
+
+Change what the sender may ask (§4.4.1). Both parties know the two possible sides, but only the sender knows which one the order concerns. The service’s reply is the only communication to the recipient. The sender may now ask about a translated side. Leave the first side alone and move the second four units to the right. Either answer for the first has x = 1 and either answer for the second has x = 5. The recipient sees only the reply. For x = 5, shift it back four units. The original side is now known in either case. Use its midpoint to recover the other vertex. This construction relies on knowing the two possibilities and agreeing on the requests in advance.
+
+**Now return to sending the original endpoints.** The recipient now retains the midpoint M and receives C for that original side. Allow any two distinct endpoints and require the vertex on the left going from A to B. Reverse A and B. The service may send the same C, and M stays fixed. The required vertex switches. Even the complete pair loses the direction we now need.
 
 One additional yes or no suffices, even if recorded before calling. With shared oriented axes and exact comparisons, turn the arrow AB a quarter turn to the left. Does it point up, or right if horizontal? Save that answer. The two arrows from M to the possible vertices point in opposite directions. Exactly one matches the saved answer. Use C if MC matches and `2M − C` otherwise.
 
-**Back to the method.** A change that defeats recovery can suggest the operation to add. Here reversing the input shows what must be distinguished. Reversing the arrow from the midpoint constructs the other answer.
+**Back to the method.** A change that defeats recovery can suggest the operation to add. Here reversing the input shows what must be distinguished. Reversing the arrow from the midpoint constructs the other answer. The service decides which vertex we see. The retained direction lets us choose which vertex we use (§4.4.1).
 
 #### B.5.RC:5.2 - Recovering a display-stand assembly design
 
 A team receives a drawing of a display stand and a base, upright and panel. The organizer wants a stand made to the drawing and asks whether its complete packed kit meets a 10 kg carrying limit. The drawing shows how to join the upright to the base and attach the panel to the mounted upright. Each operation requires matching fittings.
 
-Work back from the mounted panel. It requires a compatible panel and an upright already connected to the base. Work forward on the supplied parts. The base and upright fit, but the supplied panel has a different fitting. That prevents assembly with this set. If the drawing specifies a particular panel, obtain the matching specified part. If the organizer permits alternatives, a compatible panel or an adapter may also be considered. An adapter adds a part and a joint. Check each changed connection and any load requirement it affects under the proposed arrangement.
+Work back from the mounted panel. It requires a compatible panel and an upright already connected to the base. Work forward on the supplied parts. The base and upright fit, but the supplied panel has a different fitting. That prevents assembly with this set. If the drawing specifies a particular panel, obtain the matching specified part. If the organizer permits alternatives, a compatible panel or an adapter may also be considered. Two panels can fit the same upright yet put different loads on its base. An adapter adds a part and a joint. Check each changed connection and any load requirement it affects under the proposed arrangement.
 
 Suppose the specified panel arrives and its fittings match. The team can now give the assembly sequence. For the carrying decision, identify everything that must travel together. Suppose the verified upper bounds for the base, upright, replacement panel, fittings and case sum to 9.5 kg and cover the complete kit. This establishes the mass requirement before packing, even if the exact packed mass is unknown. A request confined to how the parts connect can end with the sequence. Delivery of an assembled stand still requires someone to assemble and deliver it.
+
+**Change the supply agreement.** The organizer now accepts either of two panels. The supplier sends one. The crew must pack the adapters before learning which panel will arrive. Either panel fits with a universal adapter. Each also fits with its own dedicated adapter. These are the only ways to fit the parts. Assume all three adapter designs meet the load requirement, all kits under consideration meet the carrying limit, and the crew can recognize the panel before fitting.
+
+For each panel, either the universal adapter or its own adapter suffices. Combining the lists for both panels gives two ways to pack with nothing to spare. Take the universal adapter alone or both dedicated adapters (§§4.3, 4.4.1). Now suppose the crew must permanently fit exactly one adapter before seeing the panel. Packing both dedicated adapters no longer solves the problem. Only the universal one can be fitted in advance with a guarantee of success.
 
 ### B.5.RC:6 - Bias-Annotation
 
@@ -206,15 +234,17 @@ The method follows the construction's dependency structure. One intermediate obj
 
 Construction and reasoning about properties remain connected. In the triangle case, the construction creates a common point and the circle properties establish equal sides. In the stand case, fitting conditions permit assembly, while load and carrying requirements can lead to design revision. This relation warrants cooperating methods for construction recovery and argument recovery.
 
-B.5 coordinates these contributions within inquiry. C.39 develops a missing method, C.29.2 develops a computational formulation, and A.6.3.RT prepares an operative expression. Their results can supply a missing step here.
+B.5 coordinates these contributions within inquiry. C.39.INV develops a missing operation from the effect needed and the means at hand. C.29.2 develops a computational formulation, and A.6.3.RT prepares an operative expression.
 
 ### B.5.RC:11 - SoTA-Echoing
 
 **Constructive and propositional accounts.** Rodin's [One Mathematic(s) or Many? Foundations of Mathematics in Today's Mathematical Practice](https://arxiv.org/html/2301.08131v1), especially its discussion of Euclid's operations and problems, treats object-forming procedures and reasoning about their properties as connected contributions to mathematical practice. This pattern adopts that connection in :4.2–:4.5. It leaves the choice of mathematical foundations to the account being used. A propositional existence result remains sufficient when that is the required result; obtaining an instance calls for the corresponding construction.
 
-**Problem reduction.** Rodin's [Kolmogorov's Calculus of Problems and Its Legacy](https://philomatica.org/wp-content/uploads/2023/07/kolmoeng.pdf), in the 2023 author manuscript's discussion of reductions among problems, supplies an earlier account of solving one problem through solutions to others. The present method uses that idea for prerequisite recovery, including joint and alternative contributions. It does not require the reader to adopt intuitionistic logic for every subject.
+**Which problem can we solve by solving another?** Adapt the direction of reduction in Rodin's [*Kolmogorov's Calculus of Problems and Its Legacy*, §2.1, pp. 6–7](https://philomatica.org/wp-content/uploads/2023/07/kolmoeng.pdf) (2023 manuscript). Even if the two existence claims imply one another, the recipient may need an operation to obtain one solution from the other. Recover that operation at each dependency (§4.3).
 
-**One call, several possible replies.** In [*Weihrauch Complexity in Computable Analysis*, Definition 3.1 and Figure 1](https://arxiv.org/pdf/1707.03202#page=8), Vasco Brattka, Guido Gherardi and Arno Pauly distinguish two ways to solve a computational problem with one use of another. The computation that turns the reply into a solution may have access to the original input. In the strong version it receives only the reply. The construction must work with any function that maps each valid input representation to a representation of a permitted answer (a *realizer*). In [*Guarded commands, non-determinacy and formal derivation of programs*, §3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html), Edsger W. Dijkstra derives requirements for proper termination with the desired result under any enabled choice. Section 4.4.1 draws on both arguments. Its questions about delivery, authority to alter a request and the information available to the recipient concern the actual arrangement of work. The triangle example fixes what the service receives. Its counterexample concerns that arrangement, leaving other encodings of a request open.
+**One call, several possible replies.** In [*Weihrauch Complexity in Computable Analysis*, Definition 3.1 and Figure 1](https://arxiv.org/pdf/1707.03202#page=8), Vasco Brattka, Guido Gherardi and Arno Pauly distinguish two ways to solve a computational problem with one use of another. The first computation prepares the query. The computation that turns the reply into a solution may have access to the original input. In the strong version it receives only the reply. The construction must work with any function that maps each valid input representation to a representation of a permitted answer (a *realizer*). We adapt the two tests in §4.4.1. A failure with one request can suggest a different one (§5.1). The triangle construction assumes exact comparisons where stated. It makes no general computability claim about arbitrary real coordinates.
+
+**What could go wrong on repetition?** In [*Guarded commands, non-determinacy and formal derivation of programs*, §3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html), Edsger W. Dijkstra derives requirements for proper termination with the desired result under any enabled choice. Adapt the bound on repetitions in §3.3. In §4.4.1 the performer may also choose the step before the service chooses an outcome. A successful trial can conceal an endless series of failures. Examining the possible outcomes takes additional work when a guarantee matters.
 
 **Recovering a construction.** For a compressed account, work back from what the recipient must construct to the prerequisites that must hold together. Work forward through the permitted results of the operations (§§4.3–4.4). A supplier may settle a prerequisite yet leave the recipient unable to continue with some replies. Use the later operation to decide how to narrow the request or transform the reply (§4.4.1). If the source already supplies an executable construction the reader understands, use it directly.
 
@@ -227,7 +257,7 @@ Reconsider this method when another supplies the missing operation more reliably
 - **B.5.MPC:** uses recovered constructions while connecting physical, mathematical and computational reasoning.
 - **A.6.3.RT:** helps change the representation when the inspector needs another operation on the recovered construction. A.6.3.RT.OE supports making an expression under an available notation.
 - **C.29.1 and C.29.2:** supply mathematical result transfer and computational formulation when those are the missing constructions.
-- **C.39:** develops a missing way of working from the localized problem.
+- **C.39 and C.39.INV:** supply search and invention where recovery exposes a missing operation.
 - **C.11.DUA:** selects the additional checking or information worth obtaining for the intended use.
 
 ### B.5.RC:End

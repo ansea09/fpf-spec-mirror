@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 118544
-line_end: 118722
+line_start: 128341
+line_end: 128519
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -73,7 +73,7 @@ Publish the architectural decisions realized by this language and the reasons ne
 
 Keep chronology, superseded decisions, review correspondence and release logs in the corresponding project's documentation. E.9 develops and records a substantive decision; a decision record is not historical by its kind. The public account retains the operative choice and its useful grounds.
 
-An existing Method may be explained in its pattern or in the Reference of the whole it serves. If readers need several Methods together, show what each contributes to the decision, how to choose a sufficient combination and where one needs another’s result. Keep that reasoning available when a course also teaches the choice.
+Use the Reference to explain how a Method serves the whole. When practitioners choose a Method in its own right for a recurring task, give it a full pattern ([E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5)). The Reference can include that pattern or point to it. If readers need several Methods together, show what each contributes to the decision, how to choose a sufficient combination and where one needs another’s result. Keep that reasoning available when a course also teaches the choice.
 
 ##### E.11.DSG:4.1.2 - Make current decisions understandable and revisable
 
@@ -88,7 +88,7 @@ For a decision needed to understand, combine or revise the language, make these 
 3. **Grounds and alternatives.** Why is this arrangement useful under those conditions? Compare the serious alternatives that could change the choice, with their sources and limits. An unexplained preference or reference to an inaccessible DRR supplies no rationale.
 4. **Consequences and revision.** What can readers obtain with this arrangement, what does it cost or leave unresolved, and which Methods or connections depend on it? Explain what changed condition would justify reconsideration and what related claims would then need examination.
 
-These are substantive questions, not four mandatory subheadings or a demand for one ADR file per decision. Use connected prose, a comparison table, a diagram or a developed case as the question requires.
+Answer these questions together in prose, a comparison table or a diagram. Keep the grounds for the architectural choice available without the cases that illustrate its use. The questions can share a passage. Each decision need not have its own ADR.
 
 Section titles should name the architectural issue or choice; E.11.PFP:4.7 supplies the framework-wide content functions, and section 4.2.1 supplies the addresses. Keep a shared premise once and return to it from the decisions that use it. The reader should not have to assemble the whole from repeated miniature forms.
 
@@ -138,7 +138,7 @@ Add a DPF product series' or edition's state, field promise, detailed locator, a
 
 State a boundary shared by the entries once at Reference or section level. Do not repeat empty fields or turn ordinary architectural decisions into pattern-index entries. Use section addresses for the account. If the publication also carries declared E.8 patterns, retain their distinct entries and full bodies under E.11.PFP.
 
-**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. Which choice must they make first? Can they tell how and why from that entry? If the entry gives a decision without its grounds, restore the reasoning. A case can supply it. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
+**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. Which choice must they make first? Can they tell how and why from that entry? If the entry gives a decision without its grounds, restore the reasoning. Try to make the choice without the worked cases. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
 
 At Reference level, state whose information need is served, how the publication is presented and made available, how readers return to its sources, and where later review or retirement is decided. Future revision or continued availability requires a separate commitment.
 
@@ -184,7 +184,7 @@ Recommendation, alternative, dependency, compatibility, and co-listing remain se
 
 What must the reader be able to decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, check the selected resources against that result and the sufficiency rule. If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
 
-To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. For a shorter entry, start again with the practitioner’s question, including a changed condition where adaptation matters. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
+To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. Before shortening an entry, work back from each decision a practitioner must make, including a change of course. Which difference would lead to another choice? Locate where the reader could notice it, including cues in ordinary work. Remove the proposed material together. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
 
 Call the combination **minimal under inclusion** if no proper subset suffices. Single deletions settle that question when sufficiency is monotone under adding eligible items. Then any sufficient proper subset would fit inside a sufficient set obtained by deleting just one item. Otherwise a smaller subset may work even though every single deletion fails. An engagement can accept either a trio or a solo and decline a duo. To claim the **smallest** combination, give the size criterion and establish that no smaller in-scope combination, including an alternative outside this set, suffices.
 

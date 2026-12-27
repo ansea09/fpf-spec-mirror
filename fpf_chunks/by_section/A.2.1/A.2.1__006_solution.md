@@ -6,12 +6,12 @@ section_id: "A.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:4 — Solution"
-line_start: 5581
-line_end: 5721
+line_start: 5820
+line_end: 5925
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -48,43 +48,13 @@ The `HolderSystemSlot` and `AssignedSystemRoleKindSlot` names are declaration-lo
 
 #### A.2.1:4.1 - Simple Direct Species
 
-A simple species has only the two common participants:
-
-```text
-JournalReviewAssignmentRelation <: U.SystemRoleAssignment
-
-RelationSignature:
-  HolderSystemSlot: U.System, U.EntityRef
-  AssignedSystemRoleKindSlot: JournalReviewSystemRoleKindDomain, ByValue
-
-predicate:
-  the admitted holder is selected to supply the contribution denoted by
-  the assigned system-role kind under JournalReview assignment conditions
-
-applicability:
-  JournalReview-2026 assignment episodes
-```
-
-`JournalReviewSystemRoleKindDomain` is the local C.3 domain defined by A.2. Check the contribution too. A circulation role can have a stable membership rule and still fail the journal’s requirement for a review function.
+When the holder and assigned kind exhaust the participants, establish what selects this system to supply the contribution in the kind’s definition. A stable test for membership alone leaves selection open. Could two appointments still differ? If so, use §4.2 ([§5.5](https://fpf.tools/A.2.1:5.5)).
 
 #### A.2.1:4.2 - A Stronger Species Retains Its Real Participants
 
-When an appointment, organizational position, installation locus, or work commission changes the predicate or occurrence identity, the domain species declares that participant. For example, conditional on a domain pattern already admitting `ProjectReviewCommission` and its appointment predicate:
+Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Use the appointment or installation rule to find the difference. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](https://fpf.tools/A.2.1:5.3) and [5.5](https://fpf.tools/A.2.1:5.5)).
 
-```text
-ProjectReviewAppointmentAssignment <: U.SystemRoleAssignment
-
-RelationSignature:
-  HolderSystemSlot: U.System, U.EntityRef
-  AssignedSystemRoleKindSlot: ProjectReviewSystemRoleKindDomain, ByValue
-  ReviewCommissionSlot: ProjectReviewCommission, U.EntityRef
-
-predicate:
-  the holder is appointed under the identified commission to supply the
-  contribution denoted by the assigned system-role kind
-```
-
-The commission is a participant because this admitted species makes it one. A decision episteme, roster row, or evidence item about the appointment is not thereby the commission or another participant.
+The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Check separately whether the record itself plays any part in constituting the assignment.
 
 If no current pattern admits the proposed participant kind or direct predicate, return `A.6.RCD missing-governor` for that specialized assignment. Do not hide the gap in an optional field.
 
@@ -96,7 +66,7 @@ A reference field ending in `...SystemRoleAssignmentRef` uses `U.RelationRef con
 
 An assignment assertion or occurrence description can state `assignmentInterval` with a temporal reference, start, end or explicit open end, and continuity claim. A later assertion may close an open interval while referring to the same world-side occurrence when obtaining was uninterrupted. Changed claim content is separately identified under C.2.1.
 
-A gap in evidence establishes neither continuity nor a split. Retain what the remaining evidence settles. Where it leaves the predicate open, whether the assignment obtained remains `unknown`.
+A gap in evidence establishes neither continuity nor a split. Retain what the remaining evidence settles. Where it leaves the predicate open, whether the assignment obtained remains `unknown`. Seek evidence of what kept the assignment in force or ended it during the gap ([§5.2](https://fpf.tools/A.2.1:5.2)).
 
 Keep ordinary interval content here. When a positive temporal aspect itself becomes a relied-on object—its temporal reference, validity or currentness window, duration, cadence, rhythm, or interval structure—use `C.27.TA` for that aspect and keep the assignment occurrence separate. Use `C.27` only for the different question of whether a temporal claim is adequate.
 
@@ -104,9 +74,7 @@ Taxonomy, scheme, `KindSignature`, assertion, interval description, and selected
 
 #### A.2.1:4.4 - One Strong Occurrence, Not a Generic Duplicate
 
-If the appointment predicate holds for Alice under each of the overlapping commissions `Commission-A` and `Commission-B`, then `ReviewAssignment-A` and `ReviewAssignment-B` are two `ProjectReviewAppointmentAssignment` occurrences even when holder and `ReviewerSystemRole` match. Their commission participants and predicates distinguish them.
-
-“Alice is the reviewer” is a readable existential projection over any qualifying occurrence. It is not a third assignment occurrence. Do not create a generic two-participant assignment beside either appointment simply to support that sentence or F.6.
+For one species, different values of a required participant distinguish assignments even under one predicate, with the same holder, kind and period. A statement about the holder and kind alone can report that at least one such assignment obtains. It cannot tell us which one or how many. To find out, recover the distinguishing participants and check continuity under §4.3. Keep precise Work attribution to the actual assignment ([§5.5](https://fpf.tools/A.2.1:5.5)).
 
 Every admitted species supplies the common projection:
 
@@ -121,16 +89,11 @@ The projection does not erase additional participants or assert that another occ
 
 A C.3.2 judgment classifies one system under one local system-role kind for one signature edition and slice. An assignment occurrence relates participants under its species predicate. Either can be current without the other.
 
-An assignment can be one membership feature only when the exact local `KindSignature` explicitly cites that independently obtaining predicate. `RoboticsAssignment-1` alone establishes neither a `RoboticsEngineerSystemRole` nor an `EngineerSystemRole` membership judgment. A later `U.SubkindOf` result records monotonic implication among independently evaluated judgments; it creates no broader assignment.
+An assignment can be one membership feature only when the exact local `KindSignature` explicitly cites that independently obtaining predicate. A later `U.SubkindOf` result records monotonic implication among independently evaluated judgments; it creates no broader assignment. See [§5.1](https://fpf.tools/A.2.1:5.1).
 
 #### A.2.1:4.6 - Demand-Driven Materialization
 
-Ordinary use can stop at:
-
-```text
-During Shift-17, Robot-7 is assigned as inspector under
-MaintenanceInspectionAssignment.
-```
+For a simple claim you can stop after stating which system was assigned, in what kind and under what conditions for the period in question ([§5.1](https://fpf.tools/A.2.1:5.1)).
 
 Expose an occurrence identifier only when a receiver must distinguish episodes, cite the assignment as a participant, compare assertions, or preserve provenance. If a required participant or predicate is unresolved, state that missing basis and limit the claim. Use A.6.P to recover unclear relation meaning; return `A.6.RCD missing-governor` only when the recovered relation lacks an applicable governor. Never insert a dummy value or broaden the assigned-kind domain.
 
@@ -144,7 +107,7 @@ Expose an occurrence identifier only when a receiver must distinguish episodes, 
 | Which Method admits or organizes the Work? | `A.3`, `A.15` | Method and MethodDescription do not assign a holder. |
 | Was Work performed under this assignment? | `A.13`, `A.15.1`, `F.6` | Use A.13 to identify the actual performer and A.15.1 to admit the dated Work independently. Because this question explicitly asks under which assignment the Work was performed, F.6 then checks that separate relation against the assignment already used by A.13. |
 | Does a decision or installation help constitute this species? | the direct domain relation and species predicate | It matters only when the admitted species says so; an episteme is not a generic participant. |
-| Is the holder responsible, committed, permitted, authorized, or able to access something? | the admitted direct domain predicate, `A.2.8`, `A.2.8.PER`, or `missing-governor` | Evaluate the claim about the holder using the direct predicate and its declared participants. The assignment can supply an applicability ground where specified. |
+| May I still sign off? Is the holder responsible, committed, permitted, authorized, or able to access something? | the admitted direct domain predicate, `A.2.8`, `A.2.8.PER`, or `missing-governor` | Evaluate the claim about the holder using the direct predicate and its declared participants. If the holder takes up the same role again, [does the permission name this holder, a kind or the former assignment?](https://fpf.tools/A.2.8.PER:4.2) [Is it still in force?](https://fpf.tools/A.2.8.PER:4.4) |
 | What supports use of the assignment claim? | evidence, reliance, provenance, source-use, or publication pattern | Support concerns the assertion; it does not make the relation obtain. |
 | Does a model-use structure change this receiving interpretation? | `A.1.1` plus the receiving assertion or use | It is not an optional participant of the assignment family. |
 
@@ -165,13 +128,15 @@ F.6 is needed only for a **precise assignment-bound attribution**—when the cur
 
 The projection exposes the assignment holder only for comparison with `S`; it identifies neither assignment nor performer. A missing or failed F.6 check alone leaves independently admitted Work intact; recheck an admission premise only when the same finding questions it.
 
-`SystemRoleAssignmentSlot` in F.6 accepts any admitted assignment species because its `ValueKind` is the family `U.SystemRoleAssignment`. It is not a union of a generic relation and stronger non-assignment values. `ReviewWork-A` can be attributed to `ReviewAssignment-A`, and `ReviewWork-B` to `ReviewAssignment-B`, without creating generic duplicates.
+`SystemRoleAssignmentSlot` in F.6 accepts any admitted assignment species because its `ValueKind` is the family `U.SystemRoleAssignment`. It is not a union of a generic relation and stronger non-assignment values.
 
 Assignment does not prove that Work occurred. Work and assignment have separate identity rules; whether performed Work ends an assignment depends on the species predicate. For wording such as `RoleEnactment`, establish the actual performer under A.13, including the assignment in force. Use A.15.1 to admit the dated Work independently of F.6. When the question also asks whether the performer did this work under that assignment, test `performedUnderAssignment` separately (F.6). Do not create a duplicate run-time kind or occurrence.
+
+**Which requests did the performances satisfy?** Start with the requests in force, including any for which no response arrived. For each one, establish whether it calls for a new performance, an existing result or both. Trace what actually supplied it. One performance can serve several requests when their terms allow it. If they require separate performances, can you match each request to a qualifying occurrence without using one twice? For a finite list with one performance due per request and eligibility decided per pair, try [matching requests to occurrences](https://fpf.tools/C.32.MWA.PP:4.7.1). If sharing is restricted to certain groups, test the permitted groupings together. A successful match establishes possible coverage. Failure rules it out only if the search covers all eligible occurrences and pairings or otherwise excludes every completion. Use the performance history to establish [which request each occurrence actually served](https://fpf.tools/A.2.1:5.5). Distinguish [performance under an assignment](https://fpf.tools/F.6:4.2), [fulfilment of an order](https://fpf.tools/A.15.1:12) and [fulfilment of a plan item](https://fpf.tools/A.15.2:4.5).
 
 #### A.2.1:4.9 - Source Context Shorthand
 
 `Holder#Role:Context@Window` is source notation, not the assignment ontology. Apply E.10.ROLE to recover the system-role kind or another meaning. Recover the object denoted by `Context` and its direct relation separately. It can be an actual system or Work locus, a claim scope, or a selected `BoundedModelUseStructure`; these have different kinds and uses.
 
-If one assignment species depends on a structure or locus, its direct pattern declares that participant and stronger identity law. Otherwise keep the recovered object in the receiving assertion or use; never invent a generic context participant.
+If one assignment species depends on a structure or locus, its direct pattern declares that participant and stronger identity law. Otherwise keep the recovered object in the receiving assertion or use; never invent a generic context participant. To check who set the terms used in an exchange and what the receiver took them to mean, trace each distinction across the boundary ([A.1.1 §4.6](https://fpf.tools/A.1.1:4.6), [§5.4 below](https://fpf.tools/A.2.1:5.4)).
 

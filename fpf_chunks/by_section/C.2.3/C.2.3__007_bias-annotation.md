@@ -6,12 +6,12 @@ section_id: "C.2.3:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__007_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:6 — Bias-Annotation"
-line_start: 56850
-line_end: 56853
+line_start: 59151
+line_end: 59154
 dependencies:
   - "A.16"
   - "A.18"

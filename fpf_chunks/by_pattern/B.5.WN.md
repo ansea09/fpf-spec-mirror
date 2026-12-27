@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.WN.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
-line_start: 49933
-line_end: 50182
+line_start: 51743
+line_end: 52030
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -60,7 +60,7 @@ The opposite repair also fails: demanding a polished, correctly classified perma
 
 ### B.5.WN:4 - Solution
 
-**Recover a thought → put it in your own words → try one useful connection → follow what it changes → leave a way back.**
+**Recover a thought → put it in your own words → try a connection → check its grounds → follow what it changes → leave a way back.**
 
 Revisit any of these operations as a gap appears.
 
@@ -68,7 +68,7 @@ Revisit any of these operations as a gap appears.
 
 Begin where something is available: an observed episode, a passage, an objection to a draft, an existing question or a rough phrase. Recover enough of its context to tell what the thought concerns and why it attracted attention. If a cue no longer permits that recovery, return to the episode or source when available. Otherwise retain the uncertainty or discard the cue when no needed use depends on it.
 
-A short capture serves the interruption. Develop it while its meaning is recoverable when later work warrants retaining it. Ask what the next occasion would need to know. “Bench slow” may remind its author of a conversation today; later comparison needs the job, the observed intervals and which result was called slow. The useful repair supplies those distinctions, without expanding every cue into the same form.
+A short capture can carry you through an interruption. If the thought matters beyond it, develop the cue while you can still recover its meaning. What might the next user confuse? Which observation or relation would settle the difference? Add that much context (§5.1).
 
 Keep a simple stable place and means of addressing notes. A known capture place, a source return and compatible small units can make comparison and rearrangement routine. Start with material that matters. Processing an entire old archive is unnecessary when the present question can be developed without it.
 
@@ -76,7 +76,7 @@ Keep a simple stable place and means of addressing notes. A known capture place,
 
 Write the claim, question or conjecture in terms you can use in reasoning. Recover the source's question, conditions and contribution before drawing your inference. Where the wording fixes what was asked or agreed, copy it with the relevant context and develop your own formulation alongside it.
 
-Keep the reason with the thought. “These jobs have different total delays but equal bench occupation” needs the event choices and calculation that support it. “Delay comes from waiting” is a stronger explanation and needs another basis. Let the note retain the weaker result when that is what the material establishes.
+Keep the reason with the thought. Record the operation that let you reach a conclusion, including the limits on using it again. What had to count as one result? How did I combine the contributions to it? What part of the account remains unexplained (§5.1)? Keep the conclusion the evidence warrants even if it leaves the explanation open.
 
 Choose a unit that can participate in a later argument. Split two thoughts when each needs independent use or revision. Keep a short derivation together when separating its steps would make the inference hard to recover. One sentence, one screen and one file are possible conveniences, not definitions of a thought.
 
@@ -86,29 +86,49 @@ An unresolved question can have a stable address. Its address makes it referable
 
 What could change this thought or change because of it? Look for a use across subjects.
 
-**How do I find a question I never thought to ask?** Hide the decision in two notes reaching it. Exchange their grounds. Where the inference stops, did I have another reason, omit a premise or never obtain it?
+**How do I find a question I never thought to ask?** Put two notes that led to the same decision side by side. Cover the decision. Exchange their grounds. Where the inference stops, did I have another reason, omit a premise or never obtain it? Try going back to a difficulty the original author set aside. Which assumption made it safe to do so? If I change that assumption, what would I have to find out or do differently?
+
+**What can travel between unlike jobs?** Take a distinction that changed one answer. Where else did I treat those two things as interchangeable? Follow the result of one operation into the next. Which further condition makes that use possible? Try changing just that condition while keeping the first result. If the answer changes, I have a question to take to the second job. Use evidence from that job to answer it. If the answer stands, check whether that condition mattered or another ground sufficed.
+
+**Can a reason become a construction?** Take a step that recovered an input from a result. Choose a desired result first, keep the other inputs and use that step to propose the missing one. Run the original operation forward and check the conditions on the proposed input. If the note now gives several candidates, what lets the recipient choose a valid one? A proof that some candidate always works can still leave the choice open ([C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6)). See §5.2.
 
 **I have only one note.** Where did I stop? Try completing “I set this aside because I couldn’t …”. What would I have needed first? What could I already have done with it? File the thought where I would look for that contribution. Seek a match for the need among [other unfinished work](https://fpf.tools/C.39:4.3.4.5). A failed conjecture may leave an observation I can use. If I never wrote the thought down, what would still lead me to its source?
 
-**Rearrange by how I got the evidence.** Did one procedure hide what another revealed? Seek missing evidence at the source. Where the procedure hid it, can I borrow the other operation, supply what it needs or devise another observation? Check whether the conclusions still agree.
+**Rearrange by how I got the evidence.** Did one procedure hide what another revealed? Put the accounts back in the order of the work. At what step could the difference still be seen? Return to the source for that step. If the evidence was never obtained, can I borrow the way of observing it from the other procedure? What would I have to supply for it to work? If I cannot carry it over, ask what would come out differently under the competing explanations. [Look where the difference first matters](https://fpf.tools/C.39.INV:4.3.1). Keep the response or let it guide the choice there. Check whether the conclusions still agree. What can the new observation establish about the original occasion (§5.3)?
 
 Keep a way to recover the earlier connections and change the grouping. Try reversing the arrangement. [Two views of the same notes](https://fpf.tools/Library.Reference:7.3.3.4) may suffice. Mark what each connection contributes. “Related” could hide a premise, analogy, objection or gap. Do its conditions still hold?
 
-Who found the material, chose the pair, supplied a reason or drew the inference? To try inventing a reason, start before hearing a colleague's. To try applying theirs, start before they name a match. Reframe with B.5.QD, revise premises with B.5.RR and settle the inference by the subject method.
+**Where should I look for the missing link?** Arrange the notes by the decisions they could have changed. What reached the person choosing, and when? Try putting an event on either side of a decision while keeping what the notes establish. Would that change what I can infer? Seek a trace made where the two histories would differ. If I only need to act, check whether the same move would serve in both.
+
+**Could my choices have the same explanation?** Recover [which rivals were still in contention](https://fpf.tools/C.40:4.8.4) when each choice was made. A proposal considered earlier may already have dropped out. To test a fixed strict ranking, place each winner above everyone it actually beat. Follow those comparisons. A chain returning to its start would put a choice above itself. Without such a cycle, a finite list can be ordered by repeatedly placing first a remaining option with no remaining winner above it. If none existed, following winners backwards would revisit an option.
+
+If the notes allow several histories, keep [what links the occasions](https://fpf.tools/A.6.3.RT.OE:4.3). Test each possible history as a whole. For a ranking that would explain the choices whichever history occurred, test all the comparisons together. That stronger demand can fail even when each history separately allows a ranking (§5.5).
+
+**Which explanation did I actually use?** A fit alone cannot settle this. Find another way I could have made the choices. Where do the accounts predict different actions, or different steps on the way to the same action? What did I know at that point? Seek a trace of which difference I acted on and who suggested comparing it. [Working it out now](https://fpf.tools/A.15.8:4.2.1) may give me a new way to choose next time (§5.5).
+
+Even a ranking that fits every choice leaves a further question. [What led me to devise those options](https://fpf.tools/C.39.PAR:4.1), and what could I try changing there?
+
+**Who found the connection?** Who found the material, chose the pair, supplied a reason or drew the inference? Go back to what each could see before the move in question, including the arrangement of the notes. To try inventing a reason, start before hearing a colleague’s. If a colleague gives me a reason and puts two notes together, I can still work out for myself what follows. Can I find a use for that reason myself? Give me access to the notes before anyone selects the pair (§5.1). Reframe with B.5.QD, revise premises with B.5.RR and settle the inference by the subject method.
 
 #### B.5.WN:4.4 - Provide entries for future occasions
 
 **What would make me open the note?** Start with words or marks I used before I knew the answer. Keep the discovery at the other end. Could I pass even that entry without noticing it? [Find where I decide I know enough](https://fpf.tools/B.5.PI:4.1). Put the comparison there.
 
-At “which was faster?” bring together what counted as finishing. With comparable starts, would timing both to the same finish preserve the order? “Different definitions of completion” works as an entry once I suspect the cause ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4)).
+Try both directions. Can I get from a question I would recognise now to what I might otherwise miss? Once I suspect a cause, can I find the observations that would let me [test a different explanation](https://fpf.tools/C.39:4.3.4) (§5.1)?
 
 Use a journal for sequence, a network of notes for relations across episodes or a project file for one undertaking. Keep grounds distinct from analogies and questions. Several views of one observation still give one observation. Check the intended reader’s access. Improve the overview, notation or means of finding material when the connections become too costly to use or maintain.
+
+**What should I keep before I know what to ask?** Start with a difference I could still recover now. If I exchanged the grounds of two claims or changed which observation went with which occasion, what would that change in my reasoning? Look for a decision that still worked despite the exchange. What further report, objection or change of purpose could bring the difference out? This gives me possible questions and a reason to keep the connection (§5.5).
+
+**Can I shorten the note?** Try two earlier accounts that would leave me the same shorter note. For each later report I could receive with either account, include everything else I could learn by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together.
+
+If I want to ask **any** question about which histories remain possible, try each history in turn. Could it still have happened? Losing even one such distinction loses that question. Keeping the same possible histories suffices for every question settled by them. I still need a way to work out the answer in time. This test offers no guarantee for questions that require something I never observed. To notice such a gap, follow the contribution into the work where it would be used (§4.3).
 
 #### B.5.WN:4.5 - Develop or defer the emerging question
 
 Follow a connection while it can yield a useful next result. Ask what evidence or construction could distinguish the live possibilities. If today's choice consumes the missing premise, obtain it, choose a supported alternative or withhold the dependent conclusion.
 
-Otherwise consider deferral. In lazy evaluation, a later use can call for the work it needs. Can you still do that here? An interpretation can wait even when the chance to observe which cases a service discarded ends today. Secure that observation while you can if the intended comparison warrants it.
+Otherwise consider deferral. In lazy evaluation a later use can call for the work it needs. Can I still do that here? When could I still obtain each missing premise? Which change could take that opportunity away? A change of plan can remove the only occasion to see what would have happened under the old one. Before changing it, retain the [original forecast and its grounds](https://fpf.tools/B.3:4.8) when a later comparison will need them. A forecast preserves the prediction. If the next question requires an observation of the original work, establish whether you can still obtain it before you defer.
 
 Retain the open question, grounds and occasion for continuing. A reminder can revive an intention. An entry by meaning can surface a forgotten note in a different inquiry and suggest a question nobody intended to pursue.
 
@@ -117,6 +137,8 @@ Retain the open question, grounds and occasion for continuing. A reminder can re
 When a project or assigned question needs an answer, read that question before selecting the notes. Whose work does it concern, and which differences could change the conclusion? If it concerns a whole job, which performances contributed to its result? Two histories may fit every selected note and yield different answers. Look for the observation or argument that distinguishes them. Arrange the reasons in the order the recipient needs. A visible outline can keep the whole argument available while one passage is being written.
 
 Turn the selected material into that argument. Supply missing transitions, examine contrary material, remove repetitions and distinguish a useful example from evidence for a general claim. Composition often exposes a premise that seemed present only because the author knew the collection.
+
+If the reader must find a connection, locate the first choice the draft makes for them. Can they get the grounds in time if I withhold that choice? [Try the task before offering the comparison](https://fpf.tools/EXD.5:4.2). For my own use keep the connection with its grounds. Check [what the reader could recover together](https://fpf.tools/C.2.8:4.4) from the material they actually received.
 
 A project may develop copies or selected passages differently from the retained notes. Keep a source return where it matters; the new use need not rewrite every original formulation. Conversely, if new evidence defeats a retained claim used elsewhere, return that change to the affected reasoning. Follow the dependency rather than synchronizing every sentence merely because it was copied.
 
@@ -136,13 +158,13 @@ Assess a stronger claim with the evidence it requires. A coherent note connectio
 
 #### B.5.WN:5.1 - From a duration note to a new cross-case question
 
-A practitioner is investigating reports that a bench is slow. Job Q41 is received at 09:05 and has a usable result at 10:00; the bench is occupied from 09:30 to 10:00. Q42 is received at 11:00, occupies the bench from 11:00 to 11:30 and has a usable result at 11:30. The comparison developed in A.6.3.RT.OE distinguishes 55 versus 30 minutes until a result from equal 30-minute occupation.
+“Bench slow” brings a conversation back to mind. To compare the jobs later, the practitioner recovers which bench, which jobs, the events timed and what counted as finishing (§§4.1–4.2). Job Q41 is received at 09:05 and has a usable result at 10:00; the bench is occupied from 09:30 to 10:00. Q42 is received at 11:00, occupies the bench from 11:00 to 11:30 and has a usable result at 11:30. The comparison developed in A.6.3.RT.OE distinguishes 55 versus 30 minutes until a result from equal 30-minute occupation.
 
 A rough cue says “same bench time, different speed”. Before its context disappears, the practitioner writes a usable thought:
 
 > **Compare the same beginning and result events.** Q41 and Q42 both occupy the bench for 30 minutes. Their receipt-to-result durations differ because Q41 begins occupation 25 minutes after receipt. Establish what happened during those 25 minutes before calling them a wait.
 
-The note returns to the two jobs' observed times. An entry for “apparent speed differences” makes it available beyond a folder devoted to this bench.
+The note returns to the two jobs' observed times. An entry for “apparent speed differences” makes it available beyond a folder devoted to this bench. Starting with “Which was faster?”, I need to know where both clocks started and stopped. Once I suspect the start made the difference, I could look for the note under “Was I timing from receipt or from the start of bench use?” (§4.4). I can test the comparison by starting both clocks at receipt and stopping each at a usable result. Q42 finishes sooner after receipt. Starting both clocks when the bench becomes occupied gives a tie.
 
 Q43 later occupies the bench from 13:00 to 13:30 unsuccessfully, then from 13:50 to 14:20 successfully; its receipt is at 13:00. Time to the usable result is 80 minutes, occupation is 60 and the interval between attempts is 20. The practitioner adds:
 
@@ -154,11 +176,13 @@ In another project, all reviews are reported as completed, but the receiving com
 
 > **Which event makes a result available for its next use?** Ending the producing activity and obtaining a usable receiving result can differ. Investigate the required relation in each case; equal words such as “completed” do not establish it.
 
-This note states the practitioner's cross-case conjecture and question. Its links name the bench and review contributions and preserve their different grounds. It proposes an inquiry; it does not establish a common cause.
+The note suggests an inquiry. Its links identify the separate grounds in the bench jobs and the reviews. A common cause remains to be established.
+
+Who made the connection (§4.3)? In this account the practitioner asked whether the reviews supplied a usable result and then found the bench note. Suppose instead a colleague had put the review beside the bench note and asked “What could the recipient use?” The practitioner could still discover the mismatch between the configurations. That attempt would leave open whether the practitioner would have thought to compare the projects.
 
 Now change the review facts: all reviewers used a common valid basis and made their reports available. The recipient has yet to consult the findings by any channel. The missing-basis explanation fails in that case. The practitioner narrows the connection to the distinction between a result's availability and its use, retaining the original bench observations.
 
-The records already account for the 25-minute difference between receipt and result for Q41 and Q42. Whether the bench is generally slow requires a comparison standard and grounds that cover the jobs to which it applies. In an open inquiry the practitioner can choose the new question about reviews and leave a route back to the bench question. When a decision about the bench is due, return the supported local finding and identify what the decision still requires.
+The records already account for the 25-minute difference between receipt and result for Q41 and Q42. Whether the bench is generally slow requires a comparison standard and grounds that cover the jobs to which it applies. In an open inquiry the practitioner can choose the new question about reviews and leave a route back to the bench question. When a decision about the bench is due, return the supported local finding and identify what the decision still requires. For Q43 the practitioner marks the time covered by either attempt within the interval from receipt to the first usable result. Only the twenty minutes between attempts are left. What happened then needs its own grounds (§4.2).
 
 #### B.5.WN:5.2 - Develop an assigned explanation from mathematical notes
 
@@ -172,7 +196,7 @@ A reader asks for **every attainable total with unrestricted signs**. An assista
 
 The writer notices a new question. **Can I generate candidates without knowing which case applies?** Keep the subtraction and vary the first addend. Pair each of `sqrt(2)` and `2sqrt(2)` with its complement to `t`. If both complements were rational, their difference `sqrt(2)` would be rational. The list always contains a solution. One fixed first addend cannot suffice across all targets, since the target could equal that addend.
 
-What if the recipient needs **one guaranteed pair**? Suppose the writer can pass on exact expressions in `t`, but must choose between these two first addends knowing only an interval of positive length containing `t`. For either choice, subtract it from the interval. The resulting interval contains a rational number, so the chosen complement could be rational. Generating a sufficient list and selecting a valid member require different help. That distinction is worth keeping with the proof.
+What if the recipient needs **one guaranteed pair**? Suppose the writer can pass on exact expressions in `t`, but must choose between these two first addends knowing only an interval of positive length containing `t`. For either choice, subtract it from the interval. The resulting interval contains a rational number, so the chosen complement could be rational. Generating a sufficient list and selecting a valid member require different help. That distinction is worth keeping with the proof. In §4.3 the step of recovering an input becomes a way to construct a pair. The writer’s further question about generating a list came after the assistant supplied the split by rationality.
 
 #### B.5.WN:5.3 - Carry a developing question into operational case work
 
@@ -190,6 +214,8 @@ For the transfer question, the current manual distinguishes protocol v1, which r
 
 A signed configuration report identifies v2. At the next permitted handover, the engineer applies the manual to that configuration. It requires confirmation that the relevant receipt is absent before the proposed resend. The configuration report settles which rule applies. Evidence of what produced the duplicate and which checks the receiving arrangement requires would bear on the separate proposal to reduce manual work. The recipient can rule out the faster-worker purchase for 08:45 while those questions remain open.
 
+In the bench study the practitioner could follow several attempts at the same job. Could the service do the same here (§4.3)? For a row the analyst saw twice, the local service needs to tell two deliveries of one row from two copies already in one delivery. Suppose the only possible causes are the two we identified. Give each delivery its own number and attach that same number to all its rows. Compare the numbers on the two copies. Different numbers indicate separate deliveries. Equal numbers locate the duplication inside the delivery (§4.3). If the service kept only a total and both accounts still fit, arrange to retain those numbers on the next occasion where permitted. That observation can explain a new correction while the cause of this morning’s remains open.
+
 The ordinary case record retains the duplicate episode, the protocol question and the eventual report. It is sufficient to resume this same support case; copying those facts into a second case ledger adds no needed capability.
 
 The longer-lived note contributes a separately developed question, its grounds and its limits across the bench, review and export occasions. Making that thought available costs the formulation and maintenance of the note and entry. Use the record when it supplies the needed question. Keep the network contribution only for continuations that use it.
@@ -203,6 +229,18 @@ The note has helped construct and carry a question into work. The allowed encoun
 An operator records a replacement part, installation time and required follow-up in an existing maintenance case. The next technician can find the current state and perform the scheduled check through that case. Copying those facts into a separate personal note network supplies no identified continuation.
 
 Use the case. If several cases later expose a recurring unexplained relation, formulate that question with returns to the relevant observations. The later inquiry can justify a connected note without replacing the operational record.
+
+#### B.5.WN:5.5 - Which choice did I actually have?
+
+I chose A first and B on a later occasion. Both appear in both drafts. Did I reverse my preference? If both still competed at each choice, no single strict ranking of the same two options could put each ahead of the other. But suppose I had already dropped B before the first choice. If A and B were my only options, preferring B throughout could then explain both decisions. I look for when I dropped it and why. [Which rivals do I need to recover](https://fpf.tools/C.40:4.8.4)?
+
+Now suppose my notes say I chose between A and B on exactly one occasion. On the other, the winner stood alone. Which was the comparison? The note leaves that open. If I keep only “B may have competed” at the first choice and “A may have competed” at the second, I can mistakenly put them together. I keep [the condition linking the two occasions](https://fpf.tools/A.6.3.RT.OE:4.3). Either history allows a fixed preference. A comparison at the first meeting requires A above B. A comparison at the second requires B above A. Pooling both comparisons rules out a common ranking. My notes say they could never have occurred together (§4.3).
+
+**Did I actually use that preference?** Taking the first remaining item on the agenda might give me the same choices. What did I know before choosing? Recover the order at the decision. If B came first and was still in contention when I chose A, I can rule out taking the first item. What did I actually compare? Look for a change I made in response to a difference I noted at the time. A draft can show I considered an option yet leave open when I dropped it. Check who suggested the comparison. [Working it out now](https://fpf.tools/A.15.8:4.2.1) may give me a new way to choose next time.
+
+**What could I lose by shortening the note (§4.4)?** One meeting was online and the other in person. I know the order of the choices but have forgotten which meeting came first. A colleague can recover that order but no longer has the agendas. My original note says “I chose between A and B online. In person only the winner remained.” If instead the note placed the comparison at the meeting in person, I could still have made the same choices. Either entry shortens to “I chose between them just once.”
+
+Later I wonder whether B was still in contention when I chose A. My colleague finds that the first meeting was online. With the original note I can place the comparison at the first choice. With the other entry it would have been at the second. The short note and the colleague’s report together cannot decide between them. I needed to keep how the comparison was linked to the kind of meeting even before I thought of asking about the order. If the colleague can also recover which rivals remained, the shorter note may suffice.
 
 ### B.5.WN:6 - Bias-Annotation
 
@@ -248,13 +286,13 @@ B.5.QD develops a question from a result, B.5.RR revises dependent reasoning, an
 
 ### B.5.WN:11 - SoTA-Echoing
 
-**How can notes develop thought?** Adapt Sönke Ahrens, *How to Take Smart Notes* (revised edition, 2022), chapters 2 and 10–13. Formulate what you understand, connect it and draft to expose gaps. The appendix allows abbreviated and unresolved notes. Stable addresses leave classification open.
+**How can I get beyond what I went looking for?** We adapt Sönke Ahrens, *How to Take Smart Notes* (revised edition, 2022), chapters 2 and 10–13. Put the thought in your own words and try it in a developing argument (§§4.2, 4.6). Follow [Luhmann’s proposal](https://ckrybus.com/static/papers/luhmann1981.pdf#page=5) to seek a connection outside the heading that suggested itself. In §4.4 leave a way in for someone who does not yet suspect the answer. A title naming the finding helps someone who already does (§5.1).
 
-[Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) describe designers discovering unintended relations in sketches. In §4.3 rearrange notes to invite another reading. Whether it prompts a useful discovery remains to be seen.
+**How could a second arrangement suggest a new operation?** We adapt [Kirsh, Fig. 6](https://doi.org/10.1007/s00146-010-0272-8) on rearranging material to expose a relation and [Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) on the interplay between a new idea and a further discovery in a sketch. In §4.3 try a grouping that brings together work with different purposes. Take a distinction discovered there back to the sources. Our test in §5.3 asks whether we could carry the observation itself over. The design studies give no assurance that rearranging these notes will yield an insight.
 
 **Alternatives.** A chronological record suffices for the bench calculation (§5.1). A linked note costs work but can prompt a later comparison without recalling the bench. For the assigned question in §5.2, draft directly from the theorem and two cases. In §5.3 resume from the case record. Use the network to pursue the question across cases and establish what transfers under the changed conditions.
 
-Luhmann's 1981 account, [*Kommunikation mit Zettelkästen*](https://ckrybus.com/static/papers/luhmann1981.pdf), is a historical example of sustained practice. Andy Matuschak's [daily working log](https://notes.andymatuschak.org/Daily_working_log) and [writing strategy](https://notes.andymatuschak.org/Executable_strategy_for_writing) provide inspectable digital-practice alternatives. Their descriptions are method accounts, not controlled efficacy comparisons.
+We adapt Andy Matuschak’s [daily working log](https://notes.andymatuschak.org/Daily_working_log) for a cue worth expanding while its context is still available (§4.1). His [two routes into writing](https://notes.andymatuschak.org/Executable_strategy_for_writing) suggest different starts. Let a question emerge from connections (§4.3) or begin with an assignment and seek reasons (§4.6). These are accounts of practice. Decide which work is worth repeating by what it contributes here.
 
 **Decision and cost.** Give independently usable thoughts stable addresses and a return to source. Keep project views where arguments develop differently. Relate the work of writing and linking to the inquiry it enables. Neither note counts nor a fixed sequence of promotions decides that.
 

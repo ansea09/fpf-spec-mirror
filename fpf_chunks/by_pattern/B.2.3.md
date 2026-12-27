@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.3.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
-line_start: 47241
-line_end: 47482
+line_start: 48937
+line_end: 49184
 dependencies:
   - "A.1"
   - "A.10"
@@ -92,9 +92,15 @@ Use B.2.3 as the `U.Episteme` specialization of B.2. Reuse its existing whole, c
 
 #### B.2.3:4.1 - Reuse The B.2 Candidate And Complete Episteme Recognition
 
-Start with B.2's candidate designated as a `U.Entity`, proposed for the already admitted `U.Episteme` kind. If the candidate is given, assess it directly. When the practitioner is to construct the account, start with the conclusion the recipient needs about its subject. Trace that conclusion back to the claims that could warrant it, including any relation needed to use them together. Ask whether the relevant terms designate the same objects, populations and occasions across those claims. Two local models may give the same totals while assigning them to different individuals. A total can settle a threshold for the whole. A conclusion about which individual qualified requires the distinguishing information or another ground that settles it. If an existing account already yields the required answer, give that inference. An order to construct a new unified account calls for its own result. To build it, choose its constituent claims, the inference joining them and a scheme that preserves their intended interpretation. A source consulted in this work may supply a premise without becoming a constituent of the resulting episteme.
+Start with B.2's candidate designated as a `U.Entity`, proposed for the already admitted `U.Episteme` kind. If the candidate is given, assess it directly. To construct an account, begin with what its recipient needs to conclude. What would have to hold together, for whom, under which arrangement and when? Work back to what each source establishes. Match the designations for the subject, conditions and occasions. Conclusions about successive stages need a connection between those stages. A total can settle a threshold for the whole while leaving open which individuals qualified. Separate findings for groups need an account of their overlap before you can infer what holds for the same individuals.
 
-If the account must support later revisions, vary a premise the recipient may have to reconsider. Can two models agree on every conclusion you kept and now give different answers? Keep the distinction the revised inference needs (§5.2). To develop a method from the achievements of several schools, use C.39.SMS. An account combining their claims can still leave the practitioner without that method.
+**What is missing between the premises and the conclusion?** For a claimed deduction, keep the interpreted premises true and try to make the required conclusion false. One case allowed by those premises and meanings that does so refutes entailment. Locate the step where the argument would have to exclude it. Which fact or relation would justify that step? Obtain its grounds, state it as a condition or weaken the conclusion. Check the resulting argument from consistent premises. An unsuccessful search for a counterexample still leaves the derivation to supply.
+
+If the current account suffices, give the inference. If the commission requires a unified account, preserve the claims and the inferences that connect them under one effective interpretation. A consulted source can supply a premise without becoming a constituent. To decide whether the result is a different episteme, compare the three participants below. Failure to derive a conclusion tells you where to work, but only a change to the interpreted claim content, subject or effective reference scheme changes identity under this criterion.
+
+**What must a shorter account retain?** For each revision in scope, apply the same change to accounts that agree on everything retained. If their answers can now differ, a reader of the shorter account would receive identical inputs for different conclusions. Recover the first distinction on which those conclusions depend. For a change of control this can be who could observe what and which rule they had authority to change ([C.40 §4.2.3](https://fpf.tools/C.40:4.2.3)). To establish sufficiency, show how to obtain the required answers from what remains under every allowed revision, including combinations of changes. An account of what happened earlier still needs evidence of the rule and observations then in use ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)).
+
+To develop a method from the achievements of several schools, use C.39.SMS. An account combining their claims can still leave the practitioner without that method.
 
 For recognition, execute the A.1 criterion over that candidate, including the larger-assembly applicability and compatibility condition. Apply C.2.1 to that individual:
 
@@ -255,7 +261,7 @@ The constitution test distinguishes a new knowledge whole from a collection, a n
 
 ### B.2.3:9 - Rationale
 
-B.2 governs whole reidentification and C.2.1 governs episteme identity. A change in what one can infer under new conditions (:5.2) leaves the old conditional claim intact. Use A.6 for morphing or retargeting and A.12 and A.15.1 for the Systems doing the work.
+B.2 governs whole reidentification and C.2.1 governs episteme identity. A change in what follows under new conditions leaves the old conditional claim intact (§4.1). Use A.6 for morphing or retargeting and A.12 and A.15.1 for the Systems doing the work.
 
 ### B.2.3:10 - SoTA-Echoing
 

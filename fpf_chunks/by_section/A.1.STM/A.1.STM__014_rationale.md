@@ -6,12 +6,12 @@ section_id: "A.1.STM:12"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__014_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:12 — Rationale"
-line_start: 5036
-line_end: 5041
+line_start: 5275
+line_end: 5280
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -35,7 +35,7 @@ keywords:
 
 ### A.1.STM:12 - Rationale
 
-The account of the product's role in the extended enterprise and its use makes division of labour intelligible: it lets a participant explain how a local choice affects work or use beyond that task. The larger whole's functioning at the operating time explains what contribution the system must make together with the other parts of that whole. Requirements derived from that account constrain plausible internal construction; construction constrains the Methods and capabilities needed to obtain it. Merely naming neighbours or desired effects leaves the reason for those requirements incomplete. These dependencies explain the mantra's order. A complaint can lead back to the same grounds, while proactive examination can reveal an unanswered question before its consequences are felt. Criticism and experience explain the returns.
+The account of the product's role in the extended enterprise and its use makes division of labour intelligible: it lets a participant explain how a local choice affects work or use beyond that task. The larger whole's functioning at the operating time explains what contribution the system must make together with the other parts of that whole. A test of that contribution lets the team challenge proposed constructions. A construction in turn constrains the Methods and capabilities needed to obtain it. Merely naming neighbours or desired effects leaves the connection unexamined. These dependencies explain the mantra's order. A complaint can lead back to the same grounds, while proactive examination can reveal an unanswered question before its consequences are felt. Criticism and experience explain the returns.
 
-The same reasoning applies recursively to builders without making creation a composition relation or every builder a Work performer. Separating the product role in an extended enterprise from System identity preserves this organizing principle across different projects and before a holder exists. Separating local completion from receiving use lets a team finish bounded work without mistaking that completion for success of the whole undertaking.
+While one system operates, it can create or change another. Examine the first system as fully as the second. Creating the product establishes neither membership in it nor a particular assignment to perform Work. The product’s role in the extended enterprise can guide decisions before an actual holder exists. A builder can demonstrate a bounded capability while success in use remains to be established.
 

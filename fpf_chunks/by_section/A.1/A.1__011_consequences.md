@@ -6,12 +6,12 @@ section_id: "A.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__011_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:9 — Consequences"
-line_start: 3274
-line_end: 3289
+line_start: 3410
+line_end: 3425
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -32,6 +32,14 @@ dependencies:
   - "E.24.UK"
   - "G.11"
 keywords:
+  - "U.Discipline"
+  - "U.Episteme"
+  - "U.Method"
+  - "U.System"
+  - "U.Work"
+  - "boundary crossing"
+  - "delimitation"
+  - "identity"
 ---
 
 ### A.1:9 - Consequences

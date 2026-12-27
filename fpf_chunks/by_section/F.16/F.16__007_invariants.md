@@ -6,12 +6,12 @@ section_id: "F.16:6"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__007_invariants.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:6 — Invariants"
-line_start: 139715
-line_end: 139726
+line_start: 149619
+line_end: 149630
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ keywords:
 
 ### F.16:6 - Invariants
 
-1. **Question first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
+1. **Question first.** The reader can identify the worked claim and its practical use. For a reusable method the reader can find, independently of the example, what to do as the inputs change, which premises must still hold and why they suffice.
 2. **Actual subjects.** At the point where a general distinction affects the inference, the reader can tell which object has which type, what relates the objects and how that changes the conclusion. A separate list of types leaves this work to the reader.
 3. **Direct relations.** Identify grounds for each decisive relation. Test a proposed correspondence under F.9. Calling something a *proxy* leaves its relation to the target to establish.
 4. **Reading aids.** Distinguish resolving a necessary meaning from displaying it. No layout supplies evidence.

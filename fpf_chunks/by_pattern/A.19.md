@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
-line_start: 37770
-line_end: 38179
+line_start: 39283
+line_end: 39694
 dependencies:
   - "A.10"
   - "A.15"
@@ -249,7 +249,7 @@ Predicate identity changes when one of these semantic components changes. Wordin
 
 #### A.19:5.2 - State Spaces & Comparability
 
-> **Memory hook:** Compare only values already in the same declared space or carried into one common space through an exact coordinate mapping. Reusing a predicate also requires the same semantic predicate. If the use also claims a relation between two F.17 local senses, cite an F.9 Bridge only after its predicate obtains and state the bounded-use claim and reliance separately. If the ReferencePlane changes, cite the applicable plane relation. Scope and window remain separate in either case.
+> **Memory hook:** Compare only values already in the same declared space or carried into one common space through a declared mapping exact for the comparison at hand. Reusing a predicate also requires the same semantic predicate. If the use also claims a relation between two F.17 local senses, cite an F.9 Bridge only after its predicate obtains and state the bounded-use claim and reliance separately. If the ReferencePlane changes, cite the applicable plane relation. Scope and window remain separate in either case.
 
 This section supplies space projection, embedding, product, and two coordinate-comparability regimes. It does not perform a CPM comparison or a SelectorMechanism selection. A consumer that names a state or category cites the declared space and any predicate required by that use, then keeps its own scope, evaluation, result, evidence, and work relations.
 
@@ -268,6 +268,8 @@ For a space `CS_I` with basis `I` and a subset `S`, the projection `pi_S^I : CS_
 An embedding `iota : CS_1 -> CS_2` is point-injective and preserves every structure named by its declaration. It gives an injective slot correspondence and an injective value map for each corresponding slot. Identity maps and exact, reversible unit conversions can support an embedding when they preserve the declared Scale meaning. The declaration states its domain, image, preserved structures, and any A.19.UNM instances used.
 
 A mapping that loses distinctions on its declared domain is not an embedding. State the preserved and lost distinctions, and let each consumer decide whether that loss is admissible for its comparison, prediction, gate, or assurance use. Dropping a Coordinate is a projection; on a restricted domain it may still be point-injective if the retained Coordinates determine the dropped value. An embedding claim additionally requires the declared slot correspondence and preservation of every named structure. When the use relates two F.17 local senses and the F.9 predicate obtains, cite that Bridge and a separate bounded-use claim. A ReferencePlane change instead cites its applicable plane relation. The coordinate mapping, semantic relation, plane relation, and C.16 calibration or measurement backing remain separate.
+
+**Which comparisons survive?** Take the permitted pairs of source states. Hold both mapped states fixed. Could two compatible source pairs give different comparisons? Include changes from a strict order to a tie or to incomparability. Any disagreement prevents recovering the full relation from those two images. Otherwise use the common answer on each attainable pair. To use the target space’s own order for this, show that it gives that answer too. A weaker question may survive. A report can preserve whether each state meets a requirement while losing which of the two provides more margin ([A.19.UNM §4.4](https://fpf.tools/A.19.UNM:4.4)).
 
 ###### A.19:5.2.1.3 - Product – **Combination** `CS₁ ⊗ CS₂ = CS⊗`.
 

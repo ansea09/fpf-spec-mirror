@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:12 — Relations"
-line_start: 14111
-line_end: 14120
+line_start: 14503
+line_end: 14513
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -28,6 +28,7 @@ keywords:
 ### A.3.3.TR:12 - Relations
 
 - **A.3.3 - U.Dynamics** identifies a supplied state-and-law account and compares retained information with the prediction being attempted.
+- **[A.3.4 §4.1.1](https://fpf.tools/A.3.4:4.1.1)** reconstructs the changes compatible with earlier and later observations. **[C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)** tests how much the readings settle.
 - **A.3.3.CC** constructs the compatible configuration description from which state-change work can begin.
 - **B.5.FM** constructs a first model for the working question; **B.5.MPC** connects the physical, mathematical and computational contributions.
 - **B.5.MPC.R** revises the affected contributions when the question or conditions change.

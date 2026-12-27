@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.MR.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
-line_start: 73337
-line_end: 73527
+line_start: 76833
+line_end: 77031
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -30,7 +30,7 @@ keywords:
 
 Use this pattern with a causal model to derive what would follow from replacing a mechanism. For example, a controller changes rules, a quantity is held fixed or an action occurs at a specified event. Recover what the variables mean, change the model and derive the requested value, distribution, contrast or bound under its assumptions. Use computational help if needed. A hand calculation may suffice.
 
-**First useful move.** Point to the equation that represents the proposed change. Replace that equation and re-evaluate the variables needed for the question. If a display merely reports voltage, changing its displayed number leaves the supply equation in place. Changing the supply command replaces an input to regulation. Recalculate the delivered voltage and the current through the load. Two commands can yield the same output when the supply is at its current limit.
+**First useful move.** Point to what would receive the instruction. Which equation represents the way it acts? Replace that equation and re-evaluate the variables needed for the question. Would changing the recorded value alone have the same effect (§5.2)?
 
 Reuse an adequate derivation. Observation alone needs no replacement. To infer the effect from an observed distribution recover causal assumptions or an identification result through C.28.
 
@@ -52,11 +52,11 @@ Observing a value tells us about the mechanisms in operation. Imposing that valu
 
 **Choose the intervention and question → recover the mechanisms and input law → replace the selected mechanisms → solve the affected relations → obtain the requested consequence → return its interpretation and useful limit.**
 
-These moves form a derivation. A few equations can carry the complete result.
+*Which rule would the action change, and for how long? What would still act in the same way? What would it act on now? Which differences must we carry through to the answer?* A few equations can carry the complete result.
 
 #### C.28.MR:4.1 - Specify what is changed and what is asked
 
-Identify the target and desired result. `do(X=x)` replaces X's equation by x. For a rule give its allowed inputs, such as readings available before the command (C.28:4.10). Specify the horizon. Setting an alarm to zero now differs from holding it there for an hour with feedback.
+Identify the target and desired result. `do(X=x)` replaces X's equation by x. For a rule give its allowed inputs and establish which of them would be available at the time of action (C.28:4.10). Specify the horizon. At which events would the replacement operate? If it ends before the horizon, carry its consequences through the mechanisms that resume afterwards (§5.1).
 
 Does the question need one value, a comparison with another intervention or a comparison with ordinary behavior? For the **same historical case** first infer its underlying inputs from factual observations using the original mechanisms and observation procedure. Carry the compatible inputs or their distribution, with dependencies intact, into the alternative calculation. C.28 governs support for that counterfactual. A population mean alone may leave it open.
 
@@ -64,7 +64,7 @@ Does the question need one value, a comparison with another intervention or a co
 
 Write or recover each relevant mechanism in a form such as `X_i = f_i(parents, U)`. The function tells how the modeled quantity is determined by other modeled quantities and by U, the inputs left outside these mechanisms. Recover their domains and the joint distribution of U, or their given values for a deterministic calculation.
 
-Keep the subject interpretation with the equations. An equation's left-hand side is selected by the causal account. Algebraically rearranging `I=V/R` to `V=IR` preserves the equality but does not decide which physical component an intervention replaces. In :5.2 the supply controls V and the resistor relates V to I.
+**Which equation would the action replace?** Trace what receives the instruction and how it produces its output. Which influence would the action remove, which would it introduce, and what would still respond to the new output? Solving a relation for a different variable preserves the relation wherever the transformation is reversible. It cannot establish which mechanism determines that variable. Recover how the subject of the model works (§5.2).
 
 Preserve common inputs and their dependence. If two disturbances arise from one shared event, retain that event or their joint law when calculating both effects. A simulation must generate one compatible joint input for a case; independent resampling of its components would change the model.
 
@@ -74,17 +74,19 @@ Recover only the mechanisms needed to determine the queried consequence and thei
 
 Replace each targeted mechanism by the specified constant or function. Keep the other functions and joint input law. For randomization give the law and any dependence on existing inputs. Include changes of environment or population explicitly. State which updates or events trigger replacement (A.3.3.TR).
 
-**If the new rule acts on the proposal, keep the computation that makes it.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Check that an authorized participant can obtain N in time to change X. If asking changes the mechanism, derive the proposal under the request and follow its other effects too. What would change if the rule used that reply rather than the ordinary proposal ([C.28.CM:4.6.2](https://fpf.tools/C.28.CM:4.6.2))?
+**If the new rule acts on the proposal, keep the computation that makes it in the model.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Can an authorized participant obtain [the distinctions the rule uses](https://fpf.tools/C.28:4.10.2) in time to act? If asking changes the mechanism, derive the proposal under the request and follow its other effects too. What would change if the rule used that reply rather than the ordinary proposal ([C.28.CM:4.6.2](https://fpf.tools/C.28.CM:4.6.2))?
 
-For example, after changing which prototypes go to trial, recompute the next recommendation from the results the revised search would receive. Reclassifying past results answers a historical question. You can also apply a new admission rule to the old queue if you retained its rejected proposals and required observations. But once an earlier admission changes how later proposals are generated, the old queue no longer supplies that continuation. Keep the old proposal only where its determining conditions still hold.
+**Which earlier decisions can we reuse?** Find the first point where the two courses could diverge, including what people expect while planning ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). From there, derive each proposal from the history the new rule would produce. Include the effects of announcing a proposal even if it is later withdrawn. A retained function gives the old answer when its inputs are unchanged or the change leaves its output invariant. Otherwise recompute it. If we lack the response to a new history, carry the possible responses into §4.4.
 
-For physical interventions recover all affected mechanisms. Changing a supply command and attaching a device that forces its output can have different effects on current limits and other connections.
+A record of proposals and the evidence for admission may let us [reconsider the same proposals](https://fpf.tools/C.40:4.12.1). If a different winner supplies the starting material for the next proposal, recover [the permitted edit and what it could produce](https://fpf.tools/C.40:4.8.1). If the successor must [change the way proposals are made](https://fpf.tools/C.22.1:7.1), locate the first choice they would have to make themselves. Can they change it while they still have the means to carry it out?
+
+For a physical intervention follow the action from the point of application through all affected mechanisms. What would enforce the replacement? Would it alter a constraint, introduce another connection or change a condition the model holds fixed? Include those effects or state the narrower interpretation the calculation supports (§5.2).
 
 #### C.28.MR:4.4 - Solve what the intervention query requires
 
 For an acyclic model, evaluate the retained and replaced functions in dependency order. For a time-stepped model, propagate from its initial conditions through the selected horizon. For simultaneous equations or continuous dynamics, use the solution method and conditions appropriate to those relations.
 
-Check the transformed relations when a replacement can change existence or select among several solutions. A solver's first returned branch may leave other admitted answers. If all admitted solutions agree on the queried quantity, that agreement can answer the question. If their answers differ, retain the possible answers, derive a useful bound, or expose the condition needed to choose among them. For a guarantee over all admitted inputs, if even one has no relevant solution, return that obstruction and repair the model or question.
+Check the transformed relations when a replacement can change existence or select among several solutions. A solver's first returned branch may leave other admitted answers. When solutions exist, agreement among all admitted solutions can settle the queried quantity even if they differ elsewhere (§5.3). If their answers differ, retain the possible answers, derive a useful bound, or expose the condition needed to choose among them. For a guarantee over all admitted inputs, if even one has no relevant solution, return that obstruction and repair the model or question.
 
 For a probability claim, establish a measurable answer almost surely under the input law. Failure on a null set can leave that law determined while defeating a guarantee for every input. For a statistic alone, when solutions disagree with positive probability, check whether the requested statistic is still invariant or what rule selects a solution. A single numerical trace settles only what follows from that trace.
 
@@ -98,13 +100,17 @@ Let `Y_g(u)` be the queried output obtained with replacement g and input u. For 
 
 For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the choice. Separate computation or sampling error from uncertainty about model and parameters.
 
+**Could the difference be better determined than either outcome?** When several accounts still fit, derive the two consequences **within each account**. Keep every shared mechanism, input condition and parameter fixed across the comparison unless the intervention changes it. If either calculation leaves several solutions, establish which pairings the question and model permit. Form the contrast for each permitted pairing before bounding it across accounts.
+
+For a difference, subtracting an independent upper bound on the second outcome from a lower bound on the first gives a lower bound. To claim it as a minimum, establish that one admissible comparison attains both limits together. Try instead to show directly which outcome must be at least as large, or to bound the terms left after cancelling a shared contribution (§5.2). If the required inequality holds throughout, it can settle that part of the choice. To show the choice really can go either way, find admissible comparisons on the two sides of its boundary. Check equality according to the decision rule.
+
 #### C.28.MR:4.6 - Return the result and reopen only what changes it
 
 Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice. Use C.28 for a referenced conclusion.
 
 For a device or organization, match action to replacement and check omitted interactions that could change the answer. B.5.MPC connects physical account, mathematics, computation and observations. Seek evidence where it could change the use.
 
-Revisit only the affected derivation when parameters, scope or mechanisms change. A new event time may change the continuation, a different disturbance the joint input law. Stop at an answer or useful supported limit.
+Revisit the affected derivation when parameters, scope or mechanisms change. Has the same claim retained its grounds? A new event time may change the continuation, a different disturbance the joint input law. Return the supported consequence to [the advice that depends on it](https://fpf.tools/C.11.DUA:4.2.2). If investigation and action must both succeed, [design their order together](https://fpf.tools/C.28.IE:4.2). A common recommendation can leave a question about the mechanism open ([C.28.CM §4.5](https://fpf.tools/C.28.CM:4.5)).
 
 ### C.28.MR:5 - Archetypal Grounding
 
@@ -124,11 +130,11 @@ For `do(S=0)`, replace the second mechanism by `S=0`. The equation for H and the
 
 For a particular past episode the answer uses what was observed *in that episode*. Suppose the alarm sounded and load was unobserved. The factual mechanisms give `P(H=1 | S=1)=0.45/(0.45+0.05)=0.9`. In the alternative where the alarm was silenced at that instant, its replacement leaves H unchanged for each compatible underlying input. The probability of high load in that alternative given the original alarm is therefore 0.9. Drawing a fresh episode from the population would give 0.5. Treating the imposed silence as an observation of a naturally silent alarm would give 0.1. Each number answers a different question.
 
-All three calculations concern current load under the stated absence of an S-to-H influence at that instant. If alarm output controls subsequent cooling, a later-load query needs that later mechanism and the duration of the override.
+All three calculations concern current load under the stated absence of an S-to-H influence at that instant. If alarm output controls subsequent cooling, a later-load query needs that later mechanism and the duration of the override. Setting S to zero once lets the ordinary rule act on the next reading. Holding it at zero for an hour replaces that rule at every update in the hour. Propagate the cooling and resulting load under the chosen schedule before calculating the later alarm (§4.1).
 
 #### C.28.MR:5.2 - Change a display or a supply command
 
-An operator asks what would happen to load power if the voltage shown at the console were changed from 12 to 6. Two operations fit that wording. Locate the mechanism actually replaced and follow its consequences through the mechanisms left in force. An edit to a readout changes what the operator sees. A command to the supply can change what the load receives. The distinction tells the investigator to inspect what the interface controls before calculating either result.
+An operator asks what would happen to load power if the voltage shown at the console were changed from 12 to 6. Two operations fit that wording. Locate the mechanism actually replaced and follow its consequences through the mechanisms left in force. An edit to a readout changes what the operator sees. A command to the supply can change what the load receives. The distinction tells the investigator to inspect what the interface controls before calculating either result. In the following model, rewriting `I=V/R` as `V=IR` preserves the equality. The supply regulates V and the resistor relates V to I. The algebra alone leaves that assignment open (§4.2).
 
 Consider an ideal regulated supply and a resistive load. C is the command in volts, V the delivered voltage, D the displayed voltage, R a fixed resistance, I the load current and W its power. In the operating region being modeled,
 
@@ -140,7 +146,9 @@ Replacing the display equation by `D=6 V` leaves `V=12 V`; current and power rem
 
 Suppose the supply's current limit is now relevant. Use the revised positive-command model `V=min(C, I_max R)` with `I_max=1.5 A`. Keep the 12 V command. Load and display now give 9 V, hence 13.5 W at the load. An actual display of 12 V would call for rechecking the model or what the console reports. The 6 V command still gives 6 W. Relative to natural behavior, the calculated power reduction is now 7.5 W, instead of 18 W in the earlier operating-region model.
 
-To use this comparison for a physical supply, establish its regulation, load and limiting behavior. Editing a displayed number can be a real change to the display. The calculated effect on load current applies to a change of supply command. Establish which mechanism the interface changes and whether a controller later acts on its reading.
+**Could reducing the command from 12 to 10 V raise load power?** Suppose instead we know only that the current limit stays the same in the two calculations and lies between 1.5 and 2 A. Write `L = I_max R` in volts. In this model L lies between 9 and 12. The reduction in watts is `(min(12,L)² − min(10,L)²)/6`. Up to 10 V it is zero because the limit binds at both commands. Above 10 V it grows with L, reaching `44/6` W at 12 V. Both ends are possible if both limits are admitted. The reduction can vanish but cannot be negative. Subtracting the largest power at the lower command from the smallest at the higher one would combine incompatible limits and leave an increase looking possible (§4.5).
+
+To use this comparison for a physical supply, establish its regulation, load and limiting behavior. Editing a displayed number can be a real change to the display. The calculated effect on load current applies to a change of supply command. Establish which mechanism the interface changes and whether a controller later acts on its reading. An external device forcing the terminal voltage could change the current paths and which limits apply. Recover those connections before treating its effect as a change of command (§4.3).
 
 #### C.28.MR:5.3 - A definite intervention answer with an indefinite baseline
 
@@ -148,7 +156,7 @@ Take real-valued variables with mechanisms `X=Y` and `Y=X`. Every equal pair sat
 
 Replace the first mechanism by `X=1`. The retained equation now gives `Y=1`. That intervention consequence is determined. A difference from the baseline remains undetermined because the baseline's value or distribution has not been supplied.
 
-If the requested result is only Y under the intervention, return one. If the requested result is its change from natural behavior, return the missing baseline condition. Resolving the first question does not require inventing that condition.
+If the requested result is only Y under the intervention, return one. If the requested result is its change from natural behavior, return the missing baseline condition. Resolving the first question does not require inventing that condition. Here §4.4 requires agreement on the quantity actually asked for.
 
 ### C.28.MR:6 - Bias-Annotation
 

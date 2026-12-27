@@ -6,12 +6,12 @@ section_id: "B.4.1:13"
 section_title: "Worked Route Sets"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__014_worked-route-sets.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:13 — Worked Route Sets"
-line_start: 49227
-line_end: 49252
+line_start: 50995
+line_end: 51020
 dependencies:
   - "A.15"
   - "A.16"
@@ -36,7 +36,7 @@ keywords:
 ### B.4.1:13 - Worked Route Sets
 
 #### B.4.1:13.1 - Multi-route operator case
-**Which question does a warning justify asking?** Find out what a recipient can change now. A question about immediate action calls for the available means and authority to act. A question about the cause calls for evidence that can distinguish explanations. A question about a duty calls for the rule or undertaking, the party it covers and the circumstances that bring it into effect. One warning can prompt all three inquiries.
+**Which question does a warning justify asking?** Apply §4 to a change in the service. Which decisions can the operator justify from the observed increase alone?
 
 After a configuration change, reported latency rises. The operator can publish these three routes if the recipients need all three inquiries:
 

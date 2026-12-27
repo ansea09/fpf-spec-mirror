@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.5.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
-line_start: 57559
-line_end: 57767
+line_start: 59862
+line_end: 60070
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -74,7 +74,7 @@ Which choice matters? To establish narrowing, show what reduced a wider field. T
 
 An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 
-C.2.4 assesses how explicit this content is. Writing out the alternatives and the decision rule can improve articulation without changing closure. New evidence or a changed use can instead reopen one choice while other commitments remain fixed. Preserve the supported observations and surviving choices, then revise only the conclusions affected by the change, using A.16.2 when a publication move is needed.
+C.2.4 assesses how explicit this content is. Writing out the alternatives and the decision rule can improve articulation without changing closure. When information changes, apply the rule that fixed the choice. Does it select afresh on the new information, or give someone grounds to reconsider a decision that still stands? In the latter case, who can revise it, and when could a revision still take effect ([C.43 §4.5](https://fpf.tools/C.43:4.5))? It is possible to discover that the selected action has become infeasible while the order to perform it still binds. Preserve the supported observations and surviving commitments. Use A.16.2 when the published account needs revision.
 
 #### C.2.5:4.1 - Characteristic specification
 - **Assessed subject:** the identified episteme edition, with the candidate space, assessment scope and receiving use stated.

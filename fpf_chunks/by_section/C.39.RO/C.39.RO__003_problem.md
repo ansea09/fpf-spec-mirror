@@ -6,12 +6,12 @@ section_id: "C.39.RO:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:2 — Problem"
-line_start: 92410
-line_end: 92413
+line_start: 99319
+line_end: 99322
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -26,5 +26,5 @@ keywords:
 
 ### C.39.RO:2 - Problem
 
-Copying the correction keeps the answer for the old recording. Making every number variable can lose a fixed geometry, a permission or a physical condition the construction needs. How can I tell what to vary, how to vary it and when the same construction can tell me only why my target is out of reach?
+Repeating a past choice can fail on a new input. Varying everything can lose the relation that justified the choice. How do I recover the part that can vary, a way to choose it again and grounds for saying when no such choice can work?
 

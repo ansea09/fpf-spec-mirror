@@ -6,12 +6,12 @@ section_id: "F.12:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__005_core-idea-didactic.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:4 — Core idea (didactic)"
-line_start: 138161
-line_end: 138194
+line_start: 148023
+line_end: 148056
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,17 +51,17 @@ keywords:
 
 **Start with what would count even if nobody acted.** Find the rule or agreement that makes a promise apply to this recipient and occasion. A.2.3 supplies the content of the promise. For a claim that a particular party undertook it, establish the commitment under A.2.8. A service offer and the customer's request can differ from the terms they eventually accepted.
 
-**Choose the population before looking for delivery records.** What makes a case eligible? If it is an event in the recipient's work, look for those events, including any that went unanswered. If it is a period of service, account for the time with no activity. If the promise concerns only work actually performed, use the specified occurrences. This choice matters whenever the provider can omit a case and leave every completed job looking satisfactory. If the act of admitting a case can change what you see, use §6.1 before relying on the register. When eligibility is uncertain, §6.2 shows which facts could settle the verdict.
+**Choose the population before looking for delivery records.** What makes a case eligible? If it is an event in the recipient's work, look for those events, including any that went unanswered. If it is a period of service, account for the time with no activity. If the promise concerns only work actually performed, use the specified occurrences. This choice matters whenever the provider can omit a case and leave every completed job looking satisfactory. If admission or recording could hide a case, [trace the change before relying on the register](https://fpf.tools/F.12:6.1). When eligibility is uncertain, §6.2 shows which facts could settle the verdict.
 
 **Choose the check from the promise.** Ask which fact would settle whether the promised act occurred or the outcome held. If a record is missing, check what the terms say about that record. It may be evidence about delivery, an input to the acceptance calculation or something the provider separately promised to supply. The same record can serve all three purposes. For the outcome itself, ask how much the gap could change the result. Recover a dated evaluation Work when its performance is itself in question.
 
-**Could the recipient have chosen otherwise?** If the promise included keeping a choice open, what options did it cover (A.2.3)? What ends the right to choose? Has that happened? For the time it was in force, reconstruct what the provider had already done and could still do. At each change that could have closed an option, ask how the provider could have honoured any choice still allowed then. Start from the actual preparations. Allow different responses once the provider could tell which one to make (C.39:4.3.4). Before concluding that an option was lost, account for any other way to deliver in time.
+**Could the recipient have chosen otherwise?** If the promise included keeping a choice open, what options did it cover (A.2.3)? What ends the right to choose? Has that happened? For the time it was in force, reconstruct what the provider had already done and could still do. At each change that could have closed an option, ask how the provider could have honoured any choice still allowed then. Start from the actual preparations. Could [one rule cover all the choices](https://fpf.tools/C.39:4.3.4.14) on the information available then, including silence at the deadline? Allow different responses once the provider could tell which one to make. Before concluding that an option was lost, account for any other way to deliver in time.
 
-For example, a customer could choose collection or delivery until noon or until placing a binding order, whichever came first. At ten the supplier gave up the only delivery slot and had no other way to deliver in time. At eleven the customer placed a binding order for collection and collected the goods. The supplier completed that order but failed to keep delivery available for the last hour before the choice. Had the customer committed to collection at nine, releasing the slot at ten would have been consistent with the promise.
+If one permitted choice became impossible while the right still held, later fulfilment of the selected order cannot restore that lost option. [When did the customer commit](https://fpf.tools/F.12:9.4)?
 
-For any such finding, ask what the evidence establishes about the interval before the choice. A record of the eventual outcome alone can leave availability undecided. A better arrangement devised today matters to this finding only if the provider could actually have used it then.
+Establish what was available throughout the agreed period, including any part in which the right went unused. A better arrangement devised today matters to this finding only if the provider could actually have used it then.
 
-Use the following details as needed to justify the result:
+Recover the details this judgement requires.
 
 1. the exact **`U.PromiseContent` claim** being evaluated;
 2. the eligible case, population or period, and any delivery Work that took place;
@@ -70,7 +70,7 @@ Use the following details as needed to justify the result:
 5. the explicit **window** and population boundary;
 6. the evaluation Method and, when its performance history is claimed or consumed, the independently admitted dated evaluation Work that enacts it;
 7. the selected evaluation inputs, applied rule and result; recover the exact A.6.1 application and result binding when that identity is claimed or required by the governing rule;
-8. the acceptance rule and the result scale it declares; examples include Boolean, trichotomous, graded, `N/A`, and `Inconclusive`-including scales; and
+8. the acceptance rule, its declared result scale and any provision for uncertainty or inapplicability (§5), and
 9. the PromiseContentUse, delivery, fulfilment, measurement, evidence-use, any separately defined indicator or proxy, reliance, and status relations that connect these claims.
 
 The operation returns a value on its declared scale. A separate F.10 rule may warrant a ClauseStatus or EvidenceStatus for that result and use. If the evidence leaves the threshold open, say so. `Inconclusive` can itself be a local acceptance result when the scale provides for it.

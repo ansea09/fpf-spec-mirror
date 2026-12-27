@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.4.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
-line_start: 48861
-line_end: 49068
+line_start: 50619
+line_end: 50832
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -37,7 +37,7 @@ keywords:
 
 ### B.4:1 - **Problem Frame**
 
-The FPF is built on the **Principle of Open-Ended Evolution (P-10)**: continued use can reveal reasons to adapt a System, an episteme, a Method, or a description. Feedback matters when what is learned in one use can affect a later decision. The decision may retain the existing arrangement, change it or end a use. A rule can specify that response before the occasions it governs. The identity question is not common. The same subject may continue through a change, a successor may be identified, or later dated Work may be a distinct occurrence rather than a revision of earlier Work. Use the subject pattern to settle that distinction or retain the open continuity question while coordinating the next needed contribution.
+The FPF is built on the **Principle of Open-Ended Evolution (P-10)**: continued use can reveal reasons to adapt a System, an episteme, a Method, or a description. A proposal can already return an estimate of its consequences to the planner. Later use can disclose effects that the proposal left out. Either can lead to a revision. The decision may retain the existing arrangement, change it or end a use. A rule can specify that response before the occasions it governs. The identity question is not common. The same subject may continue through a change, a successor may be identified, or later dated Work may be a distinct occurrence rather than a revision of earlier Work. Use the subject pattern to settle that distinction or retain the open continuity question while coordinating the next needed contribution.
 
 ### B.4:2 - **Problem**
 
@@ -87,17 +87,19 @@ State authority, responsibility, permission, acceptance, or admission through it
 
 #### B.4:4.3 - Keep the four phase claims distinct
 
-Work back from the last time an authorized response could still affect the result. Who can observe what by then? Which responses remain feasible, including retaining the current way? For a guarantee, one choice must work in all cases still possible at that decision, allowing later decisions on what will be known then. If no common choice works, check first for situations with no feasible response even if identified. Change the means, timing or authority or narrow the promise for those. Elsewhere, which distinction would let the chooser respond in time? Check that participants can act together with their actual information and shared resources. Deliver any commissioned recommendation with its grounds. Obtain a decision or notify another party when required.
+**What should we change before committing to the next use?** Trace a proposed course of work to the first consequence that could defeat it. Which demands can coincide? Compare what they jointly require with what the participants can deliver in the same intervals ([B.1.6 §5](https://fpf.tools/B.1.6:5)). A shortfall even under the most favourable feasible allocation rules out the promise. To support it, construct a way of responding that respects what each participant will know and can do when the choice falls due.
+
+When could a response still affect the result? Work back to the decisions that would leave enough time for it. For each situation identify the actions that leave a feasible continuation. If a situation admits none, find the first unmet condition. Could an earlier operation supply it, or could a change in the work remove that need? For a missing operation, [match the effect needed to effects of available means](https://fpf.tools/C.39.INV:4.3). For each observation available to a chooser, retain actions that work in every situation consistent with it. For several choosers select their rules together. Do their actions fit in every jointly possible situation, with the authority and resources available? Failing that, try an earlier observation or a preparation that keeps the necessary responses open ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Return the forecast while the affected commitments can still change and project the consequences again. If the promise must change, establish who can revise it. Deliver any commissioned recommendation with its grounds. Obtain a decision or notify another party when required.
 
 To explain an actual adaptation, trace the observation or instruction used, the response chosen and its effect. Compare the relevant property or relation before and after on a common basis. A new indicator or recording practice can change the account alone. Attributing a difference to the response requires grounds for what would otherwise have happened. A new run alone cannot recover a lost fact about an earlier one.
 
-The four phases distinguish questions and results. Operation and observation can overlap. Identify the activities and dependencies needed for the transitions in question. Qualify particular Work claims under B.4:4.2.
+The four phases distinguish questions and results. Operation and observation can overlap. An estimate can already change a proposal through [internal feedback in planning](https://fpf.tools/C.43:4.1.1). Identify which activities actually supplied evidence of use and qualify particular Work claims under B.4:4.2.
 
 | Phase | Question | Output and boundary |
 | :--- | :--- | :--- |
 | **1. Operate** | How is the subject used, and under what conditions? | Identify the relevant use. A record of a reading, comparison or intervention can establish the recorded fact when its source, meaning and coverage support that conclusion. |
 | **2. Observe** | What do records, measurements, testimony, or other evidence show for the use? | Identify the observation, comparison or interpretation and who carried it out when that matters. State the observed basis, finding, hypothesis or unclear cue under the result or evidence rule, including what remains unresolved. A sufficient observation result can finish the question before a change is selected. |
-| **3. Refine** | What change, if any, does the receiving use need, and what identity relation would it have? | Retain the current way when its grounds suffice. Develop or select an alternative when the receiving decision calls for one. Establish the grounds required for its intended use, reusing applicable results and performing any needed revision or tests. State a continuity, successor, substitution, refinement or edition relation only when its endpoints exist and its conditions obtain; otherwise retain the identity question or intended treatment. A selected candidate does not establish availability for renewed use. |
+| **3. Refine** | What change, if any, does the receiving use need, and what identity relation would it have? | The current way can suffice for the present use. If seeking an improvement, identify what could be gained and what must be preserved. Work back from that gain, an unmet condition or a missing distinction to derive an alternative. Establish the grounds required for its intended use, reusing applicable results and performing any needed revision or tests. State a continuity, successor, substitution, refinement or edition relation only when its endpoints exist and its conditions obtain; otherwise retain the identity question or intended treatment. A selected candidate does not establish availability for renewed use. |
 | **4. Deploy** | How was the selected change made available for use? | Identify the deployment activity and what it established—for example, a changed or produced entity, publication, configuration, release or availability—under the rule for that fact. Acceptance, admission and later use remain separate claims. |
 
 Use the following conditions for the transitions on which the answer relies. In a design, describe what would allow each transition. In a history, establish which occurred.
@@ -109,7 +111,9 @@ Use the following conditions for the transitions on which the answer relies. In 
 
 Evidence is not a fifth phase. Evidence relations warrant the observed basis, candidate choice, transition, or renewed-use claim when a receiver relies on them. Evidence can be produced or used during several phases without duplicating those phases.
 
-When asked whether something is stable, establish what the recipient needs it to preserve or return to, over which times and permitted changes. For example, a service manager asks whether to keep an existing rule that limits deviation from a target at every review. Let $e_k$ be the deviation at review $k$. Suppose the operating conditions, available observations and feasible responses of that rule give $|e_{k+1}| \le q|e_k|+d$ for every permitted update, with $0 \le q < 1$ and $d \ge 0$. If $|e_0| \le L$ and $qL+d \le L$, the next review stays within $L$ whenever the current one does. Induction gives the requested guarantee at every review and can justify keeping the rule. Convergence to the target is a stronger question. For $d=0$ the same bound gives convergence. With persistent disturbances it can permit continued deviation. To promise a limit between reviews, establish what can happen within each interval. To say how the service actually ran, use grounds tied to its operation.
+**What must successive revisions preserve?** Must the deviation stay within a limit, tend to zero or both? Identify the conditions under which the guarantee is required to hold. Establish them at the start. From any reachable situation satisfying them, show that the rule and every permitted disturbance leave them true at the next review. Induction then covers every review. If the proof fails only in unreachable situations, include the restrictions that exclude them.
+
+Let $e_k$ be the deviation from the target at review $k$. Suppose every permitted update satisfies $|e_{k+1}| \le q|e_k|+d$ with $0 \le q < 1$ and $d \ge 0$. Starting with $|e_0| \le L$, the condition $qL+d \le L$ keeps the deviation within $L$ at every review. Repeated substitution multiplies each earlier allowance $d$ by $q$ for every further step. Summing the geometric series gives $|e_k| \le q^k|e_0|+d(1-q^k)/(1-q)$. With $d=0$ this proves convergence to the target. With $d>0$ even constant deviation $d/(1-q)$ satisfies the update bound. A promise between reviews needs [grounds for the intervening time](https://fpf.tools/B.3.4:4.2). For actual performance recover the operating evidence.
 
 #### B.4:4.4 - Connect neighbouring cycles without collapsing them
 
@@ -117,9 +121,11 @@ The Canonical Reasoning Cycle (`B.5`) can supply reasoning Work within Observe a
 
 For a cue worth publishing while its interpretation remains open, use `A.16.1` (`PreArticulationCuePack`). After stabilization, use `B.4.1` to publish possible continuations or a choice when needed. For a recurring choice see B.4.1 §20.2. A grounded action may proceed directly. A selected route may lead to Refine or another subject pattern under its entry conditions.
 
-**Will the change hide the next reason to revise it?** Compare two ways of correcting the same failure. What would prompt the next developer to reopen the choice? Follow that observation back through each proposed change. Which operations will still produce it? Who will see it and be able to change the rule in time?
+**Will the change hide the next reason to revise it?** Compare two ways of preventing the same failure. What observation would tell the next developer to revisit either one? Follow its source through each change. For an exclusion, vary the condition that justified it until the excluded option can be useful again. Trace the first operation that suppresses it. What could the developer observe by then that would differ if the exclusion still held good? If the two situations call for different decisions but leave exactly the same observations, no decision based on those observations alone can distinguish them.
 
-For example, a shop’s checker consults the approval register for each joint in a drawing. It rejects a particular joint because approval is pending. To save these checks the developers set the generator to omit every design with that joint. If submissions differ only by those omissions and the remaining verdicts stay the same, both arrangements admit the same drawings today. Tomorrow the register may admit the joint. Even with fresh demand, the checker now receives no such drawing. A successor who knows the reason for the exclusion can still miss the approval. Arrange for the register to notify the successor of approval. Or, when demand returns, have the successor resubmit a saved drawing directly to the checker. Ask for a verdict on this joint even if another fails. Use that reply to set the filter before generating designs.
+Follow the ground for exclusion back to where it can change. Obtain notice there, or preserve a way to submit the excluded option directly for reconsideration before the decision. Ask for the finding on the disputed condition if another failure could mask it. Who can use that finding to change the rule in time? A single response adequate under both conditions can remove the need to distinguish them.
+
+For example, a drawing checker rejects a joint pending approval. A generator that omits exactly the drawings using that joint gives the same accepted set today if all other verdicts stay fixed. After approval, the checker receives no such drawing even if demand returns. The developers can subscribe to approval changes or arrange for a saved drawing to reach the checker before generation resumes. They need the verdict on that joint even if another fails.
 
 **Back to development.** Compare the cost of obtaining the observation with that of enabling a different response (C.40 §4.2.4). For a claim that the revised service helped improve its own successor, trace a finding from that service to the participant who used it to change the next version. For a gain in capability compare what changes the developer can now devise, implement and test with the assistance that remains (C.43 §4.8).
 
@@ -128,7 +134,7 @@ Supply a full trace when commissioned or needed for a decision, assurance, audit
 > **Didactic Note: four practical questions**
 >
 > 1. **Operate:** What subject is operating or being used now?
-> 2. **Observe:** What has use shown, and who made the observation or interpretation when that matters?
+> 2. **Observe:** What follows from the proposal? What has use shown? Who made the estimate or observation when that matters?
 > 3. **Refine:** What warrants keeping the current way or changing it, and what would continue through a proposed change?
 > 4. **Deploy:** When a change is proposed, what would make it available for use? When reporting actual deployment or subsequent use, what establishes it?
 >

@@ -6,16 +6,17 @@ section_id: "C.41.OF:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__011_architectural-rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:10 — Architectural Rationale"
-line_start: 99657
-line_end: 99662
+line_start: 107707
+line_end: 107712
 dependencies:
   - "A.15.8"
   - "C.41"
   - "C.41.TF"
+  - "C.43"
 keywords:
 ---
 

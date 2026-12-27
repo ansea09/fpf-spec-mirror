@@ -6,12 +6,12 @@ section_id: "A.6.H:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:4 — Solution"
-line_start: 27660
-line_end: 27761
+line_start: 28915
+line_end: 29018
 dependencies:
   - "A.1"
   - "A.10"
@@ -146,6 +146,8 @@ The following recurring expressions are useful review cues:
 - *pipeline*, *workflow*, *process*, *step*, *stage* — distinguish Method, MethodDescription, WorkPlan, performed Work, order relation, and publication representation;
 - *collection*, *group*, *team*, *set* — distinguish who or what belongs under the collection's own rule, an acting system, system-role assignments, and a selected collection structure;
 - *context*, *environment*, *discipline as a whole* — name the bounded context, episteme family, community, organization, or other subject before making a boundary or nesting claim.
+
+**Who can change the arrangement?** If a team “owns” the whole, identify the decision at stake. Who can operate it, who can authorise the change and who has undertaken to keep it working? Who is answerable for the outcome, under which rule? Recover the means of control, the rule granting authority and the terms of the undertaking for the claims that matter. Identify any assignment, permission or duty of care the decision requires under its own rule. For title or custody, find what transfers each and when. Vary the holder of one while keeping the others fixed. If that is allowed and the answer changes, the other claims alone cannot settle it.
 
 When a cue occurs inside a defined term of art, retain the definition and its PatternID locator when needed. Open A.6.H only if the sentence also makes an unresolved whole, part, structure, coverage, or completion claim.
 

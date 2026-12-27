@@ -6,12 +6,12 @@ section_id: "F.14:1"
 section_title: "Intent and applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__002_intent-and-applicability.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:1 — Intent and applicability"
-line_start: 138786
-line_end: 138813
+line_start: 148688
+line_end: 148715
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -66,7 +66,7 @@ For a single expression, F.8 uses this judgement on the recovered subject and pr
 
 **What goes wrong if missed.** System-role-kind labels become capability models, status labels become system-role families, access-control labels become work-facing kinds, and every local wording difference acquires a card, sense cell, row, or identifier. The corpus then contains many near-duplicate naming objects whose apparent precision hides different kinds and uses.
 
-**What this buys.** A smaller vocabulary with stronger type separation and a way to stop early. Use no durable name, an existing designation, an alias, or a local expression whenever one suffices. Otherwise use the smallest justified durable naming object.
+**What this buys.** A smaller vocabulary with stronger type separation and a way to stop early. Use no durable name, an existing designation, an alias, or a local expression when it preserves the distinctions readers need at no greater total cost over the intended uses. Count the work of explaining it each time. Otherwise use the smallest justified durable naming object.
 
 **For one naming decision**, use F.8 with the recovered value or relation, kind, governing pattern and proposed use. Carry this sufficiency judgement into it. Revisit it if the need changes.
 

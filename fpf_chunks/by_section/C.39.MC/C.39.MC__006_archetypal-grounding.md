@@ -6,12 +6,12 @@ section_id: "C.39.MC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:5 — Archetypal Grounding"
-line_start: 93870
-line_end: 93905
+line_start: 100945
+line_end: 101002
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -57,4 +57,26 @@ An assistant retrieves a relevant review pattern and recommends sending the cand
 Keep the recommendation as a recommendation. Ask the access holder to refresh the decision-bearing fact. If access is unknown, the evidence-dependent review continuation is unknown; if access is denied, it is blocked. A permitted review of unrelated public claims may remain available if the same review Method allows that narrower result.
 
 The deciding engineer uses A.15.7 for the next action, the access holder supplies the access answer, and the permitted reviewer performs any selected review. Confidence in retrieval supplies none of those relations. If no safe narrower review is available, stop at the missing access result. No performed review or publication follows merely from the recommendation.
+
+Suppose checking the restricted evidence consumes a one-time authorisation. A public summary can be prepared later, but no one will be able to see the raw observations a second time. Before using the authorisation, the engineer and reviewer agree which distinctions a later change could demand and what the reviewer may retain. If those findings cannot be kept, they must narrow the promised follow-up or secure another authorised inspection (§§4.2–4.4).
+
+#### C.39.MC:5.4 - What should the test service do before access ends?
+
+**What can a later change rescue?** A team is selecting measurement methods. Each candidate must fit the allotted time, run on the available equipment and meet the accuracy requirement. The team can inspect candidates today. Tomorrow it may replace any one of these three tests. It will have a fresh result for the replacement alone ([§4.4.1](https://fpf.tools/C.39.MC:4.4.1)).
+
+Two methods take too long. One might still qualify if the team gets more time. For that method, find out whether it passes the other two tests. Suppose the second method also needs equipment the team lacks. You can stop checking it after the second failure. Replacing just one test leaves the other failure.
+
+**What must we tell the developer?** Here k = 1. Five messages suffice. Report that all three checks passed, name the sole failure or report multiple failures. Suppose any combination of results is possible, the developer has no other evidence of today's results and each check has an easier replacement that all candidates can pass. Today’s verdict separates a pass from any failure. Replacing the sole failed check separates that message from any other failure message. We need all five. If the developer already knows which tests failed, the need to transmit those findings disappears.
+
+**Change what one revision can do.** Suppose the only possible revision replaces the equipment and changes the time allowance together. The new tests will settle both questions. The accuracy requirement and the measured accuracy are unaffected. After a failure on time, the team can skip the old equipment test. It still needs the accuracy result if the new tests could both pass. If it had already found failures on both time and equipment, stopping there would lose the answer about accuracy. One change to a source can affect several findings.
+
+Now suppose the upper limit on a reading changes from 10 to 20. “Exceeded 10” can describe either 12 or 23. The old reading settles the new question if the measurement still applies. Repeating only the verdict loses that distinction.
+
+**When does the new method of testing matter?** A method qualifies if at least one of two machines is compatible with it and meets the time limit for that method. A trial has established compatibility with the first machine. Today one known timing result applies to both machines. If tomorrow's single replacement timing result applies to both machines, the remaining requirement is the same whether or not the second machine is compatible. You can skip its compatibility test. Now suppose tomorrow's test will give a separate timing result for each machine, even if compatibility remains unknown. If only the second is fast enough, the compatibility result you were about to discard will decide the verdict. Test the second machine today if you must cover that possibility and cannot recover the result later.
+
+**Which orders will still work?** An instrument stops at the first failure. With checks A, B and C, run ABC and CBA. We can now decide the result after dropping any one requirement. But if A and C fail and both requirements are dropped, neither run tells us whether B passed. A run starting with B would settle it. Compare [the decision about an edition](https://fpf.tools/C.39:5.11).
+
+With five checks A to E we must cover dropping up to two. Assume all combinations of results are possible, we have no other evidence, and repetitions give the same results in any order. The team can afford three runs. If all orders must be sent in advance, §4.4.1 rules this out. If we can buy a fourth run, we can send AEBCD, BEACD, CEABD and DEABC. Each of A to D comes first once. To find E ahead of the two dropped checks, take any run that starts with a retained check other than E.
+
+Suppose instead I receive each report before ordering the next run. ABCDE stops at B. I put the untested checks first. CDEAB stops at D. I have only E left to learn about. EABCD stops at B, so A, C and E all passed. I can now answer every allowed revision. Only dropping both B and D can rescue the candidate. If E had failed on that third run, we would have three known failures and no rescue. Changing when I receive the report changes what I can offer with three runs (§§4.2, 4.4.1).
 

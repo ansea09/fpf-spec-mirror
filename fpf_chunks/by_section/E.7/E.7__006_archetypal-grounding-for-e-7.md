@@ -6,12 +6,12 @@ section_id: "E.7:5"
 section_title: "Archetypal Grounding for E.7"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.7/E.7__006_archetypal-grounding-for-e-7.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
   - "E.7:5 — Archetypal Grounding for E.7"
-line_start: 109402
-line_end: 109425
+line_start: 119124
+line_end: 119159
 dependencies:
   - "E.6"
 keywords:
@@ -37,7 +37,19 @@ When you explain a rule, show which question the general type helps the practiti
 
 The engineer has examined three systems at three composition scales and used two part–whole relations. The relations tell us whose contribution to follow. The bench measurement, supply path, engine response and aircraft performance each support a different inference. For the serial number of a pump already in hand the engineer could simply read its identification.
 
-In your explanation, start with the decision and ask where the available evidence stops. What would carry the argument to the next whole, and does the reader need to go that far? See C.39.SA:4.3.
+In your explanation, identify the last inference the evidence supports. Use [C.39.SA §4.3](https://fpf.tools/C.39.SA:4.3) to establish what the reader would need for the next whole and whether the decision requires it.
 
-**How much should the reader have to work through?** Try making the judgement in the reader’s place, starting from the question with the answer still open. If a practitioner can act on an assumption the author overlooked, follow its consequences for the explanation and the rule that admitted it. Remove the illustrative detail. Which inference, correspondence or limit becomes harder to recover? Retain the help that makes a difference. Give questions for practice and feedback a separate entry when they serve a further learning purpose (E.11.PFP:4.4).
+**How much should the reader have to work through?** Set aside the demonstrations above. You can still choose what to illustrate by locating a difficult judgement in the general argument. Now return to the examples. The same observation can settle a lower bound on the proportion of stamped vessels and leave the exact proportion open. That contrast helps a reader recognise when a less demanding observation could settle their own question. Give practice and feedback a separate entry when they serve a further learning purpose (E.11.PFP:4.4).
+
+#### E.7:5.1 - Which relation tells the practitioner what to look for?
+
+**Independence of evidence.** Should a catalogue editor count two transcriptions as independent witnesses to a spelling? The editor asks the archivist to investigate. The question directs her to trace how each transcriber read the disputed name, even before she knows which letters or images survive. She learns that the second copied the name from the first. Two physical copies lead back to one reading. A photograph authenticated as showing the original line could let her read the name herself. A question about the number of copies in the collection would instead lead her to check whether two entries describe the same item.
+
+The comparison shows why independence has to be established for the particular reading. The archivist needs its actual history to decide what to cite.
+
+**Which object has the property?** Measure a museum route along its spatial course. To assess access, examine the passage along it. The automatic door is a subsystem of the entrance. A flight of stairs beyond it can still block a wheelchair. A map editor can correct the line depicting the route. To offer another route, establish access along it during visiting hours. See A.1:4.2 for the whole and its constituents, A.1:4.4 for what acts and [A.1.STM:5.6](https://fpf.tools/A.1.STM:5.6) for the architect’s decision.
+
+**Independent control.** Two heaters might have started together under either joint or separate control. Can the operator start each alone? One shared contactor with no individual adjustment rules it out. Separate switches allow it only if the control logic and supply permit it. The author holds the observed start fixed and varies which other starts the operator can arrange.
+
+**Duration of the whole.** Suppose two checks take 20 and 30 minutes. From the start of the first, completing both takes 50 minutes in immediate succession with the shorter check first and 30 with a common start. The duration of each check stayed fixed. The time of the last finish changed. If either check alone suffices, both schedules give 20 minutes to that decision. What counts as completion determines which times to compare.
 

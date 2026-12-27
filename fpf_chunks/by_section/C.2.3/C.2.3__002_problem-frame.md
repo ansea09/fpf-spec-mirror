@@ -6,12 +6,12 @@ section_id: "C.2.3:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:1 — Problem frame"
-line_start: 56759
-line_end: 56764
+line_start: 59056
+line_end: 59061
 dependencies:
   - "A.16"
   - "A.18"

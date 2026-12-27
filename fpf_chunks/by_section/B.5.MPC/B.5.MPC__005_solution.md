@@ -6,12 +6,12 @@ section_id: "B.5.MPC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:4 — Solution"
-line_start: 50222
-line_end: 50357
+line_start: 52070
+line_end: 52227
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -21,6 +21,7 @@ dependencies:
   - "B.3.3"
   - "B.5"
   - "B.5.4"
+  - "B.5.MPC.IC"
   - "C.11.DUA"
   - "C.16"
   - "C.29"
@@ -28,6 +29,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.39"
+  - "C.39.INV"
   - "C.40"
   - "U.Dynamics"
 keywords:
@@ -35,59 +37,77 @@ keywords:
 
 ### B.5.MPC:4 - Solution
 
-Construct the answer by connecting the contributions it needs. For each connection, identify the supplied result, the receiving operation and the condition that makes the result usable there. Follow those meanings through the argument or construction that answers the physical question. Trace an instance when it can expose an uncertain correspondence. If the connection is missing, construct it, obtain it from a suitable contributor, or return the missing result that prevents the next move.
+Start with the physical difference the answer must resolve. At each step ask what result the next operation needs and under what conditions it can use it. Work back to what the arrangement can produce. Then follow the proposed result forward through those operations. Where a connection is in doubt, look for a change the receiving operation would have to detect. Could it leave the supplied result unchanged?
 
 The long mantra keeps the whole question available while attention moves between contributions:
 
-**Orient by the physical question → propose the relevant physical account → construct a mathematical question and its interpretation → obtain a result and, where needed, a computation → connect its execution and observations to the intended quantities → return the consequence to the physical question → choose the useful action or the next missing contribution.**
+**Which physical difference matters? → What could cause it, and how could we observe it? → Which mathematical relations express that account? → What must we still be able to tell apart? → What can we derive, and what must we compute? → How will the device or operator carry out the steps? → What physical effect or observation follows? → What can we now conclude or do, and what would we still need to find out?**
 
 The arrows recall result dependencies. They do not prescribe the order in which contributors must discover, receive or develop every contribution. A theorem, algorithm, measurement or physical mechanism can be the first available input.
 
 #### B.5.MPC:4.1 - Recover the physical difference the answer should resolve
 
-Identify the thing or situation being understood or changed. Say which difference would make an answer useful: a displacement within a stated tolerance, the possibility of coupled rotation, a capacity bound during entry, or another consequence the work needs. Include the relevant boundary and operating conditions when changing them could change the answer.
+Identify what the recipient needs to understand or change. Which differences in the physical outcome would change the answer? Establish where, when and under which operating conditions the requirement applies. If it concerns a limit, does the limit apply throughout the operation or only on completion?
 
-Then recover what is available. An engineer may have a trusted motion model but an unfamiliar command interface. A mathematician may have an odd-cycle theorem and ask which physical arrangements its obstruction describes. A room attendant may have a reliable card procedure and want to extend it to a second entrance. Enter through that available contribution and recover only the other results needed to answer the question.
+Recover what is already available. Start with a physical account, a mathematical result or an executable procedure. Work forward to the decision it could support. Then work back from the first missing condition. What would establish that condition for this arrangement? Which of the supplied results could you still use if it failed?
 
 Use B.5:4.1 when the question needs formation or revision. B.5.4 helps recognize the participants and relations of an explained concept in a concrete situation. If the receiving use is unclear, work one small consequence of the available result and ask what it would let someone decide or do. Retain a theoretical question when its answer could enable a worthwhile construction, explanation or later inquiry.
 
 #### B.5.MPC:4.2 - Propose the physical account and the observations it needs
 
-Identify the participants, interactions and configurations that could determine the requested difference. Give separately used quantities their participants and reference conditions: the robot's distance to a wall before motion, its distance afterwards and its displacement are three quantities, even though each is called a distance. Start from the arrangement and relevant subject knowledge. For a rolling robot, distinguish wheel, motor, transmission and ground contact. For gears, distinguish a contact from proximity in a drawing. For admission cards, distinguish a material card, its holder, the room boundary and the permitted transfers.
+Identify the participants, interactions and configurations that can determine the requested difference. For each quantity say whose property or relation it is, when it applies, how it is measured and what serves as the reference. Which changes of value would mean a change in the subject? Which could come from a change of reference or from the observation itself?
 
-State the applicable physical or operating rules. Explain why a rule supplies the needed relation and where it is an assumption. Wheel rotation yields a distance relation only under the chosen rolling and geometry conditions. Exclusive possession of a card supports an admission limit only when the entrance procedure connects possession to entry and return. A.3.3 helps construct configurations, retained state and allowed continuations; the subject practice supplies the laws and mechanisms those continuations use.
+Obtain the physical or operating rule for each interaction you rely on. What maintains its conditions? Distinguish a relation you have established from one you assume. Use A.3.3 to construct the configurations, retained state and allowed continuations. Obtain the governing laws and mechanisms from the subject practice.
 
-Choose a sufficient account for the question. If the physical boundary or the procedure is yours to choose, ask which change in the arrangement could change the requested result while the description of one part stays the same. For an occupancy guarantee across entrances, follow the room boundary, the transfers each entrance permits and any relation between their card stocks. For yesterday's occupancy, establish which transfers actually occurred or what the available evidence bounds. A direction or impossibility result may need less physical detail than a trajectory, speed or load calculation. Make an omitted interaction explicit when it could defeat the inference: slip changes wheel travel, a moving gear carrier changes relative rotation, and uncontrolled entry breaks the visitor-to-card association.
+**How much of the arrangement do we need?** Hold the proposed description fixed. Vary an omitted interaction or a condition outside the boundary. Could that change the answer? If so, include the difference, justify a restriction or derive a conclusion that survives the variation. For a guarantee consider every permitted continuation. For a claim about what happened, determine which continuations remain possible on the evidence. A bound can settle one question without determining the whole course of events.
 
-When observations supply an input or test a consequence, construct the relation between the sought quantity and the indication. Use C.16:5.3 and C.16:5.4 for the measurement method and model. Motor counts can indicate motor rotation under an encoder account; using them to establish travel additionally consumes the transmission and ground-contact account. If the available indication leaves different required answers possible, seek a discriminating observation or a sufficient bound. If a weaker question is useful, explain what answering it contributes and what remains open for the original use.
+When observations supply an input or test a consequence, construct the relation between the sought quantity and the indication. What does the instrument respond to directly? Work back through each intervening interaction. Use C.16.MR §4 for the measurement relation and C.16.IR §4 for what the indications can settle (C.16 §§5.3–5.4). Carry the compatible values into the decision (§4.3). Obtain a tighter bound or a further observation where the uncertainty matters. If a weaker question is useful, explain what answering it contributes and what remains open for the original use.
+
+**Are we in a position to judge agreement?** Use the model of the process to predict the quantity and the model of the measurement to interpret the reading. Compare them at the same event, allowing for any interaction with the instrument. Alternatively, use both models to predict the indication. Apply the criterion for this inquiry, with the uncertainty on both sides. If the evidence leaves both acceptable and unacceptable discrepancies possible, what further measurement would settle the comparison?
 
 Return a proposed physical account and its consequences under stated conditions. An unknown interaction or calibration is a useful missing contribution when it determines which mathematical question can be constructed.
 
 #### B.5.MPC:4.3 - Construct an interpretable mathematical question and expression
 
-Choose mathematical objects and operations that retain the distinctions needed by the physical question. State what their important elements mean. For instance, let a vertex denote one gear, an edge denote a mesh, and a colour denote the sign of rotation when viewed from one common side. A colour number has meaning through that interpretation.
+Choose mathematical objects for the participants, quantities and relations the physical account distinguishes. Specify what an admissible input represents, what each operation does to that interpretation and how to read the result. Could the same mathematical object represent several physical situations? What conclusion, if any, holds for all of them?
 
-Construct the relation that connects the physical rules to the mathematical constraints. Derive a distance per motor increment from wheel circumference and transmission ratio; derive an opposite-colour constraint from the external-contact rule; derive a count invariant from a fixed stock and its permitted transfers. C.29:4.1 supplies the general correspondence-and-return method. When an operation or a compressed representation must preserve a result, use C.29.1 to compare performing the source operation and then transferring its result with transferring the inputs and then performing the receiving operation.
+Derive the mathematical constraints from the physical rules. For each step identify what it assumes about preparation, permitted changes and observation. A necessary condition can rule out a proposal. To obtain an executable construction from a mathematical solution, show how to realise it under those same conditions. Use C.29:4.1 for correspondence and return. When an operation or a compressed representation must preserve a result, use C.29.1 to compare performing the source operation and then transferring its result with transferring the inputs and then performing the receiving operation.
 
-Try to defeat the interpretation. A wheel orientation repeats after one turn while travel accumulates. A graph of opposite-direction contacts answers a different question from one whose edges mean only “connected”. If one representation hides a difference that changes the required answer, retain the difference, restrict the cases or seek a weaker consequence.
+**Will a sequence still work?** Match the inputs and outputs at each join. For exact preservation check that the operation that leaves every input unchanged translates to the identity on the receiving side and that translating any permitted pair of successive operations gives the same operation as composing their translations. This suffices for finite strings: replace each prefix by its translation and append the next operation. Check that any other decomposition of the same operation gives the same result. For an approximation, take the full range of error at a join through the next operation. Separate tolerances for individual steps need not secure the final tolerance (§4.4).
 
-**For a choice of action, several answers may work.** Which commands meet the requirement in every case still possible at decision time? To specify the instrument, reverse the calculation. For each command derive the physical conditions under which it works. Which readings tell you in time that those conditions hold? Start with all cases compatible with the reading (C.16.IR:4.3). When the target arrives, could that too tell you something about the device? Choose a command that works for every case still possible given both and any other evidence available then. Where two command ranges overlap, find **where the instrument can switch** between them. Allow for measurement error on each side. A coarse instrument can suffice if its actual reporting boundaries fall in the right places (§5.1).
+Try to defeat the interpretation. Find two permitted histories that yield the same representation but require different answers. If you find them, no calculation on that representation alone can distinguish the answers. If you can choose the measurement, [work out when and where the histories are still distinguishable](https://fpf.tools/B.5.MPC.R:4.3). A reading sufficient for the old purpose can [come too late for the new one](https://fpf.tools/C.40.CD:5.3). Retain the missing difference, restrict the cases or derive a weaker consequence. For a choice among several acceptable actions, test the whole group below.
 
-When the question changes, keep the relation, identify the new givens and unknowns and derive the computational direction that serves the question.
+**How much must the instrument distinguish?** Start at the point of choice. What can we send or set there? For each command derive the physical conditions in which we can execute it and every allowed execution meets the requirement. For each reading recover all conditions that could have produced it ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). Include what the target itself tells you and any changes before the command takes effect. Keep the commands that work throughout that group. One suffices if we can prescribe the command. If the operator may choose its form, [preserve that choice](https://fpf.tools/B.5.MPC.IC:4.2). Without a common command, each choice on that information can fail in some compatible situation. Checking pairs alone can miss this obstruction when different pairs rely on different commands.
 
-Under a model `d = v*T` and `v = k*u`, where u is a motor command setting, positive k, u and T permit `T = d/(k*u)` for a duration question or `u = d/(k*T)` for a command question. Obtain k and the range in which the speed model applies from the physical account. The device's word “power” needs its interface meaning; u is not assumed to be physical power in watts. A resulting command outside the supported range returns a realizability question.
+**Where did we lose the choice?** Work forward from the conditions in the model. If even a known condition admits no command, revisit the physical means and the requirement. Otherwise group the conditions successively by what the instrument reports, what the computation retains and what the operator can use by the deadline. Include any other information actually available at each choice. Locate a group with no common command at the point of choice. Trace its alternatives back to where the distinction was lost and could still have been retained. A new display of the same insufficient reading cannot restore the missing fact. If the computation merged distinguishable inputs, change its state or update rule (CMP.16 §4.2). If it kept the distinction, follow the operator’s reading and access to it (NOT.1 §4.3, NOT.7 §4.2). If an early signal can guide another measurement but will disappear, [design the question and the later reading together](https://fpf.tools/A.6.3.RT.OE:4.5).
 
-For a conditional example, let u be dimensionless and let `k = 0.2 m/s`. A distance `d = 1 m` at `u = 0.5` takes `T = 10 s`. Changing the requested duration to `T = 5 s` requires `u = 1`. If the available range is `0 < u <= 0.8`, the shortest duration under this model is `1 / (0.2 * 0.8) = 6.25 s`. Returning that bound lets the requester change the deadline or seek a different realization.
+**Must we choose the form of command before the reading?** One form can work for some readings and another for the rest, yet neither may work throughout. [Work out what to report](https://fpf.tools/B.5.MPC.IC:4.3) from the decisions still open. If the sender must report before learning the target, each signal has to support a [rule for acting on the later information](https://fpf.tools/C.39:4.3.4.13). Which moves must it serve? Use the [interval construction and display test](https://fpf.tools/B.5.MPC.IC:4.5) when one measured parameter sets the range of each command (§5.1).
 
-An equality constrains quantities. A program assignment changes a stored value. Choose the givens and unknowns before constructing assignments or selecting a solver (C.29.2).
+**Can we turn the question round?** Keep the interpreted relations. Identify what the new question supplies and what it asks for. Release a former given only if it can now vary. Impose the new requirement and retain all simultaneous solutions within the physical and computational limits. Read off the possible values of the new unknown. Substituting them back checks a proposed solution. To exclude other values, show why every admissible solution must obey the restrictions you used.
 
-**Let the notation reveal a missing operation.** A table can expose mutually exclusive states and a graph a closed contact path. In an equation name the participants and units (A.6.3.RT §4.1). Keep one wheel revolution recognizable in both the transmission ratio and the circumference. Where a quantity recurs, try giving its occurrences separate indices. What makes them agree? What if they can change separately?
+If none works, which requirement may we revise? Let that quantity vary while holding the other commitments fixed. Find the values for which a complete solution exists. For one choice among finitely many settings, take each through the physical relation. Collect the revisions it would satisfy under all conditions still open at that choice. Take the union across settings we are free to prescribe. For successive decisions use a whole rule that acts on the information available at each decision in place of a setting. If a revision changes that information, work out the rules afresh. To derive the set without listing it, eliminate the other unknowns from the constraints. Establish necessity from those constraints and sufficiency by constructing an admissible setting for each retained value. Keep gaps and open ends. A bound on the set can rule out a request. Before offering the bound itself, find a solution attaining it. If none does, offer attainable terms instead. With uncertainty, respect the order of decisions above: can we secure the result without knowing in advance which conditions will hold? See [§5.1 of B.5.MPC.R](https://fpf.tools/B.5.MPC.R:5.1).
 
-For instance, suppose a counter reports position in counts from its current zero, without wraparound. Write `rᵢ = nᵢ − bᵢ`, with positions `nᵢ` and zeros `bᵢ` on one fixed axis at the same scale. To infer motion,
+An equality constrains quantities. A program assignment changes a stored value. Check the dimensions, scale, sign and range of each expression, then choose how to compute the required result (C.29.2).
+
+**Let the notation reveal a missing operation.** Which distinctions must we see together? Which relation must we follow through the calculation? Try the operation on a compound expression. Read the result back in terms of the physical participants. If the notation hides a difference, can we give another value to a feature that already carries meaning? Check whether old expressions would acquire a second reading. If the feature is already in use for another distinction, try one the notation leaves free. Can the intended user still distinguish it after combining, transforming and transmitting the expressions? See §5.1 for a change of notation that preserves an earlier convention.
+
+Choose a different representation or develop one if the operation remains hard to express. To follow a chain of interactions back to its starting point, represent the participants and their connections (§5.2). To check that every change takes an item from one state to another, lay out the mutually exclusive possibilities side by side (§5.3).
+
+When a quantity recurs, give its occurrences separate indices (A.6.3.RT §4.1). Which participant, event and reference does each concern? What would make the values equal? Derive the result before imposing equality. Which differences have to be measured, bounded or prevented, and which disappear from the answer?
+
+For readings relative to an origin, express the positions `nᵢ` and the origins `bᵢ` along one fixed axis at the same scale, without wraparound. If `rᵢ = nᵢ − bᵢ`, subtraction gives
 
 `n₁ − n₀ = r₁ − r₀ + (b₁ − b₀)`.
 
-Writing one `b` twice would have made the correction disappear. Did the instrument preserve its zero? If it could reset, how can we obtain the shift? Now reverse the question. To command a displacement in counts, solve for the target reading `r₁`. Who can bind the observation and the command to the right zeros (B.5.MPC.R §5.4)? Compare the expression with the physical relation throughout. If the notation hides a necessary distinction, change it or seek help designing one.
+A common origin cancels. If it could change, find the shift, retain its possible values or establish why it does not matter for the intended decision. For a prescribed displacement solve the same relation for the target reading `r₁`. Who can relate the observation and the command to their respective origins before the command takes effect?
+
+**Do we need to know the shift?** Suppose we ask for a displacement from `L` through `U` on one axis, with a constant scale and no wraparound. Express the original start as `x` counts from the zero used for execution. With `h > 0` units of travel per count, reaching the integer target `q` exactly gives `(q − x)h`. At the end of the command we need
+
+`x + L/h ≤ q ≤ x + U/h`.
+
+For each possible combination of starting count and scale, keep the integers in that interval that the device accepts. Respect any relation between the two quantities. A target common to all the sets does the job even if it produces a different displacement in each case. If each set has a target but none is common to all, what observation would restore a choice?
+
+If the device can instead add a given number of counts, ask how far it will already have moved when it starts adding. A changed zero alone need not change this command. For either form [work out how much uncertainty the reading can leave](https://fpf.tools/B.5.MPC.IC:4.4). If an earlier instruction can still move the device **after** the new command finishes, when must the displacement meet the requirement? Compare both commands up to that time. With a new zero or a change of controller, [check the order of the effects](https://fpf.tools/C.43.CT:4.4) before asking for a more accurate reading ([B.5.MPC.R §5.4](https://fpf.tools/B.5.MPC.R:5.4)).
 
 #### B.5.MPC:4.4 - Obtain a sufficient consequence or construct its computation
 
@@ -95,11 +115,13 @@ Choose the result the use needs: a value, distribution, statistic, bound or prop
 
 When a procedure is needed, construct its inputs, retained state, elementary operations and output interpretation. Explain how it obtains the mathematical result and why it terminates, or which property it preserves during continued interaction. C.29.2 supplies this formulation work; the relevant algorithmic or mathematical Method supplies the construction and its argument. B.5:4.2 and B.5:4.3 help recover a construction or a decisive proof step that the available explanation leaves inaccessible.
 
-When an instance helps establish the correspondence, follow what each step of it means. In a two-colouring procedure, a waiting list records vertices to be processed, while parent links can reconstruct a failed closed path. In a motion calculation, the integer is a count of a kind of increment. In an admission procedure, taking a free card changes a finite state and determines whether an entry may proceed.
+Read the computation back through its interpretation. Which state records work still to do? Which distinctions must survive the next operation? Can the procedure return the evidence needed to interpret a failure as well as the result of a success? If a state transition could represent several physical events, establish which conclusions hold for all of them. Compare recovering a witness of failure (§5.2) with recovering the state of a physical process (§5.3).
 
-For a numerical approximation, carry the error that can affect the physical use. Separate rounding of a computed command from uncertainty in radius, calibration or physical response. For a resource claim, include the cost of obtaining the input, representing it and interpreting the output when those costs matter. Counting one graph-edge inspection as one operation is useful under an adjacency-list cost model; it does not estimate the effort of discovering the contacts.
+**How accurately must we compute?** Carry the possible inputs, numerical errors and execution outcomes into the physical quantity the user cares about. Keep shared conditions together. For an inclusive upper limit, an upper bound within it settles compliance. An upper bound above the limit can be loose. To establish a breach of the guarantee, show that a violation is attainable. For a rounded command, compare the attainable values before rounding with the boundaries between commands. If they straddle a boundary, identify which commands could actually be issued, including the rule at a tie. Trace each through the physical conditions that could cause that choice. For nearest-step rounding on a uniform grid within range, the distance to a nearest point is at most half a step. Convert it to the quantity of interest using the physical relation. If every resulting effect meets the requirement, deciding the exact rounding may add nothing. Otherwise follow the failing combination back to the assumption, calculation or execution that permits it. Section 5.1 follows the rounding error back to the physical quantity.
 
-Use a supplied proof or computation when its premises, meaning and relevant resource conditions fit. If a necessary construction remains unknown, state the missing operation and what it must connect. C.39 supplies the search for or development of a missing way. A conditional answer or a less demanding bound can finish the question while that larger construction remains open.
+For a resource claim include obtaining the input, representing it and interpreting the output. Determine which costs recur as the arrangement changes and which results can still be used. A bound on the work after input preparation leaves the preparation cost open.
+
+Use a supplied proof or computation when its premises, meaning and relevant resource conditions fit. If an operation is missing, suppose its result were available. Which effect of having it would let the next operation proceed? Look for that effect in what the arrangement can already do, including the part of a failed attempt that worked ([C.39.INV §4.2](https://fpf.tools/C.39.INV:4.2)). A conditional answer or a bound can settle the use while the larger construction remains open.
 
 #### B.5.MPC:4.5 - Connect the computation to preparation, execution and observation
 
@@ -112,15 +134,15 @@ abstract input → stated computation → abstract result
 abstract input → prepared system → system operation → interpreted result
 ~~~
 
-The comparison asks whether the second route returns the equality, bound, statistical agreement or behavioral property that the receiving use needs. Input preparation and output interpretation can use different relations. Preparing a motor command and reading robot displacement are different operations; counting free cards and authorizing one transfer use different aspects of the same arrangement.
+Does the second route preserve the equality, bound, statistical agreement or behavioural property the receiving use needs? Establish preparation and interpretation separately. The relation that lets us read a quantity from a physical state need not give us a way to prepare that state.
 
-Recover range, units, initial state, ordering and completion conditions at the point where they affect that comparison. A signed command field cannot carry every positive integer. A command meaning “add this displacement” differs from one meaning “reach this position.” A material card available for transfer cannot simultaneously be assigned to another visitor.
+Check the representable range, units, origin, initial state and permitted order. Derive how the executing system updates its state from the input. Does that operation replace a value, modify it or require a resource to be available exclusively? What further state must be supplied or held fixed for the correspondence to survive? Section 5.3 shows how exclusive possession can enforce a limit.
 
-Include the timing and retained physical state that the comparison consumes. When a controller is paused for debugging, determine which physical processes continue and which command remains active. Observe or replay the operation with the timing it needs, or interpret the changed run under its changed conditions.
+**Could the calculation still change the action?** At planning time, project each proposed command through to its physical consequences. When could the effect still meet the requirement? Work back to when we can start, allowing for preparation, computation, transmission and the response of the system. If the effect must occur strictly before a limit, allow for that in the start time too. If an early bound already rules out the proposal, return it in time to revise the plan ([C.43 §4.5.1](https://fpf.tools/C.43:4.5.1)). If the state can change while we calculate, follow it forward from the time of observation with the actions actually in force. Establish what continues to act even if computation stops. Interpret an observed run with the timing it actually had.
 
-Establish the event that completes the requested physical action; program termination, a command acknowledgement and motor stopping can occur at different times. For an observation, include a settling interval or other preparation when the measurement relation requires it.
+Establish the event that completes the requested physical action. Distinguish termination of computation, acceptance of an instruction and completion of its effect. What evidence connects their times? Include any settling interval or other preparation the measurement relation requires.
 
-For a design question, use the stated model of the executing arrangement and return a conditional realization. For a claim about what happened, obtain the corresponding observations and their interpretation. A command receipt can establish that a command was accepted while leaving its successful physical completion open.
+For a design question return what the proposed realisation can achieve under the stated conditions. For a claim about what happened obtain and interpret the corresponding observations. Follow each observation only as far as the event it establishes.
 
 Use an existing adequate implementation when this comparison is settled for the receiving use. A manual procedure, analog apparatus or controlled material transfer can supply an execution. Its adequacy follows from its permitted operations and interpretation, not from whether it contains digital software.
 
@@ -128,7 +150,7 @@ Use an existing adequate implementation when this comparison is settled for the 
 
 Recover dependencies by asking, for each needed result, “What results and conditions make this operation possible, and what other operation could supply the same receiving need?” Keep the answer with the derivation, diagram or explanation. A short case may need only a sentence; a shared design may need a dependency diagram.
 
-An **AND dependency** means that contributions are needed together for the stated inference. The robot's distance per motor increment uses the effective wheel radius, transmission ratio and increments per motor revolution together. Replacing any one can change the command. Establish that the required premises can hold in the same configuration. A controller might accept the required count in absolute mode and offer relative commands only over a smaller range. Separate evidence for the count and for the relative mode leaves their combination open.
+An **AND dependency** means that the contributions are needed together for the stated inference. Establish that their premises hold for the **same** arrangement and use. With several available configurations, retain the ones meeting each condition and intersect the sets. An empty intersection rules out that route even when each condition is attainable on its own. Check that a surviving configuration also permits the operations together.
 
 An **OR alternative** is a different sufficient way to obtain the result needed by the receiving use. A proved upper bound at or below the limit can establish that the limit cannot be exceeded. If the bound extends above the limit, a tighter bound or an attainable violation can settle what that bound leaves open. Computing the maximum when it exists is another route. Each route retains its own assumptions. Two different approximations do not become sufficient alternatives merely because both return a number.
 
@@ -143,29 +165,31 @@ AND (sufficient direct consequence OR sufficient interpreted computation)
 
 A computation needs a procedure, an execution needs an adequate realization, and a claim about observed behavior needs observations and a measurement relation. Stop where the question is answered. An adequate upper bound can save the cost of finding an exact optimizer.
 
-Enter a result where it is used. Recover its inputs and conditions backward, then continue forward with its consequence. If an input is missing, try another sufficient route. Check its own assumptions. Both calculation and simulation may depend on the same no-slip premise.
+Enter a result where it is used. Recover its inputs and conditions backward, then continue forward with its consequence. If an input is missing, try another sufficient route. Does that route still rely on the missing premise? Agreement between routes that share an assumption cannot establish the assumption.
 
 A failed connection can send the inquiry back to its physical account, mathematical construction, notation, procedure, realization or question. Use B.5.MPC.R to locate the incompatibility, construct a sufficient repair and carry it through the affected contributions. If several causes remain compatible with the observations, obtain a discriminating contribution or use a sufficient conditional result.
+
+For a discrepancy in §4.2, what if the physical system or the measuring device did not operate as specified? What if both did, but either model misrepresents the operation? Derive what each explanation predicts under a change we can make or a condition we can check. Changing either apparatus can restore agreement without explaining the earlier result. See [B.5.MPC.R §§4.3–4.4](https://fpf.tools/B.5.MPC.R:4.3) and its [meter that changes the circuit](https://fpf.tools/B.5.MPC.R:5.3).
 
 B.5.RA supplies argument recovery and B.5.RR supplies general reasoning revision; C.29.1, C.29.2 and C.29.3 supply the transfer, formulation and realization methods respectively. Retain unaffected contributions whose conditions and meanings hold.
 
 #### B.5.MPC:4.7 - Return the consequence and choose what to do with it
 
-Explain the result in the original physical terms. A count becomes a modeled displacement; an odd cycle becomes a set of contacts that prevents the stipulated nonzero rotation; a card invariant becomes a bound on occupancy under the entry rules. State what the result enables and the condition that changes that use.
+Explain the result in the original physical terms. Which change is possible, which is ruled out and under what conditions? Identify the physical operations or observations that give a mathematical witness its force. Where the result is conditional, state which untested condition could change the decision.
 
-When the consequence is insufficient, make the next contribution specific. “Determine whether these two wheels slip differently under this load” can direct physical work. “Find a representation that retains accumulated turns” can direct mathematical formulation. “Establish whether this interface interprets the number as an increment or an absolute target” can direct realization work. The uncertainty can be the result if locating it prevents further work on the wrong question.
+For a remaining uncertainty, find alternatives consistent with what is known that lead to different answers. What observation would separate them? If the physical alternatives are already distinguishable, at which step does the distinction disappear? Ask for a representation that preserves it or a way of acting that works without it. Locating the gap can prevent further work on the wrong question.
 
 Distinguish the consequence of an obstruction. A mathematical contradiction blocks a construction under its stated premises. A physical restriction blocks an intervention under the applicable laws. An expensive computation can remain mathematically possible while unavailable within the resources of this use. Their repairs can require different questions, arrangements or Methods.
 
-Stop when the supported result answers the intended use. When development is the purpose, work one consequential variation far enough to reveal a new construction, obstruction or missing operation. Explain which additional action or longer inquiry it could enable. B.5:4.4, C.39 and C.40 supply the corresponding question and repertoire development; continued work is justified by that use.
+Stop when the supported result answers the intended use. When development is the purpose, work one consequential variation far enough to reveal a new construction, obstruction or missing operation. Explain which additional action or longer inquiry it could enable. Can the result [suggest another problem worth solving](https://fpf.tools/C.40.CD:4.2)? Use B.5 §4.4, C.39 and C.40 to develop the question and the means of answering it. Weigh the gain against the cost of continuing.
 
 #### B.5.MPC:4.8 - Divide work by the result each contributor must supply
 
 Allocate work around the dependencies above. Ask for the formulation when the equation itself is missing. State the question, available inputs, needed contribution and intended use (A.15.9). One agent can supply the physical model, proof and computation. Several can share the work if each can get the explanations needed at the point of use.
 
-Follow one result into action. Who chose the contact rule, who ran the colouring procedure and which meshes did the designer reconsider because of the returned cycle? Who set the admission rule and what did each attendant do with the cards? Distinguish authority to act, execution and use of the answer.
+Follow one result into action. Who proposed the rule, who chose it and on what grounds? Who checked that it applied, computed the consequence and interpreted it? Which choices did the result lead someone to reconsider? What did they change or decide to keep? Distinguish authority to act, execution and use of the answer (§§5.2–3).
 
-**What could the developer still change without the supplier?** To use a motion count, recover the unit, sign, counted rotation and applicable model. To adapt it, change the motion requirement and find the first operation the supplier did for you. Try to construct that operation from the retained physical relation. Which observation, skill or right to change the procedure would you have to obtain while you can?
+**What could the developer still change without the supplier?** Vary the requirement and trace which result would have to be obtained anew. Start from the relations and means that would remain. Can the developer recognise when to redo the operation, supply its inputs and obtain the new result in time? Where the supplier made a choice, recover what distinguished the alternatives. This can expose a need for an observation, a skill or the right to change a procedure while it is still possible to arrange it ([HCE.Reference §4.3](https://fpf.tools/HCE.Reference:4.3)).
 
-To assess an agent's preparation for that work, use a changed requirement with the assistance the agent will have. If recognizing the need to reformulate is part of the task, examine the first attempt before suggesting a new unknown or supplying an equation.
+To assess an agent's preparation for that work, use a changed requirement with the assistance the agent will have. If recognizing the need to reformulate is part of the task, examine the first attempt before suggesting a new unknown or supplying an equation. Whose capability did we undertake to change? It can be a [third party’s](https://fpf.tools/C.40.PC:4.1), even when the supplier and recipient already know how to do the work. Trace an instruction from the helper back to [who chose its content](https://fpf.tools/C.40.DC:4.2). The helper may be returning a choice the performer made earlier. Following that advice shows neither that the helper made the choice nor that the performer can make a new one (§5.1).
 

@@ -6,12 +6,12 @@ section_id: "F.19:8"
 section_title: "Common anti-patterns and how to avoid them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:8 — Common anti-patterns and how to avoid them"
-line_start: 142567
-line_end: 142592
+line_start: 152545
+line_end: 152570
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -53,7 +53,7 @@ keywords:
 | Truthful noise | A true denial or caveat answers an implausible question introduced by the sentence itself. | Remove the invented question and state the positive claim or action. |
 | Impossible agency under denial | An incapable subject receives a predicate only so the prose can deny it. | Name the capable participant and allocate the action positively. |
 | Missing operand as elegance | A verb or relational noun omits the value that determines the operation or relation. | Restore the participant unless the intended value or permitted range is locally clear. |
-| Enumeration as coverage | Examples, near-synonyms, abstract pairs, or several kinds simulate breadth but do not state a usable proposition. | State what the series is meant to establish. Usually lead with that proposition. If examples open the account, identify what they illustrate as the reader encounters them and connect the claim to its grounds. Mark them as examples when their scope is unclear, and keep the distinctions readers need. |
+| Enumeration as coverage | Examples, near-synonyms, abstract pairs, or several kinds simulate breadth but do not state a usable proposition. | State what the series is meant to establish. Usually lead with that proposition. Give the grounds for the claim. In patterns show its application in Archetypal Grounding. In other accounts that open with examples, identify what they illustrate as the reader encounters them. Mark them as examples when their scope is unclear, and keep the distinctions readers need. |
 | Locally valid accumulation | Every pair or modifier passes alone, but nested coordination creates a catalogue and delays the message. | Summarize, subordinate, split, or delete by contribution and foreground the governing clause. |
 | Trigger as verdict | A word list bans normal metonymy, negation, long sets, or expressive prose, or its silence is treated as clearance. | Use triggers only to locate candidates; decide from the whole span and declared use. |
 | Checklist explosion | One semantic reading becomes separate forms or progress items for valency, agency, kind, referent, lists, and style. | Perform one connected repair and return the repaired text; use comparison evidence when the receiving decision needs it. |

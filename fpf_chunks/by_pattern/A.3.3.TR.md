@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.TR.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
-line_start: 13848
-line_end: 14122
+line_start: 14218
+line_end: 14515
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -32,9 +32,9 @@ keywords:
 
 ### A.3.3.TR:1 - Problem frame
 
-Use this pattern when you can describe a situation's state but need to work out how it can change. A connection limits two bodies' positions but leaves their acceleration to be determined. Each participant in a computation has a valid procedure, yet their interleaving can produce an unexpected result. A transformation preserves a mathematical property but can repeat forever.
+Use this pattern when you can describe a state and need to construct or revise a rule for how it can change. Where several parts contribute, how do their operations and interactions determine the change? What load does a coupling carry even when the motion is known? How can two correct increments lose one update? Could the temperature have crossed a limit between equal readings? Which transformations preserve a value yet run forever?
 
-**First useful move.** Choose one possible change and write which values it reads, which values it changes, what must hold for it to occur and which other values stay fixed during that step. For a participant that has saved a counter value r, its later write sets x' = r + 1. It need not produce x' = x + 1: another participant may have changed x since the read. This small rule exposes the lost-increment case in :5.1.
+**First useful move.** Take one change. What must hold for it to happen? Which values enter it, when are they taken and what can change in between? Write what the change determines and what stays fixed. For motion, start with the forces on the body whose acceleration you need ([§5.2](https://fpf.tools/A.3.3.TR:5.2)). For a program, find which value each instruction actually uses ([§5.1](https://fpf.tools/A.3.3.TR:5.1)).
 
 The Method constructs a rule relating states or describing their continuous evolution under stated inputs. “Allowed” means permitted by that model. The resulting rule can support a conditional calculation, reveal competing continuations or identify a missing interaction, operation or input. A.3.3 supplies the criteria for a U.Dynamics episteme and connects its state space, transition law and observation account.
 
@@ -63,47 +63,49 @@ The practical problem is to construct a connected account from which the needed 
 
 ### A.3.3.TR:4 - Solution
 
-Construct the rule around the change that matters to the question. Recover the relevant subject operations or interactions, connect their effects and test the resulting continuation. Revise the state or step when that test reveals an omitted difference.
+Which effects have to fit together in one change, and which could occur instead of one another? Write the contributions separately. Identify where two relations use the same quantity at the same instant. Where the instants differ, work out what can change in between. Solve for the missing values. The same relations can give the next state from the inputs or tell us which inputs and intermediate changes could account for a result.
 
 #### A.3.3.TR:4.1 - Choose the state, step and inputs
 
 Name what changes and the result needed from that change. Recover the admitted states, using A.3.3.CC when their compatibility is unresolved. Separate changing values, parameters held fixed and inputs supplied from outside the model.
 
-Choose what counts as one step. A step can be one instruction, one transaction, an event, an observation interval or an interval of physical evolution. Say which intermediate effects the model retains. Declaring a read-and-write pair atomic is a substantive assumption about interference, as :5.1 shows.
+Choose the extent of a step. For a discrete operation, try placing another permitted operation between its parts. Could it use an intermediate effect, change a value still needed or affect an observation? If so, expose those parts unless the system prevents the interference or you can show that treating the operation as indivisible preserves the answer ([§5.1](https://fpf.tools/A.3.3.TR:5.1)). For continuous evolution, find where the law or its domain can change ([§4.3.1](https://fpf.tools/A.3.3.TR:4.3.1)).
 
-Retain the values needed to apply the rule. A saved read and an instruction position can matter even when neither is visible in the final output. A mechanical law can require velocities as well as positions. If two cases described by the same retained values require different continuations under the same inputs, return to the state choice or retain the unresolved alternatives. When measurements refer to different times, follow §4.3.2 to find what the decision maker can still infer. A.3.3 supplies the prediction-sufficiency comparison.
+Retain what determines the continuations you need. Compare cases with the same proposed state and inputs. If their possible answers differ, restore the missing distinction or carry the alternatives forward ([A.3.3.PI §4.2](https://fpf.tools/A.3.3.PI:4.2)). Check the progress of each operation and any values saved for later use. For a law involving higher derivatives, establish which initial values of lower derivatives are needed. When measurements refer to different times, use [§4.3.2](https://fpf.tools/A.3.3.TR:4.3.2).
 
 For evolution over an interval, establish what information about the inputs suffices for the requested observable. Predicting a full trajectory may require an input law together with the initial state. An end value can depend only on an accumulated input, and a bound can settle a threshold. One initial input value suffices over the interval when a justified condition such as a held input makes it sufficient.
 
 #### A.3.3.TR:4.2 - Write each contribution as a relation
 
-For a discrete action, write its enabling condition and its relation between the values before and after the action. A prime can mark an after-value: x is the counter before a write, and x' is its value after the write. State what remains unchanged when the action affects only part of the state.
+For a discrete action, write its enabling condition and its relation between the values before and after the action. Write x for a value before the action and x′ for its value afterwards. Distinguish a saved value from the current one. Name what stays unchanged when the action affects only part of the state.
 
 An action may leave several after-values possible. Keep the relation broad enough to represent them. An expression x' = f(x,u) is appropriate when the supplied state and input u determine that after-value; a relation R(x,x',u) can retain several possibilities.
 
-For continuous evolution, recover the subject laws relating quantities, rates and interactions. These may be written as differential equations, algebraic constraints and any event conditions needed by the model. Include the initial and boundary conditions that the selected law requires. Choose the boundary from the quantity the recipient needs. A whole-system force balance can give its motion directly. A load at a connection can require a balance for one constituent and a constraint relating its motion to the whole (§5.2).
+For continuous evolution, trace the physical connections ([B.5.MPC §4.2](https://fpf.tools/B.5.MPC:4.2)). At each connection establish which quantities have to agree, which are related by a constraint and what the parts exchange. For each part, relate what crosses its boundary to what changes inside it. Supply the law of the part, including any dependence on its state or rates of change. Include the required initial and boundary conditions.
+
+Choose what to eliminate by asking what you need to find. In an additive balance, equal and opposite contributions cancel when you combine the parts ([C.29.BB §§4.2–4](https://fpf.tools/C.29.BB:4.2)). If you need an internal force, cut the system at that connection and retain the force in a component balance. For motion, derive which velocities and accelerations the active constraints permit. Can the connections together supply reactions consistent with that motion? Keep all solutions that satisfy their physical limits. Check other permitted modes by their own laws and conditions, especially when the assumed constraints cannot hold. Report any missing law or unresolved inconsistency ([§5.2](https://fpf.tools/A.3.3.TR:5.2)).
 
 The form of an equation does not establish its physical applicability. Recover its domain meaning and conditions from the subject account. When that account is missing, name the missing relation and return the conditional result already obtainable.
 
 #### A.3.3.TR:4.3 - Combine jointly active relations and alternative actions
 
-Relations that must hold during the same modeled change are imposed together. For two coupled carts, both force equations and the fixed-separation condition hold together. The variables shared by those equations must keep the same meanings, reference frames and units.
+Impose together the relations that must hold during the same change. Use the same values for what they share, with consistent times, reference frames, signs and units. An interaction may enter two equations with opposite signs ([§5.2](https://fpf.tools/A.3.3.TR:5.2)).
 
-Actions that provide alternative ways to take the next step are joined as alternatives. In the counter case, the next action can be an enabled read or write by either participant. Requiring every one of those actions in the same step would describe a different computation.
+When any one enabled action can take the next step, admit the successors of each. Requiring all their effects together would change the rule ([§5.1](https://fpf.tools/A.3.3.TR:5.1)).
 
-Check how participants interact through shared values. A local action's condition and effect refer to the global state at the selected step. If actions occur together, define their joint effect or derive it from the governing relations; textual order alone supplies neither simultaneity nor a conflict-resolution rule.
+Evaluate the conditions and effects of a local action in the shared state. For a joint step establish which version of each value the actions use and how their effects combine. Each allowed outcome must assign a consistent value to each shared variable. Carry unchanged the values untouched by the entire step. Distinguish “this action leaves the value alone” from “the value must stay fixed throughout the joint step”. The latter can exclude a change by another action.
 
-For equation-based modeling, keep the coupled relations available while choosing a computation. A solver's evaluation order is part of obtaining a solution. If the actual system has a communication delay, sequential update or other timing effect, represent that effect in the modeled rule. Modelica's instantaneous event semantics is one explicit modeling convention; it requires modeled delays when those delays matter.
+Choose a computation that satisfies the coupled equations together. A solver can evaluate them in sequence even when the physical interactions are simultaneous. Include actual delays or sequential updates in the modeled rule when they affect the result.
 
-A.22.CGUS can help expose alternative continuations and their conditions when that is the working question. The present construction supplies the rules used to judge those alternatives. The jointly applicable equations can also determine a single continuation.
+For a choice among the resulting continuations, [A.22.CGUS](https://fpf.tools/A.22.CGUS) helps expose the alternatives and their conditions.
 
 ##### A.3.3.TR:4.3.1 - Combine continuous evolution with events
 
 When the model mixes continuous evolution and discrete events, state the flow law in each mode, where that flow is permitted, each event's condition and timing, and its reset relation. A reset specifies which values change and which remain continuous.
 
-Before advancing time, process any enabled immediate event. Otherwise find the first instant at which an event must occur, if one exists. End the continuous segment there, apply the event relations and check for immediate events again. If the trigger would hold but has no first instant, or events accumulate within the horizon, establish how the model continues across the limit. Without such a rule, bound the prediction accordingly. Report incompatible resets or an unresolved event sequence.
+Resolve any immediate events already due before advancing time. Follow the flow only while permitted, up to the first required event or the end of the prediction interval. For an optional event, retain every permitted time for it and the possibility of waiting as long as allowed. After each event check again for immediate events and restart from the resulting state under the applicable law ([§5.4](https://fpf.tools/A.3.3.TR:5.4)).
 
-An event that is merely permitted has a different timing rule: retain the allowed waiting and choice. Where simultaneous events can conflict, supply their joint relation or a justified priority. The thermostat in :5.4 uses mandatory immediate switching and a reset that preserves temperature.
+Resolve simultaneous events by the supplied joint rule, priority or allowed alternatives. Report inconsistent resets or missing rules. If a trigger would hold but has no first instant, or events accumulate within the horizon, establish how the model continues across the limit. Without such a rule, bound the prediction accordingly.
 
 ##### A.3.3.TR:4.3.2 - Can we use readings taken at different times to choose one action?
 
@@ -113,9 +115,9 @@ Two readings can arrive together even though the subject changed between measure
 
 1. Start with the possible states. From each, follow the permitted changes up to the first measurement. Keep the states compatible with the reading. Follow their possible successors to the next measurement and apply its constraint there. Continue to the time the action must work.
 2. For a delayed reply, apply its constraint at the time of measurement. Follow the intervening changes again if needed. Allow the decision maker to use the reply only from the time it was available. If the request itself changes the subject, include that change. A later request can depend only on what its sender could tell at the time.
-3. Keep the parts of the history that affect later possibilities. For example, if at most one reply can be missing, an earlier omission rules out a second one. If the time of measurement is uncertain, keep every timing consistent with the evidence.
+3. Carry forward every restriction from earlier steps that can still affect the outcome, including the remaining allowance for lost replies. Keep all timings consistent with the evidence. If no history fits, check the observations and the rule of change before using either.
 
-**Could the same record call for incompatible actions?** Take everything the decision maker can tell at the choice. Bring together all the histories that would look the same then. To guarantee the result, find one action that works for every history in this group. Repeat for each group (C.43 §§4.2–4.3). If none works, keep histories that together rule out every action. Ask which step allowed the histories to diverge without the decision maker learning of it. Could another order of requests avoid that step? To rule out a whole family of schedules, show how each can still produce a group with no common action (§5.5).
+**Could the same record call for incompatible actions?** Take everything the decision maker can tell at the choice. Bring together all the histories that would look the same then. To guarantee the result, find one action that works for every history in this group. Repeat for each group (C.43 §§4.2–4.3). If none works, keep histories that together rule out every action. Before rejecting a real arrangement, check that these histories are possible under its actual timing, observations and constraints. Ask which step allowed the histories to diverge without the decision maker learning of it. Could another order of requests avoid that step? To rule out a whole family of schedules, show how each can still produce a group with no common action (§5.5).
 
 **Try losing the last reply.** Suppose one final choice remains. Fix everything the decision maker could learn by then apart from the last reply. In each situation still possible, could the decision maker face the same silence at the deadline? Suppose so, and suppose losing the reply leaves the available actions and their effects unchanged. Any rule that guarantees success must cope with that silence. The action it takes then would work even if the reply arrived. If there is no such action, you can rule out every last request for which the same argument holds. Check this condition again after a different sequence of replies. An earlier loss might guarantee the next delivery.
 
@@ -123,17 +125,23 @@ Two readings can arrive together even though the subject changed between measure
 
 #### A.3.3.TR:4.4 - Derive a change and test the required property
 
-Work one case far enough to obtain a successor, a rate, a short behavior or an obstruction. Substitute the resulting values into the jointly required relations. In a finite model, enumerate or explore enabled actions from an admitted start; in a continuous model, derive or compute the behavior needed by the question.
+**Derive a consequence.** Work from an admitted start to a successor, a rate, a short trajectory or an obstruction. Substitute what you obtain back into all the relations that must hold together. Check the inputs, initial and boundary conditions and the domain of each law. A possible step requires a predecessor, input and successor satisfying the step rule. To place it on a run, show how that predecessor can be reached and the step taken on that run.
 
-To establish that a property P holds throughout reachable behavior, one sufficient induction argument proves two obligations: P holds at the admitted starts, and every permitted step from any admitted state satisfying P preserves P. For continuous evolution, use the corresponding invariance argument for the selected law and domain.
+**What could have produced the observed result?** Establish which modeled change each record can reveal. An operation can leave the recorded quantities unchanged. A pair of samples can span several changes. Check whether values taken to describe one instant could have coexisted. Apply [§4.3.2](https://fpf.tools/A.3.3.TR:4.3.2) up to the change in question and [work back from the later evidence](https://fpf.tools/A.3.4:4.1.1). The two parts must be possible on the same run.
 
-If preservation fails, seek a reachable path to the failing transition or strengthen the assertion using properties of reachable states. A transition from an unreachable state can defeat this proof without exhibiting a behavior that violates P. A stronger assertion I closes the proof when the admitted starts satisfy I, every permitted step from a state satisfying I preserves I, and I implies P. If neither argument is available, return the unproved obligation. Keep the transition rule being investigated intact while repairing the argument.
+One such run establishes compatibility. For a conclusion about what happened, justify the model and observations for this occurrence and [check whether all surviving histories give the same answer to the question asked](https://fpf.tools/C.16.IR:4.4). Two histories with the same evidence and different answers show what is still open. Ask what other observation could distinguish them ([§5.1](https://fpf.tools/A.3.3.TR:5.1), [§5.2](https://fpf.tools/A.3.3.TR:5.2), [§5.4](https://fpf.tools/A.3.3.TR:5.4)). An unfinished search finding no match leaves compatibility open. If every history fails, check the law, the observations and their correspondence.
 
-For states {0,1,2}, start 0 and transitions 0->0, 1->2 and 2->2, P defined as x<=1 holds throughout reachable behavior. The transition 1->2 defeats direct preservation of P, but 1 is unreachable. The stronger assertion x=0 is preserved and establishes P. A path from an admitted start to a violation would instead be a counterexample to the claimed property.
+**Must a property P hold throughout?** For an inductive proof, establish P at every admitted start and show that every permitted step from any admitted state satisfying P preserves P. For continuous evolution establish P over each permitted flow segment by the law of motion and its domain. At events check the incoming state and every allowed reset, including successive resets at the same time. Include limiting states whenever the claim covers them.
 
-A small test can find a violation; a claim covering all allowed behavior needs an argument or method covering that behavior.
+If preservation fails, determine whether the failing step can be reached. A step from an unreachable state can defeat this argument without violating the property on any permitted run. Look for a condition true initially that excludes the offending states. Strengthen P with it and prove preservation of the combination. More generally, an assertion I suffices if all admitted starts satisfy I, every permitted step preserves I and I implies P. Keep the transition rule intact while repairing the argument.
 
-Keep the intended property separate from the rule being examined. If the model is intended to reveal whether an implementation can overflow a buffer, silently clipping its successors to capacity removes that failure from the model. Derive a control rule that prevents overflow, model what happens at overflow, or narrow the claimed operating conditions with a stated reason.
+**How can we find such an assertion in a finite model?** When the state contains all that determines the possible next steps, start with all admitted starts. Add each new successor of a state already included and keep a predecessor for each addition. If a state violates P, trace its predecessors back to a start. Otherwise continue until no step adds a state. Each addition uses a previously absent state, so with finitely many states and an effective way to obtain all successors this stops. Every state added is reachable by construction. Membership in the final set supplies I because the set contains the starts, is closed under every step and contains no violation.
+
+This construction tests a property of states ([§5.3](https://fpf.tools/A.3.3.TR:5.3)). For a restriction on transitions, check every edge, including those ending in states already visited. For a restriction involving earlier events, [retain the relevant history](https://fpf.tools/A.6:4.7) when deciding which states can be treated as identical. A single stored predecessor can exhibit a path. To recover all ways of reaching a result, keep the alternatives as well.
+
+Even a partial search can refute a guarantee if it finds a violation on an admissible run. Check any restrictions on the whole run, including whether a proposed prefix has a required continuation. An unsuccessful search leaves the obligation open unless you can show that every possible failure would have been detected.
+
+Keep the intended property separate from the transition rule. If an action might cross a limit, model what happens there. Exclude that step only on the strength of an enforced constraint or a justified restriction on the conditions in scope ([§5.1](https://fpf.tools/A.3.3.TR:5.1)).
 
 When no successor is found, determine what that result establishes. A contradictory set of equations, a terminal state, a disabled action, a deadlock and an unsuccessful incomplete search call for different next moves. Return the missing conditions or demonstrated obstruction that matters to the present use.
 
@@ -141,15 +149,19 @@ When no successor is found, determine what that result establishes. A contradict
 
 State what selects among remaining continuations: an input, a scheduler, a control choice, an unresolved environmental condition or a stochastic mechanism. If the current use needs only possibility or a counterexample, the alternative set may be sufficient.
 
-For a progress question, supply the conditions needed to reach the intended result. An invariant can hold throughout an endless repetition. A strictly decreasing nonnegative integer can establish termination for the Euclidean construction in :5.3; a concurrent protocol may instead require a scheduling or fairness condition. Describe what that condition demands of the participating system.
+**Must the goal be reached?** A preserved condition can hold through endless repetition. To guarantee arrival, show that a next step must occur whenever the goal is still ahead. One sufficient argument then assigns a nonnegative integer to every reachable state before the goal and proves that every step staying short strictly decreases it. An infinite descent is impossible ([§5.3](https://fpf.tools/A.3.3.TR:5.3)).
 
-For a likelihood question, use a probability model over the relevant choices or behaviors. Counting alternatives alone gives a count. Different scheduler rules can assign different weights to the same six counter histories.
+For a complete finite graph with unrestricted scheduling, [check in the full graph for a reachable stop before the goal and look for a reachable cycle that avoids the goal](https://fpf.tools/A.6:4.7). Follow paths only up to their first arrival at the goal. Include permitted steps that leave the state unchanged. If no premature stop or such cycle is possible, [the longest remaining path to the goal](https://fpf.tools/C.39:4.3.4.17) gives a decreasing count of steps. A deadline also needs bounds on elapsed time.
+
+With scheduling restrictions, establish which infinite postponements are still possible. Weak fairness requires an action that stays enabled to occur eventually. If it is enabled infinitely often and disabled infinitely often, weak fairness alone allows it to be missed every time. Strong fairness for that action rules this out. Identify the action that would make progress and what enforces the needed condition.
+
+For a likelihood, establish how the choices are made. In a finite tree, multiply conditional probabilities along each path and add the probabilities of disjoint paths giving the outcome. Equal weights at successive choices need not give equal weights to complete histories ([§5.1](https://fpf.tools/A.3.3.TR:5.1) and [A.3.3 §5.9](https://fpf.tools/A.3.3:5.9)).
 
 For a numerical calculation, name the approximation or update method used to obtain the model's consequence. Check the result at the resolution and accuracy the question needs. A numerical step can introduce behavior absent from the subject law; C.29.2 supplies the broader construction and comparison of computations.
 
 #### A.3.3.TR:4.6 - Return the usable rule or the missing contribution
 
-Return the rule with the state meanings, applicable inputs and conditions needed for its next use. Depending on the question, the first useful result can be a permitted continuation, an impossible transition, a counterexample, a sufficient bound or an identified missing law. Use that result in the calculation, design or explanation for which it was constructed.
+Return the rule with the state meanings, applicable inputs and conditions of use. If the rule is incomplete, what can the calculation, design or explanation still use? State the missing contribution and which conclusions depend on it.
 
 If a changed question requires previously hidden steps, forces, state information or observations, reopen those contributions and retain the unaffected ones. B.5.MPC.R coordinates revision across the physical, mathematical and computational accounts. C.11.DUA helps decide whether resolving a remaining uncertainty can improve the choice enough to justify the work.
 
@@ -170,15 +182,19 @@ The four action rules are:
 | ReadB | pB = 0 | rB' = x; pB' = 1 | x, pA and rA retain their values |
 | WriteB | pB = 1 | x' = rB + 1; pB' = 2 | rB, pA and rA retain their values |
 
-The next step is any one enabled action. From pA = pB = 0, six complete histories respect the local orders. ReadA, WriteA, ReadB, WriteB and its A/B reversal finish at x = 2. In the other four, both reads precede either write; both saved values are zero, so the final value is one.
+The next step is any one enabled action. From pA = pB = 0 there are six complete histories respecting the local orders. ReadA, WriteA, ReadB, WriteB and its A/B reversal finish at x = 2. In the other four, both reads precede either write. Both saved values are zero, so the final value is one. In particular, after A writes 1, B can still write rB + 1 = 1 even though x + 1 would give 2.
+
+**What does x = 1 tell us?** If x was sampled after both writes had finished and these are the only operations, both reads must have preceded the first write. Which read came first is still open. A sample taken after the first write can arrive after the second. Then x = 1 in the report is even consistent with a serialized run ending at 2 ([§4.3.2](https://fpf.tools/A.3.3.TR:4.3.2), [§4.4](https://fpf.tools/A.3.3.TR:4.4)).
 
 The result identifies how interference defeats the intended total. Serializing the two read-and-write pairs or supplying an indivisible increment changes the transition rule and removes these lost-increment histories. If serialization introduces waiting, a claim of eventual completion still needs its scheduling conditions.
 
-The ordering rules already suffice to exhibit failure. If a scheduler chooses uniformly among enabled actions at each step, the two serialized histories each have probability 1/4 and the other four each have probability 1/8; the lost-increment probability is 1/2. Uniform choice among the six complete histories instead gives 2/3. Choose and justify a scheduler model when a likelihood estimate is needed.
+If the scheduler chooses uniformly among enabled actions at each step, a serialized history has probability ½ × ½ × 1 × 1 = ¼. Each history with both reads first has probability ½ × ½ × ½ × 1 = ⅛. The four together have probability ½. Drawing a whole history uniformly gives ⅔ instead. [A.3.3 §5.9](https://fpf.tools/A.3.3:5.9) shows why the second operation alone settles whether an update is lost.
+
+If this counter reports occupancy of a one-place buffer, a final value of one cannot prove that only one item was accepted. Clipping the count at one conceals overflow too. [Check](https://fpf.tools/A.3.3.TR:4.4) what prevents both writers from taking the last space or model what happens if both do.
 
 #### A.3.3.TR:5.2 - A fixed connection and two force equations determine acceleration
 
-This example compares two commissions for the same pair of carts. One asks for the acceleration of the pair. The other asks what force the connector must carry. Two carts of positive masses m1 and m2 move on an ideal frictionless straight track. A massless rigid connector keeps their positions q1 and q2 at q2 - q1 = L. Signed external forces along the track are F1 and F2. The connector exerts equal and opposite signed forces, written -lambda on cart 1 and +lambda on cart 2.
+Two carts of positive masses m1 and m2 move on an ideal frictionless straight track. A massless rigid connector keeps their positions q1 and q2 at q2 - q1 = L with L > 0. Signed external forces along the track are F1 and F2. The connector exerts equal and opposite signed forces, written -lambda on cart 1 and +lambda on cart 2. What is the acceleration? What load must the connector carry? Could a taut cord do the job?
 
 The positional constraint alone permits many common motions. Differentiating the constant-separation condition gives v2 = v1 and a2 = a1 = a for compatible motion. To predict that motion, draw the boundary around both carts and the connector. The connector forces cancel within it, so the net external force gives the centre-of-mass acceleration `a = (F1 + F2)/(m1 + m2)`. Rigidity makes this the acceleration of each cart.
 
@@ -189,15 +205,19 @@ For the load, draw a boundary around either cart. The respective force balances 
 
 Substituting `a` into either balance gives `lambda = (m2*F1 - m1*F2)/(m1 + m2)`. The split between the external forces matters to this answer even at the same total force.
 
-For m1 = 1 kg, m2 = 3 kg, F1 = 4 N and F2 = 0, the result is a = 1 m/s² and lambda = 3 N. If instead F1 = 0 and F2 = 4 N, the acceleration stays 1 m/s² while lambda becomes −1 N under the same sign convention. Start with q1 = 0, q2 = L and both velocities zero. While the forces remain constant, q1(t) = t²/2 and q2(t) = L + t²/2 in metres when t is in seconds; both velocities are t metres/second.
+For m1 = 1 kg, m2 = 3 kg, F1 = 4 N and F2 = 0, we get a = 1 m/s² and lambda = 3 N. Substitution gives 4 − 3 = 1 N on cart 1 and 0 + 3 = 3 N on cart 2. If F1 = 0 and F2 = 4 N, the acceleration stays 1 m/s² while lambda becomes −1 N. Both balances still hold. Start at q1 = 0, q2 = L with both velocities zero. Under either constant loading, q1(t) = t²/2 and q2(t) = L + t²/2 in metres for time in seconds. Both velocities are t metres/second.
 
-For changing forces, the whole-pair acceleration depends on the resultant at the time in question. Its time dependence, or a law for it and suitable initial conditions, can determine the motion. For the final velocity alone, the initial velocity and the net impulse over the interval suffice. Divide that impulse by the total mass and add the resulting change in velocity. A bound on the quantity in question can settle a threshold. For the signed connector load, use a component balance as above or other evidence that determines or sufficiently bounds the load. If the connector is elastic or has consequential mass, its constitutive and interaction account changes the rule. Choosing smaller numerical time steps cannot supply that missing physical relation.
+**Can the cord exert these forces?** A massless inextensible cord of length L can pull the left cart to the right, so −lambda must be nonnegative while taut. Under the second loading, tension of 1 N maintains the motion. Under the first, a rigid connector pushes the carts apart. A cord goes slack. Without the constraint the left cart accelerates at 4 m/s² and the right at zero, so their separation initially decreases. The calculation for constant separation found the force that would be needed and thereby identified when to give up that constraint ([§4.2](https://fpf.tools/A.3.3.TR:4.2)).
 
-For another state-change question, first name the observable the next decision needs. Hold the proposed model’s retained quantities fixed and vary the information it omits within the allowed conditions. Here shifting the same applied force from one cart to the other preserves whole-pair acceleration and changes the connector load. The whole-system balance suffices for the former question. The latter needs a component balance or other grounds establishing the internal force.
+**What if the forces vary?** The net external force determines the acceleration of the centre of mass. For its final velocity, divide the net external impulse by the total mass and add the initial velocity of the centre of mass. A bound may suffice to settle a threshold. For its trajectory, also obtain the initial position and how the resultant varies in time. While separation stays fixed, both carts share the velocity of the centre of mass. Once the cord slackens, each cart needs its own balance. If the connector stretches or has appreciable mass, include its behavior in the rule. A smaller numerical time step cannot supply that missing law.
+
+**Can I recover the load from the motion?** The two constant loadings on the rigid pair give identical trajectories and opposite signs for the connector force. Measuring F1 at the time of the acceleration reading gives lambda = F1 − m1·a. An earlier F1 reading can serve if we know it held until that instant. Otherwise follow its possible changes under [§4.3.2](https://fpf.tools/A.3.3.TR:4.3.2).
 
 #### A.3.3.TR:5.3 - Preserving a value and making progress require different arguments
 
-For nonnegative integers a and b with `a >= b > 0`, use integer division `a = k*b + r`, where k and r are integers and `0 <= r < b`. Take the transition `(a,b) -> (b,r)`. Every common divisor of a and b divides `r = a - k*b`; every common divisor of b and r divides `a = k*b + r`. The integer quotient makes both implications valid. The transition therefore preserves the common divisors and hence the greatest common divisor. At `b = 0`, stop and return a.
+**A failed proof of preservation.** Take states {0,1,2}, start 0 and transitions 0→0, 1→2 and 2→2. The step 1→2 defeats direct preservation of x ≤ 1. Starting at 0, [the search in §4.4](https://fpf.tools/A.3.3.TR:4.4) finds only 0 again. This gives the stronger invariant x = 0, which implies x ≤ 1. The permitted loop keeps it true forever.
+
+**A computation that must finish.** For nonnegative integers a and b with `a >= b > 0`, use integer division `a = k*b + r`, where k and r are integers and `0 <= r < b`. Take the transition `(a,b) -> (b,r)`. Every common divisor of a and b divides `r = a - k*b`; every common divisor of b and r divides `a = k*b + r`. The integer quotient makes both implications valid. The transition therefore preserves the common divisors and hence the greatest common divisor. At `b = 0`, stop and return a.
 
 From (30,18), the successive states are (18,12), (12,6), (6,0). The terminal result is 6. The second component is a nonnegative integer and decreases at every nonterminal step, establishing termination.
 
@@ -214,6 +234,8 @@ Start at T=19, OFF. The requested result is temperature and mode at 1.5 minutes.
 At minute 2, the upper-threshold event switches to OFF; the next segment uses T(t)=20-(t-2). This continuation follows from retaining the mode and restarting the evolution after each event.
 
 Keeping the initial OFF law through the whole first interval would give 17.5 degrees. Checking the switch only at the interval's end describes a controller that samples at those times, with different behavior from the supplied immediate-event model. A real controller's sampling or delay therefore belongs in its modeled timing.
+
+**Could the temperature have exceeded 19.5 degrees?** Suppose only the initial and final temperatures are known, both 19, 1.5 minutes apart. The OFF start above gives a minimum of 18 and never exceeds 19 in that interval. From an ON start, T reaches 20 after half a minute, then falls to 19 in OFF mode. Both histories fit. At minute 1 the temperatures are 18 and 19.5 respectively. Suppose the two endpoint readings are exact and the extra measurement affects neither temperature nor switching. Its possible readings separate the histories for any absolute error bound below 0.75 degrees. If errors of either sign up to 0.75 are possible, 18.75 fits both ([§4.4](https://fpf.tools/A.3.3.TR:4.4)).
 
 #### A.3.3.TR:5.5 - Example of a guarantee lost between readings
 
@@ -241,7 +263,7 @@ Finite examples can make complete exploration look inexpensive. Large state sets
 - **CC-A3.3.TR-2 - State and inputs.** The rule retains the values it reads, separates held parameters and states input assumptions over the interval being modeled.
 - **CC-A3.3.TR-3 - Connected effects.** Jointly required relations share their variable meanings; alternatives remain alternatives; unchanged values are stated where omission would permit unintended changes.
 - **CC-A3.3.TR-4 - Subject contribution.** The physical interactions or operation semantics used by the rule are supplied, or their absence is the returned limitation.
-- **CC-A3.3.TR-5 - Worked consequence.** An application obtains a continuation, rate, behavior, obstruction or missing contribution relevant to the question.
+- **CC-A3.3.TR-5 - Worked consequence.** An application obtains a continuation, rate, behavior, obstruction or missing contribution relevant to the question. Test any proposed solution against the jointly required relations. A claim about what occurred has evidence for the claimed distinction among possible histories.
 - **CC-A3.3.TR-6 - Required property.** A claimed invariant or progress property has the corresponding argument over the claimed cases. A failed induction step is distinguished from a reachable violation; testing and incomplete search retain their actual reach.
 - **CC-A3.3.TR-7 - Choice and likelihood.** A selection, progress or probability claim has its own needed conditions. For a choice based on readings, check which readings the decision maker can use and what could change between measurement and action.
 - **CC-A3.3.TR-8 - Changed use.** A change to granularity, constraints, inputs or subject laws reopens the affected rule and its consequences.
@@ -254,7 +276,7 @@ Finite examples can make complete exploration look inexpensive. Large state sets
 | Conjoin alternative actions | The model demands incompatible changes at once and can lose legitimate executions. | State the alternatives and the condition enabling each one. |
 | Leave a local action's other state values free | A model can introduce changes no participant performs. | State the unchanged values or the joint action that changes them. |
 | Filter away violations of the property being investigated | The model excludes the failure instead of explaining whether the implementation prevents it. | Model the behavior or derive the prevention rule, then test the property. |
-| Infer progress from preservation | An invariant can hold in a cycle with no useful completion. | Show strict decrease in a well-founded order or justify progress under the scheduling or other conditions in force. For completion, also exclude stopping short of the goal (§4.4). |
+| Infer progress from preservation | An invariant can hold in a cycle with no useful completion. | Show strict decrease in a well-founded order or justify progress under the scheduling or other conditions in force. For completion, also exclude stopping short of the goal (§4.5). |
 | Repair a missing interaction law by changing a numerical setting | The computation still lacks the relation needed to determine the modeled change. | Repair the subject account and then select a computation for it. |
 
 ### A.3.3.TR:9 - Consequences
@@ -273,15 +295,15 @@ Atomic actions, continuous equations, event resets and stochastic transitions ha
 
 ### A.3.3.TR:11 - SoTA-Echoing
 
-**How can local operations or physical interactions jointly determine a change?** Keep their state relations available, combine jointly applicable relations, and retain alternative actions until the question or model selects among them. A directly executable update procedure with a fixed order can be used when its order and effects already describe the required behavior; :1 permits direct use of such an existing rule.
+**Which relations can we leave out?** Keep an existing executable update when its order and effects already describe what matters (§1). Choosing one order too early can hide interference in §5.1. Eliminating an internal force can simplify the prediction in §5.2 but lose the answer about the connector. Sections 4.1–4.4 show where to separate the alternatives and which relations to solve together.
 
-For the interference question in :5.1, choosing one execution order loses the alternative histories that can defeat the total. Retaining saved values and local instruction positions costs additional description and exploration, but a single lost-increment history already answers whether failure is possible. For the load question in :5.2, retaining the connection force makes that result calculable; eliminating it is useful when only motion is needed. The trade-off is to keep the relations and alternatives that can change the requested answer, and to stop at a sufficient result. Sections :4.1–:4.3 construct those contributions, :4.4 derives the consequence, and :4.5–:4.6 limit stronger claims and additional work.
+**Discrete operations and proof.** Lamport’s [*Specifying Systems*](https://lamport.azurewebsites.net/tla/book-02-08-08.pdf), chapters 2–3 and §5.7, gives the before/after actions, unchanged values and distinction between reachability and inductive proof used in §§4.2–4.4. See [§14.3.1](https://lamport.azurewebsites.net/tla/book-02-08-08.pdf#page=259) for exploration by TLC. Sections 8.4 and 8.6 distinguish the fairness assumptions used in §4.5. In TLA+ apply them to steps of the indicated action that change the specified state expression. Stuttering leaves that expression unchanged.
 
-**Discrete operations and proof.** Lamport's [Specifying Systems](https://lamport.azurewebsites.net/tla/book-02-08-08.pdf), chapters 2–3 and §5.7, supplies before/after actions, unchanged values and the distinction between reachable invariance and an inductive assertion. Sections :4.2–:4.4 and :5.1 use these constructions. TLA's stuttering and fairness conventions serve their stated modeling purposes; choose progress assumptions for the use in :4.5.
+**When can a recorded execution test the rule?** Cirstea et al., [*Validating Traces of Distributed Programs Against TLA+ Specifications*, §§3–4](https://arxiv.org/pdf/2404.16075), match recorded updates to allowed behaviors even when only some variables are logged. Howard et al. [§§6.4–6.5](https://www.microsoft.com/en-us/research/wp-content/uploads/2024/07/nsdi25spring-final392.pdf#page=8) could stop at one matching behavior for trace validation. To identify an unrecorded fact in §4.4, ask whether a different answer still fits. [MongoDB’s account of its trace experiment](https://www.mongodb.com/company/blog/engineering/conformance-checking-at-mongodb-testing-our-code-matches-our-tla-specs) shows why the step choice in §4.1 matters. The model combined the old leader stepping down and the new one taking over into one step. The code took the two steps in succession. A mismatch can call for revising the correspondence itself.
 
-**Constrained interaction.** Tong's [Classical Dynamics, §2.3](https://www.damtp.cam.ac.uk/user/tong/dynamics/dynhtml/S2.html) compares generalized coordinates and constraint-force treatment. The constraint-force treatment in :4.2 and :5.2 retains the exchanged force when it is needed. Reduced coordinates offer a simpler alternative for motion alone. The cart derivation is an authored Newtonian case with its idealizations stated; another physical theory must supply its own relations.
+**Constrained interaction.** Tong’s [*Classical Dynamics*, §2.3](https://davidtong.org/teaching/classical-dynamics/dynhtml/S2) shows how to retain the constraint force or eliminate it using suitable generalized coordinates. In the Newtonian construction in §§4.2 and 5.2 we can eliminate the internal force for the motion. Restoring it also lets us decide whether a different connector can maintain that motion.
 
-**Coupled equations and events.** The [Modelica Language Specification 3.7, chapter 8](https://specification.modelica.org/maint/3.7/equations.html) supplies simultaneously satisfied equations, event semantics and consistent initialization. Its [DAE representation](https://specification.modelica.org/maint/3.7/modelica-dae-representation.html) separates continuous evolution and event processing: halt at a detected event, resolve its relations and restart integration. Sections :4.2–:4.3 keep joint relations distinct from evaluation order; :4.3.1 and :5.4 teach the continuous/event passage. Modelica supplies one explicit instantaneous-event convention; actual delays enter the model when consequential.
+**Coupled equations and events.** The [Modelica 3.7 specification, chapter 8 and §9.2](https://specification.modelica.org/maint/3.7/MLS.pdf#page=137) supplies rules for initialization, simultaneous equations and connections. In ordinary physical connectors, connected potentials agree and signed flows sum to zero. The parts still need their own laws (§4.2). In the [DAE representation](https://github.com/modelica/ModelicaSpecification/blob/v3.7/chapters/dae.tex#L130-L161), integration stops at an event and resumes after its relations are resolved. The example in §5.4 uses this immediate switching convention (§4.3.1). Check the device’s actual timing before adopting this convention.
 
 **How can earlier readings constrain the current choice?** LaValle, [*Planning Algorithms*, §11.2.2, equations (11.29)–(11.31)](https://lavalle.pl/planning/ch11.pdf#page=10), propagates a set of possible states through a transition and intersects the result with the states consistent with an observation. Section 4.3.2 applies this construction at the time each reading describes. The decision maker may learn that reading later. For repeated choices Fu, Dimitrova and Topcu, [*Abstractions and sensor design in partial-information, reactive controller synthesis*](https://arxiv.org/pdf/1405.1630), use a failed control guarantee to investigate sensing limits and the model abstraction. The direct argument in §5.5 assumes the possible changes and omissions are known. In a coarser model check that the histories used to rule out a schedule are possible in the system of interest.
 
@@ -290,6 +312,7 @@ Reconsider the construction if another one retains the same consequential contin
 ### A.3.3.TR:12 - Relations
 
 - **A.3.3 - U.Dynamics** identifies a supplied state-and-law account and compares retained information with the prediction being attempted.
+- **[A.3.4 §4.1.1](https://fpf.tools/A.3.4:4.1.1)** reconstructs the changes compatible with earlier and later observations. **[C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)** tests how much the readings settle.
 - **A.3.3.CC** constructs the compatible configuration description from which state-change work can begin.
 - **B.5.FM** constructs a first model for the working question; **B.5.MPC** connects the physical, mathematical and computational contributions.
 - **B.5.MPC.R** revises the affected contributions when the question or conditions change.

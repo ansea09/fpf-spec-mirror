@@ -6,12 +6,12 @@ section_id: "A.15.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.5/A.15.5__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.5 — Work-Entry Readiness and Full-Kit Preparation"
   - "A.15.5:4 — Solution"
-line_start: 33576
-line_end: 33663
+line_start: 34967
+line_end: 35056
 dependencies:
   - "A.10"
   - "A.15"
@@ -36,6 +36,7 @@ keywords:
   - "blocked readiness overread"
   - "commitment disposition"
   - "full-kit condition"
+  - "full-kitting"
   - "launch gate"
   - "planned slot fillings"
   - "prospective permission inputs"
@@ -49,7 +50,7 @@ keywords:
 
 State readiness as a domain-local result about the identified plan content. When the result needs its own reference, identify its C.2.1 episteme; retain a durable representation when later access requires it.
 
-**Full-kit use.** Use the plan, input facts and readiness result needed by the work-entry question. The source contribution and limits of the TameFlow adaptation are stated in §11.
+**Full-kitting.** Decide how far the preparation must carry you. To protect a piece of work through delivery, find what could bring it to a halt for lack of an input. Secure those inputs or a dependable way to obtain each by the time it matters. Readiness for the next step alone leaves the rest open. If only an inquiry is ready, decide separately whether to undertake it (§§4.2–4.3).
 
 #### A.15.5:4.1 - One work-entry readiness claim
 
@@ -74,13 +75,15 @@ The result episteme states the readiness judgement. If a current claim says that
 
 #### A.15.5:4.2 - Readiness criterion and full-kit inputs
 
-Start from the decision about entry. If the question is whether the item passes a specified criterion, apply it and state the scope of that verdict. To design a criterion for the promised work, work back from the results due, their recipients and deadlines. Follow the contributions each result needs, when each input must be available and who can secure it. Include a handoff when the next contribution depends on what it receives. Check shared capacities and reservations across the combinations of demand the agreement permits, including successive claims on a stock before it can be replenished. A resource needed later can be secured by a dependable arrangement for obtaining it in time. Separate a choice the team can make at entry from one another party may make later. If a promise covers either choice, establish that the team can honour it with the information and authority it will then have.
+**What must we be able to finish?** Apply a prescribed entry criterion as given and say how far its verdict reaches. To design one, begin with the result you need, when you need it and how you will know you have it. For a promise to others, include what each must receive, in what condition and by when. Work back from each use through the checks and handovers it depends on. Where could the work stop for lack of something you could arrange now?
 
-**Who can use the reserved time?** For example, on a shared test rig, list the sessions each required trial could use. Keep a session only if the inputs will be ready, a qualified performer with the necessary permission can use that rig then and the result can reach its user in time. A Tuesday permit cannot cover Monday's booking. Count one rig session once even if several performers qualify.
+**What do we still need?** Is a fresh observation, a particular method or someone’s own contribution required? Keep every such condition. What already meets the terms, and what requires new work? Where the means are open, consider other ways of satisfying the need, including reuse. Establish that it serves the same use under the actual conditions. Keep each sufficient combination intact. For each combination, what is already secured, what can you dependably obtain in time and what remains to arrange before starting? To postpone an arrangement, establish who can make it and how late they can still do so. Include any preparation the performer will need.
 
-When each trial needs one session and distinct sessions are compatible, try assigning a different listed session to each trial. If a session may be cancelled, will the team know in time to rearrange the trials? C.32.MWA.PP:4.7.1 shows how to assign the trials and find indispensable sessions.
+**What must be ready together?** For each condition find the starts that let you meet it when required. A condition may have to hold at entry, throughout an operation or again at a later use. Intersect the sets of starts within one feasible arrangement. For each combination of demands you must serve, count an exclusive resource only once at a time. For stock, fix the opening time and [follow the balance](https://fpf.tools/C.29.BB:4.3) from the usable quantity then. Count each later supply once, when we can rely on using it. At each withdrawal time check whether the remainder covers the quantities due together, then deduct them. Two jobs can each have a suitable start and still compete for the same resource. Where each job needs one of its eligible slots and distinct slots are compatible, [find a joint assignment](https://fpf.tools/C.32.MWA.PP:4.7.1) under its stated conditions ([§5.4](https://fpf.tools/A.15.5:5.4)).
 
-For example, a workshop is to issue one replacement cartridge to each of two crews on the same day. It has one cartridge and can obtain another only the following morning. Each issue considered alone fits the stock. The first issue exhausts it before the second crew can be served. Under an agreement for just one issue to whichever crew claims it first, that same stock covers the quantity due. These terms determine which stock condition belongs in the criterion.
+**What can only be learned by doing?** Secure the means of finding out, including access to anyone whose judgement you will need. Work out what each finding would let you do. Where others must act on it, establish how they will recognize it and coordinate any joint response. For each preparation ask [what you can still learn in time](https://fpf.tools/C.32.MWA.PP:4.7.2), including late or missing answers. Allow for the cost and delay of finding out. Distinguish a choice you can settle now from one you must leave open to someone else. For a guarantee, find a preparation that allows you to honour every choice still owed. At each decision choose one action that works across the possibilities the chooser still cannot distinguish, with the authority and resources then available. Apply [C.43 §4.3](https://fpf.tools/C.43:4.3) to later decisions. If only the inquiry can be assured, define what would complete it and when to stop and reconsider the larger undertaking ([§5.2](https://fpf.tools/A.15.5:5.2)).
+
+**Which demands conflict?** First establish that some preparation is possible under the fixed conditions alone. If a finite set of demands defeats every preparation and dropping a demand only relaxes the test, try dropping each in turn. Leave it out if the remainder is still infeasible. Each demand left at the end is essential to this conflict. When you tried removing it, some preparation met all the other demands then present. That preparation still covers the remaining ones. This identifies one conflict minimal by inclusion. Could earlier information or a later commitment resolve it? To change an obligation, return to those entitled to change it.
 
 For a reusable criterion, specify the work it covers, the conditions that would permit or prevent entry and the time at which each condition must be met. Give the rule for resolving any overlap between verdicts. Show how the rule treats the combinations of demands and later choices within the agreement. When applying it to a proposed start, state:
 
@@ -93,7 +96,7 @@ Full-kit thinking helps recognize possible inputs. Check only the input claims t
 
 1. exact A.15.2 plan content and any A.15.3 planned fillings, with the declaration member and conditions that give each filling meaning;
 2. current information, source-currentness, publication, measurement, evidence, or assurance claims under their subject patterns;
-3. resource-availability or reservation claims, intended performer Systems and local system-role-kind conditions, any already obtaining occurrence of an exact directly declared `U.SystemRoleAssignment` species when C requires an assignment, capability threshold or fit result, and commitment claims when C uses them; plus any current work-in-progress or load and flow-policy claims under the pattern that defines their counted work, boundary, threshold, and qualification window;
+3. resource-availability or reservation claims, intended performer Systems and local system-role-kind conditions, any already obtaining occurrence of an exact directly declared `U.SystemRoleAssignment` species when C requires an assignment, [any condition it must satisfy at the required time](https://fpf.tools/A.2.5:4.5), capability threshold or fit result, and commitment claims when C uses them; plus any current work-in-progress or load and flow-policy claims under the pattern that defines their counted work, boundary, threshold, and qualification window;
 4. preparation or checking results required by C, and separately admitted preparation/checking Work only when its occurrence is consumed by the criterion;
 5. the applicable prospective permission basis, including a standing rule and the facts satisfying it, or the particular A.2.8.PER grant or finding the criterion uses, within its effective scope and time; and
 6. an exact A.21 `GateDecisionResult` only when a current A.21 profile application governs the declared check applications and their mappings to that decision. A gate used as a premise needs an independent basis. Exclude the decision that depends on this readiness verdict.
@@ -131,5 +134,5 @@ Use A.21 when a current profile application governs the declared check applicati
 
 #### A.15.5:4.5 - Relation to P2W and Pattern Use
 
-When `E.18.1` carries accepted problem-side material to a readiness question, `E.18.1` names that carry-through relation and cites `A.15.5` for the readiness result. When a user needs to know which pattern to use before readiness is current, use `E.11.PUR`.
+When readiness depends on an accepted claim about the problem, show how it changes what must be secured. Return the verdict and its limits to [the decision that needed it](https://fpf.tools/E.18.1:4.0). A failed preparation can rule out one plan while leaving another method or [a change to the creator’s capability](https://fpf.tools/A.1.STM:4.1.1) open. [Recheck affected conditions](https://fpf.tools/E.18.1:4.5) when the plan changes or the means available to carry it out change. Use E.11.PUR to choose among pattern uses you have inspected.
 

@@ -6,12 +6,12 @@ section_id: "F.17:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:4 — Solution"
-line_start: 139987
-line_end: 140003
+line_start: 149891
+line_end: 149907
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -61,8 +61,8 @@ Recover the naming objects needed for the declared reuse, then constitute a row 
 4. **Address a local sense only when useful.** Resolve `SchemeSenseCell` under the effective by-value `ReferenceScheme` for exact local meaning, including both ends of an F.9 test. Create a separate address where needed. Cite a selected bounded-model-use Structure only when its organization changes this naming use. The cell does not require a NameCard or row.
 5. **Open the public-row gate independently.** Apply F.14 again when public, Core-facing, durable, or cross-local reuse needs a row. The current F.18 public-row interface supplies the exact NameCard, selected designations, governed value and kind, the locator for its defining or constraining pattern, effective scheme, and exact cell. None of those inputs alone requires the row.
 6. **Add a Bridge only for an actual cross-local relation.** Compare the exact `<ReferenceScheme, LocalSenseClaim>` projections. Where the use relies on a semantic correspondence between different projections, cite an obtaining F.9 Bridge between the exact cells and separately cite the affirmative C.2.1 use claim plus its current A.10 or B.3 reliance. Same spelling, scheme difference, or cell presence proves no Bridge.
-7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value; its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Split unlike governed values or independently different uses into separate rows.
-8. **Keep succession and availability downstream.** Use `EpistemeEditionRelation` only when a later row episteme historically continues an earlier one under C.2.1. When availability is current, use the exact E.24.PUB expression, bearing, and publication relations. A row, row id, form, carrier, upload, or rendering establishes neither succession nor publication by itself.
+7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value. Its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Hold the name and the value fixed. Could two readers still need different rules for using the name, or could one citation need revision while the other remains valid? Recover which conditions govern each. Split unlike governed values or independently different uses into separate rows.
+8. **Keep succession and availability downstream.** Use `EpistemeEditionRelation` only when a later row episteme historically continues an earlier one under C.2.1. For availability, trace the selected edition through its expression and carrier to the intended audience under E.24.PUB. If admitting the row already gives those readers access, one act can serve both purposes. Otherwise identify the missing access or publication step. A row, row id, form, carrier, upload, or rendering establishes neither succession nor publication by itself.
 
 Apply the static and regression checks to the affected row, then stop. The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
 

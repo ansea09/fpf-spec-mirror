@@ -6,12 +6,12 @@ section_id: "E.23.CAE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:4 — Solution"
-line_start: 130782
-line_end: 130886
+line_start: 140605
+line_end: 140715
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -54,12 +54,12 @@ CapabilityAccessExpressionProbe@Use:
   controlledChangeCondition:
   protectedConditions:
   disposition:
-  strongestSurvivingRival: <or none retained within the tested alternatives and conditions>
+  strongestSurvivingRival: <leading rival and grounds, unranked, or none within the tested scope>
   unsupportedUse?: <only a materially unsupported use at issue>
   candidateRoutes:
 ```
 
-This optional form records the probe result; it introduces no new FPF kind.
+Use the optional form with the observations and the alternatives still open. In `strongestSurvivingRival` report a preference only when the evidence and comparison criterion warrant one. With several outstanding possibilities give them together or point to their comparison. The form introduces no new FPF kind.
 
 #### E.23.CAE:4.2 - Run the differential probe
 
@@ -69,13 +69,19 @@ This optional form records the probe result; it introduces no new FPF kind.
    Select the scale of the observation from the demand that failed. If it concerns one performer's action, a record of that action may suffice. If it concerns a joint result, ask whether all the observed actions could succeed separately while their timing, handover or use defeats the result. Compare the arrangements that differ in the relevant relation. Keep the conditions in which each observation was made.
 3. **Hold development and updating fixed.** During the contrast, avoid new teaching, rehearsal, procedure rewrite, fine-tuning, parameter update, recalibration, or other development where safe and feasible. If the probe necessarily changes the holder, mark the affected distinction unresolved or narrow the claim.
 4. **Return to a qualified reference condition.** Use matching observations for the diagnosis. For a fresh attempt or independent observation specified in the commission, establish who carried it out and under what conditions. When the diagnostic comparison is still open, recreate a previously successful or separately qualified condition without further development. A return such as `A → B → A` can show whether the response reappears on return to the reference setting. If the receiving question concerns independent choice in B, the preceding A attempt may itself suggest the choice. Obtain an observation of B before that reminder, or use an earlier qualified observation under the intended conditions. Reappearance supports availability under the conditions actually tested.
-5. **Vary a decision-bearing condition.** For a remaining unresolved contrast, change the smallest condition that can distinguish live rivals: an overt cue, cue reliability, preceding decision state or uncertainty, role, record, authority, tool, task or context identifier, state feedback, blocked versus interleaved order, transition frequency, or another domain-relevant condition. A label or visible setting is not assumed to be the effective context.
+5. **Construct a contrast from the different consequences.** What would you change next under each explanation? Take a contribution one explanation requires and another can do without. Trace where its presence would first change the observable response. Try to vary its availability while preserving the other conditions. For rival explanations that both require it, look for the conditions under which each predicts it will be used. Work out what the observer could obtain under each explanation, including what the intervention itself would reveal. Which results of the probe would leave the same decision open? If the observations would all look alike or the first useful difference would come too late, seek an earlier trace or [change the probe](https://fpf.tools/C.39.INV:4.3.1). A change of label need not change the effective context.
+
+   **What needs restoring?** Start from the work that has to become possible again. Trace each way of doing it to the contributions it requires together. Keep alternative ways separate. Where additional supports leave earlier ways available, find [which combinations would suffice](https://fpf.tools/B.5.RR:4.3.1) under the established rules. A support can be omitted if a sufficient combination without it remains available in time. Two omissions can each spare a different combination and jointly destroy them all. To call a support indispensable, rule out every admissible way without it.
+
+   If restoring a support changes what the holder will notice, attempt or learn, derive the alternatives again under those conditions. A successful return with all supports restored establishes what happened with that combination. It leaves open what would have happened with fewer. Seek a further contrast only for the question still open.
+
+   Choose among contrasts permitted by the work. Cues, their reliability, the previous decision, records, tools, authority, feedback, task order and frequency of transitions can each change a response. Preserve the opportunity to observe a choice before any cue that would supply it.
 6. **Observe applicability separately.** Ask whether the relevant Method, response, routine, policy, or prior case is selected as applicable before judging execution. For a person this may involve recognition or choice; for an organization it may involve routing, role, record, or authorization; for AI or robotics it may involve task/context identification, policy routing, or function activation. These are different mechanisms occupying one observational position.
 
    In particular, observe what was chosen before a cue. If the cue supplies the missing operation, a later success demonstrates its use with that help. If it merely makes an already available relation recognizable, the contrast can support a difficulty in recognizing applicability under the original conditions. A prior observation that distinguishes these explanations may suffice. When both explanations still fit and would lead to different interventions, vary what the cue supplies.
 7. **Separate availability, adaptation, enactment, and result.** Where the case permits, observe whether the response can be accessed or activated, whether it can be transformed for the changed demand, whether the actual performer arrangement can enact it, and whether the required result obtains. A later failure does not by itself establish an earlier one.
 8. **Compare live rivals.** Retain every explanation still compatible with the observations. Ordinary cue effects, interference, envelope mismatch, configuration loss, applicability failure, access or activation failure, adaptation failure, enactment failure, and actual holder change are not synonyms.
-9. **Return a disposition and candidate routes.** State what the contrast distinguishes and under which conditions. Identify the earliest established failure when the evidence gives an order. When failure depends on how several contributions fit together, describe the relation the observations support. Give the evidence, the strongest surviving rival (if any), any materially unsupported use at issue, and patterns or domain Methods that could receive the result. If no rival remains among those tested, state that bounded result. Do not choose a route on the strength of the disposition alone.
+9. **Return a disposition and candidate routes.** State what the contrast distinguishes and under which conditions. Identify the earliest established failure when the evidence gives an order. When failure depends on how several contributions fit together, describe the relation the observations support. Give the evidence, the alternatives still compatible with it and what would differ between them, any materially unsupported use at issue, and patterns or domain Methods that could receive the result. If no rival remains among those tested, state that bounded result. Do not choose a route on the strength of the disposition alone.
 
 These steps organize observations, not a universal cognitive pipeline. A holder may implement them through simultaneous, recurrent, distributed, or structurally different processes.
 

@@ -6,12 +6,12 @@ section_id: "C.40.DC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:5 — Archetypal Grounding"
-line_start: 97568
-line_end: 97627
+line_start: 105187
+line_end: 105250
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -38,9 +38,13 @@ Where does a review stall? Mira may know what she needs and lack access to it. S
 | First result | A supported answer and its limit, a specific request for work due or worth adding, or an obstacle that prevents the review from proceeding. |
 | Stop/non-use | A qualified answer can finish the reviewer's inquiry. Check separately for an outstanding commitment. Use the specialist Method directly if the substantive specialist question is the whole task. |
 
-For example, suppose Mira correctly questions whether a test covers the proposed release. If a colleague has paired two reports whose only visible difference is the software version, the colleague has already singled out a difference to investigate. Mira may still have judged its significance. To find out which differences she would investigate herself, give her the release question and the ordinary permitted sources on a fresh case. Obtain her reasons before offering a selection. If she has already identified the needed test but cannot retrieve it, try providing access without selecting the evidence for her.
+Suppose Mira correctly questions whether a test covers the proposed release. If a colleague has paired two reports whose only visible difference is the software version, the colleague has already singled out a difference to investigate. Mira may still have judged its significance. To find out which differences she would investigate herself, give her the release question and the ordinary permitted sources on a fresh case. Obtain her reasons before offering a selection. If she has already identified the needed test but cannot retrieve it, try providing access without selecting the evidence for her.
 
-Use these differences to decide what to develop. Use the applicable capability and review practices to establish what Mira can do under the proposed conditions and what carries to later work.
+Now suppose exactly the same pair appears on Mira’s screen through a saved search. Who set it up? Her earlier request for these versions, made before anyone suggested the comparison, could establish that she had already chosen it. A search prepared by a colleague could leave her only the judgement about coverage. The display by itself tells us neither. In the first case, can she still run her search after the index changes? In the second, would she think of checking the version if the index stopped drawing her attention to it (§4.2)?
+
+What if Mira must also devise a check (§4.3)? All her comparisons so far have used reports that name the tested version. Now suppose a supplier omits it. The old comparison has lost an input. What did that input establish? The release decision needs a connection between the test run and the build offered for release. Could Mira follow the run number back to the lab’s build record and compare it with the release record? Check whether she can obtain both records, whether the run uniquely identifies a build and whether the build identity covers what matters for this review.
+
+Giving her that question leaves her to check the records. To find out whether she would devise the comparison herself, leave the choice of evidence open on another review. If the index always supplies the link, she may do excellent reviews without ever having to find another way. If the evidence is available but she stalls, offer the run number without suggesting a comparison. If she now works it out, the next practice can leave her to find the clue as well. Use the applicable capability and review practices to establish what carries to later work (§4.2).
 
 Two directions now differ materially:
 
@@ -55,7 +59,7 @@ Two directions now differ materially:
 
 The candidates do not yet share a qualified same-result comparison: the first proposes development of independent recognition; the second proposes supported result use. The next question is which contribution the receiving review needs and what human-capability or supplier result can qualify the corresponding transition. Combining them creates another candidate whose joint time and support need testing.
 
-The result is two conditional directions, not a learning programme or recommendation. If a selected direction calls for human capability development, an applicable programme-design Method can supply programme candidates and comparison. Within that branch, any requested programme recommendation and authorized programme choice remain separate; only then can an applicable learning-material production Method realize the appropriate Guide. The person can also stop now with the conditional directions and the support limits that matter; a support request is a further selected contribution.
+Mira can stop with these two conditional directions. To select practice material she would first need to know which decisions she should learn to make. If both prompt clearance and Mira’s own judgement matter, set a time for specialist intervention that protects clearance. Can she still attempt the decision before that time? If the interval is too short, arrange separate practice (§4.3).
 
 #### C.40.DC:5.2 - A faster retrieval candidate is not a cost-free improvement
 
@@ -69,7 +73,7 @@ This constructed example stipulates a service unit's manual qualification arrang
 | Affected-System distribution | Reviewers currently bear the recovery burden. | Some burden moves to the index maintainer. | The recipient of the time saving and bearer of the new burden differ. |
 | Protected conditions | Existing confidentiality and traceability basis. | The proposed index's custody and coverage are not yet qualified. | The protected-condition premise blocks a positive whole-configuration conclusion. |
 
-The finite change is adding and maintaining the index, not merely subtracting twenty minutes. Discarding the index could reverse its future use but would not recover spent setup time. A later model-assisted retrieval candidate would start from whichever configuration is then assumed, including its index-maintenance burden; it cannot reuse today's `S0` silently.
+Compare the whole change (§4.5). The estimate saves twenty minutes per package for reviewers and adds setup and maintenance for someone else. Discarding the index would end its use without recovering setup time. A later model-assisted retrieval proposal would start with whatever arrangement then exists. If that includes the index, compare the new proposal with continued use of the index.
 
 Check custody and use with the access owner. Can reviewers still account for the required claims and trace their support using the index? Can the unit provide setup, verification and maintenance while protecting ongoing work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
 

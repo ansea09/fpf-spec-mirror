@@ -6,12 +6,12 @@ section_id: "B.5.EA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:5 — Archetypal Grounding"
-line_start: 49835
-line_end: 49876
+line_start: 51645
+line_end: 51686
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -31,7 +31,7 @@ Returning to the occasion, the designer recalls a pause after their suggestion. 
 
 Asked whether another occasion helps explain that phrase, the designer recalls submitting a design note. Its form allowed long comments, but the decision fields offered only the same two alternatives. “No room for comments” fails in that episode too: there was a comment box.
 
-The listener asks, “What does the form help you notice about the meeting?” The designer answers, “Both accepted what I said as a comment. I wanted my proposal to become another option, not another comment about those two.” The second episode changes the meaning of “room” in the first; it does not just add another instance of an unproductive meeting.
+The listener asks, “What does the form help you notice about the meeting?” The designer answers, “Both took what I said as a comment. I wanted my proposal to become a third option.” The meeting prompts the designer to ask about the form. “Who could put a suggestion from the comment box on the list before the decision?” If the reviewer could do that, the two fields limited what the designer could enter directly. The proposal could still reach the list. If the decision used only the two fields and nobody could add an option, the form closed that route.
 
 The initial contradiction separates into two conditions: permission to speak and the possibility of changing the set being considered. The designer can request consideration of a third option. The listener has not established that the chair intended to exclude it.
 
@@ -45,7 +45,7 @@ A teacher says, “They do not understand.” Asked when this became apparent, t
 
 Suppose the class was revising the two-session allocation in C.39.RO:5.2. A and C shared one session, B and D the other. The new conflict AC means that A and C have to be apart. What work did the diagram do? If it supplied conflicts missing from the assignment, make those facts available to everyone. If it also outlined which activities had to move together, someone had already worked that out for the learners.
 
-To teach that step, keep the allocation and new conflict AC fixed. Compare what follows with and without BC among the original conflicts. With AB and CD alone we can exchange C and D. With BC too, both A and C must be opposite B, whichever session B gets. They cannot be apart. A learner trying allocations one by one can learn to derive what a whole family must preserve. Someone already doing that may need only the missing facts.
+To teach that step, keep the allocation and new conflict AC fixed. Compare what follows with and without BC among the original conflicts. With AC added to just AB and CD we can exchange C and D. If BC was also an original conflict, both A and C must be opposite B, whichever session B gets. They cannot be apart. A learner trying allocations one by one can learn to derive what a whole family must preserve. Someone already doing that may need only the missing facts.
 
 On a different job supply the conflicts and the usual aids. If the learner must discover which activities are linked, leave that grouping open. Finding it under those conditions can show transfer. It cannot tell us who first noticed it in class.
 

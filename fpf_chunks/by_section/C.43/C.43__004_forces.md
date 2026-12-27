@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.43"
-pattern_title: "Connect Observation, Choice and Action in Control"
+pattern_title: "Control a Process: Coordinate Planning and Correction"
 section_id: "C.43:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__004_forces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
-  - "C.43 — Connect Observation, Choice and Action in Control"
+  - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:3 — Forces"
-line_start: 100605
-line_end: 100615
+line_start: 108708
+line_end: 108720
 dependencies:
   - "A.12"
   - "C.11"
@@ -20,14 +20,19 @@ dependencies:
   - "C.30.LCA"
   - "C.32.LCA"
   - "C.40.OD"
+  - "C.43"
+  - "C.43.CT"
+  - "C.43.EX"
 keywords:
 ---
 
 ### C.43:3 - Forces
 
-| Force | Consequence for reasoning |
+| Force | What it changes in control |
 | --- | --- |
 | The world changes during deliberation | Relate information and proposed action to the time at which they can matter. |
+| Fast correction and slower planning | The regulator needs a reference it can track. The planner needs the limits and costs of tracking it before committing to that reference. |
+| Internal feedback and independent observation | A copy of a command can improve the next estimate. It cannot tell you that the actuator obeyed. |
 | Useful action under incomplete knowledge | Preserve distinctions that could change the action without requiring a complete description of the system. |
 | Present gain and future choice | Compare what a continuation obtains and what it leaves possible, including its informational effects. |
 | Several participants and shared conditions | Keep affected interests, commitments, resources and authority visible before aggregating consequences. |

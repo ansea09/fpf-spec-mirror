@@ -6,12 +6,12 @@ section_id: "C.20:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.20/C.20__007_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
   - "C.20:5 — Archetypal Grounding"
-line_start: 66572
-line_end: 66635
+line_start: 69366
+line_end: 69429
 dependencies:
   - "A.1"
   - "A.14"
@@ -65,7 +65,7 @@ The three exact relation occurrences are `disciplinePartOf(HazardCausalityCanon-
 
 At the continuation check `2026-07-31T23:59Z`, each contribution remains required, the canon meanings remain connected to method preconditions and result meanings as stated by the exact whole-forming claims, the same candidate and reidentification rule continue, and no cessation boundary has occurred; therefore the right boundary remains open. If the part ceases to qualify under §4.2 and later qualifies again, its interval ends at cessation and a new `disciplinePartOf` occurrence begins on return. The field assembly requires those contributions, and the reidentification rule admits them as current parts.
 
-The A.17 Characteristic `PracticeKnowledgeCouplingReplayability` concerns `SafetyEngineering-SE`. For each declared class of safety work, can the canon constrain the Methods and can their results lead to revision of the canon? On this local ordinal Scale, `broken` means both directions work together in no class, `partial` in some but not all, `replayable` in all. Require a nonempty set of classes. If the evidence allows more than one rating, keep that uncertainty. No constituent has this whole property alone.
+The A.17 Characteristic `PracticeKnowledgeCouplingReplayability` concerns `SafetyEngineering-SE`. Follow the same claim in both directions within each class of safety work (§4.5). On this local ordinal Scale, `broken` means both directions work together in no class, `partial` in some but not all, `replayable` in all. Require a nonempty set of classes. If the evidence allows more than one rating, keep that uncertainty. No constituent has this whole property alone.
 
 If a current use needs a measured value, C.16 requires the exact measurement subject, method, model, Scale, dated measurement Work, uncertainty, and result episteme; the label alone supplies no reading.
 

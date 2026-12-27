@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NU.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
-line_start: 97050
-line_end: 97252
+line_start: 104671
+line_end: 104869
 dependencies:
   - "C.17"
   - "C.18"
@@ -38,19 +38,13 @@ keywords:
 
 **Use this when** an opportunity inquiry keeps returning to one course, provider, technology, role, or familiar future, while a different receiving use or support could reveal a more useful contribution. Also use it when idea generation is expanding but nobody can say what difference the next search should expose or when to stop.
 
-Start with one bounded subject, a question worth investigating, a horizon, protected conditions, and an effort limit. The question may concern a known receiver or what a change to available material could reveal. Ask what could change if the receiving use, the way of contributing, a relevant characteristic, or the support were different. The first useful result can be a small set of materially different leads with their generating operations, sources and next question. An examined local result can also be enough to stop this branch.
+Start with a subject, a question, a horizon, what must be protected and an effort limit. You may know the work someone needs done, or only what you can now do. Even the problem can change during the search. A *lead* suggests where to look and why. Whether someone needs the contribution and whether you can supply it may still be open.
 
-This is opportunity-generating search: the worthwhile problem and target contribution may be provisional. A *lead* is a possibility worth examining, not yet a supported need, complete direction, or reachable change. A separate adviser is unnecessary.
-
-**Ordinary non-use boundary.** Reuse an adequate lead or direction set when another search is unlikely to change the current inquiry. If a bounded decision-support question already needs a finite alternative set, use an applicable Method for generating decision alternatives. If one domain practice owns the whole discovery question, use it. If the only question is a requirement's justification, use C.11.DUA with its domain basis without reopening opportunity search. Do not open a generation archive merely to remember two possibilities.
+**When to stop or start elsewhere.** Reuse an adequate set. A useful local result can suffice. For a settled decision that requires a finite set of alternatives, use the applicable decision practice. For a search entirely within an established practice use its method. For the merits of a requirement alone, use C.11.DUA with the relevant specialist.
 
 ### C.40.NU:2 - Problem
 
-A search can inherit its answer from the first suggestion. Searching for better courses still assumes that learning is the needed change; searching for better models still assumes that the model is the limiting part. Different brands are then mistaken for different opportunities.
-
-Unbounded brainstorming fails differently. It accumulates possibilities without a recoverable receiving use, generating operation, source limit, or next discriminating question. Idea count and novelty replace usefulness; checking every lead consumes the time intended for development.
-
-The practitioner needs enough contrast to expose consequential unknowns, without claiming an exhaustive possibility space or making evidence qualification a prerequisite for imagining anything.
+A search can inherit its answer from the first suggestion. Seeking better training assumes the performer needs to learn something. Seeking a better model assumes that the model limits performance. A long list can hide this dependence. How do we find a different possibility worth investigating before we know which change would help?
 
 ### C.40.NU:3 - Forces
 
@@ -65,19 +59,23 @@ The practitioner needs enough contrast to expose consequential unknowns, without
 
 ### C.40.NU:4 - Solution
 
-Vary the few dimensions that could change the opportunity, make the resulting differences inspectable, and stop once the inquiry has a useful result or a specific limit.
+*What can we do now? → Who could use that effect, and when? → What else could produce it there? → Where would the alternatives make different work possible?* Start at either end of the connection between an effect and its use.
 
 #### C.40.NU:4.1 - Choose the search question and its limit
 
 Recover the subject and configuration, the receiving concern when known, the local question, horizon, protections, and effort boundary. Use `C.40.OI` only if these are too loose to distinguish a useful lead from a slogan. Use `C.40.OC` when an unclear characteristic, scale, or current reading prevents a productive contrast.
 
-Write a question such as: “What different contribution could help the receiving engineer recover unsupported acceptance claims within this quarter?” The question may explore what is worthwhile; it need not name one fixed target or preferred solution.
+What could someone gain or stop having to do? Keep the proposed solution open. If you start with a means, ask which constraint its effects could lift.
 
 Name what may be investigated at the chosen effort and with the available permissions. A short source search and a permitted conversation may be enough. If protected records, experiments, or professional assessments are needed, return the corresponding access or specialist request before doing that work.
 
 #### C.40.NU:4.2 - Search from more than one direction when it can change the answer
 
-**What could we do with this?** Start with what the change lets someone detect, make or prevent. Follow the result to an operation that could use it. What could its performer now do that was out of reach? Which other contributions would it take? If the first use fails, follow the same effect into different work.
+**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. Look for work where someone already pays to obtain that effect, waits for it, works around its absence or had to give up without it. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
+
+**From a use to another means.** Take the first step that would fail without the proposed means. What would restore it? Look upstream for a step that already produces what it needs, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
+
+**Where should the search turn next?** Take a condition under which the proposed means loses its use. Look for someone who works under that condition and can still obtain the effect. What do they rely on instead? Could you obtain it here? Conversely, look for a use where a limitation of the original means would cease to matter. If that use needs a different effect, look for a way to produce it under the new conditions. A means that failed in the original job may be the first to try in the new one. Use the questions below to locate a change worth pursuing (§§5.1, 5.4).
 
 | Operation | Question to try | Difference to retain |
 | --- | --- | --- |
@@ -88,41 +86,37 @@ Name what may be investigated at the chosen effort and with the available permis
 | Combine or change support | Could access, feedback, review, interfaces, resources, or a different division of contributions make an existing capability usable? | The support change and the dependency it would remove or introduce. |
 | Challenge an assumed constraint | Is this restriction a fact, an authoritative limit, a chosen premise, or an untested assumption? | A conditional alternative and the premise that must be resolved. |
 
-Do not lift a binding safety, confidentiality, legal, or authority condition merely to generate a convenient lead. If the requirement's own justification is the live question, use `C.11.DUA` §4.3 with the competent domain contribution. Identify the protected person or System and outcome, governed quantity or activity, evidence and threshold basis, marginal protection, full burden and displaced protective work. Compare retaining, tightening, revising or replacing it only where those are meaningful alternatives.
+Protect binding limits, including safety, confidentiality, legal obligations and authority. When a requirement itself is in question, use C.11.DUA §4.3 with the responsible specialists. Identify whom or what it protects, the activity or quantity it governs and the outcome it should prevent. Compare the additional protection, evidence for the threshold, full burden and displaced protection across the relevant alternatives. Return that judgement separately from who could change the requirement and when. Even if an amendment would help, retain the current limit for work due before a change can take effect. Keep a conditional lead for later if the prospect of change warrants it.
 
-Return the supported requirement recommendation and the reason or limit needed for this opportunity inquiry. Keep its present force, amendment authority and feasible window distinct. The appraisal can finish when timely amendment is unavailable; current leads still inherit the original binding limit. A possible later revision does not restore the opportunity lost under the present conditions.
-
-Use explicit value questions: what would matter to a receiver, what burden should diminish, and what must remain protected? When group advocacy could anchor the search, let participants first propose possibilities independently, then use their differences to extend the set. Neither a workshop nor a separate group is mandatory.
+**What has our favourite proposal kept us from considering?** Ask those who would use or support the result what they most want to achieve, what burden they could avoid and what must remain protected. Take each aim in turn. If it guided the search, what would you change, who else might benefit and which other means might work? If early proposals could steer a group, let people try this independently before they hear one another’s suggestions. Use a difference between the proposals to look for a possibility neither participant raised. Then take each lead back to all the aims and protections together (§5.1). [C.40.OCN §4.2](https://fpf.tools/C.40.OCN:4.2) follows that search into later work.
 
 #### C.40.NU:4.3 - Keep the operation, source, and claim status together
 
-For each retained lead, say what was varied, where the idea came from, what concrete difference might matter, and any material limit or unsupported premise. Preserve a source date or edition when its currentness affects the next use. Distinguish the source's claim from the inference made for this subject.
-
-For example: “The supplier describes long-record retrieval; changing the receiving use from automatic approval to claim-to-evidence recovery suggests a possible review aid. We have no result establishing its accuracy or permitted use with these records.” That is a search lead with a testable connection, not a supplier-validated opportunity.
+For each lead, what did you vary, what effect does the source support, and what have you inferred about this use? Name the premise that could defeat the inference. Keep the source date or edition when it matters.
 
 Independent-looking pages that repeat one announcement supply one lineage of suggestion. A demonstration for another person, organization, model configuration, or environment is an analogy until the receiving practice qualifies its use. Use `C.40.OC` for a relied-on characteristic transfer and `C.40.JF` for a material reachability premise.
 
 #### C.40.NU:4.4 - Retain meaningful contrasts without prematurely ranking them
 
-Keep a lead when its difference could change the receiving problem, proposed contribution, support, burden, protection, horizon, or next evidence request. Merge duplicates whose differences change none of those. Do not discard a distinct useful question solely because another lead has a more impressive demonstration.
+Carry a candidate into the proposed work. Would it change what to offer, whom to ask, which support to secure, what to protect, or how much time or effort the recipient needs? Combine descriptions that give the same answers for this inquiry. Preserve distinct conditions of success even if the present outcomes coincide. A change in one condition may leave only one means usable.
 
-Keep the current way, a smaller repair, or no new development when each is a serious answer. “No new development” still has the continuing Work, costs, and exposure of the baseline.
+**What if all our trials give the same answer?** Find a condition one means needs and the other might do without. Who could change it while preserving the job? Conversely, if the means available work equally well in two jobs, what could a different means rely on that only one job supplies? Look for that means or [try to construct it](https://fpf.tools/C.40.CD:4.2). Check what would happen on both jobs. A means rejected for routine use can still be useful for this comparison. Before discarding it, ask [who could obtain it again in time](https://fpf.tools/C.40:4.12.2) (§5.1).
 
-Mark leads as ready for problem/contribution inquiry, conditional on a named premise, rejected for this use, or retained for a separately stated future question. These are working descriptions, not scores or a universal classification. The strongest available result may be that none of the searched leads yet identifies a worthwhile contribution.
+Include continuing as before and making a smaller repair when credible. Count the continuing work, costs and exposure in each. Distinguish what can be pursued now, what depends on a missing premise, what fails here and what may matter elsewhere.
 
 #### C.40.NU:4.5 - Stop at a useful difference or a gap
 
-Stop widening when the retained contrasts expose the unknowns that can change the inquiry at its chosen effort, when an adequate set already exists, or when a missing premise makes further generation uninformative. If the effort limit is reached first, report that limit and any consequential unsearched area; do not describe the search as sufficient merely because the time was spent.
+For each outstanding question, take the plausible answers in turn. Would the next inquiry be different? If all promising leads depend on the same unknown, look for a way around that dependence or a source that could settle it. Finding another means with the same dependence may add little.
 
-When the receiving inquiry needs a further answer, state the discriminating question and how plausible answers would change the leads. A sufficient local result or adequate lead set can end the search. Use `C.40.PC` when the missing result is the receiver's worthwhile problem or proposed contribution, and `C.40.DC` when that result is already adequate and directions need support configurations. A return to one missing frame or characteristic is also a complete outcome.
+Stop when the requested difference or local answer is available, or when further search cannot help within the agreed effort. For a comparison, keep the competing answers and what distinguishes them. For a claim of completeness, show how the search covered the declared range. If time or evidence runs out first, name the limit and what the unsearched area could still change. For optional inquiry compare the expected gain with the burden and delay (A.15.9 and C.11.DUA).
 
-A two-sentence return can suffice: “Changing the use and support exposed claim-to-evidence recovery and shift-exception handoff as different leads; three other products repeat the first mechanism. We stopped after the agreed source search because the next difference depends on whether receivers need either contribution; accessibility beyond the current office use remains unsearched.”
+Use C.40.PC to establish a worthwhile problem and proposed contribution, C.40.DC to develop ways of supporting one. A missing fact about the subject or a characteristic can itself be the next question.
 
 #### C.40.NU:4.6 - Use formal search machinery only for the questions it answers
 
 Use [C.17](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when novelty, creativity, or value must be characterized for a named bearer, comparison basis, and objective. A novelty result alone does not establish worth for this opportunity inquiry. Use [C.18](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when a generation archive or front needs its generator, operators, descriptors, lineage, retention, or comparison basis. Use [C.19](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when the question is how to treat a live pool under its declared policy: widen it, keep its frontier, narrow it to a subset, or sunset a line. Selecting the next local candidate or probe under an unchanged policy is not that question.
 
-Visiting a new region does not by itself expand the admissible possibility space. A stronger expansion claim needs the earlier and changed generation conditions and evidence of what a new operator, access relation, or building block makes available. Ordinary neighboring search need not make that claim.
+To claim that new possibilities have become available, show what the changed operations, access or materials allow and why the earlier ones could not supply it. Finding a previously overlooked use can suffice for the present search.
 
 Reopen only the affected search when a source, protected condition, receiving use, or generating assumption changes. `C.40.RQ` traces the effect into retained opportunities and downstream advice.
 
@@ -138,13 +132,19 @@ A first search finds three products with similar advertised functions. To look f
 
 The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. Ask shift staff which exceptions they miss and what support and attention they can count on.
 
-The team stops widening within its allowance because receiver inquiry can now distinguish the two leads more usefully than another product search. It records that non-office accessibility uses were not explored. The next question—whether either receiver identifies a consequential unmet contribution—is the `C.40.PC` problem/contribution inquiry, unless an adequate existing account already answers it. Its answer can qualify, narrow, or reject the hypothesis. A positive answer alone establishes neither a feasible direction nor a commitment; rejection concerns this use, not every possible use of the technology.
+Before discussing products, the engineer and the shift lead each try the aims separately (§4.2). To recover evidence quickly the engineer proposes an index of claims. To keep review independent, the shift lead suggests letting reviewers follow the original records even if the index fails. Can the unit give reviewers that access without exposing other clients’ records? A restricted set of original reports might be enough if it includes every relevant test. Check its coverage before relying on the combination.
+
+Both a search of the report and the proposed index find the test on every package tried. Might the index rely on the wording of the claim staying the same (§4.4)? The team finds that the index points from the exact heading to a test number. The report also gives that number in the text. In a permitted trial an engineer rephrases just the heading. The old index now misses the test. The engineer can still follow the number. Who could keep the index current when a heading changes?
+
+Turn the comparison round. In two archives the headings have always stayed the same and the index works equally well. Does either archive allow the engineer to recover the link from the report alone? Only one retains the test number there. Without the index the engineer can follow the number in that archive. In the other, the team still has to find a way to recover the link. Whether the link supports the claim is a further question.
+
+The next choice depends on what the engineer and the shift staff need (C.40.PC). The team stops the product search. It leaves uses outside the office unexamined.
 
 #### C.40.NU:5.2 - A person searches contributions, not course names
 
 Mira has four months to explore a next contribution in engineering Work. She contrasts evidence review, where the receiver needs unsupported claim-to-test links found, with interface coordination, where specialists need incompatible assumptions surfaced. Reading technical documents occurs in both; their receiving results differ.
 
-She also varies support. For evidence review, permitted examples exist but representative capability and transfer evidence are missing. For coordination, access to participants and competent feedback are not established. The two leads retain different missing premises. For a request to suggest one possibility, either lead can suffice. If asked to compare them, Mira should supply the comparison or report what prevents it. To decide whether to seek extra evidence, weigh the difference it could make against the work of obtaining and using it (A.15.9 and C.11.DUA). A course catalogue may suggest a resource, but cannot merge the contributions or fill either gap. If Mira is exploring possibilities for herself, she can stop here without engaging an adviser.
+Mira can access examples of evidence review. She still needs a way to judge how well she could do the work. For coordination she has yet to find specialists who could take part and give feedback. No choice of course settles either question.
 
 #### C.40.NU:5.3 - An adequate facility set is reused
 
@@ -154,7 +154,7 @@ A facility team already has current manual-repair, sensor-replacement, and chang
 
 A constructed workshop has permission to examine four records and an available sorting operation. The records are ordered by job: A starts at 09:00 and finishes at 09:08; B starts at 09:03 and finishes at 09:07. No future service or customer has been selected. A five-minute exploration can ask what a chronological view exposes.
 
-Sorting by time produces A-start, B-start, B-finish, A-finish. The view makes a four-minute overlap visible. Keep the view and its sorting rule for the next question: could seeing overlapping jobs help someone coordinate the workshop? C.40.PC can investigate that possible receiving use. The overlap alone establishes neither a coordination problem nor competition for one resource.
+Sorting by time produces A-start, B-start, B-finish, A-finish. Under §4.2 the view makes a four-minute overlap visible. Keep the view and its sorting rule for the next question: could seeing overlapping jobs help someone coordinate the workshop? C.40.PC can investigate that possible receiving use. The overlap alone establishes neither a coordination problem nor competition for one resource.
 
 If the workshop already has an adequate view and no worthwhile further question emerges, stop this branch. The examined result remains a local answer; no opportunity account or service proposal is needed to complete it.
 
@@ -194,25 +194,21 @@ A conforming search return:
 
 ### C.40.NU:9 - Consequences
 
-The practitioner can explain how a search changed the possibilities under consideration and why it stopped. An old capability with better support can remain alongside a new technology. Rejected or unresolved leads retain reasons that make later reconsideration local.
-
-The cost includes generating contrasts and retaining their source and difference basis. Search can end without a positive opportunity, and relevant unsearched areas may remain. The result supports the next inquiry; it supplies neither the receiver's value evidence nor the subject's feasible development change.
+The practitioner can explain what might become possible, which condition matters and why the search stopped. Checking that condition can cost more than finding the lead. None of the leads may prove worthwhile.
 
 ### C.40.NU:10 - Rationale
 
-Searching along several consequential dimensions loosens the first proposed solution without requiring limitless creativity. Naming the generating operation makes a lead criticizable: a receiver can question the use, a specialist can challenge the transferred characteristic, and a support owner can identify the unavailable relation.
-
-Stopping at the next discriminating question converts breadth into a usable return. A missing premise then guides work instead of being hidden by more suggestions.
+One effect can serve several uses. Several means can produce it under different conditions. Following the effect in both directions lets a recipient challenge the proposed use, a specialist question the transfer and a provider identify what they cannot supply. Each answer can redirect the search.
 
 ### C.40.NU:11 - SoTA-Echoing
 
 **Practice question.** How can an opportunity inquiry discover useful possibilities before its problem and target result are fixed, while keeping effort and reliance bounded?
 
-**Best-known line for this use.** Value-guided contrastive search, coupled to source-qualified return, supplies the useful move. [ISO 56007:2023](https://www.iso.org/standard/75068.html) places opportunity and concept work before solution development and deployment and rejects one universal tool set. Its public scope supplies a normative boundary, not evidence that this search succeeds. [Keeney's value-focused brainstorming](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251) supplies the historical generation anchor: use explicit values to generate alternatives and, when groups are involved, obtain individual ideas before group anchoring. This pattern **adapts** those contributions in `:4.1`–`:4.5` to provisional receiving uses, explicit operations, protected constraints, and proportional stopping.
+**What if a list of products keeps growing, yet no different use emerges?** **Adapt** [Keeney’s value-focused brainstorming (2012)](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251). Give people time to generate ideas from their objectives before a group discussion narrows the search. Having a list of objectives still leaves a choice of how to use it. In §4.2 we **adopt** the separate prompts in [Siebert and Keeney (2015), Study III](https://doi.org/10.1287/opre.2015.1411). Individuals generated more alternatives using one objective at a time. The study does not tell us whether the next suggestion will work or justify more search.
 
-**When to vary the search.** A supplier list can suffice once the contribution is settled. In §5.1 three brands still leave the use open. Varying the recipient and the support leads to different questions the team can put to practitioners. Open brainstorming can reveal other possibilities. For each lead, identify what its source establishes and which difference would justify following it further.
+**Where should the next question come from?** A supplier list can suffice once the contribution is settled. Open brainstorming can bring in uses nobody asked about. Our move in §§4.2–4.4 is to take a means into work that might use its effect and then look back from that work for another means. Look for a change that makes their consequences diverge (§5.1). Testing the difference costs effort but can reveal an alternative that depends on less support. For each suggestion separate what the source establishes from what would have to hold here.
 
-**Current neighboring contribution.** An applicable decision-alternative generation Method supplies a finite alternative set for a bounded decision-support question; C.18 supplies archive/front stewardship. Neither result is required merely to perform this earlier search. Their boundaries prevent a search lead from being promoted by its position in a list or archive.
+**How far should the search go?** **Adopt** the distinction between an idea worth testing and selection for further development in [ISO 56007:2023, §4.1](https://www.iso.org/standard/75068.html). A question may be enough (§4.5). When a decision requires a set of alternatives, return to the decision method. For an archive or a change to the policy for a whole pool, use §4.6. An early search by itself supplies none of those results.
 
 **Source limits and reopen.** The source combination is guidance, not comparative effectiveness evidence or a universal development mechanism. Reopen the affected move if a stronger current generation practice produces useful contrasts with less burden while preserving source limits, protected conditions, and a discriminating stop, or if a relied-on source changes those obligations.
 

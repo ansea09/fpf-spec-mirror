@@ -6,12 +6,12 @@ section_id: "C.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:4 — Solution"
-line_start: 62103
-line_end: 62178
+line_start: 64616
+line_end: 64695
 dependencies:
   - "A.1"
   - "A.14"
@@ -31,7 +31,11 @@ keywords:
 
 #### C.13:4.1 - Solution sketch
 
-Choose the form by the relation you need to explain. Use `sum` for an assembly, `set` for membership in a collection, and the appropriate `slice` for an aspect or a bounded portion. An installed pump can belong to a fleet and be a component of a skid. Each claim needs its own facts.
+Choose the form by the relation you need to explain. Use `sum` for an assembly, `set` for membership in a collection, and the appropriate `slice` for an aspect or a bounded portion. The same object can enter both an assembly and a collection. Establish its connection to each under the corresponding rule ([§5.2](https://fpf.tools/C.13:5.2)).
+
+**Which sources belong to the assembly?** Trace the required characteristic back to what the proposed constituents must do together. Hold those constituents fixed and vary a connection. If this changes the result, recover the connection on which the result depends. Then hold the result fixed. Could a source outside the assembly supply the same contribution? If so, identify what the construction rule requires of the source itself for inclusion. Establish whether those relations obtain. Even when every way of achieving the result uses the same source, it could supply all of them from outside ([§5.1](https://fpf.tools/C.13:5.1)).
+
+Apply the identity rule separately to the whole and to any constituent that must continue through a change. When the whole itself must fit into a larger assembly, check whether the proposed connections there preserve what constitutes this whole here ([A.1 §4.2.1](https://fpf.tools/A.1:4.2.1)).
 
 | Form | Practical reading | Facts required before the trace is truthful | What the form does not establish |
 | --- | --- | --- | --- |
@@ -49,19 +53,19 @@ Do not add a fourth constructor merely to carry time, execution order, paralleli
 
 ##### C.13:4.1.1 - A measured-portion account
 
-Use the portion profile of `slice` when the receiving work needs to inspect a `PortionOf` claim. First identify the portion x and whole y under A.14:5.1. State what delimits x within y, why they are the same kind of stuff or content, the extensive measure μ and its unit or declared conversion, and the conditions under which both identities and the relation hold. An amount alone leaves the particular portion unidentified. These facts support the ordinary sentence “x is a portion of y under this measure and boundary rule.”
+Use the portion profile of `slice` when the receiving work needs to inspect a `PortionOf` claim. Establish independently that the proposed portion x and the whole y each qualify as a holon ([A.14 §5.1](https://fpf.tools/A.14:5.1)). State what delimits x within y, why they are the same kind of stuff or content, the extensive measure μ and its unit or declared conversion, and the conditions under which both identities and the relation hold. An amount alone leaves the particular portion unidentified. These facts support the ordinary sentence “x is a portion of y under this measure and boundary rule.”
 
 `Γ_m.slice(y, portionBoundary)` is optional shorthand for that account. Its second argument identifies the delimiting rule; it is not the aspect profile's facet argument. The result describes x and its already established PortionOf relation. For `ProperPortionOf`, also check `0 < μ(x) < μ(y)` under A.14:5.1; additivity alone does not establish it. For a joined portion, apply A.14's disjointness and admitted-join conditions before adding measures. A boundary, unit or measure change reopens the affected account; the direct identity rule decides whether the portion or whole continues.
 
-To infer a value for the whole from observations of its parts, say how the characteristic of the whole depends on those parts under the observation conditions. To obtain total mass by adding the portion masses directly, the portions must cover the whole without overlap and their masses must be comparable. A local temperature reading with its uncertainty can establish that a limit was exceeded at one spot at the time of measurement. To establish that the whole stayed below the limit, cover the unobserved material and times with observations or a justified bound. C.16 gives the measurement method for the chosen characteristic.
+**What can measurements of the parts establish about the whole?** First recover how the characteristic of the whole depends on its construction (C.16).
 
-In this constructed example, Billet-20 is an identified 20 kg stock. EndPortion-5 is the same material between its left end face and a specified cross-section inside that billet; its mass is 5 kg under the same measurement conditions. The account names both objects, those boundaries and the identity conditions of the stock and portion, so it supports `ProperPortionOf(EndPortion-5, Billet-20)` and the ratio 5/20 = 25%. An AspectOf or integrated ComponentOf claim requires its own relation grounds. If the indicated cross-section is unknown, “5 kg of Billet-20” gives an amount but leaves this particular portion unresolved. After physical separation, inspect the new boundaries and stock identity before carrying the earlier relation into the new state.
+* For an additive total, put measurements on a common basis and match the portion boundaries. Each contribution must enter once. For two overlapping portions their sum counts the intersection twice. Where the portions and their intersection and union admit the same additive measure, subtract the intersection once to obtain the measure of the union. Account for any remainder before claiming the total.
+* For a limit that must hold everywhere throughout an interval, one established violation in scope rules out compliance. To establish compliance, bound the characteristic throughout the uncovered region and times as well. Include measurement uncertainty in both inferences.
+* For a property of the arrangement, compare possible assemblies with identical exact values for the measured characteristics of the parts. If the property can differ, obtain evidence of the connections that determine it. Greater precision in those same values cannot distinguish the assemblies.
 
-With pagination fixed, report text on pages 1–10 of 120 has an extent in whole pages. Its role as a logical constituent needs separate grounds. After reflow find the same text again. Add whole page counts only for portions aligned to page boundaries. Otherwise adjoining portions may count a shared page twice. Use an additive text measure or allocate fractions of each page by a stated additive rule.
+**Can I reuse the total after a change?** Match the old and new boundaries on the same basis. For an additive measure, remove the contribution of what left and add that of what entered, provided the differences admit that measure. The shared portion cancels only to the extent that its measured contribution is unchanged. Even if you cannot track individual portions, a [complete balance](https://fpf.tools/C.29.BB:4.2) of transfers and internal changes can give the new total. Otherwise measure the new extent or bound what remains uncertain. To establish that a particular portion survived, apply its identity rule. For a limit, check any newly exposed region and what the change could have affected elsewhere. For an arrangement, return to the connections even when every measured amount is unchanged ([§5.6](https://fpf.tools/C.13:5.6)).
 
-A spatial course between two landmarks can have a measured stretch from a fork to a gate. The distance between the named boundaries along that course answers the surveyor’s question. A claim about an assembled route requires more. Consider three distinct waymarked legs of a walking tour: entrance to pond, pond to pavilion, pavilion to entrance. At each junction a walker can continue onto the next designated leg. The whole tour is **closed**: following the three designated legs once in the stated directions returns the walker to the starting point. Each of the three individual legs has different start and end points. The arrangement of the legs accounts for closure. All three have lengths, too. Adding lengths under a suitable distance rule can yield the distance walked, but the sum leaves open whether the route closes. If recognizing a holon matters, establish its identity and the other A.1:4.2 conditions, including how the same circuit could form part of a longer marked tour under a rule that permits returning to a junction and continuing. A bounded stretch can be measured before that recognition is settled.
-
-When B.3.5 is elected for the PortionOf assertion, link `tv:groundedBy` to this C.2.1 account and declare `validationMode=axiomatic`. Evidence needed to establish its boundary, mass or other facts remains subject to the receiving assurance question. Without that profile election, the direct relation remains usable under A.14.
+When B.3.5 is elected for the PortionOf assertion, link `tv:groundedBy` to the C.2.1 account of the portion and declare `validationMode=axiomatic`. Evidence needed to establish its boundary, measure or other facts remains subject to the receiving assurance question. Without that profile election, the direct relation remains usable under A.14.
 
 #### C.13:4.2 - Normative Standard (high‑level)
 

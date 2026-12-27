@@ -6,12 +6,12 @@ section_id: "E.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:4 — Solution"
-line_start: 119068
-line_end: 119172
+line_start: 128865
+line_end: 128971
 dependencies:
   - "A.10"
   - "A.21"
@@ -93,7 +93,7 @@ Report whose decisions, protected qualities and interactions the comparison cove
 
 #### E.13:4.4 - Require a Minimally Viable Value Slice
 
-A minimally viable value slice gives the recipient enough grounds to judge the practical value claimed. For an expected consequence, relate the proposed change to the recipient's work and establish the conditions under which the consequence follows. A general argument, a worked comparison or an available observation may supply the needed grounds. For a claim about actual improvement, examine use and the comparison needed to attribute the change.
+A minimally viable value slice gives the recipient enough grounds to judge the practical value claimed. For an expected consequence, relate the proposed change to the recipient's work and establish the conditions under which the consequence follows. Give the argument across the conditions claimed. A comparison or an observation can establish a premise or settle a question about the actual work observed. For a claim about actual improvement, examine use and the comparison needed to attribute the change.
 
 Identify the grounds the value slice supplies, whose outcome it concerns and which variations its reasoning covers. A consequence of a binding obligation and an observed change in someone’s work support different claims.
 
@@ -101,9 +101,11 @@ A short account is sufficient when the recipient can recover the connection over
 
 A worked illustration can explain how a proposed repair would serve that value; it does not by itself establish an observed gain. Keep any claim about actual improvement within the comparison and evidence that support it.
 
-A wrong dispatch costs 20 minutes and an extra check costs one minute per dispatch. If the check reduces the probability of a wrong dispatch by at least 0.1 in the intended work, the expected net saving is at least one minute per dispatch, with other costs unchanged. Describing how the check might catch an error identifies the mechanism. For the saving, establish the probability difference or a sufficient bound. A decline in recorded errors can also reflect changes in staffing, reporting or the jobs accepted.
+**Would the change repay the effort?** For the same work and period compare the loss expected under each arrangement, including missed work, delay, new failure modes and the cost of changing and maintaining the arrangement. Keep costs on the side that incurs them. Combine only quantities on a justified common basis. For a finite partition of outcomes, multiply the mean loss in each group of positive probability by that probability and add the products. If the only change besides an extra check is a drop `d` in the probability of an error costing `L`, the expected saving per use is `d × L` less the extra cost per use. Count any initial cost once over the intended volume. Preserve requirements that cannot be traded for that saving.
 
-Use partial evidence when it already settles the decision. For a course of twelve people, five verified successes, three verified failures and four unknown outcomes give five to nine successes. An at-least-40% target is met and an at-least-80% target is missed. A 60% target remains open. Reports of ease from the same respondents answer a question about their experience. A rate for future courses needs a basis covering those participants and conditions.
+**Could missing observations reverse the decision?** For a fixed population with one binary outcome per member, add the number of unverified outcomes to the verified successes for an upper limit. The verified successes give a lower limit. For a success rate divide by the same positive population size. Compare both limits with the requirement. If they suggest different decisions, check which assignments of the missing outcomes remain possible together. Only feasible assignments giving opposite answers establish that the evidence leaves the decision open.
+
+When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. For a later population, establish which comparisons carry over (§5).
 
 #### E.13:4.5 - Repair by Value Movement
 

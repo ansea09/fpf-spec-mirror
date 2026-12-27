@@ -6,12 +6,12 @@ section_id: "C.36.RP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:1 — Problem frame"
-line_start: 102103
-line_end: 102114
+line_start: 111311
+line_end: 111322
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -20,6 +20,7 @@ dependencies:
   - "C.19"
   - "C.2.8"
   - "C.36"
+  - "C.39.INV"
   - "C.40"
   - "E.10.INT"
   - "E.23.CAE"
@@ -29,13 +30,13 @@ keywords:
 
 ### C.36.RP:1 - Problem frame
 
-**Use this when** changing participants, tools or questions puts a shared way of working out of reach, or when a useful discovery needs to become available to other participants. A team may receive correct answers while losing the ability to apply the method under changed conditions. A researcher may discover a construction that colleagues cannot yet use. An ensemble may preserve a recording while newcomers cannot vary the phrase.
+**Use this when** you want a practice to survive a change of participants, tools or questions, or a discovery to become part of what others can use. What could the next practitioners still do if the person who devised the method left? Could they also adapt it and teach someone else?
 
-Begin with the work participants need to perform or develop. Follow one available result back to the contributions that make it usable, and locate the contribution they cannot obtain. Restore access, arrange a capable contributor, support acquisition or develop a better way, according to the difficulty found.
+Start with the work to sustain or the discovery to explore. Follow a result back to what made it possible. With the participants and help that will remain, can we still obtain, interpret and use it? If the learners will take over the teaching, [what must they be able to arrange for the next group](https://fpf.tools/C.36.RP:4.6.1)?
 
-The first result is a means of obtaining and using the missing contribution. When the assignment includes carrying out the change, continue through its use in the receiving work. That use can expose a further difficulty or open a new question.
+The first useful result may be finding that the existing arrangement suffices. Where it falls short, locate the missing contribution. Can we restore access, keep a capable contributor, learn the operation or develop another way? If changing the practice, try the chosen arrangement in the work it must support. A successful attempt can itself open a new question.
 
 This pattern concerns the availability and renewal of shared methods. A *shared repertoire* is the collection of ways participants can obtain and use in their work, including ways learned from predecessors or made accessible through other agents. People, AI agents and collective agents can contribute. Descriptions, examples, tools and working relationships help make those methods available.
 
-Use an already adequate method directly when its means of use remain available. Improving one person's performance within a stable arrangement can use the relevant development method. Use C.36 for a broader question about cultural transmission, selection or change.
+Use an adequate method directly while the means of using it remain available. For improving one person's performance in a stable setting, use the relevant development method. For the history of who learnt what from whom, see [C.36.MC §4.6](https://fpf.tools/C.36.MC:4.6). Use C.36 for the broader question of cultural transmission, selection or change.
 

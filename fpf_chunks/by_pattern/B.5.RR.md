@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RR.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
-line_start: 51516
-line_end: 51737
+line_start: 53654
+line_end: 53897
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -59,9 +59,11 @@ Start with the receiving question, follow the affected reasoning and derive the 
 
 **Changed question or condition → affected reasoning → retained or replacement contribution → revised conclusion → receiving use.**
 
+*What do we need to establish now? Which steps depended on what changed? What else could support the result? What could we still conclude either way? Who needs to know while they can still act?*
+
 #### B.5.RR:4.1 - Say what changed and what is needed
 
-Put the earlier question beside the present one. What changed in the range, unknown, observation, population or operating conditions? Distinguish a physical change from a correction to your account. Yesterday’s measurement may remain sound for yesterday. If a term now denotes another quantity, translate before substituting. A spelling change alone needs no new derivation.
+Put the earlier question beside the present one. What changed in the range, unknown, observation, population or operating conditions? Distinguish a change in the subject from a correction to your account. A sound observation under the earlier conditions can still support a claim about them. If a term now denotes another quantity, translate before substituting. A change in spelling alone leaves the derivation intact (§5.1).
 
 Which question governs? You can explore a proposed change or pursue an inquiry entrusted to you. To replace an agreed result, establish who may adopt the change and whether the terms or a decision put it into effect. If you use a different working question while the original result is still due, could two situations answer yours alike and the commissioned one differently? Recover what distinguishes them.
 
@@ -69,7 +71,7 @@ Which question governs? You can explore a proposed change or pursue an inquiry e
 
 Begin at the changed premise and at the desired conclusion. Find which intermediate claims or constructions connect them. At each relevant transition, ask what is needed together, what is produced and why that transition is allowed.
 
-Keep a sufficient alternative separately. For example, recovering a file may require either a readable local copy or an available remote copy. If both are encrypted with one unavailable key, the two storage locations leave the same prerequisite unresolved.
+Recover each sufficient alternative separately. Which steps would fail together on losing a shared premise? Find out whether any complete argument would still have all its grounds (§§4.3.1, 5.2).
 
 Inspect a lemma's statement and conditions first. Open its proof if the revision calls those grounds into question. Likewise inspect the affected part of a measurement or computation.
 
@@ -87,13 +89,19 @@ Work backward from a changed result too. A quantity held fixed in the old deriva
 
 **Did the old method make failure impossible?** If the requirement still holds, find the operation that secured it. After relaxing it, [derive what the remaining tests specify](https://fpf.tools/C.39.RQ:4.1.1). Use the revised method to construct a failure of that requirement that still passes every test. Other unchecked requirements may fail too. If you find one, restore checks or restrict generation to exclude the failure throughout the range. Otherwise seek a proof that the remaining conditions suffice. An unsuccessful search leaves this open.
 
-**Which observations are indispensable?** Start with one result the examiner must accept. Change one observation at a time to produce a result that requires rejection. Preserve all other evidence, including answers to all other permitted queries. To guarantee the verdict, obtain all such observations on the original result. Why would an adaptive examiner need them too? Skip one and the other answers lead through the same queries to acceptance of a result that requires rejection. Redo the argument if the instrument can combine observations (§5.1).
+**Which observations are indispensable?** Take a result the examiner must accept. For each admissible result that must be rejected, find which permitted observations would give different answers. With reliable answers about an unchanged result, we must obtain at least one difference for each possible rejection. Otherwise the very same replies would lead us to accept it too. This holds even if we select each question from earlier replies. Conversely, if no result requiring rejection is consistent with the replies and the verdict must be either acceptance or rejection, the evidence suffices for that verdict under those rules.
+
+To show that a particular observation is necessary on the accepted result, find an admissible failure that changes only that answer. To require several observations on one occasion, keep the same accepted result throughout the argument. The failures can differ. A minimum sufficient set for a known result need not be a way of selecting the right observations before we know it. Use the [possible observations at each decision](https://fpf.tools/C.39.RQ:4.1.1) to select a first test (§5.1).
+
+**What must survive in a report?** If the sender can establish a single fixed yes or no verdict and the recipient needs just that verdict, one bit suffices. When the recipient can choose the question later, group the possible results by how they answer all permitted questions. Two groups must have different reports. Otherwise the question on which they differ would receive the same answer. Conversely, with an agreed interpretation, naming the group suffices.
+
+For a finite number `N ≥ 1` of attainable groups, a fixed length of `b` bits gives `2ᵇ` messages. Take the least `b` with `2ᵇ ≥ N` if the report is the only clue, communication is reliable, and the sender can determine the group and use any message. With `m` yes or no questions, proving a need for `m` bits by showing all `2ᵐ` answer combinations are possible requires a construction for an arbitrary combination (§5.1). Count only attainable combinations. A shorter report can cost the same observations. If a question or message itself changes the work, [reconstruct the histories](https://fpf.tools/B.5.MPC.R:4.3) before combining any answers.
 
 ##### B.5.RR:4.3.1 - Which losses would remove every ground for a conclusion?
 
-**Which grounds do I need now?** For a decision on today's premises, derive the conclusion from the facts that still hold. Keep one supporting argument. On withdrawal of a premise, reuse independent results and derive the affected part afresh, including alternative rules. A cycle among affected conclusions needs surviving grounds. For a finite set of positive rules on a fixed finite stock of facts, mark each newly supported fact once and update the counts of missing premises (C.39.SMS:4.4).
+**Which grounds do I need now?** For a decision on today's premises, derive the conclusion from the facts that still hold. Keep one supporting argument. On withdrawal of a premise, reuse independent results and derive the affected part afresh, including alternative rules. A cycle among affected conclusions needs surviving grounds (§5.3). For a finite set of positive rules on a fixed finite stock of facts, mark each newly supported fact once and update the counts of missing premises (C.39.SMS:4.4).
 
-**Do we need every minimal set of sufficient premises?** With a fresh pair of interchangeable sources at each of `n` independent required steps there are `2ⁿ` sets (1,024 for ten steps). Keeping the pairs and the rule can cost less than listing the sets. What must the recipient reconsider without you?
+**Do we need every minimal set of sufficient premises?** What must the recipient reconsider without you? With a fresh pair of interchangeable sources at each of `n` independent required steps, a minimal set chooses one source per step. If these are all the routes, the two independent choices per step give `2ⁿ` sets. Keeping the pairs and the rule can cost less than listing the sets (§5.2).
 
 Fix the question, the rules and the facts that will hold throughout the comparison. List the premises that could vary, including ones you might acquire later. Work with a finite collection of claims and rules. Each rule gives a sufficient inference when all its premises hold together. Adding a premise must leave earlier inferences valid. Where a rule may cease to apply, include its applicability as a premise if you can establish that separately in each case.
 
@@ -105,13 +113,19 @@ Each new set comes from a grounded argument. A cycle alone contributes nothing. 
 
 **To reconsider the conclusion**, try a set whose premises all hold. What else can you acquire in time and at acceptable cost? Subtract only premises that will remain available. Then discard duplicates and strict supersets. If acquisition can displace a premise, test the original alternatives against what can hold together afterwards. Recompute the sets when rules or routes change. The shortest list need not be cheapest.
 
-**Which losses defeat every argument?** Take the sufficient sets valid now. A loss defeats them exactly when it hits every set. For [minimal cuts in a fault tree](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf#page=174) use working paths as sufficient sets. Start with the empty loss. Take one set at a time. Keep losses that hit it. Extend each other loss by each possible single hit, discarding duplicates and strict supersets. A smaller loss can take the same later hits. An empty sufficient set survives every loss. The list can grow exponentially. For one proposed loss try finding a surviving path directly. If new premises can arrive, include the ways they enable.
+**Which losses defeat every argument?** Take the sufficient sets valid now. A loss defeats them exactly when it hits every set. For [minimal cuts in a fault tree](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf#page=174) use working paths as sufficient sets. Start with the empty loss. Take one set at a time. Keep losses that hit it. Extend each other loss by each possible single hit, discarding duplicates and strict supersets. A smaller loss can take the same later hits. Every loss that defeats all arguments contains a choice of at least one hit per set, so this finds all minimal losses. An empty sufficient set survives every loss. If there are no sufficient sets, the empty loss already leaves the claim unsupported. The list can grow exponentially. For one proposed loss try finding a surviving path directly. If new premises can arrive, include the ways they enable.
 
-A fault tree can miss a failure of choice. If the fault indicator fails, [can the operator still select a working repair in time?](https://fpf.tools/C.40.OP:4.4.1) Decide [which tests can replace a record](https://fpf.tools/Library.Reference:1.1.7) from the use of the evidence. Check shared resources. For actual reliance trace the argument used at the time. If new facts can defeat an inference, resolve the conflict under the applicable rule (§4.3).
+Even if a way to recover remains, what would let a participant choose it? Can the same loss leave the operation available yet [prevent a timely choice](https://fpf.tools/C.40.OP:4.4.1)? Decide [which tests can replace a record](https://fpf.tools/Library.Reference:1.1.7) from the use of the evidence. Check shared resources. For actual reliance trace the argument used at the time. If new facts can defeat an inference, resolve the conflict under the applicable rule (§4.3).
 
 **Which premises could matter together?** Suppose we can retain any selection. When would we need two particular premises? Retain just a minimal sufficient set containing both. Withhold either and the argument fails. Could either replace the other? Take a minimal loss containing both and keep everything outside it. Restoring either now suffices. The same pair can play both roles on different grounds.
 
 Why does this find every such pair? Where both are needed, trim the sufficient grounds until nothing else can go. Both stay. A guarantee may need both in reserve even if we use just one after learning more. Where either alone restores support, return as much as possible while support still fails. The loss left is minimal and still includes both. **After dropping one premise, what became indispensable?** Take one surviving argument. A newly indispensable premise must occur in it. For each premise we could previously spare, can we still conclude without it by any route? If not, losing both defeats the conclusion. This is exactly a minimal loss of two. After several withdrawals look for larger losses too. [How can I make the difference matter?](https://fpf.tools/C.40:4.6.1)
+
+**Will a shorter argument still serve if the sources change together?** Compare two accounts of the same claim on the same finite list of possible inputs. Require that adding inputs preserves established conclusions in each account. Keep any restrictions on which inputs can actually be available together. We want to preserve every occasion to establish the claim, including after a change.
+
+Take a minimal set that supports the old argument and a minimal loss that defeats the new one. Calculate these over the full list, with the rules of each account. Can the permitted changes leave **all** inputs of that supporting set present and **all** inputs in that loss absent at once? An input required both ways rules out the pair. Even without such an overlap, check whether the other conditions allow that combination (§5.2).
+
+One attainable combination of this kind demonstrates a loss. Conversely, wherever the old account succeeds and the new one fails, the inputs present contain an old minimal support and those absent contain a new minimal loss. So try every such pair or rule them all out together. Compare both ways for equivalence. If only a few changes are possible, try them directly. Check separately whether the successor can recognise the change, produce the argument in time and revise it ([C.39.SMS §4.4](https://fpf.tools/C.39.SMS:4.4)).
 
 ##### B.5.RR:4.3.2 - Could another answer fit the same evidence?
 
@@ -133,9 +147,11 @@ Impossibility can settle feasibility. If an object is still needed, say what the
 
 #### B.5.RR:4.5 - Apply the result and carry the change to its users
 
-Give the commissioning party the conclusion and the conditions needed to use it. Delivery can complete the inquiry. Apply the result when implementation is yours. If the commission or a standing duty calls for further notice, establish who must give it and what each recipient may receive. A designated intermediary can convey an authorized conclusion or a change of status while protected premises stay with their custodian. If a required notice cannot reach its recipient on those terms, report that gap through the authorized channel. Unaffected uses can retain their earlier grounds.
+**Which decision could this change, and until when?** Begin with the proposal. Which commitments would become incompatible if the new premise held? Return that consequence and its conditions in time to change the plan ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). If warning changes the plan, preserve the earlier grounds. A subsequent observation concerns the plan actually followed. Establish separately whether it bears on the earlier conditional claim.
 
-Check the changed transition by the method appropriate to its claim. A small instance can reveal a substitution error; a proof establishes its stated general conclusion; an observation can test a physical consequence. Choose the check for the result being relied on.
+Give the commissioning party the conclusion and the conditions needed to use it. Delivery can complete the inquiry. Apply the result when implementation is yours. If further notice is due, establish who must give it and what each recipient may receive. A designated intermediary can convey an authorized conclusion or a change of status while protected premises stay with their custodian. If a required notice cannot reach its recipient on those terms, report that gap through the authorized channel. Unaffected uses can retain their earlier grounds.
+
+For a revised general claim, derive it under the new premises. Which cases and combinations now become possible? Recover why the argument covers them or exhibit an admitted exception. Check implementation against the derived operation and actual performance against observations made under the relevant conditions.
 
 Locating a missing contribution can finish the diagnosis. Obtain it and complete the revision when that work is yours. A useful new question can begin another inquiry under B.5.
 
@@ -155,7 +171,7 @@ For n terms beginning at a with step 2, add a−1 to every original term. The to
 
 **What if the recipient chooses later?** Suppose any of the m checks can be requested separately and the report will be the only evidence. Mark zero, n, every guaranteed position and just the checks you want to pass. Reverse the increasing sequence within each block between marks. At each mark the same smallest terms have appeared. Every interior position of that block includes a larger term in place of a smaller one and fails. All `2^m` pass patterns are possible. A fixed-length report needs at least m bits. One per check suffices. If the generator imposes further restrictions, return to the orders it actually permits before sizing the report.
 
-For example, suppose the generator can emit only (1,3,5) or (5,3,1). We require totals of 1, 4 and 9. Checking the final total alone misses the reversal. Both earlier totals fail together, so either one suffices to detect it.
+For example, suppose the generator can emit only (1,3,5) or (5,3,1). We require totals of 1, 4 and 9. Checking the final total alone misses the reversal. Both earlier totals fail together, so either one suffices to detect it. With only these orders allowed, the two classified outcomes also fit in one bit, even when the recipient chooses later which of the earlier checks to ask about (§4.3).
 
 #### B.5.RR:5.2 - Losing one way to recover a report
 
@@ -163,11 +179,17 @@ A team needs to read revision 17 of a report. Its established account has two wa
 
 The key becomes unavailable. Following that change removes the local decryption route. The remote copy and viewer supply the requested reading, so the team can proceed through them. The missing key need not be recovered for this use.
 
-Now consider a different finding: the supposed remote alternative is encrypted with the key. Both routes need that key, so neither supplied route obtains the bytes. The next contribution is the key, another usable copy or a different way to obtain the report. A second storage location had concealed a shared prerequisite.
+Now consider a different finding: the supposed remote alternative is encrypted with the key. Both routes need that key, so neither supplied route obtains the bytes. The next contribution is the key, another usable copy or a different way to obtain the report. A second storage location had concealed a shared prerequisite. This is why §4.2 asks what the alternatives share.
 
 If instead the viewer becomes unavailable, either route may provide the bytes. Reading needs a suitable viewer or format conversion. This repair preserves the obtained result and locates the different operation that the receiving use requires.
 
 **Example of deciding what to protect (§4.3.1).** Return to the case with two encrypted copies. Hold the decryptor and viewer available. The two minimal sets for reading the report are {key, local copy} and {key, remote copy}. A loss of the key alone suffices to block both. To block both while preserving the key, you must lose both copies. Protecting a third copy under the same key still leaves that first loss decisive. An independently readable copy would change the sets to check.
+
+**Can we shorten the instructions?** Suppose we are considering keeping just the local route. The original instructions still work with the key and remote copy alone. Loss of the local copy defeats the shortened instructions. Could the team have the key and remote copy while the local copy is missing? If so, keeping just the local route loses a way to read the report. If the copies are always available together or both absent, either route suffices whenever reading was possible, with the other conditions unchanged (§4.3.1).
+
+If the reader must open ten reports, each with its own pair of copies, suppose all the keys and viewers are available. Choosing one copy per report gives 1,024 minimal lists. The ten pairs and the instruction to take one from each recover them all. To establish how many choices the team can still make together, check actual access across the ten reports.
+
+For a repair service the paths through a fault tree may show that a working repair remains possible. If the same loss also disables the indicator that distinguishes two faults requiring different repairs, what else can the operator observe before committing to one (§4.3.1)?
 
 #### B.5.RR:5.3 - A repeated conclusion loses its starting support
 
@@ -175,7 +197,7 @@ An analysis establishes claim A from an observation O, derives B from A and uses
 
 The second occurrence of A does not preserve that support: its offered reason B was obtained from A. Reopen both uses and look for an argument grounded in retained premises. The conclusion may be true, but this circular route no longer establishes it.
 
-Contrast this with an induction argument whose base case remains established and whose step derives the next case from the preceding one. Its recurrence has a grounded way to obtain each finite case. The relevant inference, rather than the visual presence of a cycle or repeated letter, decides what can be retained.
+Contrast this with an induction argument whose base case remains established and whose step derives the next case from the preceding one. Its recurrence has a grounded way to obtain each finite case. The relevant inference, rather than the visual presence of a cycle or repeated letter, decides what can be retained. For the question in §4.3.2, suppose instead that all we still know is that A entails B and B entails A. The account with both true and the account with both false each respect those implications. Restoring the observation as a ground for A excludes the second account. Losing that ground alone proves neither claim false.
 
 ### B.5.RR:6 - Bias-Annotation
 

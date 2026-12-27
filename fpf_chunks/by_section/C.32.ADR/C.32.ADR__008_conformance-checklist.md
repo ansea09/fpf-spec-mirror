@@ -6,12 +6,12 @@ section_id: "C.32.ADR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:7 — Conformance Checklist"
-line_start: 86709
-line_end: 86720
+line_start: 91848
+line_end: 91859
 dependencies:
   - "A.10"
   - "A.15"
@@ -49,8 +49,8 @@ keywords:
 | `CC-ADR-1` | The projection identifies the proposal under discussion or the decision in force. A claim of adoption cites the decision relation or makes the act, authority, scope and effect recoverable by value. |
 | `CC-ADR-2` | The record's publication carrier, intended readers, scope, and status are explicit. |
 | `CC-ADR-3` | Needed decision functions are recoverable through headings or carrier positions; an explicit mapping is added only when useful. |
-| `CC-ADR-4` | Can readers recover the question, outcome, rationale, consequences, status and update condition? Supply the options, forces and checks needed for that use. Distinguish the decision’s requirements from the writer’s suggestions. |
-| `CC-ADR-5` | Can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? For a prescribed method, can they identify who required it and under what authority? |
+| `CC-ADR-4` | For the stated use, can readers recover the question, status and any outcome reached, and the grounds, consequences, options, checks and update conditions they need? Can they distinguish requirements from the writer’s suggestions? |
+| `CC-ADR-5` | When the record guides implementation, can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? For a prescribed method, can they identify who required it and under what authority? |
 | `CC-ADR-6` | Architecture descriptions, views, evidence, assurance, gate, method, work, and publication claims exit to their subject patterns. |
 | `CC-ADR-7` | The record does not create new candidate options, new architecture-description adequacy, or new evidence authority by prose. |
 

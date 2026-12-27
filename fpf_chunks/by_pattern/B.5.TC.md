@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TC.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
-line_start: 52349
-line_end: 52560
+line_start: 54557
+line_end: 54770
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -82,11 +82,13 @@ If you use a collaborator’s proof or a tool’s calculation, recover the inter
 
 #### B.5.TC:4.3 - Relate the contributions to the same question
 
-For competing answers to the same question, use the actual situation or a case that retains the disputed operation or distinction. Give each applicable account its corresponding inputs and interpret its result in the terms of the question. If a required input is unavailable, say what it prevents you from deriving and what the other account can already establish. For complementary contributions, check that their premises hold together and derive the answer their combination supports.
+Give competing accounts corresponding inputs and interpret their results in the terms of the question. To find a difference, hold fixed everything one account uses and vary the inputs used only by the other, together where necessary, within the possible combinations. If the required answer changes, the first account alone cannot determine it. If an input is unavailable, identify what it prevents you from deriving and what the other account already supplies.
 
-For a mathematical application, compare the retained distinctions and operations. C.29.1 supplies the preservation argument when a result is to be transferred. For a physical application, keep the phenomenon, operating conditions and meaning of the predicted quantity aligned. For a computation, separate the mathematical formulation from approximation, numerical tolerance and execution.
+**Can we combine the contributions?** Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
 
-Use a familiar case when it helps locate a transcription or implementation error. To investigate a difference, choose a case on which it matters and explain why. For a conclusion spanning cases, identify the dependence that carries it through the claimed range. One derivation for an arbitrary member can establish agreement there. One admissible counterexample can settle a claim of agreement everywhere. Where the question concerns only the given case, its sufficiently grounded result can finish the comparison.
+For a finite choice of ways to do each of two successive parts, suppose costs add. The sum of the two separate minima bounds every combined cost from below. Each excess above a part’s minimum is nonnegative. Their sum vanishes exactly when a permitted combination attains all the minima together. If none does, retain the dependence between choices. Group earlier choices by which later options and costs they leave available. Skip groups with no continuation. Within each remaining group combine the least earlier cost with the least later cost. These choices fit by construction. The least such total is the minimum since the groups cover every allowed combination. To give instructions as well, recover choices attaining them (§5.1).
+
+For a transfer, justify the correspondence for arbitrary permitted inputs (C.29.1). A single admissible difference refutes universal agreement. For a physical application, align the phenomenon, conditions and quantity. Derive the predicted change before comparing approximations and actual execution.
 
 Agreement of reported numbers is informative only after their meanings and conditions are aligned. Conversely, different intermediate objects can lead to the same answer through an explained correspondence. Record only the derivation or explanation the receiving use needs.
 
@@ -100,13 +102,13 @@ For rival answers, follow each back to the first step where the applications cea
 | A premise, boundary or retained distinction | Work the accounts under aligned premises, or show which case requires the additional premise or information. |
 | A construction or inference | Recover the competing steps. Derive their relation or exhibit where one fails under its stated conditions. |
 | An approximation or execution | Compare the mathematical result with the implemented procedure and its error under the relevant conditions. |
-| The proposed physical or causal account | Derive the consequence on which they disagree; use the available domain knowledge and evidence for that consequence. |
+| The proposed physical or causal account | Derive a consequence on which the accounts disagree. Can we already observe it? For a proposed intervention, express how it changes the targeted mechanism in each account. Work forward through what depends on it, including any responses to the intervention itself. If the answers differ while both accounts fit all available observations, seek evidence about the disputed link or an observation under conditions that separate their predictions (C.28). |
 
 Aligning one premise may expose another difference. A correspondence may be missing or impossible. Keep the uncertainty explicit. Return separate answers where no comparison is warranted. Seek further evidence only where it could change the use. Try an available derivation, counterexample, observation or established result first. C.11.DUA helps decide whether to obtain more.
 
-**What exactly did we rule out?** If both theories require a property that the proposed method loses, try to derive the missing operation from that property. Which relation would make the loss vanish? Can we use it to construct the next step? Check the remaining requirements separately.
+**What exactly did we rule out?** If both accounts require a property the proposed method loses, express that property as a condition on the missing step. What could the step do to satisfy it? For a quantity both accounts conserve, express its change across the proposed step in terms of the unknown outputs. Require zero change. Solve this relation together with what the step must accomplish. It may suggest how to make competing effects cancel. Check what else the application requires, including errors that can accumulate while that quantity stays fixed (§5.2).
 
-To rule out a whole family of methods, find a property shared by the starting materials and preserved by every allowed construction. Show why no result with that property can meet the demand. Now look for an operation that escapes the restriction (:5.2). Follow it through preparation as well as use. Who chose it, who supplied its result and who can change it?
+If available operations preserve a property incompatible with every acceptable output, trace its preservation through all permitted constructions (B.5.TU §4.3). To obtain an alternative, take a solution of the subject relations and work back from its first unavailable operation. Can preparation supply its result? Who chose the operation, who supplied its result and who can change the choice? What must be supplied again when the input changes? [C.39.INV §4.4.1](https://fpf.tools/C.39.INV:4.4.1) develops the search for the missing operation.
 
 #### B.5.TC:4.5 - Choose the use and preserve the reason
 

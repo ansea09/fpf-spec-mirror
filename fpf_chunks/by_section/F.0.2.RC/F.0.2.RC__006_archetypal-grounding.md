@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:5 — Archetypal Grounding"
-line_start: 133895
-line_end: 133924
+line_start: 143741
+line_end: 143770
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"

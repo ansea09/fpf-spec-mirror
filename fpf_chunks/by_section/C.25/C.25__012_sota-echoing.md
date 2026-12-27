@@ -6,12 +6,12 @@ section_id: "C.25:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:11 — SoTA-Echoing"
-line_start: 69644
-line_end: 69663
+line_start: 72513
+line_end: 72533
 dependencies:
   - "A.15"
   - "A.18"
@@ -37,16 +37,17 @@ keywords:
 
 ### C.25:11 - SoTA-Echoing
 
-The comparison below selects lines by the quality-family problem they can solve.
+Which properties must we keep distinct when deciding whether the quality has been achieved?
 
 | Current problem-solving line | What it solves well | Remaining limit or effort cost | C.25 disposition |
 | --- | --- | --- | --- |
-| [ISO/IEC 25010:2023 product quality model](https://www.iso.org/standard/78176.html) | Provides a current reference model of nine product-quality characteristics and their subcharacteristics for specification, measurement, evaluation, and acceptance criteria. It prevents one undifferentiated word *quality* from doing all the work. | Its reference taxonomy does not identify one local claim episteme, its exact bearer, use-bounded scope, window, mechanism prerequisite, or evidence reliance. A domain may also need qualities outside its ICT-product boundary. | Adopt characteristic decomposition and explicit measures; do not import the taxonomy as a universal bundle schema or bearer identity. |
-| [Google SRE Workbook: Implementing SLOs](https://sre.google/workbook/implementing-slos/) and [Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) | Couples an indicator and objective to an explicit time window, error budget, stakeholder decision, and actionable response; multiwindow and multi-burn-rate alerts expose the precision/recall and management trade-off. | It is a mature service-reliability line, not a general ontology of resilience, security, maintainability, or assurance. It assumes measurement and operational-policy work whose cost is justified only for the receiving use. | Adapt the explicit measure/window/action boundary and the rule that engineering effort should match the decision; do not make an SLO or error budget mandatory for every quality family. |
-| [NIST SP 800-160 Vol. 2 Rev. 1, *Developing Cyber-Resilient Systems*](https://doi.org/10.6028/NIST.SP.800-160v2r1) | Treats cyber resilience through distinct goals, objectives, techniques, approaches, and design principles for anticipating, withstanding, recovering from, and adapting to adverse conditions. It keeps resilience from becoming one score. | The line is security-specific and intentionally broad; applying its life-cycle and risk constructs can be expensive. It does not provide one lightweight local claim identity or universal aggregation law. | Adopt the separation of scenario, measures, mechanisms, and outcomes when they are load-bearing; reject a universal resilience scalar. |
-| [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Separates structured claims, argument links, artifact references, counter-evidence, and interchange packages, making an assurance case inspectable across tools. | A complete assurance case and its interchange structure can be much heavier than an ordinary quality claim. SACM does not decide which quality contributors make the claim true or whether one bundle guard is admissible. | Keep quality claim content distinct from evidence and assurance. Open `A.10` or `B.3` only on their own trigger instead of embedding an assurance case in C.25. |
+| [ISO/IEC 25010:2023 product quality model](https://www.iso.org/standard/78176.html) | The ICT product taxonomy can suggest an overlooked characteristic. | A category leaves the local bearer, operating conditions and success rule open. | Use it for that search. Test proposed contributors by §4.1 before keeping them. |
+| [Google SRE Workbook, Implementing SLOs](https://sre.google/workbook/implementing-slos/) and [Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) | Separate the service outcome from the observations available. A short window alongside a longer one can distinguish continuing loss from a past burst. | At low volume a single failure can dominate. Timely warning and achievement over the agreed period answer different questions. | Adopt the distinction in §§4.4 and 14.3. Revisit coverage if failures can escape observation or traffic changes. |
+| [GitLab, Engineering Error Budgets](https://handbook.gitlab.com/handbook/engineering/error-budgets/), availability calculation | The formula pools satisfactory Apdex observations and error-free operations over the sum of the two totals. | This can track the chosen budget. For a promise about both properties on one operation we also need to know how the two populations correspond. | Keep the pooled measure for its own objective. For a joint promise, derive what the totals can settle before paying for more detail (§§4.4, 5 and 19.3). |
+| [NIST SP 800-160 Vol. 2 Rev. 1](https://doi.org/10.6028/NIST.SP.800-160v2r1), cyber resilience | Separates the outcomes sought from the techniques used. | The presence of a technique can leave recovery under a particular disruption untested. | Adapt that separation in §§4.3 and 15.2. Keep a mechanism as a condition when the promise requires it. |
+| [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Distinguishes claims, arguments and evidence for interchange. | Their separation leaves the rule for joint success open. | Keep the distinction in §4.3. Use A.10 or B.3 for reliance or assurance when needed. |
 
-**FPF-local synthesis.** Keep the family name, distinguish the contributors and derive the recipient's conclusion at the scope where they must coincide.
+**What we derive here.** Identify the unit on which the properties have to coincide. For a given summary, vary the overlap it leaves open. Pay for distinctions that can change the recipient’s answer.
 
 **Defeating and reopen conditions.** Prefer a direct domain pattern when it already supplies a clearer composite-quality identity, aggregation law, and practitioner route. Reopen C.25 when:
 

@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:6"
 section_title: "Admission and extraction criterion"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__012_admission-and-extraction-criterion.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:6 — Admission and extraction criterion"
-line_start: 114871
-line_end: 114887
+line_start: 124659
+line_end: 124677
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -75,6 +75,8 @@ Add or retain a `WordingUseRestorationApplicabilityRow` when it meets all these 
 - no existing subject pattern carries the row without duplicating repair-only doctrine inside subject patterns.
 
 Use an existing subject pattern when it already supplies the rule and practical guidance needed for the recovered object or claim. Record its PatternID as `subjectPatternLocator` and state what the rule defines, constrains or tests.
+
+**Does the recovery Method need its own pattern?** The criteria above concern a shared table entry. Apply [E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5) to the work a reader selects. If a practitioner can recognise a recurring ambiguity and choose a distinct way to resolve it, teach the whole Method in its own pattern. Reuse or complete one that already covers this job. That choice can arise even when every operation is known, the combination is explained and no text has to be repeated. A row can direct readers to that pattern. If only the application of a known rule is at issue, show how to find and apply that rule.
 
 Extract material from a subject pattern when it consists solely of wording-recognition lists, false-friend rows, anti-umbrella prose, or repair fields that must run before the subject pattern can state its own invariant. Leave a narrow first-use cue or subject-pattern relation in the subject pattern.
 

@@ -6,12 +6,12 @@ section_id: "C.36.MC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__003_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:1 — Problem Frame"
-line_start: 102396
-line_end: 102403
+line_start: 111700
+line_end: 111707
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -24,9 +24,9 @@ keywords:
 
 ### C.36.MC:1 - Problem Frame
 
-A method culture is easy to claim from visible carriers. A specification has editions, a card set is taught, a Method is placed in a checklist, or a community uses a shared label. These facts may support generation, institutional selection, publication, memory, local use, or a candidate transmission claim, but they do not all support the same predicate, population, occurrence, or history.
+What makes a way of working common to a school? A new edition can preserve instructions after the last practitioner who could adapt them has left. Conversely, newcomers can work in the tradition while changing the instructions. Determine what carries over by tracing what they learnt, used and taught in turn.
 
-Deliberate change is harder. An authorized team may change its own cards or rules, yet have no authority over a field or individual practitioners. Later participants may perform Work with those subjects without demonstrating long-term recognition or retention. First settle what the available grounds support for this practice and receiving use. When a change or inquiry is needed, derive its testable cultural claim, separate its episteme and evidence, compare relevant intervals without assuming occurrence continuity, and retain serious explanations that could change the decision.
+A team may be able to change its own material and rules, yet have no authority over a field or individual practitioners. Trace what changed after an intervention over the period the claim concerns. What else might account for it?
 
 A continuing practice also needs a way to obtain and use new contributions. Practitioners may repeat the demonstrated example while remaining unable to adapt it. An experienced colleague silently supplies the missing interpretation; when that colleague leaves, the description still exists but the useful practice does not. Conversely, successful work can reveal a valuable variation without showing that the earlier way was defective.
 

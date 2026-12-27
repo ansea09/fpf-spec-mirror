@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.8.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.8 — Universal Core Principle: Test a U-Kind Across Domains"
-line_start: 28917
-line_end: 29083
+line_start: 30176
+line_end: 30346
 dependencies:
   - "A.11"
   - "C.3"
@@ -54,7 +54,7 @@ Typical moments:
 
 - If the issue is C.3 typed claim quantification, use `C.3` and `C.3.1`.
 - If the issue is whether the public `U.*` spelling should survive at all, use `E.24.UK`.
-- If the candidate can be expressed by composition, dependent value, slot relation, or direct subject pattern, use `A.11` and the direct pattern before A.8.
+- If the candidate can be expressed by composition, dependent value, slot relation, or direct subject pattern, use `A.11` and the direct pattern before A.8. A method using those existing concepts can still warrant [its own pattern](https://fpf.tools/E.4.CM:4.5) when practitioners choose it as a whole.
 
 ### A.8:1 - Problem Frame
 
@@ -91,6 +91,10 @@ Recover the basis for the three-domain falsification test through `E.24.UK`:
 
 In either case, the candidate description and the domain evidence must support the comparison independently of the conclusion being sought.
 
+**Which domains could expose a hidden local condition?** State what the proposed kind lets someone identify, infer or do. Separate that contribution from the way the home discipline recognises an instance, establishes a claim about it or permits its use. Look for a field within scope where one of those grounds changes or is unavailable. Obtain that field’s own grounds for the object and for the inference. Can the field still make the proposed distinction? If it can, trace what supplies it there. If it cannot, determine whether the proposal fails, the correspondence is mistaken or the evidence is missing.
+
+For each proposed comparison, ask what could go wrong here even if all the others succeeded. Look for a different dependence on identity, warrant or use when an additional field merely repeats a test. If a local condition can vary without losing the common contribution, leave that condition with the field that needs it. If the contribution itself fails in a supported case, revise the claim and reconsider the uses that needed the stronger version.
+
 The candidate passes A.8 only when all four conditions hold:
 
 1. **Distinct domain families.** At least three projections come from foundationally different domain families.
@@ -114,7 +118,7 @@ UniversalCoreProjection:
 
 For a new proposal, `CandidateUKind` identifies the candidate under consideration. Keep its projection findings with the shared decision's ClaimGraph. Supply `UKindAdmissionResultRef` when an applicable accepted result exists; a pending decision reference is not an accepted-result reference. The other projection values can be supplied and tested before that result exists.
 
-At least three supported projections are required. Try to defeat the proposed universal-core claim: a supported counterexample within its claimed scope refutes that form of the claim. A misidentified local object or invalid projection first needs correction. Three successful cases support this admission test; they do not prove universality over every future case.
+Three supported projections are the minimum for this admission decision. Extend the inquiry when an unexamined difference could defeat the claim. A single supported counterexample in scope refutes it. To establish the claim throughout a class, derive the contribution from conditions that hold throughout that class.
 
 ### A.8:3.1 - Archetypal Grounding - Diversity Evidence
 

@@ -6,12 +6,12 @@ section_id: "C.40.DC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:11 — SoTA-Echoing"
-line_start: 97680
-line_end: 97691
+line_start: 105297
+line_end: 105308
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,13 +25,13 @@ keywords:
 
 ### C.40.DC:11 - SoTA-Echoing
 
-**Practice question.** How can a direction become a contribution-bearing possible change without treating a course, tool, or pattern label as a complete and reachable intervention?
+**What should change when the work stalls?** A catalogue can help find a known contribution with known support. Where it is unclear who made a choice, the same catalogue can suggest teaching something the performer already knows, or removing the very help that made the work possible.
 
-**Best-known line for this use.** Construct the contribution and support together, then apply finite configuration-relative comparison. The applicable organizational Methods supply whole-arrangement construction and comparison when one organization result premise is stable. C.11.CRC supplies actual `S0`, finite change, realizable `S1`, complete coordinates, transition basis, and option effects. This pattern **adapts** their contributions in `:4.3`–`:4.6` for development inquiries that may still retain different contribution premises. Human-capability and other holder practices retain the change mechanisms and evidence.
+**Who should make the next decision?** For human learning we **adapt** the contingent support, fading and transfer of responsibility in [van de Pol, Volman and Beishuizen (2010)](https://link.springer.com/article/10.1007/s10648-010-9127-6). In §4.3 vary what the helper decides and return a decision the learner can attempt. Reducing all support together could remove essential access. A teacher–student interaction gives no general rule for changing tools or for attributing a past decision.
 
-**When to use a catalogue.** A catalogue can help locate a known contribution once its required support is clear. In the Mira case two course brands would leave a prior question open. Does Mira need to develop the capability or obtain the means to use it? The answers call for different providers and evidence. When the contribution is settled, use the organisational method that compares complete arrangements for obtaining it.
+**Whose choice does the support carry?** We **adopt** the possibility that people arrange external reminders for their own intentions ([Gilbert and colleagues, *Outsourcing Memory to External Tools*](https://link.springer.com/article/10.3758/s13423-022-02139-4)). That evidence concerns remembering to act. In §4.2 we extend the inquiry to who selected the comparison. Trace the source of the selection before deciding whether to teach someone to make it, restore their access to it or keep a specialist involved (§5.1). This can require evidence from a much earlier occasion. When that evidence is missing, a new attempt addresses present capability.
 
-**Front-end boundary.** [ISO 56007:2023](https://www.iso.org/standard/75068.html) supplies normative guidance for opportunity/concept work before solution development and deployment. Here that boundary supports prospective configurations and gaps; it supplies no missing support, implementation, or effect evidence. A complete cited pattern contribution similarly supplies guidance, not holder capability.
+**What does the change cost as a whole?** We **adopt** the distinction between testing an idea and selecting it for development from [ISO 56007:2023, §4.1](https://www.iso.org/standard/75068.html) in §4.6. To compare ways of delivering the same result, we **adapt** [C.32.MWA.PP §4.5](https://fpf.tools/C.32.MWA.PP:4.5) and [C.11.CRC §4.2](https://fpf.tools/C.11.CRC:4.2). Reconstruct the whole arrangement, including the transition, starting each step with what its predecessor has actually left available (§§4.3–4.5). If a user also needs to develop a capability, keep the additional result explicit. Comparing delivery alone can reverse the choice.
 
 **Trade-off, limits, and reopen.** Recovering the contribution and support takes work; compare that burden with using an adequate existing direction or obtaining the fuller implementation detail needed by the receiving use. The constructed cases demonstrate distinctions, not comparative effectiveness. Reopen the affected move if current holder or configuration practice preserves the contribution, complete consequences, and necessary support with less burden; if a relied-on comparison or source changes; or if a real use reveals a consequential omitted interaction or transition.
 

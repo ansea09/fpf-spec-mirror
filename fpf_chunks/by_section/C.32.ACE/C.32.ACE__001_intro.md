@@ -6,12 +6,12 @@ section_id: "C.32.ACE:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:intro — Intro"
-line_start: 83931
-line_end: 83936
+line_start: 88337
+line_end: 88342
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -37,7 +37,7 @@ dependencies:
   - "E.23"
   - "G.5"
 keywords:
-  - "architecture fitness-function source wording"
+  - "architectural fitness functions"
   - "architecture-characteristic eval program"
   - "comparison input"
   - "current-architecture evaluation"

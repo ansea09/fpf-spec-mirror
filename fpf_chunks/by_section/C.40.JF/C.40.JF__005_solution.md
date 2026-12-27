@@ -6,12 +6,12 @@ section_id: "C.40.JF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:4 — Solution"
-line_start: 97744
-line_end: 97812
+line_start: 105355
+line_end: 105437
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -25,13 +25,13 @@ keywords:
 
 ### C.40.JF:4 - Solution
 
-Qualify the necessary conditions together for one named transition or combination. Keep the work proportional to the claim that someone will rely on; do not turn every possible dependency into a new investigation.
+*What must we be able to do together? → What could we still do after each step, and by when? → Which demands could fall on the same means at the same time? → Who may decline? → When will we know enough to act? → Whose commitment would make the promise possible?*
 
 #### C.40.JF:4.1 - Bind the claim before testing its dependencies
 
 Name the subject, receiving use, actual or currently relied-on starting configuration, proposed finite change, candidate configuration, horizon, and protected conditions. Recover an adequate direction/support description when one exists. For a path, name the step and the starting configuration it inherits.
 
-State the claim being qualified: one direction alone, several directions together, a sequence, or one branch under a stated contingency. For one possible outcome, establish the existence of a compatible route. To promise a response to any allowed choice, establish who decides, what they can know by each irreversible step and how their rule works across the allowed combinations. To exclude the entire opportunity, show that the obstacle or combination of obstacles covers all permitted routes. “A or B is available” does not establish “A and B can both be realized,” and two separately possible endpoints do not establish a possible transition between them.
+Are we testing one direction, several together, a sequence or a branch under a stated condition? For a possible outcome, establish one compatible route from the start. For a guarantee, establish who decides, what they can know by each irreversible step and how their rule works across all permitted combinations. To exclude the whole opportunity, show why every permitted route fails. Check separately whether we can reach each result, obtain them together and move from one to another (§5.1).
 
 Select dependencies by consequence. Ask what absence or failure would block the proposed transition, breach a protection, or materially change its contribution. Include dependencies on capability, access, evidence, acceptance, support, time, resources, authority, and continuing Work only where they affect this claim. An unstated material dependency is a gap, not a satisfied condition.
 
@@ -39,21 +39,37 @@ Select dependencies by consequence. Ask what absence or failure would block the 
 
 For each material dependency, state what the transition requires and why. Use [A.15.9 — Use or Request a Bounded Result from Another Practice](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a159---use-or-request-a-bounded-result-from-another-practice) to establish how far an existing result applies. If a premise is missing, keep the direction conditional. Account for work still due in assessing the transition even when you know its likely outcome. For an optional inquiry, weigh what it could settle against the costs of formulating, performing, delivering, checking and using it, including delay and displaced work (C.11.DUA).
 
-A provider's offer, a published MethodDescription, and a qualified result about this subject answer different questions. Recover the result's subject and configuration, characteristic or condition, receiving use, any evidence window, limitations, and uncertainty. If new Work is needed, who is qualified and authorized to do it? A prescribed test can leave the specialist responsible for interpreting its result. If the specialist must devise the test too, check which choices the material you supply would make for them. Establish the source and support required for this premise use, reusing an adequate existing account. Use A.10 when the source-to-use account remains implicit or must be replayable.
+What has the supplier established? A description can tell us how to do the work, an offer what the supplier is prepared to do. Which result establishes the premise we need for this particular use? Recover the subject, configuration, conditions, evidence period and uncertainty of each result. For another configuration, establish what carries over and why, including the meaning and scale of the characteristic (C.40.OC). Check that the intended performer can obtain and use the support the result depends on. A refusal of access can defeat one route while leaving another intact ([§5.2](https://fpf.tools/C.40.JF:5.2)).
 
-Use ordinary wording that preserves the difference between supported, conditional, unknown, and ruled out. Keep these distinctions at the claim they affect. If authorized access is absent, an access-dependent route cannot be described as available. That fact need not defeat a contribution obtainable without that access.
+**What could fail together?** Trace the means each route relies on through provision, maintenance and replacement. Who controls access, who could change the terms and how would we learn of the change? Take away a disputed contribution wherever it enters. Could we still meet the same obligation by another method? Check that the alternative can start in time with the means and permissions that would remain. If several routes depend on the same supplier, ask which failures would affect them all and which the supplier could contain ([§5.3](https://fpf.tools/C.40.JF:5.3)).
 
-An existing result for another holder or configuration is not automatically a result for this one. Use the practice's qualified transfer basis, covering the receiving bearer and configuration, characteristic meaning and scale, intended use, evidence window, and uncertainty as required by C.40.OC. Otherwise leave the receiving premise unknown.
+If specialist work is needed, decide who will devise it, who can perform and interpret it and who has authority to act. To assess the specialist’s own choice, check what the material you send them already selects. Use A.10 when the source of a premise or the grounds for using it need reconstructing. If several claims rely on one assumption, check that assumption where it enters the work. Repeating it gives no independent support.
 
 #### C.40.JF:4.3 - Test the combination, not just its ingredients
 
-Put jointly necessary conditions on one compatible basis. Recover the time intervals, resource quantities, operating and transition demands, availability restrictions, and protection limits. Before adding the demands on one provider, establish which operations must be performed separately and which one performance can supply to several recipients. Count shared work once and each separate demand in the time window in which it must be met. If sharing is undecided and would change feasibility, keep the two outcomes open.
+**What has to fit?** Start with the results due together. For each one work back to the moments when its prerequisites must hold. Put them on the same calendar, including earlier commitments. If several recipients can use one performance, count that work once and include any separate preparation and delivery. Which terms, timing or access restrictions would force separate performances? If one performance cannot serve everyone, [find the groups it can serve](https://fpf.tools/C.40.JD:4.5). Keep the different estimates where the answer is still open (§5.1).
 
-Ask which conditions compete, complement, substitute for, or interfere with one another. Inspect common causes and shared suppliers, thresholds, congestion, delays, continuing obligations, and evidence dependencies where they can change the result. Two claims derived from the same unqualified assumption do not independently support the combination.
+**Does combining the work change what it takes?** Compare the requirements for each use alone and together. Which contribution needs another to have any effect? Which makes an earlier one unnecessary? Could a combined demand cross a limit at which the waiting time, work required or usable supply changes? Recalculate at that demand before adding the costs or using the separate promises. When a limit is uncertain, find how far it could move without changing the conclusion.
 
-For a sequence, check whether the earlier transition can establish the next step's starting conditions within the declared horizon. A planned learning result remains a condition on the later step until learning evidence for the intended holder supports it. A later resource estimate must include continuing demands inherited from earlier steps. For alternatives, preserve their separate bases: a conflict between them may rule out simultaneous realization without ruling out either alone.
+**Where is supply too small?** For a given resource and period, subtract what is already committed from total usable supply before commitments. For each separate new demand on that resource subtract the most that could be met outside the period. Count any positive remainder. Their sum bounds from below what must be supplied inside, even if the outside possibilities compete. If the sum exceeds free capacity, no allocation under these terms will work. To exclude other arrangements, account for substitution and sharing too. Even if every pair fits, the whole demand can exceed supply (§5.4). Where each request needs one eligible slot and assignments to distinct slots never interfere, [C.39.SA §4.2](https://fpf.tools/C.39.SA:4.2) finds where the shortage occurs and how much unrestricted reserve removes it.
 
-Use the domain analysis when the joint question needs scheduling, engineering, safety, organizational allocation, finance, or another specialized result. An ordinary arithmetic conflict can be stated when the underlying quantities and limits are qualified. Do not infer independence, additivity, or a probability of completion from the shape of a dependency diagram.
+**What would establish a fit?** For known tasks, give a feasible allocation or an argument that one exists. When effort is freely divisible and interchangeable within one common window and capacity is the only limit, a sufficient total settles the question. Allocate each demand in turn from the remainder. For one of several alternative loads, the largest suffices if the choice is known before allocating the resource. Any smaller amount fails for that load. When windows, order or access differ, show where each task can go under those restrictions. For specialist scheduling or allocation use the relevant practice.
+
+**Does the path work?** Run the argument forward from the actual start. Carry the time, means, permissions, obligations and evidence left by each step into the next. Check that an earlier step really supplies the condition the later step needs. A planned learning outcome leaves later performance conditional until there are grounds for relying on it.
+
+**Can we guarantee the response before the request is known?** For one decision maker who remembers the reports and actions, [work back through a finite sequence of choices](https://fpf.tools/C.26.3.OR:4.7). Which commitments can we make now and still meet them together after each possible next report, including silence? Carry the resources left by each proposed action into that comparison. A plan for each demand separately can promise the same remaining resource twice. [Which observations would let us change the action?](https://fpf.tools/C.43:4.3)
+
+With separate decision makers, find a rule for each on the information available to that decision maker. Where the information is the same, prescribe the same action or leave the same choice open. Check the rules together for every combination they allow ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). A later participant may never see which choice another made. Pooling their observations on paper can give the planner a choice nobody has at work. Use common causes consistently throughout. The dependency structure alone gives no probability of success.
+
+**Whose firm commitment would suffice?** Establish who has the right to decline, what a commitment secures and when the others would know. A person who agrees can still lack access or be unable to finish. Include those possibilities. For an assignment that must stand before access is known, see [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1). For teams that decide separately whether to ask, use [§4.7.3](https://fpf.tools/C.32.MWA.PP:4.7.3).
+
+Suppose the possibilities are finite. We can obtain commitments before choosing how to act. Each commitment only excludes a specified refusal or combination of refusals. Together they exclude exactly the courses of events that at least one of them excludes. All other terms stay fixed. Admit only agreements the participants can keep together. At each reachable decision, check that the agreement leaves a possible response for every circumstance and every action that must still be allowed. An impossible promise could otherwise exclude every failure simply by excluding every response. Which commitments do we need to secure in advance (§5.1)?
+
+1. Take one proposed way of deciding throughout the work, including preparations and responses to silence. Before ruling out any further refusals, follow all possible courses under those rules. Count reaching a point where the rules supply no feasible move as a failure.
+2. For each failure, list the commitments that would exclude that course. To use these rules, obtain at least one commitment from every such list. An empty list defeats the rules. With no failures, no further commitment is needed. Each uncovered failure remains possible. For an admissible agreement, covering them all suffices because the commitments cannot introduce a new course.
+3. To find all minimal agreements for these rules, choose a commitment from each list in every possible way. Count repeats once. If only some agreements are possible, try all permitted extensions of each selection, including the selection itself. Every sufficient agreement contains such a selection. Try all possible rules, including ones that use different early preparations. Among all the successes drop any agreement containing a smaller success if you seek only those minimal by inclusion.
+
+Each agreement must work with **one** set of rules. Combining a success obtained with one early choice and a success requiring another can leave no way to start. If refusals become known before dispatch, [C.40.OP §4.4.1](https://fpf.tools/C.40.OP:4.4.1) also shows which alternatives to keep ready. If an agreement changes the use of time, what people learn or which requests may arrive, rebuild the affected courses under that agreement. A search that omits possible rules can establish sufficiency for a proposal but may miss a smaller agreement.
 
 #### C.40.JF:4.4 - Include transition burden, recovery, and future options
 
@@ -61,9 +77,13 @@ Check what must happen to move from the starting configuration to the candidate,
 
 When comparing the finite change's contribution, use [C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md): actual or relied-on starting configuration, finite change, candidate configuration, common horizon and scenarios, and the complete relevant result, resource, affected-System/distributional, and protected coordinates. Each coordinate keeps its declared scale and polarity. A gain in the intended result does not cancel a protected loss or establish Pareto improvement.
 
-Name what reversal would require and what it would not restore. Removing a tool may restore the earlier operating arrangement while leaving setup time spent, information disclosed, or a supplier relationship changed. State whether the transition opens, preserves, closes, or delays a later option, and which part of that claim is evidenced or conditional.
+**Could we still recover?** Identify what has to be available again and by when. From each point where recovery may be required, work back to the information, authority and means it would need. Reserve them against other demands. Returning to the old arrangement may leave time spent, information disclosed and opportunities lost.
 
-A proposed probe is itself a finite change when it consumes resources, exposes people or data, or changes later possibilities. Return its question and missing feasibility or authority result before treating it as an admissible recommendation or performed Work.
+**Which later choices would we gain or lose?** Start from each later use that matters. Under the same external conditions compare continuing as planned with making the change ([C.11.CRC §4, steps 7–8](https://fpf.tools/C.11.CRC:4)). At each relevant date test whether we could still obtain the result by then, allowing for any preparation already made or foregone. A route that works later may still lose the occasion. Distinguish an opportunity gained, kept, delayed or lost. For an unresolved premise, say which of those conclusions depends on it.
+
+If someone must remain free to choose later, fix the preparation *before* considering the different requests. For each possible request find how to meet it from that preparation. If different requests could still look the same when action is due, retain only choices that work across them. Apply §4.3 at each decision. When no single preparation works, find which earlier commitment, observation or permission would have to change. Even if every result remains attainable separately, the right to choose among them later may have gone ([§5.3](https://fpf.tools/C.40.JF:5.3)).
+
+Include an investigation as a step when it consumes time or resources, changes access or reveals information. Apply §4.3 with what each possible outcome leaves available. Can the person who learns the answer still act on it? Compare with proceeding without the investigation. Before proposing the inquiry establish who may conduct it and whether the inquiry itself is feasible. Include what it could disclose and to whom.
 
 #### C.40.JF:4.5 - Return the strongest supported reachability claim
 
@@ -76,19 +96,13 @@ Write the result at the smallest affected scope.
 | A qualified constraint defeats the proposed transition or combination | Reject that route for the stated use, or construct a revised candidate; retain independently supported alternatives. |
 | The starting condition, finite change, or jointly necessary conditions are too unclear to test | Return an unresolved candidate and the missing description or evidence, without asserting reachability or impossibility. |
 
-“Conditional” is useful only when the condition changes the result. State what a positive and a negative answer would do. Do not retain a known-infeasible direction as merely awaiting more evidence, or call an unanswered question a negative result.
+If the answer depends on an unknown condition, say what each outcome would change. If the proposed route fails, identify the conflicting requirements and how far the conflict extends. A different route need only reopen the grounds it changes.
 
-A short answer may suffice.
-
-> The two departments each need two hours of the same engineer's time every week. For this inquiry the engineer must review each department's confidential material separately. Two hours a week are available. Either review fits. Together they need four hours, so they cannot both be delivered in the eight weeks while urgent operating cover is protected.
-
-This return need not become a large dependency register. Expand it when several recipients, delayed reuse, disagreement, or consequence makes the basis hard to recover.
-
-**Recognition and assurance.** A reader can recognize a usable account from the named transition, joint limits, qualified or missing premises, and bounded return. Trust in the reachability claim requires the domain evidence and uncertainty assessment; high-consequence use retains its additional safety, authority, and assurance requirements. A clear account makes those requirements visible without satisfying them by description.
+**Recognition and assurance.** The reader should be able to find the proposed transition, its joint limits and the grounds for the conclusion. Reliance also requires the relevant evidence about the work, uncertainty, safety and authority.
 
 #### C.40.JF:4.6 - Return to the next use
 
-Supply the qualified direction or gap to the current inquiry. C.40.OP may retain the candidate or reconstruct its path; the applicable professional engagement Method bounds an advising engagement, and decision-support Methods supply their results when recommendation is requested. Human-capability, organization, AI, engineering, operations, and other practices retain programme construction, allocation, realization, and evidence.
+Return the answer where it changes the work. C.40.OP can retain a candidate or reconstruct its path. Use the relevant professional method for advice or recommendation. Leave implementation, evaluation and specialist assurance with the responsible practices.
 
 Reopen only the affected claim when its subject, starting configuration, use, horizon, resource, support, permission, protection, or evidence changes. Use C.40.RQ to trace that change through dependent opportunities and advice. Preserve an unchanged independent result.
 

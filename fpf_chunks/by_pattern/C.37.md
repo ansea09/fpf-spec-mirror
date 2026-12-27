@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
-line_start: 88286
-line_end: 88583
+line_start: 93498
+line_end: 93807
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -51,7 +51,7 @@ This is the one-use selection branch of representation work. Decide how the rece
 
 **Primary working reader.** A practitioner deciding which claims to rely on and what they leave open for this action.
 
-**First useful move.** Name the receiver and what they must decide or do. Which fact permits the next action or rules an alternative out? Find a source for that fact. A second source may resolve a question the first leaves open or supply corroboration required by the governing rule.
+**First useful move.** Name the receiver and what they must decide or do. Try applying the rule with the information they have. At the first choice it leaves open, what could still be true that would defeat the proposed action? Which records, read together, could settle that question?
 
 **First useful result.** One complete use-bounded representation-selection account: one or more candidate claims with their material loss, basis and receiving action supported, declined or unresolved. It can be the immediate working answer; the row form and persistent record are not required when no later use needs them. Its use boundary is `<receiving System, action or decision>`.
 
@@ -90,16 +90,16 @@ Five recurrent shortcuts substitute other facts for the grounds the use requires
 
 ### C.37:4 - Solution
 
-Use one action spine:
+Work back from one action, then apply what the representations tell you.
 
-1. name the receiving System and action or decision;
-2. recover each candidate and its direct subject result;
-3. separate the direct subject result, optional first-use classification, bounded reliance, receiving conditions and result when needed, and auxiliary facts;
-4. state what the candidate exposes or preserves and what it withholds, loses, transforms, or leaves uncertain;
-5. mark the row `select`, `decline`, or `unresolved` for the named use and give its return trigger;
-6. for representations used in one action, connect the claims the receiver will rely on and establish that they concern compatible subjects and conditions.
+1. Name the receiving System and the decision or action.
+2. Establish what each candidate is and what it says about its subject.
+3. Check which claims the receiver may rely on and under what conditions (§4.2).
+4. Trace what each representation reveals, changes, omits or leaves uncertain.
+5. Combine the claims needed for the action. Check that their subjects and conditions fit. What can the receiver now establish?
+6. For each proposed use, decide whether to `select`, `decline` or leave it `unresolved`. Say what would reopen that judgement.
 
-**Local mantra.** *Who must decide or act? Which fact settles what they can do? Where does that fact come from? What remains open? Which change would make us decide again?*
+**Local mantra.** *Who must act? What could change the decision? What would show it? What do the sources establish together? What remains open? When should we decide again?*
 
 Use the questions to recall what to check. The governing decision or authorization rule determines the receiving result.
 
@@ -111,11 +111,15 @@ Write one sentence:
 <receiving System> must <take this action or make this decision>.
 ```
 
-For a given rule, connect the available facts to what it admits, rules out or leaves for comparison. To develop a rule, find the cases it has to distinguish and why. If you are still looking for the question, start with A.6.3.RT.OE §4.1.1.
+Use the rule in force at the time of the decision. Which alternatives meet its mandatory conditions? If several remain, what decides among them? Recover the grounds for proposing a change separately when needed. They can explain why an alternative is on offer without telling you which to choose. To develop a rule, [find the differences it must respond to](https://fpf.tools/C.39:4.3.5). If you are still looking for the question, start with A.6.3.RT.OE §4.1.1.
 
-The fact explaining a proposal may play no part in choosing it. Could the answer change if that fact were unknown or different? Hold the rest fixed where possible and vary linked facts together where required. Seek the check that would settle a consequential difference. If the answer holds throughout, give it now.
+**Which information is missing?** Take the situations that fit everything the receiver can establish in time. Account for linked facts together. If none fit, locate the conflict (§4.6). To establish an exact answer, try changing it while keeping all that information fixed. If several actions could work, [try to defeat each of them](https://fpf.tools/C.39:4.3.5) within the same group of situations. A common action can settle the practical question even though the exact answer varies. Include any grounds the receiver must also give.
 
-A second independent source can replace the first for a shared premise. A requirement for two independent observations or specific authority is itself a premise. Where it matters, distinguish the sources actually used, the ones required and those answering another question.
+**Which sources would suffice?** If no action on a complete finite list works throughout, take each action in turn and keep one situation in which it fails. What could distinguish the situations behind those objections? Follow the production of the account back to where that difference was still visible. Look for another record of it or an independent way to establish it. Check what can be matched across records and what the receiver can actually read.
+
+To choose what to provide in advance, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action. If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. One situation in which nothing works defeats any improvement in information alone.
+
+Try dropping a source and merging the situations that the receiver could then confuse. Test proposed omissions **together**. Retain independent corroboration or specific authority when the rule requires it. If obtaining a report can change what the receiver can still do, [include that change](https://fpf.tools/C.39:4.3.4.12).
 
 Keep each account to one receiver and action. Selecting a Method edition and later adapting it from the same diagram are different uses. Reuse facts that carry over. When a direct pattern already settles the choice and its limits, use it.
 
@@ -187,13 +191,21 @@ When retention is needed:
 2. Otherwise retain that basis as one ordinary C.2.1 episteme.
 3. Create no embedded and standalone duplicate for the same use.
 
-A later reader who must reconstruct the selection receives its complete basis; a bare verdict or locator is insufficient for that use.
+**What would a successor need?** Try §4.1 with only what will remain accessible. For a fact, could two histories leave that same record and give different answers? For a fresh decision, does any one action work across **all** the possibilities the record leaves open?
 
-Retention preserves the needed separation: direct subject result, optional A.2.4 classification, reliance basis and any required A.10 account, receiving conditions and result when needed, exposure and loss, disposition and return. An immediate answer preserves the same substantive limits without instantiating every form field. A cross-use ensemble may later relate accounts under its own direct pattern; C.37 does not perform that organization.
+* To recover **what was eligible**, apply the rule then in force to the alternatives and conditions at that point. Which proposals were still open? A draft may already have been withdrawn.
+* To recover **what was chosen and why**, find the [choice that took effect](https://fpf.tools/A.15:4). Trace the premise from the source available then into the comparison the chooser [actually made](https://fpf.tools/A.10:4.6). Recomputing the same answer from another source can justify it today while leaving that history open.
+* To **choose again under a changed rule**, return to the first operation the change could affect. If it changes which alternatives reach the chooser, [recover the inputs before that selection](https://fpf.tools/A.10.1:4.4). If it changes what people would propose, the old submissions alone cannot tell you what will arrive.
+
+Where the record falls short, keep the missing distinction or a way to recover it in time. If neither is possible, say which question remains open. A reference can suffice if it keeps the necessary material accessible.
+
+Keep the distinctions in §§4.2–4.4 wherever the use requires them, even in an immediate answer. To relate accounts across uses, see C.37.MP.
 
 #### C.37:4.6 - Keep co-use local to one action
 
-A receiver **co-uses** representations when they rely on claims from two or more of them for one action. Show how those claims work together. They can establish different premises or independently corroborate the same one. A list of documents that the receiver consulted leaves this question unanswered. Each source keeps its own limits and the conditions under which it must be checked again.
+A receiver **co-uses** representations when they rely on claims from two or more of them for one action. Show how the claims supply different premises, identify a common subject or independently corroborate a premise. For a match that the representations leave open, try each admissible correspondence. What would follow if the same entries referred to different occurrences or editions? Keep a conclusion that holds throughout if it answers the question. To choose between conflicting matches, find a designation, date or other property on which they disagree and establish it from a qualified source. Each source retains its limits and conditions for reconsideration. Use [C.37.MM §4.2](https://fpf.tools/C.37.MM:4.2) for a joint inference.
+
+**Which way does a bound work?** To guarantee meeting a ceiling, exhibit a permitted plan whose upper bound meets it. To rule all plans out, establish a lower bound above it for all of them. An upper bound above the ceiling settles neither. Check what the figure covers. A rule comparing estimates can be applied to estimates. To promise a deadline, account for start times, availability, order and waits.
 
 Co-use does not establish:
 
@@ -241,7 +253,7 @@ Under C.11 the result `CR7` is `choose now`: retain the current edition for WP4.
 | Workflow diagram in `MethodDescription-MD5`, edition 5 | A.3.2 identifies the MethodDescription and its proposed order of work. Path `P-MD5` supports reading that order (`pass`). | `decline` as a premise for choosing on budget. The engineer can use the diagram to prepare an eligible trial. Revisit the estimate if a change of order changes the work it covers. |
 | `WorkRecord-W19` about the earlier `Work-W19` | A.13 and A.15.1 establish the earlier assignments and Work. The record identified under C.2.1 reports rework in those conditions. Path `P-W19` supports that observation within its comparability limit (`degrade`). | `decline` for the budget comparison. The record explains why the change was proposed. It supplies neither the new setup estimate nor evidence that MC7 prevents the old breakdown. |
 
-Raise the ceiling to five hours with the estimates unchanged. MC7 now meets the budget rule. If the engineer was asked only whether the trial fits, they can answer yes on the estimates. Choosing it over the current edition would require a reason to prefer it among the eligible options. For a deadline, include start time, availability, ordering and waits. A permitted plan with an upper bound on finish time no later than the deadline can guarantee completion. A lower bound later than the deadline across all permitted arrangements rules it out. A five-hour upper bound against a three-hour limit leaves open the possibility of finishing sooner. An estimate alone settles neither claim.
+Raise the ceiling to five hours with the estimates unchanged. MC7 now meets the budget rule. To prefer it to the current edition the engineer needs a further reason. If five hours were an upper bound on elapsed time, it would still leave open whether the trial could finish in three hours (§4.6).
 
 #### C.37:5.2 - Failed diagram use
 
@@ -255,7 +267,7 @@ If the direct release gate or permission pattern instead returns a negative resu
 
 The engineer can finish the current comparison by giving the planning rule, the estimates and the resulting choice. The source of the four-hour estimate matters even though the workflow diagram and the earlier work record have identifiable editions. Neither supplies that estimate.
 
-For the earlier **eligibility**, recover estimates and coverage, the rule then in force and the alternatives. For the **decision**, did the rule settle it? Otherwise recover the authorised choice. For its **grounds**, establish which estimates the holder used. An independent estimate could give the same answer. To explain the **proposal**, recover the earlier rework evidence and its comparability limit. One record can supply several of these answers.
+For **eligibility**, recover the estimates, their coverage, the ceiling and the alternatives still on offer. At three hours the rule settles which option qualifies. At five it admits both. For **the engineer’s reasons**, which estimate entered the comparison? A second estimate of four hours would yield the same exclusion at three hours. For **the proposal**, trace the use of the earlier rework report. It can explain why the engineer proposed the trial even if it played no part in ruling it out.
 
 ### C.37:6 - Bias-Annotation  *(informative)*
 

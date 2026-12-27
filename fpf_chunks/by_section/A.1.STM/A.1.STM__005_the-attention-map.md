@@ -6,12 +6,12 @@ section_id: "A.1.STM:3"
 section_title: "The attention map"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__005_the-attention-map.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:3 — The attention map"
-line_start: 4668
-line_end: 4698
+line_start: 4852
+line_end: 4882
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -42,7 +42,7 @@ Keep these connected questions available while reasoning about the project. Begi
 | Outside change and use | What should become different or remain possible for whom, in which operating situation and time? | Establish the result sought, receiving transformations and success conditions, including a proposed future use. |
 | Wider functioning at that time | Which interactions supply the result, and, where it depends on composition, of which functioning whole is the system a part and how do its parts produce the result together? | Establish the relevant part–whole relations at the operating time, following each inclusion that affects the decision. An unknown whole leaves the conclusions that depend on it open. Keep use, interaction, ownership and creation distinct from containment. |
 | Project systems-of-interest and uses | Which systems and receiving results matter to this decision, in which projects, and which boundaries and connections must the participants agree? | Connect contributions to the relevant uses and shared conditions through section 4.1. A future system can be described before an actual holder exists. |
-| Functioning sought or affected | Which contribution is needed, for how long, or may now cease? | Describe a future system by its function, or locate what must continue or end in an existing arrangement. |
+| Functioning sought or affected | Which contribution is needed, for how long, or may now cease? What trial would reveal its absence? | Express the intended behaviour in use as tests while the construction is still open. Locate what must continue or end in an existing arrangement. |
 | Construction | Which organization, parts or materials can provide the needed functioning during the transition and afterwards? | Compare constructions and operating conditions through C.32.P2S and the C.30 family. An existing arrangement may suffice. |
 | Project work | How can the required product be obtained or kept usable, or the agreed use ended with the specified conditions preserved? | Identify applicable Methods and their conditions. A.3.1 and the A.15 family distinguish the way of doing from its plan, performance and result. |
 | Creator contributions and fit | What work and results do those Methods require, and which people, teams, equipment or other systems can supply them here? | Select or develop capable creators. A.2.2 compares their qualified abilities with the demand; an occupation name or assignment does not settle that comparison. |

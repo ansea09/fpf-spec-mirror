@@ -6,12 +6,12 @@ section_id: "C.36:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:1 — Problem frame"
-line_start: 87843
-line_end: 87884
+line_start: 92997
+line_end: 93038
 dependencies:
   - "A.1"
   - "A.10"
@@ -73,7 +73,7 @@ Identify the relation that explains the change or that you can usefully alter. W
 
 #### C.36:1.3 - First useful move
 
-What does a school need to know about an amended score? To keep an archive for the next class, it may suffice that teachers and learners retrieved and played a variant under comparable conditions. To trace transmission, establish who received the amendment from whom. For learning, establish what learners have acquired or retained. To credit a teacher for a change in playing, trace what the players used to that teacher’s contribution. To estimate spread, identify the eligible classes and how their use was observed. The history may matter even when the school will teach the same score either way. State what the evidence supports and what to do next or where to stop.
+Start with a change in the practice. What could participants do before it, and what can they do now? For continued access, try retrieving and using the variant under the conditions ahead. For transmission, trace it from source to recipient. For learning, find what the recipient acquired and can still do. To credit a source, locate what participants took from it and where they used it. For spread, recover the opportunities to use the variant across the population and how use became visible. The history may matter even when the same action would serve either way. When that is enough to act, say what to do now and what the history still leaves open.
 
 When a card helps retain or share the result, use:
 

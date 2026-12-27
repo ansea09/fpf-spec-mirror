@@ -6,12 +6,12 @@ section_id: "C.45:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 101679
-line_end: 101685
+line_start: 110858
+line_end: 110864
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -38,5 +38,5 @@ keywords:
 - **Read the arrow backwards.** Even when a state produces a movement, other states may produce it too. Reproducing the movement establishes neither the original state nor a way to evoke it. Seek independent grounds for each direction.
 - **Wait for doubt.** If doubt first arises after consultation, arrange a common earlier move or a signal from someone who can already tell. If the consultation comes to mind but the file is locked, settle access instead.
 - **Restore the dictionary and discard the exchange.** Restore the observation that prompts a reply and the connection to the choice it can still change. Keep a dictionary alone where that is enough.
-- **Treat silence as a decision.** An unmarked space can guide work by exclusion only if the relevant decision was due, made and communicated under a rule that required a recognisable mark for the alternative.
+- **Treat silence as a decision.** What can the absence of a sign rule out? Exclude a possibility only if, under it, this participant would already have received and recognised the sign. To infer which decision someone made, establish also that they decided. [Can the recipient tell a completed record from a draft?](https://fpf.tools/Library.Reference:7.3.3.1)
 

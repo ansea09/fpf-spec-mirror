@@ -6,12 +6,12 @@ section_id: "C.32.ACE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:1 — Problem frame"
-line_start: 83937
-line_end: 84018
+line_start: 88343
+line_end: 88424
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -37,7 +37,7 @@ dependencies:
   - "E.23"
   - "G.5"
 keywords:
-  - "architecture fitness-function source wording"
+  - "architectural fitness functions"
   - "architecture-characteristic eval program"
   - "comparison input"
   - "current-architecture evaluation"
@@ -51,27 +51,27 @@ keywords:
 
 ### C.32.ACE:1 - Problem frame
 
-Use this pattern when an architecture team has a criterion for an architecture characteristic, either in a project criteria set or in a declared C.25 Q-Bundle slot, and must evaluate the current architecture, compare candidate architectures, monitor evolution, or prepare a selection input.
+Use this pattern to test an architectural characteristic, compare designs or detect deterioration. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
 
-Primary working reader: an architect or evaluator preparing readings over declared architecture-characteristic criteria without turning those readings into the criteria or the decision.
+**First move.** Which architectural characteristic could change your decision? What difference would matter? Can an existing result settle it? To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4). Could it detect a loss while the system still performs the required operation?
 
 Typical entry phrases:
 
 ```text
-"We have criteria rows; which eval reading shows how candidate A and candidate B compare under the same parity frame?"
+"How can we tell if a change has introduced a forbidden dependency when the number of violations stayed the same?"
 "The monitor is useful, but is this a reading, a test failure, or a decision input?"
 "Two methods, roles, system variants, or AI workflows need fair comparison against the same architecture characteristics."
 ```
 
-**First-minute use slice.** A product-family team must compare two architectures for substitutability, evidence reuse and latency, while preserving a safety constraint. Recover the workload, latency quantity and operating conditions of the criterion. A warm-start observation covers the warm start it measures. If the design also has an applicable bound of at most 10 ms extra for a cold start and at most 70 ms for a warm start throughout the required workload, the team can use the resulting 80 ms upper bound for a 100 ms limit. Even if the 10 ms bound lapses, a justified upper bound of 20 ms extra would suffice. Seek evidence only for conditions still in doubt. Check the test package against each changed interface for the separate evidence-reuse question. Each result keeps its subject, conditions and grounds. The bound settles the latency limit for the covered design. To compare both designs, obtain the grounds needed for each remaining criterion. For a configuration the team can commit to, establish that the results for the required criteria hold together there. For performance promised across operating modes or choices left to others, establish the requirement throughout those conditions.
+**First useful result.** Explain which observation or argument will settle the question, what could escape the check and who could act on the result. A bound can settle a limit for one design. To compare two designs, check the remaining criteria for each under comparable conditions ([§5](https://fpf.tools/C.32.ACE:5)).
 
-This pattern frames architecture evaluation over declared criteria rows, Q-Bundle slots, candidates, bearers or selected structures. Use a parity frame when the receiving inference depends on comparable conditions. The optional record below uses a C.32.ACE-local form and introduces no new U-kind. Its program label establishes neither Method or MethodDescription membership, a WorkPlan, dated Work, nor an evaluation result. When measurement validity, comparison policy, a selection result, G.5 result declaration, publication, or architecture decision is current, use the definition and test for that claim.
+Start with the criterion from the project criteria set (C.32.ACS) or the relevant part of a quality claim (C.25). A reading under that criterion can support a comparison, a decision or the next design attempt. Establish what follows under the rule for that use.
 
-Ordinary working move: select the declared criteria rows or Q-Bundle slots and bind the claim scope, relevant context slices and reference scheme, adding a plane, evaluation window or input projection when the evaluation or receiving inference depends on it, and establish parity for the variants when comparison depends on it. To identify a particular evaluation as `U.Work`, establish who performed it at the scale of the claim. A laboratory can be the evaluating System. Ground each claimed performer under A.13 and admit the occurrence under A.15.1. For a claim about a particular operator, establish that operator's contribution. Add `evaluationWorkAttributionRefs` only when the program or receiving use represents precise assignment-bound attribution; missing or failed F.6 attribution alone leaves the Work intact while its independent A.13/A.15.1 grounds hold. Any A.6.1 operation application is an additional relation, not a substitute for the Method enacted by the Work. Return the typed results established through their result patterns as feedback for comparison or the next synthesis pass.
+Define the operation, what will trigger it, which configurations and conditions it covers and how to interpret its output. For a comparison, establish parity where the inference depends on it. Include the purpose, scope, selectors, scheme of reference and the result the recipient needs.
 
-The first useful result explains how a bounded architecture evaluation will obtain the result needed by the receiving use. An ordinary account can suffice; use `ArchitectureCharacteristicEvalProgram@Project` when a record helps preserve that framing. When a reusable way of evaluating is current, identify that separate `U.Method` under A.3.1; when a claim-bearing episteme describes that exact Method, test the same episteme for `U.MethodDescription` under A.3.2. A planned evaluation belongs to A.15.2, an actual dated evaluation to A.15.1, and each result to its measurement, comparison, evaluation, or assertion pattern. Use the record to frame readings of characteristics through rows, slots, candidates, or structures; it is not any of those neighboring objects.
+An ordinary account can suffice. Use `ArchitectureCharacteristicEvalProgram@Project` below when preserving the connections in one record helps. It is a local form. The reusable evaluation Method (A.3.1), its MethodDescription (A.3.2), a WorkPlan (A.15.2), actual Work (A.15.1) and a result each need their own grounds.
 
-For a first pass, make the evaluated rows or Q-Bundle slots, candidates or structures, purpose, operation, result form, receiving use and necessary conditions recoverable. Bind the claim scope, relevant context slices and reference scheme, including every declared selector. Include a plane, temporal window, input projection, parity frame or refresh condition when the evaluation or its use depends on it. A performed measurement retains its C.16 time stance; a dated Work occurrence retains its own extent. Add project-use, Method, MethodDescription, Work, operation-application and typed-result references only for those current claims.
+A laboratory may be the evaluating System. To credit a particular operator, establish the contribution of that operator. A performed measurement keeps its C.16 time stance. The Work has its own extent.
 
 ```text
 ArchitectureCharacteristicEvalProgram@Project:
@@ -112,7 +112,7 @@ ArchitectureCharacteristicEvalProgram@Project:
 
 Here `@Project` is a compatibility and retrieval cue only. It supplies no project entity, composite-work identity, context, authority, viewpoint, or parthood. A program local to one project names both the composite `U.Work` in `projectWorkOccurrenceRef` and the obtaining program-use relation in `architectureEvalProgramProjectUseRelationRef`; either field alone is insufficient. `evalOperation` states the intended operation family in the program record, not a run or application. Each `evaluationWorkRef` names one independently identified `U.Work` occurrence whose performers have A.13 cores and which A.15.1 admits independently. `evaluationWorkAttributionRefs` are optional and appear only when the record or receiving use represents precise assignment-bound attribution; any present ref resolves through F.6 to the same obtaining A.13 assignment, and its absence or failure alone leaves independently admitted Work intact. If that same finding questions a premise consumed by Work admission, recheck the premise and dependent conclusions. Any A.6.1 application binding and each typed result remain under the applicable patterns. A program, Method, MethodDescription, Work occurrence, operation application, assignment, attribution, and result never substitute for one another.
 
-What goes wrong if C.32.ACE is missed: a project has architecture-characteristic rows but treats a test, monitor, dashboard, or source-side "fitness function" as the criterion or as the decision. The team may then reject useful losing variants as errors, optimize one indicator, or choose a candidate without fair comparison.
+An available measurement can displace the criterion it was meant to assess. The team may lose a useful alternative or keep improving an indicator while performance in use declines.
 
 A comparison can tell you where a candidate loses and what to try next. To diagnose an error, identify the applicable expectation, what violated it and why. Establish any resulting unplanned rework separately.
 

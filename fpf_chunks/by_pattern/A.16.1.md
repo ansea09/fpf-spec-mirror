@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
-line_start: 37053
-line_end: 37272
+line_start: 38556
+line_end: 38777
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -105,7 +105,9 @@ Require `cueNucleus` and a recoverable reason to preserve it. Use `preservationR
 
 `cueNucleus` names what is being kept visible. When several sources contribute, state what unifies their traces, tensions or contrasts into this cue; a collection of unrelated fragments supplies no common nucleus. Distinguish supplying the observation, recognizing its significance and passing on the cue. Identify the contributions that the requested attribution depends on. A participant’s own response can establish recognition even when the later intermediary is unknown. To credit independent recognition, use grounds from an occasion when the choice of distinction was left to the participant.
 
-To find a contrast, group observations of the same subject by a condition that might matter. What difference should the recipient still be able to see? Keep the relevant scope and witnesses with that contrast, as in [the operator example](#a161131---operator-cue-pack).
+To find a contrast, group observations of the same subject by a condition that might matter. Where could you find such a condition? Follow a result into its next use. Where did someone have to intervene? Compare what preceded that intervention with what happened when the work could continue unaided ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1)). Which difference would be worth investigating?
+
+**Which observations belong together?** If the contrast depends on what happened under which condition, keep the observations and conditions fixed and try another possible pairing. Could the contrast disappear or reverse? If so, preserve enough of the correspondence to rule that out, or keep a way to recover it in time. If every admissible pairing supports the same contrast, the two lists and the constraints on their pairing can suffice for that question. Keep the scope and witnesses needed to see the contrast again, as in [the operator example](#a161131---operator-cue-pack). Its cause can remain open.
 
 Use `primaryWitnessRef` or `primaryAnchor` when one witness or anchor carries the preservation need. If several grounds are jointly essential, preserve that joint basis instead of inventing a single primary one. Add secondary material only for the contribution it makes to understanding or using the cue.
 

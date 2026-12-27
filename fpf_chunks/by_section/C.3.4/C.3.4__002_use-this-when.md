@@ -6,12 +6,12 @@ section_id: "C.3.4:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:0 — Use This When"
-line_start: 59613
-line_end: 59630
+line_start: 61954
+line_end: 61971
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -25,11 +25,11 @@ keywords:
 
 ### C.3.4:0 - Use This When
 
-Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. Typical cases include accepting `Vehicle` candidates only when they have ABS, using local spelling `X-Auth` for `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
+Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
 
 Pin the base `KindSignature` and name the local constraints or bindings. For a candidate, establish admissibility under both declarations before evaluating the conditions. Stop when that gives the required result. For a new stable kind use C.3.1.
 
-Do not use C.3.4 merely to rename a kind, represent a catalog row, narrow claim scope, or avoid deciding whether another kind is needed. A vocabulary-only change adds no candidate predicate. `not-applicable`, `unknown`, and a guard refusal are different results.
+A free change of spelling needs no adaptation declaration. A procedure that must reproduce a particular binding needs the declaration above. Do not use C.3.4 merely to represent a catalog row, narrow claim scope, or avoid deciding whether another kind is needed. A vocabulary-only change adds no candidate predicate. `not-applicable`, `unknown`, and a guard refusal are different results.
 
 **Depends on.**
 

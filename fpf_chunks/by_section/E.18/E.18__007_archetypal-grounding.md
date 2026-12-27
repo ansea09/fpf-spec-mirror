@@ -6,12 +6,12 @@ section_id: "E.18:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__007_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:6 — Archetypal Grounding"
-line_start: 125076
-line_end: 125153
+line_start: 134895
+line_end: 134984
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -114,4 +114,16 @@ A penalty appears only when a current policy is cited through `PolicyIdRef`, the
 E.18 defines each member's internal structure; its 5.13 refresh rule covers every dependent use through the needed PathSlices. A reader-facing *role* label remains ordinary wording until E.10.ROLE recovers its meaning; neither that label nor a feedback arrow makes the members one TFS or supplies the cross-member relation.
 
 **Cross-pattern boundary slice (QD archive).** A QD selector returns an archive. Under `E.18`, the selector occurrence and returned archive may occupy positions on one `PathSlice`; the archive is returned by the selector relation, not by the slice, and remains a set or archive rather than a hidden scalar. Under `A.20`, an archive insertion or update step may have exact constraint-validity results and a complete required-set summary; no acceptance is inferred. Under `A.21`, a comparability gate or `LaunchGate` uses the profile to account for the declared checks, including missing results, and gives a decision and consequences only as far as warranted. Under `E.20`, a newly introduced selector-mechanism definition remains the meaning locus. These are four identified loci, not one prescribed work order.
+
+**What entered this batch (§5.1)?** The plant’s blend-preparation method includes a mass-dosing submethod for adding syrup to the mixing vessel. That is a relation between two methods and can be specified before a batch is run. In the creation flow, the record for Tuesday’s batch identifies the dosing unit that applied the submethod and delivered the measured syrup into the vessel. The mixer combined it with the other ingredient. The filler then used the resulting blend to fill bottles. The constituent relation tells the designer where to look for dosing instructions. Read the target mass and stop rule in the recipe and dosing procedure. Delivery, mixing and filling explain what the participating systems actually did to the material and where the result went. The dosing unit can remain the same unit and retain its dosing capability after the transfer. To rely on it for a later lot, establish its condition, available time and supply for that lot.
+
+In a filling plant, metering, blending and filling can be grouped by what they contribute to the batch. To establish that one group supplied the next, trace which material or result passed between them. Two dosing pumps can supply the same blend without either waiting for the other. Where liquid recirculates, trace the return in the operating mode of interest. For the batch under investigation, follow the material through the connections actually used.
+
+The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. To attribute a change to that setting, compare command selection at the two settings for the same input, holding other relevant conditions fixed. Link the actual command to the running revision and the batch observations. To attribute a difference in amount, follow both settings through valve response and feedback under comparable external conditions. A separate cutoff could end both deliveries at the same point. E.18.2 describes a selected flow mathematically when that is the result needed.
+
+**Which change requires approval (§5.1)?** An analytical use can change its unit binding from metres to centimetres using the applicable conversion and the actual source values. Retain those from/to values and the conversion basis. A gate is needed only if a current profile governs that change. A regulated calibration change before launch retains its applicable gate, required checks and any separate authorization. An unavailable case value remains missing information. If no governing rule states the conversion, return missing-governor.
+
+**Positions in a search (§5.2a).** For evolutionary-engineering work, the same selected structure may contain loci for variant generation, retention, archive or front treatment, comparison, selected-set result declaration, actual publication, architecture-candidate movement, planning, performed work, effect measurement, residual triage, and refresh.
+
+**One structure or two (§5.2b)?** Grinding, dosing, and wetting may be shown as a coffee-preparation subflow while their positions, internal relation occurrences, entry, and exit all remain in one coffee-brewing TFS. If heating instead has its own TFS identity and boundary and an identified relation connects it to preparation, use `E.18.NET` for that connection. The network members are heating and brewing. Locate preparation within brewing by `SubflowRef`.
 

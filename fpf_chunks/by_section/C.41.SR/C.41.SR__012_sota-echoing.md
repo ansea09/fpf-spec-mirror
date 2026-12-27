@@ -6,12 +6,12 @@ section_id: "C.41.SR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:11 — SoTA-Echoing"
-line_start: 99994
-line_end: 100003
+line_start: 108069
+line_end: 108078
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -22,11 +22,11 @@ keywords:
 
 ### C.41.SR:11 - SoTA-Echoing
 
-When should local checks be reconciled in conversation, an operating view or a separate retained account? **Adopt** a shared question with recoverable contributing claims, using the supplied *Systems Management* manuscript's operational/coordination practice. **Adapt** the communication arrangement to who will rely on those claims and when. Exchange and an already adequate operating view are alternatives to another maintained record.
+How can participants coordinate without waiting for separate instructions? **Adopt** the use of an accessible account of current work in Anatoly Levenchuk’s *Systems Management* (R10, ch. 9, visual management). The value of the shared view lies in what each participant can decide from it. **Adapt** this in §§4.1–2 by testing the decisions across changes that might still be invisible and in combination with the other participants' choices. In §5 a delay in updating the calendar matters because it straddles the technician’s choice.
 
-Sections 4.1–4.3 choose the arrangement for the same needed session conclusion. In §5, participants who can inspect the same materials and act together can resolve the question in conversation. A later technician cannot depend on having heard that exchange; the existing operating view can preserve W, the changed room, still-valid material grounds and missing room observations. Adding a second report provides no further needed distinction when that view is sufficient. Accept the extra recording and update effort only when a later consequential use still lacks its subjects, grounds or changes.
+For immediate joint work a conversation can do as much. A later participant needs a way to recover the relevant facts and their limits. Use an adequate operating view. A second report is worth its preparation and upkeep only for a further need, including any separate obligation to keep it. Reopen the decision when a delay, handover or change of tool defeats the arrangement, or when maintaining copies costs more than the use warrants.
 
-The supplied *Methodology* manuscript's dependency cases and the supplied *Systems Management* manuscript's views supply the practice comparison, while Atul Gawande's open-team-exchange cases in *The Checklist Manifesto* (2009) supply a coordination candidate for trouble outside fixed questions. These accounts explain why a shared conversation can be the useful action; they do not measure the cost of every arrangement. [Anthropic's account](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) supplies bounded engineering evidence for retaining criteria and progress across agent sessions. It motivates recoverable continuation, not a universal reporting format or cadence.
+**Adapt** *Methodology* (R7, ch. 5, on branches and cycles in progress, shared dependencies and omissions in a progress report). In §§4.1, 4.3–4, trace what can change, undo earlier work or affect several contributions. The order of entries can conceal these dependencies. An omitted subject calls for inquiry. Atul Gawande’s team exchanges in *The Checklist Manifesto* (2009) suggest asking participants what the standing questions may have missed. In §4.2 follow a concern through to its consequences. [Anthropic's account](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) supplies bounded engineering evidence for retaining criteria and progress across agent sessions. In §5 recover what the earlier agent actually tested before relying on the reported result. The case leaves the reporting format and frequency open.
 
-The defect overcome is a lost local-to-whole dependency or an unrecoverable handover, not a low completion percentage. **Reject** aggregation of labels as the substitute for that relation. The selected arrangement trades communication and maintenance effort for the later reliance it enables; where an existing exchange or view suffices, it adds no new record. Reopen the choice when a new participant, delay, changed work or tool prevents recovery of a consequential connection, or when duplicate maintenance outweighs its remaining use.
+**Reject** adding up positive answers as a way to establish that the contributions fit. §§4.2 and 5.1 separate the existence of a solution in each situation from the ability to choose one using what each participant knows. Making the relevant distinction available costs effort. Compare it with preserving a choice until the situation is known. Reconsider both if the arrangement changes what someone can observe or do.
 

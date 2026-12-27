@@ -6,12 +6,12 @@ section_id: "C.40.OCN:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:1 — Problem frame"
-line_start: 96192
-line_end: 96205
+line_start: 103821
+line_end: 103830
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -28,15 +28,11 @@ keywords:
 
 ### C.40.OCN:1 - Problem frame
 
-Use this Method when an agent or arrangement of capable contributors is exploring what useful future Work could become possible for a named holder, but the problem, contribution or direction is not yet fixed. A new technology, an emerging use, a changed constraint or dissatisfaction with familiar options may prompt the inquiry. The result describes the proposed contribution and its conditions clearly enough to be examined outside the original inquiry. A list of fashionable subjects leaves that work undone.
+Use this method when you are deciding **what might be worth making possible**. A new capability has appeared, a restriction has changed or familiar options leave someone’s work unfinished. You may be exploring your own future work. A separate adviser is optional.
 
-The subject is a useful possible contribution and the conditions under which it could become obtainable. This Method governs how a possible direction is made meaningful and conditionally reachable. It does not govern an adviser’s recommendation, a development intervention, strategic commitment, procurement or the eventual choice.
+**Where to start.** Who might do what differently if they had the proposed contribution? Could its supplier provide it in the conditions where the difference matters? Look for the first place where the answers pull apart. Changing what is offered can reveal another use. Changing the use can reveal a simpler offer.
 
-A separate adviser is not required. A person exploring future engineering Work can begin here and stop with an opportunity or a question to pursue next. If another performer later gives advice to a named recipient, the applicable advising Method supplies the engagement and professional conditions; the decision rule and authority govern the later choice.
+Return a possible contribution, the conditions under which it would matter and what it would take to obtain it. A conditional possibility with one decisive question can already be useful. Establish separately any commitment, actual provision and benefit. For advice to a client, a strategic decision or procurement, use the relevant professional method and authority.
 
-Do not use this Method to reopen an adequate option set merely because more ideas could be generated. Use the choice or comparison Method when the worthwhile result and live alternatives are already sufficient. Use a qualified specialist Method when it owns the whole question. An evolutionary account of a population without a recipient is not a development-direction choice; a researcher's intervention question needs its own science and authority basis.
-
-A complete first return can be modest: “This contribution could address the named receiving-use problem, but only if access to these records and the required review support can be obtained. The next question is whether the data owner can provide that bounded access.” Missing feasibility does not have to erase the useful problem; it prevents a stronger reachability claim.
-
-A useful result can be a candidate opportunity with a worthwhile problem or a proposed promise to a recipient, the conditions under which it is attainable and what is still uncertain. The inquiry can also establish that the proposal has no worthwhile use under the stated conditions. Give the recipient a further question when its answer could change a decision they face.
+Use an adequate specialist method directly. If you have enough alternatives for a settled result, compare or choose them. Explaining how a population evolves need involve no prospective recipient. Designing an intervention on that population requires its own scientific grounds and authority.
 

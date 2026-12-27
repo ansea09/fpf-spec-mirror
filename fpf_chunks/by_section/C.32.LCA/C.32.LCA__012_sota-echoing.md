@@ -6,12 +6,12 @@ section_id: "C.32.LCA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:11 — SoTA-Echoing"
-line_start: 82873
-line_end: 82902
+line_start: 87259
+line_end: 87290
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -32,6 +32,8 @@ The additional work here is justified when a consequential dependency remains un
 **Check what each participant can know when choosing.** [Dave, Venkatesh and Malikopoulos, *On Decentralized Minimax Control with Nested Subsystems*, §II, equations (2)–(3)](https://arxiv.org/pdf/2109.06328) construct each agent’s action from its observations and memory and assess the resulting strategy by a shared worst-case cost. Section 4.4 uses the information restriction to test a proposed division of decisions. The finite test in §4.4 derives from the local choices in MMP.8:4.4 and allows other arrangements for communication. For a comparison by expected loss, [Moeller and Krishnamachari, *Too Late to Coordinate*, §II and Table I](https://anrgusc.github.io/TINA/lcss-letter/paper.pdf) distinguish fresh local measurements, delayed shared information and their combination. Use those alternatives when the cost of waiting matters. Their Gaussian tracking model leaves future observations unaffected by actions. Recompute what the participants will learn when an intervention changes that process (C.43:4.3).
 
 **When must two messages differ?** [Dürr, Rapaport and Theyssier, *Cellular automata and communication complexity*, Fact 1, proof in the first direction of communication](https://theyssier.perso.math.cnrs.fr/data/tcs04.pdf#page=6) use identical rows to group inputs. In §4.4 the question for each possible response is whether it works. Distinguishing all answers recovers the entire list. Count distinguishable messages here. Their encoding, delay and reliability depend on the means of communication.
+
+**A common signal for different decisions.** [Charpenay, Le Treust and Roumy, Definition 4](https://doi.org/10.3390/e26040338) relate a distinction at the sender to different required values with the same information at the receiver. [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) uses this for an exact answer. In §4.4 a team may accept either response. With two options, lack of a common one always has witnesses forcing opposite choices. Take the union of these conflicts when the sender has to apply one rule across teams. This settles feasibility under the stated assumptions, leaving cost and performance with unreliable delivery open.
 
 **Compare what the team can guarantee.** [Lehrer, Rosenberg and Shmaya, *Signaling and mediation in games with common interests*, Theorem 3.5 and Example 3.6](https://www.math.tau.ac.il/~lehrer/Papers/signaling%20common.pdf#page=5) compare information structures across games by considering how participants could transform their signals. Their result concerns expected payoffs and coordinated randomization. Section 4.4.1 asks which joint actions can be guaranteed using local rules, given only which readings can occur together. The construction uses the constraint satisfaction formulation in [Krokhin and Opršal, *An Invitation to the Promise Constraint Satisfaction Problem*, §2.1](https://arxiv.org/pdf/2208.13538#page=4). Give readings their participant's identity and preserve one relation of possible combinations per situation. The map runs from new readings to old ones. The guarantees carry over from old to new. The example of two technicians uses the signal combinations in Lehrer and colleagues’ Example 3.6, grouping the four inputs by the agreement they call for. The response rule is the one in the classical version of the CHSH game as described by [Baruah, Teli and Kulkarni, *Nonlocal Teams and Information Structures*, §2.1](https://arxiv.org/pdf/2606.08645#page=3). Only the four possible pairs and the required agreement or disagreement enter the example.
 

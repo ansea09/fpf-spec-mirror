@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.1 — Coordinate Development States: Explore → Shape → Evidence → Operate"
-line_start: 53086
-line_end: 53152
+line_start: 55316
+line_end: 55384
 dependencies:
   - "B.3.3"
   - "B.4"
@@ -37,7 +37,9 @@ How can a project coordinate concept development and operational readiness witho
 
 Use the four development states to name the current focus for the episteme or system under development. For an intended transition, identify the design, evidence and operational conditions that need to hold. The Canonical Reasoning Cycle (B.5) can supply the reasoning contributions; the state names do not prescribe an assurance ladder.
 
-Start with the project decision. For a report on which components actually serve users, use evidence of their operation during the period. A current development-state record can suffice when its meaning establishes that use. To decide whether the service they form can begin operating, identify the configuration to be used and the conditions it must sustain. If you choose which constituents to examine, follow the ones whose state or interaction could change that decision. A qualification covering the intended arrangement can already settle the performance condition for that transition.
+Start with the project decision. For a report on actual use, obtain evidence of operation during the period. A current state record can suffice when its meaning establishes that use. For a proposed transition, identify the configuration and the conditions it must sustain. Reuse a qualification that covers this arrangement.
+
+Where the available results concern the parts, follow each part to the others it relies on. Which demands can coincide? Compare what they require together with what the shared means can supply under those same conditions ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). A single permitted combination beyond the limit defeats a guarantee for the range. Adding separate peaks can overstate the need if they cannot coincide. Return a predicted shortfall while the configuration or commitments can still change.
 
 **The Four Development States:**
 
@@ -52,13 +54,13 @@ B.3.3 governs any assurance conclusion about the claim and receiving use. Retain
 
 > **For Managers: Aligning States with Your Project Plan**
 >
-> Exploration can describe discovery, Shaping design, Evidence evaluation, and Operation live use and maintenance. Name the subject and the intended transition so that the team can tell what remains to be done. Completing a useful answer during Exploration does not mean that the developed system has entered Operation, nor that the answer must wait for every later project state.
+> Work back from the intended start of operation. When must the evidence be available for the last decision it could change? Which design choices would make it impossible to obtain that evidence in time? Report those consequences during planning. A supported answer can settle another decision even while the project is still exploring designs.
 
 **Worked case.** A service team completes B.5.2's latency-spike inquiry with a qualified backup-interaction conjecture and live rivals. The possible causal probe is unavailable, so the explanatory result remains limited. An existing operational qualification supports a permitted diversion to a spare instance for this traffic and interval. The team can use that basis for the diversion without declaring the explanation validated or advancing a new design through Evidence.
 
 If the team instead proposes a new deployment whose required load test is missing, that deployment remains blocked; the useful conjecture does not supply the missing qualification.
 
-Suppose two live services each qualify to divert to the same spare. Can both divert together? If their traffic rates add and the spare is qualified for both traffic types together at every permitted mix up to the sum of their peak rates, its capacity covers the diversion. If the sum of the peaks exceeds the spare’s capacity, determine whether any permitted simultaneous mix exceeds its capacity for that mix. One such mix defeats a guarantee covering every permitted mix. Diversion during a particular interval may still work. For a report confined to use today, evidence of that use can settle the question.
+Two live services may each qualify to divert to the same spare. If traffic rates add, a qualification for every permitted mix up to the sum of their peaks covers their joint load. If the sum exceeds capacity, find whether a permitted simultaneous mix actually exceeds the capacity for that mix. A particular diversion can remain feasible even when the general guarantee fails.
 
 ### B.5.1:4 - **Conformance Checklist**
 

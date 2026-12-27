@@ -6,12 +6,12 @@ section_id: "A.2.2:2"
 section_title: "Qualified Ability and Its Use Basis"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__003_qualified-ability-and-its-use-basis.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:2 — Qualified Ability and Its Use Basis"
-line_start: 5920
-line_end: 5960
+line_start: 6165
+line_end: 6213
 dependencies:
   - "A.1"
   - "A.15"
@@ -69,7 +69,15 @@ Make assistance part of the claim. If a specialist selects the right variant and
 
 **What else disappears when you remove the help?** A helper can both obtain the evidence and make the choice. To find out whether the holder can make the choice, try to keep the evidence available in time while withholding the helper's conclusion. Check whether the way the evidence is selected or presented still gives away the choice. To find out whether the holder can also obtain the evidence, start earlier, when someone can still arrange to get it. If withdrawing help leaves the holder with identical observations in cases that demand different choices, no rule based on those observations can guarantee success. What the holder could do with adequate evidence remains open (A.15 §4, E.23.CAE §4.2).
 
-For example, suppose a dispatch agent has sent two commands and either may be acknowledged first (A.1.1 §5.1). Can the agent match replies by identifier? Suppose a helper supplies only the match, such as “second command acknowledged”. Disconnecting the helper leaves the agent with only the number of replies. Neither arrangement tests the matching operation. For this test the protocol must allow either assignment of two distinct identifiers to the commands. With either assignment, either command may be acknowledged first. Show the agent the two outgoing commands with their identifiers and the identifier echoed in the sole reply. Withhold the match. Keep the outgoing identifiers fixed and change which one comes back. Then hold the reply fixed and swap the identifiers on the outgoing commands. Either change reverses the correct match. Try both replies with both assignments in an order the agent cannot predict. Check the agent’s first response in each trial before any correction. No fixed rule using just one of the records gives the right match in all four cases. If an identifier is the command’s position in the queue, the swap is inadmissible and the reply alone identifies the command. A failure on the swap would tell you nothing about capability under that protocol. To establish how the agent actually got the match, trace the operation (A.15 §4). If the job includes arranging for identifiers to be sent and echoed, start before the first command leaves. If you supply the identifiers and replies yourself, that part remains untested.
+**Would success require combining the inputs?** Try to meet the requirement while ignoring one input. Consider one decision. Keep the work and available actions fixed. Group the allowed cases by everything the holder could tell in time from the remaining sources. Include clues from the selection and order of cases. If the holder can use earlier attempts, what can still happen next after the *same* history? In each group look for a response that would serve throughout. If every group has one, choosing it on that evidence would suffice in principle. Check separately who can carry out that rule.
+
+Use a group with no common response to [design a trial](https://fpf.tools/A.3.1.WT:4.1.2). Keep the conflicting cases possible until the input arrives. If each has one right answer, two with different answers suffice. With several acceptable responses, [a larger group may be necessary](https://fpf.tools/C.43:4.2). Now group the cases again with the input restored. Does each group have a common response? If any group lacks one, the proposed inputs together still fall short. Any fixed rule ignoring the input must give the same response throughout the original group and so fails somewhere. Repeat for each input whose use matters. A correct answer on one continuation can still be a guess. To establish how an actual performer succeeded, trace the work (A.15 §4).
+
+**What has the trial covered?** Separate the cases needed to rule out a shortcut from those the job requires us to try. Keep a conflicting alternative possible whenever the performer could infer the answer from earlier trials. Repeating cases can preserve that uncertainty. To check coverage, compare the required combinations with those that actually reached the performer and received a check.
+
+For a fixed deterministic response under unchanged conditions, an unchecked input can still conceal a mistake if the rule is free to differ there. A complete comparison must cover it or justify the answer from other grounds. If the response can depend on history, include the history that matters.
+
+If stopping after a fixed number of trials would make the last case predictable, keep the stopping rule from giving that answer away, or run independent trials without access to earlier cases. State separately which cases were covered and what remained open to choice. See [the dispatch trial](https://fpf.tools/A.2.2:6.2).
 
 Current usable structure says what the holder can do now. **Acquired structure** adds a history claim, requiring comparable before/after capability accounts; attribution to a particular intervention needs its own grounds. **Obtainable through learning** concerns a starting holder and a specified acquisition arrangement, including how later learning actions are chosen. Use E.23.CDI for that construction and E.23.CAE when access, expression or changed conditions remain plausible explanations of the observed difference. Those questions do not add an acquisition arrangement as a third bearer of the current characteristic.
 

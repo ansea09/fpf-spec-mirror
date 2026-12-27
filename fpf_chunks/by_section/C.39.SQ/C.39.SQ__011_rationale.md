@@ -6,12 +6,12 @@ section_id: "C.39.SQ:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:10 — Rationale"
-line_start: 91512
-line_end: 91517
+line_start: 98270
+line_end: 98275
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -27,5 +27,5 @@ keywords:
 
 The properties separate decisions that otherwise look alike (A.19.ECS). Recovering the right problem leaves the extent of its answer open. Faithful readings can be connected by a false identification. An adequate ontology can still lack an operation. A transferable operation may be old. A good name can lead to a missing derivation. An expert who knows that derivation can supply it at no visible cost to the author.
 
-Changing premises tests the organization of knowledge. If a documented relation is sufficient for a decision, all permitted situations satisfying it and the other available premises must support that decision. Finding two that call for different responses refutes sufficiency. Failing to find such a pair is not a proof. The shift argument in §5 supplies both the preserving relation and the changes that defeat a stronger claim.
+Changing premises tests the organization of knowledge. If a relation and the other available premises determine the answer, two admissible situations agreeing on them cannot require different answers. For a choice among several acceptable answers, seek one that works throughout each group the practitioner cannot distinguish. Pairwise overlap can miss a group with no common answer (C.39:4.3.5). Failure to find a conflict does not establish that none exists. For a proof by variation and reconstruction see §5.1.
 

@@ -6,12 +6,12 @@ section_id: "B.5.PI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:5 — Archetypal Grounding"
-line_start: 54218
-line_end: 54261
+line_start: 56501
+line_end: 56544
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -39,11 +39,11 @@ The listener first says, “Make the deadline reminder clearer.” Applying that
 
 For repeated handovers, a mapping keyed by name and building may repay its upkeep. A one-off schedule can keep the manual translation. To find out who supplied the missing location, follow an entry back through that translation. The same final name could have arrived already resolved. To judge unaided recognition, look for a first attempt with the original list before anyone explained the ambiguity or asked about buildings.
 
-**Return to the inquiry.** The delivery time can settle punctuality. All twelve retypings preceded delivery. To establish how often recipients corrected names, follow what they received and did. If they already understand both conventions and the change is typographical, ask whether the extra effort is worth removing. If neither receiving use nor the authoritative list is accessible, keep the reliance on memory as an early cue. Obtain access before recommending a replacement.
+**Return to the inquiry.** The delivery time can settle punctuality. All twelve retypings preceded delivery. To count the entries that needed a building, start from the incoming lists, including entries that went through unchanged. Where did the building first become clear? A translated name alone may leave the original abbreviation unknown. To establish how often recipients corrected names, follow what they received and did. If they already understand both conventions and the change is typographical, ask whether the extra effort is worth removing. If neither receiving use nor the authoritative list is accessible, keep the reliance on memory as an early cue. Obtain access before recommending a replacement.
 
 #### B.5.PI:5.2 - A familiar calculation produces an unusable figure
 
-A daily report divides total operating cost by completed units. On a day with zero completed units, the software displays an infinity marker. The preparer treats it as normal because it happens regularly. During a handover for pricing the next batch, the preparer tries to explain what price decision that entry supports. The gap becomes apparent through the use, before anyone names a division rule.
+A daily report divides total operating cost by completed units. On a day with zero completed units, the software displays an infinity marker. The preparer treats it as normal because it happens regularly. During a handover for pricing the next batch, the preparer tries to explain what price decision that entry supports. The gap becomes apparent through the use, before anyone names a division rule. “How can this figure help price the next batch when it has no numerical value on some days?” The preparer can [ask that question](https://fpf.tools/B.5.PI:4.4) before naming the issue with division by zero.
 
 An existing mathematical explanation establishes that the quotient has no real-valued result when the denominator is zero. That answer removes a false numerical reading; it does not choose a pricing method. The receiving question now concerns which costs, output and period can support the proposed price. Obtain the appropriate accounting and modeling contribution rather than replace the marker with an invented number.
 
@@ -53,7 +53,7 @@ If the receiver shows that the marker means “no production”, is never used i
 
 A reader says, “This guide misses something,” and points to its instruction to ask for help when trouble occurs. The assistant proposes a more visible help button. The reader objects again but cannot name the missing method.
 
-The assistant returns to the available exchange and tests its advice. Suppose the button makes help easier to reach without prompting the worker to notice a difficulty. A person who regards the work as ordinary would still see no reason to use the button for this difficulty. This comparison preserves a difference between reaching help and finding a reason to seek it. The assistant can examine ordinary work occasions instead of requiring the reader to prove a new diagnosis.
+The assistant [looks for the first step the advice presupposes](https://fpf.tools/B.5.PI:4.3). Even if the button were easy to find and the form perfectly clear, why would someone who sees no difficulty open it? The advice could improve access for those who ask. The assistant can now look for an occasion in ordinary work when a person who has yet to ask might notice a difficulty.
 
 If the reader can only point to the phrase and must leave, keep that passage and the unresolved concern in the existing conversation. A usable question may come later. Neither a polished paraphrase nor the reader's departure proves that the concern has been answered.
 

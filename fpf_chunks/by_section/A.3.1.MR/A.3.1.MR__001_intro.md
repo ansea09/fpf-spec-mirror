@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:intro — Intro"
-line_start: 10843
-line_end: 10852
+line_start: 11133
+line_end: 11142
 dependencies:
   - "A.10"
   - "A.13"

@@ -1,0 +1,32 @@
+---
+chunk_kind: "child"
+pattern_id: "B.5.MPC.IC"
+pattern_title: "Choose Indications and Commands for a Required Physical Effect"
+section_id: "B.5.MPC.IC:7"
+section_title: "Conformance Checklist"
+source_path: "FPF-Spec.md"
+output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__008_conformance-checklist.md"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+heading_path:
+  - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
+  - "B.5.MPC.IC:7 — Conformance Checklist"
+line_start: 52980
+line_end: 52987
+dependencies:
+  - "B.5.MPC"
+  - "B.5.MPC.R"
+  - "C.16.IR"
+  - "C.16.MR"
+  - "C.29.3"
+  - "C.43.CT"
+keywords:
+---
+
+### B.5.MPC.IC:7 - Conformance Checklist
+
+* Which physical effect is required? What has to hold before it, after it and at the next decision?
+* What alternatives were possible at each observation? Which ones can still produce the same report, including an absent or late report?
+* At each commitment, who chooses the form and the setting? What makes every promised choice workable on the information available to that person or device?
+* What establishes that the observations, computation and settings can be used together? Where does the argument use independence from the command?
+* For a minimum, which smaller alternatives have been ruled out? For an assertion about an actual run, what observation supports it?
+

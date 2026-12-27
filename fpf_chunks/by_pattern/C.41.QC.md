@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.QC.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
-line_start: 100012
-line_end: 100216
+line_start: 108087
+line_end: 108279
 dependencies:
   - "A.10"
   - "C.41"
@@ -29,7 +29,7 @@ keywords:
 
 **Use this when** a proposed criterion or checking means may fail to distinguish the difference that matters. This is common with inherited lists, generated criteria, model judgements, new tools and changed operating conditions. For example, a checker can report a successful import even though the original item identifier has been lost.
 
-This Method establishes a bounded basis for using a criterion and its checking means, or returns a counterexample or unresolved qualification question. Start with one claim the proposed check is supposed to support and one plausible case where it could be wrong.
+Start with a conclusion someone expects to draw. What would justify it across the work in question? Locate the first unsupported inference, establish how far reliance is warranted and identify what would settle the rest.
 
 Reuse an applicable qualification when available. Establish what independence the commission requires and obtain the stipulated contribution. When choosing an additional agent, experiment or benchmark, weigh the uncertainty it can resolve against its cost.
 
@@ -44,60 +44,60 @@ The problem is to examine both the criterion and the means of checking it before
 | Tension | Practical implication |
 | --- | --- |
 | Useful coverage and cheap proxies | Test the consequential distinction rather than the easiest correlated signal. |
-| Improvement speed and qualification cost | Start with a discriminating counterexample; expand only for the intended reliance. |
+| Improvement speed and qualification cost | Derive the limits of the proposed check before spending effort on observations. |
 | Judgement and executable checks | Select the means that can distinguish the property in question. A person or a qualified technical system may make an interpretive judgement within its demonstrated scope. |
 | Aggregate evaluation and individual failures | Inspect the cases that could defeat the intended use. |
 | Stable reuse and changing models or tools | Bound the qualification and identify what would reopen it. |
 
 ### C.41.QC:4 - Solution
 
-A.10 governs evidence reliance; A.19.ULSAM governs a numerical aggregation. This qualification constructs the cases and expected distinctions needed to judge a criterion and its checking means. Separate answers need no aggregate, and an applicable earlier qualification needs no repetition merely because the questions are now carried in a checklist.
+*What do we need to know? What would a correct answer establish? What can the checker actually see? Could anything that matters change out of sight? What can the recipient safely decide or correct from the report?*
+
+Use A.10 for reliance on evidence and A.19.ULSAM for numerical aggregation. Reuse a qualification where its grounds still hold.
 
 #### C.41.QC:4.1 - Recover the claim, basis and intended reliance
 
 Name the criterion, the question it interprets and the subject of that question. Recover the description and the assumption connecting it to useful work. When the criterion needs construction, use [C.41](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41---select-checklist-questions-for-a-work-result) §§4.1–4.2 to obtain a consequential work question and its basis. Use [C.39.RQ](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39rq---derive-criteria-for-a-method-in-use) when the missing criterion concerns a Method contribution.
 
+**Will reporting change the outcome?** Recover what was forecast under which proposed action. What did the recipient change in response? If the proposal changed, assess the new forecast against the new course of work. Judging what would have happened without the warning requires [grounds for that causal comparison](https://fpf.tools/C.28.CM). A verified shortfall in the original plan can justify revision before any work fails.
+
 Identify the agent, procedure or tool used for the check. What does it observe? What answer does it give? What conclusion will the recipient draw from that answer? For a judgement, recover what the judge uses to reach it. For a script, instrument or model, establish which inputs it actually receives. Administrative claim-checking Methods supply the distinctions needed for that domain. If the recipient must put the work right, what will they need to learn even when they already know it failed?
 
 For a model judge, include the supplied evidence and instructions, the criteria grouped in each call, and any rule combining repeated verdicts when these can change the relied-on answer.
 
-**Which judgement could be wrong?** Decide first what the recipient can do with the result, then what counts as meeting the agreed terms. Where the two judgements can differ, keep both. Test whether the proposed criterion answers the question entrusted to it. Then ask whether the checker can apply that criterion. A more accurate check of the wrong characteristic will leave the original question open.
+**Which judgement could be wrong?** First recover what would let the recipient do the work and what the agreement requires. Where these differ, keep both judgements. For each, compare what would satisfy the requirement with what meets the criterion. If meeting the criterion always suffices, a correctly established pass warrants acceptance on that requirement. If every satisfactory result meets the criterion, a correctly established failure warrants rejection. For both decisions show both directions.
 
-For example, an obsolete edition label on a box can give the packer reason to inspect the cards. Would a current label also warrant accepting the contents? Find out whether someone can relabel a box while leaving the earlier cards inside. If so, even a current label leaves the contents in doubt.
-
-Name this intended inference and next move. Challenge both false reassurance and unnecessary alarms. If the visible signal can be produced while bypassing the substantive work, examine whether it remains informative for the intended use.
+Now consider the checker. Could someone produce the signal it accepts while bypassing a required operation? Could a permitted alternative leave no such signal? A signal that warrants investigation can still be too weak for either final verdict.
 
 #### C.41.QC:4.2 - Construct a discriminating challenge
 
-Choose a challenge whose answer could change the proposed reliance. Use cases with known or competently established differences relevant to the criterion. When qualification depends on detecting both a satisfactory result and a plausible failure, include both and vary the property of interest while keeping other differences small enough to interpret the verdict. One established false pass can already rule out a checker as a guarantee that every accepted item meets the criterion. For a subjective criterion, recover the judgement basis and a meaningful disagreement.
+**Derive the limit before choosing a test.** Start from the answer the checker issues. Work back through the rule to the observations that could produce that answer, then to what could have produced the observations. Which of those possibilities would make the conclusion wrong? Work forward from a requirement the recipient cannot afford to miss. Where could evidence of its violation disappear? Follow that loss to the verdict.
 
-Predict the warranted answer in each case before reading the checker’s output. Compare each verdict with that answer. A checker can distinguish two cases and get both wrong by reversing the verdicts. Inspect false passes and false failures where their consequences matter.
+* If the same available input can come from a satisfactory result and from a failure, a checker confined to that input cannot always decide correctly. Obtain an observation that separates them, allow an unresolved answer or narrow the scope. [C.41 §4.3](https://fpf.tools/C.41:4.3) applies the same reasoning to the questions taken together.
+* To guarantee a sound pass, show that every path to a pass excludes the relevant failures. Include defaults, errors and any ways of skipping the observation. A single admissible path from a failure to a pass defeats that guarantee. For rejection, reverse the inquiry. If every case needs a decision, account for paths that return no usable answer as well. Distinguish the rule as specified from the means actually in use.
+* Stop when the grounds settle the claim. To investigate an unresolved implementation or interpretation, find work where the proposed explanations predict different answers. Before seeing the verdict, derive the warranted answer or range of answers from independent grounds. Compare each verdict with its own grounds. A checker can give opposite answers and get both wrong. For a judgement, recover who can decide and what grounds they would use. Leave genuine disagreement visible.
 
-Where a rubric may drive the verdict independently of the subject, also hold the subject facts fixed and change the question. Establish what answer the new predicate supports before asking the checker. A reversed condition can call for the opposite answer; if only wording changes and the question stays the same, the expected answer stays the same. This distinction tests responsiveness to meaning without requiring every wording change to reverse a result.
+**What controls the verdict?** If the checker must recognise both success and failure, construct one of each. Change a fact that decides the answer, keeping the question fixed. Control other differences that could explain a change of verdict. Then hold the facts fixed. Reverse a definite binary condition to require the opposite answer. Rephrase it without changing its meaning to require the same answer. To catch a weakness confined to just one kind of answer, try both question changes on the success and on the failure. [Compare the answers across the two cases](https://fpf.tools/C.41.QC:5). For broader reliance establish why the comparison carries over (§4.3).
 
-**Would the same verdict leave different work to do?** One sufficient objection can settle whether to return an item. When the recipient must correct all the faults in scope from the findings, start with a case that already warrants return. Work out one way to correct the first fault. Add a second fault that would survive that correction. The expected verdict stays the same. Before seeing the report, work out what the recipient must now be able to find and correct. If detection itself is under test, leave the location and number of faults for the checker to discover.
+**Would the same verdict leave different work to do?** One sufficient objection can settle whether to return an item. Before reading the findings, establish which conditions the recipient must restore or preserve. Start with a decisive fault and a way to repair it. Add a second fault that would survive that repair. The verdict can stay the same. What else must the recipient now be able to discover and correct? If detection is under test, leave the location and number of faults for the checker to discover.
 
-Try the repair using only the findings and the resources the recipient will have. Recheck each affected use. Could the recipient follow the advice and still leave a necessary correction undone? In a second test, keep the repair assignment, the team's resources and the visible failures fixed. Vary which failures the same correction removes. One recommendation can suffice for several faults if following it remedies them all. Accept a different repair that meets the same obligations. If the check falls short, distinguish what the checker could inspect, what it identified, what reached the recipient and what the recipient could do with it (A.10:4.6b).
+Keep the visible failures and the recipient’s resources fixed. Vary which failures one correction would remedy. Give the recipient only the report and the means they will actually have. Can they make the repair in time? Try it and recheck every affected use. Accept a different correction if it meets the same obligations. If following the advice leaves a fault, it fails as a complete prescription. Can the recipient still use the report to find and fix the fault with the information and authority available to them?
 
-When a decision about the judging arrangement depends on whether an alternative would give adequate answers with less effort or interference, compare the alternatives on the grounded cases. A question about whether the existing arrangement can be relied on may already be settled by its observations or by a known failure.
+For a single repair decision, find the permitted corrections that work in each case. If any case has none, better reporting alone cannot save it. Otherwise, group the cases the recipient cannot yet distinguish. A guaranteed repair requires at least one correction common to the whole group. A common correction suffices if the recipient can identify and carry it out in time. If none exists, find what the checker could tell them or what they could still learn themselves in time to make the choice. If they can test and revise, find a first action they can take throughout the group, then choose by what they can tell after it. Test the resulting instructions together on every possible course. Reconsider the earlier choice if it closes a necessary option. [When must the report distinguish the cases?](https://fpf.tools/C.41.QC:5)
 
-Grouping can save calls. Asking separately can reveal interference. Compare each answer with its grounds under both arrangements. A different verdict exposes a discrepancy. If the checker can vary between runs, estimate that variation within arrangements before attributing a difference to grouping or wording. Combining repeated answers can reduce sampling error and still reproduce a consistent mistake.
+Distinguish what the checker could inspect, what it identified, what reached the recipient and what the recipient did (A.10 §4.6b). To credit the report for a successful repair, establish what the recipient used and obtain grounds for what they would have done without it (§4.1). Try the same report with a different recipient when the qualification must travel with it.
 
-Select the arrangement from consequential errors and total effort; repeat only when that comparison can change reliance.
+**Should we group questions or combine answers?** Recover the effect of each answer on the decision. Can an unrelated success hide a decisive failure? For an equally weighted average, replacing one scored item by several gives the group as many votes as there are items, while every unchanged item keeps one. If that division serves presentation alone, aggregate the contributions within the original condition on its own terms and retain its original weight. Check missing answers, duplicate contributions and any condition with a veto.
 
-If the receiving use consumes a total or percentage, examine what that number means and how the questions affect it. Splitting one easy condition into ten items can increase its influence without improving the subject. Ten successful formatting checks may conceal one failed catalogue-preservation check. Challenge the implied priorities, duplicate contributions and treatment of missing answers. Keep consequential answers visible.
+For a combined verdict, find which sets of mistaken answers would suffice to overturn it. Could one missing source, wrong instruction or shared judgement affect that whole set? Repeating a judgement from the same evidence can preserve the same error. If grouping may save effort, compare each answer with its grounds both alone and in the proposed group. Keep the relevant evidence fixed. Try a change that should alter one answer and leave another intact. Allow for variation within each arrangement before attributing a difference to grouping. Compare consequential errors and total effort.
 
 Where a numerical aggregate is needed, [FPF A.19.ULSAM](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a19ulsam---unified-lawful-scale-aggregation-mechanism) governs the admitted measures and lawful aggregation; a convenient average does not supply its justification.
 
-Start cheaply. One counterexample can defeat an overbroad claim. Use a direct executable comparison when the question and observable property admit it.
+Use a direct comparison when it settles the question. For interpretation or relative merit, consider a selective rubric or a pairwise judgement. To decide absolute suitability, recover the grounds for each candidate against the requirement. Qualify the arrangement on evidence independent of the answer being assessed. Include the cost of obtaining those grounds as well as any cost per judgement.
 
-A selective rubric or pairwise judgement can help with an interpretive or relative question, but choosing the better of two results does not establish that either meets an absolute condition.
+Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Recover what must be independent. Trace the judgements to the observations and those observations to their sources. If a conclusion depends on a second observation at the source, a fresh judgement on the first observation leaves that condition unmet. If it depends on independent judgement, establish how each evaluator reached their answer and what they could learn from one another beforehand (§5).
 
-Qualify that judging arrangement on cases whose consequential answers have adequate grounds independent of the checker being evaluated. Compare false passes, false failures and obtaining those grounds as well as the cost per judgement.
-
-Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Recover what must be independent. Two evaluators can make independent judgements about the same drawing against the same tolerance. Establish how each reached their answer under the required conditions. Their agreement supplies two assessments and still only one drawing. If the decision calls for a second observation at the source, arrange one.
-
-When work is repeatedly optimized against a score, compare earlier and later work results on consequential characteristics and suitable new cases. A rising score can reward surface changes while the intended result deteriorates. For the importer, a more persuasive success report leaves identifier loss unchanged. Inspect the proposed shortcut and obtain evidence beyond the optimized signal.
+**Could an improved score conceal a loss?** Find what the performer can change to earn a higher score. Trace which of those changes also preserves each result the recipient needs. Look for a permitted substitution that improves the score and removes one such result. Recover evidence of the work beyond the signal used for selection. For repeated tuning, compare earlier and later results on the same requirements. Use fresh work from the intended setting to test whether the gain carries over. After editing a rubric, try the old and new judgement on the same target work. Which newly accepted results fail its requirements? Which newly rejected ones still meet them?
 
 A stronger second model can help investigate disagreement, but its score needs grounds and does not become ground truth by rank.
 
@@ -127,31 +127,19 @@ For the three properties in the description, a proposed check reports only that 
 | Two records with the same identifier | The described duplicate report occurs for that input. | Inspect the returned report and its association with the duplicate records. |
 | Malformed input with a known prior catalogue | Parse failure leaves the prior catalogue intact. | Observe the failure and compare the relevant catalogue state before and after it. |
 
-Check lookup separately by using the earlier order to retrieve the item and verifying which item was returned. Now consider the third property in the table. Before using an exit code to settle what happened to the earlier catalogue, establish what that code guarantees about the stored contents.
+Lookup requires its own observation. Retrieve the item using the earlier order and check which item came back. For storage, an exit code would suffice only if every route to that code ensured the required stored value. For a failed parse, an applicable rollback guarantee can settle what happened to the earlier catalogue even if the comparison tool failed. Without that comparison or other grounds the state remains open. A correct parser can still be part of an import that damaged the catalogue ([C.41.SR §4.2](https://fpf.tools/C.41.SR:4.2)).
 
-The team expects its comparison to reject an altered catalogue and accept an unchanged one. Agreement with both expectations supports its use for those cases.
+**Did the judge notice a change?** Give a model two identical snapshots and a report headed “Import summary”. Before running the judge, answer “Same contents?” with Yes, “Different contents?” with No and “Do the contents agree?” with Yes. Change only the identifier in the second snapshot from `A17` to `1`. The answers must now be No, Yes and No. A judge that reverses every warranted answer will still change its verdict on every contrast that requires a change (§4.2).
 
-Complement that changed-catalogue challenge with a changed-question challenge. Use a constructed fixture whose before and after catalogues are both C. For these fixed facts, “Are the before and after catalogue contents identical?” has the expected answer **Yes**, while “Do the after contents differ from the before contents?” has the expected answer **No**. “Do both snapshots contain the same catalogue content?” preserves the first question and therefore its expected Yes. These answers follow from the fixture before any checker is run.
+Ask about identity alone and alongside “Is the report headed ‘Import summary’?” In the second arrangement the heading answer should stay Yes throughout. If the judge answers Yes to both questions for both pairs of snapshots, the unchanged pair alone would give no warning. The altered pair exposes the error. Compare with the separate verdicts and check repeatability before attributing the error to grouping.
 
-An unchanged verdict on opposite conditions or conflicting answers to equivalent questions gives at least one wrong answer. To investigate why, use §4.2.
+**What should the checker report?** Keep the requirement to restore both storage and lookup. Suppose both fail because the stored key is wrong. The report says to restore `A17` in the stored item. Give the team the same tools and access at both installations. In one, correcting the field automatically rebuilds the index before the next lookup. In the other, lookup stays broken until someone corrects the separate entry or requests a rebuild. Retry the earlier order as well as reading the stored field. Either way of restoring lookup can pass.
 
-To examine grouped judging, give a model the same before and after snapshots C, plus a report headed “Import summary”. Before any output, content identity has expected **Yes**, and the presence of that heading has its separate expected **Yes**. Compare the identity verdict when asked alone and when asked alongside the heading question, with the same evidence supplied. The extra question changes neither snapshot nor the identity predicate.
+Must the report say which installation this is? If the team can check lookup after the field correction and still request a rebuild in time, one instruction to restore and verify both can serve. Now suppose they must submit all work at once. Requesting a rebuild is forbidden at the automatic installation and required at the other. If the team has no other way to tell them apart in time, no single request will do. The checker must obtain and convey the missing distinction or the work must change (§4.2).
 
-Repeat the contrast with a fixture whose after snapshot changes A17 to 1: identity is then **No** in both arrangements, while the heading answer stays Yes.
+**What did the second evaluator add?** Two evaluators independently compare the dimensions on the same drawing with the specified tolerance. If they agree, we have two judgements on one drawing. Neither has measured a physical part. If a production check requires measurements from two parts, arrange both observations (§4.2).
 
-If either arrangement misjudges identity, investigate or restrict its use. A correct verdict about the heading cannot compensate. Compare any combined verdict with the same known facts. Keep the cheaper arrangement when it preserves the judgements needed.
-
-For stored values, start with a direct comparison when it gives the required assurance at lower cost.
-
-A reliable record or applicable rollback guarantee can settle the post-state even when it was unobserved. Where neither the observation nor another adequate ground settles this run, report the state as unresolved. Tool failure is not an importer failure or success. Local parser correctness does not settle the encompassing response and catalogue state; C.41.SR connects those contributions.
-
-**Example of qualifying the findings for repair.** Keep the requirements for both storage and lookup. This time the stored identifier is `1` and lookup by `A17` fails as well. In one installation the lookup index is rebuilt from the stored identifiers after each correction. In the other, changing the stored item leaves the old key in the separate index until the team requests an update. The team has access to both the stored item and the index in each installation. The checker rejects both imports and tells the team to restore `A17` in the stored item.
-
-Suppose the wrong key is the only obstacle to lookup. In the first installation the usual rebuild restores lookup. In the second the team can follow the advice and correct the stored field, yet the retailer still cannot retrieve the item using the earlier order. One way to close the gap is to ask the team to restore lookup by `A17` as well. The team could correct the separate entry or arrange to regenerate it. Try retrieving the item from the earlier order as well as inspecting the stored field. To qualify advice for repair, vary what the correction reaches even when the failures look the same.
-
-**Example of testing a proxy under the intended conditions of use.** For a workshop display, “readable” may be judged from a desktop preview while participants will read the projected content from the back of a room. Qualification varies the viewing condition relevant to the exercise and asks a representative participant to interpret the content. A font-size threshold can be a useful local proxy only if its basis supports that use. Reconsider that proxy if glare or contrast makes text unreadable despite the chosen size.
-
-Across these examples, a proposed check can give a dependable answer to a narrower question. Establish what connects that answer to the intended use before relying on it for the broader decision.
+**A proxy for readability.** If participants need to read a projection from the back of the room, glare there can hide text that meets a font-size threshold on the technician’s screen. Establish whether the participants can read it under the conditions of use.
 
 ### C.41.QC:6 - Bias-Annotation
 
@@ -188,7 +176,7 @@ The Method can replace an attractive but uninformative check with a defensible, 
 
 Qualification is triggered when the adequacy of criteria or checking means becomes uncertain. Folding it into every ordinary use wastes effort; omitting it from design lets repeated unsupported answers accumulate.
 
-An applicable prior qualification can settle the uncertainty. Otherwise begin with a concrete difference and scale the evidence to the intended reliance, using a direct executable test, an appropriately qualified evaluator, or the combination needed to settle the question. For a person’s own experience or a judgement reserved to an identified participant, obtain that participant’s contribution.
+Start with the inference the recipient needs. If it is still in doubt, choose an observation or judgement that could settle it. For a person’s own experience or a judgement reserved to an identified participant, obtain that participant’s contribution.
 
 ### C.41.QC:11 - SoTA-Echoing
 
@@ -198,19 +186,19 @@ These are alternatives, not successive compulsory stages. In §§4.2 and 5, insp
 
 [Selective Checklist Evaluation](https://aclanthology.org/2025.emnlp-main.538/) supplies a current rival to full-rubric/direct scoring, with effects that differ by setting and comparison mode. It warrants choosing and qualifying the mode for the receiving question, not declaring one universally superior. The study by [Hong and colleagues](https://arxiv.org/html/2607.12835v1) supplies counterevidence about detail and uneven emphasis in generated criteria. Section 4.2 therefore examines consequential errors, missing answers and induced weighting alongside judgement cost. The extra qualification is worthwhile when it can defeat misplaced reliance or select better means; an applicable prior qualification remains sufficient for its unchanged scope.
 
-The study by [Bagaria and colleagues](https://arxiv.org/html/2609.02942v1) supplies bounded counterevidence about judges responding to changed answers and reversed criteria. Its generated and qualitatively inspected contrasts leave uncertainty about some expected verdicts.
+[Bagaria and colleagues, §§5.1–2](https://arxiv.org/html/2609.02942v1) found cases where changing the answer or reversing a criterion failed to elicit the expected change in a model’s verdict. The generated contrasts can themselves leave the expected answer in doubt. Sections 4.2 and 5 separate changes of facts, meaning and wording. Qualify each verdict against independently established facts. Counting reversals alone would credit a judge that consistently got the direction wrong.
 
-The adaptation in §§4.2 and 5 fixes expected answers from a fixture, then varies subject facts or question meaning separately.
+[RIPD](https://arxiv.org/html/2602.13576v1) shows that rubric edits can preserve benchmark performance while changing judgements systematically on target work. Use §4.2 to inspect both directions of change there. The study does not establish the effect of any given local edit.
 
-[RIPD](https://arxiv.org/html/2602.13576v1) supplies a further benchmark-versus-target counterexample motivating examination after rubric edits; it does not qualify a deployed judge.
-
-For single, grouped or repeated model judgements, **adapt** protocol comparison to the consequential uncertainty in §§4.1–4.3 and the fixed-fixture case in §5. [RuVerBench v2](https://arxiv.org/html/2606.29920v2) supplies counterevidence about prompting, grouping and voting under long research/coding contexts; its selected binary cases exclude substantial ambiguity. [PReMISE v1](https://arxiv.org/html/2605.30803v1) separates stability from preference fit and robustness under model-mediated evaluation. Neither determines this deployment's best arrangement. Compare saved calls with consequential errors and examination effort; retain adequate prior qualification, and reopen its affected scope when a changed arrangement can alter a relied-on answer.
+For single, grouped or repeated model judgements, **adapt** protocol comparison to the consequential uncertainty in §§4.1–4.3 and the comparison of unchanged and altered catalogues in §5. [RuVerBench v2](https://arxiv.org/html/2606.29920v2) supplies counterevidence about prompting, grouping and voting under long research/coding contexts; its selected binary cases exclude substantial ambiguity. [PReMISE v1](https://arxiv.org/html/2605.30803v1) separates stability from preference fit and robustness under model-mediated evaluation. Neither determines this deployment's best arrangement. Compare saved calls with consequential errors and examination effort; retain adequate prior qualification, and reopen its affected scope when a changed arrangement can alter a relied-on answer.
 
 [AutoChecklist](https://arxiv.org/html/2603.07019v1) and [RLCF](https://arxiv.org/html/2507.18624v2) supply criterion refinement and checklist-feedback training alternatives. **Reject** their benchmark or training gains as substitutes for qualifying this checker.
 
 [CHERRL](https://arxiv.org/html/2606.04923v1) and [Rubric Dropout](https://arxiv.org/html/2608.11669v1) expose proxy exploitation and divergence in bounded training settings; the latter's single-run configurations and fallible external judge limit the result. Its training intervention gives no general reason to omit operational checks. Section 4.2 instead examines work results and new cases beyond the optimized signal.
 
 The trade-off is the cost of obtaining discriminating grounds against the cost of a consequential false answer. None of these studies supplies a common error/cost ranking for every domain.
+
+**Can the recipient act on the findings?** [Kim et al., §3.1, Figure 1](https://arxiv.org/html/2608.30397v1) report different gains on WritingBench when different models revise from the same critique. Adapt their separation of critique quality, use and improvement. In §§4.2 and 5 vary what a correction can reach even for the same recipient. A correct diagnosis can leave a second obligation unmet. An improvement can also come from the recipient’s own discovery. The experiment supplies no estimate of either effect for a new team. Reopen the test when the recipient’s means or the consequences of the correction change.
 
 [Anthropic's harness-design account](https://www.anthropic.com/engineering/harness-design-long-running-apps) supplies a worked calibration candidate as models and tools change; [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial) and [C.11.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11mv---compare-the-worth-of-a-method-option) guide the local trial and worth comparison when the choice remains consequential.
 

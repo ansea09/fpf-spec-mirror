@@ -6,12 +6,12 @@ section_id: "B.5.2:4"
 section_title: "Solution - Abductive micro-cycle"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__005_solution-abductive-micro-cycle.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:4 — Solution - Abductive micro-cycle"
-line_start: 53193
-line_end: 53264
+line_start: 55425
+line_end: 55506
 dependencies:
   - "A.10"
   - "A.16"
@@ -42,9 +42,15 @@ Abduction develops candidate explanations, models or conjectures for a declared 
 | **3. Apply plausibility filters** | Compare candidates against explicit plausibility criteria. | A short rationale stating why each considered candidate remains live, is deferred or is rejected, and what comparison those grounds support. |
 | **4. Return the supported result** | Select a conjecture when the comparison warrants it; otherwise return the applicable outcome in §14.2. | A hypothesis-bearing `U.Episteme` with its prompt, selection rationale, any live rivals, supports, fragilities and allowed use when a conjecture is selected; otherwise the justified abort, defer or split outcome. |
 
-**Where would a rival explanation come from?** Work back from the contrast. What could produce the observed outcome under one condition and the comparison outcome under the other? Hold that factor fixed. Could an interaction, the way we observed, or an assumption produce the contrast instead? For an apparent theoretical conflict, recover each result’s premises. Vary one that could change what follows.
+**Where would a rival explanation come from?** Work back from the contrast. Which change in the work, in its surroundings or in how we observed it could produce both outcomes under their respective conditions? For a theoretical conflict, recover each result’s premises. Vary one that could change what follows.
+
+**Keep the observation and move the effect.** If several contributions add to the reported result, increase one and decrease another by the same amount. Follow the change through all other observations and constraints ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). What mechanism could make that redistribution possible? Where could we observe the difference before it cancels? Check whether observing it would change the mechanism.
+
+**Has the mix changed?** For a change in a mean, keep the earlier mean within each class and apply the later shares. The difference from the earlier overall mean is what changing the shares alone would produce on that basis. The remaining difference is the sum of within-class changes weighted by the later shares. Opposite changes can cancel. Use comparable classes and an earlier mean for each class with positive later share. Where that is missing, identify the unassessed contribution. The calculation alone does not tell us why the mix or the class means changed.
 
 What do even my rivals assume? Can I explain the contrast without that assumption? Could the [choice of evidence](https://fpf.tools/Library.Reference:9.3.2.2.1) account for the agreement? If so, model the observer’s choice too. Would I still expect the contrast with material selected another way? Keep a candidate when I can show what follows for the prompt. A rival strengthened by deduction, evidence or a probe may lead me to replace, narrow or reopen the prime hypothesis (§14.3).
+
+If the decision needs a deliberate search across different kinds of explanations, [choose what differences to preserve and how to generate them](https://fpf.tools/B.5.2.1:4). If the next question is what to do, [turn the competing accounts into changes you could make](https://fpf.tools/C.39:4.3). Sometimes the same change works under all of them. If no intervention comes to mind, [start with the next action you want to enable](https://fpf.tools/C.39.INV:4).
 
 #### B.5.2:4.3 - Entry discipline via `U.AbductivePrompt`
 
@@ -64,13 +70,17 @@ Choose the filters for the explanatory question and intended use. Give their gro
 
 **Can two observations settle what each leaves open?** What can you adjust in each model to fit one observation? Would the *same* adjustment have to fit a second? Vary a condition under which the rivals predict different changes. Derive the pairs of readings each allows, then the reports the investigator would receive. If the reports can coincide, exhibit how. Guaranteed separation requires disjoint sets of reports.
 
-For example, suppose the rivals predict known responses `f(x)` and `g(x)`, each up to an arbitrary additive constant fixed throughout a series. Each reading can err by any amount from `−e` to `e`, in any combination. There are no other constraints. A single reading fits either account. For a series, subtract `f(x)` from each reading at its setting `x`. One constant fits exactly when the largest and smallest residuals differ by at most `2e`. Their midpoint then works. Repeat for `g`. If neither fits, reopen the assumptions.
+**A fixed offset.** Suppose two accounts predict known responses `f(x)` and `g(x)`, each up to an arbitrary additive constant fixed throughout a series. Each reading can err by any amount from `−e` to `e`, in any combination. A single reading fits either account. For a series subtract the predicted value at each setting from the reading. The unknown constant must lie within `e` of every residual. This is possible exactly when the extreme residuals are at most `2e` apart. Their midpoint then works. If neither account fits, reopen the assumptions.
 
-**Which settings should we request?** First check that we can produce both settings in one series with the offset unchanged and receive the signed change at the assumed precision. Subtraction cancels the constant. The two predicted changes differ by the absolute difference between the values of `f − g` at our settings. Each change can err by `2e`. Stop as soon as a feasible pair gives a difference greater than `4e` (§15.1).
+**Which settings should we request?** Choose two settings attainable in one series with the same offset and establish whether the report preserves the signed change at the assumed precision. Subtraction cancels the constant. Each predicted change allows errors up to `2e` either way. The intervals are disjoint exactly when the predictions differ by more than `4e`. Their difference is the change in `f − g`. Stop when a feasible pair clears that margin (§15.1).
 
 If any two settings in an explicit finite menu can be combined, keep the smallest and largest values seen and their settings in one pass. Their final spread is `D`. For a monotone difference on a closed interval use its endpoints if attainable. To exclude separation, an upper bound of `4e` on the spread suffices. A search cut short without such a bound may leave the question open.
 
 If `D ≤ 4e`, add the midpoint of those extremes to `g`. These curves differ by at most `2e` everywhere. At every setting their halfway reading fits both. Even choosing each new setting from earlier readings cannot guarantee separation. For `0 < D ≤ 4e` a particular change can still fit just one account. Recalculate for a constrained offset, a different error relation or a coarser report.
+
+**Will a later rival still be testable?** For a test on that pair alone, derive the change each rival predicts. With observed change `d`, a prediction `p` fits exactly when `|p − d| ≤ 2e`. Keep the signed change and its conditions or, for an agreed list, [encode which intervals contain it](https://fpf.tools/C.29.1:4.4). For arbitrary real predictions, every two possible changes `d₁ < d₂` are distinguished by `p = d₁ − 2e`, which fits only the first. No finite list of messages will do for a continuous range.
+
+For a test of the whole series, subtract the same reference reading in the series from every reading. Retain all settings, relative readings and measurement conditions, including the reference setting with relative reading zero. Subtract each rival’s predictions at those settings and check the spread of the residuals against `2e`. Subtracting the reference value shifts every residual by the same amount, leaving the spread unchanged. A change between the endpoints alone can hide an incompatible reading in the middle. For a pair where only a range of possible changes survives, a prediction fits throughout when its interval contains the range. It fits nowhere when the two are disjoint. Otherwise identify which possible readings would change the answer. Revisit the comparison if the probe, the warning or the proposed response itself changed what could be observed ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)).
 
 #### B.5.2:4.5 - Abductive Unfolding Structure Block
 

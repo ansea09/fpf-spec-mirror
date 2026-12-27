@@ -6,12 +6,12 @@ section_id: "C.39.RO:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:1 — Problem frame"
-line_start: 92400
-line_end: 92409
+line_start: 99309
+line_end: 99318
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -28,9 +28,9 @@ keywords:
 
 Use this when a construction that worked once must serve a changed use or supply a step in another operation. You may be [correcting the result](https://fpf.tools/C.39.RO:4.3) on every run, regrouping activities when conflicts change, or trying to repeat a physical action that worked once. What could you build into the way you make it?
 
-**First move.** Change one input you expect to vary. Which choice would you make differently? What led you to it? On a new recording the timing offsets can change. You can still centre the smallest and largest offsets.
+**First move.** Vary an input the next user will supply. Where would the old choice first leave a requirement unmet? Work back from that requirement to the choices still possible, then forward from what the user can set. The overlap gives you choices to offer on the new input.
 
-Develop just the missing operation. Give the next practitioner its inputs, how to obtain the result and when to rely on it. Choose a usable formula, procedure, diagram or demonstration. Use an adequate operation as it stands.
+Develop just the missing operation. Give the next practitioner its inputs, how to obtain the result and when to rely on it. Give a formula, procedure or diagram the practitioner can use. Demonstrate a difficult step where that helps. Use an adequate operation as it stands.
 
 Recover missing steps or reasons with B.5.RC and B.5.RA. For a method inferred from observed performances see A.3.1.MR. For formal U.Method and MethodDescription claims see A.3.1 and A.3.2 once the operation is clear.
 

@@ -6,12 +6,12 @@ section_id: "B.1.6:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__011_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:7 — Conformance Checklist"
-line_start: 46328
-line_end: 46340
+line_start: 48014
+line_end: 48026
 dependencies:
   - "A.1"
   - "A.10"
@@ -51,6 +51,6 @@ keywords:
 | CC-B1.6-4 | For dated aggregation Work, A.13 identifies the performer and A.15.1 independently admits the occurrence. F.6 is present only when the result must also identify the assignment under which that Work was performed. The Method, direct/A.6.1 bindings, resources, and temporal extent remain separate. |
 | CC-B1.6-5 | A design explains input selection and the warranted output for the requested class. A claimed application supplies its typed aggregation result and grounds. When a claim-bearing result episteme is needed, its claim content, EntityOfConcern and effective ReferenceScheme are identified through C.2.1. The resource value, claim content, episteme and expression remain distinct. |
 | CC-B1.6-6 | Sources and derivations needed for the result are recoverable. Any required A.10/G.6 provenance account or G.11 currentness result remains separate from the measurement and aggregation results. |
-| CC-B1.6-7 | Planned values and A.15.5 resource readiness are not presented as measured performed-work aggregation. |
+| CC-B1.6-7 | For a claim about available resources, account for the timing of use, effective reservations, fulfilment and release. Distinguish planned values, A.15.5 readiness and measured use. |
 | CC-B1.6-9 | Any yield, efficiency, comparison, assurance, transformation, whole-reidentification or decision claim requires the applicable rule and grounds. Keep the further claim open where these are missing. |
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.PFR.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
-line_start: 67709
-line_end: 68111
+line_start: 70531
+line_end: 70935
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -278,7 +278,9 @@ C.22.2:20.1b illustrates all three branches:
 - Robot-7 and Robot-8 PFRs have no direct joint EntityOfConcern and force two ClaimGraphs and cards;
 - Two differently qualified cards retain the unchanged `PFR-InspectionAssignment-17` reference.
 
-Check what had to be true of the subject. Finding a usable repair can change solvability while the adverse condition persists. If the requirement concerns readiness to act, obtaining the method can itself restore readiness. Check access, authority and ability to use it under the required conditions. In either case establish what actually ceased or changed under the criterion.
+**What can already be wrong at planning time?** Compare the projected consequence of adopting a proposal with the requirement in force now. For a required future outcome, bring the forecast back to the choice while it can still change ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). To assess a present obligation to guarantee a response, ask what the holder could do with the information, means and authority available at each decision. Work back from the required outcome through the allowed contingencies. Where the holder could not yet distinguish them, one available move must leave a way to finish in each ([C.43 §4.3](https://fpf.tools/C.43:4.3)). If no permitted first move, including waiting, preserves a workable response throughout, the promised capability is already missing even before a request fails. An unresolved search leaves that claim open.
+
+Apply the same criterion after a proposed repair. Finding a method can itself restore readiness if the holder can now use it as required. To establish a change in the delivered result, follow the work through to its effect. To attribute cessation to it, establish what the work changed and why that made the difference ([C.28](https://fpf.tools/C.28)). A requirement may also have lapsed (§4.4).
 
 Repeated problematization, method search, work, evaluation, and continuation occur in work and transformation flows governed by `E.18.1` and `E.23`. A claim or plan may carry a reference to the same PFR while work and transformation occurrences participate in a selected transformation-flow structure. Neither that reference use nor any flow-structure relation enters PFR identity. A later PFR is a later occurrence because a participant changes or because actual adverse truth begins again after actual cessation, not because another card, assessment, or flow visit exists.
 
@@ -336,7 +338,7 @@ If evaluation never occurs, the PFR still obtains. If the assertion is stale, th
 3. Dated repair work occurs without a demonstrated condition change; or
 4. Dated repair work is connected through its direct change/result governors to actual cessation or non-adversity of the condition.
 
-While the criterion continues to apply, this PFR ends when the actual condition ceases or becomes non-adverse. It may end before anyone observes the change. To credit the repair with that outcome, establish the change and how the performed work brought it about. A record can support the particular claim its content and provenance warrant.
+Here the requirement continues to apply and the assignment ceased. To credit a staffing change, establish what ended the assignment (§4.6).
 
 ### C.22.PFR:6 - Bias-Annotation
 

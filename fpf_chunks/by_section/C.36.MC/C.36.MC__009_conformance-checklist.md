@@ -6,12 +6,12 @@ section_id: "C.36.MC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__009_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:7 — Conformance Checklist"
-line_start: 102647
-line_end: 102665
+line_start: 111993
+line_end: 112011
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -26,7 +26,7 @@ keywords:
 
 - [ ] A C.20 Discipline result is used, or a smaller C.36 practice and population boundary is named with the Discipline claim unresolved.
 - [ ] The subject's status is preserved: admitted Method, with independently grounded enactment when the cultural claim relies on it, or candidate/observed practice plus identified candidate accounts, source claims, cards, templates, description epistemes, and any relied-on Work facts without Method, `U.MethodDescription`, or enactment inflation.
-- [ ] The claims and their tests address the change sought by the group. A conclusion that depends on connected relations has grounds for those connections in the same practice.
+- [ ] The tests address the question about the practice, its history or a proposed change. A conclusion that depends on connected relations has grounds for those connections in the same practice.
 - [ ] An existing direct predicate is used when sufficient; otherwise A.6.RCD returns the lightest disposition. A.6.REL occurrence identity is opened only when later use must distinguish occurrences.
 - [ ] The world-side claim, claim episteme, evidence and reliance, and named-interval observations remain separate.
 - [ ] The account distinguishes the subjects and relations on which the cultural claim or receiving decision relies. It gives the grounds for any decision, teaching act or authorization attributed to a particular participant.

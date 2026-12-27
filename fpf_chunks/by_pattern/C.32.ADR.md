@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ADR.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
-line_start: 86554
-line_end: 86777
+line_start: 91693
+line_end: 91916
 dependencies:
   - "A.10"
   - "A.15"
@@ -49,7 +49,7 @@ keywords:
 
 ### C.32.ADR:1 - Problem frame
 
-Use this pattern to publish a project architecture proposal for discussion or an effective project architecture decision for those who will act on it. A team can use an ADR, a decision memo, a trade-study record or a certification rationale. For a decision in force, identify the `ArchitectureDecisionRelation@Project` or the equivalent decision under the project’s governing practice.
+Use this pattern to publish a project architecture proposal for discussion or to tell readers which project architecture decision is in force and, where needed, how to act on it. A team can use an ADR, a decision memo, a trade-study record or a certification rationale. For a decision in force, identify the `ArchitectureDecisionRelation@Project` or the equivalent decision under the project’s governing practice.
 
 Primary working reader: an architect or architecture-responsible practitioner preparing a decision record for developers, reviewers, maintainers, operators, certifiers, or future architects.
 
@@ -63,7 +63,7 @@ Typical entry phrases:
 "A future team must know when this decision is superseded or violated."
 ```
 
-**First-minute use slice.** A platform architect has a C.32.PAD decision relation selecting event-carried integration with a bounded exception. Using C.32.ADR, the architect creates an ADR projection with section functions for problem frame, candidate options, decision outcome, rationale, consequences, method-use instruction, work split, confirmation eval, source-return links, and supersession. The file is short enough for developers to read, but it remains a publication projection of the decision description, not the decision relation and not the architecture itself.
+**First use.** A platform architect has a C.32.PAD decision selecting event delivery with an exception for payments. What must developers still check before accepting an order? State in the ADR that payment authorization must be confirmed by then. Show the reason for the exception and where to check its scope after a revision ([C.32.PAD §5](https://fpf.tools/C.32.PAD:5)). Link to the alternatives, consequences, work split, instructions and checks the developers need. Identify the governing decision and any successor.
 
 The primary `EntityOfConcern` is `ArchitectureDecisionRecordProjection@Project`: a publication projection of `ArchitectureDecisionDescription@Project` into an ADR-like record or package. Select this pattern only when the work is to publish or package that decision description for a declared reader use; generic ADR advice that cannot be mapped to decision-section functions stays outside C.32.ADR.
 
@@ -75,7 +75,7 @@ A decision record can be small, readable, updateable, and tied to candidate synt
 
 Start with the proposal readers are to discuss or the decision they can act on. Establish its status and choose the content readers need to examine, use or reopen it. For an effective decision, make the PAD decision relation recoverable.
 
-After using the record, a reader can identify the decision to be made, the options and what can be done at the stated status. For an adopted design the reader can recover the outcome, grounds, consequences, changes to methods or work, how to check implementation and when to reopen the choice.
+Readers of a proposal should be able to identify the open question and their part in resolving it. A notice of adoption can identify the effective decision and its scope. To act on or reconsider the decision, readers may also need its grounds and consequences, what changes in their work, how to check the implementation and when to reopen the choice.
 
 Use `C.32.PAD` when the decision content needs development; drafting its record can support that work without a second artifact. Keep an unresolved proposal visibly proposed. Use the subject pattern when the current question is architecture-description adequacy, a general MVPK face, evidence, assurance, gate passage, local choice, performed work or pattern authoring. Use the pattern for the next question named in `Relations`.
 
@@ -118,7 +118,7 @@ C.32.ADR treats ADR as a publication projection. The project decision relation b
 
 For a principle framework, use C.32.ADR only in the exceptional case where the accepted framework-architecture answer is also a project architecture decision with the `ArchitectureDecisionRelation@Project` and `ArchitectureDecisionDescription@Project` required by this pattern. Its prior basis may then cite the accepted answer and the exact `E.9` DRR that records it. Apply the governing terms to establish whether the authorized selection also gave the answer effect or a further decision was required. `E.4.PFAD` profiles the framework-specific content. An ADR-like publication may project the question, selected answer, alternatives, rationale, consequences, status, links, and supersession conditions for declared readers. That projection remains separate from the answer, its acceptance, the DRR, framework realization, pattern quality, and publication adequacy. When the principle-framework answer is not a project architecture decision, publish the selected decision episteme or reader-specific projection through `E.24.PUB`, with `E.17` when its face/source-return conditions apply; do not use C.32.ADR.
 
-The section question is therefore not "which headings are allowed?" The section question is "which decision functions must a reader recover?" Headings can vary by organization or industry. Preserve the decision question, outcome, rationale, material consequences, status and update conditions; include options, Method/work instructions, confirmation and source return when they are needed for the declared use.
+Which questions must this publication answer for its readers? Test the headings against that use. Where a reader needs to check an implementation or reconsider the decision, follow the record through to the required evidence, conditions for revision and source of authority.
 
 Engineering trade studies, safety-certification rationales, design review memos, BIM decision logs and method-governance records can each carry a proposal or an effective decision. Identify what the intended reader can review, authorize or act on and what gives the document that effect. Choose the sections that supply the grounds for that use.
 
@@ -130,26 +130,26 @@ Engineering trade studies, safety-certification rationales, design review memos,
 | Section variation | ADR templates and engineering memos differ, while the decision functions must remain recoverable. |
 | Publication and decision separation | The record publishes a description of the decision; it does not become the decision relation. |
 | Architecture and method coupling | A record often needs to cite both target structures and required developer methods. |
-| Evolution | Supersession, violation detection, and update conditions must be visible without making the record a governance system. |
+| Evolution | Readers need to know which decision applies. Those checking it also need to detect violations and know when to seek a change. |
 | Cross-domain use | Software ADR practice must generalize to other holon kinds without importing software-only assumptions. |
 
 ### C.32.ADR:4 - Solution
 
 Publish the content and status the intended readers need. A consultation draft can give them the proposal to examine. Where the governing rule makes an authorized signature on that document effective, the signed document can also establish the decision, its scope and effective time. Identify the authority, act and applicable rule for that use. Two copies with the same proposed design can therefore warrant different actions. Whether an installation already implements the decision is a further claim about that installation.
 
-Work in this order:
+Use the following steps for the purposes the record must serve ([§4.1](https://fpf.tools/C.32.ADR:4.1)).
 
 1. Name the publication carrier and intended readers. Use a file or other carrier for the Markdown ADR, decision memo, trade-study record, engineering change note, certification rationale, design-review record, or other decision-description form.
 2. For a proposal, identify what readers can discuss and what action could adopt it. For an effective decision, give the decision and its description by reference or by value, with its applicable status. Use C.32.PAD to develop missing decision content.
-3. Choose the smallest scope that lets intended readers use the decision. Include the explanatory slice they need, with access to the fuller architecture or Method description when needed; avoid duplicating material that adds no useful content.
+3. Keep the account as short as the intended use allows. What must readers be able to establish, do or justify? Give them access to any fuller architecture or Method description they need. Try leaving something out. Can they still answer each question with what remains, in time to act? Repeat after each omission ([C.30.ASV §4.3](https://fpf.tools/C.30.ASV:4.3)). A record from which nothing more can be dropped may still have a shorter equivalent. If a minimum matters, specify what counts towards size and rule out smaller ways of supplying the same grounds.
 4. Choose headings or carrier positions that make the needed decision functions recoverable. A separate mapping table is useful only when the relationship would otherwise be unclear.
-5. Carry the candidate basis. Record candidate options from `C.32` or the reason no candidate-set question is live. Do not invent options in the ADR after the decision.
+5. For a comparison, record the alternatives actually considered and any [limits on the search](https://fpf.tools/C.32.PAD:4.1) that affect the conclusion. Distinguish a proposal that never reached review from one the reviewers rejected. Date later proposals separately and check the conditions for reopening the decision. If no comparison was needed for an adopted choice, explain what settled it. In a consultation, identify the alternatives still open and what else readers can propose.
 6. Carry the outcome that has been reached. A consultation can invite a choice among open options. For an adopted decision, identify the selected architecture option, bounded exception or supersession from PAD.
-7. Carry rationale, accepted losses, and consequences. Include architecture-characteristic trade-offs and guardrails, not only benefits.
-8. When the decision guides implementation, state what it fixes and which choices remain with the developer. For a fully specified implementation, trace that one. Where the developer can choose another implementation, try one. Can the developer recover the limits on that choice and any exception in time to act? If teams can act independently, show what keeps their choices compatible or when they have to agree on a change. Give the grounds in the record or make them accessible.
+7. Explain the rationale, consequences and accepted losses the reader needs to understand the decision. Include the trade-offs between architecture characteristics and the limits the design must respect.
+8. When the record guides implementation, state what the decision fixes and which choices remain with the developer. Could identical instructions and accessible grounds allow a change in one case yet forbid it in another? Make the distinction and any applicable exceptions available before that choice. For one implementation, trace its choices. If developers can vary the implementation, try a different one and show why the grounds suffice throughout the permitted range. Where teams choose independently, [establish compatibility](https://fpf.tools/C.31:4.1.1) across the choices they may combine, or identify where and when they must agree ([C.32.PAD §4](https://fpf.tools/C.32.PAD:4)).
 9. Carry the confirmation, evaluation or violation-detection conditions needed by the decision's use. Use `C.32.ACE` for evaluation framing, `C.16` for measurement, `A.10` for a needed replayable source-to-use account, and `B.3`, `A.21` or the governance rule for the respective assurance, gate or authority claim. Preserve the support each claim requires.
 10. Carry the applicable publication and source-return boundaries. Use `E.24.PUB` for publication occurrences and audience availability, `E.17` when a source-backed face and source return are needed, and `C.30.AD` for architecture-description claims.
-11. Carry status, supersession, and update conditions. Old records remain useful as history when superseded; the active decision relation tells which one governs current work.
+11. State the current status. Identify any superseding decision and the conditions for updating the record that readers need. Preserve the history subject to the applicable archival policy.
 
 #### C.32.ADR:4.1 - Required section functions
 
@@ -203,8 +203,8 @@ When one decision changes another, use explicit supersession or amendment links.
 | `CC-ADR-1` | The projection identifies the proposal under discussion or the decision in force. A claim of adoption cites the decision relation or makes the act, authority, scope and effect recoverable by value. |
 | `CC-ADR-2` | The record's publication carrier, intended readers, scope, and status are explicit. |
 | `CC-ADR-3` | Needed decision functions are recoverable through headings or carrier positions; an explicit mapping is added only when useful. |
-| `CC-ADR-4` | Can readers recover the question, outcome, rationale, consequences, status and update condition? Supply the options, forces and checks needed for that use. Distinguish the decision’s requirements from the writer’s suggestions. |
-| `CC-ADR-5` | Can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? For a prescribed method, can they identify who required it and under what authority? |
+| `CC-ADR-4` | For the stated use, can readers recover the question, status and any outcome reached, and the grounds, consequences, options, checks and update conditions they need? Can they distinguish requirements from the writer’s suggestions? |
+| `CC-ADR-5` | When the record guides implementation, can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? For a prescribed method, can they identify who required it and under what authority? |
 | `CC-ADR-6` | Architecture descriptions, views, evidence, assurance, gate, method, work, and publication claims exit to their subject patterns. |
 | `CC-ADR-7` | The record does not create new candidate options, new architecture-description adequacy, or new evidence authority by prose. |
 

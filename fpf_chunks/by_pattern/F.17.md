@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.17.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
-line_start: 139926
-line_end: 141101
+line_start: 149830
+line_end: 151009
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -54,7 +54,7 @@ keywords:
 
 **Use this when.** An independently governed value has a settled durable name and public, Core-facing, durable, or cross-local reuse needs a reader-facing term row.
 
-**First useful move.** Ask what a later reader will need to cite. If the reader needs a settled name, identify the governed value, its kind, the pattern that defines or constrains it, the intended citation use, the Tech designation and any Plain designation needed there. Apply F.14 to decide whether the reader needs a row. An existing designation, alias or local expression can settle the request.
+**First useful move.** Ask what a later reader will need to cite. If the reader needs a settled name, identify the governed value, its kind, the pattern that defines or constrains it, the intended citation use, the Tech designation and any Plain designation needed there. Apply F.14 to decide whether the reader needs a row. An existing designation, alias or local expression can settle the request. For a Core citation see the term entries listed in §12.
 
 **Primary working object.** One C.2.1 `UnifiedTermRow` episteme whose exact EntityOfConcern is the independently governed value. Its claim graph cites the separate F.18 naming-settlement episteme and selected designation expressions. Section 5.1 explains the identities and relations needed to recover this decision and distinguish the row from its publication.
 
@@ -121,8 +121,8 @@ Recover the naming objects needed for the declared reuse, then constitute a row 
 4. **Address a local sense only when useful.** Resolve `SchemeSenseCell` under the effective by-value `ReferenceScheme` for exact local meaning, including both ends of an F.9 test. Create a separate address where needed. Cite a selected bounded-model-use Structure only when its organization changes this naming use. The cell does not require a NameCard or row.
 5. **Open the public-row gate independently.** Apply F.14 again when public, Core-facing, durable, or cross-local reuse needs a row. The current F.18 public-row interface supplies the exact NameCard, selected designations, governed value and kind, the locator for its defining or constraining pattern, effective scheme, and exact cell. None of those inputs alone requires the row.
 6. **Add a Bridge only for an actual cross-local relation.** Compare the exact `<ReferenceScheme, LocalSenseClaim>` projections. Where the use relies on a semantic correspondence between different projections, cite an obtaining F.9 Bridge between the exact cells and separately cite the affirmative C.2.1 use claim plus its current A.10 or B.3 reliance. Same spelling, scheme difference, or cell presence proves no Bridge.
-7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value; its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Split unlike governed values or independently different uses into separate rows.
-8. **Keep succession and availability downstream.** Use `EpistemeEditionRelation` only when a later row episteme historically continues an earlier one under C.2.1. When availability is current, use the exact E.24.PUB expression, bearing, and publication relations. A row, row id, form, carrier, upload, or rendering establishes neither succession nor publication by itself.
+7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value. Its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Hold the name and the value fixed. Could two readers still need different rules for using the name, or could one citation need revision while the other remains valid? Recover which conditions govern each. Split unlike governed values or independently different uses into separate rows.
+8. **Keep succession and availability downstream.** Use `EpistemeEditionRelation` only when a later row episteme historically continues an earlier one under C.2.1. For availability, trace the selected edition through its expression and carrier to the intended audience under E.24.PUB. If admitting the row already gives those readers access, one act can serve both purposes. Otherwise identify the missing access or publication step. A row, row id, form, carrier, upload, or rendering establishes neither succession nor publication by itself.
 
 Apply the static and regression checks to the affected row, then stop. The result makes the naming decision recoverable for its stated citation use. Establish claims about the named value, its use or publication through their governing patterns.
 
@@ -346,6 +346,10 @@ Recheck only the rows affected by the changed object, name, scheme, sense, Bridg
 | UTS-RSCR-06 | A system-role, status, evidence, source, publication, or description row is reused under another semantic-context projection or by another reader group | Recheck the pattern that defines or constrains the governed value, the exact sense coordinate, and any required Bridge before reuse. |
 
 ### F.17:12 - Archetypal Grounding - worked cases
+
+**Core term entries for citation.** To look up a settled name go directly to the relevant entry. Sections 12.4d–f give the rows for bounded model use, viewpoint, view and conformance. Sections 12.4h–i give the rows for role and kind distinctions and the Architectural Reference. Section 12.6 gives model refinement, abstraction and their levels. Each entry states a naming decision for the specified use. Follow its references for the grounds of the decision and for the rule governing the value.
+
+The cases in §§12.1–12.4c and §12.4g illustrate when to use, separate or decline a row and how to check availability.
 
 #### F.17:12.1 - System-role-kind name becomes public across two project contexts
 
@@ -1188,7 +1192,7 @@ Terms travel farther than the reasoning that produced them. F.17 carries only th
 
 **Adapt** its expression/sense/reference separation in `5.1` and `7`. Its extensibility also permits notes or a view to expose the same decision content as an F.17 row.
 
-Compare the row with the lightweight lexical entry. Hold the term, target, use conditions, and maintenance obligation fixed. A bare label or bare form/sense/reference chain lets the reader find the expression and target, but leaves the naming choice and reason to revisit it unstated, along with any blocked use that the reader needs to distinguish.
+Compare the row with the lightweight entry for the same term, value, citation needs and maintenance obligations. The expression, sense and referent can stay fixed while a convention governing use changes. Which decision licensed this citation? What use did it exclude, and what would lead a reader to reconsider it? The bare form, sense and reference leave those questions open. For a lookup of the referent alone, they can already suffice.
 
 Adding those statements to the lightweight rival closes that gap; a generated readable view of those same statements is an acceptable way to express the F.17 row. A different vocabulary or file format is not, by itself, an improvement or a second naming result.
 
@@ -1198,9 +1202,9 @@ When morphology, translation, or machine lexicon exchange is the actual use, the
 
 **Exact effect and countercases.** Steps 1–5 of section `4`, together with sections `6` and `14`, stop at ordinary wording, a local card, or a cell when no row is needed; steps 7–8 of section `4`, together with sections `5.1` and `7`, make the row's returns explicit and distinguish its admission from its availability to an audience. One authorized operation can establish both when the publication arrangement gives readers access on admission.
 
-The countercase in `12.2` prevents a state label from becoming a system-role kind, `12.4c` leaves ordinary mantra wording without rows, `12.4h` distinguishes a reusable structure kind from one selected instance, and `12.4i` returns the Reference name to its product-form rule without creating a product or lookup Work.
+The cases show which decision a reader can recover. Section 12.2 distinguishes a status from a system-role kind and §12.4c explains when a mantra needs no row. The entries in §§12.4h–i let a reader cite a structure kind separately from an instance and recover the rule for the Architectural Reference separately from any actual publication.
 
-These cases supply the FPF-local reason for the added decision content; the OntoLex report supplies the rival's lexical modeling capability, not validation of FPF ontology. **Reject** mandatory full-lexicon modeling, raw label familiarity as sufficient reader recovery, and the inference that a row makes its referent or publication real.
+The OntoLex report establishes what the lexical representation can express. The reasons for including decision content follow from what a reader must recover for the stated use. **Reject** requiring the whole lexicon for one citation or relying on familiarity with the label to establish its use. The subject and publication rules govern the referent and availability respectively.
 
 **Reopen.** Recompare when an equally small lexical entry or other presentation exposes the same decision, relevant use limits, and exact returns with less reader and maintenance effort; when a generated view drifts from its source; or when the current use needs linguistic distinctions or machine exchange omitted by the row. If the added reader projection no longer changes use, retain the simpler expression of the same content.
 

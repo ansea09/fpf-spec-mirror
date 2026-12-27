@@ -6,12 +6,12 @@ section_id: "C.36.MC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__008_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:6 — Bias-Annotation"
-line_start: 102634
-line_end: 102646
+line_start: 111980
+line_end: 111992
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -31,7 +31,7 @@ keywords:
 | claim-as-occurrence bias | A claim episteme, identifier, or later report creates or preserves a world-side relation occurrence. | Separate claim, evidence, interval observations, and conditional A.6.REL identity. |
 | carrier-bundle bias | Cards, teaching, tutoring, repository, rules, fields, and forums become one unnamed subject. | Name every subject and direct relation used; select a structure or architecture only when its governor applies. |
 | authorization inflation | Ownership, project position, assignment, permission, authority, and expertise become interchangeable. | Name the assignment, permission, or authority predicate, participants, permitted change, scope, and positive basis. |
-| single-explanation bias | A carrier change and later activity are treated as explanation and proof. | Keep credible action-changing rivals and uncertainty. Select a discriminating observation only when it is obtainable and useful enough; current bounded evidence can support continuation without settling the explanation. |
+| single-explanation bias | A carrier change and later activity are treated as explanation and proof. | Keep credible rivals that change the explanation or decision. State what remains uncertain. Select a discriminating observation only when it is obtainable and useful enough; current bounded evidence can support continuation without settling the explanation. |
 | consequence-as-relation bias | Successful practitioner Work proves every cultural claim. | Observe the named cultural predicate and the practitioner or constructed-Method consequence separately; use C.28 only for causal reliance. |
 | maturity-score bias | Missing cultural claims are averaged into one adoption stage. | Return supported claims and explicit gaps without a scalar cultural verdict or lifecycle. |
 

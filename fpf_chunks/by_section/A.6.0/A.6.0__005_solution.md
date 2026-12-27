@@ -6,12 +6,12 @@ section_id: "A.6.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:4 — Solution"
-line_start: 18076
-line_end: 18393
+line_start: 18925
+line_end: 19242
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -125,11 +125,7 @@ A `RelationSignature` declares:
 
 The direct relation pattern remains authoritative for when the relation obtains and how an individuated occurrence keeps identity. The signature declares those rules for reuse.
 
-A direct relation may obtain before anyone writes a signature. Ordinary prose may therefore stop at:
-
-> During Shift-17, Robot-7 is assigned as inspector through InspectionAssignment-17.
-
-This is an A.2.1 assertion about an occurrence of declared species `MaintenanceInspectionAssignment` under `U.SystemRoleAssignment`. Apply the species' declared predicate and occurrence-identity rule under A.2.1. The occurrence has `Robot-7` as holder, `InspectorSystemRole` as assigned-kind value, and only the values required for any other declared participants. When several patterns must reuse those participant meanings, predicate, and identity rule, the species' `RelationSignature` becomes useful for typed assertions and F.6 attribution. When another claim must refer to this assignment episode, use A.6.REL for explicit individuation.
+To make an assertion, identify the actual participants and apply the direct pattern’s predicate. The relation can hold before anyone writes a signature. To decide whether two assertions concern the same occurrence, apply the direct occurrence-identity rule. If another claim needs to refer to that occurrence, [identify it explicitly](https://fpf.tools/A.6.REL:4). §4.8 distinguishes these uses from sharing the declaration itself. [Compare the uses of one assignment](https://fpf.tools/A.6.0:5.6).
 
 #### A.6.0:4.4 - Declare participant meanings and operation parameters under different specializations
 
@@ -146,9 +142,9 @@ refMode := ByValue | RefKind
 | `ValueKind` | The world-side kind admitted for the relation participant. |
 | `refMode` | How a receiving episteme, such as an assertion, description, or occurrence record, carries a participant designation: by value or through one governed RefKind. The designation identifies the entity meant under that participant meaning. The occurrence record and the relation occurrence are distinct. |
 
-Use A.6.5 to declare these participant meanings. In the simple `MaintenanceInspectionAssignment` species, use `HolderSystemSlot` and one declaration-local `AssignedSystemRoleKindSlot` with `MaintenanceSystemRoleKindDomain` as its ValueKind and `ByValue` as its refMode. In `InspectionAssignment-17`, `InspectorSystemRole` is the assigned-kind participant value.
+Under A.6.5, ask which participant meaning the declaration fixes, which kind of value can fill that position and how the assertion designates the actual participant. [Which of these can another assertion reuse?](https://fpf.tools/A.6.0:5.6)
 
-A stronger species adds only a participant that changes its predicate or occurrence identity. Taxonomy episteme, reference scheme, interval description, and generic context may interpret an assertion but are not generic world-side assignment participants. Do not force SlotSpecs into a one-off assertion that has no receiving typed use.
+For a [more specific kind of system-role assignment](https://fpf.tools/A.2.1:4.2), declare all and only those additional participants whose values can change whether the predicate holds or which assignment it is. A taxonomy, reference scheme, interval description or general context can help interpret an assertion without being a participant. A one-off assertion needs no SlotSpecs unless someone needs to use the typed declaration.
 
 A formal or mechanism declaration may instead need named operation arguments and a result. A.6.1 governs that `OperationAlgebra`. A representation may use a mathematical operand order, product, function, or tuple. A.6.3.RT governs a same-EntityOfConcern representation transition; C.29 governs only a mathematical-lens use.
 
@@ -290,11 +286,11 @@ The rows name the direct patterns that define or constrain these common adjacent
 
 Decide what you need to say or do next. Several of these uses can arise together.
 
-1. **State the direct relation and stop.** Use this branch when the task only asks whether one direct relation's predicate holds for its participants under its subject pattern's conditions. State the affirmative or negative claim under that pattern, or a governed modal claim when that family is current. For example, `During Shift-17, Robot-7 is assigned as inspector through InspectionAssignment-17` is a complete current A.2.1 assertion when the direct `MaintenanceInspectionAssignment` predicate holds. Add an A.10 or receiving-evaluation reliance judgment only when the task separately asks whether to rely on the assertion.
-2. **Share one declaration.** Reuse or author a signature when the receiving use needs reusable participant meanings, vocabulary, laws or applicability. The declaration can be useful before a second consumer appears. For example, a staffing assertion and an F.6 Work-attribution consumer can cite the `MaintenanceInspectionAssignment` `RelationSignature` when both need its `HolderSystemSlot`, declaration-local `AssignedSystemRoleKindSlot` with `MaintenanceSystemRoleKindDomain` as ValueKind and `ByValue` as refMode, any species-specific participants and the direct predicate. In `InspectionAssignment-17`, `InspectorSystemRole` is the assigned-kind participant value. Repeating the word `assigned` alone creates no declaration need. C.2.1 identifies an authored episteme through its claim content, EntityOfConcern and effective reference scheme; A.6.0 then judges signature membership.
-3. **Apply the occurrence-identity rule.** For a count, determine what makes one occurrence distinct from another. A lower bound may suffice even when some matches remain open (A.6.REL §4.2.1). To refer to a particular occurrence, compare or qualify it, track its history or use it as a participant in another relation, establish which one it was. For example, F.6 attribution needs the assignment covering the work. A staffing history comparing the assignment in Shift-17 with a later reassignment needs grounds for an interruption under A.2.1. A roster row may identify only an assertion. Use F.18 for stable reference once the assignment is distinguishable.
+1. **State the direct relation and stop.** When asked only whether the predicate holds for these participants under the direct pattern’s conditions, state the affirmative or negative claim under that pattern. Use a governed modal claim when the question calls for one. Add an A.10 or receiving evaluation judgement only when asked whether to rely on the assertion.
+2. **Share one declaration.** Reuse or author a signature when a use needs reusable participant meanings, vocabulary, laws or applicability. That need can arise before a second user appears. Which inference would depend on reading a term or applying a law in the same way again? Repetition of a word alone establishes no such need. Apply C.2.1 to identify the episteme and §4.1 to judge signature membership.
+3. **Apply the occurrence-identity rule.** For a count, use the direct rule to decide when two reports could refer to the same occurrence. A [lower bound on a count](https://fpf.tools/A.6.REL:4.2.1) may suffice while some matches remain open. To compare, qualify or track a particular occurrence, or use it as a participant in another relation, establish which one it was. Ask what could end it and what would constitute another. An entry may identify only an assertion. Use F.18 for stable reference once the occurrence is distinguishable. [Compare counting with attributing work](https://fpf.tools/A.6.0:5.6).
 
-One engineer may need several of these results. The relation can hold before the engineer writes a declaration or identifies an occurrence.
+One engineer may need several of these results before being able to identify every occurrence.
 
 Stop once you have the direct assertion, reusable declaration, count or reference you need. Leave any unsupported conclusion open.
 
@@ -309,9 +305,9 @@ When entries, branches, returns, or stops form one reusable structure, apply A.2
 | Author, select, or cite a formal declaration | Use `U.Signature(profile=FormalSubstrate)` with its subject, vocabulary, inference kinds, laws, applicability, and dependencies. |
 | Use a mathematical object to preserve selected structure while hiding other structure | Use C.29 and state the mathematical-lens relation. |
 | Declare, apply, or realize an operation | Use A.6.1 for the `OperationAlgebra`, typed argument and result positions, admission conditions, application, and realization; cite a FormalSubstrate signature only when that named dependency is current. |
-| Carry an encountered distinction toward later work | Use E.18.1 for the carry-through relation. |
+| Use a distinction from an accepted problem in later work | Use E.18.1 to show how it affects the question, choice or interpretation. |
 
-The same independently identified formal object or episteme can participate in these different uses while retaining its own identity and kind. State the applicable declaration, dependency, operation, lens, or carry-through relation for the receiving use.
+The same independently identified formal object or episteme can participate in these different uses while retaining its own identity and kind. State the applicable declaration, dependency, operation or lens. When starting from a problem, identify the claim the next use depends on.
 
 For a `PrincipleFrame`, write one postulate or invariant together with the observable difference that would count for or against it. Cite a characteristic, measurement, unit, scale, reference plane, comparator, or normalization declaration only when that declaration is needed to state or check that difference; an informative citation is not a dependency.
 
@@ -331,13 +327,11 @@ Apply C.2.1 first. Every `U.Episteme` is identified by its complete interpreted 
 
 Apply all three tests to a change in `imports` or `provides`. A new provider edition can change the interpretation of unchanged wording. If the consumer episteme is unchanged, recheck only the affected dependencies, source uses, resolution, replay or currentness claims.
 
-A changed later use does not change the signature unless the change alters one of its C.2.1 identity discriminators. For example, a new mechanism realization remains a new realization, and a new publication layout remains a new publication form.
-
 Recover the particular relation being claimed between two different epistemes. For historical continuation, test `EpistemeEditionRelation` under C.2.1. For model refinement or abstraction, compare the interpreted assertions under B.5.MR. Supersession or another relation needs its own predicate and grounds. Revision work, shared title, changed identifier, citation, or sequence alone establishes none of these relations.
 
 When a once-current signature becomes stale while its identity remains recoverable, G.11 governs currentness and selection among recoverable editions.
 
-Reopen declaration authoring when a proposed change affects the signature's claim content, EntityOfConcern, effective reference scheme, declared dependency, Vocabulary, Laws, Applicability, or the boundary of a FormalSubstrate, PrincipleFrame, or other admitted profile. The revised claim-bearing candidate is another C.2.1 episteme; A.6.0 judges its signature membership again, and any edition, refinement, or supersession relation remains a separate claim under its direct governor. Also reopen the affected declaration element when current problem-owning-domain or formal-method SoTA changes the term, inference form, law shape, applicability condition, or realization boundary being declared.
+Reopen declaration authoring when a proposed change affects the signature's claim content, EntityOfConcern, effective reference scheme, declared dependency, Vocabulary, Laws, Applicability, or the boundary of a FormalSubstrate, PrincipleFrame, or other admitted profile. If the change alters any of the three identity conditions above, judge the new episteme’s signature membership again. Check any edition, refinement or supersession relation separately under its direct governor. Also reopen the affected declaration element when current problem-owning-domain or formal-method SoTA changes the term, inference form, law shape, applicability condition, or realization boundary being declared.
 
 When a governed kind name, `SubjectKind`, `RangedValueKind`, SlotKind, RefKind, or exported term is renamed, apply F.19 to the changed wording; use E.10 for unresolved lexical questions and F.18 for durable naming. Accept the rename only when a cold reader can still recover the same FPF kind, declaration use, and practical action; otherwise keep the old name or return the naming defect.
 
@@ -347,15 +341,21 @@ Do not revise the signature merely because a realization, work occurrence, measu
 
 The test rig is gone. Can a verdict under the old declaration settle the revised question? Sometimes only a failure carries over.
 
-**Read the original declaration.** Recover what was tested, the conditions, the evaluator’s rule (§4.6a) and what each entry meant. Keep plausible alternatives. A blank can mean no trial. Rejection for lack of evidence cannot establish a failed trial.
+**Read the original declaration.** Recover what was tested, the conditions, the [criterion selected](https://fpf.tools/A.6.0:4.6a) and what each entry meant. Which checks [actually took place](https://fpf.tools/A.6.RCD:4.5a)? Keep plausible alternatives. A blank can mean no trial. Rejection for lack of evidence cannot establish a failed trial.
 
-**Take one earlier finding.** Compare terms, laws and scope (§4.6). Justify any correspondence. Keep the earlier finding within its scope. Where both rules apply, could two performances consistent with that finding and its conditions yield different revised answers?
+**Which rule was used?** If the same identifier points to different instructions, recover what reached the evaluator and what the evaluator applied. Where that remains uncertain, interpret the finding under each still possible rule. Carry forward only what follows across those interpretations.
+
+**Take one earlier finding.** Compare terms, laws and scope (§4.6). Justify any correspondence. Keep the earlier finding within its scope. Could it cover a performance outside the revised scope? If so, establish that the case at hand falls within the revised scope or give a conditional answer for cases in scope. Among those, could two performances consistent with the earlier finding and its conditions yield different revised answers?
 
 * If so, look for a distinguishing observation, condition or correction. What would each possible entry settle across the remaining performances?
 * If at least one performance fits and all that fit give the same answer, the finding suffices. Before choosing a record, test every possible entry, including missing observations (C.29.1 §4.4).
 * If nothing fits, revisit the premises. If you sampled possibilities, establish why unexamined ones cannot reverse the answer.
 
-**Pass or fail.** If every new pass would have passed before, an earlier failure excludes a new pass. To retain every earlier pass prove the reverse inclusion. Compare the same performances. A change of population, load or first versus final attempts may break the argument.
+**Pass or fail.** On the shared domain, if every new pass would have passed before, an earlier failure excludes a new pass. To retain every earlier pass prove the reverse inclusion. Apply these tests to established outcomes. If a rule can also leave the case open, excluding a pass need not establish a failure. Compare the same performances. A change of population, load or first versus final attempts may break the argument.
 
-**Another trial?** Reapply the rule when the observations suffice. If the old test influenced what was tried, which help arrived or what happened next, find what the revised test needs that the evidence omits. Could a withdrawal reopen the verdict (C.29.1 §4.4.2)? E.23 §4.1a separates rescoring from obtaining evidence. For missing trials see C.40 §§4.8.1–4.8.2. To explain the original choice, establish which result reached the chooser in time and how it was used.
+**Where does a changed condition enter the decision?** Hold the observations fixed. Follow the changed answer through every rule that uses it. Suppose the only use of an inner verdict is to require a pass. With the rest of the decision unchanged, admitting more cases there preserves earlier passes. If passing that test disqualifies a case, the same change can remove a pass. Where several uses interact, work out their consequences together for each possible performance. To carry over passes or exclude them, prove the corresponding inclusion for the [whole decision](https://fpf.tools/A.6.0:5.7). A change can also open a branch whose result nobody recorded.
+
+**Another trial?** Reapply the rule when the observations suffice. If the old test influenced what was tried, which help arrived or what happened next, locate the first point where the procedures could produce different behaviour. Which [original responses](https://fpf.tools/A.6.0:5.3.1) can still be established? To say what would have happened under the other procedure, justify why those responses would carry over or establish the consequences of the intervention. A fresh trial observes another performance. [Which earlier steps can you reuse](https://fpf.tools/G.9:4.3)? [What must you still try in the intended use](https://fpf.tools/SYSE.2:4.6)?
+
+Could a withdrawal reopen the verdict (C.29.1 §4.4.2)? E.23 §4.1a separates rescoring from obtaining evidence. For missing trials see C.40 §§4.8.1–4.8.2. To explain the original choice, establish which result reached the chooser in time and how it was used.
 

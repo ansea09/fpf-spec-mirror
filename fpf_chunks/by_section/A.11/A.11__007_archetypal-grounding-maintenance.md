@@ -6,12 +6,12 @@ section_id: "A.11:2.1"
 section_title: "Archetypal Grounding - Maintenance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__007_archetypal-grounding-maintenance.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:2.1 — Archetypal Grounding - Maintenance"
-line_start: 30081
-line_end: 30095
+line_start: 31380
+line_end: 31394
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -38,5 +38,5 @@ keywords:
 
 The proposal is to add a root `U.CoolingPumpInLoopL` with the same membership rule. The four gates give one result. Composition already expresses the selection without loss; the proposed extension coincides with the local kind; the new root admits no additional claim or maintenance action; and the P-18 boundary is already supplied by the local rule. Retain that local classification. If the proposal is carried into an E.24.UK decision, record `local-kind` through the existing C.3.2 declaration. If later work needs a claim the local classification cannot express, reopen that loss and the applicable admission test; the useful project label remains available in the meantime.
 
-A retained addition also needs a reopen condition. Reconsider the parsimony finding and admission under its governing rule when usage collapses, overlap is discovered, an existing expression becomes adequate, the boundary becomes fuzzy, or the name hides the underlying claim. A scheduled review is useful only when it helps detect such a change.
+**When would the addition cease to earn its place?** Recover a distinction for which it was retained. Try the best current alternative on the uses that still need the distinction, including combinations of uses. If it now works, check what existing users would have to change to recover the same result. State when to reopen the finding and admission under the governing rule. Reconsider them when an existing expression now suffices, use declines sharply, overlap emerges, a boundary becomes unclear or the wording conceals the claim. Schedule a review only where it could detect such a change.
 

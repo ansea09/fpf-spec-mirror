@@ -6,16 +6,17 @@ section_id: "A.15.2:6"
 section_title: "Archetypal grounding (parallel domains)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__007_archetypal-grounding-parallel-domains.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:6 — Archetypal grounding (parallel domains)"
-line_start: 32604
-line_end: 32648
+line_start: 33938
+line_end: 33995
 dependencies:
   - "A.10"
   - "A.15"
   - "A.15.1"
+  - "A.15.2"
   - "A.15.3"
   - "A.15.4"
   - "A.15.5"
@@ -61,6 +62,8 @@ keywords:
 
 These constructed cases stipulate their project facts. The hospital case follows one plan item through a later comparison; the other cases show different constraints and reuse limits.
 
+**How to read the hospital plan ([§4.3](https://fpf.tools/A.15.2:4.3)).** A day’s schedule coordinates the planned cases. The workflow for an appendectomy says how to perform it. If the planner adds “DrK will operate”, this names the intended performer. To establish who actually worked under which assignment, follow the roster and the case history below. “The operation was under way at 10:00” needs evidence of the occurrence. For a shift budget, establish consumption separately.
+
 #### A.15.2:6.1 - Hospital OR day plan (shift rota + cases)
 
 * **WorkPlan:** `OR_DayPlan_2025-08-12-E3 : U.WorkPlan` is one C.2.1 episteme. Its present `EntityOfConcern` is existing system `OR-Service-System-12 : U.System`; its effective reference scheme is `HospitalORPlanningScheme-E4`; its horizon is `2025-08-12T00:00:00+03:00/2025-08-13T00:00:00+03:00`. Proposed case performances remain ClaimGraph designators and are not dated Work occurrences.
@@ -92,6 +95,7 @@ The theatre roster assigns Case 1 to DrK as surgeon and DrM as anesthetist. The 
 * **`PlanItem` content:** `Tool_42 chamber clean` under `ChamberCleanMethod-E2`; `Tool_13 calibration` under `ToolCalibrationMethod-E1`; the ClaimGraph carries an exclusivity constraint with production windows. The scheduling policy, per-item windows and reserved quantities remain case inputs for this abbreviated illustration.
 * **Reservations and decision:** nitrogen, DI water and a metrology window. Suppose each task takes one uninterrupted hour with the sole metrology technician, either order is allowed and both tasks must finish in the same maintenance window. When the technician and both tools are free for three hours clear of production, with all other inputs ready, reserve consecutive hours for the two tasks. If the only available hour is the same for both, the separate reservations cannot be honoured together. Changing the window or providing another qualified technician is a new planning choice.
 * **Later local assertion:** The chamber-cleaning Work occurrence is identified independently as an individual admitted under `U.Work`. `FabChamberCleanPlanUsePolicy-E1` counts this item as fulfilled exactly when that Work enacted `ChamberCleanMethod-E2`, stayed inside the planned window, and kept nitrogen use within the reserved amount. A.15.1 supplies the Work and enactment facts; C.27.TA qualifies the within-window claim; B.1.6 supplies the resource aggregate used in the budget comparison. For this illustration, assume that the three policy conditions all obtain; a separate C.2.1 assertion about the plan then states positive fulfilment. Early completion and nitrogen underrun additionally require the corresponding strict comparisons. A shared item label or reservation row supplies none of those facts.
+* **What can a [temperature curve](https://fpf.tools/A.15.2:4.3) tell us?** A thermodynamic trajectory predicted for the chamber can help choose the window. To use the same plot as evidence of the actual cycle, establish what observations it represents. Even that would leave the nitrogen budget to check.
 
 #### A.15.2:6.3 - Data-center rollout (multi-context plan)
 
@@ -101,4 +105,14 @@ The theatre roster assigns Case 1 to DrK as surgeon and DrM as anesthetist. The 
 * **Rejected verdict transfer:** C.2.1 claim `AuditPassAsOperationsReadyUse-E1` proposes copying `GateDecision=pass` from A.21 gate `SecurityAuditGate-E2` into an A.15.5 work-entry readiness result, from the audit cell to the Operations cell, by identity transfer and with zero tolerance for omitted readiness conditions. The claim is negative because the two senses do not align on rollback rehearsal or monitoring readiness. A.10 evidence-provenance path `OpsAuditTransferEvidencePath-E1` has `RelianceDisposition=pass` for that negative claim, so the team retains the A.21 audit decision and evaluates Operations readiness separately under A.15.5. The obtaining Bridge remains true. A narrower plan use may cite the audit decision as one readiness input; it still cannot transfer the verdict.
 * **`PlanItem` content:** `Deploy Service A` calls for the staged deployment Method family by the Operations team. `Pen-test A` calls for a penetration test by a qualified Security Audit team. The plan ClaimGraph specifies the windows, dependency predicates and their conditions.
 * **Later local assertions:** Deployment and audit Work occurrences are identified independently as individuals admitted under `U.Work`. Separate operations and audit evaluations apply their own targets and produce separately governed verdicts; plan-use assertions state local fulfilment and per-context comparison without adding those actual facts to the plan content or creating one cross-context fulfilment relation.
+
+#### A.15.2:6.4 - The inspection moved. Is the machine free?
+
+For the inspection of `Lathe-7`, the maintenance team uses `FabMaintenanceScheme-E2`. The plan concerns the existing lathe. It gives horizon `2026-07-27`, item `inspect-spindle`, method `SpindleInspectionMethod-E2`, window `08:00–09:00`, intended performer System `MaintenanceTech-4` with local kind `MaintenanceTechnicianSystemRole`, a one-hour machine reservation, dependency `lockout complete`, and baseline `normal vibration`. The inspection needs the full uninterrupted hour. The team can coordinate the rota and reservation for that day from this content and stop before selecting a later fulfilment or variance comparison. Add a lockout item. The [dependency between the two items](https://fpf.tools/A.15.2:4.4) requires the clearance for that lockout to be current when inspection begins. If lockout will not be complete by 08:00, the planners defer the inspection or revise its window and reservation.
+
+Suppose lockout is late. The planner and the technician agree to move the inspection to 10:00–11:00. The team must release unused bookings. A second message repeats the confirmation of the 08:00 booking. Has a cancellation since taken effect? The planner checks with the reservation service. It reports that the old booking is still active and the new hour remains unbooked. To [carry out the revision](https://fpf.tools/A.15.2:4.1), the planner still needs to secure the new hour and obtain confirmation that the old booking has been cancelled. Releasing the old slot may still leave the lathe unavailable for production if the maintenance crew has already taken it out of service.
+
+**Which plan did we follow?** Return to the original plan. Suppose lockout was complete on time and the inspection went ahead. The record of a request to move it arrived afterwards. Was the change already in force? Establish what the governing agreement required and when it occurred. If an effective change required prior agreement and that never occurred, compare the inspection with the original plan. The date on a later edit alone cannot establish a missed appointment.
+
+**What did the booking messages settle (§4.3)?** An authenticated confirmation from the service can settle which slot was booked. Two copies still concern that same booking. They do not establish that the reservation still holds or that anyone inspected the spindle. For [§4.5](https://fpf.tools/A.15.2:4.5), suppose fulfilment requires the named method in the agreed window. Even a new vibration reading in that window leaves the method open if a different procedure could have produced it.
 

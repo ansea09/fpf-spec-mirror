@@ -6,12 +6,12 @@ section_id: "B.5.FM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:4 — Solution"
-line_start: 51770
-line_end: 51851
+line_start: 53930
+line_end: 54015
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -46,7 +46,9 @@ When the choice of scale is yours, start with what the recipient has to judge. H
 
 Try treating situations alike. Recover a distinction if they require different answers or grounds, or if you can no longer choose how to act. If one workable choice will do, establish that it works throughout the group. C.16 helps relate the quantity of interest to an observation.
 
-**When building a method one operation at a time**, what must you remember to offer exactly the legal continuations? For deterministic steps on a finite set of configurations, group configurations by the operations allowed next. Include the option to stop if its legality matters. Split a group whenever the same operation leads to different groups. Repeat until no further split occurs. Each split increases the number of groups. At the end the current group determines the permitted operations and the next group for each choice. By induction this holds at every later step. A.3.3:4.4.1 treats the broader question of sufficient state.
+**When building a method one operation at a time**, what must you remember to offer exactly the legal continuations? For deterministic steps on a finite set of reachable configurations, group configurations by the operations allowed next. Include permission to stop when it matters. Split a group whenever the same operation leads to different groups. Each split increases the number of groups, so the procedure ends. The final group determines the choices and the group reached by each. By induction this suffices for every later step.
+
+Why keep every distinction made this way? An initial separation supplies a choice legal on just one side. At each later split, put the common operation before a sequence that already distinguishes its two destinations. This gives a distinguishing continuation for every separated pair. A deterministic generator offering the choices from its state alone would have to offer the same continuations from a shared state. It therefore needs at least as many states as there are final groups. A.3.3:4.4.1 treats the broader question of sufficient state.
 
 If the configurations are given implicitly, even writing that table may be prohibitive. Try a proposed summary instead. Can two reachable configurations with that summary permit different next operations, or can a common operation give different next summaries? One such difference calls for a split or a different update. A proof excluding both kinds of difference establishes sufficiency by the same induction. You may already know a workable summary without knowing the smallest one.
 
@@ -80,13 +82,15 @@ When the question is causal and the proposed mechanisms need to be expressed as 
 
 Who supplied the model? Follow a consequential relation back through the calculation. Which participants did you select, which did the tool already group together, and whose rule linked them? Recover where the rule was chosen, built into the tool and actually used. Who can now change it? When adapting another model by analogy, check the correspondence again after changing the relation.
 
-Keep coupled choices compatible. If liquid leaving a closed vessel increases the space occupied by trapped gas, a pressure calculation must use that changed space. Keep extension classes separate when pooling them would change the requested count, the next update or the choices to offer.
+Follow one proposed change through all the relations that use what it changes. Where several effects depend on the same event, use the same occurrence, amount and timing throughout. Where a response affects its own cause, derive the changes in order or solve the simultaneous conditions together. Ask what the intervention can change along this path and what would stay fixed even at its most favourable setting.
 
 Use an expression that lets you carry out the next inference: an annotated sketch, a table of permitted operations, equations or a computational construction. When a physical surrogate is used as the model, establish which results of observing or testing its material behavior can inform the original situation. C.29 helps construct and use a mathematical representation, including when no mathematical object has been selected. A.6.3.RT helps when the expression prevents the operation.
 
 #### B.5.FM:4.4 - Obtain the smallest useful consequence
 
-Derive a consequence at the reach the question needs. Working one case can settle a question about that case, exhibit a feasible construction or refute a universal claim. For a consequence claimed across a range, identify a rule or bound that covers the admissible variations. In :5.3 the rule for extending any valid prefix supplies the counts at subsequent lengths. Computing the count at length four illustrates one use of that rule.
+**Can any change of this kind suffice?** One case can settle that case, demonstrate feasibility or refute a universal claim. To rule out every change in a class, give an argument that covers every allowed variation. Keep the conditions that every proposal must respect. Give the proposed intervention every advantage by relaxing the other restrictions. Every attainable outcome is still admitted. If even this enlarged range misses the target, trace which retained relation enforces the limit. A different proposal would have to change at least one premise of that bound. If the range reaches the target, restore the restrictions before promising a way to achieve it.
+
+**How many constructions are possible?** Suppose each reachable group offers finitely many distinct operations, each with a single destination group. For a fixed start, put one empty sequence in its group (§4.2) and zero in the others. For each new length send the previous count in each group along every permitted operation to its destination and add the incoming counts there. Each sequence contributes once because deleting its last operation recovers a unique predecessor and that operation has a single destination. To count completed sequences include just those allowed to stop at the requested length. If different sequences give the same product, establish which ones coincide before counting products. Even all the totals can conceal which operations to offer (§5.3).
 
 Show which premise makes the consequence follow. If calculation or simulation is needed, C.29.2 supplies computational formulation and C.29.3 supplies realization. If the reasoning is available but difficult to follow, B.5.RA helps recover the decisive inference.
 
@@ -102,7 +106,7 @@ When a discrepancy has several possible explanations, retain those possibilities
 
 #### B.5.FM:4.6 - Apply the result and choose the continuation
 
-Try the proposed use. For example, sufficient average delivery can settle a capacity question. Continuous supply also depends on delivery times, consumption and available stock. Keep the supported answer and identify what else the action requires.
+Return to the choice while it is still open. Which assumption in the calculation could the proposal itself invalidate? Follow its consequences back to the planner (C.43 §4.1.1). When availability matters throughout the work, compare cumulative use by each time with initial stock and usable arrivals by then. A final balance can hide an earlier shortfall.
 
-Ask for the missing contribution by its effect on the inference. Which heat path would change? Which state distinguishes two continuations? A.15.9 helps obtain that contribution from another practice. For later development, keep the assumptions and the reasoning behind the model choice (C.39, C.36.RP).
+If an inference remains open, ask for the missing contribution by the decision it could change (A.15.9). Keep the assumptions and reasons for the model choice when others will revise it (C.39, C.36.RP).
 

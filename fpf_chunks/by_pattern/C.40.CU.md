@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.CU.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
-line_start: 95926
-line_end: 96185
+line_start: 103546
+line_end: 103814
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -39,7 +39,7 @@ Use this pattern when a material, device, living construct or supported way of w
 
 The working reader develops or investigates such an application and can perform or obtain the relevant domain operations. The subject is the connection between discovering a response, constructing a useful arrangement and making that arrangement reproducible. A successful probe can supply a useful clue while leaving the new application unfinished.
 
-**First useful move.** Start with an observed response and its conditions, or with a proposed response and what could establish it for the intended use. Ask what receiving use it could change, and what uncertainty would change the next action. Use the response within its supported limits, or construct the smallest worthwhile contrast needed before relying on it.
+**First useful move.** If this happened again, what could someone do, omit or find out? Start where that difference could change a decision. Was the response already available before the probe, did the probe teach it or did someone perform a decisive step during the probe? Which difference matters for the use in view?
 
 The first result can be a bounded usable response, a candidate application, or a statement of the contribution still needed. A repeatable application additionally needs an obtainable method, capable participants and the conditions under which its result can be obtained. Use an already adequate application directly; ordinary material variation under C.40 is enough when no discovery-to-use connection is missing.
 
@@ -62,7 +62,7 @@ Even after that uncertainty is bounded, the useful work remains. Someone must fo
 
 ### C.40.CU:4 - Solution
 
-Connect an examined response to a useful application, construct an arrangement that can supply its result, and preserve or develop what a later enactment needs. Return from use to inquiry only when the unresolved distinction changes the application. Return from reproduction to the affected constituent or support condition instead of restarting every inquiry.
+*What happened? → What made it possible? → Who could use that effect? → Which contribution must we obtain again? → Could another arrangement dispense with it? → What will the next performer actually have?*
 
 #### C.40.CU:4.1 - Recover the response and the configuration that produced it
 
@@ -75,7 +75,9 @@ Distinguish these questions:
 - What did it make possible or change?
 - What result might someone obtain from that response?
 
-A new readout can expose an existing response. Training can create a new capability. A fixture can make an action unnecessary. Another participant can supply the decisive action. A changed metric can improve a reported score while the trajectory is unchanged.
+Compare the work before and during the probe. Did the means of observation expose a response that was already possible? Did practice during the probe change what the performer could do? Which operations did the surroundings make unnecessary, and which did another participant perform? Check for a change in the criterion too. The very same behaviour can earn a different assessment.
+
+**What could be gone by the time we look?** Keep the original measure of success. What other relation might change while the result is taking shape? Follow it through the attempt, including setbacks and recovery. Compare with a course on which the same endpoint could be reached without that change. A property of several participants together may escape separate inspections. Work out when and where it would be visible and whether looking could itself bring it about (§4.3).
 
 Keep the tested configuration recoverable without attributing everything it did to one constituent. A capability claim under A.2.2 names its holder and conditions. The surroundings need not be one System or one Agent. A model or recorded trace describes something; its availability does not make it a performer.
 
@@ -83,56 +85,57 @@ If the present material and known conditions already support the receiving use, 
 
 #### C.40.CU:4.2 - Construct a worthwhile receiving use
 
-Start from what the construct can do. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). Who could obtain what result with it, on what terms? A weight can supply resistance, a surface can support alignment, and a response to a task can reveal something about the environment.
+Start from the change the construct can produce or reveal. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). Where is somebody already working to obtain it, to prevent its opposite or to find out whether it has occurred? What would the next operation need in order to use the response there?
 
-Try the connection between the available response and the needed intermediate result. If a gap appears, ask whether to change the problem, the construct, the method, the performer or the supporting conditions. C.40.CD develops that reciprocal change; C.39.RO makes a successful construction reusable.
+Compare the range, precision, timing and duration required there with those the construct can supply. If the effect cannot produce the intended change, could observing it still settle another decision? Work back from that decision to the distinction required ([§5.2](https://fpf.tools/C.40.CU:5.2)). C.40.CD develops the changed problem and C.39.RO makes the construction reusable.
+
+**Can we use a passing opportunity?** Suppose a single effect can begin at any time from zero through `W`. It is present from its onset for at least `d` units of time and can vanish exactly then. We can check instantly at times fixed in advance without changing the effect. We have to see it before acting. The action takes `a` units from detection and must finish while the effect is present. We can schedule checks freely and start the action as soon as the effect appears in a reading. A check at `t` can secure an onset at `s` just when `s ≤ t` and `t + a < s + d`. Include any delay in getting the reading and using it in `a`.
+
+If `d ≤ a`, even immediate detection gives no guarantee. Otherwise set `h = d − a`. Work back from the last possible onset. Check at `W`, `W − h` and so on while the time is nonnegative. For every onset, including zero, the next check is either immediate or less than `h` later. We need all `1 + floor(W/h)` checks or as many at other times. An onset at each of the listed times must be covered and no check can cover two of them. To guarantee detection alone, put `a = 0` ([§5.2](https://fpf.tools/C.40.CU:5.2)).
 
 Keep an exploratory question separate from an accepted application. A promising operation can justify a bounded further inquiry before anyone presently needs its result. Explain what the next attempt could make possible and what effort it displaces. C.11.DUA helps when the value of further inquiry is unsettled.
 
-Use the receiving conditions to decide how much to establish. A fixed-route delivery use may need reliable delivery from a known configuration, not proof that the controller invented its route. A claim of adaptation to unfamiliar routes asks more. Preserve the narrower use while the stronger claim remains unresolved.
+To use a prepared configuration, establish that the preparation remains available and the configuration suffices. To dispense with the preparation, account for what it supplied. To credit someone with inventing the response, recover the choices open to them before they received help.
 
 #### C.40.CU:4.3 - Build the contrast that can change the next move
 
-When an uncertainty matters, identify the few materially different accounts or values still compatible with the response. Accounts can coexist: retained state and a live helper can both contribute. Seek a comparison that separates the distinction needed by the use, rather than an exhaustive taxonomy of mechanisms.
+When an uncertainty matters, identify the explanations or values still compatible with the response that lead to different decisions. Allow several contributions to act together. Which comparison would settle the decision? If you can investigate only some explanations, say which others could still change the choice.
 
 For a consequential causal question, C.28.CM constructs the candidate mechanisms and derives a differing implication. B.5.2 supplies hypothesis generation when a useful account is missing. Change the identified intervention while preserving, measuring or otherwise accounting for the other conditions on which the inference relies. State what each possible outcome would permit.
 
 For a question about what an indication reveals, C.16.MR constructs the response relation, including preparation, interaction and registration. C.16.IR retains the different cases that fit it. C.16.RM chooses a change to the model, computation, subject conditions or measuring arrangement by what it would make distinguishable. Repeating a test on which the consequential alternatives agree adds no resolving power merely by being another run.
 
-Keep two environmental questions separate. Changing the demand on a fixed arrangement can help infer what its environment supplies. Keeping the task fixed while changing the environment can compare two whole arrangements. The latter does not isolate one environmental property if other contributions also change.
+**Was the help necessary?** Locate the first contribution in question. Hold the starting conditions and prior history fixed as far as the comparison requires. Remove the contribution there and let later events follow from each course of action. Forcing the same later observations can put the missing help back. If work still succeeds, that starting arrangement can suffice without the later help under the conditions established ([§5.1](https://fpf.tools/C.40.CU:5.1)). To test independence from earlier preparation, move the comparison back before it. Failure without help here leaves open other ways of obtaining the result. When support can substitute for other support, removing each contribution separately can leave a different substitute in place each time. Check what will actually remain together ([C.32.MWA.TR §4.4](https://fpf.tools/C.32.MWA.TR:4.4)).
 
-The domain must supply any valid reset, intervention, calibration or observation used by the comparison. For an unavailable operation, obtain or develop it, use a sufficient existing bound, or retain the explicit limitation.
+**What does the environment supply?** Vary the demand on a fixed arrangement. Which part of the response should stay fixed? Which change could reveal a property of the support? If a response is the sum of a common contribution and one proportional to demand, subtract the responses at two distinct demands. The common contribution cancels. Divide by the difference in demand, taken in the same order, to recover the contribution per unit. Multiply by either demand and subtract the product from the corresponding response to recover the constant part. The two observations identify both quantities under this law. Establish separately that the law applies over the range we intend to use.
+
+Apply this calculation to all jointly possible pairs consistent with the readings and the model ([C.16.IR §4.2](https://fpf.tools/C.16.IR:4.2)). Do they give the same decision? If the supposedly common part can change, its difference survives subtraction. Comparing environments at one demand may still settle which gives the preferred total at that demand ([§5.2](https://fpf.tools/C.40.CU:5.2)). To attribute that difference to one property, account for every other contribution that could alter the comparison.
+
+The domain must supply any valid reset, intervention, calibration or observation. If a comparison cannot be made, check whether the available bounds already settle the decision. Otherwise [derive what a new operation must supply](https://fpf.tools/C.39.INV:4.4.1) or leave the distinction open.
 
 Return the outcome as a supported response, contradicted account, conditional relation or unresolved distinction, together with the material conditions. A negative result can reject the tested arrangement without establishing an intrinsic incapacity. Stop when the supported conclusion is sufficient for the receiving action.
 
 #### C.40.CU:4.4 - Construct alternative ways of obtaining the useful result
 
-Translate the qualified response into a candidate arrangement. State which contribution the construct supplies, what action obtains it, and which other participants and conditions make the whole possible. A function–bearer hypothesis and a claim that an action is available concern different relations; keep the one that the decision uses explicit.
+Work back from the result the next operation requires. What must the construct supply? What will elicit the response? Who can supply each remaining condition in time? The proposed function may be clear while the means of eliciting it remain unknown.
 
-Consider materially different ways, where they are feasible:
+**Can we remove a choice from execution?** Identify situations in which the required actions differ. Can preparation exclude some situations, or can we change the operation to work across those left ([C.43 §4.2](https://fpf.tools/C.43:4.2))? Check that the preparation still admits every job owed. If it merely turns away the hard jobs, find out who must now handle them. If the distinction remains necessary, follow it to the participant or device that makes it. To move that choice, supply the observation, capability and authority there. To keep it with the performer, compare changing the information, training or tools. [§5.1](https://fpf.tools/C.40.CU:5.1) follows the choice through a change of use.
 
-- Keep the construct and improve the performer's operation or acquisition.
-- Change the construct, tooling or environment so the response becomes usable.
-- Obtain a missing contribution from another performer or service.
-- Change the arrangement so the previously required operation disappears.
+Choose a way of influencing the construct from evidence about how it responds. Direct physical constraint, specified commands, feedback, training and cooperation impose different requirements. What would the construct need to detect or retain for each way to work? Try an admissible change for which the proposed ways predict different responses (§4.3). An unfamiliar response is a reason to investigate an influence method, not evidence that the construct can understand a goal or consent. Actions affecting people, animals or controlled resources retain their applicable authorization and domain safeguards.
 
-For example, an orientation guide may remove the need to select a part's orientation during insertion. That is different from a robot performing the same selection. Guide design, setup, compatibility and wear remain contributions to the whole.
+Use C.32 and C.32.P2S for architecture and realisation. Compare ways for the same result, use, horizon and protected conditions (C.38, C.11). If moving work to preparation costs an extra `F` once and saves `s` per use over `n` comparable uses, the net saving in the same units is `ns − F`. For positive `s`, the change saves work when `n > F/s`. Count only uses before preparation must be renewed, or include the renewals. If uses vary, add their individual savings over the same period and compare with the full cost of preparation and renewal. Check who bears the burden and when. Maintenance, displaced work, recovery or loss of capability can reverse the choice ([C.42 §4.5](https://fpf.tools/C.42:4.5)).
 
-Choose a way of influencing the construct from evidence about how it responds. Direct physical constraint, specified commands, feedback, training and cooperation impose different requirements. An unfamiliar response is a reason to investigate an influence method, not evidence that the construct can understand a goal or consent. Actions affecting people, animals or controlled resources retain their applicable authorization and domain safeguards.
-
-Use C.32 and C.32.P2S when architecture alternatives and their realization are the live question. Use C.38 to make the candidate ways comparable for the same result, use, horizon and protected conditions, then C.11 for choice. Include displaced work, setup, maintenance, recovery and capability consequences where they can reverse that choice. A low cost inside the performer can coexist with a high cost of preparing its surroundings.
-
-Follow consequential reciprocal changes. Support can alter later task selection, learning, stored traces and other participants' behavior. A trace left for a later performer has an interpretation and a lifetime; a cue that is correct now can become misleading after the situation changes. Compare or refresh these conditions at the times that the intended use consumes them.
+Follow consequential reciprocal changes. Support can alter later task selection, learning, stored traces and other participants' behavior. A trace left for a later performer has an interpretation and a lifetime; a cue that is correct now can become misleading after the situation changes. Compare or refresh these conditions at the times that the intended use consumes them. When the performer changes the surroundings, check who will encounter the change next. Who could tell that it no longer applies, and who could put it right before anyone relies on it?
 
 Select a candidate only within its evidence and authority. A proposed environment, trained performer or fallback is not already available merely because the comparison requires it.
 
 #### C.40.CU:4.5 - Realize and examine the whole under the receiving conditions
 
-Start at the first unsupported contribution of the chosen way. The relevant engineering, research, learning or organizational Method supplies that contribution. Carry its result into the next operation with its meaning and conditions intact.
+Start at the first unsupported contribution. For an additive limit, subtract the unavoidable demands of the other steps in the same units. The remainder limits what this step may consume. If the step needs a nonnegative amount, a negative remainder rules out changing this step alone unless that change releases resources elsewhere. To establish a fit, show that the steps can attain the required contributions together. In parallel work account for shared means and the latest required completion ([C.32.MWA.PP §4.7](https://fpf.tools/C.32.MWA.PP:4.7)).
 
 Make the critical joins explicit. What does the receiver of a probe result treat as established? What does the designer change because of it? What must the operator recognize before using the resulting arrangement? Which result satisfies the original receiving need? B.1.5 governs composition; B.1.5.EW recovers how the constituent actions perform the encompassing work.
 
-Examine a representative use against the same result conditions used to choose the arrangement. A derivation can establish a model-conditional result; a performed trial supplies observations within its conditions. Keep these forms of support distinct. If the result is partial, retain the qualified part and name the unmet condition.
+Establish which required conditions follow from the construction and its premises. For performance that remains uncertain, choose an observation that can decide the next use (§4.3). An observed success supports the conditions observed. Carry any narrower result and the unmet requirement forward separately.
 
 When the whole fails, locate the first consequential mismatch: response qualification, architecture, realization, joining, performer capability, access or changed support. Repair that contribution and reuse the rest where its conditions still hold. A changed deadline can require a different operation; it need not reopen the origin of an already qualified response.
 
@@ -142,13 +145,15 @@ If reliance includes a transition between realizations, examine the transition a
 
 Recover what made the successful enactment possible: preparation, inputs, operative steps, supporting artifacts or contributors, recognition conditions, acceptance basis and stops. Preserve the needed intermediate meanings, not just the final output.
 
-Decide which contributions the receiver must perform and which can remain obtainable from elsewhere. Restore access or activation when that is sufficient; develop capability when the receiver cannot perform a necessary operation. E.23.CAE distinguishes those gaps under grounded capability claims, E.23.CDI develops the named capability, and C.36.RP arranges acquisition, provision and continuing access.
+Decide which contributions the receiver must perform and which can remain obtainable from elsewhere. Could the receiver do the work now if we restored access or enabled an existing capability? Where a required skill is missing, find a way to acquire it. E.23.CAE distinguishes those gaps under grounded capability claims, E.23.CDI develops the named capability, and C.36.RP arranges acquisition, provision and continuing access. When the work and the way to learn it affect one another, [develop them together](https://fpf.tools/C.40.JD:4.1).
 
-Check the operation the receiver is expected to perform with the help that will be available. An earlier performance by that receiver under comparable conditions may already answer the question. If adaptation to a changed condition is still in doubt, choose a task in which that change affects what the receiver must do. Establish who noticed the change, who selected the adjustment and who carried it out. A helper may do all three. A successful joint performance can qualify the arrangement when that help will be available for the job. Credit the receiver with carrying out a supplied adjustment when there is evidence of that action. To credit the receiver with adapting the method, establish what they knew about the change, which adjustment they chose and why. A dispatcher can choose a new route after a colleague reports a road closure. To credit the dispatcher with discovering the closure as well, establish how they detected it.
+What help will be available when the work changes? A comparable earlier performance by the intended performer with that help may suffice. Otherwise identify a change that calls for a different action. Observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
+
+**Why did the performer change course?** What evidence reached them before they chose? Which of it did they use? Look for a difference between acting on the change and following a suggestion that happened to fit. Recover what the performer considered, ruled out or tried at the time. If both explanations still fit, leave the reason open. A fresh attempt in which the explanations predict different choices can test present ability. A claim about the earlier choice still needs grounds about that occasion ([§5.1](https://fpf.tools/C.40.CU:5.1)). Credit execution, recognition and adaptation separately. Joint success can qualify the arrangement when the same help will be available.
 
 When a shared term matters, start with the decision the participants need to make together. For one handoff, check what the sender's classification tells the receiver to do with this item. People can understand the same term and take different actions because their jobs differ. Completing the handoff on the agreed terms can settle that joint task. If the item must also meet an acceptance criterion, check it against that criterion.
 
-If later work depends on several participants using the same criterion, compare their classifications under the same facts and for the same question. If their answers diverge, locate the fact, instruction or criterion that led them to act differently. First apply any agreed rule to the known facts. A verified width of 58 cm settles whether this crate meets a limit of 60 cm. If a decision remains open, establish who has authority to make it. Obtain any signatures the acceptance terms require. Check what this changes for the disputed item. An already accepted delivery can stand when it meets the agreed terms. Repair and repeat a handoff when the discrepancy has left the delivery incomplete or incorrect. Repeat it also when another handoff is directly commissioned or needed to establish the receiving use. To distinguish criteria still consistent with their answers, seek a case on which those criteria would give different answers. If both participants give the answer that one criterion predicts, that observation counts against a rival that predicted a different answer. Other criteria may still fit. To rely on agreement across a class of inputs, establish why the criteria used give the same decision throughout that class, or state the range and limits of the evidence for agreement. An agreed instruction can settle which criterion participants should use. Evidence of their work is needed when the question is which criterion they actually use.
+For a **shared criterion**, apply the agreed rule to the same facts. If classifications still differ, recover which facts and instructions each used, who can decide and what approval the work requires. Repair a delivery if the discrepancy affected it. Otherwise repeat only when performance is owed or needed as evidence. To distinguish possible criteria, derive an input that one accepts and the other rejects. An observed decision can rule out a conflicting prediction while leaving other criteria possible. For agreement over a class, show that neither criterion admits any input there that the other rejects. Distinguish the rule participants should use from the rule their actions support.
 
 Retain an obtainable explanation, executable material or demonstration suited to that receiver. A complete account does not require every participant to internalize every constituent operation. It does require the arrangement to supply them when they are needed.
 
@@ -174,7 +179,7 @@ These constructed cases provide their domain facilities and observations as teac
 
 A simulated mobile platform makes a detour in a run that also includes an operator route update and a changed map. The intended use is a fixed delivery task without live route guidance. The immediate question is whether the tested configuration can deliver without that update, not whether it invents new routes.
 
-The stipulated sandbox can clone the complete relevant snapshot S: map, controller configuration, learned parameters, cached routes, task and prior interaction state. Both runs start from S with the same assigned route, detectable blockage, sensing rules, pre-update history and observation window T. Later sensor values follow each run's trajectory under the same deterministic environment rules. The map permits a detour. One run receives route R at the selected post-blockage instant; the other receives no route update. There is no other operator input. Documented replay and readout facilities expose channel deliveries, blockage detection and positions.
+Apply [§4.3](https://fpf.tools/C.40.CU:4.3). The stipulated sandbox can clone the complete relevant snapshot S: map, controller configuration, learned parameters, cached routes, task and prior interaction state. Both runs start from S with the same assigned route, detectable blockage, sensing rules, pre-update history and observation window T. Later sensor values follow each run's trajectory under the same deterministic environment rules. The map permits a detour. One run receives route R at the selected post-blockage instant; the other receives no route update. There is no other operator input. Documented replay and readout facilities expose channel deliveries, blockage detection and positions.
 
 | Observation by T | Supported conclusion and next use |
 | --- | --- |
@@ -188,15 +193,17 @@ Suppose both deliver. The result supports the fixed-task question. It does not d
 
 Now the developer considers two candidate ways for a corridor delivery application. Way A uses the retained controller state and operating checks. Way B changes the environment: a physical guide supplies the route constraint, removing runtime route selection on that path. Neither is established by the sandbox comparison. Engineering must still realize and qualify the physical arrangement.
 
-For a stipulated local comparison, both ways meet the same load and protected separation conditions after their specified setup. A needs two minutes of route preparation for each delivery. B needs forty minutes to install the guide and 0.1 minute of preflight checks per delivery, covering the guide, route availability and permitted load. Other decision-bearing costs are stipulated equal in this teaching comparison. Preparation burdens are therefore 2n and 40 + 0.1n minutes for n deliveries: at n=10, A needs 20 minutes and B 41; at n=100, A needs 200 and B 50. B becomes lower on this burden for n greater than 40/1.9, approximately 21.1. A changing route, blocked shared corridor or unavailable installation authority can reverse or prevent that choice; the calculation cannot trade away those conditions.
+For the same load and protected separation, A takes two minutes to prepare per delivery. B takes forty minutes to install and 0.1 minute per delivery to check the guide, route and load. With all other costs equal, B saves 1.9 minutes each time. It repays installation on delivery 22 (§4.4), provided the route stays usable that long.
 
 Suppose the authorized application retains B for a stable hundred-delivery run. The candidate's receiving requirement is delivery within ninety seconds, timed from the start of preflight checks to completed unloading. Under the supplied model, preflight needs six seconds, the guided path is thirty metres, travel speed is 0.5 m/s and loading plus unloading needs twenty seconds. Completion takes 6 + 30/0.5 + 20 = 86 seconds. The conditional deadline result is supported; real operating reliability still requires the relevant engineering evidence.
 
-The whole's operating Method includes preparing and inspecting the guide, confirming route availability and the permitted load, loading, initiating motion, recognizing arrival and unloading. A receiver who can press the start control but cannot recognize a displaced guide lacks a contribution the whole requires. The repair can be teaching that recognition, obtaining a qualified inspection or changing the guide so misplacement is prevented.
+The whole's operating Method includes preparing and inspecting the guide, confirming route availability and the permitted load, loading, initiating motion, recognizing arrival and unloading. A receiver who can press the start control but cannot recognize a displaced guide lacks a contribution the whole requires. The repair can be teaching that recognition, obtaining a qualified inspection or changing the guide so misplacement is prevented. Return to [§4.6](https://fpf.tools/C.40.CU:4.6) to decide which contribution the receiver will need.
 
-For a changed seventy-second requirement, the same construction fails. Merely repeating the no-update probe cannot repair it. A handling change to ten seconds would give 6 + 60 + 10 = 76 seconds and still fail. With the same path and preflight, handling would have to take at most four seconds; that is an engineering possibility to qualify, not a result supplied by the arithmetic. Alternatively, a permissible twenty-seven-metre path at the same speed with ten-second handling would give 6 + 54 + 10 = 70 seconds. Compare feasible changes or leave the new deadline unsatisfied. The earlier ninety-second use remains supported within its conditions.
+Apply [§4.5](https://fpf.tools/C.40.CU:4.5). Under a seventy-second limit only four seconds remain for handling after preflight and travel. If handling needs ten seconds, travel can take at most 54 seconds, allowing at most 27 metres at the same speed. Engineering must still establish a suitable path or faster handling. No further route-update comparison can supply either.
 
 A later route branching requirement reopens the removed route-choice operation. B is no longer an adequate way merely because its guide worked on the old path. The developer can retain the fixed-route use while constructing and qualifying the new branch. This is a change in the encompassing application, not proof that the platform lost a previously established general planning capability.
+
+**Who adapted the service (§4.6)?** The dispatcher saw a closure notice and selected the east branch. The schedule already suggested east for this delivery. The dispatcher could take either branch until the closure. Even a record of the dispatcher reading the notice before choosing leaves open whether it influenced the choice. A time-stamped proposal to take the west branch, followed on receipt of the notice by a message explaining a switch to east because the west branch had closed, would support that explanation. Check who made the proposal and whether the supervisor had already supplied the reason. A different exercise can test whether the dispatcher can find and act on a closure unaided today.
 
 #### C.40.CU:5.2 - Use a worker's response to qualify environmental support
 
@@ -204,15 +211,17 @@ A stipulated deterministic worker reads a payload through an environmental servi
 
 If the receiving use only needs the same 10 MB request within four seconds under these conditions, the stipulated three-second response supplies that bounded answer; identifying throughput adds no necessary result. Now consider the stronger question of whether b is at least 8 MB/s. One response, x=10 and t=3, fits both (a=1, b=5) and (a=2, b=10). The same successful response supports opposite answers. Repeating the identical request under unchanged conditions does not distinguish them.
 
-For a 20 MB request the first account predicts five seconds and the second predicts four. With shared a and b, subtraction gives b = 10/(t20 − t10). If t20=4, b=10 and a=2. If t20=5, b=5 and a=1. A result elsewhere must be interpreted through the relation rather than forced into these two example accounts. Timing uncertainty can yield an interval; changing setup, a nonpositive time difference or inferred negative setup defeats the stipulated inference.
+With setup unchanged, a 20 MB request separates those accounts. Here setup time supplies the common contribution required in [§4.3](https://fpf.tools/C.40.CU:4.3). The extra 10 MB takes two seconds or one second respectively. The time per MB is the extra time divided by 10 MB. Its reciprocal gives the throughput. Subtract the transfer time from the total to recover setup time. A different response can point to another rate. Check the timing uncertainty and the shared setup assumption. No positive finite rate fits a nonpositive exact difference, and the inferred setup must be nonnegative.
 
 Suppose the 20 MB request takes four seconds. The environment supports the throughput threshold under the tested conditions. A proposed use must transfer 30 MB within six seconds. The relation predicts 2 + 30/10 = 5 seconds, so it supplies a conditional application result. It does not establish the same service during contention or in another environment.
 
 Reproduction requires the receiver to know the payload and time meanings, use fresh requests under the shared-condition rule, and recognize when that rule no longer applies. The receiver can obtain the algebra from a tool; understanding why a cached response is unsuitable remains necessary somewhere in the arrangement. A changed-condition attempt with caching exposes that gap more directly than another identical demonstration.
 
-If the new application has four-second total latency, a throughput threshold alone no longer selects a way. Reducing setup from two seconds to one would give four seconds at the same throughput; increasing throughput to fifteen would also give four seconds at the old setup. These are candidate ways requiring their own feasible realization, costs and evidence. The problem has moved from interpreting a response to constructing an adequate arrangement.
+Now suppose the application requires the same 30 MB within four seconds. Reaching 8 MB/s alone cannot guarantee that result. Reducing setup from two seconds to one would give four seconds at the same throughput. Increasing throughput to fifteen MB/s would also give four seconds at the old setup. These are candidate ways requiring their own feasible realization, costs and evidence. The problem has moved from interpreting a response to [constructing an adequate arrangement](https://fpf.tools/C.40.CU:4.4).
 
-Keeping x=10 fixed and changing the environment could instead compare the two arrangements' total times. That comparison would not isolate b if setup also changed. The useful composition preserves the question being answered at each move.
+Keeping x=10 fixed and changing the environment could instead compare the two arrangements' total times. That comparison would not isolate b if setup also changed. Return to [§4.3](https://fpf.tools/C.40.CU:4.3) for a comparison that could separate the contributions.
+
+**Could the worker use a temporary improvement?** Suppose the service offers a single fast period starting somewhere in the first ten seconds, including either endpoint. The worker can read the service state instantly without using capacity. The offer lasts at least six seconds. A transfer started on detection takes four seconds and must finish before the offer ends. Under [§4.2](https://fpf.tools/C.40.CU:4.2) two checks, at seconds 4 and 10, guarantee detection. An offer starting at second 4.1 and lasting six seconds would be detected too late for the transfer. For that promise check at 0, 2, 4, 6, 8 and 10. An offer starting at exactly zero can expire at second 6, so waiting until second 2 for the first check would fail.
 
 ### C.40.CU:6 - Bias-Annotation
 
@@ -236,7 +245,7 @@ Environmental redesign can hide burden transfers to installers, maintainers or o
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Delivery proves autonomous route invention | Qualify the no-live-update result separately from route origin. |
+| An unaided finish proves independence throughout. | Look for preparation and earlier choices that supplied what would otherwise have been needed during execution. |
 | Failure proves intrinsic incapacity | Examine the tested configuration, probe sensitivity and missing support. |
 | Every discovery needs complete causal explanation | Obtain only the distinction required by the receiving use. |
 | Offloading means assigning the same operation elsewhere | Compare redistribution with redesign that removes the operation, including preparation and maintenance. |
@@ -261,8 +270,8 @@ The contribution here is their conditional organization: qualify only what the a
 
 | Source and role | Contribution used here | Boundary of adoption |
 | --- | --- | --- |
-| Michael Levin, “Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments” (2026), Philosophies 11(5), 161, §§3–7. [Article](https://doi.org/10.3390/philosophies11050161) | Motivates exploration beyond assigned function, sensitivity to preparation and observation scale, alternative influence and recovery-sensitive inquiry. | The non-physical causal interpretation is the author's proposal, not a premise of this Method. Source examples do not establish the performance of a new application. |
-| Chris Fields and Michael Levin, “Cognitive Offloading Is a Cognitive Universal” (2026), v1, §§2–5. [Preprint](https://doi.org/10.20944/preprints202607.0507.v1) | Motivates operation elimination, probing environmental support through changed demands, reciprocal effects and retained environmental contributions. | The practical questions are used without relying on the preprint's universal proof. Physical or informational dependence alone does not establish that an environment models its performer. |
+| Michael Levin, “Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments” (2026), Philosophies 11(5), 161, §§3–7, especially Figs. 13D and 14. [Article](https://doi.org/10.3390/philosophies11050161) | Adapt the choice of how to elicit a response (§4.4) and look beyond the assigned function. [Zhang, Goldstein and Levin, Fig. 8](https://arxiv.org/pdf/2401.05375#page=33) track temporary clustering during sorting. The final order can miss it. In §§4.1–2 ask what else changes along the way and whether the effect could still be used. The timing bound is our derivation under the stated assumptions. | The non-physical causal interpretation is the author's proposal, not a premise of this Method. Source examples do not establish the performance of a new application. |
+| Chris Fields and Michael Levin, “Cognitive Offloading Is a Cognitive Universal” (2026), v1, §§2–5. [Preprint](https://doi.org/10.20944/preprints202607.0507.v1) | Adapt the reversal in §4.1 of the preprint. Use the performer’s response to learn about its surroundings (§4.3). Follow what the performer leaves for later users (§4.4, drawing on the preprint’s §4.2). We distinguish transferring an operation from removing the need for it. | We leave the proposed universality open. Physical or informational dependence alone does not establish that an environment models its performer. |
 
 **When does the application matter?** If the question is limited to the response or throughput under specified conditions, an adequate causal or measurement method can finish the work (§5.2). To reproduce that performance in a new setting, find which operations can be eliminated, what the environment can supply and what the receiver still needs to provide (§§4.4–4.6).
 

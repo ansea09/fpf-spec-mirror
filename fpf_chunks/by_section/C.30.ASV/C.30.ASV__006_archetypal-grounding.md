@@ -6,12 +6,12 @@ section_id: "C.30.ASV:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:5 — Archetypal Grounding"
-line_start: 79301
-line_end: 79310
+line_start: 83040
+line_end: 83264
 dependencies:
   - "A.1"
   - "A.10"
@@ -71,5 +71,220 @@ keywords:
 | Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she checks supply throughout isolation, including the switch to an alternative source or reserve. |
 | Show: `U.Episteme` | To decide whether a dependency diagram serves as a structural view, recover the description it expresses. Is one selected structure its EntityOfConcern under the applicable scheme (C.2.1)? Identify the structure kind (§4.1). Check which dependencies the viewpoint requires and apply E.17.0. If the drawing expresses a separate overview, establish its correspondence to the view. Recover any omitted dependency needed for the decision before relying on it (§4.7). |
 
-The Method case in §4.5a shows a different use: composition, result acceptance, method development and performer placement answer different change questions. The practitioner chooses the needed structures before drawing their representations.
+The [Method case](https://fpf.tools/C.30.ASV:5.1) shows why composition, result acceptance, method development and performer placement answer different change questions. The practitioner chooses the needed structures before drawing their representations.
+
+#### C.30.ASV:5.1 - Which uses survive a change of editor?
+
+Suppose a studio proposes a recording-preparation Method for correcting relative timing while preserving the recorded movements. Its construction requires corresponding time marks and observed offsets, a calculation, grounds for applying it between marks, a qualified edit and a check against each receiving use.
+
+**Which choices can share the calculation?** The offsets at three marks are 40, 42 and 45 ms. Subtracting 42.5 ms leaves −2.5, −0.5 and 2.5 ms. No constant shift can bring the extremes closer together. Thus one residual must reach at least 2.5 ms in magnitude (C.39.RO:5.1).
+
+**What carries over to the recording?** Suppose the engineer establishes that the offset stays within 40–45 ms throughout the interval and the editor can apply the shift exactly without adding distortion. Only with those further grounds does this argument give the 2.5 ms bound throughout. Losing either leaves the calculation at the marks intact.
+
+Now [select the structures the studio needs](https://fpf.tools/C.30.ASV:4.5a).
+
+1. **Composition.** The construction rule admits the calculation as a constituent (B.1.5). A calibration Method can share it and remain a separate whole.
+2. **Interface and result use.** Does the recipient get the corrected recording and its qualification? Under both premises, preparation serves analysis at 3 ms and viewing at 8 ms. Neither use thereby becomes part of preparation. For a delivered file, establish the edit applied to that recording or check it directly.
+3. **Change of use.** At 2 ms for analysis, the 5 ms separation already defeats every constant shift, even without the interval premise. Viewing remains qualified on the original grounds. If those lapse, obtain a sufficient bound or check the recording. For analysis try a different correction, another recording or a justified revision of the tolerance.
+4. **Change of means.** Suppose the replacement editor can apply any one constant shift in whole milliseconds to the original recording. Under the same interval and accuracy premises, 42 ms meets 3 ms. At 2.5 ms the old file still qualifies if the engineer established that the 42.5 ms shift was correctly applied to it and checked the result over the required interval. On the original recording the extreme marks would require exactly 42.5 ms. A shift of 42 leaves 3 ms at the last mark, and 43 leaves −3 ms at the first. No whole-millisecond setting works. If only the workstation moves, check access, timing and resources. Method identity changes only if its defining conditions change. Check any new rule against preparation and each affected use before introduction.
+
+These are design choices. Actual performance needs its own evidence. C.39:5.3 develops the preparation and E.4.CM:5.4 the account for a framework.
+
+**Choose the picture last.** A composition drawing may place the preparation above its constituents, with each edge naming Method parthood. A result-use drawing may place preparation to the left of analysis and viewing, with each edge naming the used result and its acceptance condition. These are the vertical and horizontal directions of those representations, as A.22:4.3a explains. Neither axis gives a universal Method level, a lattice, a performer hierarchy or a place in a room.
+
+#### C.30.ASV:5.2 - What happened during the run?
+
+**Intended cooling effect and actual cooling.** The team proposes bringing Rack 7 below 30 °C during operation. Its design statement `RequiredCoolingEffect-1` specifies the intended effect. A functional view, flow diagram or selected `TransformationFlowStructure` can refer to this target before the equipment is installed. To establish a `U.Transformation`, investigate what actually changed.
+
+Later, `Rack7CoolingTransformation-42` may be identified under A.3.4 when the changed referent and boundary are fixed, operating and ambient boundary conditions are stated, before facts show 38 °C, during facts recover heat removal, after facts show 27 °C, and continuity or reidentification keeps the same referent recoverable.
+
+First establish the intended effect and its time interval. Suppose the same rack was at 38 °C at the start of the run and at 27 °C before the run ended. Those readings put the change below 30 °C within the run. A final reading taken only after shutdown would leave the time of the change open. A claim that the rack stayed below 30 °C throughout the run would be refuted by a verified 38 °C reading within that run. A reading before the run cannot settle that question. Showing that the named path carried heat from the rack establishes its participation. To credit that path with achieving the threshold, account for other heat gains and losses and test the stated causal claim under C.28.
+
+Return to [§4.6](https://fpf.tools/C.30.ASV:4.6) if the user changes the requirement from reaching the threshold to staying below it.
+
+#### C.30.ASV:5.3 - Follow a change across views
+
+[Which connections are needed together](https://fpf.tools/C.30.ASV:4.8)? A first answer can be brief. “The diagram describes runtime interactions and control but omits the failover relation. Recover that relation before relying on the diagram to decide whether failover works.”
+
+**What does the author mean by “covers”?** A reviewer reads “This evidence covers the replacement.” Which result, obtained on which assembly, is supposed to hold for the replacement? Find the condition of the original test that the replacement might change. For the other claims in the [correspondence table](https://fpf.tools/C.30.ASV:4.7), try reading an actual sentence from the view. “This function is implemented by that module.” “This flow crosses that runtime boundary.” “This requirement constrains that structure.” “This scale window changes the structure kind.” Which relation would you have to establish for each?
+
+**Open the box or follow the exchange?** A system context diagram shows a client using a service. A closer view shows a primary and a standby worker inside the service. The client connects to the service. Which worker received this request? Trace it from the service boundary through any gateway or load balancer to that worker. The outer view can be correct whichever worker received it. Both workers can access the same store. This still permits two orders. The standby can answer before the primary saves the last update, or it can wait for confirmation of that save. Follow the request, write, confirmation and answer in a dynamic view. To learn which order actually occurred on a particular request, consult its trace. These are different returns to [§4.8](https://fpf.tools/C.30.ASV:4.8).
+
+**Runtime degradation.** A team wants to explain why service sometimes becomes unavailable during failover. It follows the promised service across the handover and asks which participants can still serve the same request with the required state. The view below is useful where runtime interactions, control, placement and the available observations can distinguish rival accounts. An account of an actual outage also needs grounds that identify the conditions on that occasion.
+
+```text
+Runtime degradation slice:
+  selected structure kinds:
+    RuntimeInteractionStructure
+    ControlStructure
+    InformationDataStructure
+    PlacementDeploymentStructure
+    EvidenceAssuranceStructure
+  first architecture move:
+    recover runtime interaction topology, control relation or failover relation,
+    state custody, placement relation, locality relation, evidence relation, and observability relation
+  nonAdmissibleUse?:
+    deployment diagram as runtime proof,
+    observability dashboard as evidence sufficiency,
+    green indicator value as gate authority or release authority
+```
+
+Use `C.24` when a fixed action or option needs budgeted tool-call planning or replanning. Use `A.15.1` for Work and identify any call-graph structure under its applicable pattern. Keep those claims and uses separate from the architecture structural-view claim.
+
+**CPS or plant architecture.** Suppose an engineer must explain how separation of plant sections can be maintained during a control change. Select the paths that could connect the sections and the conditions under which the control can operate them. The views below illustrate what may be needed when a drawing omits one of those relations.
+
+```text
+CPS and plant architecture first recovery:
+  MaterialSpatialStructure:
+    physical separation, adjacency, energy path or material path
+  ControlStructure:
+    controller, plant, observer, supervisor, control rate
+  InformationDataStructure:
+    sensor data semantics, provenance, custody, source return
+  PlacementDeploymentStructure:
+    locality, environment, jurisdiction, safety separation
+  EvidenceAssuranceStructure:
+    evidence reuse boundary and affected structures
+first architecture move:
+  relate physical separation, sensor data semantics, control rate,
+  placement boundary, and evidence reuse
+correspondenceOrLossLine:
+  record which separation, data, control-rate, placement, or evidence-reuse
+  relation is preserved by the slice and which structure is hidden or lossy
+stop condition:
+  the account explains continuity or loss of the required separation under the permitted changes, or identifies the unresolved path that changes the answer
+```
+
+**Chiplet or device architecture.** A team wants to know whether a replacement can meet the agreed interface and timing conditions in its assembled package. A packaging diagram or interconnect sketch may describe several relevant structures. Match the events at both ends under the required operating conditions ([§4.7](https://fpf.tools/C.30.ASV:4.7)). Include propagation along the package path when comparing assembled timing with the allowed window.
+
+```text
+Chiplet and device architecture first recovery:
+  MaterialSpatialStructure:
+    packaging, adjacency, thermal path, energy path
+  TransformationFlowStructure:
+    interconnect topology, data flow path, energy flow path, or signal flow path
+  ModuleInterfaceStructure:
+    interface specification, protocol, conformance boundary
+  PlacementDeploymentStructure:
+    physical locality, substrate, host environment
+first architecture move:
+  separate interconnect topology, packaging path, thermal path, or energy path,
+  interface specification, and evidence boundary and conformance boundary
+correspondenceOrLossLine:
+  record the preserved relation among interconnect, physical package,
+  interface, and placement, plus any benchmark or packaging-view loss
+stop condition:
+  show whether a permitted replacement preserves the required interface and timing in the assembled package,
+  or identify a missing path or condition that could change that conclusion
+```
+
+**Organization or operating-model architecture.** Suppose colleagues need to explain how an approved handover keeps a service available when participants change. Follow the work that the recipient needs across the handover. Identify which responsibility, enactor, information and evidence relations account for that continuity. A question about one assignment can use just its relevant relations.
+
+```text
+Organization and operating-model architecture first recovery:
+  AllocationResponsibilityStructure:
+    direct responsibility relation occurrences and enactor-allocation boundary;
+    if the responsibility predicate is unavailable, missing-governor
+  WorkMethodStructure:
+    repeatable work method and exception-handling relation
+  InformationDataStructure:
+    information custody, state residence, provenance
+  EvidenceAssuranceStructure:
+    evidence reuse, approval, audit trail, source return
+first architecture move:
+  relate the responsibility and enactor-allocation relations, work repeatability,
+  information custody, and evidence reuse
+correspondenceOrLossLine:
+  preserve the direct responsibility relation and its participants;
+  record separately any local system-role kind and any System-classification judgment,
+  assignment, enactor relation, complete Work basis, concern or affected-party relation,
+  information, and evidence structures,
+  plus any org-chart or work-method-diagram loss
+stop condition:
+  explain how the next participant can continue the required work under the permitted changes and why the relevant connections endure,
+  or state which missing connection leaves that explanation open
+```
+
+**Evidence reuse across product variants.** A certification or test package reused across module variants may be architecture-relevant as an evidence-and-assurance structure view, but it is not an assurance verdict:
+
+```text
+Evidence reuse across product variants:
+  structureKindRef: EvidenceAssuranceStructure
+  structuralFeature:
+    evidence package shared across module variants
+  affectedQBundleSlot:
+    assurance maintainability or release readiness
+  architectureMove:
+    name affected structures, variant boundary, hidden view losses,
+    and source-return condition
+  claimPatternRefs:
+    A.10 for bounded source-to-use reliance, G.6 for citable provenance paths, B.3 only for a named assurance claim; the applicable result pattern for evidence sufficiency
+  nonAdmissibleUse?:
+    evidence-structure view as assurance verdict
+```
+
+**Organization service architecture.** A service organization sketch that shows teams, handoffs, escalation points, and dashboards is not the organization architecture by itself. First recovery can require:
+
+```text
+Organization service architecture first recovery:
+  describedHolonRef: service organization or service-delivery system
+  candidateStructureKindRefs:
+    WorkMethodStructure:
+      method arrangement, work-plan boundaries, exception handling, and performed-work records
+    AllocationResponsibilityStructure:
+      admitted direct responsibility relations and their participant split, enactor-allocation relations,
+      escalation relations, and separately any local system-role kind,
+      System-classification judgment, and obtaining assignment;
+      use missing-governor when the source says responsibility but no direct predicate is admitted
+    InformationDataStructure:
+      ticket state, customer record custody, dashboard source, and source-return condition
+    EvidenceAssuranceStructure:
+      audit trail, service-level evidence relation, assurance claim, and gate or release record only when those claims are being made
+  C30ASVBoundary:
+    ASV names selected structure and view boundary; staffing decision, work authority, evidence sufficiency, assurance, and service-quality claims use their applicable patterns
+```
+
+**AI agent diagram.** A "planner-memory-tools" diagram is not the agent's architecture by itself. It may start first recovery as a structure-kind set, without minting an AI-domain ontology:
+
+```text
+AI-agent architecture first recovery:
+  RuntimeInteractionStructure:
+    interactions among the model, tools, memory, planner, evaluator and any other participants in the configuration under study
+  InformationDataStructure:
+    memory scopes, data custody, provenance, retention,
+    context-window relation and source-return relation
+  SecurityTrustBoundaryStructure:
+    untrusted content channels, prompt-injection or instruction boundary,
+    tool authority, secret-bearing contexts, memory custody crossing and data custody crossing,
+    output handling, supply-chain or update channel
+  ModuleInterfaceStructure:
+    tool specs, API specs, and interface specs and substitutability limits
+  EvidenceAssuranceStructure:
+    evaluation results, any approval required for this use, evidence decay, incident feedback
+admissibleArchitectureMove:
+  split runtime interaction, information, security boundary, module-interface, and evidence-assurance claims before relying on the diagram
+correspondenceOrLossLine:
+  record the preserved relation among runtime topology, information custody,
+  security boundary, module-interface, and evidence-assurance structures,
+  plus any diagram or evaluation-harness loss
+claimPatternRefs:
+  C.30.TFS-REL when an E.18 flow relation is being used,
+  A.6.M module-relation repair for tool, API, or interface relation claims,
+  A.10 for bounded source-to-use reliance, G.6 for citable provenance paths, or B.3 only for a named assurance claim,
+  C.24 for call planning after the action or option is fixed, E.16 for autonomy budgets and enforcement, A.20 for internal-constraint checks in transformation flow, or A.21 for gate decisions; use the defining pattern for any separate tool-call authority claim
+stop condition:
+  ASV contains only the structural-view record; evidence sufficiency, assurance, gate, autonomy, and tool-call authority claims use their applicable patterns
+```
+
+A catalogue team might entrust a service with publishing entries once specified checks pass. A different agreement can reserve the publication decision to the collections editor, or require decisions by two collections acting jointly. Recover the governing terms and the acts they require before crediting a participant with admission. A permitted publication can still be awaiting execution.
+
+Structural AI-agent security is architecture structure when these structure kinds change the next architecture move. When the claim is instead about latent representation, decoding, or effect adequacy, keep the phrase as a reduced-use source cue and use the applicable representation, decoding, or effect-adequacy pattern.
+
+**Generated code-agent relation graph.** A probe output can supply a diagnostic description or representation. To claim an architecture structural view, establish its description identity, selected-structure subject and E.17.0 conformance. Recover relation meanings and the source basis for the claims being made. Distinguish observed, inferred or unknown relations and unexplored regions where that distinction changes the use. If the extractor found calls and the designer identified a missing dependency on shared data, the completed map can support a change review. The designer’s contribution is the dependency they identified and supported. Verifying supplied edges is a different contribution. Add a source-return condition when hidden distinctions matter. Claims about an agent's internal belief or the safety of a code change need their own grounds.
+
+Keep the code and the question fixed. The first map shows that two processes write to the same store. A later map omits one of the writes. The source still contains both. Check whether the later answer was meant to include both and whether the record of the first inspection was still available. A reader given the same observations may recover the missing write. A reader given a different set of files may simply have been shown both writers together. Only the first comparison holds the observations fixed. Neither result on its own establishes what the original author remembered ([§4.8](https://fpf.tools/C.30.ASV:4.8)).
+
+**Neural-network block replacement.** For a neural-network modification, such as substituting an attention block or changing MoE path selection, recover which selected structure or relation changes and use `C.30` for its architecture relevance. Identify flow, module-interface, preserved or lost structure, characteristic and source-use claims when they matter to that change. Establish any separate decision or evidence conclusion under its own rule; a modification need not assert every one of these claims.
+
+In each case, return to [the selection of structures](https://fpf.tools/C.30.ASV:4.5) if the proposed change or the required conclusion changes.
 

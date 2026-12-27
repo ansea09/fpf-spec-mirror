@@ -6,12 +6,12 @@ section_id: "A.10.1:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__004_forces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:3 — Forces"
-line_start: 29692
-line_end: 29703
+line_start: 30981
+line_end: 30992
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -31,7 +31,7 @@ keywords:
 | Unknown receiving uses vs bounded effort | Receiving uses cannot all be named before discovery, but a global corpus search is rarely justified. |
 | Source-outward trace vs receiver-side reality | Backlinks and lineage find declared uses; receiver inspection finds equivalent or undeclared premises. Neither direction alone is generally adequate. |
 | Automation vs judgment | Search, lineage and traces can expose a candidate dependency. Test actual reliance in the receiving content under its rule. The same capable system can find and test a dependency, or the work can be divided. A separately commissioned judgement needs its own performer and grounds. |
-| Local closure vs hidden gaps | Independent resolved branches should finish, while inaccessible or unindexed surfaces must not become implicit evidence of no impact. |
+| Local closure vs hidden gaps | Finish independent branches. To conclude that there are no other uses in scope, account for what the search might have missed. |
 | Reuse vs changed grounds | Reuse an unaffected result directly; when a consumed premise changes, recheck the needed condition and retain the result if it remains justified. |
 | Common move vs subject authority | Source-to-use discovery is reusable; materiality remains specific to the subject, including any separate evidence, assurance, or release question. |
 | Short account vs recoverability | The result should be usable without a universal impact record, yet another practitioner must be able to reproduce the frame, coverage, direct-use test, and stop. |

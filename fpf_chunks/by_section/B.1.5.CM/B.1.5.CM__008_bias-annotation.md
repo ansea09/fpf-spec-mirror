@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__008_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:6 — Bias-Annotation"
-line_start: 46099
-line_end: 46108
+line_start: 47778
+line_end: 47787
 dependencies:
   - "A.3.1"
   - "B.1.5"

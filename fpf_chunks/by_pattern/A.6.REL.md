@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.REL.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
-line_start: 17544
-line_end: 18018
+line_start: 18387
+line_end: 18867
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -220,17 +220,21 @@ Can you prove a relation held on separate occasions even if no particular pair o
 
 **What counts once?** Fix period, participants and conditions. Apply §4.3 to identify repeat reports. What could each source observe, duplicate or miss (C.2.6 §4.1.1)? Are we counting reported occurrences or all qualifying occurrences?
 
-**Could fewer occurrences explain the evidence?** Find one consistent history or revisit the assumptions. To challenge a minimum of three, look for a history with at most two qualifying occurrences.
+**Could fewer occurrences explain the evidence?** Find one consistent history or revisit the assumptions. For a positive integer minimum `h`, look for a history with at most `h − 1` qualifying occurrences.
 
 * Start with the most restrictive report. For the next one try each possible match to an existing occurrence and a separate occurrence. Allow errors where plausible. Stop on a branch once the evidence forces the minimum however you complete it.
 * Fit matches, omissions and intervening events into one history. For a total, include unreported qualifying occurrences. Pairs can fit separately yet conflict together. On contradiction return to the last choice with an alternative. §5.1.1 can rule out many histories at once.
 * One complete history below the minimum defeats the guarantee. Ruling them all out proves it. To establish a shortfall, reverse the question. Could any consistent history reach the minimum, including occurrences the reports may have missed?
 
-**Can you list the matches?** Suppose each report concerns one qualifying occurrence. List its possible matches. Can fewer occurrences than required cover every list? If no two cover them all, for example, the reports require at least three.
+**Can you list the matches?** Suppose each report concerns one qualifying occurrence. List its possible matches. For a count of the occurrences reported, how few distinct matches could explain all the reports?
 
 With a finite list of possible matches per report, take a report with the fewest remaining alternatives. Try each match in turn and set aside the reports the chosen occurrence can also explain, where matching is independent. To challenge a lower limit of `h`, stop a branch once `h − 1` occurrences leave any report uncovered. This search needs no list of arbitrary unreported events. A claim that the actual total fell short needs separate grounds limiting what could have gone unreported.
 
-A covering choice suffices if the occurrences can coexist and reports can be matched independently. Otherwise test them jointly. For example, one clock correction must work for all reports sharing that error. For a total include other occurrences required by the evidence.
+A covering choice suffices if the occurrences can coexist and reports can be matched independently. Otherwise test them jointly. For a total include other occurrences required by the evidence.
+
+**How many had happened by the decision?** Identify the event that makes each occurrence count. In each proposed history give every report of the same event the same event time. [One clock correction must work throughout the period it covers](https://fpf.tools/C.27.TA:4.4). Try placing fewer than the required number by the deadline and all the rest after it. For a total, include events the evidence requires even where nobody reported them.
+
+If there are exactly `n` qualifying occurrences over the period, find the largest number `d` that could fall after the deadline **together**. At least `n − d` had happened by then. A history realising `d` establishes that this is the most we can guarantee. If the total is uncertain but always finite, make the subtraction for each possible total separately and take the smallest result. A later observation can settle that count. [What could the chooser already tell](https://fpf.tools/A.6.REL:5.1.1)? For that question use only what reached the chooser and was available at the choice.
 
 **What could change the finding?** If both answers remain possible, compare a history on each side. Which record could distinguish them? What would each entry settle across all remaining histories? When a rule changes, revisit what excluded the smaller count. Before relying on totals after withdrawals, establish who can match a notice to the occurrence counted (C.29.1 §4.4.2). A new trial can add an occasion. Only evidence about an earlier one can establish what happened then (A.15.1 §5.4, E.23 §4.1a).
 
@@ -357,7 +361,9 @@ A maintenance planner checks the roster once per shift for three days. How many 
 
 **Change what counts.** If the planner needs evidence of two completed inspections, look for the work performed on each occasion (A.15.1). Two assignments alone leave that question open.
 
-**For other relations.** Keep the rule that separates occurrences and the evidence that ruled out a smaller number. When the requirement changes, check which of those grounds still apply before arranging new work.
+**How many by Tuesday?** Suppose only B and C survive, with both breaks confirmed. For this count use the time of the roster check for each reported assignment. A new finding establishes that the extracts concern different roster checks. Each could concern Wednesday. At most one can do so. Of the two assignments described, at least one was in force by Tuesday’s check. B on Wednesday and C on Monday show why we cannot promise two. A manager deciding on Tuesday had no information about the assignments then. Receiving both extracts and the new finding on Thursday establishes the earlier minimum. It cannot establish that the manager could rely on it on Tuesday. With both extracts but without the new finding, both could still refer to Wednesday (§4.2.1).
+
+**For other relations.** Keep the rule that separates occurrences and the evidence that ruled out a smaller number. When the decision calls for a different count, check which of those grounds still apply before arranging new work.
 
 #### A.6.REL:5.2 - Hypothetical installed-part boundary
 
@@ -477,7 +483,7 @@ This pattern uses these sources to test whether the selected ontological distinc
 
 [Bienvenu and colleagues, *Recent Advances in Logic-Based Entity Resolution* (2025), §1](https://sigmodrecord.org/publications/sigmodRecord/2509/pdfs/03_Principles_Bienvenu.pdf) distinguish matches that hold in some or all of a chosen set of solutions. When judging a history, check that the alternatives cover what the evidence permits. A preference for merging records can leave out a possible repetition.
 
-[Kostylev and Reutter, *Answering Counting Aggregate Queries over Ontologies of the DL-Lite Family* (2013), §3.2, Definition 3](https://cdn.aaai.org/ojs/8646/8646-13-12174-1-2-20201228.pdf) give a lower bound that holds across models. Section 4.2.1 uses this idea for histories of relation occurrences. The subject pattern supplies the identity rule that tells us what to count.
+[Kostylev and Reutter, *Answering Counting Aggregate Queries over Ontologies of the DL-Lite Family* (2013), §3.2, Definition 3](https://cdn.aaai.org/ojs/8646/8646-13-12174-1-2-20201228.pdf) give a lower bound that holds across models. Adapt the bound in §4.2.1 to histories under the subject's identity rule. Counting only the occurrences we can identify individually can give too low a guarantee. The joint timing test in §5.1.1 settles a minimum without locating either occurrence. Recheck it when the grounds for distinguishing the occurrences change.
 
 ### A.6.REL:12 - Relations
 

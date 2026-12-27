@@ -6,12 +6,12 @@ section_id: "A.6.2:4"
 section_title: "Solution — define one local arrow discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.2/A.6.2__005_solution-define-one-local-arrow-discipline.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
   - "A.6.2:4 — Solution — define one local arrow discipline"
-line_start: 19278
-line_end: 19472
+line_start: 20164
+line_end: 20358
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -153,7 +153,7 @@ An EFEM arrow may omit claims or conservatively reorganize and re-express them. 
 
 **When does a rewrite preserve a decision?** Suppose X and Y describe the same check and each gives a definite pass or fail for every case under discussion. Try to construct a case that passes under Y and fails under X. Then look for a case that passes under X and fails under Y. The two rules agree on a range exactly when that range excludes both kinds of disagreement. For the narrower promise that every case passing under Y would pass under X, only the first kind defeats the promise.
 
-Does the description in X rule out those cases, or do you rely on a restriction elsewhere? Establish what enforces the restriction for the intended use. Even if the descriptions stay the same, a different generator may send a case that the original generator excluded (§5.1). For execution, ask separately what the checker can observe. If the checker will receive less information, look for cases that now look alike to the checker but require opposite decisions (C.29.1 §4.4).
+Does the description in X rule out those cases, or do you rely on a restriction elsewhere? Establish what enforces the restriction for the intended use. Even if the descriptions stay the same, a different generator may send a case that the original generator excluded (§5.1). For execution, ask separately what the checker can observe. If the checker will receive less information, look for cases that now look alike to the checker but require opposite decisions (C.29.1 §4.4). For several acceptable responses, [derive what the recipient must still be able to choose](https://fpf.tools/A.6.3:4.1).
 
 A separately obtaining edition, provenance, evidence, or status relation remains outside episteme identity. If the arrow family compares such a relation across X and Y, name the predicate and participants on each side. The arrow records that comparison; it does not create or update the relation. If Y asserts the relation, that assertion is identity-bearing `content_Y` and must pass the same source-to-result trace as every other assertion.
 

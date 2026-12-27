@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
-line_start: 31776
-line_end: 32423
+line_start: 33102
+line_end: 33749
 dependencies:
   - "A.1"
   - "A.10"
@@ -637,8 +637,8 @@ These checks tell the reader which description, assignment, criterion, evaluatio
 
 ### A.15.1:12 - Existing work-log repair applications
 
-1. **Recover the performances.** Apply §§4.0–4.1 to each candidate action (A.1:4.2). Establish its performers, enacted Method, extent and containment from facts about the performance. Compare histories across entries (§5.4). For example, suppose `n` reports cover the inspections in question. Each covers `p` distinct inspections and each inspection appears in `q > 0` reports. Counting these pairs both ways gives `n × p / q` inspections. To revisit one, find which reports cover it.
-2. **What did each order require?** For example, two clients may each accept the result of one inspection (§4.6, A.6.C:4.1). If the orders require separate inspections, find both performances. For a claim of performance under an assignment, establish the F.6 attribution separately for each pairing.
+1. **Recover the performances.** Apply §§4.0–4.1 to each candidate action (A.1:4.2). Establish its performers, enacted Method, extent and containment from facts about the performance. Compare histories across entries (§5.4). [Check which performances could have escaped the records](https://fpf.tools/A.6:4.1.1). To infer a count, count the same pairs of reports and performances from both sides. This requires a known coverage rule. Suppose `n` reports cover the inspections in question. Each covers `p` distinct inspections and each inspection appears in `q > 0` reports. Counting these pairs both ways gives `n × p / q` inspections. To revisit one, find which reports cover it.
+2. **What did each order require?** Identify the result or performance owed under each order. [Fit the proposed matches together](https://fpf.tools/A.15.2:4.5) before counting fulfilled orders. For example, two clients may each accept the result of one inspection (§4.6, A.6.C:4.1). If the orders require separate inspections, find both performances. For a claim of performance under an assignment, establish the F.6 attribution separately for each pairing.
 3. **Resolve ambiguous boundaries.** When several segmentations remain defensible, recover the applicable `workContinuityPolicyRef` and its criterion for this use, reference scheme, scope and window (§4.2 item 8, §§5.4–5.5). Leave the grouping open if the criterion or its applicability is missing.
 4. **What kind of part?** Keep a time interval or aspect with its subject or C.27.TA. Test each proposed Work part for admission in its own right. Then apply the §4.1a tests for a proper temporal sub-occurrence (`TemporalPartOf_work`), an event-bounded episode (`EpisodeOf_work`) or a performed constituent (`OperationalPartOf_work`). Recover Method factors separately.
 5. **Is the part needed?** Use §5.1 for current and later uses. A relation, evidence or telemetry slice may suffice.

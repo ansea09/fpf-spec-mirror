@@ -6,12 +6,12 @@ section_id: "C.40.NU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:5 — Archetypal Grounding"
-line_start: 97152
-line_end: 97181
+line_start: 104767
+line_end: 104802
 dependencies:
   - "C.17"
   - "C.18"
@@ -37,13 +37,19 @@ A first search finds three products with similar advertised functions. To look f
 
 The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. Ask shift staff which exceptions they miss and what support and attention they can count on.
 
-The team stops widening within its allowance because receiver inquiry can now distinguish the two leads more usefully than another product search. It records that non-office accessibility uses were not explored. The next question—whether either receiver identifies a consequential unmet contribution—is the `C.40.PC` problem/contribution inquiry, unless an adequate existing account already answers it. Its answer can qualify, narrow, or reject the hypothesis. A positive answer alone establishes neither a feasible direction nor a commitment; rejection concerns this use, not every possible use of the technology.
+Before discussing products, the engineer and the shift lead each try the aims separately (§4.2). To recover evidence quickly the engineer proposes an index of claims. To keep review independent, the shift lead suggests letting reviewers follow the original records even if the index fails. Can the unit give reviewers that access without exposing other clients’ records? A restricted set of original reports might be enough if it includes every relevant test. Check its coverage before relying on the combination.
+
+Both a search of the report and the proposed index find the test on every package tried. Might the index rely on the wording of the claim staying the same (§4.4)? The team finds that the index points from the exact heading to a test number. The report also gives that number in the text. In a permitted trial an engineer rephrases just the heading. The old index now misses the test. The engineer can still follow the number. Who could keep the index current when a heading changes?
+
+Turn the comparison round. In two archives the headings have always stayed the same and the index works equally well. Does either archive allow the engineer to recover the link from the report alone? Only one retains the test number there. Without the index the engineer can follow the number in that archive. In the other, the team still has to find a way to recover the link. Whether the link supports the claim is a further question.
+
+The next choice depends on what the engineer and the shift staff need (C.40.PC). The team stops the product search. It leaves uses outside the office unexamined.
 
 #### C.40.NU:5.2 - A person searches contributions, not course names
 
 Mira has four months to explore a next contribution in engineering Work. She contrasts evidence review, where the receiver needs unsupported claim-to-test links found, with interface coordination, where specialists need incompatible assumptions surfaced. Reading technical documents occurs in both; their receiving results differ.
 
-She also varies support. For evidence review, permitted examples exist but representative capability and transfer evidence are missing. For coordination, access to participants and competent feedback are not established. The two leads retain different missing premises. For a request to suggest one possibility, either lead can suffice. If asked to compare them, Mira should supply the comparison or report what prevents it. To decide whether to seek extra evidence, weigh the difference it could make against the work of obtaining and using it (A.15.9 and C.11.DUA). A course catalogue may suggest a resource, but cannot merge the contributions or fill either gap. If Mira is exploring possibilities for herself, she can stop here without engaging an adviser.
+Mira can access examples of evidence review. She still needs a way to judge how well she could do the work. For coordination she has yet to find specialists who could take part and give feedback. No choice of course settles either question.
 
 #### C.40.NU:5.3 - An adequate facility set is reused
 
@@ -53,7 +59,7 @@ A facility team already has current manual-repair, sensor-replacement, and chang
 
 A constructed workshop has permission to examine four records and an available sorting operation. The records are ordered by job: A starts at 09:00 and finishes at 09:08; B starts at 09:03 and finishes at 09:07. No future service or customer has been selected. A five-minute exploration can ask what a chronological view exposes.
 
-Sorting by time produces A-start, B-start, B-finish, A-finish. The view makes a four-minute overlap visible. Keep the view and its sorting rule for the next question: could seeing overlapping jobs help someone coordinate the workshop? C.40.PC can investigate that possible receiving use. The overlap alone establishes neither a coordination problem nor competition for one resource.
+Sorting by time produces A-start, B-start, B-finish, A-finish. Under §4.2 the view makes a four-minute overlap visible. Keep the view and its sorting rule for the next question: could seeing overlapping jobs help someone coordinate the workshop? C.40.PC can investigate that possible receiving use. The overlap alone establishes neither a coordination problem nor competition for one resource.
 
 If the workshop already has an adequate view and no worthwhile further question emerges, stop this branch. The examined result remains a local answer; no opportunity account or service proposal is needed to complete it.
 

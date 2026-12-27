@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `891e266e252832781c8ffc078cddff0eb0a77958`
+Commit SHA: `b3afa1ddf451abe2dcc66e17bc6af88a787ced43`
 
 Chunking method: `pattern-aware`
 
-Patterns: `417`
+Patterns: `436`
 
 ## Patterns
 
@@ -52,6 +52,7 @@ Patterns: `417`
 - [A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description](by_pattern/A.6.RSIG.md)
 - [A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)](by_pattern/A.6.B.md)
 - [A.6.C — Contract Unpacking for Boundaries](by_pattern/A.6.C.md)
+- [A.6.RO — Choose Which Reporting Options to Offer Together](by_pattern/A.6.RO.md)
 - [A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed](by_pattern/A.6.REL.md)
 - [A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme](by_pattern/A.6.0.md)
 - [A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration](by_pattern/A.6.1.md)
@@ -61,6 +62,7 @@ Patterns: `417`
 - [A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression](by_pattern/A.6.3.CR.md)
 - [A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern](by_pattern/A.6.3.RT.md)
 - [A.6.3.RT.OE — Construct an Operative Expression](by_pattern/A.6.3.RT.OE.md)
+- [A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning](by_pattern/A.6.3.RT.OE.LR.md)
 - [A.6.3.NAR — Structure-to-Narrative Rendering](by_pattern/A.6.3.NAR.md)
 - [A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities](by_pattern/A.6.4.md)
 - [A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims](by_pattern/A.6.P.md)
@@ -154,6 +156,7 @@ Patterns: `417`
 - [B.5.WN — Develop Lines of Thought with Notes](by_pattern/B.5.WN.md)
 - [B.5.MPC — Connect Physical, Mathematical and Computational Reasoning](by_pattern/B.5.MPC.md)
 - [B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection](by_pattern/B.5.MPC.R.md)
+- [B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect](by_pattern/B.5.MPC.IC.md)
 - [B.5.RC — Recover a Construction from Its Description](by_pattern/B.5.RC.md)
 - [B.5.RA — Recover an Argument for Use](by_pattern/B.5.RA.md)
 - [B.5.RR — Revise Reasoning After a Premise or Question Changes](by_pattern/B.5.RR.md)
@@ -222,12 +225,14 @@ Patterns: `417`
 - [C.26.1 — Probe-Coupled Boundary Interaction](by_pattern/C.26.1.md)
 - [C.26.2 — Enacted Distributed State Evidence](by_pattern/C.26.2.md)
 - [C.26.3 — Viability-Envelope Boundary Regulation](by_pattern/C.26.3.md)
+- [C.26.3.OR — Choose Observations and Responses within a Shared Reserve](by_pattern/C.26.3.OR.md)
 - [C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change](by_pattern/C.27.md)
 - [C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness](by_pattern/C.27.TA.md)
 - [C.27.RTA — Relate the Timing of Work across a System and Its Creators](by_pattern/C.27.RTA.md)
 - [C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability](by_pattern/C.28.md)
 - [C.28.CM — Construct and Challenge a Causal Model](by_pattern/C.28.CM.md)
 - [C.28.MR — Derive an Intervention Consequence by Mechanism Replacement](by_pattern/C.28.MR.md)
+- [C.28.IE — Intervene and Keep the Evidence Needed Later](by_pattern/C.28.IE.md)
 - [C.29 — Mathematical Lens Use](by_pattern/C.29.md)
 - [C.29.1 — Mathematical Result Transfer](by_pattern/C.29.1.md)
 - [C.29.2 — Computational Formulation](by_pattern/C.29.2.md)
@@ -245,6 +250,7 @@ Patterns: `417`
 - [C.30.TFS-REL — Use Transformation-Flow Structures and Networks in Architecture](by_pattern/C.30.TFS-REL.md)
 - [C.31 — Modularity and Reusable Structure Characteristics](by_pattern/C.31.md)
 - [C.31.RSA — Reusable Structure Accounting](by_pattern/C.31.RSA.md)
+- [C.31.IA — Group Changes for Independent Adoption](by_pattern/C.31.IA.md)
 - [C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)](by_pattern/C.31.ASAP.md)
 - [C.32 — Architecture Candidate Synthesis](by_pattern/C.32.md)
 - [C.32.LCA — Construct and Compare a Control Architecture](by_pattern/C.32.LCA.md)
@@ -255,7 +261,9 @@ Patterns: `417`
 - [C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence](by_pattern/C.32.CONWAY.md)
 - [C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals](by_pattern/C.32.MLAO.md)
 - [C.32.MWA — Synthesize an Architecture Account of Methods and Their Use](by_pattern/C.32.MWA.md)
+- [C.32.MWA.RL — Choose Which Changes to Release Together](by_pattern/C.32.MWA.RL.md)
 - [C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements](by_pattern/C.32.MWA.PP.md)
+- [C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene](by_pattern/C.32.MWA.TR.md)
 - [C.32.FAIL — Architecture Failure Recognition and Repair](by_pattern/C.32.FAIL.md)
 - [C.32.PAD — Project Architecture Decision After Candidate Synthesis](by_pattern/C.32.PAD.md)
 - [C.32.ADR — Architecture Decision Record Projection](by_pattern/C.32.ADR.md)
@@ -268,9 +276,14 @@ Patterns: `417`
 - [C.37.MP — Maintain a Method Representation Profile](by_pattern/C.37.MP.md)
 - [C.37.CF — Compare Content and Form Changes](by_pattern/C.37.CF.md)
 - [C.37.MM — Coordinate Related Models for Use and Handover](by_pattern/C.37.MM.md)
+- [C.37.MM.IE — Design Independent Edits through Related Views](by_pattern/C.37.MM.IE.md)
 - [C.38 — Construct Comparable Ways to Obtain One Result](by_pattern/C.38.md)
 - [C.39 — Find and Develop a Way to Obtain a Result](by_pattern/C.39.md)
+- [C.39.INV — Invent a Method](by_pattern/C.39.INV.md)
+- [C.39.PAR — Change How You Devise Methods](by_pattern/C.39.PAR.md)
+- [C.39.SC — Track Structural Coordinates in Reasoning](by_pattern/C.39.SC.md)
 - [C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices](by_pattern/C.39.SMS.md)
+- [C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach](by_pattern/C.39.SMS.MP.md)
 - [C.39.SQ — Evaluate and Improve a Synthesis](by_pattern/C.39.SQ.md)
 - [C.39.QR — Return Results to the Original Question](by_pattern/C.39.QR.md)
 - [C.39.WA — Develop an Account of the Whole Subject](by_pattern/C.39.WA.md)
@@ -296,6 +309,8 @@ Patterns: `417`
 - [C.40.RQ — Requalify Changed Opportunities](by_pattern/C.40.RQ.md)
 - [C.40.OD — Construct and Continue Open-Ended Development](by_pattern/C.40.OD.md)
 - [C.40.JD — Develop a Way, Its Holder and Its Provision Together](by_pattern/C.40.JD.md)
+- [C.40.LG — Establish What Learning Would Add](by_pattern/C.40.LG.md)
+- [C.40.EV — Explain and Shape Evolvability](by_pattern/C.40.EV.md)
 - [C.40.NP — Continue from a Result to New Attainable Problems](by_pattern/C.40.NP.md)
 - [C.41 — Select Checklist Questions for a Work Result](by_pattern/C.41.md)
 - [C.41.TF — Construct a Checklist Template That Preserves Its Questions](by_pattern/C.41.TF.md)
@@ -304,8 +319,11 @@ Patterns: `417`
 - [C.41.SR — Reconcile Checklist Results Across Shared Work](by_pattern/C.41.SR.md)
 - [C.41.QC — Qualify Checklist Criteria and Checking Means](by_pattern/C.41.QC.md)
 - [C.42 — Reduce Work While Preserving the Needed Result](by_pattern/C.42.md)
-- [C.43 — Connect Observation, Choice and Action in Control](by_pattern/C.43.md)
+- [C.43 — Control a Process: Coordinate Planning and Correction](by_pattern/C.43.md)
+- [C.43.EX — Explain a Control Response](by_pattern/C.43.EX.md)
+- [C.43.CT — Keep Control through a Change of Controller](by_pattern/C.43.CT.md)
 - [C.44 — Engineer Attention Control for Work with Multiple Demands](by_pattern/C.44.md)
+- [C.44.BR — Decide What Can Wait Until You Return](by_pattern/C.44.BR.md)
 - [C.45 — Design How Signs Guide Thought and Action](by_pattern/C.45.md)
 - [C.46 — Choose and Revise Help by What It Makes Possible](by_pattern/C.46.md)
 - [C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action](by_pattern/C.36.P.md)
@@ -317,6 +335,7 @@ Patterns: `417`
 - [D.4 — Ethical Mediation and Decision Use](by_pattern/D.4.md)
 - [D.5 — Bias Audit and Ethical Assurance](by_pattern/D.5.md)
 - [D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work](by_pattern/D.6.md)
+- [D.7 — Design a Service That Protects Those at Risk](by_pattern/D.7.md)
 - [E.1 — Vision & Mission](by_pattern/E.1.md)
 - [E.2 — FPF's Eleven Pillars and Bitter-Lesson Preference (BLP)](by_pattern/E.2.md)
 - [E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)](by_pattern/E.2.DA.md)

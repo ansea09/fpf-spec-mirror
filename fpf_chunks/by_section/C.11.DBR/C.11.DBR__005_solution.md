@@ -6,12 +6,12 @@ section_id: "C.11.DBR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:4 — Solution"
-line_start: 61343
-line_end: 61399
+line_start: 63746
+line_end: 63806
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -43,7 +43,11 @@ Establish what was observed, where, when and under which conditions, and what in
 
 Compare the later result with the recovered basis at the same relevant subject, configuration, population, measure and horizon. For each difference in conditions, ask whether a justified transformation makes comparison possible, whether the earlier claim simply concerns another use, or whether the comparison remains unresolved. A weekly total and a per-case rate, for example, answer different questions until volume and scope are aligned.
 
-Apply the condition that matters to this decision. It may be a threshold, a change in preference, lost feasibility, a violated assumption or an agreed condition for return. One occurrence can defeat a guarantee over the whole population. For a forecast establish how the observation bears on future occurrences. If the original basis contains no applicable criterion, recover what the current use requires; do not silently invent a retrospective threshold and attribute it to the old chooser.
+Apply the condition that matters to this decision. One established violation within scope refutes the claim that the requirement holds throughout that scope. For a forecast, how did the observed cases enter the record? What supports using them to predict future occurrences under the expected conditions? Recover which action the forecast assumed. **Did the forecast change that action?** Trace what the proposal, warning or decision had already set in motion and compare the actual course with the one assumed. An outcome under the revised plan can test a prediction for that plan. To test a premise shared by both plans, identify an implication that still follows under the revision and compare it with the observation. Where the original prediction concerns only the abandoned course, its outcome remains unobserved ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1), [C.28.CM §4.6.1](https://fpf.tools/C.28.CM:4.6.1)).
+
+For a continuing choice, recompute feasibility or preference with the supported changes carried through **all** the alternatives that depend on them. Compare with the prior requirement or agreed condition for return. If none applies, obtain what the current use requires. Keep a new criterion distinct from the one the original chooser used.
+
+**Before discarding evidence**, consider the revisions the recipient will have to make. Consider the possible courses up to the new decision. Group together those that would leave the recipient with the same information, even if different changes had occurred. Which responses would be acceptable throughout a group? Where the recipient can freely choose one such response for each group, this information suffices. Where none exists for a group, every choice for it can fail. To see what to preserve now or recover in time, compare the conditions that rule out each response. Seek observations that separate the courses into groups with a common response ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)).
 
 The comparison has three useful outcomes:
 
@@ -57,7 +61,7 @@ These are findings about the named use. A large numerical difference can leave a
 
 #### C.11.DBR:4.3 - Bound what changes and preserve the rest
 
-From the changed premise follow each established dependency that matters to the present question, through intermediate conclusions to the decisions that used them. Stop where no further conclusion could change. A link or citation suggests where to look.
+From the changed premise follow each established dependency through intermediate conclusions to the decisions that used them. Where several branches meet, carry their changes through together. One surviving justification can preserve a conclusion when another fails. If each of two changes removes a different justification, checking them separately can miss the loss of both. Stop following a branch where what the next decision needs still holds on adequate grounds. If the recipient needs the reason itself, an unchanged recommendation alone cannot end that inquiry.
 
 State the inspected boundary. Retain decisions and claims whose independent grounds and conditions remain satisfied. Leave an uninspected branch uninspected rather than declaring it unaffected. This reconsideration is bounded by the receiving question; A.10.1 owns unknown-receiver discovery after source change.
 

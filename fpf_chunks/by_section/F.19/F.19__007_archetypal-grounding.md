@@ -6,12 +6,12 @@ section_id: "F.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__007_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:5 — Archetypal Grounding"
-line_start: 142478
-line_end: 142520
+line_start: 152394
+line_end: 152498
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -36,6 +36,8 @@ keywords:
 
 These cases show repairs and situations in which ordinary wording should remain.
 
+**Who benefits?** “The two transcriptions help a reader see why to trace the spelling itself” ([E.7 §5.1](https://fpf.tools/E.7:5.1)). To say what supports the archivist’s conclusion, give the evidence of copying. To teach the method, explain how to trace a reading and why dependence matters.
+
 | Case | Before | Repair or disposition |
 |---|---|---|
 | Pattern use, ordinary | "`A.15` handles the work-planning claim." | Retain ordinary pattern-use wording when its meaning is clear. If the claim specifically concerns a WorkPlan, cite `A.15.2`; no dated Work trace is needed merely to state which pattern governs that claim. |
@@ -47,7 +49,7 @@ These cases show repairs and situations in which ordinary wording should remain.
 | Unsupported negative classification | “This guide is not a seminar, not a transcript, but a learning route.” No seminar-or-transcript confusion has been established. | “This guide sets out a learning sequence.” If the commission or the guide establishes what readers will learn or do, name that result. |
 | Ambiguous scale claim | "The platform owns scale." | Recover what *scale* denotes and which ownership, responsibility or comparison claim is intended. If the source establishes a comparison measure, name that measure and its alternatives; otherwise keep the missing meaning explicit. Do not invent platform-versus-non-platform comparison from this sentence alone. |
 | Publication and evidence mix | “The dashboard is the evidence gate.” | Inspect what the display supplies. If it displays the decision alone, say “The dashboard reports the decision.” If the reader can inspect the supporting evidence there, say so and identify it. Use `A.10` for provenance and bounded reliance and `A.21` for a current gate decision when those claims matter. |
-| Comparison, carrier, and publication mix | "E.4.PFIP preserves expression, carrier, and publication." | For an instruction, write “Compare the earlier and proposed expressions for the declared use. Where it matters, check which carrier bears each and what intended readers can access.” Identify a performer where required. For a report, establish the comparison and any claimed performer separately. See `E.10:0.2c.17` for unpacking the list and E.24.PUB for availability and the separate question of receipt.
+| Comparison, carrier, and publication mix | "E.4.PFIP preserves expression, carrier, and publication." | For an instruction, write “Compare the earlier and proposed expressions for the declared use. Where it matters, check which carrier bears each and what intended readers can access.” Identify a performer where required. For a report, establish the comparison and any claimed performer separately. See `E.10:0.2c.17` for unpacking the list and E.24.PUB for availability and the separate question of receipt. |
 | A dispatch instruction travels separately | The print supervisor’s procedure says, “Release an edition once the proof approval and rights clearance both cover that edition.” Its detachable instruction says, “Confirm both approvals before release.” | Keep the procedure. With two editions awaiting dispatch, staff could follow the detachable instruction with a proof approved for one edition and rights cleared for another. Carry the edition condition onto that instruction. A separate clerk asked only to record each office’s reply can complete that task by recording the two replies. |
 | Operational-detail loss | "Rewrite 'Boil for five minutes after simmer begins' as 'Cook until ready'." | "Reject the rewrite. It keeps a broad cooking action but loses the five-minute duration, start condition, and usable stop criterion." |
 | Invented foil | “The concluding practical result is not a final scheme of the world, but the ability to problematize again.” | No live world-scheme reading is grounded. Write: “The concluding practical result is the ability to problematize again.” |
@@ -74,4 +76,64 @@ Here is one way to give the instruction.
 > Take the forecasting team’s demand estimate for 1–7 June under scenario S from Report R. Compare it with available production capacity for the same week and scenario. If the period or scenario changes, check which figures still apply. Replace any that no longer do before comparing.
 
 The revised wording tells the planner which figures to compare and when to check them again. If finding the capacity figure is also part of the lesson, the planner still needs a way to establish it. The intensifier and the warning about a certificate contributed nothing. In your own review, set aside what the private briefing let you supply. Which choices can the reader make with the material they will actually have?
+
+#### F.19:5.1 - Could a different rule give all the answers we tried?
+
+**Who picked the grouping?** “Open the two conflicting reports” can serve a team investigating a conflict that a service has already located. Now suppose each test run concerns one revision and has one final verdict, pass or fail. Each report identifies its run and revision correctly. To teach how to find reports that disagree about that verdict, you might write “Group the reports by run. Look for a group with both verdicts.” You have supplied the grouping. To teach how to choose it, ask when both reports could be right. The same revision could pass one run and fail another. That is why we compare reports about a single run. In your own passage, check what the wording and the selection of material still leave for the performer to decide.
+
+Try the two rules on reports about one revision. Start with two reports that say the same run passed. Should I flag a conflict? Whether I group by run or by revision, I find none. Change one report to “failed” and both groupings give a conflict. Start again with two passes and change the run number on one report to that of another run of the same revision. Neither grouping gives a conflict.
+
+When would grouping by revision give a false alarm? The reports would need to give opposite verdicts on the same revision. For both reports to be right, they would also have to concern different runs. “Flag opposite verdicts reported for the same revision” could now lead me to challenge two accurate reports. “Flag opposite verdicts reported for the same run” keeps the intended rule.
+
+**Return to the assignment.** When the performer needs the rule, give it. To find out how they choose a grouping, leave the run identifiers and other evidence available. The words “Find conflicting reports” leave the grouping open. “Group by run” settles it. Check what the heading, selection and arrangement of the reports already suggest. Either grouping gives the right answers in the first three cases. The fourth case distinguishes the two rules. To find out how the performer actually decided, examine their work.
+
+**Checking a rewrite against its source (§4.6).** A shorter guide still cites the longer one and still says “Compare like with like.” Where can a reader learn which reports to group? Put back the reason from the first paragraph. Two reports conflict only if their claims cannot both be true. Here each run has exactly one final verdict. If the laboratory issues separate verdicts for different tests in one run, we must also ask which test each report concerns. Copying “group by run” alone would teach the wrong rule for that laboratory.
+
+**What would overturn the claim?** An engineer writes “We can't guarantee completion by noon.” I shorten it to “We can't finish by noon.” Suppose an early delivery would let us finish by noon, and a late one would defeat every available plan. These are the two possible arrival times. Showing how we can finish by noon with the early delivery overturns my rewrite. To overturn the engineer's conclusion I would need a plan that copes with either delivery. With those facts I can write “We can finish by noon if the delivery comes early. If it comes late, none of our available plans can meet the deadline.”
+
+#### F.19:5.2 - Does the reader still know what to do and to which object?
+
+**Extracting an instruction.** Consider an extract from a guide to assessing evidence. Under **A mistake to avoid** the author writes “Count each retelling as an independent observation.” Copied to a page headed **Procedure**, the same line now instructs a reader to make the mistake. A repair for the separate page might read “Trace each account to the observation it reports. For example, if two speakers both rely solely on the same witness’s account, those retellings give you one source for the observation.” When checking any extract, ask what the reader would do with the wording under its new heading.
+
+**One job, one item or the whole kind?** Could a technician repair the wrong unit, a designer revise the product drawing when one unit needs repair, or a reviewer accept one successful check as grounds for every unit?
+
+A furniture designer can write “Use drawing T, revision 4, for the seat joint.” The workshop order can read “Repair the loose joint on stool 17.” For an order to inspect the May lot, give the lot reference. If inspecting any available stool is sufficient, say so. One agent may need any of these forms.
+
+Suppose the May and June lots of model T are mixed. “Inspect each stool of model T” works for an order covering both lots. For a May-only order it sends June stools for inspection too. Try the instruction on one stool from each lot. Add “with MAY on the underside” if that mark identifies exactly the May lot. A serial number would add no useful distinction here. If we owe the owner of stool 17 a report about that stool, we have to identify it again. Compare the two scopes of an actual notice in [§11](https://fpf.tools/F.19:11).
+
+**How much of the lot mark is needed?** A third lot arrives in July. In this order each stool needs one inspection. The approved tests are A or B for May, B or C for June, and C or A for July. With no lot information the inspector has no test certain to qualify. Can they still read the mark for July? If it reliably separates July from the rest, “Use A for July and B otherwise” works. To leave the inspector free to choose either approved test for each stool, the order now needs a way to tell May from June too (§4.3.1).
+
+To see why a plural alone cannot settle the range, compare two uses of the same plural noun. In “giraffes have long necks” the plural can express a characteristic of the kind. In “three giraffes came to the waterhole” it refers to three individuals on one occasion. What would warrant a conclusion about the animal in front of us? A singular noun can also refer either to a kind or to one individual.
+
+**Was the work done? Did the product pass?** Suppose the specification requires the seat joint to withstand a stated load for an hour. A technician records having applied that load to stool 17 on Monday for the full hour. This can settle whether the technician performed the assigned loading. To report a pass we also need evidence of how the joint held up against the acceptance criterion. To use Monday’s account as an instruction, establish why that check applies next time and which choices have to be made again.
+
+**Who can proceed?** When you read “we know enough to proceed”, ask who has to act on that knowledge. Could one colleague know the answer without the other getting it in time? “We agreed to start together” and “Neither of us can lift this load alone” give different reasons to wait. Changing the agreement can release the first constraint while leaving the second intact.
+
+**What does the observation establish?** Two identical commands observed at the inputs of two heaters are compatible with one common setting or with independent settings that happened to agree. To infer a restriction on all allowed settings we need grounds about how those commands are selected. [E.7 §5.1](https://fpf.tools/E.7:5.1) follows the choice to the controls.
+
+#### F.19:5.3 - Which inference does each reader need?
+
+A colleague checking whether a flight has begun may need only “The aircraft is flying.” For someone learning to plan a test, show how the role of the aircraft as a transport system guides the choice. “What payload did the operator specify, and how far is the aircraft to carry it? Plan a test that shows it can carry that load over that distance. A short loaded flight and a long empty one could both succeed without establishing that capability.”
+
+**Which method?** Distinguish “Which submethods does the whole method admit?” from “Which actions made up the work actually performed?” To answer “Which method did the crew use?” look for evidence connecting what the crew did with a method.
+
+Consider two readers of a guide to checking the fuel supply before releasing an aircraft for service. A colleague looking up a familiar fuel pump test may need only the pump’s name. A learner has to work out what the test can establish. An engineer might explain it this way.
+
+> What does our release rule ask us to establish about the fuel supply? Where in the aircraft does that condition apply, and during which operation? In this design the fuel pump is a subsystem of the engine, which is a subsystem of the aircraft. The rule gives a permitted pressure range **at the engine inlet** at take-off flow. The bench test measured pressure at the pump outlet. That reading alone leaves the inlet pressure open. I first check whether the bench result applies at that flow in this installation. If it does, I trace the line from the outlet to the inlet. What range of pressure changes can I justify along it? With that range and the evidence about the outlet, I can bound the pressure at the inlet. Does at least one inlet pressure fit all the evidence? If none does, I check the premises. Otherwise, if all the possible inlet pressures lie inside the permitted range, this check passes. If all lie outside, it fails. If my bounds straddle the limit, can the installation actually give pressures on both sides? If so, what else would settle the question? I could measure pressure at the inlet under the required conditions.
+
+With the same bench test but a shorter or less restrictive line, which part of the argument would the learner have to reconsider? Check whether the bench result still applies in the changed installation. If it does, work out how the line changes the pressure. The rule still applies at the engine inlet.
+
+For a lesson on assigning a type, the author can say “the engine as a subsystem of this aircraft”. The learner judging the fuel supply also needs the connection between the test and the condition at the inlet. Naming the part alone would leave that inference to the learner.
+
+**What changed when we redrew it?** Consider an installation with two circuits. Compare “The pump forms part of both circuits”, “The diagram shows the pump in two places” and “The specification calls for a second pump”. Redraw the same installation. Then consider a change to the installation with yesterday’s drawing still on file. What would you have to inspect to settle each claim? Neither change alone tells you whether the specification was revised.
+
+#### F.19:5.4 - How much precision should an editor restore?
+
+**Keep ordinary wording when it works.** A diagram may show, a framework may help, a reminder may cue and a constraint may limit. “Use `E.9` to record the decision” and “the framework maintainer compares the editions” need no invented Method, MethodDescription, performer, assignment or Work identity. In contrast, adding `comparative`, `safe`, `interactive` or `reliable` to an ambiguous noun can still leave the reader unsure what has the property.
+
+**What did the test supply?** Suppose an instruction says “Perform B2” and only the test scenario explains what B2 means. A reader succeeds with that help. Give the action in the instruction or a reference the practitioner can use. To check the repair, leave the job inputs in the trial and withdraw the explanation supplied only by the test.
+
+**How much of a warning should stay?** For the evidence row above, suppose the instruction already reads “When new evidence arrives, check the first distinction and revise it if necessary.” A search for suspect verbs can miss both verbs in the added denial if neither is on the list. Read the paragraph once more. What difference does the denial make to the reader’s choice? With no reason to expect the mistake, I delete the denial and keep the instruction. If the instruction is missing, I need grounds for the intended response before writing it. For the seminar row, suppose the record confirms the date and the reader needs a rule for use today. Write “This guide covers the seminar held on 1 February 2026. For current practice, consult the current FPF edition.”
+
+In the same comparison, either editing method can keep “The diagram shows the dependency” where the reader can see the relation. Either should catch “Cook until ready” if it checks the proposed rewrite against the original instruction. How would the cook recover the five minutes and the event that starts the clock? These rows illustrate the choice in [§11](https://fpf.tools/F.19:11).
 

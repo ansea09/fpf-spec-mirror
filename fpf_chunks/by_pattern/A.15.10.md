@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.10.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.10 — Resume Work"
-line_start: 35449
-line_end: 35635
+line_start: 36924
+line_end: 37122
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -59,17 +59,21 @@ Restarting can waste work. Picking up the next item can advance a different task
 
 ### A.15.10:4 - Solution
 
-Recover the question, method and results needed to continue. Before acting, check what a delay could put out of reach. Then do the work.
+What were we trying to do? What did we establish, by what method, and what remains open? What could we lose by waiting? Recover enough to make the next choice. Use the result and check what it contributes to the work.
 
 #### A.15.10:4.1 - Decide what could be lost
 
-What could you lose during the pause? Consider the purpose, a condition of the method, an unfinished argument, the location of a result, access or the occasion to return. An open calculation, marked physical arrangement, working document or shared task may already preserve it. Another copy can introduce discrepancies.
+What could you lose during the pause? Consider the purpose, a condition of the method, an unfinished argument, the location of a result, access or the occasion to return. What will the performer be able to recover from the work itself and its surroundings (§5.3)? Another copy can introduce discrepancies.
 
-Leave cheap reconstruction until you return. Prepare now where loss or recovery could be costly. Which later choice would disappear before you need to make it? For example, a service can answer today's query from a shortlist while still holding the rejected offers. Before the service discards them, use the recipient's future question to decide which offers or grounds to retain (A.15.9 §4.3). If the interruption has already happened, start with §4.3.
+Leave cheap reconstruction until you return. Prepare now where loss or recovery could be costly. If you can still choose [when to break off](https://fpf.tools/C.44.BR:4.5), allow for what you would have to redo at each possible break. If the interruption has already happened, start with §4.3.
+
+**What might we have to decide by then?** Look back at a choice already made. Which change of purpose or premise would reopen it? Go back to the point where you ruled something out. If the reason no longer held, what would the next performer have to recover to decide again? What can they still obtain in time and what must you keep now (§5.2)? [One acceptable result](https://fpf.tools/A.15.9:4.3) can require less than restoring the whole choice.
+
+Group the possible courses of the earlier work by what the returning performer will be able to tell from the record and everything else they learn in time. If they must tell what they owe, does the obligation agree throughout each group? If they need a way to proceed, can they choose one that works throughout the group? A continuation may depend on what they learn later. Where the required answer or common way is missing, preserve the missing distinction, make a common continuation possible or ask whoever can change the commitment whether it can be narrowed. Until it changes, the existing commitment stands. When you cannot name the next question yet, look for [connections a later report could make decisive](https://fpf.tools/B.5.WN:4.4).
 
 #### A.15.10:4.2 - Leave a usable return when preparation helps
 
-Preserve the contributions that are at risk:
+Preserve the contributions that are at risk.
 
 - the result being sought and the current question;
 - the method or instruction that governs the unfinished operation, including a condition easily forgotten;
@@ -77,17 +81,17 @@ Preserve the contributions that are at risk:
 - the material needed to continue, and where it can be obtained; and
 - the next useful operation or open choice, together with a cue that will bring the work back when appropriate.
 
-Use the working material. A comment beside a calculation may suffice. Can the performer open and interpret the source it points to? Keep sensitive material in its protected location.
+Use the working material. Can the performer reach the source from the place where the need arises and interpret it in time (§5.3)? Keep sensitive material in its protected location.
 
 Arrange a cue the performer will encounter on reopening, at the relevant event or through an agreed reminder. Noticing the occasion, recalling the intention and knowing whether it was fulfilled can fail separately, even without a pause (A.15.8 §4.2.1).
 
-**What if the expected reply never arrives?** Can you safely switch if the supplier may already have acted or could still act later? For an authorized fallback, work back from the deadline `D`. Allow `a` units of time from starting the check through switching to the fallback and `b` more to complete it. Start the check by `D − a − b`. This suffices if the allowances cover the two successive intervals including delays. If the full sum can be needed at every later start, none of those starts guarantees completion. A clock cue can prompt that check. Silence alone leaves the supplier's actions unknown. If an event can pass between checks, will you still detect it and act in time? [C.44 §4.5](https://fpf.tools/C.44:4.5) gives both time limits.
+**What if the expected reply never arrives?** Can you safely switch if the supplier may already have acted or could still act later? For an authorized fallback, work back from the deadline `D`. Allow `a` units of time from starting the check through switching to the fallback and `b` more to complete it. Start the check by `D − a − b` for completion no later than `D`. This suffices if the allowances cover the two successive intervals including delays. A later start leaves less than the sum. It fails to guarantee completion if that much time can be needed on a single course of events from that start. If the intervals cannot both run that long together, check their possible totals before ruling out a later start. A clock cue can prompt that check. Silence alone leaves the supplier's actions unknown. If an event can pass between checks, will you still detect it and act in time? [C.44 §4.5](https://fpf.tools/C.44:4.5) gives both time limits.
 
 When possible pause where you can distinguish completed from unfinished work. Some boundaries are easier to recover than others. Never delay a necessary interruption to complete a record.
 
 #### A.15.10:4.3 - Reconstruct the working question and method
 
-Recover the purpose and ask whether it still applies. Open the working material, including the operative part of the method if the bookmark or summary omitted it. When in doubt, try completing this thought for yourself or a colleague.
+Recover the purpose and ask whether it still applies. Open the working material, including the operative part of the method if the bookmark or summary omitted it (§5.1). When in doubt, try completing this thought for yourself or a colleague.
 
 > We need this result. Here is the open question and the rule for proceeding. We established this much. This part is still pending.
 
@@ -99,11 +103,11 @@ An intention, a choice and its execution support different claims. Repeating a s
 
 Which premise could have changed? Check the question, inputs, physical state, definitions, decision criterion, tools, access, permission or responsible performer where the continuation depends on them. A surviving record can show what was once intended without establishing present conditions.
 
-Keep results that still hold. Revise the reasoning affected by a changed premise (B.5.RR). For missing support use A.15.8 and for unresolved entry conditions A.15.5. Abandon a course that no longer serves its purpose.
+Keep results that still hold. Revise the reasoning affected by a changed premise (B.5.RR, §5.2 below). For missing support use A.15.8 and for unresolved entry conditions A.15.5. If the course no longer serves its purpose, change it within your authority or refer the decision to whoever can change it. Check what you still owe.
 
 #### A.15.10:4.5 - Continue far enough to use the recovered basis
 
-Perform the next useful operation under the recovered method. For example, finish a pending comparison, derive a consequence or use a recovered observation to select the next action (A.15.7). If this reveals a missing link, recover that link. Stop or obtain help if access, capability or a protected operating condition is missing.
+Use the recovered method to perform the next useful operation. What did it settle for the purpose you recovered in §4.3? Compare that with what the next decision needs (A.15.7). If you could have obtained the same result while skipping a necessary step, check that step directly (§5.1). Recover any missing link. Stop or obtain help if access, capability or a protected operating condition is missing.
 
 Update the result in its usual place. Correct or retire a cue that could mislead on the next return. Ordinary continuation needs no separate report.
 
@@ -112,6 +116,10 @@ Update the result in its usual place. Correct or retire a cue that could mislead
 Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Have the recipient use them. A brief explanation or a small continuation can expose a costly misunderstanding. Ordinary performance may already show enough.
 
 **Whose choice must remain open?** If a particular participant must judge or learn, preserve their part in the work. To find out what they would try, keep their first attempt before offering a suggestion (A.15.9 §4.1). For an unprompted judgement, wait for that judgement too. If the suggestion has already been seen, establish what remained to choose. Even when working alone, rereading your own plan can remind you of a comparison you had already selected. Recovering it leaves open whether you would have spotted the need afresh.
+
+To resume a comparison, recover [what belonged together](https://fpf.tools/A.16.1:4.1). To give a successor the chance to devise one, find the earlier selection that made the contrast visible. Can they reach the material on both sides of that selection, including what you passed over, before seeing your question? Even [the timing of a reminder](https://fpf.tools/A.15.11:4.3) can tell them which evidence to use.
+
+**Must the recipient also be able to change the method?** Recover the reason for the earlier selection. Which change would take away that reason? Give the recipient a chance to notice that change, [devise a comparison](https://fpf.tools/C.40.CD:4.2) and use it to keep or revise the method. Establish which of these choices the preparation already made. If a safeguard must operate before you can observe the choice, protect the work and limit the conclusion about independent performance (§5.2).
 
 Another qualified performer with authority to continue can complete a service answer or provide the help the commission permits. Request missing contributions from the appropriate participant. Use the governing arrangement to determine when responsibility changes. Does receipt of a message itself effect the transfer?
 
@@ -123,7 +131,7 @@ An AI assistant resumes a wording review at paragraph six. Its summary says “f
 
 It opens the method's operative section and the last substantive result. The records cover paragraphs one through five under that rule. The sixth was only located. It reads the sixth paragraph as a connected argument and tries removing “approved” from a procedure name. The word identifies which procedure may be used, so deletion would change the instruction. It retains the word and explains that contribution through the review's existing result.
 
-The return recovered both the position and the method. It did not require reviewing the first five paragraphs again.
+The assistant could have retained “approved” simply by leaving the procedure name alone. Its explanation shows how removing the word would extend permission to other procedures. That establishes the contribution the review was meant to find (§4.5). The record of the earlier reviews let it resume without repeating them (§4.3).
 
 #### A.15.10:5.2 - The recipient receives a conclusion with an obsolete condition
 
@@ -133,13 +141,17 @@ The recipient recovers the price comparison method and the condition for the cre
 
 With the other selection conditions unchanged, B is now the cheaper option. If another criterion would change the selection, price alone would not settle it.
 
-Here one changed condition settles which part to recalculate. What if the outgoing colleague had written “check the reuse credit”? A recipient following that instruction could produce the same calculation. To establish who first identified the credit as decisive, recover the comparison made before the hint.
+Here one changed condition settles which part to recalculate. What if the outgoing colleague had written “check the reuse credit”? A recipient following that instruction could produce the same calculation. To establish who first identified the credit as decisive, recover the comparison made before the hint (§4.6).
+
+**What if the service discards rejected offers during the pause (§4.1)?** Its shortlist gives the correct answer to the original query. Suppose it keeps only A. Learning that A has lost the credit now leaves the recipient unable to compare it with B. If instead B had quoted 720, A would still have won. Both quotes for B fit what remains. A colleague who can supply B’s firm quote in time lets the recipient decide with the shorter record. To place the order, the recipient also needs a way to take up the winning offer.
+
+Suppose the colleague is to improve the selection method. Before seeing any advice about credits, she asks which terms could change with a revision. On finding the condition on A’s quote, she proposes comparing the two offers both with and without the credit. This reveals a reason to keep B until the specification is settled. Had the service retained B in a list headed “alternatives if the credit lapses”, she could have used the same calculation without devising that test (§4.6).
 
 #### A.15.10:5.3 - An ordinary pause needs no checkpoint
 
 A designer stops to answer a short question. The drawing remains open at the unresolved joint, the two alternatives and their load condition are visible, and the designer can explain the pending comparison. They continue the comparison.
 
-If the drawing is later transferred to a colleague, the same visible marks may be insufficient: the colleague may not know which load condition governs the comparison. A short annotation at that point can supply the missing contribution. The useful support depends on the receiver and the work, not on a universal note format.
+A colleague taking over the drawing can see both alternatives but cannot tell which load condition governs the comparison. The designer adds a comment beside the calculation pointing to the relevant load case. Can the colleague open it and apply its conditions to the joint? If so, this annotation supplies the missing contribution (§4.2).
 
 These are constructed illustrations. They demonstrate the operations and their different branches; they are not evidence of general productivity gains.
 

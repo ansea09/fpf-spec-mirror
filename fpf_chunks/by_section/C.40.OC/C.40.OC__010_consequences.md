@@ -6,12 +6,12 @@ section_id: "C.40.OC:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:9 — Consequences"
-line_start: 97010
-line_end: 97017
+line_start: 104637
+line_end: 104640
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -24,9 +24,5 @@ keywords:
 
 ### C.40.OC:9 - Consequences
 
-Practitioners gain a characterization that is smaller than a full diagnosis yet strong enough to guide opportunity construction, source requests, finite comparison, or advice. Several scales and unknowns can coexist without being presented as one score. Protected conditions become visible before selection, and later premise changes can reopen only the claims that depended on them.
-
-The cost is that a familiar word such as *maturity* may unfold into several claims with different owners and evidence windows. Some apparently precise numbers become conditional or unusable. Completing the account may require measurements or specialist results that the current inquiry cannot afford.
-
-The characterization supports the inquiry. Obtaining a measurement, diagnosing a condition or changing the subject requires the applicable operation and evidence.
+A selective account can support an early choice while full diagnosis remains open. The cost can be several measurements with different owners and evidence windows. Some precise-looking numbers may lose their use. Where a needed result is unaffordable, restrict the claim that depends on it.
 

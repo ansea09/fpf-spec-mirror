@@ -6,12 +6,12 @@ section_id: "C.40.CU:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 96131
-line_end: 96143
+line_start: 103760
+line_end: 103772
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -32,7 +32,7 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Delivery proves autonomous route invention | Qualify the no-live-update result separately from route origin. |
+| An unaided finish proves independence throughout. | Look for preparation and earlier choices that supplied what would otherwise have been needed during execution. |
 | Failure proves intrinsic incapacity | Examine the tested configuration, probe sensitivity and missing support. |
 | Every discovery needs complete causal explanation | Obtain only the distinction required by the receiving use. |
 | Offloading means assigning the same operation elsewhere | Compare redistribution with redesign that removes the operation, including preparation and maintenance. |

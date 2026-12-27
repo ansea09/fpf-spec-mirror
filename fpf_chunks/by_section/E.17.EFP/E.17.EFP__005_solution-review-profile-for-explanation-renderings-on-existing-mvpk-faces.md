@@ -6,12 +6,12 @@ section_id: "E.17.EFP:4"
 section_title: "Solution — review profile for explanation renderings on existing MVPK faces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__005_solution-review-profile-for-explanation-renderings-on-existing-mvpk-faces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:4 — Solution — review profile for explanation renderings on existing MVPK faces"
-line_start: 122385
-line_end: 122646
+line_start: 132198
+line_end: 132463
 dependencies:
   - "A.10"
   - "A.15"
@@ -158,14 +158,18 @@ When one rendering needs its own narrower bounded claim or effect line, blocked 
 A publication-side reviewer starts with five questions:
 
 1. Which source edition is intended: what ClaimGraph, EntityOfConcern and effective ReferenceScheme identify it?
-2. What explanation did the reader ask for? Can the reader recover from this text and its accessible source the relation that explains the result over the requested range? If the request includes choosing how to proceed, can the reader also recover how to make that choice? A few claims can supply the full explanation. Retain the qualifications, return to source and omission disclosures that affect this use. An omitted answer-changing condition blocks this use even if the displayed sentences are true.
+2. What explanation did the reader ask for? Can the reader recover the relation and its grounds over the requested range from this expression and the sources they can use in time? Retain the qualifications, source references and omission disclosures that affect this use.
 3. Does the text assert changed content or concern another entity or effective scheme? If so, which exact target and independently obtaining source-to-target relation support its expression?
 4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and which explanation class changes the reader's next action?
 5. Has the expression begun carrying another unsupported claim, relation, reliance or deliberately coarsened use that must return to its direct pattern?
 
-If a prerequisite is missing, return the exact source-identity, source-sufficiency, target-identity or relation gap. Do not manufacture a target from an omission or repair a gap with a class.
+**How do I find a missing condition?** Start where the source gives a reason for a choice. Hold the other grounds fixed where possible and ask what the source warrants if that reason fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the explanation for this choice fails? Recover what distinguishes those situations and show the reader where to establish it.
 
-Once these prerequisites and the action-changing class distinction are recoverable, the compact note is complete. Open a fuller face-by-face record only when a section 4.2 trigger consumes additional fields.
+A record can explain why somebody chose one method on one occasion. If readers must choose on another occasion, look for the rule connecting their circumstances to the alternatives while the choice is open. Can they establish which conditions hold and what follows in each branch without supplying a choice from the illustration? Give the general argument or a usable route to it. Where the source establishes only the earlier decision, state what is still missing for the later one.
+
+**Would a short note suffice?** Try the reader’s task with the note and what it lets them reach. If that supplies the explanation and its limits, ask what different interpretations of the note would change in its use. If the source, relation and permitted use are clear and classification would change nothing, keep the note for that use. Check separately whether [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) requires a review record that identifies the source. Even when a class label would change no action, preserve all the grounds that record requires. If a prerequisite is missing, return the gap to the author. A class label cannot supply it.
+
+Where a distinction between classes matters, record the class that follows from the answers above (§4.3.a). Give further detail for each publication form only where §4.2.a requires it.
 
 #### E.17.EFP:4.2.c - Interpretant-side block
 

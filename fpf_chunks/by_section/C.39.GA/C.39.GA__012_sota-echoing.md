@@ -6,12 +6,12 @@ section_id: "C.39.GA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:11 — SoTA-Echoing"
-line_start: 92193
-line_end: 92196
+line_start: 99046
+line_end: 99051
 dependencies:
   - "C.39.RO"
   - "C.39.SA"
@@ -24,5 +24,7 @@ keywords:
 
 ### C.39.GA:11 - SoTA-Echoing
 
-Mason and Pimm explain how a particular example can stand for an arbitrary member in a mathematical argument. Keep that argument when the reader can recover why it applies throughout the class. In experiments with negotiation strategies, Gentner and colleagues found that comparing cases helped participants recognize a relation they could use in another negotiation. Such a comparison can reveal the relation worth explaining. Its validity in the intended practice still depends on the subject grounds. [Mason and Pimm, *Generic examples*](https://doi.org/10.1007/BF00312078) · [Gentner, Loewenstein and Thompson, *Learning and Transfer*](https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf)
+**What can one example establish?** Adopt [Mason and Pimm’s distinction in *Generic examples*](https://doi.org/10.1007/BF00312078) between a particular instance and what a reader can see through it. Their discussion of using the same arbitrarily chosen number twice motivates the check on identity in §4, steps 2–3. One worked instance can carry a proof when its steps depend only on properties available throughout the class. A reader may see only the chosen values. We therefore extract the argument, including the range of each choice, even when the illustration stays (§5).
+
+**Would a second case help?** Adapt [Gentner, Loewenstein and Thompson, Experiments 2–3](https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf). In their negotiation tasks, comparing cases helped participants apply the principle the cases shared more often than studying them separately did. The gain was specific to the principle illustrated. [Alfieri, Nokes-Malach and Schunn’s review](https://doi.org/10.1080/00461520.2013.775712) reports differences with the comparison prompts and timing of assessment. In §4, try to recover the argument from one case. Spend the extra effort on comparison when the relation is hard to see. Use the grounds available in the subject to justify each step. If a new use allows choices that the cases held together, reconsider the inference before using it there. Recheck what learners can recognise if we remove the prompt or need them to use the idea later.
 

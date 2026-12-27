@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:2 — Solution"
-line_start: 77768
-line_end: 77933
+line_start: 81674
+line_end: 81845
 dependencies:
   - "A.1"
   - "A.10"
@@ -54,7 +54,11 @@ keywords:
 
 ### C.30.AD.BA:2 - Solution
 
-Start with one intended architecture use, not with the available tool outputs. Name the built asset and selected A.22 structures that matter. Recover subject-relation occurrences when making actual-relation claims; a proposed arrangement can remain candidate content. Cite an obtaining `ArchitectureRelation` only when its C.30 predicate holds; otherwise keep required, desired, expected, candidate, negative, or unresolved content in a bounded `ArchitectureClaim`.
+**Which structures matter?** Take a use of the built asset and the effect it requires in each operating mode. Trace the actions that would produce or prevent that effect. Which connections, separations, clearances or controls would let each action succeed or fail? Try changing one relation while keeping the available descriptions true. If that could change the verdict, seek a description or observation that constrains the relation too (§2.1).
+
+Distinguish a choice of design for each mode from a single design that must support them all. For a common design, keep the fixed parts the same. If a change of configuration is allowed, what signals the need, who can make the change and can the asset meet its obligations during the transition? Modes that look identical at the last time to act need a common admissible response ([C.43 §4.2](https://fpf.tools/C.43:4.2)).
+
+Name the asset and the selected A.22 structures. Recover subject-relation occurrences for claims about actual relations. For a proposed arrangement keep the corresponding candidate content. Cite an obtaining `ArchitectureRelation` only when its C.30 predicate holds. Otherwise retain the required, desired, expected, candidate, negative or unresolved content in a bounded `ArchitectureClaim`.
 
 Constitute each architecture description under C.2.1 about exactly one EntityOfConcern: the built asset, one obtaining `ArchitectureRelation` occurrence, or one selected structure. Keep its ClaimGraph and effective reference scheme recoverable. The same episteme is a `U.View` only while a separately identified E.17.0 conformance relation to one viewpoint episteme obtains. Then recover reference designation, model exchange, source use, representation, publication, and currentness through their own objects and relations.
 
@@ -165,7 +169,9 @@ An exchange checker can establish which records satisfy a computer-interpretable
 
 The phrase *digital twin* can cover a model episteme, software system, sensor systems, telemetry epistemes, simulation methods, operational Work, interfaces, representations, and publications. Recover each object by its kind and relation. `C.30.AD.BA` uses only the descriptions and views that contribute to the built asset's architecture-description use.
 
-When one architecture-description use crosses design-side and run-side material, identify the descriptions on each side and the correspondence needed for that use. Preserve an adequate existing explanation; the optional by-value `designRunSeparationUse` record can organize it:
+**Which configuration does a reading describe?** Locate the observed part on the asset as it stood at the time of the observation. Follow the reference designation and the record of replacements to the part in the configuration under review. Which changes could affect the relation between the reading and the required performance? Establish that the relation holds across those changes, use a warranted correction or confine the result to the earlier configuration. Apply the criterion with its treatment of uncertainty. It can require an action even when the condition of the part remains uncertain.
+
+When a use crosses design and operation, identify the descriptions on each side and the correspondence that warrants combining them. The optional `designRunSeparationUse` record can organize that explanation.
 
 ```text
 BuiltAssetDesignRunSeparationUse:

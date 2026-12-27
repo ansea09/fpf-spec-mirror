@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:1 — Problem frame"
-line_start: 84157
-line_end: 84339
+line_start: 88590
+line_end: 88728
 dependencies:
   - "A.10"
   - "A.12"
@@ -43,46 +43,52 @@ dependencies:
   - "G.5"
   - "U.Structure"
 keywords:
+  - "Conway’s law"
+  - "architecture influence"
+  - "correspondence"
+  - "design organization"
+  - "mirroring"
+  - "qualified pair"
 ---
 
 ### C.32.CONWAY:1 - Problem frame
 
-Use this pattern when one architecture-side source — recovered as an exact described holon, selected `U.Structure`, and either an obtaining C.30 `ArchitectureRelation` or modal `ArchitectureClaim` — or another independently typed Work arrangement, communication structure, constraint, or candidate-synthesis result influences the candidate architecture of a changed referent, and the practitioner must decide what to change on either side without mistaking influence for action.
+Use this pattern when you need to know **how the organization of design shapes the system people can design**. Which alternatives could the teams explore under the present division of work? To make a different architecture possible, which decisions should people be able to make independently and which must they work out together? [Start with the design work](https://fpf.tools/C.32.CONWAY:4.1.1).
 
-Begin with **what constrains the proposed change and which arrangement could meet that constraint**. To establish correspondence between two architectures, identify both structures and the relation that makes one relevant to the other.
+Conway’s law concerns the communication structure of the organization that designs a system. The inverse Conway maneuver uses a desired architecture to guide how people organize that design work. This pattern also covers a wider question. How does another arrangement for producing, testing, using or changing a system constrain the architecture? Establish the particular influence in each case.
 
-Primary working reader: an architect or architecture-responsible practitioner who must compare one independently typed influence source with the current or modal architecture content of the changed referent and prepare candidate changes without turning an `ArchitectureRelation`, selected structure, claim, or architecture-bearing holon into an actor.
+For a claim about two architectures, identify the exact holon and selected `U.Structure` on each side. Distinguish an obtaining C.30 `ArchitectureRelation` from a proposal or other modal `ArchitectureClaim`. A Work arrangement, communication structure, constraint or candidate-synthesis result can also influence a candidate. Identify it in its own terms. Establish separately who performed any actual work.
 
-Typical entry situations include:
+Typical starting points include the following.
 
-- a desired product architecture cannot be produced and verified by the current manufacturing and certification arrangements;
-- chosen service boundaries force every delivery team to coordinate every release;
-- a method family is proposed for changing documents, but the assigned review roles and evidence structure do not fit what the project must produce;
-- an AI-agent toolchain is intended for Work on project products, but its control and evidence boundaries do not fit the changed product architecture; or
-- the project needs a source-side, transformed-side, joint, or bounded-mismatch inverse-Conway candidate rather than another diagram of the desired target.
+- The design repeats the boundaries between teams. A different architecture would require them to reconsider decisions together. Who could initiate that work? Why does every release still require all teams?
+- A product architecture appears feasible, but the current manufacturing and certification arrangements cannot deliver it. Which condition matters?
+- A method family is proposed for changing documents, but the assigned review roles and evidence structure do not fit what the project must produce.
+- An AI-agent toolchain is intended for Work on project products, but its control and evidence boundaries do not fit the changed product architecture.
+- The architect needs to compare reorganizing design work with revising the system, changing both or retaining a mismatch whose consequences the project can accept.
 
-A clean-looking target architecture can be unbuildable or unproducible, untestable, hard to maintain or evolve, or hard to certify. Existing production, communication, approval, control, evidence, and operating arrangements can constrain the candidate and shift coordination into shared releases, approvals, evidence reconciliation, or exception handling. Treat each such arrangement as an independently typed influence source and recover its direct influence relation when that relation is asserted; the source architecture does not act, and mirroring alone does not establish architecture adequacy.
+A design group can make all the decisions assigned to it while a decisive question about the whole remains outside every assignment. Conversely, decisions that appear independent on paper can keep bringing people back to the same joint problem. Establish the dependency and how the designers handle it. A correspondence between structures alone tells you little about how well the system will work.
 
 
-Start with the domain action: a manufacturing system builds a product, a compiler compiles a program, a service team changes a service, a clinical team treats a patient, or an instructional system teaches a learner. Identify the changed referent first. Only then name an acting system, exact system-role assignment, and dated Work when those facts are current. Separately name the architecture or other source that influences the candidate and the exact relation by which it does so.
+When the question concerns a missing design, ask which decisions exploring it would have required. Which earlier choice, if any, would the designers have had to reopen? [Who could bring the affected designers together while that decision was still open?](https://fpf.tools/C.32.CONWAY:4.1.1) There may never have been a proposal. For an actual change, identify what changed, then establish the acting system, role assignment and dated Work where applicable. Separately identify any architecture or other source of influence and the relation by which it influenced the choice.
 
-**First-minute use slice.** A product-family team wants independently replaceable field modules. It identifies the changed referent as `ProductFamilyFieldModuleBoundary@2026Q3`. The influence side is the obtaining C.30 `ArchitectureRelation(ManufacturingCertificationSystem@Plant-A, BatchLineSharedEvidenceStructure@Current)`; the transformed side is the obtaining C.30 `ArchitectureRelation(ProductFamily@Current, FieldModuleBoundaryStructure@Current)`. The exact holons and selected `U.Structure` participants remain visible, and any desired replacement structure stays only in a separate `ArchitectureClaim`. No direct architecture-influence kind or predicate has yet been recovered, so the team keeps the pairing as a provisional independent-change pressure with `missing-governor`. To decide what could make modules independently replaceable, the team follows one permitted replacement through the certification and acceptance conditions. If separate qualification suffices, changing the shared test setup may free the boundary. If joint qualification is compulsory, a replacement must preserve it or obtain an authorized change. Evidence of a later implementation is needed to report which arrangement was used.
+[Who can propose a different interface?](https://fpf.tools/C.32.CONWAY:5.1) Follow the decision through two design groups. [Try the same reasoning on a theory](https://fpf.tools/C.32.CONWAY:5.2). For a constraint on what the plant can qualify, [follow the change through testing and acceptance](https://fpf.tools/C.32.CONWAY:5.3).
 
-The primary working object is a local candidate-synthesis frame. It can pair actual architecture sides through exact obtaining C.30 `ArchitectureRelation` refs or carry candidate, required, desired, or expected structure only through separately identified `ArchitectureClaim` refs. When one exact architecture-influence or correspondence relation already obtains between two actual architecture sides, C.32.CONWAY is also the pattern for one reusable `ArchitectureInfluenceTransformedArchitectureCorrespondenceRow@Context` episteme about that exact occurrence. The frame, row, architecture relations, claims, selected structures, changing system, Work, actual transformation, changed referent, candidate palette, and any network that later cites the row remain different objects.
+For a proposed or actual change you can use a local candidate-synthesis frame. It can pair actual architecture sides through exact obtaining C.30 `ArchitectureRelation` refs or carry candidate, required, desired, or expected structure only through separately identified `ArchitectureClaim` refs. When the subject of the change is known and one exact architecture-influence or correspondence relation already obtains between two actual architecture sides, C.32.CONWAY is also the pattern for one reusable `ArchitectureInfluenceTransformedArchitectureCorrespondenceRow@Context` episteme about that exact occurrence. The frame, row, architecture relations, claims, selected structures, changing system, Work, actual transformation, changed referent, candidate palette, and any network that later cites the row remain different objects.
 
-An error occurs when an architecture, organization chart, method family, toolchain, communication structure, or network record is called the transformer and receives agency, a system-role kind or assignment, Work, or participation in the change. Or the reverse happens: real performer and Work facts disappear behind a vague claim that one architecture shaped another.
+An architecture, organization chart, method family or network record may help explain the design. From that influence alone it is easy to infer that someone performed the change or that a particular toolchain carried it out. Which System did the work? Establish its part in the change, its Work and any role or assignment you claim. A statement about how one architecture shaped another can leave all of this unanswered.
 
-The practitioner can prepare architecture candidates while preserving four independent questions—what changed, who acted or performed Work, which sources influenced the candidate, and which exact architecture pair the current correspondence row concerns.
+What could the designers explore? Answer that question from the decisions and communication paths in [§4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1). If you are also developing alternatives, distinguish the proposed change from any change already made.
 
-Ordinary working move:
+**Which facts does your conclusion need?**
 
-1. name the changed referent and, only when actual change is claimed, the independently admitted `U.Transformation`; keep every actor-side or Work-to-change relation separate;
-2. name exact acting and performance facts only when current;
-3. name each influence source, its kind and the relation established or hypothesised (§4),
-4. for an exact reusable row, select one pair of obtaining C.30 `ArchitectureRelation` occurrences and keep each holon and selected-structure participant visible; when either side is only candidate, required, desired, or expected, keep the pair in the frame with its exact `ArchitectureClaim` instead;
-5. prepare source-side change, transformed-side change, joint change, or bounded mismatch candidates.
+1. For a claim about design choices, identify the system under design and the alternative at issue. How could each proposed influence affect which choices the designers could explore?
+2. For a claim about communication, which alternative required a joint decision? Could the designers actually propose and reconsider it? What other constraint could explain its absence?
+3. For a proposed or reported change, identify what would change or did change. Establish any actual `U.Transformation` separately from claims about who acted and what Work they performed.
+4. For an exact reusable row, identify the subject of the change, then select one pair of obtaining C.30 `ArchitectureRelation` occurrences and keep each holon and selected-structure participant visible. If either side is only proposed, required, desired or expected, retain its exact `ArchitectureClaim`. Use the frame for a proposed or reported change.
+5. When developing alternatives, consider changing the source of influence, the architecture it affects or both, or retaining a mismatch within acceptable limits.
 
-Adoption test: a reader can tell which case passes, which does not, what the practitioner changes next, and whether the result is only local synthesis material or a reusable exact pair row.
+Can the reader explain which alternatives the organization could explore, on what grounds and with what uncertainty? For a proposed change, can they explain which alternatives remain open and whether they have grounds for an exact pair row?
 
 Not this pattern when the current work is only bounded-change identification, system-role assignment or Work attribution, module-interface repair, mathematical structural similarity, local choice, or an architecture decision. Use the governing subject pattern for that work. Return here when a condition on producing, using or changing the target can change its candidate architecture. Trace the condition under :4.1.1. To claim correspondence between two existing architectures, establish the architectural relations on both sides.
 
@@ -97,55 +103,11 @@ Common exits by claim kind:
 - `G.5` for selected-set result declaration; `E.17` for a source-backed publication face and source return; `E.24.PUB` for the publication occurrence and audience availability; `C.18` and `C.19` for archive, front, or pool-treatment policy.
 - `C.11` for fixed local choice and `C.32.PAD` for a project architecture decision.
 
-The first useful result explains which source-side condition constrains the candidate and which change could address it. An ordinary account can suffice. Use `ArchitectureInfluenceTransformedArchitectureCorrespondenceFrame@Project` when a record helps preserve that reasoning; the record does not establish an acting entity, relation occurrence, architecture decision or structural equivalence. When the constraining condition is not yet known, :4.1.1 recovers it from a needed change and its production, verification or approval dependencies.
+A first useful result explains how the designers came to consider one option or miss another. If several explanations fit, identify what would distinguish them. When the aim is to open another possibility, show which decision needs reopening and how the designers could do that. For other constraints, find which condition limits the candidate and which change could address it (§4.1.1). An account of a design search can stand on its own. Describe the decisions, contacts, alternatives and remaining uncertainty. If no change is proposed or reported, you need no changed referent. For work on a change use `ArchitectureInfluenceTransformedArchitectureCorrespondenceFrame@Project` when a structured account helps. Establish any acting entity, relation occurrence, architecture decision or structural equivalence separately.
 
-For a first pass, recover the synthesis question, intended use, independently identified changed referent and typed influence source. State the source-side and transformed-side structures available for the question, and keep a missing structure explicit rather than inventing it. For an architecture side, distinguish an obtaining C.30 ArchitectureRelation from modal ArchitectureClaim content. Add current criteria or provisional characteristic heads, applicable candidate forms and the next needed result; include evidence and a window when the claim uses them. Assert an exact pair row only when its direct relation and both obtaining architecture sides satisfy :4.2. Otherwise retain the provisional pressure and its precise unresolved condition. The first-minute case above can be recorded as follows:
+To describe a change in that frame, recover the synthesis question, intended use, independently identified changed referent and typed influence source. State the source-side and transformed-side structures available for the question, and keep a missing structure explicit rather than inventing it. For an architecture side, distinguish an obtaining C.30 ArchitectureRelation from modal ArchitectureClaim content. For proposed changes add current criteria or provisional characteristic heads, applicable candidate forms and the next needed result. Include evidence and a window when the claim uses them. [Record an exact pair](https://fpf.tools/C.32.CONWAY:4.2) only when the direct relation between the two actual architectures is established. Where the constraint remains unresolved, say what is missing. See [the first account of the plant and the field modules](https://fpf.tools/C.32.CONWAY:5.3).
 
-```text
-ArchitectureInfluenceTransformedArchitectureCorrespondenceFrame@Project:
-  intendedCorrespondenceUse: prepare architecture candidates for independent field-module replacement
-  claimScopeRef?: product-family module-change architecture claims
-  synthesisQuestion: which source-side, product-side, joint, or bounded-mismatch change can support independently replaceable field modules?
-  changedReferentRef: ProductFamilyFieldModuleBoundary@2026Q3
-  influenceSourceSelectedStructureMap[]:
-    - influenceSourceHolonRef: ManufacturingCertificationSystem@Plant-A
-      influenceSourceArchitectureRelationRef: C.30 ArchitectureRelation(ManufacturingCertificationSystem@Plant-A, BatchLineSharedEvidenceStructure@Current)
-      influenceSourceArchitectureClaimRef?: omitted — the obtaining relation and current structure are enough for this use
-      structureKindRef: BatchAndEvidenceResponsibilityStructure
-      selectedStructureRef: BatchLineSharedEvidenceStructure@Current
-      contributionToCandidatePressure: shared qualification may require retesting other modules after one is replaced
-      architectureCharacteristicPressure: provisional independent-change pressure
-      sourceReturnCondition: missing-governor — recover the direct architecture-influence kind and predicate
-  transformedHolonRef: ProductFamily@Current
-  transformedArchitectureRelationRef: C.30 ArchitectureRelation(ProductFamily@Current, FieldModuleBoundaryStructure@Current)
-  transformedArchitectureClaimRef?: omitted — the obtaining relation and current structure are enough for this use
-  transformedSelectedStructureMap[]:
-    - structureKindRef: ModuleBoundaryStructure
-      selectedStructureRef: FieldModuleBoundaryStructure@Current
-      requiredStructureContribution: permit independent field-module replacement
-      architectureCharacteristicPressure: provisional independent-change pressure
-  correspondenceClaims[]:
-    - correspondenceId: BatchEvidence-to-FieldModulePressure
-      influenceSourceArchitectureRelationRef: C.30 ArchitectureRelation(ManufacturingCertificationSystem@Plant-A, BatchLineSharedEvidenceStructure@Current)
-      transformedArchitectureRelationRef: C.30 ArchitectureRelation(ProductFamily@Current, FieldModuleBoundaryStructure@Current)
-      influenceSourceSelectedStructureRef: BatchLineSharedEvidenceStructure@Current
-      transformedSelectedStructureRef: FieldModuleBoundaryStructure@Current
-      correspondenceUse: prepare candidates; no exact pair row asserted
-      pressureDirection: batch and evidence arrangements may constrain module independence
-      provisionalArchitectureCharacteristicHeads[]: independent change for field modules
-      receivingUsePatternLocator: C.32.ACS
-      sourceReturnCondition: missing-governor — recover the direct influence kind and predicate
-  candidateArchitectureConfigurations[]:
-    - candidateRef: SourceSideChange@CellAndEvidenceStructures
-    - candidateRef: TransformedSideChange@FieldModuleBoundary
-    - candidateRef: JointChange@CellEvidenceAndModuleBoundary
-    - candidateRef: BoundedMismatch@ExplicitExceptionCost
-  evolutionWindowRef: ProductFamilyModuleChange@2026Q3
-  evidenceRefs?: current batch-line evidence-structure and field-module boundary records
-  nextQuestionPatternLocator: C.32.ACS
-```
-
-This sparse frame asserts no influence occurrence and no exact pair row. The four candidate refs are first-pass heads, not comparison-ready configurations. Add acting-system, exact system-role-assignment, dated-Work, exact-pair-row, C.29, network, publication, comparison-ready gain, loss, and preservation, and any additional source-return fields only when the corresponding claim becomes current; compatible additions refine the frame. Reconsider the affected claims if the referent, architecture pair or pressure changes. The complete extension schema is:
+Extend the frame below only for the claims at issue. Add acting systems, exact role assignments and dated work for the claims that use them. For comparison, include the gains, losses and what each option preserves. Include an exact pair, a mathematical treatment under C.29, network links, publication or further reasons to return to the source when the use calls for them. Reconsider the affected claims if the referent, architecture pair or pressure changes.
 
 ```text
 ArchitectureInfluenceTransformedArchitectureCorrespondenceFrame@Project:

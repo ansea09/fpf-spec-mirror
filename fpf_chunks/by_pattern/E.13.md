@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.13.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
-line_start: 119006
-line_end: 119247
+line_start: 128803
+line_end: 129050
 dependencies:
   - "A.10"
   - "A.21"
@@ -154,7 +154,7 @@ Report whose decisions, protected qualities and interactions the comparison cove
 
 #### E.13:4.4 - Require a Minimally Viable Value Slice
 
-A minimally viable value slice gives the recipient enough grounds to judge the practical value claimed. For an expected consequence, relate the proposed change to the recipient's work and establish the conditions under which the consequence follows. A general argument, a worked comparison or an available observation may supply the needed grounds. For a claim about actual improvement, examine use and the comparison needed to attribute the change.
+A minimally viable value slice gives the recipient enough grounds to judge the practical value claimed. For an expected consequence, relate the proposed change to the recipient's work and establish the conditions under which the consequence follows. Give the argument across the conditions claimed. A comparison or an observation can establish a premise or settle a question about the actual work observed. For a claim about actual improvement, examine use and the comparison needed to attribute the change.
 
 Identify the grounds the value slice supplies, whose outcome it concerns and which variations its reasoning covers. A consequence of a binding obligation and an observed change in someone’s work support different claims.
 
@@ -162,9 +162,11 @@ A short account is sufficient when the recipient can recover the connection over
 
 A worked illustration can explain how a proposed repair would serve that value; it does not by itself establish an observed gain. Keep any claim about actual improvement within the comparison and evidence that support it.
 
-A wrong dispatch costs 20 minutes and an extra check costs one minute per dispatch. If the check reduces the probability of a wrong dispatch by at least 0.1 in the intended work, the expected net saving is at least one minute per dispatch, with other costs unchanged. Describing how the check might catch an error identifies the mechanism. For the saving, establish the probability difference or a sufficient bound. A decline in recorded errors can also reflect changes in staffing, reporting or the jobs accepted.
+**Would the change repay the effort?** For the same work and period compare the loss expected under each arrangement, including missed work, delay, new failure modes and the cost of changing and maintaining the arrangement. Keep costs on the side that incurs them. Combine only quantities on a justified common basis. For a finite partition of outcomes, multiply the mean loss in each group of positive probability by that probability and add the products. If the only change besides an extra check is a drop `d` in the probability of an error costing `L`, the expected saving per use is `d × L` less the extra cost per use. Count any initial cost once over the intended volume. Preserve requirements that cannot be traded for that saving.
 
-Use partial evidence when it already settles the decision. For a course of twelve people, five verified successes, three verified failures and four unknown outcomes give five to nine successes. An at-least-40% target is met and an at-least-80% target is missed. A 60% target remains open. Reports of ease from the same respondents answer a question about their experience. A rate for future courses needs a basis covering those participants and conditions.
+**Could missing observations reverse the decision?** For a fixed population with one binary outcome per member, add the number of unverified outcomes to the verified successes for an upper limit. The verified successes give a lower limit. For a success rate divide by the same positive population size. Compare both limits with the requirement. If they suggest different decisions, check which assignments of the missing outcomes remain possible together. Only feasible assignments giving opposite answers establish that the evidence leaves the decision open.
+
+When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. For a later population, establish which comparisons carry over (§5).
 
 #### E.13:4.5 - Repair by Value Movement
 
@@ -208,13 +210,17 @@ Marking a case that must fail proves impossibility. Otherwise approve exactly th
 
 | Case | Proxy pressure | E.13 repair |
 | --- | --- | --- |
-| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use `E.21` values as measurements. Revise the pattern where content or access can improve practice. Check what the change costs the reader. |
+| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use the ordinal judgements in `E.21` to locate possible improvements. Revise the pattern where content or access can improve practice. Check what the change costs the reader. |
 | DRR review | Source rows and selected-locus tables grow while the decision remains vague. | Use `E.9.DA`; the DRR improves only when selected answer, source payload, or first drafting action improves. |
 | Safety dashboard | A lower incident count is used as proof of safety. | Split measure, reporting behavior, unreported hazard, and safety assurance; use the safety/assurance pattern for the stronger claim. |
 | AI reward model | A model gets higher reward or judge score by exploiting the specification. | Treat the score as proxy; inspect unmeasured intended outcome and blocked value dimensions. |
 | Manufacturing throughput | Throughput rises while rework, fatigue, or latent defect risk rises. | Check delivered usable output and apply agreed limits to rework, fatigue and detected defects. Assess the risk of undetected defects separately. |
 
 Suppose the press shop counts stamped blanks leaving the press, while its customer accepts sealed units that pass inspection by 16:00. Compare two complete shifts on that basis. The press count rises from 100 to 120. The dispatch records include the customer’s acknowledgements of receipt and acceptance by 16:00: 95 sealed units on the first day and 80 on the second. As the output of the stamping operation, the extra 20 blanks support a claim about that operation. Using the accepted dispatch count as the measure of the whole service, the customer received 15 fewer usable units by the deadline. To attribute the drop to stamping, rework or another operation, trace the units affected and establish what would have happened under the alternative.
+
+**Will a check save time (§4.4)?** A wrong dispatch costs 20 minutes and an extra check costs one minute per dispatch. If the check reduces the probability of a wrong dispatch by at least 0.1 in the intended work, the expected net saving is at least one minute per dispatch, with other costs unchanged. Describing how the check might catch an error identifies the mechanism. For the saving, establish the probability difference or a sufficient bound. A decline in recorded errors can also reflect changes in staffing, reporting or the jobs accepted.
+
+**Which targets have we met (§4.4)?** For a course of twelve people, five verified successes, three verified failures and four unknown outcomes give five to nine successes. An at-least-40% target is met and an at-least-80% target is missed. Suppose all assignments of the missing outcomes are possible. Two more successes leave the course below 60%, three put it above. A 60% target remains open. If another record already establishes at least three more successes, that target is met even if we cannot name the three. Reports of ease from the same respondents answer a question about their experience. A rate for future courses needs a basis covering those participants and conditions.
 
 ### E.13:6 - Bias-Annotation
 
@@ -239,7 +245,7 @@ In evaluator-satisfaction bias, a team adds apparatus to satisfy an evaluation s
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Score as value | A higher score is reported as practical improvement. | Name intended value, proxy use, and value slice. |
-| All-`5` targeting | A pattern or DRR is rewritten to make every coordinate defensible as `5`. | Use the evaluation as measurement; improve the content and address the trade-offs for protected qualities. |
+| All-`5` targeting | A pattern or DRR is rewritten to make every coordinate defensible as `5`. | Use each judgement to locate what needs improvement. Check what the change would cost the other qualities you need to protect. |
 | Source-count proof | More citations or source rows are treated as better decision quality. | Ask what changed in the substance of the decision. |
 | Dashboard myopia | A visible dashboard metric improves while unmeasured harm rises. | Identify the harm that calls for action, how to recognize it and who can act. |
 | Proxy as gate authority | A proxy is treated as authority for release or gate passage without satisfying the rule that governs that decision. | Apply the governing release rule for release, `A.21` for gate passage, and `B.3` for an assurance claim; keep proxy use bounded. |

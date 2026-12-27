@@ -6,12 +6,12 @@ section_id: "C.40.OCN:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:11 — SoTA-Echoing"
-line_start: 96474
-line_end: 96485
+line_start: 104087
+line_end: 104096
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -28,13 +28,11 @@ keywords:
 
 ### C.40.OCN:11 - SoTA-Echoing
 
-The working question is how to construct a useful possibility before the target result and its obtaining arrangement are settled. A short menu of available technologies is efficient when an adequate result premise already exists; it fails this use when nobody has established why the proposed contribution matters. This Method retains the useful menu as search input and adds problem/promise construction, dependencies and a bounded first return.
+**How can we discover a contribution worth exploring before we know what to offer?** When the aim is settled and the alternatives adequate, take the available choices to the comparison directly. Otherwise the first list can make a familiar means look essential or leave out a use altogether. Work back separately from what matters, and then check which uses and means can coincide (§§4.1–4.5). Pay for a further round of search when the missing direction could change what the recipient or supplier can do.
 
-[Phillips's 2025 practitioner account of decision analysis](https://pubsonline.informs.org/doi/full/10.1287/deca.2025.0356) treats models as purpose-dependent support for exploring possible futures, using only the ingredients the situation needs. Its sections on requisite models, decision conferences and decision-analysis technology inform the non-compulsory inquiry and the separation between analytical exploration and the accountable person's decision. This is a contemporary practitioner synthesis, not empirical validation of this cross-holder Method.
+**Adapt** [Keeney’s value-focused brainstorming, 2012](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251). Let participants generate alternatives individually before group discussion. [Siebert and Keeney, 2015, Study III](https://doi.org/10.1287/opre.2015.1411) found that prompting individuals with one objective at a time generated more alternatives than asking them to use a list of objectives. We **adopt** that separate prompting in §4.2. Here we also vary what could be offered and to whom (§5.2). The study concerns generation under its experimental conditions. Whether a proposed direction helps or can be reached needs its own grounds.
 
-Keeney's older generation anchor informs explicit value questions; the human career framework informs that branch's alternatives and information qualification. C.18 governs any archive/front and possibility-space claim. These contributions are not interchangeable and do not, separately or together, prove practical reachability for an actual holder.
+**Adapt** [Phillips’s 2025 practitioner account of decision analysis](https://pubsonline.informs.org/doi/full/10.1287/deca.2025.0356), pp. 257–258, on how participants recognise a model that suffices for its purpose. In §4.6 use their remaining concerns to try changes that could alter the next step. This can avoid modelling every future decision. If the discussion settles their doubts while access or capability remains uncertain, retain the condition and the inquiry it calls for. Advice and the decision to act remain separate commissions.
 
-The prospective construction connects neighboring-use search, a worthwhile problem and proposed contribution, support dependencies, bounded reachability and a discriminating return. An archive-only approach preserves candidates but needs a generator and domain facts. A same-result arrangement Method is powerful after its result premise is stable; it cannot substitute for this earlier question. Conversely, once the opportunity question is settled, this Method should stop and let the next owner work.
-
-What changes in practice is concrete: “we should develop in this promising area” becomes a candidate contribution whose value, dependencies and next question can be inspected. The account can preserve a worthwhile possibility while refusing an unsupported reachability or advice claim.
+**Adopt** the checks on career information in the [National Career Development Guidelines, 2024, CD3](https://ncda.org/aws/NCDA/asset_manager/get_file/896607?ver=0#page=5) for the human inquiry in §5.2. Reopen the direction when a different source, a missing population or a change in the work could reverse the inference. The guidelines leave actual transfer of learning to be established. An archive can preserve this alternative and its origins (C.18). Generating the opportunity and finding who could use it still require the work above. Once the useful result and its conditions are settled, compare arrangements for delivering it (§4.4).
 

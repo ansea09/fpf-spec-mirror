@@ -6,12 +6,12 @@ section_id: "A.21:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__007_worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:5 — Worked cases"
-line_start: 42935
-line_end: 42950
+line_start: 44473
+line_end: 44490
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -43,6 +43,8 @@ At the workshop in §0, `CalibrationCertificate-44` for `TorqueWrench-12` is cur
 If the state of `WorkshopEnclosure-2` cannot be established, that application is `unknown`; it does not disappear as `abstain`. The profile maps it to `block`, so the action is “hold the cycle and inspect the enclosure”. If `CalibrationCertificate-44` is expired while the enclosure check passes, the certificate application maps to `block`; the passing enclosure result remains available for repair and need not be rerun unless its own recheck condition is met.
 
 If inspection was not performed after the block was already known, record that check as `notRun`. It remains in the required set and cannot support `pass`.
+
+**Which finding could change the trial?** Apply [§4.6](https://fpf.tools/A.21:4.6). A team wants to try a proposed method. A supplier ran three checks. Under the profile the result of check A bars the trial (`block`) and that of B limits it to a simulator (`degrade`). The team knows that C either requires supervision (`degrade`) or adds no restriction (`pass`). Only the supplier has that report. Predict the decision value with all findings available. Suppose any one check may be withdrawn and the other findings, mappings and restrictions stand. While A remains, predict `block`. Without A, B ensures `degrade`. To tell whether the profile would allow an **unsupervised** simulator trial then, get C’s finding while you can. If it never reaches the team, apply the profile’s rule for missing evidence before acting. If C could itself block the trial, even the value after withdrawal of A could depend on C.
 
 #### A.21:5.3 - Conditional high-consequence extension
 

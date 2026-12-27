@@ -6,12 +6,12 @@ section_id: "C.39:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:2 — Problem"
-line_start: 89463
-line_end: 89468
+line_start: 94920
+line_end: 94925
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -35,5 +35,5 @@ keywords:
 
 A desired result and a plausible label leave a gap. A found source can describe something successful without showing how to reproduce the relevant contribution under different conditions. Conversely, a useful description may be rejected because its vocabulary differs from the receiving practice.
 
-The practitioner needs to construct and examine the obtaining explanation. Listing sources or drawing arrows does not do that work. A usable connection may need an input conversion, a choice, a shared condition or a return after failure; repeating each available operation can leave that connection unexplained. Detailing every action is also wasteful when one unknown join decides feasibility and the other operations are already qualified.
+A diagram can show where a result goes and leave the recipient unable to use it. Who converts the input, makes a choice, keeps a shared condition in force or brings the work back after a failure? Explaining that connection can settle feasibility when the individual operations are already understood.
 

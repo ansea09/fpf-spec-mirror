@@ -6,12 +6,12 @@ section_id: "B.1.4:4"
 section_title: "Admissible Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__007_admissible-checks.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:4 — Admissible Checks"
-line_start: 45021
-line_end: 45060
+line_start: 46623
+line_end: 46662
 dependencies:
   - "A.1.1"
   - "A.14"
@@ -52,7 +52,7 @@ For a temporal rule, establish how its user can determine the bearers, intervals
 - a changed identity is represented as a distinct input when appropriate, rather than hidden as another phase of the same carrier;
 - work-resource claims use `B.1.6`; positive temporal-aspect claims use `C.27.TA`, while a separate temporal-claim adequacy question uses `C.27`. Currentness uses `G.11`, and `A.10` recovers provenance and bounded reliance when needed.
 
-**B.1 invariant carry-through.** Apply an algebraic law only when the recovered relation and operator justify it. A unique prediction needs one value across all admitted orders, joins and choices or a further condition selecting it. Otherwise retain the supported alternatives. A bound can still settle a question across them (§5). An order structure can itself be the requested result.
+**B.1 invariant carry-through.** Apply an algebraic law only when the recovered relation and operator justify it. A unique prediction needs one value across all admitted orders, joins and choices or a further condition selecting it. Otherwise retain the supported alternatives. A bound can still settle a question across them (§2.1). An order structure can itself be the requested result.
 
 Before promising execution, establish feasibility. A delivery guarantee also requires timely completion under the covered choices and a feasible rule for any choices entrusted to the performer. To refute the guarantee with an adverse order, establish that it can occur (§2.1).
 

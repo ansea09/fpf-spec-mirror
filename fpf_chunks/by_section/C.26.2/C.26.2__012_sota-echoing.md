@@ -6,12 +6,12 @@ section_id: "C.26.2:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:11 — SoTA-Echoing"
-line_start: 71030
-line_end: 71047
+line_start: 73990
+line_end: 74009
 dependencies:
   - "A.10"
   - "A.15"
@@ -30,7 +30,9 @@ keywords:
 
 | Pattern claim | Practice source | Pattern implication | Adoption stance |
 | --- | --- | --- | --- |
-| Coordinated work can evidence state-like organization without reducing that state to one participant report. | [Representing distributed cognition in socio-technical systems](https://www.sciencedirect.com/science/article/abs/pii/S2405896316321164), team cognition, shared mental models, transactive memory, [organizational routine dynamics resources](https://routines.broad.msu.edu/resources), work traces, and socio-technical systems. | Make these the primary grounding; infer only minimal evidence-bound state readings from carriers, traces, and work. | Adapt as primary non-QL grounding. |
+| Who used the result, even if its form changed? | [Hutchins, How a Cockpit Remembers Its Speeds](https://pages.ucsd.edu/~ehutchins/documents/CockpitSpeeds.pdf) follows transformations across people and equipment. | In §4.3.1 follow the distinction into the next choice. A copied identifier can connect records without showing use. Reopen when another source could supply the same information. | Adapt the reconstruction. The cockpit study supplies no finding about another team. |
+| Has a routine changed or did someone depart from it once? | [Feldman and Pentland on routine and performance](https://socialecology.uci.edu/sites/socialecology.uci.edu/files/users/feldmanm/Feldman_and_Pentland_2003.pdf#page=14) and [Sailer, Loscher and Kaiser on interdependent routines](https://doi.org/10.1111/joms.12960). | In §§4.3.1 and 5.1 trace what guided the next performance and what became possible in related work. Reopen when the next participant, timing or handoff changes. | Adopt the two directions between understanding and performance. Adapt the comparison across routines. The project study establishes no general direction of effect. |
+| Would two successful substitutions work together? | [NIST/SEMATECH §5.2.1.2 on interactions](https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm). | In §4.3.1 compare the two changes of rule and test the proposed pairing through to use. The fourth combination can cost another trial. It can reveal a dependence missed by both separate trials. | Adapt the interaction contrast for a performer and a rule. Recheck comparability if a combination cannot be tried or a previous trial changes the next. |
 | Probe/export conditions can change or thin the state reading. | [Quantum-like modeling in biology with open quantum systems and instruments](https://www.sciencedirect.com/science/article/pii/S0303264720301994) / [arXiv](https://arxiv.org/abs/2010.15573) and [Open Systems, Quantum Probability, and Logic for Quantum-like Modeling in Biology, Cognition, and Decision-Making](https://www.mdpi.com/1099-4300/25/6/886). | Examine the probe/export effect under its ordinary subject account; retain QL only when C.26's separate obstruction test is met. | Adapt as secondary modeling support. |
 | Contextual judgment and previous judgments can alter the state being reported. | [Quantum Cognition](https://www.annualreviews.org/content/journals/10.1146/annurev-psych-033020-123501). | Treat surveys, interviews, reports, and dashboards as possible probes of enacted state, not faithful copies by default. | Use as probe/export caution with ordinary evidence routes. |
 | Some sequential data can be carried by classical instrument models. | [Quantum-like Cognition in Process Theories: An Analysis](https://arxiv.org/abs/2604.08604). | EDSE is a useful FPF evidence pattern; it does not establish that only QL formalism works. | Use as rival-model discipline. |

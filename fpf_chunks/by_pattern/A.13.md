@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.13.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
-line_start: 30762
-line_end: 30973
+line_start: 32067
+line_end: 32291
 dependencies:
   - "A.10"
   - "A.12"
@@ -92,7 +92,19 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 3. an occurrence of a directly declared `U.SystemRoleAssignment` species that assigns that kind to the holder and actually obtains; and
 4. any claim scope, working situation, and time window needed by the intended use, kept separate from the assignment's identity.
 
-To find a candidate, ask what outcome the holder must be able to pursue, which choices it must make and under what conditions. Look for a System in the actual arrangement that can do that. It may be a person, a deployed AI service, a robot, a department or an outside provider. An arrangement can meet the requirement through several contributors. Claim a single collective holder when the collective itself meets the System and local kind criteria. A file of instructions can supply a method to a performer, and a tool can enable the action. Identify the System that actually pursues the outcome when claiming agency.
+**Who is pursuing the outcome?** Work back from what must happen. Which action can bring it about? Who can initiate it and make any corrections the job requires? Identify the System that fulfils the local criterion. It may be a person, a deployed AI service, a robot, a department or an outside provider. Instructions can supply a Method and a tool can enable the action. Several performers can obtain the result together. Establish each contribution. To attribute the action to a team, establish that the team itself qualifies as a System, meets the local criterion and holds the assignment.
+
+**Who settled the choice?** If the job includes choosing a Method, which alternatives were still open when the participant acted? Trace what took effect back through the contributions that settled it. In an organisation, recover the rule for adoption and the acts that met it. In a distributed controller, follow the commands through the rule that combines or overrides them. Who determined what got considered, made a selection or stopped it? A decision can belong to the whole under its rule even when no member could take it alone. If the same result could come from a choice already supplied, look for a proposal or action [before that help](https://fpf.tools/C.46:4.2). Leave the attribution open if the evidence fits both histories.
+
+**What can we leave to that participant?** When the job requires a guarantee, name the result, deadline and conditions. For each action available at a given observation, find what could follow in every situation the participant cannot distinguish in time. Allow for others’ responses, default actions and disturbances. Include failure to finish. For a single decision, retain the actions that work throughout. Can the participant select one in time at each possible observation? For repeated decisions, [construct a course of action](https://fpf.tools/C.43:4.3) with a response for each observation history it can encounter. To show a choice between incompatible results, find a course securing each from the same starting conditions. A result that follows whatever the participant does gives no evidence of that choice.
+
+**Who has to join in?** [Derive the decisions participants can take together](https://fpf.tools/C.32.LCA:4.4). If they can secure the result together, can the others still secure it when one participant is free to choose any response consistent with existing commitments? Include ways of achieving it that bypass the original arrangement. Who *may* change the Method or the assignment depends on the [terms in force](https://fpf.tools/C.32.LCA:4.2). For corporate decisions, [check the rights and routes to adoption](https://fpf.tools/CGOV.2:4.3).
+
+**Will a successor keep every such guarantee?** Check known undertakings directly. For a wider comparison, suppose the requirement can be any set of acceptable outcomes, known before choosing how to act. Keep the same starting conditions and outcome descriptions. Include the initial situation in each outcome if requirements can depend on it.
+
+Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any requirement the old course guaranteed still holds under the new one. If not, requiring just membership in the marked set gives a guarantee that would be lost. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters.
+
+**Can we leave the choice open until later?** Separate plans for different requests can depend on incompatible preparations. [Find one preparation](https://fpf.tools/C.32.LCA:4.4.2) before the requests can be distinguished. Keep it only if the successor can still meet each possible request from every situation it can leave, using the information then available. Include how the successor will [notice the need to revise](https://fpf.tools/C.43:4.6) if nobody will ask.
 
 This keeps a useful ordinary word without creating a universal `Agent` or `AgentialRole` kind. Classification by the local kind does not establish an assignment or performed Work. An episteme cannot be this assignment’s holder because the holder must be a `U.System`. Support each core fact under its own criterion, using characteristic results when that criterion requires them. A characteristic-only claim about an admitted System need not add an assignment.
 
@@ -224,7 +236,7 @@ Apply these normative checks to the corresponding agency, profile or Grade claim
 | **Agency core:** Local kind, classification and obtaining assignment answer different questions; the same System may qualify and be assigned in one situation but not another. | **Modeling granularity:** Distinguish those claims and any performed Work; state scope or window when it changes the claim. Use a short ordinary-language account first and expose identifiers only when needed. |
 | **Characteristic claims:** The profile separates the capabilities being claimed and the evidence needed for their values. | **Measurement effort:** Testing, analysis and data gathering take work. Build the profile iteratively; an initial estimate can be used with its uncertainty and evidence limits explicit. Missing support for that estimate does not imply low System reliability. |
 | **Didactic communication:** The 0–4 scale gives a short vocabulary for discussing profiles, from simple automation to strategic intelligence. | **Grade misuse:** A Grade claim needs the underlying profile under CC-A13.3 and cannot replace its characteristic values in formal reasoning under CC-A13.4. |
-| **Collective agency:** The same core distinguishes agency claims for admitted team, swarm and organization Systems. | - |
+| **Collective agency:** The same core distinguishes agency claims for admitted team, swarm and organization Systems. | **Attribution:** A result secured together may be beyond any one participant. Test the choices left to each at the time they act (§4.1). |
 
 ### A.13:8 - Rationale
 
@@ -235,6 +247,7 @@ The five characteristics are FPF engineering choices. A domain profile develops 
 - Levin’s [scale-free cognition paper (2019)](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02688/full) proposes an account of individuality and goal-directedness while allowing more than one useful agent definition.
 - Levin’s [TAME proposal (2022)](https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2022.768201/full) describes a rich space of capacities rather than one privileged scalar of cognition. It motivates distinguishing capabilities instead of treating "agent" as a sufficient comparison.
 - Friston et al.’s [active-inference account of agency (2013)](https://pubmed.ncbi.nlm.nih.gov/24093015/) is a historical anchor concerning prior beliefs about action in an embodied account. That question differs from defining A.13’s five measurement scales or Grade mapping.
+- [Paolo Turrini, *Reasoning About Power in Games*, §3.2, Definition 12](https://plato.stanford.edu/entries/logic-power-games/) characterises what a coalition can secure by fixing its strategy while other players remain free to respond. Section 4.1 uses this reasoning for guarantees with the information and actions available to each participant. It gives a test for keeping those guarantees through replacement. A guarantee alone establishes neither a role assignment nor a choice actually made.
 
 ### A.13:9 - Relations
 

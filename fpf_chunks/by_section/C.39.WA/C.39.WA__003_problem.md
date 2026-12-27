@@ -6,12 +6,12 @@ section_id: "C.39.WA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:2 — Problem"
-line_start: 91853
-line_end: 91860
+line_start: 98677
+line_end: 98684
 dependencies:
   - "C.20"
   - "C.39.QR"

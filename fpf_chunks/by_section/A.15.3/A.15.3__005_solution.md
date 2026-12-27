@@ -6,12 +6,12 @@ section_id: "A.15.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.3/A.15.3__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.3 — SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member"
   - "A.15.3:4 — Solution"
-line_start: 32812
-line_end: 32919
+line_start: 34161
+line_end: 34286
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -106,7 +106,9 @@ Omitting a row leaves that planned filling unstated by this item. It does not sa
 
 `intendedPerformanceDesignator` names the future use being planned. The enclosing WorkPlan keeps its already identified present EntityOfConcern under C.2.1 and A.15.2.
 
-Include a planning condition only when changing it would change whether the planned value applies or which value is selected. For example, state the readiness condition that a future use must satisfy; cite an independently established readiness result when the planned choice relies on that result. `planningConditions` names these conditions under their governing patterns.
+**Could I use a different value under the same plan?** Start with the alternatives and constraints in the [WorkPlan](https://fpf.tools/A.15.2:4.4). Follow the selection rule up to the point when the value is due. For a proposed substitution, hold the plan fixed. Can that value take effect together with the other required choices? Who can still choose it, under which rule and until when? If the rule already determines the value, uncertainty about the facts gives no discretion. For the alternatives that must remain open, [derive the entry conditions](https://fpf.tools/A.15.5:4.2) if necessary. [Apply the criterion to the particular plan item](https://fpf.tools/A.15.5:4.1) to find out which substitutions meet it ([§5.1](https://fpf.tools/A.15.3:5.1)).
+
+Use `planningConditions` only for conditions that can change whether the row applies or which value is selected. Establish each under its own rule. If the choice depends on readiness, state that condition and cite its independently established result.
 
 When a baseline or comparison policy selects a planned value or judges a match, identify its kind, defining pattern, applicable episteme, conditions and reference scheme. A generic `PolicyRef` or shared label supplies no policy. Pin a declaration or value when another resolution could change the planned meaning, and make the reference and pin agree. Such a pin identifies the selected episteme; it asserts historical continuity only when the C.2.1 `EpistemeEditionRelation` is separately established.
 
@@ -131,9 +133,19 @@ The row plans a value; it is not an application or binding. An actual argument b
 
 #### A.15.3:4.5 - Compare later use without changing the plan
 
-Which planned choice applied to this use? Evaluate the conditions on each row before comparing values. When a condition fails, set that row aside for this comparison and look for an applicable alternative. If an unresolved condition matters, recover the missing fact or rule (§12b).
+Which planned choice applied to this use? Recover the rule then in force. Check each row’s conditions for the time and on the evidence it specifies. Set inapplicable rows aside and look for an applicable alternative. When a choice remained open, what settled it and when? To attribute it, [recover what the chooser could vary](https://fpf.tools/A.6.1:4.5.1) and what they did. If an unresolved condition matters, recover the missing fact or rule (§12b).
 
-Establish the actual relation participation under its predicate or the operation binding under A.6.1. Matching labels or values alone cannot establish either. Admit A.15.1 Work independently when the comparison needs that dated occurrence.
+**Which conditions can I leave out of a plan extract?** With the retained information fixed, vary the omitted conditions together over their permitted combinations. A change in one alone may be impossible. Which rows apply? Could the effective planned value or the judgement on the same actual use change? To explain the selection, also check whether the alternatives, the chooser or the point of decision could differ. [The same match can conceal a different choice](https://fpf.tools/A.15.3:5.1).
+
+For each difference that matters, identify what would reveal it. [Check which facts you can obtain together in time](https://fpf.tools/E.18.1:4.2) for that use. Restore enough information to settle the question across the remaining possibilities, or state what the extract leaves open. What suffices to apply the plan may leave a later inquiry unanswered ([§5.2](https://fpf.tools/A.15.3:5.2)).
+
+Establish actual participation under the relation’s predicate or the operation binding under [A.6.1 §4.5](https://fpf.tools/A.6.1:4.5). What event does the record describe? Distinguish supplying an input, using it in the declared position and returning a result. An operation can be cancelled before it uses the input.
+
+**Can I recover an argument from the result?** What establishes that the record reports an actual return? If there might have been no such application, keep that possibility open. For each possible application, use its declaration to find the bindings consistent with the return and the other facts. Include departures from the plan and, for an optional argument, possible absence.
+
+If nothing fits, resolve the discrepancy. You can recover the value if every remaining possibility requires that argument with the same value. Other inputs and even the identity of the invocation may still be unknown. Where the possibilities differ on this argument, seek evidence of how it was used ([§5.4](https://fpf.tools/A.15.3:5.4)). To attribute a binding to one particular application, identify that application.
+
+Admit A.15.1 Work independently when the comparison needs that dated occurrence. For fulfilment of a plan item, apply [A.15.2 §4.5](https://fpf.tools/A.15.2:4.5).
 
 If the team must state whether actual use matched the plan, name the comparison policy and the independently established actual facts. A one-off comparison may use A.6.RCD disposition 2 for a local compound assertion. Repeated parameterized comparisons may use disposition 3: keep a compound law subject-bounded when every reuse concerns one subject, or identify a reusable predicate-definition episteme when the rule is used across subjects. Do not admit a comparison relation kind unless a named receiving use needs distinct comparison occurrences as such; then name that use and follow relation-kind admission. None of these comparisons changes the WorkPlan or creates a universal planned-to-actual relation.
 
@@ -141,9 +153,15 @@ An unplanned participant is still an actual participant when the relation's obta
 
 #### A.15.3:4.6 - Preserve revisions and replay
 
-Pin a declaration episteme or edition-bearing planned value only when choosing another one could change the planned meaning. *Latest*, a mutable alias, a publication face, or an untyped policy label is not a reproducible reference.
+Pin the declaration episteme or edition-bearing planned value only when another resolution could change the planned meaning. A mutable name, a publication view or an untyped policy label alone cannot identify that edition. When the plan leaves a value to be selected later, what must a repeat preserve ([§5.4](https://fpf.tools/A.15.3:5.4))?
 
-When a newer declaration becomes available, establish which declaration the planned use selects and whether that selection remains admissible. Retain an unchanged earlier selection while it remains admissible. Revise the WorkPlan claim content when its intended member, value, conditions or selected declaration reference changes, including a change required by the governing rule. If the necessary rule or selection is unresolved, identify that gap before claiming the row is usable. An identity-bearing change creates another WorkPlan episteme; assert historical continuity only when `EpistemeEditionRelation` obtains. Preserve the earlier WorkPlan reference already cited by work or another actual use, and state substitution or variance separately. A carrier or representation change alone does not reidentify the plan while the C.2.1 discriminators stay fixed.
+* To reuse the same value, keep what identifies it and a way to obtain it when needed.
+* To select again by the same rule, preserve the rule and apply it to the facts it calls for on the new occasion. The answer may change.
+* To justify the earlier choice, recover the rule and the facts that governed selection then. Check what the chooser could know and do at that point.
+
+If only the result must match, trace how the choice could affect what you compare. Can you remove that dependence where it arises? Show why every variation you intend to allow preserves the required result, or narrow the claim. An explicit requirement to use a particular value still stands. For a claim about what happened, establish actual use under [§4.5](https://fpf.tools/A.15.3:4.5).
+
+When a newer declaration becomes available, establish which declaration the planned use selects and whether that selection remains admissible. Retain an unchanged earlier selection while it remains admissible. A different outcome of an unchanged rule can still fulfil the original intention. Revise the WorkPlan claim content when the intended member, planned value, conditions, selection rule or selected declaration reference changes, including a change required by the governing rule. If the necessary rule or selection is unresolved, identify that gap before claiming the row is usable. An identity-bearing change creates another WorkPlan episteme; assert historical continuity only when `EpistemeEditionRelation` obtains. Preserve the earlier WorkPlan reference already cited by work or another actual use, and state substitution or variance separately. A carrier or representation change alone does not reidentify the plan while the C.2.1 discriminators stay fixed.
 
 When presenting selected WorkPlan content, keep it traceable to the plan under the applicable publication rules. A new planned row, default, condition or baseline rule belongs in a revised WorkPlan under §4.0; it cannot acquire authority merely from that presentation.
 

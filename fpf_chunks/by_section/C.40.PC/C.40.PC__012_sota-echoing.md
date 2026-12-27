@@ -6,12 +6,12 @@ section_id: "C.40.PC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:11 — SoTA-Echoing"
-line_start: 97427
-line_end: 97438
+line_start: 105042
+line_end: 105055
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -28,11 +28,13 @@ keywords:
 
 **Practice question.** How can a promising lead become a worthwhile receiving problem and proposed contribution without importing the supplier's preferred solution or overstating benefit?
 
-**Best-known line for this use.** Combine receiver-grounded problem inquiry with an explicit problem/contribution distinction. [ISO 56007:2023](https://www.iso.org/standard/75068.html) supplies the bounded opportunity/concept front-end before solution development. Problem-structuring Methods supply materially different formulations and their evidence consequences; A.2.3 supplies promise-content identity without conflating commitment and fulfilment. This pattern **adapts** those contributions in `:4.1`–`:4.6` to one prospective development contribution and its confirming return. Domain evidence, rather than the source combination, supports the worth claim.
+**When can we work from the brief?** If the user has established the need, can recognise a suitable delivery and still wants it on the proposed terms, use that account. Otherwise **adapt** [ISO 56007:2023, §§4.1–4.3](https://www.iso.org/standard/75068.html). Start from either an idea or an opportunity. Use a test to reduce uncertainty, then decide whether to pursue, revise or set the idea aside (§§4.1, 4.6). The guidance concerns selection for further development. A promising test can leave the user’s need open.
 
-**When to look beyond an offer.** A brief built around an offer can suffice when the recipient has established the need and how to recognise a suitable result. Otherwise find out what the recipient cannot yet do. Helping an engineer check claims leaves approval delays and shift handover open (§5.1). For competing values that change the choice, use an appropriate decision method.
+**Whose problem could we miss?** We **adapt** the treatment of conflicting perspectives in [Mingers and Rosenhead, *Problem structuring methods in action* (2004)](https://www.sciencedirect.com/science/article/pii/S0377221703000560). In §4.2 ask where those accounts would lead to different action. When values themselves remain in dispute, take the alternatives into a decision inquiry. A test of delivery cannot resolve that dispute.
 
-**Source roles and limits.** ISO supplies normative scope, problem-structuring Methods supply formulation guidance, and A.2.3 supplies semantic distinctions. None establishes this receiver's need, a causal benefit, professional authority, or the empirical effectiveness of this cross-holder inquiry. A commercial promise is one possible use, not the template for every epistemic or community contribution.
+**Can the offer change the brief?** We **adapt** the return from a tentative design to the problem in [Dorst and Cross (2001), §3, Fig. 5](https://sites.cc.gatech.edu/classes/AY2018/cs8803cc_spring/research_papers/Dorst_Cross2001.pdf#page=11) and its extension to the brief and later projects in [*Co-evolution and emergence in design* (2019), §§2–3](https://www.sciencedirect.com/science/article/pii/S0142694X19300614). Those observations and arguments warrant looking again. They cannot show that this user values the new possibility.
+
+**What would count as success?** We **adopt** the separation of promise content, delivery and evaluation in [A.2.3 §4.3](https://fpf.tools/A.2.3:4.3). Our additional move is to replace the supplier while preserving the delivery, then supply each missing condition in turn (§§4.1, 4.5). This can expose a requirement on who develops an ability and a separate obstacle to benefit (§5.1). It costs another comparison where the distinction matters. It warrants a revised question even before anyone makes a promise. Actual effects still need evidence from the work.
 
 **Reopen.** Reopen the affected move if current practice supplies a better low-burden way to expose false need, overpromised benefit, or consequential missing participants while preserving a usable first return; or if a relied-on source changes the problem, value, or promise boundary.
 

@@ -6,12 +6,12 @@ section_id: "C.30:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:4 — Solution"
-line_start: 76661
-line_end: 77161
+line_start: 80545
+line_end: 81005
 dependencies:
   - "A.1"
   - "A.10"
@@ -76,7 +76,7 @@ keywords:
 
 ### C.30:4 - Solution
 
-Start with the architecture question and its subject. For a claim about actual organization use §4.1 to determine what is known about whether the relation obtains. A candidate or expected arrangement can support a conditional explanation or a design. When the open question is what a description represents, use :4.2 or C.30.AD. For a question about what happened, use what is established about the operation and its actual configuration. If a nonempty set of possible placements covers the actual run and every placement puts two active services on the same host, co-location follows even if several hosts remain possible. Naming the host needs grounds that distinguish those placements. A description of the permitted placements can settle the corresponding design question. Applying it to a run also requires grounds that the run conformed to those constraints. For an explanation, follow the relations that account for the required property. When the recipient needs a design, carry the grounded requirements to C.32.P2S and develop the organization still missing. The account can end when it supplies the finding, explanation, design contribution or next action that the recipient asked for.
+Start with the architecture question and its subject. For a claim about actual organization use §4.1 to determine what is known about whether the relation obtains. A candidate or expected arrangement can support a conditional explanation or a design. When the open question is what a description represents, use :4.2 or C.30.AD. For a question about what happened, use what is established about the operation and its actual configuration. Which arrangements fit the evidence? Establish that at least one fits and that the possibilities cover the actual configuration. A conclusion common to all follows even if the configuration itself remains open. Where they disagree, identify an observation that could distinguish arrangements giving different answers. Using the restrictions of a design to narrow that search requires grounds that the actual operation respected them ([§5.1](https://fpf.tools/C.30:5.1)). For an explanation, follow the relations that account for the required property. When the recipient needs a design, carry the grounded requirements to C.32.P2S and develop the organization still missing. The account can end when it supplies the finding, explanation, design contribution or next action that the recipient asked for.
 
 In C.30, the EntityOfConcern is one identified subject of the current claim: the described holon, an `ArchitectureRelation` occurrence, a selected structure, or another subject object. A claim episteme, description, diagram, or publication is not a proxy EntityOfConcern for a world-side relation or structure. Description hygiene supports this boundary but is not the center of C.30.
 
@@ -126,7 +126,7 @@ ArchitectureClaim ::= {
 
 The C.2.1 identity basis is the exact content, one `entityOfConcernRef`, and effective reference scheme. Each by-value scheme in this pattern uses the C.2.1:4.1.2 range `EpistemeInterpretationScheme` and must supply the rules for reading the episteme or claim content named by that form, including its designations, predicate meanings and polarity. `claimScope` qualifies what the claim covers. `modelUseStructureRef` appears only when one independently selected bounded-model-use structure changes structure interpretation or selection for this receiving use. `empiricalGroundingRelationRef` names a separately obtaining grounding relation; neither grounding nor the optional model-use structure is an `ArchitectureRelation` participant.
 
-For an affirmative actual claim, every `architectureRelationRef` resolves to an obtaining occurrence whose participants and predicate satisfy the settlement above, and every `selectedStructureRef` is the structure participant of one of those occurrences. A negative, unresolved, candidate, required, desired, or expected claim can remain truthful claim content without an obtaining occurrence; it uses no invented positive reference. A description, diagram or decision record can carry that claim. An authorized decision can also have a constitutive effect under an applicable rule, for example when a delegation takes effect on adoption. Identify the act and rule that establish that relation. For a change requiring installation, establish the relevant installed relations.
+For an affirmative actual claim, every `architectureRelationRef` resolves to an obtaining occurrence whose participants and predicate satisfy the settlement above, and every `selectedStructureRef` is the structure participant of one of those occurrences. A negative, unresolved, candidate, required, desired, or expected claim can remain truthful claim content without an obtaining occurrence; it uses no invented positive reference. A description, diagram or decision record can carry that claim. A decision can itself establish a relation if a rule gives the act that effect. Identify the act, the operative rule and when the relation takes effect. Where the rule requires further action, establish its completion and what then holds ([§5.1](https://fpf.tools/C.30:5.1)).
 
 Earlier consumers may still say “open the `ArchitectureOf@Context` form in the current C.30 edition.” In this edition that legacy retrieval instruction resolves to the `ArchitectureClaim` form plus the separate `ArchitectureRelation` settlement above. The suffix supplies no field, participant, scope, scheme, grounding, project identity, or relation fact, and new records use the current names.
 
@@ -175,7 +175,7 @@ To develop another architecture candidate, vary the proposed organization and ex
 
 Architecture-move wording creates no root `U.Move`, structure, relation, WorkPlan, readiness relation, gate decision, performed work, decision, or source-use claim by itself. When source wording uses “move” outside this architecture-candidate use, restore the concern through `E.10.MOVE` and name the pattern that defines or tests the recovered claim.
 
-When the useful next work is synthesizing candidate architecture variants rather than judging or repairing one actual relation, stop the C.30 question card after naming the described holon, the distinction between current and candidate structure, the structure kind, the concern, the admissible-use frame, and the next admissible use. Use `C.32` only to build the candidate architecture palette. When another claim becomes current, use the pattern that defines and tests it. For example, use `A.19.CPM` for comparison, `A.19.SelectorMechanism` for selector-policy use, `G.5` for selected-set result declaration, `C.11` for final local choice, `C.32.PAD` for a project architecture decision, `A.10` for evidence, `B.3` for assurance, `A.20` for an internal-constraint result, `A.21` for a named gate decision, the direct domain pattern for the release claim, and `A.15` for Work. For audience publication, use `E.17` for the source-backed face and source return and `E.24.PUB` for the publication occurrence and audience availability.
+When the useful next work is synthesizing candidate architecture variants rather than judging or repairing one actual relation, stop the C.30 question card after naming the described holon, the distinction between current and candidate structure, the structure kind, the concern, the admissible-use frame, and the next admissible use. Use `C.32` only to build the candidate architecture palette. When another claim becomes current, use the pattern that defines and tests it. Use `A.19.CPM` for comparison, `A.19.SelectorMechanism` for selector-policy use, `G.5` for selected-set result declaration, `C.11` for final local choice, `C.32.PAD` for a project architecture decision, `A.10` for evidence, `B.3` for assurance, `A.20` for an internal-constraint result, `A.21` for a named gate decision, the direct domain pattern for the release claim, and `A.15` for Work. For audience publication, use `E.17` for the source-backed face and source return and `E.24.PUB` for the publication occurrence and audience availability.
 
 #### C.30:4.2 - Conditional architecture-description bridge
 
@@ -292,7 +292,7 @@ ArchitectureCharacteristicAssignment:
 A. SystemQualityAffectedByArchitecture
    Bearer: described U.Holon, named product holon, or named system holon
    Applicable pattern: C.25 Q-Bundle or C.16
-   Examples: maintainability, evolvability, resilience, availability, safety, observability
+   Trace the effect of the arrangement on what this whole can do or sustain.
 
 B. ArchitectureStructuralCharacteristic
    Bearer: one selected U.Structure, obtaining ArchitectureRelation,
@@ -300,20 +300,20 @@ B. ArchitectureStructuralCharacteristic
            module or interface relation
    Applicable pattern: C.16, A.17-A.19, C.25, or the direct
                       characteristic-space or Q-bundle pattern
-   Examples: coupling, cohesion, interface alphabet, substitutability,
-             hidden coupling, reusable-structure share
+   State which connections or constraints have the property in question.
 
 C. ArchitectureDescriptionOrViewAdequacy
    Bearer: one architecture-description episteme, one view episteme,
            one correspondence model, or one publication-use object
    Applicable pattern: C.30.AD, C.30.ASV, E.17.0, E.17, C.16.Q, or C.16
-   Examples: viewpoint coverage, correspondence adequacy,
-             source-return adequacy, description modularity
+   Ask which uses that account supports and which distinctions it loses.
 ```
 
 An `ArchitectureClaim` may state a characteristic claim, but the claim episteme is not automatically the characteristic bearer when its content names the holon, direct architecture relation, or selected structure. Select the bearer using the pattern that defines or tests that characteristic claim. Likewise, a diagram or publication cannot inherit the subject's quality by describing it.
 
-C.30 keeps only a bridge from structural characteristics to Q-Bundle relevance. If the claim says architecture causes an outcome improvement, assign causal use to `C.28`. If a structural characteristic is used as a mechanism, constraint, predictor, proxy, evidence relation or causal hypothesis for a Q-Bundle slot, state that connection and its basis. An ordinary sentence may suffice; `ArchitectureStructuralCharacteristicQBundleClaimLine` organizes the needed distinctions. The formula `low coupling = maintainability` leaves that connection unexplained.
+C.30 keeps only a bridge from structural characteristics to Q-Bundle relevance. If the claim says architecture causes an outcome improvement, assign causal use to `C.28`. If a structural characteristic is used as a mechanism, constraint, predictor, proxy, evidence relation or causal hypothesis for a Q-Bundle slot, state that connection and its basis. An ordinary sentence may suffice; `ArchitectureStructuralCharacteristicQBundleClaimLine` organizes the needed distinctions.
+
+**How do I find the connection?** Start with an action the intended use requires. Which other participant supplies an input, shares a limit or has to agree before that action can succeed? Vary that relation while keeping the requirement and other independent conditions fixed. Follow the resulting changes through the work, including any alternative way to obtain the same contribution. What would the recipient gain or lose? For [independent design choices](https://fpf.tools/C.31:4.1.1), ask which changes force another choice to be reopened. When several characteristics matter, follow the same proposed change into all of them. Preserve the shared conditions when combining estimates. Which combinations can one arrangement actually deliver? Use [C.32](https://fpf.tools/C.32:4) to construct alternatives and trace the consequences of each under the same conditions. For a preference between them, establish whose criteria apply and [how to compare the results](https://fpf.tools/A.19.CPM:4).
 
 `ArchitectureStructuralCharacteristicQBundleClaimLine` is claim content for first contact, not a `U.Relation` occurrence or reusable relation declaration:
 
@@ -354,19 +354,7 @@ ArchitectureStructuralCharacteristicQBundleClaimLine ::= {
 
 The line supports an inspectable next question without claiming measurement, modularity score, evidence sufficiency, assurance, or causal proof. `admittedRelationAndOccurrence` is available only when the direct characteristic, evidence, or causal rule defines the relation kind or declaration, participant meanings, obtaining predicate, applicability, and occurrence identity and the referenced occurrences obtain. `missingGovernor` instead names the actual participants, proposed predicate, affected use, and missing definition need. If no defining rule exists for a needed reusable relation, use A.6.RCD; neither a local token, PatternID locator, nor this line admits one.
 
-Minimal structural-characteristic claim-line examples:
-
-| Structure kind | Structural characteristic cue or relation | Affected Q-Bundle slot | Candidate connection to investigate | Non-admissible use |
-| --- | --- | --- | --- | --- |
-| `ModuleInterfaceStructure` | Stable interface specification plus substitution policy. | Evolvability or replaceability. | Replacement without global retesting. | Open label as substitutability proof. |
-| `PlacementDeploymentStructure` | Controller placed near plant or edge-node locality. | Latency, resilience, or jurisdictional compliance. | Reduced communication delay and bounded data custody. | Placement diagram as performance or regulatory acceptance proof. |
-| `InformationDataStructure` | State bearer, residence, provenance, and custody boundary. | Observability, privacy, or auditability. | Recoverable state lineage and bounded custody. | Data schema as evidence sufficiency. |
-| `MaterialSpatialStructure` | Physical separation, adjacency, or energy path. | Safety, maintainability, or energy efficiency. | Isolation, accessibility, or loss reduction. | Geometry as safety proof. |
-| `ControlStructure` | Observer-controller-plant loop with rate envelope. | Stability, controllability, or safety. | Feedback and bounded actuation relation. | Control diagram as proof. |
-| `TransformationFlowStructure` | Path crossing, bottleneck, buffer boundary, or waiting-line boundary. | Latency, throughput, or resilience. | Recoverable path, crossing, capacity, and valuation relation. | Flow diagram or mathematical graph description as performance or causal proof. |
-| `SecurityTrustBoundaryStructure` | Trust boundary, privilege path, or untrusted-input crossing. | Security, abuse resistance, or privacy. | Reduced exposed authority and bounded trust crossing. | Risk color or compliance label as security proof. |
-| `EvidenceAssuranceStructure` | Evidence package reused across variants. | Assurance maintainability or release readiness. | Explicit affected-structure and source-return boundary. | Evidence-structure view as assurance verdict. |
-| `WorkMethodStructure` | Method description, work plan, or work enactment relation with explicit exception path. | Operability, auditability, or maintainability. | Bounded repeatability and recoverable exception handling. | Work-method diagram as work authorization or evidence sufficiency. |
+**Which way does the inference run?** A structural constraint can rule out every arrangement that would achieve the target. To use it that way, show why all such arrangements need the missing condition. If it constrains only one way to achieve the target, look for another. To support a positive claim, establish what else must hold for the arrangement to supply the result. Keep joint requirements on the same participant, resource and period together ([§5.2](https://fpf.tools/C.30:5.2)).
 
 `ArchitectureCharacteristicQBundleClaim` is the triggered full claim episteme. Use it only when publication, comparison, causal use, evidence reliance, assurance, gate, decision, or reusable cross-case reliance needs a durable bounded claim and the thin line cannot keep the content inspectable.
 
@@ -519,7 +507,7 @@ Lens use by architecture problem:
 | Physical separation or spatial arrangement. | Topology, geometry, or spatial graph lens. | Adjacency, containment, separation, reachability, energy-transfer relation, or material-transfer relation. | Safety proof, accessibility, regulatory acceptance, and causal-use claims remain outside unless separately grounded. |
 | Composition relation. | Category, open-systems, or compositional lens. | Interface, composition, and coherence. | Domain semantics remain outside unless bridged. |
 
-A proposed controller halves the deviation at each update in a model with a fixed reference and no disturbance. Repeated halving proves convergence for every initial deviation admitted by that model. A wiring diagram with the same arrows also permits a controller with the correction sign reversed. Both give zero deviation when started exactly at the reference. A run at the reference therefore leaves the sign open. The installed correction law, its timing and the plant response over the intended range determine whether the convergence proof applies. Use C.29 when the model or this inference still needs work.
+**What would test the transfer?** Find two behaviors compatible with the recovered structure that give different answers. Under which conditions would they produce distinguishable observations? Check that those conditions and observations are attainable. An observation they predict in common leaves the difference open. If the decision needs a guarantee, a test that separates two alternatives settles the issue only when it also excludes every remaining way the guarantee could fail ([§5.3](https://fpf.tools/C.30:5.3)).
 
 Epiplexity-like use remains a C.29 bounded-observer structural-information lens. It may help recover learnable structure from traces, but it is not an architecture quality, task relevance proof, causal proof, assurance, or selector authority.
 
@@ -541,37 +529,9 @@ Epiplexity-like use remains a C.29 bounded-observer structural-information lens.
 
 **Currentness and smallest reopen.** When a decisive input changes, reopen only the C.30 object and use conclusion that depend on it. A changed holon or obtaining subject relation reopens the affected selected structure and, if asserted, the direct `ArchitectureRelation` predicate; a changed selected structure or predicate result reopens the affected claim and each use of the previous finding, including a negative or unresolved result; a changed claim scheme or `ClaimScope` reopens the claim and any conclusions that rely on the changed scope or meaning; and a changed description, view, source edition, admissible-use boundary, or definition of a directly used relation reopens its reference and dependent `ArchitectureQuestionCard@Project` disposition. Admissible results are to update the affected reference or claim mode, narrow use, re-run the direct predicate, or reopen the card when its next architecture move is no longer supported; unrelated structures, descriptions, and claims stay closed.
 
-#### C.30:4.10 - Worked slices
+#### C.30:4.10 - Which finding can the next decision use?
 
-**"We have the architecture in this diagram."** The diagram is a representation or publication form. It creates neither architecture nor `U.View`; recover an `ArchitectureDescription` episteme and, when view use is claimed, its independently obtaining E.17.0 conformance relation.
+Start with the relation the recipient would rely on. For an actual arrangement, establish the participants and recover the links that hold at the time of use ([§5.1](https://fpf.tools/C.30:5.1)). For a proposed change, follow it through each selected structure. Which old links and conditions would survive? Which would need establishing anew? Return to [§4.5](https://fpf.tools/C.30:4.5) to compare the consequences on the same basis. For any remaining uncertainty, try an admissible change that could reverse the decision. What evidence about the subject could settle it ([§5.3](https://fpf.tools/C.30:5.3))?
 
-```text
-ArchitectureQuestionCard@Project:
-  describedHolonRef: payment system
-  claimScope: checkout-platform architecture use
-  effectiveReferenceScheme: checkout-platform architecture terms
-  architectureConcernCue: descriptionViewLoss or flowBottleneck
-  sourcePhrase?: "architecture in this diagram"; unclear dependency between payment orchestration and fraud scoring
-  questionDisposition: architectureClaimReady
-  architectureRelationDisposition: actualRelationStillToRecover
-  inspectedMaterialUse: publication form carrying possible architecture structural-view material
-  inspectedMaterialUseRelationRefs: publication occurrence or representation relation when independently current
-  selectedStructureKindRefs: FunctionalStructure, ModuleInterfaceStructure, TransformationFlowStructure
-  firstArchitectureMove: recover whether payment orchestration currently invokes fraud scoring and which interface and change conditions that dependency uses
-  claimPatternRefs: C.30.ASV
-  non-admissible overread: treating the depicted dependency as an established actual relation
-```
-
-**Continue the payment question.** In a constructed case, take an independently identified payment-system holon, `PaymentSystem1`, and an A.22 module-interface structure, `PaymentStructure1`, selected for its latency and replacement concern. Its constituents are `Orchestrator1` and `Scorer1`; supplied subject facts establish that Orchestrator1 synchronously invokes Scorer1 under interface contract K. The selected structure's constraints and invariants hold, and this dependency organizes PaymentSystem1 in the declared way. These premises establish the ArchitectureRelation between that holon and that selected structure. A diagram showing a direct bypass is only a candidate until its subject relations obtain.
-
-A code optimization inside Scorer1 can reduce its response time while leaving these participants, selected relations and invariants unchanged. If the architecture predicate continues to hold, retain that relation occurrence; assess the latency change on its own measurement basis.
-
-A proposal to replace Scorer1 by a distinct Scorer2 has different candidate constituents. Describe that candidate structure and work out the intended invocation and compatibility with K. A test service can check compatibility while the design team chooses the replacement. If the operator controls placement, the team can deliver its design and the test result to the operator. To establish a commitment to install, recover the undertaking that took effect under the applicable terms. To judge whether it can be met, establish who can perform the installation with the required authority, access, equipment and time when the work is due. An operator can already be bound even if the installation team cannot meet the deadline. An account of a completed change needs grounds that Scorer2 actually took the specified place. A successful isolated Scorer2 benchmark supplies neither an actual invocation relation nor end-to-end latency. After a replacement, an affirmative architecture claim requires the resulting structure's A.22 identity, actual subject relations and architecture predicate; until those are established, retain the supported candidate or unresolved claim.
-
-**“Low coupling gives maintainability.”** For Scorer2, take the changes the maintainer expects to make. Which cross the interface? If the scoring algorithm changes within K, check what clients actually rely on, including response time. If K covers all client dependencies and still holds, the clients need no adaptation on those grounds. Check whether the change policy permits an independent update (A.6.M). An added mandatory input could force a change to Orchestrator1. Compare the work, including retesting and joint releases, with what the same changes require under the alternative arrangement (§4.5).
-Use `ArchitectureCharacteristicQBundleClaim` only when publication, comparison, causal use, evidence reliance, assurance, gate, decision, or reusable cross-case claim reliance needs the fuller bounded claim. If repeated use needs an independently admitted direct characteristic, evidence, or causal relation, apply the relation's defining pattern to identify its participants, obtaining predicate, applicability, and occurrence identity and to verify that the occurrence obtains. Do not accept the slogan as architecture truth.
-
-**“The backup-pump architecture is safe because the loop is redundant.”** For the plant and operating conditions in question, follow the required supply through each outage. Trace the control, flow, placement, interface and maintenance dependencies. Which sources of power are shared? Could the reserve cover the switch? Use the findings in the safety assessment. Causal attribution, sufficiency of evidence, permission to work and gate passage each need their own grounds when claimed.
-
-**"We replaced the neural-network block, so the architecture improved."** Recover what `block` names through C.30.STRAT when unclear. Then identify the changed structure or relation and the characteristic for which improvement is claimed. C.30.ASV's neural-network replacement case shows the conditional recovery of flow, module-interface, preserved or lost structure, source use and decision grounds. A modification need not assert all those claims; the claimed improvement needs its comparison basis.
+A change to an account can repair a misunderstanding while leaving the arrangement unchanged. Check what an authorized act can put into effect, what the implementer would still have to arrange and how the recipient could tell when that is done. When constraints on the work of making the change also restrict which designs are available, [follow the dependency in both directions](https://fpf.tools/C.32.CONWAY:4.1.1).
 

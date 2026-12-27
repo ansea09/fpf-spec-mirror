@@ -6,12 +6,12 @@ section_id: "E.23:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:4 — Solution"
-line_start: 129816
-line_end: 130233
+line_start: 139637
+line_end: 140056
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -49,6 +49,8 @@ When the receiving use needs its structure, admit that organization under A.22.C
 For one quality-improvement loop:
 
 1. Choose the object from the intended improvement. If the same component could serve the user well in one arrangement and poorly in another, examine the way the components work together. A changed instruction can improve what a reader is taught to do. A claim about what a team actually delivers also depends on its working conditions and performance. Select the extent and evaluation that can distinguish the changes at issue. For a request confined to the instruction, its improved guidance can be the full result. Reuse the current `QualityEvaluationQuestionFrame` and `QualityEvaluationUseDeclaration` when they fit. Keep the evaluator, evaluation Method or pattern, characteristic space, evidence basis, result form, ClaimScope and qualification window distinct.
+
+   **When improving the way improvements are made**, locate a choice in producing the next version that the proposed change would affect. What could the developer now notice, build or test that was previously out of reach or more costly? Follow that change through the making of the next version to the work its users can do. Compare the two ways of developing under comparable starting conditions, opportunities and resources. Account for the cost of changing the development method itself. A better version can result from a better starting point or additional help even if the method contributes nothing.
 2. State the content change sought, protected trade-offs, cost and risk account, and local stop condition. Do not use `5`, all-`5`, or `5-defensible` as the target; say what should become better in practice.
 3. Resolve any remaining ambiguity in purpose, scope or result-consuming work or decision through E.22. Keep an adequate question; constitute a separate E.22 frame only when its declaration is needed.
 4. Run the declared evaluation. When E.21 is the selected evaluation, retain its complete result: every coordinate, `ShortRationale`, `PrecisionRestorationProfile`, evidence basis, coordinate payload, and status. A loop note, blocker summary, or "no blockers" statement is not a substitute. If dated evaluation Work is asserted, identify it and its result binding or direct result relation; keep any durable result episteme separate.
@@ -308,7 +310,7 @@ ExpectedEvaluationResultChange@Context <: U.Episteme:
 
 `ExpectedEvaluationChangeExpressionKindValue` is `expectedValue | expectedRange | expectedDirection`. Exactly one of value, range, or direction is present according to that kind. An expected value includes its exact kind and is admitted by `coordinateScaleRef`; an expected range belongs to that scale. `EvaluationScaleDirectionValue` is `increaseOnScale | decreaseOnScale | preserveWithinRange | enterDeclaredRange | leaveDeclaredRange`. Supply `declaredDirectionRangeRef` exactly for the last three. An increase or decrease requires a scale ordering. Preservation and exit require a baseline inside the range, entry one outside it. Check what the observations and their uncertainty establish at both ends before reporting a transition.
 
-Predict what the proposed change to this baseline would achieve under comparable evaluation. Keep that prediction. Once a successor exists, link its actual version and its own observations in the loop record. Its listed prediction fields contribute to claim content; a new claim content, EntityOfConcern, or effective reference scheme yields another C.2.1 episteme edition. A changed grounding, viewpoint, applicability, qualification, source-currentness, carrier, or rendering relation does not by itself change the prediction episteme; revise its claims when that change alters the prediction. It is not an operation, move, transition, work occurrence, or proof of improvement.
+Predict what the proposed change to this baseline would achieve under comparable evaluation. Keep that prediction. Once a successor exists, link its actual version and its own observations in the loop record. The listed prediction fields contribute to claim content. A change in claim content, EntityOfConcern or effective reference scheme identifies a distinct C.2.1 episteme. Establish [edition continuity](https://fpf.tools/C.2.1:4.5) separately. A changed grounding, viewpoint, applicability, qualification, source-currentness, carrier, or rendering relation does not by itself change the prediction episteme; revise its claims when that change alters the prediction. It is not an operation, move, transition, work occurrence, or proof of improvement.
 
 `ImprovementLoopDecisionValue` is `stop | continue | switchMethodFamily | openNewFrame | holdUntilInformationBasisSufficient`. The hold value has non-empty `unfilledInformationBasisPositionDescriptionRefs[]` and an `informationBasisSufficiencyConditionRef`; other values leave both absent. Each description says which information-basis position is unfilled without referencing a nonexistent entity. The sufficiency condition says what information would make continuation admissible. To rely on permission, identify the governing terms and any decision that made the selected continuation effective. The recorded value can report that decision. Evidence of execution is needed to report that the action took place.
 
@@ -356,7 +358,7 @@ Justify the family by the characteristic space, predicted changes at the declare
 
 * [PDSA and PDCA](https://fpf.tools/Library.Reference:6.5.3.1). Deming stresses studying a prediction. ASQ includes analysis and learning in Check. Is the task to maintain a standard, test a change or provide for its sustained use?
 * [POOGI](https://fpf.tools/Library.Reference:6.5.3.2). Distinguish the system constraint, today’s buffer response, a change of settings and transformation. Cox III and Lynn H. Boyd connect Buffer Management, Five Focusing Steps and Change Question Sequence without fixing a number of levels. A response to one warning can suffice. If departures recur, investigate what sustains them. Where a better response would fall short and a change is warranted, alter that condition and check subsequent flow. Allow for delays, strategic assumptions and agreements across organizations where relevant.
-* [John R. Boyd’s OODA](https://fpf.tools/Library.Reference:6.5.3.3). Before removing a wait for orders, find out what the order told the recipient. What does shared orientation already let the participant recognise and do? [Find the last moment the observation could change the action](https://fpf.tools/C.43:4.7). Recover implicit guidance and explicit hypotheses tested in action. Keep Boyd’s distinction between command/control and appreciation/leadership.
+* [John R. Boyd’s OODA](https://fpf.tools/Library.Reference:6.5.3.3). Before removing a wait for orders, find out what the order told the recipient. What does shared orientation already let the participant recognise and do? [When could the participant still use an observation to change the action?](https://fpf.tools/C.43:4.7) Recover implicit guidance and explicit hypotheses tested in action. Keep Boyd’s distinction between command/control and appreciation/leadership.
 
 Retain the evaluation basis and affected parties’ rights. For a changed purpose, subject, capability or organization, [follow the change into performance](https://fpf.tools/Library.Reference:6.5).
 

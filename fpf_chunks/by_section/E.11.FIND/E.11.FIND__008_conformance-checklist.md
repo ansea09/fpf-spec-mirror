@@ -6,12 +6,12 @@ section_id: "E.11.FIND:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:7 — Conformance Checklist"
-line_start: 116870
-line_end: 116877
+line_start: 126667
+line_end: 126674
 dependencies:
   - "B.5.PI"
   - "E.11"

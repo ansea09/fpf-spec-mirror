@@ -6,12 +6,12 @@ section_id: "A.1.SCR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__013_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:11 — SoTA-Echoing"
-line_start: 4292
-line_end: 4303
+line_start: 4461
+line_end: 4472
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -30,9 +30,9 @@ keywords:
 
 | External source | Contribution used here | A.1.SCR use and boundary |
 | --- | --- | --- |
-| Florio and Linnebo, [*Introduction to Constructional Ontology*](https://ceur-ws.org/Vol-3882/foust-5.pdf), JOWO/FOIS 2024, CEUR Workshop Proceedings 3882, §1, pp. 1–3, and §3, p. 4 | Construction choices affect identity and require constructors, inputs, and construction-sensitive distinctions. | Only the system-dependent branch in A.1.SCR:4.3 applies the six-component test. Return `unknown` when missing information prevents determining either satisfaction or failure. |
-| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439v1), arXiv:1210.7439v1 (2012), §1.1, pp. 1–4 | Possible transformations depend on substrate attributes and constructor conditions. | At A.1.SCR:4.3 and 5.1, test whether facts about the proposed assembly satisfy the applicability and compatibility conditions of a governed larger-assembly construction rule. |
-| Chris Partridge, [*BORO Ontology*](https://research.borosolutions.net/boro-ontology/), C-FORS Summer School, University of Oslo, 23 May 2025, slides 19, 22–24 and 28 | Four-dimensional identity pressure asks what exists through change and across extent. | Use A.1.SCR:4.8 for the entity and kind distinctions; shared extent alone does not establish identity. |
+| Florio and Linnebo, [*Introduction to Constructional Ontology*](https://ceur-ws.org/Vol-3882/foust-5.pdf), JOWO/FOIS 2024, CEUR Workshop Proceedings 3882, §1, pp. 1–3, and §3, p. 4 | Construction choices affect identity and require constructors, inputs, and construction-sensitive distinctions. | **Adapt.** For system recognition use §4.3. A change of wording alone gives no reason to change the proposed bearer. A change of construction can require a fresh identity test (§4.8). |
+| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439v1), arXiv:1210.7439v1 (2012), §1.1, pp. 1–4 | Possible transformations depend on substrate attributes and constructor conditions. | **Adapt** the possibility question in §§4.3 and 5.1. Compatibility with a larger assembly can survive a change that defeats a required operation. Test the capability separately (§4.6). |
+| Chris Partridge, [*BORO Ontology*](https://research.borosolutions.net/boro-ontology/), C-FORS Summer School, University of Oslo, 23 May 2025, slides 19, 22–24 and 28 | Four-dimensional identity pressure asks what exists through change and across extent. | **Adapt** the question of extent in §4.8. FPF uses a kind-specific continuation rule. Shared extent alone does not establish identity across kinds. |
 
-The conditional method is an FPF synthesis.
+Use the less costly direct route in §4.2 when the decision concerns only what was done or promised. Reopen recognition when the decision turns on **which system** did the work or must still be capable of it. A full system inventory cannot settle an attribution by itself (§5.1).
 

@@ -6,12 +6,12 @@ section_id: "E.24.UK:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:4 — Solution"
-line_start: 132656
-line_end: 132943
+line_start: 142493
+line_end: 142780
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -197,7 +197,7 @@ A receiver needing a different membership or substitution distinction must state
 | `E24UK-NAR-U-CAPABILITY-01` | `U.Capability`; `reject` | A.2.2 planning, promise, fit and development uses require a holder System and qualified ability claims, not another individual or classificatory distinction. Use `U.System` and C.2.1 epistemes when an assertion needs an identified account. |
 | `E24UK-NAR-LSMT-01` | `U.LanguageStateMoveTrajectory`; `reject` | A.16.0 needs an ordinary C.2.1 history account and an E.24.PUB expression/publication form. The recovered branch, loss, lineage and responsibility uses require no additional individual or durable classification. |
 | `E24UK-NAR-AIPR-01` | `U.ActionInvitationPrecisionRestoration`; `reject` | A.6.A governs a precision-restoration move; the title admits no further kind, and any exact relation claim still needs its direct obtaining predicate and identity rule |
-| `E24UK-NAR-EPUB-01` | `U.EpistemePublication`; `reject` | for the availability-only use in section 5.0, C.2.1 identity and the exact E.24.PUB participation claim suffice; no additional classification is needed. A receiving classification use is assessed separately under C.3.2 and the admission tree. |
+| `E24UK-NAR-EPUB-01` | `U.EpistemePublication`; `reject` | for an availability claim such as the one in §5.0, C.2.1 identity and the exact E.24.PUB participation claim suffice; no additional classification is needed. A receiving classification use is assessed separately under C.3.2 and the admission tree. |
 
 These three language dispositions retain the same independently identified systems and formation, interpretation and reference predicates that the proposed public kinds would classify. The receiving comparisons use those identities and predicates; no further classification consequence is needed. Their ontology disposition is `subject-pattern-use`: apply E.5.2.L directly. No additional LanguageOntic or positive public-kind admission follows from these results.
 
@@ -207,7 +207,7 @@ Generic `reuse` and `local-kind` are decision exits, not accepted example result
 
 Use the disposition to decide how to repair each use of the name. Method-description claims retain `U.MethodDescription`; exact viewpoint and view claims retain `U.Viewpoint` and `U.View` only under E.17.0 membership.
 
-For the availability-only use rejected by `E24UK-NAR-EPUB-01`, recover the selected `U.Episteme`, obtaining `EpistemePublicationRelation` occurrence, particular expression, optional reusable form or independently identified carrier that the claim concerns. When a source use instead requires classification by publication participation, preserve that need and follow the admission tree in section 4.3.
+For the availability-only use covered by `E24UK-NAR-EPUB-01`, recover the selected `U.Episteme`, obtaining `EpistemePublicationRelation` occurrence, particular expression, optional reusable form or independently identified carrier that the claim concerns. When a source use instead requires classification by publication participation, preserve that need and follow the admission tree in section 4.3.
 
 Here `dependent` describes how admission and identity are related. It does not apply merely because something is named in a record, participates in a relation, or qualifies the interpretation of an episteme.
 
@@ -271,7 +271,7 @@ The decision and its two outputs are three distinct C.2.1 epistemes. Each output
 
 1. **Recover the candidates and criterion.** Begin with the decision the classification is to support. Identify the decision subject, the individuals to classify and the inference that depends on membership. An accepted criterion and suitable evidence can settle the classification before a future classifier is named. Establish who originated the criterion, who applied it or who admitted it when that contribution is at issue. If several classifications are used together, establish the relationship required by that inference. When the use needs classification, identify the candidate individuals, stable membership or identity rule, intended extent and nearest non-member. For a relation kind, use the rule that defines its participant meanings, obtaining, applicability, and occurrence identity, and cite the PatternID that locates that rule; an `A.6.RCD` application may record a derived or primitive candidate only with a proposed direct subject settlement. If the decision subject cannot be identified, keep the inquiry open. If classification is needed but its criterion is missing, the inquiry also stays open. A positively identified use that needs no classification can instead support `reject` under step 6.
 2. **Try an admitted durable kind.** If one accepted result already preserves those individuals, the criterion, extent, boundary, and use, record `reuse` through that result and stop.
-3. **Try bounded classification.** If bounded classification supplies the required judgement or quantification, identify or make the C.3.2 declaration that supplies its criterion and record `local-kind` for that use. When another practice needs to rely on it, establish whether that criterion applies there, or which correspondence permits the intended inference. Several practices can share a local criterion. Different criteria can also serve them when the relationship between the resulting judgements is sufficient.
+3. **Try bounded classification.** If bounded classification supplies the required judgement or quantification, identify or make the C.3.2 declaration that supplies its criterion and record `local-kind` for that use. When another practice needs to rely on it, establish whether that criterion applies there, or which correspondence permits the intended inference. Several practices can share a local criterion. Different criteria can also serve them when the relationship between the resulting judgements is sufficient. Hold the local classifications and permitted correspondences fixed. Could the requested judgement still differ? If so, identify the distinction they fail to carry and test whether a bounded repair would supply it. If the judgement follows throughout the required range, use that reasoning directly.
 4. **Test the need for a new durable kind.** Proceed to positive admission only when repeated cross-pattern use needs one stable membership law that existing durable kinds and direct relations cannot preserve. Run the eight tests and name each downstream question, its defining or testing rule, and the PatternID that locates that rule.
 5. **Choose the positive form.** First ask whether the added predicate applies to the very same individual of an admitted root. Use `root` for individuals with their own independent identity rule, `same-individual-dependent` when one root individual gains an additional stable membership predicate and inclusion law, or `identity-dependent` when a distinct individual has an already governed dependence relation to one root individual plus all discriminators.
 

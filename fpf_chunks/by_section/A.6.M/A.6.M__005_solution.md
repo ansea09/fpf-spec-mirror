@@ -6,12 +6,12 @@ section_id: "A.6.M:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:4 — Solution"
-line_start: 25370
-line_end: 25572
+line_start: 26560
+line_end: 26768
 dependencies:
   - "A.10"
   - "A.20"
@@ -139,6 +139,12 @@ InterfaceSpecification claim content:
 `interfaceSpecificationRef` is one `U.EpistemeRef` constrained to that specification form. Under the effective reference scheme it resolves one already identified `InterfaceSpecification`; it carries none of the specification content itself. Two spellings or serialized references may resolve the same unchanged specification. Retargeting the reference selects another already identified specification without changing the previous one. Changing identity-bearing specification content, its `EntityOfConcern`, or its effective reference scheme yields another episteme. When no complete specification is established, keep an explicit `interfaceSpecificationGap` rather than a partly filled reference.
 
 A signature declares vocabulary, laws, and applicability. Use A.6.5 only for `SlotSpec` positions in a `RelationSignature`, A.6.1 for operation arguments and results, and the representation convention for field positions. Resolve variation points through their platform grammar. A protocol or schema constrains interaction. A mechanism reference can substantiate a realization relation. Evidence relations, source relations, reliance relations, and conformance expectations substantiate reliance only when the corresponding evidence, source-use, assurance, or conformance claim is being made. A referenced specification may contain all the conditions needed for a simple interface; its citation alone does not establish that a candidate satisfies them. Any explanatory `nonAdmissibleUse` or `unsupportedModuleInference` is optional: retain it only when an independently grounded, plausible misreading changes truth or use under F.19:4.
+
+**Will the parts work together under those terms?** To check a proposed guarantee, start from the allowed initial combinations of states and versions. At each reachable stage, what can one side send or do, and what can the other accept then, with what meaning and effect? Compare in each required direction. Include allowed timings and failures. Follow the resulting joint states, accounting once for each shared limit. A mismatch rules out the guarantee if the interaction can actually occur. A missing response can also violate a duty even if every exchange that occurs is acceptable.
+
+For a finite model, add the successors of each reached state until none is new. Keep whatever history matters for future choices and outstanding duties. Every reachable state is then covered, since the initial states are included and no transition leads outside. Follow each outstanding duty to discharge, expiry or a stop. Could it remain pending forever? In a finite model that would require returning to a state with the same duty still pending. Look for a reachable cycle that can repeat without discharging it. Check whether the timing and progress rules actually permit indefinite repetition. For a claim that the parties **can arrange** compatibility, identify which choices they control. [Find rules they can follow](https://fpf.tools/C.32.LCA:4.4) with their own information and check the interactions those rules still allow. A conflict they can avoid need not defeat that claim.
+
+For a proposed replacement, work from the states in which the change is allowed. Which earlier promises, pending exchanges and joint limits survive the change? Recheck them through the transition as well as in the new arrangement. Then apply the substitution policy, including any evidence it requires for this configuration.
 
 #### A.6.M:4.3 - Repair applications for overloaded words
 

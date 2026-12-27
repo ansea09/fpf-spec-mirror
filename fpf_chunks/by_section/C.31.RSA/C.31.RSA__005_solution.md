@@ -6,12 +6,12 @@ section_id: "C.31.RSA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:4 — Solution"
-line_start: 81103
-line_end: 81249
+line_start: 85148
+line_end: 85294
 dependencies:
   - "A.10"
   - "A.19"
@@ -44,14 +44,14 @@ C.31.RSA governs reusable-structure accounting over declared structures and stru
 
 #### C.31.RSA:4.0 - Recover reuse and residue from instances
 
-Start with the decision. To establish past use, trace what an identified delivery took from the shared design, procedure, evidence or physical article. Name what was carried over and which changes the delivery team made. Two independently made products can both fit the same specification. That can establish conformity even when the origin of one product is unknown. To identify who designed a part, compare the instructions, designs, parameter settings and help already supplied with the choices made during the work. An outside design bureau or an authorized design service can supply geometry that the workshop uses as received. A worker can produce the correct adapter from a supplier's drawing or choose and justify its geometry independently. A cutting or assembly record can establish execution in either case. Attribute the design choices to the performers for which the evidence establishes them. To assess a performer’s ability to justify an option, establish the reasoning it supplied for that choice. Work completed before one particular template arrived rules out the use of that template but can still have followed another drawing. To commission a further design, compare the choices it requires and the help that will be available with those the proposed performer actually made under comparable conditions. One independently designed flange can support a further flange assignment while leaving design of an entire adapter open.
+What crossed from one delivery to another? For a past use, trace what the delivery took from a shared design, procedure, result or article and what changed locally. Two products can meet the same test by independent designs. To credit a design choice, establish what was still open after the instructions, settings and assistance already supplied, who chose and on what grounds. Earlier completion can rule out a particular source. To commission another design, compare the choices and help involved with those for which the performer has demonstrated the necessary judgement (§5.1).
 
-For a proposed use, compare what the recipient needs with what the shared design or procedure supplies in the intended conditions. Check that the chosen settings work **together**, including their interfaces and any local adaptation. A supported design rule, qualification or test that already covers this combination can answer the question before the first delivery there. If a necessary condition fails, identify what has to change or which alternative fits. If its value is unknown and it could change the answer, identify what would settle it. Actual use at the new site will have its own production or work history.
+For a proposed use recover what the recipient needs and under what conditions. For a system being designed, read the [conditions and expected behaviour in the acceptance tests](https://fpf.tools/SYSE.2:4.0). What must the shared part supply there? Which observations, expectations and grounds for using an earlier result still apply? A change can leave the procedure usable and call for another run. For each admitted delivery find which versions work with its interfaces and permitted adaptations, and what work those adaptations require. Separate demonstrated coverage, definite exclusions and the open cases. What observation would settle an open case that matters?
 
-For a claim about a whole family, explain why the common rule covers all the admitted combinations. One admitted combination that needs an extra operation defeats a promise of use without that operation throughout the family. Preserve the supported uses elsewhere. A known count of template uses can finish a request for that count.
+For one version across a nonempty family look for a version known to serve every member. Rule out that promise when every candidate fails somewhere. In between, try an unresolved combination that could save or eliminate a remaining candidate. If the version may vary, identify what stays common and when the permitted choice can be made. The person or system making it needs one workable choice across the deliveries it still cannot distinguish. Check shared commitments together. Keep the narrower uses even when the family claim fails (§5.1).
 
 1. **Follow the same required result through the instances.** Use the available products, configurations, instructions, test and approval material, or actual work records to recover what supplies that result, what it receives, and the conditions of each connection. C.30.ASV helps recover the selected structure; C.32.MWA.PP:4.1 and :4.4 help trace performance and provision when those relations matter. Compare the relation or way of doing.
-2. **Explain the differences that matter.** Identify the requirement, input, environment or local arrangement that accounts for each consequential difference. A contract can already settle whether the customer needs an on-site witness. When the reason is unclear, use a contrasting delivery, a work record, the provider's account or a bounded trial that can distinguish the plausible explanations. Preserve an established shared part while investigating a difference that could change its use.
+2. **Explain the differences that matter.** Which obligation, input, environment or local arrangement accounts for each difference? When the reason is unclear, choose a contrasting delivery, a work record, the provider’s account or a trial that can distinguish the plausible explanations. Preserve independently established reuse while investigating a difference.
 3. **State the reusable rule and its permitted variation.** Identify what can remain the same, which values or steps change, and under which conditions the resulting instance still supplies the required result. A necessary customer-specific approval or local adaptation may remain bespoke. A repeated workaround may instead expose a missing parameter, interface condition or Method step. Actual substitution, evidence validity and assurance claims retain their subject rules; resemblance between instances does not establish those claims.
 4. **Choose the next sufficient result.** The shared rule, its permitted changes and the remaining local work may finish the account. When considering a repair under :4.5, trace its consequences through an affected delivery, including who would take on the work moved elsewhere. C.32 can use the proposed change as a candidate. Record a relocation as accomplished when it has taken effect.
 5. **Count when a count or share matters.** Select the population, unit and reuse test from the question (§§4.1–4.4). For a threshold, bound the result across the possible classifications. If both bounds settle the comparison in the same way, you can stop (§5.2). Otherwise tighten the bounds or resolve the cases that could change the decision. Counted uses, valid evidence reuse and the ability to share a Method across deliveries require different grounds.
@@ -74,7 +74,7 @@ ReusableStructureAccountingDescription@Context:
   nonAdmissibleUse?:
 ```
 
-`accountingBasisRef` identifies the accounting rule. The rule may concern description length, dependency edges, work items, evidence package count, cost share, template instances, interface variants, regulatory case sections, or another declared basis. The accounting rule is not implied by the word "reuse".
+`accountingBasisRef` states what counts as one unit, what qualifies and how overlaps and changes between deliveries affect the count (§§4.3–4.4).
 
 Well-formedness: every slot is over declared `structureRefs`, declared `structuralAspectRefs`, and one declared accounting basis. Slot labels are explanatory; they are not root kinds and are not automatically commensurable.
 
@@ -130,7 +130,7 @@ total-described-structure under accountingBasisRef:
   hidden or residual uncertainty slots
 ```
 
-These slots describe one account. Add contributions only when the accounting rule makes them additive on the chosen basis. Allocating each hour of work once can give a total duration of effort. Two views of the same hour cannot give two hours of effort. For ranking use the comparison rule in §4.3.
+Add only contributions that the accounting rule makes additive. Check whether two views refer to the same contribution before counting them (§5.1). For ranking use the comparison rule in §4.3.
 
 #### C.31.RSA:4.5 - Structure-relocation actions
 
@@ -146,7 +146,7 @@ RSA is useful because it points to relocation and repair actions:
 | Compression hides needed distinctions. | Recover the omitted distinctions or reduce compression. Use C.29 when choosing or transferring the mathematical representation, or relying on its result, leaves an unresolved question. |
 | Bespoke residue protects necessary local variation. | Keep it as a bounded exception with its use conditions and any action-changing limit. |
 
-A high reusable-structure share is not always good. The architecture question is where structure lives—for example, in reusable templates, interfaces, flows, control relations, work methods, evidence packages, or unique exception networks and hidden coupling—and what action follows.
+Where would the work of accommodating a variation move, who would do it and what would that change for the recipient?
 
 After a relocation or reuse move, ask what got worse:
 

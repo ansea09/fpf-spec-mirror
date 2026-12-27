@@ -6,12 +6,12 @@ section_id: "B.2.3:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__012_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:9 — Rationale"
-line_start: 47461
-line_end: 47464
+line_start: 49163
+line_end: 49166
 dependencies:
   - "A.1"
   - "A.10"
@@ -36,5 +36,5 @@ keywords:
 
 ### B.2.3:9 - Rationale
 
-B.2 governs whole reidentification and C.2.1 governs episteme identity. A change in what one can infer under new conditions (:5.2) leaves the old conditional claim intact. Use A.6 for morphing or retargeting and A.12 and A.15.1 for the Systems doing the work.
+B.2 governs whole reidentification and C.2.1 governs episteme identity. A change in what follows under new conditions leaves the old conditional claim intact (§4.1). Use A.6 for morphing or retargeting and A.12 and A.15.1 for the Systems doing the work.
 

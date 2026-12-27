@@ -6,12 +6,12 @@ section_id: "A.6.B:8"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__010_archetypal-grounding-tell-show-show.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:8 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 16575
-line_end: 16961
+line_start: 17087
+line_end: 17483
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -92,6 +92,14 @@ An effect interface declares operations; handlers supply computation behavior. T
 * **E:** ties “what happened” to observable carriers (traces, logs, metrics, and events) so commitments can be adjudicated.
 
 The square prevents accidentally writing handler obligations as laws or treating observability as a definition.
+
+**Who had to do what?** A draft says “clients must satisfy the applicability”. Is the specification limited to clients using this interface, or does the handler test each request? The author recovers the declared scope and a distinct entry rule. Within that scope the handler admits a request exactly when it includes field `X` ([§5.2](https://fpf.tools/A.6.B:5.2), A). The rule says nothing yet about what any particular client owes.
+
+`APIEntryPolicy-v4` requires covered clients to include `X` in every request. This is the generic D claim. For `ClientIntegrator-A`, establish the separate commitment `COM-17` to include `X` before asserting the individual duty. Likewise, the policy requires covered providers to reject requests lacking `X`. Provider `S` has taken that duty under commitment `C`. Each D claim refers to the same A rule ([§6.2.1](https://fpf.tools/A.6.B:6.2.1)).
+
+Yesterday the handler rejected a request missing `X`. Its log records the failed check and the rejection for that request. These E claims can support a judgement about that enforcement. Recover the actual work and the link to the log before relying on it ([§6.2.2](https://fpf.tools/A.6.B:6.2.2)). A separate policy requires covered providers to retain those logs. The observation from yesterday leaves retention through the audit date open ([§6.2.3](https://fpf.tools/A.6.B:6.2.3)).
+
+**Who chooses the record?** Change the rule for the next audit. A request now qualifies exactly when it includes both `X` and `Y`. The auditor knows the handler applies the rule correctly and exactly one of those two fields was missing from a rejected request. The auditor has no other information about which one. Suppose `S` must supply either the request trace or the rejection notice, at its own choice. The revised terms let the auditor choose which record is due. Either record can arrive under either version. If the auditor requests the trace in time and `S` supplies only the notice on time, `S` fulfils the original duty but fails the revised one. Both records identify the request. The notice says only that it was rejected. The trace also identifies the missing field. With the notice alone either omission is still possible. Even timely fulfilment under the original terms can leave the auditor unable to name the field. Return to [§4.4](https://fpf.tools/A.6.B:4.4) before proposing a different duty.
 
 #### A.6.B:8.3 - Show #2: ML evaluation protocol boundary (reproducibility discipline)
 
@@ -217,12 +225,12 @@ Recover the measurement definition, admitted operating envelope, actual evaluati
 **Explain the dated measurement.** Under steps 2–3 of §4.4, the observed value requires its computation meaning, operating conditions and actual basis. The author therefore selects these claims:
 
 **L-API-01 (Definition).**
-`p95_latency(window W, population P, unit U, method M)` is defined as … (formal measurement definition).
+For a nonempty set of requests P in the five-minute window W, measure elapsed time in whole milliseconds from receipt of each request to the end of its response. In this test all requests complete within W. Sort the times in increasing order. For n requests take the value at rank ⌈0.95n⌉, starting at one. The declared method M uses an exact histogram with one bin per millisecond.
 *(Lives in Signature.Laws or a referenced measurement definition pack.)*
 
 **A-API-01 (Gate predicate: admissibility).**
 In this expanded case, the evaluation mechanism admits assessment of “p95 < 200ms” only under its declared load profile, deployment region, sampling method and window. Its entry predicate is:
-`AdmissibleLatencyClaim := (region=US) ∧ (concurrency≤X) ∧ (payload≤Y) ∧ (W=5m) ∧ (M=HDRHistogram@v…) ∧ (P=requests that match filter F)`
+`AdmissibleLatencyClaim := (region=US) ∧ (concurrency≤X) ∧ (payload≤Y) ∧ (W=5m) ∧ (M=declared exact histogram method) ∧ (P is a stated nonempty subset of requests matching F) ∧ (all requests complete in W)`
 *(References L-API-01 for definition.)*
 
 **E-API-01 (Evidence / carriers).**
@@ -230,12 +238,12 @@ For `LatencyEvaluation-T1` over `Γ_time=[t1..t2]`, carriers `TraceBatch-T1`, `H
 *(References `A-API-01` and `L-API-01` for the operating conditions and metric definition.)*
 
 **E-API-02 (Observed value claim).**
-For interval `Γ_time = [t1..t2]` under conditions pinned to `A-API-01` and using carriers in `E-API-01`, `LatencyEvaluation-T1` produced `LatencyResult-T1` with observed `p95_latency = 173ms` (computed per `L-API-01`).
+For interval `Γ_time = [t1..t2]` under conditions pinned to `A-API-01` and using carriers in `E-API-01`, `LatencyEvaluation-T1` produced `LatencyResult-T1` with observed `p95_latency = 173ms` (computed per `L-API-01`). Here P includes only the recorded requests matching F.
 *(References A-API-01, L-API-01 and E-API-01.)*
 
 **Return to the measurement question.** The author writes: “During `[t1..t2]`, the observed p95 latency was `173ms` under the operating and sampling conditions in **A-API-01**, using the definition in **L-API-01** and the evaluation evidence in **E-API-01** (**E-API-02**).”
 
-This connects the value to the conditions under which the reader can interpret it. Here `P` already identifies the sampled requests. A conclusion about all covered endpoints also needs the coverage check below. If the reader asks about another region or sampling method, return to the applicability of **A-API-01** and the basis of the corresponding evaluation.
+Each of the twenty recorded requests has one timing. In increasing order, the nineteenth was 173 ms and the twentieth was 240 ms. The test for this set passes. If the reader asks about another region or sampling method, return to **A-API-01**. What if a client relies on all the endpoints together?
 
 **A wider question about the same service.** Which interface does the undertaking cover? Who owes the latency performance and who must publish incident notes? Could the auditor count on access to the evidence throughout the audit window? For this question, suppose the author recovers the following interface declaration and commitments.
 
@@ -244,8 +252,8 @@ This connects the value to the conditions under which the reader can interpret i
 *(Signature-level structure.)*
 
 **D-API-01 (Commitment).**
-Under the separately obtaining `LatencyCommitment-API-01 : U.Commitment`, the admitted service-maintaining system `ServiceOperations-A` SHALL keep p95 latency below 200 ms for pooled requests at the endpoints in `L-API-02` in every window meeting `A-API-01`, as measured under `L-API-01`.
-*Check the filter and observations for coverage of this population. The records in `E-API-01` concern one window.*
+Under the separately obtaining `LatencyCommitment-API-01 : U.Commitment`, the admitted service-maintaining system `ServiceOperations-A` SHALL keep p95 latency below 200 ms for the full pool of requests selected by F across the endpoints in `L-API-02`. Apply `A-API-01` with P set to that entire pool and M to the method in `L-API-01`. The duty applies in every window qualifying on those terms, even if the collector loses some or all of the timings.
+*Check coverage under [§4.4](https://fpf.tools/A.6.B:4.4).* Suppose an independent count at entry establishes that exactly one more request belonged to the pool in this window. The collector lost its timing after selection. The load, region and window still qualify. For twenty-one, rank twenty decides. A missing time of 180 ms would put twenty requests below 200 ms. A time of 200 ms would leave only nineteen below it. The recorded result alone cannot settle compliance. Even without the exact time, an independent record of whether this request took less than 200 ms would settle this window. [When is a count enough?](https://fpf.tools/A.6:4.1.1)
 
 **D-API-02 (Operational duty).**
 Admitted operations system `SRE-A` is the duty bearer of separately obtaining `IncidentNoteCommitment-API-02 : U.Commitment`; it SHALL publish incident notes when `LatencyCommitment-API-01` is violated and SHALL avoid claiming compliance outside `A-API-01`.
@@ -261,7 +269,7 @@ For that assurance question, the author uses §6 to connect the declared conditi
 
 * **A-API-01** is “the predicate”.
 * **D-API-01 → A-API-01** states the commitment under the gate or envelope.
-* **E-API-01 → A-API-01** identifies the operating conditions under which the evidence was obtained. The auditor can compare them with the entry rule and use the evidence to assess the latency duty.
+* **E-API-01 → A-API-01** identifies the operating conditions under which the evidence was obtained. Check the predicate for the requests measured. To assess the duty, check it again for the full pool. Which outcomes are still possible for the requests with missing timings?
 * **D-API-03 → E-API-01** identifies the carriers that `TelemetryOperations-A` must retain or make available for the audit window.
 
 ###### A.6.B:8.4.3.4 - Readable recomposition
@@ -280,7 +288,7 @@ The broader assurance question uses the following selection. The earlier measure
 * `E-API-02` reports observed performance under `A-API-01` for `Γ_time=[t1..t2]`.
 
 **Plain recomposition (one paragraph, readable):**
-“For the API endpoints and parameters in **L-API-02**, the latency target uses the p95 definition in **L-API-01**. The mechanism admits evaluation only under the operating conditions in **A-API-01**. `ServiceOperations-A` must keep p95 latency below `200ms` for the pooled requests in each qualifying window (**D-API-01**). `SRE-A` must publish incident notes for violations of **D-API-01** and avoid claiming compliance outside **A-API-01** (**D-API-02**). To assess this window, check the coverage of the records in **E-API-01**. `TelemetryOperations-A` must retain those records or make them available for the audit window (**D-API-03**). Under those operating conditions the observed p95 over `Γ_time=[t1..t2]` was `173ms` (**E-API-02**).”
+“For the API endpoints and parameters in **L-API-02**, the latency target uses the p95 definition in **L-API-01**. The mechanism admits evaluation only under the operating conditions in **A-API-01**. `ServiceOperations-A` must keep p95 latency below `200ms` for the full pool selected by F in each window qualifying for that pool, even if no timings survive (**D-API-01**). `SRE-A` must publish incident notes for violations of **D-API-01** and avoid claiming compliance outside **A-API-01** (**D-API-02**). To assess this window, check the coverage of the records in **E-API-01**. `TelemetryOperations-A` must retain those records or make them available for the audit window (**D-API-03**). Under those operating conditions the recorded requests had an observed p95 over `Γ_time=[t1..t2]` of `173ms` (**E-API-02**).”
 
 **Can the auditor count on access?** Suppose `TelemetryOperations-A` keeps the records throughout the audit window and makes none available to the auditor. That would satisfy **D-API-03**. Writing “retain **and** provide access” would turn this performance into a violation. Writing just “retain” would rule out the other way of meeting the terms. To establish a duty to give the auditor timely access, find the term that requires it and who bears that duty. For the audit itself, which records could the auditor retrieve in time? Which did the auditor use?
 
@@ -292,7 +300,7 @@ The broader assurance question uses the following selection. The earlier measure
 
 ###### A.6.B:8.4.4.2 - Atomize + Classify
 
-First recover which assertion *ensures* is meant to express. In this constructed case, a reader initially needs to interpret the geometric requirement at the shaft–bushing boundary. The author obtains the declared datum, tolerance and measurement convention, then uses steps 2–3 of §4.4 to select the two definitions that make that requirement interpretable:
+First recover which assertion *ensures* is meant to express. In this constructed case an assembly engineer wants to know what to measure in the test of the shaft–bushing fit. Steps 2–3 of §4.4 lead to two definitions.
 
 **L-FIT-01 (Definition).**
 `coaxiality` is defined relative to a declared base axis and measurement method (datum scheme, instrument, tolerance zone).
@@ -302,7 +310,7 @@ First recover which assertion *ensures* is meant to express. In this constructed
 The boundary relation involves shaft, bushing, datum axis, tolerance class, temperature window, assembly procedure class.
 *(Signature-level arity recovery / slots.)*
 
-**Return to the interpretation question.** The author writes: “Interpret the coaxiality requirement for the shaft–bushing boundary using its declared datum scheme, measurement method and tolerance zone (**L-FIT-01**), with the participants and applicable temperature and assembly conditions in **L-FIT-02**.” The reader can now locate what the geometric requirement means. A measured claim about a particular lot needs a further answer.
+**Return to the interpretation question.** The two definitions tell the assembly engineer what to look up. For the shaft and bushing in **L-FIT-02**, obtain the applicable drawing and measurement procedure. Which datum, instrument and tolerance zone apply under **L-FIT-01**? Establish the required temperature and assembly conditions. Measure as specified and compare the result with that zone. Whether the assembly works in use also depends on whether this test captures the needed behavior. [Test that assumption in the enclosing system](https://fpf.tools/SYSE.2:4.3).
 
 **Changed question: determine what was established for lot L123.** The author obtains the evaluation rule and the dated measurement facts. The admissible process envelope and actual evaluation connect the geometric meaning to this lot. Their source recovery supplies the next three claims:
 
@@ -345,7 +353,7 @@ For this broader question the author connects the definition, admissibility, dut
 * `E-FIT-01` identifies the evidence for the observation in `E-FIT-02`. `QualityEngineer-A` must retain or expose the records (`D-FIT-02`).
 
 **Plain paragraph:**
-“Interpret the coaxiality requirement using the definition and datum in **L-FIT-01** for the boundary described in **L-FIT-02**. The evaluation is admissible only under the manufacturing and assembly conditions in **A-FIT-01**. `ProcessEngineer-A` must ensure those conditions hold and withhold release if they fail (**D-FIT-01**). For lot `L123` over `Γ_time=[t1..t2]`, the evaluation found coaxiality within tolerance (**E-FIT-02**). `QualityEngineer-A` must retain the measurement and process records used for that finding (**E-FIT-01**) or make them available (**D-FIT-02**).”
+“Interpret the coaxiality test using the definition and datum in **L-FIT-01** for the boundary described in **L-FIT-02**. The evaluation is admissible only under the manufacturing and assembly conditions in **A-FIT-01**. `ProcessEngineer-A` must ensure those conditions hold and withhold release if they fail (**D-FIT-01**). For lot `L123` over `Γ_time=[t1..t2]`, the evaluation found coaxiality within tolerance (**E-FIT-02**). `QualityEngineer-A` must retain the measurement and process records used for that finding (**E-FIT-01**) or make them available (**D-FIT-02**).”
 
 ##### A.6.B:8.4.5 - Example 3 — Management (project “approved or aligned”)
 
@@ -443,6 +451,8 @@ Assume the grant permits repeated use and still covers this plan. The current pr
 The result records `decisionValue=block`, action consequence “hold `CalibrationWorkPlan-17C` outside entry”, the remaining Zone 8 service scope and window, and recheck when the grant, conflict result, profile, scope, or window changes. It neither resolves the conflict nor revokes `MaintenanceCalibrationGrant-17`.
 
 **Rejected classification.** “The visible permit is D, so the grant exists, the Work exercised it, and the Work was non-violating” is not one atomic claim and is false as a classification shortcut. The carrier observation is `E-CAL-07`; the grant, exercise, evaluation finding, and `E-CAL-08` gate result remain the separately classified claims above.
+
+**What should the next shift do?** Apply [§4.5](https://fpf.tools/A.6.B:4.5). Suppose the next shift receives only the block for plan 17C and knows the grant is current. Its other evidence leaves open both the unresolved conflict and a settlement upholding the prohibition. Keeping 17C outside entry satisfies the immediate instruction in both situations. The same message may fail for the next decision. Suppose procedure requires the shift to refer an unresolved conflict to the coordinator and to close a settled refusal without referral. By the reporting deadline it must do exactly the prescribed one. Neither response works for both. If disclosure is permitted, receiving the current conflict finding in time tells the shift which response it owes. To carry it out, the shift must also have the authority and means to do so by the deadline. Reporting that finding does nothing to settle the conflict. For a new entry decision follow the changed input back through `A-CAL-01` ([§6.2.6](https://fpf.tools/A.6.B:6.2.6)).
 
 ##### A.6.B:8.4.6 - A compact recomposition aid
 

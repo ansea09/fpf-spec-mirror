@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
-line_start: 102960
-line_end: 103124
+line_start: 112308
+line_end: 112472
 dependencies:
   - "A.1"
   - "A.15"

@@ -6,12 +6,12 @@ section_id: "A.1.STM:0"
 section_title: "Practitioner entry"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__002_practitioner-entry.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:0 — Practitioner entry"
-line_start: 4626
-line_end: 4641
+line_start: 4810
+line_end: 4825
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -41,7 +41,7 @@ keywords:
 
 **Memorable reminder.**
 
-> What should change, continue or cease in use, for whom and when? Which whole depends on the system’s contribution, and how do its parts achieve that result together? Follow the inclusions the answer depends on. Investigate an unknown whole when its functioning matters to that answer. For a future system, derive its function and compare constructions that could provide it. To sustain use, find what must keep working and how to secure it. To withdraw a system, find what must stop and what must still work afterwards. Work back to the needed methods, capable contributors and conditions for their work together. Repeat for a missing creator while keeping its receiving use in view. Revise the affected answers as grounds change.
+> What should change, continue or cease in use, for whom and when? What receives the result, and whose work depends on it? Which whole depends on the system’s contribution, and how do its parts achieve that result together? Follow the inclusions the answer depends on. Investigate an unknown whole when its functioning matters to that answer. For a future system, derive its function. Express the intended behaviour and qualities as tests of that system and of the whole in use. Compare constructions that could provide it. To sustain use, find what must keep working and how to secure it. To withdraw a system, find what must stop and what must still work afterwards. Work back to the needed methods, capable contributors and conditions for their work together. What creator do we need to build or improve? How will we test it in operation? Follow missing means back to what we have and forward to the use. Revise the affected answers as grounds change.
 
 This is the Plain long mantra. Its first moves establish the use that gives the later choices their reason. Section 4 explains the two directions, the returns after changed knowledge, and the difference between this reasoning order and a schedule of work.
 

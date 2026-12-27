@@ -1,0 +1,123 @@
+---
+chunk_kind: "child"
+pattern_id: "C.40.EV"
+pattern_title: "Explain and Shape Evolvability"
+section_id: "C.40.EV:4"
+section_title: "Solution"
+source_path: "FPF-Spec.md"
+output_path: "by_section/C.40.EV/C.40.EV__005_solution.md"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+heading_path:
+  - "C.40.EV — Explain and Shape Evolvability"
+  - "C.40.EV:4 — Solution"
+line_start: 106832
+line_end: 106931
+dependencies:
+  - "C.18"
+  - "C.19"
+  - "C.36"
+  - "C.40"
+  - "C.40.LG"
+keywords:
+---
+
+### C.40.EV:4 - Solution
+
+*Which further variation matters? → What came from earlier generations? → What could develop from it here? → Which differences could affect selection? → What did each successor actually receive? → What can vary again? → Did our way of judging change too? → Which sources and conditions must survive together? → Where could a change now reach the next generation? → Would it still leave the required performance?*
+
+#### C.40.EV:4.1 - Name the difference the next generation could produce
+
+Start with material that can contribute to a successor. Trace what supplies the means to generate the next variants, whether passed on directly or reconstructed by the recipient. Several contributors can be needed together. A generation here consists of the recipients in one such transfer. Trace the actual links when the same participant contributes at several times. Independent restarts give no such descent.
+
+Ask what variation would matter under which conditions of development and use. Specify the differences that count, what already works and must survive, the effort allowed and how far ahead to follow development. Compare like opportunities to vary. An operation passed on with the starting material can itself be the difference under study. Keep it with its source. A tool newly offered to everyone instead changes the grounds of comparison.
+
+**What claim about evolvability do we need?** To establish that a useful difference is possible, exhibit a feasible route. To rule it out, account for all allowed routes, or derive a limit they all share. To assess its chance at given effort, specify the process that produces, tests and retains variants. Count failures and the work of trying. Use evidence about that process or a justified model. To preserve the ability to choose among changes later, check [what remains selectable after each actual outcome](https://fpf.tools/C.40:4.12.1). A route to each outcome can require committing to one of them now.
+
+[Start with one source](https://fpf.tools/C.40:4.11). For each change tried, keep together what differed, how well the result worked and which earlier capabilities survived. Compare the range of **useful** differences attainable for the allowance, counting failures against it. More variety overall can go with fewer usable changes. Repeat with other sources before attributing the variety of the whole collection to any one of them.
+
+Compare what one contributor can pass on, what the population can supply together and what an incoming group can reconstruct. A capacity that depends on combining two sources can disappear when either is lost. Counting the descendants of each separately can miss it.
+
+#### C.40.EV:4.2 - Separate what develops from what shows up in use
+
+For each source follow a possible change into the next generation. What does the recipient start with? How can it vary? What happens during development, including practice and correction? What can the resulting system do where it is put to use? Before selection, establish which differences can arise and which can be seen.
+
+Which sources are still available for comparison? Establish how they were chosen, preserved and recovered. If the missing material might have developed differently, a comparison confined to the survivors need not describe the earlier population.
+
+Hold the conditions of development and use common across sources. Then vary the conditions of development while keeping the test of the resulting performance fixed. Which change could reveal different ways of producing the same result? Include the partners needed during development. Could successors obtain them again? Compare which variants arise and how often before selection. An excess there can persist even when all variants have equal chances of passing.
+
+Now keep each preparation fixed and vary the conditions of use. If each succeeds in its usual setting, what happens when the settings are exchanged? One contrary result can disprove universal superiority. To establish a reversal, show opposite rankings in two settings. Account for the prior selection of the participants, what they brought with them and what they learnt during the comparison.
+
+If the better performer changes with the setting, compare keeping both specialists with developing one adaptable performer before giving up either line. When could you recognise the setting and deploy the right specialist? How soon could one adaptable performer adjust, given the evidence and support then available? Include the cost of keeping both ready or changing over, the effect of repeated switches and what must still work in either setting.
+
+**What must each field establish?** Trace separately the starting material, what can develop from it under the conditions of preparation and what is available for use afterwards.
+
+- In evolutionary developmental biology a *reaction norm* relates the expression of a genotype to the environments in which it develops. Conditions can affect both which forms develop and which persist. A conserved trait can conceal a change in the processes that produce it. Evidence of descent and of inherited change still matters.
+- In neuroevolution identify the program or settings that generate the next candidates. Compare starting behaviour, then what develops during like training. Equal starts on a test can hide different rates of learning.
+- For [cultural transmission](https://fpf.tools/C.36:4), identify the practices, demonstrations and means of learning available to newcomers. Who saw which demonstrations? Which practice could they reconstruct and what could they demonstrate in turn? Separate access while learning from support during use. Who could restore the conditions for others to learn?
+
+**What accumulated?** Trace a later improvement to an earlier contribution the recipient could build on. Compare what newcomers achieve with that contribution, with equally long practice and comparable help but without it, and on a first unaided attempt. Follow what each can make available in turn. Earlier success can reflect faster learning in company. To claim a result beyond independent discovery, establish what an individual could have developed under the stated limits. A failed attempt alone leaves that question open.
+
+**Where did the improvement occur?** Hold the achievement fixed. When one contribution changes, what else must adjust to compensate? A final success may be the product of correction. Work back through the corrections. Which earlier attempts could each correction turn into the result recorded afterwards? Keep those compatible with the preparation and all the evidence together. If none remains, check the account of the correction and the evidence. One remaining attempt identifies it on those assumptions. With several, look for a reading while the histories still differ. Before replacing an attempt, keep what will let you judge how it was produced and what else it could have developed into. If the record is gone, a new trial can show a possibility without recovering the past. See §5.1.
+
+#### C.40.EV:4.3 - Trace selection into what the successor receives
+
+Follow a difference to the first choice it could affect. Was a variant produced, expressed, noticed, eligible and selected? What gave it a greater or smaller share in the next generation? What was actually passed on, to whom and with which means of development? Resemblance alone leaves both transmission and independent discovery possible.
+
+**Could learning steer evolution even if every learnt change is lost?** Compare the same starting variants with and without the opportunity to learn. Which would contribute under the stated selection rule? If training changes the contributors, the next generation can inherit different starting material even when none of the acquired changes travels. In neuroevolution check separately which weights are reset. Keep the selected contributors fixed and trace what would differ if the trained state travelled too. Where the two changes depend on each other, compare the attainable combinations. Charge each for its training and transmission. A difference in the selected contributors need not change the next generation's capabilities. Follow their contributions through development again.
+
+**When could selection favour an unfinished solution?** If only the complete result counts, compare which starts can reach it by learning. Allow up to `n` trials, continuing after each failure. If trials are independent and each has the same chance `p` for a given start, the chance of at least one success is `1 − (1 − p)ⁿ`: all trials must fail to miss it. A start that leaves a workable completion open can now earn credit over one that precludes it. If feedback can change or cut short the search, multiply, for each trial number up to `n`, the chance of still having no success **given no earlier success**. Include runs that have already stopped without success: they cannot now succeed. A zero factor settles the product. Subtract the product from one for the chance of succeeding at least once. Check how success, time taken and other costs enter selection. If all starts now pass and receive the same shares as before, higher performance has supplied no change in shares.
+
+For one continuing agent, ask instead which slower changes survive its faster adjustments. When do those changes alter what it could learn or vary next? [Check what the retained state preserves](https://fpf.tools/C.40:4.2.5). To claim population change you also need the links between contributors and recipients.
+
+#### C.40.EV:4.4 - Separate changes in the contributors' shares from changes along the lines of descent
+
+Suppose we can compare the same quantity before and after transmission. For a comparison of the chances of producing useful new behaviour, hold effort, repertoire, criterion and outside support fixed. Keep the way of observing the result fixed or establish that both procedures reveal the differences at issue on the same basis. Let the inherited operation vary when its effect is in question. What observations or model support the estimated chances? Check the meaning and scale of the scores and whose share each represents. When contributions cannot be divided on the evidence, try keeping a joint source as one unit on both sides. Establish comparable scores and shares for those units or keep just the dependencies. For changes in the whole repertoire that cannot be expressed as a mean, follow the joint dependencies directly (§4.6).
+
+**Who supplied the next generation?** Give predecessors their old scores but [weight them by their contributions](https://fpf.tools/Library.Reference:1.1.9) to the successors. Subtract the original mean to find the change due to the shift in contributors' shares. Now subtract this intermediate mean from the successors' mean. What remains is change along the lines of transmission. These two changes can cancel. This is the Price decomposition with attributed shares.
+
+Let `uᵢ` and `vⱼ` be predecessor and successor scores, `pᵢ` and `qⱼ` their respective shares, each generation summing to one. Assign source contributions `cᵢⱼ ≥ 0` on the evidence, with `Σᵢ cᵢⱼ = qⱼ` for each successor. Predecessor i supplies `aᵢ = Σⱼ cᵢⱼ`. Inserting [the intermediate mean](https://fpf.tools/C.16.IR:4.4) `H = Σᵢ aᵢ uᵢ` gives
+
+`Σⱼ qⱼ vⱼ − Σᵢ pᵢ uᵢ = Σᵢ (aᵢ − pᵢ) uᵢ + Σᵢⱼ cᵢⱼ (vⱼ − uᵢ).`
+
+Given both means and the predecessor scores, the total contribution per **distinct score** suffices for the split. Each such total multiplies just one score in H. Moving credit between equal scores leaves H fixed. Recover particular links to explain who influenced whom. See §5.2 for the effect of a new judgement.
+
+**Which operation should we keep?** On each attributed path compare the same quantity immediately before and after each operation. The successive differences add to the difference between the endpoints: each intermediate score occurs once with each sign. Use the same path weight throughout, splitting an attributed share among its paths when necessary. A change in who continues between steps requires its own accounting. A change of scale can prevent the comparison altogether.
+
+A near-zero mean can conceal large changes of both signs. Compare the spread of individual changes and how often a useful gain or a damaging loss occurs. Which of those changes can persist? If an operation supplies the only useful variants, consider keeping it and protecting the starting material. To decide whether to run it again include failures and discarded attempts. The paths to the selected successors alone cannot show what it costs to obtain them.
+
+**What if a share has no identified source?** For each successor set `rⱼ = qⱼ − Σᵢ cᵢⱼ ≥ 0` using just the shares you can attribute without counting any share twice. Subtract the original mean from every score on both sides. Use the same equation with these centred scores and add `Σⱼ rⱼ vⱼ` on the right, also in centred scores. The attributed terms now account for exactly the assigned part of the successors' scores. The extra term supplies the rest. Do not turn a missing attribution into a claim of independent discovery.
+
+If all contributions came from known predecessors but the division is uncertain, find how far H could vary. For shares free to move independently among eligible sources, put each uncertain share first on an eligible source with the lowest score, then on one with the highest. These assignments attain the extremes because each share enters H with its source's score. Where rights, totals or joint contributions tie the assignments together, these can be outer bounds only. [Find the feasible assignments](https://fpf.tools/C.16.IR:4.4). A higher H raises the first term and lowers the second by the same amount. If the conclusion changes within the attainable range, which evidence of transfers could settle it? [Would that evidence change the decision enough to justify getting it](https://fpf.tools/C.11.DUA:4)?
+
+A change in the contributors' shares can reflect circumstances shared by successful sources. An increase along the links can reflect different conditions of use. To attribute either to a mechanism, return to §§4.2–3 and compare what changes when that mechanism varies.
+
+#### C.40.EV:4.5 - When the evaluator learns too
+
+Separate the purpose of an assessment, the observations it uses and the rule applied to them. Over what interval did that rule stay fixed? To isolate a change of rule, apply both rules to the same observations. Which different observations, if any, does the new rule require?
+
+Keep three questions apart. Would we now judge the **same variants** differently? Would different variants have passed? Which variants would then have been generated?
+
+Hold both generations, their shares and the attribution fixed. For rescoring the same successors on a comparable scale, add `Σⱼ qⱼ (wⱼ − vⱼ)` to the change in §4.4, where `wⱼ` is the new score. If we rescore the predecessors too, subtract the change in their original mean. To redo the split, use their new scores in the intermediate mean as well.
+
+**What must the earlier records distinguish?** Each old group of equal scores contributed its total share times one score to H. If all its members still receive the same score as one another, that total still suffices. If their scores now differ, could the same evidence support moving a positive share between two of them, leaving every other source’s total unchanged? That move changes H by the share times the difference between their new scores. The same evidence can then yield different splits, even with both new means known. When all shares come from known sources and both new means are fixed, test the feasible attributions as in §4.4. First establish that at least one attribution fits. The split is determined exactly when all feasible attributions give the same new H. Recover the contribution totals by **new** score where needed (§5.2).
+
+If the purpose changed, [which earlier observations still answer both questions](https://fpf.tools/C.40:4.6)? If the scores no longer mean the same thing, name the new distinction. What could we still compare? When only the challenges changed, try the earlier evaluator on them first. For a claim of better judgement compare answers on the same proposals with independent grounds for those answers.
+
+Keep the original material and independently supported observations. Which earlier judgements influenced what was generated, sampled, tried again or scored? Set the affected estimates aside for the new selection. Recompute those needed from evidence that still applies. A new score on an old proposal cannot supply the unobserved proposals a different selection would have produced.
+
+To change selection, go back to the first decision that could differ. Determine which differences the evaluator can use there. [Rebuild the next proposals](https://fpf.tools/C.40:4.12.1) from the contributors that would remain. Reconsider what to generate, examine, retain or discard. If a generator exposes a distinction the evaluator missed and a revised evaluator then favours different generators, trace **both** influences before attributing their joint development.
+
+#### C.40.EV:4.6 - Work back from the variation you want to keep possible
+
+What must the next generation be able to produce besides today's result? Pick a difference that would matter in a changed task or setting. Specify what still has to work. Start with the opportunity to use that difference and work back.
+
+1. **What would successors need to receive?** Which parts of the variation can they develop themselves, with what help and training? What would they have to regenerate on every occasion? A copied procedure can supply an answer but omit the trials that taught its author how to alter it.
+2. **What could reach them?** Find possible contributors, including contributors that work only in combination. Which forms could survive development and selection here and still transmit what is needed? If a correction makes the winner fit for use but removes the relevant difference, could we keep the uncorrected source for further development? Protect the conditions for use.
+3. **What could produce those contributors?** Trace each required difference to the material, variation and conditions of development that could supply it. Where does the current way exclude them? If the difference arises but cannot be recognised in time, could a different observation reveal it? What would the observation itself change? Compare making the difference easier to see, generating a variant that keeps it visible longer and changing both generation and observation. If selection recognises the change but rejects the only source, compare [another criterion](https://fpf.tools/C.40:4.2.5) with keeping a separate line. If the required difference never arises under the available operations, stronger selection alone cannot supply it.
+
+**Which support would have to survive together?** At each transfer distinguish alternative routes from contributions required together. With a finite number of generations and a finite set of known alternatives, list the packages of starting material and support that could supply each required contribution. For a joint route combine one package for each of its requirements and include the means of transmitting and developing them. For alternative routes keep their separate answers. Work back to the contributors available now. A route for each difference can demand incompatible uses of the same contributor.
+
+Carry the route with each package. Check that the same earlier population can supply it, respecting joint development, timing, competition and what each participant could know. Count a shared provision once only where its uses are compatible. Drop a larger package for a smaller one only if the smaller can replace it in every use that matters. If a prerequisite is to be supplied by the descendants themselves, follow the generations back to a source they will actually have.
+
+**Run the proposed change forward.** At each transfer check what the following generation can develop from the material that would actually reach it. If the opportunity is needed only later, keep a way of reaching that later variation. Intermediate forms need not already display it. For possibility, a feasible line of development suffices. For a guarantee, include every outcome that the proposed intervention still allows, using [one executable choice at each observation](https://fpf.tools/C.32.LCA:4.4). To establish a gain in frequency, compare how often useful lines can arise **and persist** under the revised conditions. Reconsider earlier choices when the changed descendants become the next contributors. See §5.1.
+

@@ -6,12 +6,12 @@ section_id: "A.0:4"
 section_title: "Solution - Normative onboarding glossary and publication hooks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.0/A.0__005_solution-normative-onboarding-glossary-and-publication-hooks.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
   - "A.0:4 — Solution - Normative onboarding glossary and publication hooks"
-line_start: 2703
-line_end: 2748
+line_start: 2829
+line_end: 2874
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -90,9 +90,9 @@ keywords:
 
 #### A.0:4.3 - Putting the glossary to use
 
-1) **Recover the decision before choosing the table.** Who will use the result, by when and with what authority? If they need one workable option, an existing candidate with established fitness may finish the job (C.38). A request for the best option also needs a comparison over the allowed alternatives. To discover new alternatives, choose or develop a way to generate them (C.18, C.40). For a decision left to the recipient, preserve the alternatives they can identify and use in time. Distinguish who set the goal, proposed the candidates and chose the criteria. When designing the search, make and justify the choices left open. When applying a supplied rule, credit those choices to whoever made them.
+1) **Recover the decision before choosing the table.** Who will use the result, by when and with what authority? If they need one workable option, an existing candidate with established fitness may finish the job (C.38). A request for the best option also needs a comparison over the allowed alternatives. To discover a new alternative, [choose a way to generate it](https://fpf.tools/C.40:4.1) or [develop one](https://fpf.tools/C.40:4.11). Ask [what the comparison hides](https://fpf.tools/C.40:4.6). If two candidates tie, vary a condition only one needs. If two tests give the same results, look for a candidate missing something only one test requires. A poor contender can earn a place in the archive (C.18) as the only one that distinguishes the tests. For a decision left to the recipient, preserve the alternatives they can identify and use in time. Distinguish who set the goal, proposed the candidates and chose the criteria. When designing the search, make and justify the choices left open. When applying a supplied rule, credit those choices to whoever made them.
 
-   **Where did a proposal drop out?** Start with the alternatives the recipient was entitled to consider. Was the missing proposal generated? Trace how far it got and what the selector received in time (C.18 §4.3, A.15 §4). For example, a buyer needs to compare delivery dates. A service that keeps the first offer per model can discard the offer with the earlier date as a duplicate. Did the buyer receive both offers and compare them? Even a buyer who chose the rule may never have seen the discarded offer. When revising the service, try the offers together in each permitted order. Each might pass alone.
+   **Where did a proposal drop out?** Start with the alternatives the recipient was entitled to consider. Was the missing proposal generated? Trace how far it got and what the selector received in time (C.18 §4.3, A.15 §4). If proposals compete for a place, try them together. For a guarantee, account for every allowed order that could change which proposals survive. Did the recipient actually get to compare them? Even someone who chose the rule may never see what it discards ([§5](https://fpf.tools/A.0:5)).
 
    Return to what the recipient must be able to compare. For independent screening, locate the restriction with C.40 §4.2.1. If only the first proposal in each group survives, use C.40 §4.2.2. To test whether a particular proposal can disappear, mark it alone. To test whether all suitable proposals can disappear together, mark them all.
 

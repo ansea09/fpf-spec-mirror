@@ -6,12 +6,12 @@ section_id: "C.40.RQ:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:9 — Consequences"
-line_start: 98393
-line_end: 98398
+line_start: 106041
+line_end: 106044
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -24,7 +24,5 @@ keywords:
 
 ### C.40.RQ:9 - Consequences
 
-A change can now produce a small useful correction rather than a global restart or a cosmetic source update. Practitioners can retain independently supported routes, revise a conditional branch, and explain which premise would restore a stronger claim.
-
-The cost is recovering the earlier use and enough current evidence to distinguish dependence from proximity. Some coverage may remain unresolved, and an urgent operational or professional duty can continue while the opportunity update is incomplete. A local closure claim has support only within the inspected conditions.
+An earlier conclusion can survive a correction, or an alternative can return to consideration. Finding out which takes access to the earlier grounds and receiving work. Some uses may remain beyond reach while an urgent duty still requires action.
 

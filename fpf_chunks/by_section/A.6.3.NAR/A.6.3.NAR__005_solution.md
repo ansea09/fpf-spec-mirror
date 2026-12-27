@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:4 — Solution"
-line_start: 21691
-line_end: 21920
+line_start: 22818
+line_end: 23031
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -185,9 +185,9 @@ If the source material only changes carrier form, file format, export layout, OC
 
 ##### A.6.3.NAR:4.3.1 - Show where the reader needs to change what they follow
 
-Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5). Recover the reasoning before choosing the order of presentation. What might the reader carry over that no longer applies? Mark the shift before the first affected operation or inference and show where the new reading ends. Look back for an earlier step that could erase a needed distinction. Show what to keep there. On changing branches, check which assumptions to restore. A new relation between the same participants may need new evidence. For another telling, record or image, [compare what each lets you reconstruct](https://fpf.tools/A.6.3.RT.OE:4.3.1). A cue can draw attention to a fact. A missing observation calls for a source.
+If you are devising a method, [check what you carried over from an earlier step](https://fpf.tools/C.39:4.3.5). When examining an existing argument, [locate the change in what you are following](https://fpf.tools/C.39.SC:4.2). Before you choose the order of presentation, [make the turn recoverable in the form you will use](https://fpf.tools/A.6.3.RT.OE.LR:4.4). What might the reader carry over that no longer applies? Mark the shift before the first affected operation or inference and show where the new reading ends. Look back for an earlier step that could erase a needed distinction. Show what to keep there. On changing branches, check which assumptions to restore. A new relation between the same participants may need new evidence. For another telling, record or image, [compare what each lets you reconstruct](https://fpf.tools/A.6.3.RT.OE:4.3.1). A cue can draw attention to a fact. A missing observation calls for a source.
 
-**Which earlier result do I need here? What connects it to this question? Where else will I need it?** Ask this even in a note to yourself. For example, you may be following a component through an assembly, an effect through a network or a premise through an argument. Even within a sentence, mark a change of question a reader might miss. When a sentence supplies a useful fact and invites you to follow another relation, keep the fact and try omitting just the turn. Where would you miss it?
+**Which earlier result do I need here? What connects it to this question? Where else will I need it?** Ask this even in a note to yourself. Even within a sentence, mark a change of question a reader might miss. When a sentence supplies a useful fact and invites you to follow another relation, keep the fact and try omitting just the turn. Where would you miss it? If two relations connect the same passages, test the need for each separately. Restoring one can still leave the other implicit.
 
 **Work back from the choice, conclusion or method you want the reader to recover.** Try connecting the same statements differently. Could the result refer to another part, another date or another alternative? Would you arrive at a different conclusion or reach the same conclusion by a different route? If the route matters, show which operation makes the difference. Look for what settles that difference. It may be the identity of an object across two accounts, a correspondence between different objects, a rule for combining effects or a fact still to be obtained. If the work permits several alternatives, show who can choose among them.
 
@@ -208,35 +208,19 @@ Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39
 
 When one operation needs a result from another, locate the dependency within each operation. When does the result become available to the recipient? If it arrives late, which parts of the work can still begin? Which have to wait, and at what point? Trace each use separately when several activities need the result. Could the result reach the recipient while the operation that produces it is still under way? Tell the reader what has to be available by which point. When work recurs, distinguish successive occurrences.
 
-Name the points you are comparing (C.29.PO:4.1–4.2). For example, take “A before B” to mean that A has to finish before B starts. A feasible schedule where B starts while A is still under way rules that out. The same schedule also rules out having to finish B before starting A. It leaves open whether either operation could run entirely before the other.
+Name the points you are comparing (C.29.PO:4.1–4.2). Distinguish the order of starts, the order of finishes and a requirement to finish one operation before another starts. A feasible overlap of operations of positive duration rules out both requirements to finish one before starting the other. To offer either successive arrangement, show that the work can finish in that arrangement too (§5.7).
 
-Show how to finish under the arrangements you offer. One argument can cover many schedules. For example, bound simultaneous demand on each resource and show that each required result reaches its user in time and remains available and valid at every dependent step. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
+Show how to finish under the arrangements you offer. One argument can cover many schedules. Bound simultaneous demand on each resource and show that each required result reaches its user in time and remains available and valid at every dependent step. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
 
-**Choose the signal from the possible misreading.** In a transition the reader uses one result to reason about something else, or considers the same subject in a different way. A marker is a cue in the expression. For example, “Next we examine” can order the account. “Only after” can restrict the work. A repeated name, a shared heading or a reference in a diagram can identify what a later conclusion concerns. Put the cue where the reader needs it, including in an extract that circulates alone. Where a sentence already carries the relation unambiguously, keep it. If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading, and show how to match its entries to the text (A.6.3.RT.OE:4.3).
+**Choose the signal from the possible misreading.** Decide whether the reader needs to recognise an ordering of the account, a restriction on the work or a reference back to the same subject. For a turn the reader should follow, put the cue at the first affected choice, including in an extract that circulates alone. If the words already convey the relation, keep them. For a turn the reader should discover, keep the evidence in the extract and [let the reader try first](https://fpf.tools/NSTD.3:4). If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading. Show how to match its entries to the text (A.6.3.RT.OE:4.3, §5.7).
 
-**Example of an order the prose can accidentally impose.** An analyst checks survey estimates against the data. A custodian checks permission to release those data. Compare two accounts of the same prerequisite for publishing estimates with data.
-
-> Before publication with the data, obtain both approvals. Have the analyst check the estimates. Then have the custodian check permission.
-
-A reader can take “then” to mean the custodian has to wait. Suppose the publication agreement leaves the order open. The report identifies the data for both checks. Each reviewer has access from the outset and neither needs a result from the other. Both have enough time for either order. To decide about overlap, find what each needs while working. Suppose both reviewers are available together and can use separate authorized copies with all other means available. Now the account can offer all three choices.
-
-> Before publication with the data, obtain both approvals. The analyst checks the estimates and the custodian checks permission. The checks can overlap or run in either order. We explain the estimate check first.
-
-Change just the access arrangement. Suppose one terminal must be occupied throughout either check and admits only one user at a time. Either order still works. Now write “Use the terminal for one check at a time, in either order.” The precedence question and the joint use of a resource call for different operations.
-
-Return to separate access. This time the report omits the file list. Only the analyst can identify the files used. The analyst can send the list before checking the arithmetic. Which part of the permission check has to wait? If the check begins by opening the listed files, write “The custodian needs the list to start checking permissions. The checks can overlap if the list reaches the custodian while the analyst still has arithmetic to check.”
-
-Suppose instead that the custodian can already check the terms of the survey agreement. The list first matters when the custodian matches the files to the agreement. Now write “The custodian can check the agreement right away. To approve release, the custodian also needs to confirm that the agreement covers every file on the analyst’s list.” Requiring the list at the start would exclude work the custodian could do while the analyst prepares it.
-
-Now change the data for one estimate. Which calculations used the changed values? Which approvals cover the corrected release? The first question concerns dependence, the second the scope of an approval. Trace each calculation to the version of its inputs and each approval to the combination of report and data it covers. If each reviewer knows only their own decision, how can the publisher get both in time and match them to that combination?
-
-**Return to the general operation.** Which order did you observe? Which orders does the agreement allow? Which can the participants carry out? For each handover, identify when the result can reach the recipient and whether it is available and valid each time an activity needs it. Check what the activities need simultaneously. When a choice uses several results, show how the participant can tell they apply together. Place each restriction where it affects the choice.
+**Which order did you observe?** Which orders does the agreement allow? Which can participants carry out? Check that results used together apply to the same matter and remain valid at the point of use. When a decision relies on several people, show how their contributions can reach the decision maker together in time.
 
 **Can the reader revise the order?** If a restriction can change separately, keep its grounds even when it follows from the others. Listing all the old possibilities can still hide a reason.
 
-For example, replace the earlier agreement with either of two others governing three distinct milestones. Both require the analyst’s approval before the custodian’s and the custodian’s before publication. Only the second has a separate clause requiring the analyst’s approval for publication. The sole order under either is analyst, custodian, publication. Now withdraw just the rule that the analyst must approve before the custodian. Would the agreement now permit publication to follow the custodian’s approval while the analyst is still working? Under the first, yes. Under the second, the separate clause still applies.
+Try an order newly in question. Identify every independent ground for excluding it and ask which still applies. With a finite set of distinct milestones constrained only by strict precedence, draw an arrow for each required precedence and retain the grounds for it. After a withdrawal remove an arrow only if all its direct grounds are gone. A remaining directed path still forces its order. A cycle leaves no complete order. In an acyclic diagram, if there is no path from one milestone to another, putting the second before the first cannot create a cycle. Repeatedly choose a milestone with no remaining predecessor and remove it. One must exist, since otherwise following predecessors would repeat a milestone. This constructs an order witnessing the freedom left by the agreement (§5.7).
 
-**Back to the general case.** Try an order newly in question. Which requirements would have ruled it out? Which still apply? Look for a reason even where another once sufficed. To prepare for several possible withdrawals, use C.29.1 §4.4.2. Check physical feasibility separately.
+When requirements interact, rederive what follows from the ones still in force. For several possible withdrawals use C.29.1 §4.4.2. Check physical feasibility separately.
 
 **What has the order already told me?** Stop where you would have to decide what to examine. Cover the conclusion. When the account puts two facts side by side, could you have picked that pair with what you knew then? Keep that knowledge fixed and vary what happened later. If the opening changes with the outcome, it can explain a known result. To show how to find it, recover what prompted the comparison, how to choose its terms and what to do if the comparison comes out differently.
 
@@ -244,9 +228,9 @@ For example, replace the earlier agreement with either of two others governing t
 
 #### A.6.3.NAR:4.4 - Event model, viewpoint, and agency
 
-If the narrative asks readers to understand events, actions, mechanisms, or change, state enough event-model support to preserve the relevant happening or mechanism type, participants, causal or dependency links, update points, and what the reader is expected to predict or revise.
+What will the reader expect next? Stop before a consequential change. What has the account established about the participants, their goals, the conditions in force and the effects of their actions? List the continuations still possible. Reveal the next observation. Which expectations must change? Which earlier grounds survive? A surprise can call for a new account of the event, a correction to one assumption or simply recognition of a previously open possibility. Follow each explanation until the evidence separates them or the remaining difference no longer affects the reader’s work (§5.1).
 
-If viewpoint, narrator, focalized object, protagonist, or agency choices affect understanding, keep their detailed vocabulary in the narrative domain. In FPF Core the reusable check is: which selected source structure does the viewpoint foreground, hide, or weaken for this declared use? Invoke another FPF pattern only for a specific stronger claim that pattern defines.
+Repeat from the position of each participant whose decision matters. Withhold anything they could not yet know. Does the proposed explanation of the decision still work? To change viewpoint, identify what the reader gains, what becomes hidden and whether a later disclosure justifies a return to the earlier decision (§§4.3.1, 5.6). Use the vocabulary of the narrative practice for narrator, viewpoint and focalization. To check comprehension, ask what changed, then ask the reader to infer a consequence. Compare their answers with the source. Confidence and recall of a stated fact leave the inference open.
 
 #### A.6.3.NAR:4.5 - Engagement, ethics, and assurance boundary
 

@@ -6,12 +6,12 @@ section_id: "C.26.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:12 — Relations"
-line_start: 70716
-line_end: 70721
+line_start: 73651
+line_end: 73656
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -42,5 +42,5 @@ keywords:
 
 - Builds on: `C.26`, `A.6`, `A.6.B`, `A.6.P`, `F.9`, `A.15`, `C.16`, `A.10`, `B.3`, `C.25`, `A.1.1`.
 - Coordinates with: `C.26.2` when the interpreted output contributes evidence about how parts of a collective acted together; `C.26.3` when the boundary interaction changes a viability envelope.
-- The worked context-cut case in `C.26.1:4.3` connects a workshop's effect to the corrected interpretation of its output.
+- Use §4.3 to recover the earlier division of work. In §5 the workshop changes how incidents are handled and §5.1 compares the resulting evidence with reports that record existing practice.
 

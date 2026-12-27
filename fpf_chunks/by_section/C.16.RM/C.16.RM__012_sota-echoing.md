@@ -6,12 +6,12 @@ section_id: "C.16.RM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:11 — SoTA-Echoing"
-line_start: 63353
-line_end: 63362
+line_start: 66000
+line_end: 66011
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -28,9 +28,11 @@ keywords:
 
 **Practice question and selected answer.** How should one change a measurement whose current model, calculation or arrangement fails the receiving question? Select a contribution-specific repair, compare what it would resolve, and stop at an adequate result. The alternatives are a known applicable correction, a more detailed model, or more observations under the unchanged procedure. An adequate known correction may save work. The selected comparison is useful when repetition preserves the defect or extra model detail adds an undetermined influence. In :5.1 the already available on/off contrast resolves the beam contribution; in :5.2 changing loading yields a sufficient bound without identifying every parameter. Changing equipment can cost more than calculation, so its value depends on availability and the wanted conclusion.
 
-**Model and apparatus alternatives.** [Dounas-Frazer and Lewandowski (2018), §2 and §§4.1–4.3](https://arxiv.org/pdf/1805.10334) explains iterative comparison and revision of physical-system and measurement-system models and apparatus. Its optics cases distinguish controlling unwanted light, avoiding saturation and revising response models. **Adapt** these alternatives into :4.2–4.4's choice of repair location and conditions. The paper's educational investigations support these modeling moves in experimental physics; they do not establish the effectiveness of the present cross-case Method.
+**Model and apparatus alternatives.** [Dounas-Frazer and Lewandowski (2018), §2 and §§4.1–4.3](https://arxiv.org/pdf/1805.10334) explain iterative comparison and revision of physical-system and measurement-system models and apparatus. Their optics cases distinguish controlling unwanted light, avoiding saturation and revising response models. In §§4.2–4.4 we adapt these alternatives to choose what to repair and under what conditions. The paper's educational investigations support these modeling moves in experimental physics. They leave open the effectiveness of the present cross-case Method.
 
 **Adequacy and computational comparison.** [JCGM GUM-6:2020, §12](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) distinguishes comparisons with reference situations, computational tests using generated data, fit over the intended range and the adequacy of a simpler model. **Adapt** those distinctions in :4.2 and :4.5: select a comparison for the contribution and claim being repaired. Section :4.3 applies C.11.DUA to its attainable value and cost. The numerical cases are constructed demonstrations using the instrument laws and conditions stated in each case. This source supplies the comparison distinctions, not those instrument laws or performed observations.
+
+**Choosing a measurement.** [Lenth (2015)](https://journal.r-project.org/articles/RJ-2015-016/), [“Theory of estimability”](https://journal.r-project.org/articles/RJ-2015-016/RJ-2015-016.pdf#page=4), gives the row-space criterion in a linear model. We adapt it in §4.3 to choose the coefficients of an extra reading while the observation is still possible. [NIST/SEMATECH §2.3.3.1.2](https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc3312.htm) uses equally spaced observations and weights that cancel linear drift. We adapt that idea in §4.3. In §5.1 two possible settings both eliminate drift. Testing what the resulting errors can conceal selects one of them. Reopen that choice if the drift law, admissible errors or ability to switch changes.
 
 Trace the influence through both the arrangement and the calculation. A change of model can recover a contribution already present in the readings. A change to the instrument may reveal it or destroy the last comparison that could separate it (§4.3). Reconsider the repair if a cheaper one suffices, the conditions change or a missing influence matters.
 

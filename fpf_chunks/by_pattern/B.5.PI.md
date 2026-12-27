@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.PI.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
-line_start: 54103
-line_end: 54338
+line_start: 56382
+line_end: 56621
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -61,7 +61,7 @@ The difficulty is to let ordinary work generate a question without requiring a p
 
 ### B.5.PI:4 - Solution
 
-**Where will the result be used? → What had to happen for that to work? → What could my way of looking miss? → Which question would change what we do? → Who can supply the next contribution? → How will we use it?** Start where the difficulty arises. Keep a cue when the question eludes you. Stop when the intended use is settled.
+**Where will the result be used? → What had to happen for that to work? → What might we never see? → What could success hide? → Which difference could still matter next time? → Which question would change what we do? → Who can supply the next contribution? → How will we use it?** Start where the difficulty arises. Keep a cue when the question eludes you. Stop when the intended use is settled.
 
 #### B.5.PI:4.1 - Give the work an occasion to become a question
 
@@ -71,13 +71,15 @@ The difficulty is to let ordinary work generate a question without requiring a p
 
 **Change how the evidence reaches you.** Finish the thought “I can skip that source because …”. What change could defeat the reason? Look where it would have an effect, perhaps in another participant’s use of the result. Or try the operation that the usual reading rules out. What would you expect to see under each reading? If useful evidence is already there, arrange to see it. If the difference would arise only in response, [make that exchange possible](https://fpf.tools/Library.Reference:7.3.3.1). Under which reading would a trace have been made, kept and found in this search? Only then can its absence rule that reading out.
 
-**Before anyone suspects trouble**, look where a choice closes off a source of evidence. Compare a proposal we kept with one we rejected. How could we learn what the rejected proposal could do? An agreed sample drawn before selection can reveal a question. [Give the work an occasion](https://fpf.tools/A.15.11:4.3) suited to the cost and consequence. Then return to the work.
+**Where does choosing also decide what we can see?** Start with the outcome that would count against our choice. Who could observe it after each decision? If we follow only the proposals we accept, the same record can accompany two very different sets of missed opportunities. Look for evidence before selection or from another use of a rejected proposal under comparable conditions. An agreed sample drawn before selection can reveal an exclusion. To [identify all the newly eligible proposals](https://fpf.tools/C.40:4.2.10), ask what could have failed the old test while meeting the new one. Who could see that difference before it disappears? If no evidence survives, [work back to where the two outcomes first differ](https://fpf.tools/C.39.INV:4.3.1) to design the next observation. Learning how the excluded proposals would have performed requires further grounds. [Give the work an occasion](https://fpf.tools/A.15.11:4.3) suited to the cost and consequence.
 
-**Why does this keep happening?** Trace a handover through both sides. What did the producer decide? What did the recipient repair? Was either move forced? A standing constraint can explain a recurring dependency. Establish separately when it applied and how often the repair occurred.
+**What made the handover work?** Recover what each participant received, added and used. Was each participant free to act differently under those conditions? What did someone have to supply from experience? Set aside that contribution. Which inputs would then look alike to the recipient yet require different actions? Ask where the missing distinction came from and who could still obtain it next time. A standing constraint can explain a recurring need. Start with the work coming in, including handovers with no recorded correction. When did the constraint apply? Who intervened, and how often? Which handovers would have failed without that help? Include other ways the recipient could have obtained the same distinction. If several sources can substitute for one another, try removing them together as well. [Follow the handover](https://fpf.tools/B.5.PI:5.1).
+
+**Where might a success hide a new question?** Recover the difficulty that a successful adjustment made disappear. Could you have got the same result without that adjustment? Change a condition the adjustment relied on. What could you now do in one situation that you could no longer do in the other? If it matters, work back to what would reveal that difference before the next choice. Where the adjustment itself was the only sign, could you still see [what it took to succeed](https://fpf.tools/C.39.INV:4.3.1) after you made it automatic?
 
 #### B.5.PI:4.2 - Compare before deciding what is wrong
 
-Try the intended use (§4.1), compare prediction with outcome or work through a nearby case. Include what made success possible. Keep observations, memories and constructed cases distinct.
+Try the intended use (§4.1). To compare a prediction with an outcome, recover the course of work the prediction assumed. What changed when people heard it? Follow [the forecast back to the choice](https://fpf.tools/C.43:4.1.1). If the plan changed, derive what to expect under the revised plan. The outcome can then help check that expectation. What would have happened under the abandoned plan may still be open. Keep observations, memories and constructed cases distinct.
 
 Was the difference acceptable or inevitable? Frequent occurrence or compliance with a procedure leaves fitness for use open. Something unfamiliar can be quite in order. A number can mark a status. An adjustment can protect a constraint.
 
@@ -89,7 +91,7 @@ An **anomaly** is a difference worth investigating. Compared with what? An expec
 
 An explanation of a Method, or of several connected Methods, shows which answers belong together and why their conditions matter. A **long mantra** recalls those connections in a short form. Applying it to ordinary work can reveal an unanswered consequential question before anyone experiences a failure. The reminder supplies a place to look; subject knowledge and comparison determine what the apparent gap means.
 
-Choose the mantra by the result being examined. For a project account, A.1.STM connects intended use, functioning, construction and creators. For a physical question whose answer depends on mathematics and computation, B.5.MPC connects the physical account, interpretation, mathematical consequence, computation and return.
+Choose the mantra by the result being examined. Which connection will the recipient rely on? For the relation between the use of a system and its construction, [A.1.STM](https://fpf.tools/A.1.STM:4) starts at the proposed boundary. For a physical conclusion that relies on computation, [B.5.MPC](https://fpf.tools/B.5.MPC:4) takes you from the physical question through its interpretation and the mathematical and computational work and back to the physical claim ([§5.4](https://fpf.tools/B.5.PI:5.4)).
 
 Recover the supplying Method's purpose, applicability, dependencies and order of justification. From the proposed system boundary, A.1.STM examines the larger whole and the joint functioning of its parts to derive the system's contribution before turning to construction and creation. Another Method can connect different subjects and require a different order. If the working question is answered by a sufficient contribution, use that answer instead of adding a traversal.
 
@@ -107,7 +109,7 @@ Retain the episode, expression or contrast that cannot yet be explained. B.5.EA 
 
 Use the conversation, document or work already available before asking the participant to collect more evidence. Ask for a missing fact when it is needed; do not require the participant to supply the diagnosis that the joint work is meant to develop.
 
-For example, advice to make a help form clearer does not answer why someone who sees no problem would open it. Preserve that difference even when neither participant can yet state a complete alternative method. An objection warrants examination of the account; it does not make the objector's causal explanation true.
+What would have to happen **before** the proposed change could help? If the very difficulty in question would prevent that first step, look for a way to start from something the participants already do or notice ([§5.3](https://fpf.tools/B.5.PI:5.3)). Preserve the distinction even when nobody can yet name an alternative. An objection gives you a reason to examine an account. What would support the proposed explanation?
 
 An **early cue** is something noticed as worth retaining before its meaning or continuation is settled. It is not yet a confirmed anomaly or a formulated question. Keep the passage, observation or rough expression that lets someone return to it. The existing conversation may suffice.
 
@@ -117,7 +119,7 @@ Stop here if only the cue is recoverable and further articulation is unproductiv
 
 #### B.5.PI:4.4 - Ask from the situation before naming a solution
 
-State what the work should enable, what comparison or experience raised the question, under which conditions, and why the answer could matter. Ordinary words are enough: “How can this figure help price the next batch when it has no numerical value on some days?” is a usable question without the phrase “division by zero”. Search a library or ask a colleague using the situation and needed result. A PatternID is one way to obtain an answer after its relevance becomes intelligible, not a prerequisite to inquiry.
+State what the work should enable, what comparison or experience raised the question, under which conditions and why the answer could matter. Ask it in the words of the people doing the work ([§5.2](https://fpf.tools/B.5.PI:5.2)). Search a library or ask a colleague using the situation and needed result. Once you know which contribution would help, a PatternID can lead you to it.
 
 Let the first answer inform your choice of the next question. A calculation can be correct for the wrong quantity. An explanation can answer an easier question than the one the recipient needs. In an open inquiry you can choose a different question for what it promises to reveal. In a fixed assignment, ask what an answer to the proposed question could establish for the original use. Return that contribution to the recipient, or explain why a change of assignment is worth considering. B.5.QD develops a consequential question when the initial one needs reconstruction. B.5.QD.CF examines assumptions behind an apparent conflict.
 
@@ -133,11 +135,13 @@ If no worthwhile improvement is available, retain the adaptation where continuat
 
 #### B.5.PI:4.6 - Keep the opening usable while the whole work continues
 
-Could someone use the answer? A worker denied access to outcomes cannot inspect them. If raising a concern draws a penalty, change the conditions of joint work. Consider a pause, replay or another observer where a question could interrupt a bodily action or cost a choice.
+Trace a concern from the person who could notice it to someone able to act in time. Which facts must travel that far? If the observer would incur a penalty, could someone else recover those facts from the work itself? Could the recipient decide with less identifying detail? Check what the recipient could infer from the remaining facts and timing. If no permitted, protected route is available, silence leaves the concern open. Who can change the conditions of working together so the concern can be raised and acted on safely? Where a question would interrupt action, compare the time left to respond with the delay of a pause or replay. Another observer may be able to act sooner.
 
 What did the occasion bring to light? What did it cost to notice and act? Move a disruptive question, replace one nobody could answer or drop a ritual. Use [C.41](https://fpf.tools/C.41:4.2) for known checks. Keep a way to find what they omit.
 
-A single action can deliver a result, preserve it and help the performer learn. Does the Method call for that inquiry (B.1.5)? What part did it play on this occasion (B.1.5.EW)? Could the performer initiate another [without that prompt](https://fpf.tools/C.39.RQ:4.1.1)? An agent might need other access or guidance. Establish changes in human skill or in an AI system’s behaviour on the work in question.
+**Who opened the question?** Work back from the first proposal to look again. Who noticed the occasion, who suggested the comparison and who chose to act on it? Recover the instructions, conversation and [help already available before each choice](https://fpf.tools/C.40:4.2.6). Leave open what the record cannot settle. A person who received the question may still have invented the comparison. To learn what they can initiate now, leave that choice open in [another piece of work](https://fpf.tools/C.39.RQ:4.1.1) before giving a hint. [What could the hint itself make impossible to observe?](https://fpf.tools/B.5.PI:5.1)
+
+A single action can deliver a result, preserve it and help the performer learn. Does the Method call for that inquiry (B.1.5)? What part did it play on this occasion (B.1.5.EW)? Establish changes in human skill or in an AI system’s behaviour on comparable work with the help and access each had.
 
 ### B.5.PI:5 - Archetypal Grounding
 
@@ -153,11 +157,11 @@ The listener first says, “Make the deadline reminder clearer.” Applying that
 
 For repeated handovers, a mapping keyed by name and building may repay its upkeep. A one-off schedule can keep the manual translation. To find out who supplied the missing location, follow an entry back through that translation. The same final name could have arrived already resolved. To judge unaided recognition, look for a first attempt with the original list before anyone explained the ambiguity or asked about buildings.
 
-**Return to the inquiry.** The delivery time can settle punctuality. All twelve retypings preceded delivery. To establish how often recipients corrected names, follow what they received and did. If they already understand both conventions and the change is typographical, ask whether the extra effort is worth removing. If neither receiving use nor the authoritative list is accessible, keep the reliance on memory as an early cue. Obtain access before recommending a replacement.
+**Return to the inquiry.** The delivery time can settle punctuality. All twelve retypings preceded delivery. To count the entries that needed a building, start from the incoming lists, including entries that went through unchanged. Where did the building first become clear? A translated name alone may leave the original abbreviation unknown. To establish how often recipients corrected names, follow what they received and did. If they already understand both conventions and the change is typographical, ask whether the extra effort is worth removing. If neither receiving use nor the authoritative list is accessible, keep the reliance on memory as an early cue. Obtain access before recommending a replacement.
 
 #### B.5.PI:5.2 - A familiar calculation produces an unusable figure
 
-A daily report divides total operating cost by completed units. On a day with zero completed units, the software displays an infinity marker. The preparer treats it as normal because it happens regularly. During a handover for pricing the next batch, the preparer tries to explain what price decision that entry supports. The gap becomes apparent through the use, before anyone names a division rule.
+A daily report divides total operating cost by completed units. On a day with zero completed units, the software displays an infinity marker. The preparer treats it as normal because it happens regularly. During a handover for pricing the next batch, the preparer tries to explain what price decision that entry supports. The gap becomes apparent through the use, before anyone names a division rule. “How can this figure help price the next batch when it has no numerical value on some days?” The preparer can [ask that question](https://fpf.tools/B.5.PI:4.4) before naming the issue with division by zero.
 
 An existing mathematical explanation establishes that the quotient has no real-valued result when the denominator is zero. That answer removes a false numerical reading; it does not choose a pricing method. The receiving question now concerns which costs, output and period can support the proposed price. Obtain the appropriate accounting and modeling contribution rather than replace the marker with an invented number.
 
@@ -167,7 +171,7 @@ If the receiver shows that the marker means “no production”, is never used i
 
 A reader says, “This guide misses something,” and points to its instruction to ask for help when trouble occurs. The assistant proposes a more visible help button. The reader objects again but cannot name the missing method.
 
-The assistant returns to the available exchange and tests its advice. Suppose the button makes help easier to reach without prompting the worker to notice a difficulty. A person who regards the work as ordinary would still see no reason to use the button for this difficulty. This comparison preserves a difference between reaching help and finding a reason to seek it. The assistant can examine ordinary work occasions instead of requiring the reader to prove a new diagnosis.
+The assistant [looks for the first step the advice presupposes](https://fpf.tools/B.5.PI:4.3). Even if the button were easy to find and the form perfectly clear, why would someone who sees no difficulty open it? The advice could improve access for those who ask. The assistant can now look for an occasion in ordinary work when a person who has yet to ask might notice a difficulty.
 
 If the reader can only point to the phrase and must leave, keep that passage and the unresolved concern in the existing conversation. A usable question may come later. Neither a polished paraphrase nor the reader's departure proves that the concern has been answered.
 
@@ -250,7 +254,7 @@ Reconsider the arrangement when a simpler ordinary interaction supplies the same
 
 ### B.5.PI:12 - Relations
 
-- **A.15.11** arranges an encounter with a potentially useful method, including this inquiry method, and supports known-condition execution checklists. It does not supply the question developed here.
+- **A.15.11** arranges an encounter with a potentially useful method, including this inquiry method, and supports known-condition execution checklists. A cue may suggest where to look, pose a question or recall one the recipient had already devised. To find out who raised it, recover the work before the cue, including who chose what to show (§4.6).
 - **B.5.EA** develops a correctable expression; **A.16.1** preserves an early cue; **B.4.1** makes grounded continuations explicit when needed. Their results can remain provisional.
 - **B.5.QD**, **B.5.QD.CF** and **B.5** develop questions, examine conflicting assumptions and connect reasoning contributions after or during this entry.
 - **A.1.STM** and **B.5.MPC** supply developed Methods and their long mantras for different receiving questions. This pattern uses a suitable reminder to initiate inquiry before a complaint; each supplying Method retains its subject knowledge, order of justification and conditions.

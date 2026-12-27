@@ -6,12 +6,12 @@ section_id: "A.2.5:0.1"
 section_title: "Kind Settlement"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__003_kind-settlement.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:0.1 — Kind Settlement"
-line_start: 7130
-line_end: 7151
+line_start: 7403
+line_end: 7424
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -44,7 +44,7 @@ keywords:
 4. its applicability conditions; and
 5. the semantic basis whose edition changes meaning, including a `KindSignature`, reference scheme, bridge, or model-use structure only when the clauses depend on it.
 
-A displayed name such as `InspectionReady` can designate the predicate. The name alone does not identify it. `Ready@InspectorSystemRole` and `Ready@ApproverSystemRole` are different predicate values unless one separately declared predicate has one common domain and identical clauses, temporal reading, applicability, and semantic basis.
+A displayed name can designate the predicate. It cannot identify one by itself. To use one predicate across assignments, establish one declared domain covering them and the same clauses, temporal reading, applicability and semantic basis. For genuinely different role kinds, even identical tests can express separate predicates. With one common predicate and two qualifying assignments there are still two state relations ([§6.4](https://fpf.tools/A.2.5:6.4)).
 
 A compatible semantic-basis edition preserves the predicate only through an explicit predicate-continuity decision showing that those identity-bearing facts continue. A changed system-role kind, truth clause, temporal reading, applicability condition, or meaning-bearing semantic basis yields another predicate.
 

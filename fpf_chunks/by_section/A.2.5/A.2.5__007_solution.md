@@ -6,12 +6,12 @@ section_id: "A.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__007_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:4 — Solution"
-line_start: 7184
-line_end: 7286
+line_start: 7457
+line_end: 7565
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -34,9 +34,7 @@ keywords:
 
 ### A.2.5:4 - Solution
 
-Start from a readable assertion:
-
-> `Robot-7`'s current assignment to `InspectorSystemRole` satisfies `InspectionReady` throughout the inspection window.
+What contribution is needed, under which assignment and when? For a reservation before the holder is named, start at [§4.5](https://fpf.tools/A.2.5:4.5). For an actual assignment, establish which condition held and when ([§6.1](https://fpf.tools/A.2.5:6.1)).
 
 When a receiving use needs reusable participant typing, use the declared `RelationSignature`. When it needs occurrence identity, apply the world-side identity rule in section 4.3.
 
@@ -67,7 +65,7 @@ One `SystemRoleAssignmentStatePredicate` value names:
 
 This content defines one predicate value. The direct qualities and relations keep their own kinds and subject patterns.
 
-Predicates need not be mutually exclusive. `Calibrated`, `Synchronized`, and `InRange` can hold simultaneously; `InspectionReady` may be a conjunction over them. Use an exclusive state configuration only when the subject-domain model needs one.
+Several predicates can hold at once. If the receiving decision depends on their conjunction, check them at the times required together. For a fixed window, distinguish the episodes that meet the underlying condition from the verdict about the whole window. Losing the condition partway through can defeat that verdict for the entire window. Use an exclusive state configuration only when the subject model needs one ([§6.1](https://fpf.tools/A.2.5:6.1), [6.4](https://fpf.tools/A.2.5:6.4)).
 
 A shared label does not establish shared meaning. Cross-context reuse needs the same predicate identity or an explicit comparison or bridge stating which truth and admission effects are preserved. A bridge or scheme enters the predicate's semantic basis only when the predicate clauses depend on it.
 
@@ -77,7 +75,7 @@ Do not replace the identity rule with a tuple key. One `SystemRoleAssignmentStat
 
 An affirmative assertion or occurrence description may state the currently known `systemRoleAssignmentStateExtent`. Recording an end boundary for a previously open extent refines the description of the same occurrence when assignment obtaining and predicate truth were uninterrupted. A demonstrated predicate gap separates occurrences. Thus `true → false → true` produces two state occurrences inside one continuing assignment.
 
-Correcting an assertion, its evidence, display or edition while truth continues creates no new state occurrence. Keep what the evidence settles. Even with a gap, a documented lower bound can settle a minimum share of time. It may leave continuity open. A gap in the record establishes neither a break in the episode nor a third assertion polarity.
+Check for at least one history consistent with the rules and observations. Resolve or report a conflict if none fits. Allow for gaps within the record and, for future claims, possible continuations. Does the condition hold in all the remaining histories, in none, or can you find both outcomes? In the last case, seek an observation that distinguishes them. Silence rules out a violation only if it would have been detected and reported by then. A corrected assertion need not change the occurrence. A gap in evidence supplies no third assertion polarity.
 
 #### A.2.5:4.4 - Assertion and Evidence Use
 
@@ -100,7 +98,7 @@ The actual state extent, target evaluation window, and evidence-relevance interv
 
 #### A.2.5:4.5 - Work-Admission Use
 
-A.2.5 defines the assignment-state relation and guides recognition of its occurrences and formulation of assertions. Use the direct subject patterns when Method selection, a gate decision, authority, or a claim that Work occurred is needed.
+Use [A.15.5 §4.2](https://fpf.tools/A.15.5:4.2) to establish what it takes to start the work. Here, settle the condition on the assignment that this decision uses.
 
 Start from the decision or operation that uses the state. Separate the authority needed to reserve or assign work now from the condition a performer must satisfy when the operation takes place. A warranted conditional reservation can leave that later condition open.
 
@@ -109,7 +107,15 @@ Start from the decision or operation that uses the state. Separate the authority
 3. For an account of actual performance, establish coverage from the extents of the relevant state occurrences. For a proposed assignment, establish what can be assured for the required times or make admission conditional on the outstanding state check. Each occurrence retains its own assignment, predicate and uninterrupted extent. For continuous service, cover the required interval. If service relies on a handover, establish who takes over, what must reach them and whether service is maintained across the transition. A permitted substitution can remain unused.
 4. Use the evidence and currency required for the decision and establish the other admission conditions under their direct patterns. An adequate ground for a decision about future work can support admission on stated terms. A later claim that the predicate actually held at the required times needs grounds for those times.
 
-The consumer's direct pattern defines any admit, deny, defer or unresolved outcome. Return the assignment-state claim at the times its decision uses.
+**Whose state has to last?** The same holder, the same assignment and one uninterrupted episode are three different demands. Read the predicate first. Apply a condition on the window as a whole once. For a minimum share, establish whose qualifying episodes count. If succession is allowed, test continuity of the service across the handover separately from readiness on either side ([§6.1](https://fpf.tools/A.2.5:6.1)).
+
+Count only periods when the required combination holds. [Combine the intervals](https://fpf.tools/B.1.4:2.1) without counting overlaps twice. Use the same measure for the covered part and the whole positive window. Compare the covered amount with the required share times the window measure. Test required instants separately. Full duration can miss an endpoint.
+
+With incomplete records, establish that at least one history fits. If certain coverage suffices, the minimum holds. If even possible coverage falls short, it fails. Otherwise [test the threshold across the compatible histories](https://fpf.tools/C.16.IR:4.4). Different histories can each cover enough without covering any common instant.
+
+For service by successive holders, test the proposed handovers even when readiness never changes. If different courses are possible, [which transitions can actually be secured?](https://fpf.tools/C.43:4.3) Return the state claim for the times the decision uses. The governing rule for that use determines whether to admit, refuse, defer or leave the matter open.
+
+**May this action proceed?** Check [who holds the permission](https://fpf.tools/A.2.8.PER:4.2) and [which action, arguments, resource, time and conditions it covers](https://fpf.tools/A.2.8.PER:4.4). Compare the proposed use with those terms. For [actual exercise](https://fpf.tools/A.2.8.PER:4.5), check what happened. For an agent acting on instructions, whose objective is authorized? Does this action serve it? Which inputs directed it, who could give those instructions and where may the data go? Apply the governing decision rule, including its treatment of missing information. A refusal can leave readiness unresolved. Use [A.21 §4.1](https://fpf.tools/A.21:4.1) for a gate decision when one is required.
 
 #### A.2.5:4.6 - System-Role-Kind Relation Use
 
@@ -125,7 +131,7 @@ A conjunction for one Work claim creates no composite system-role kind, assignme
 
 Use statecharts or state machines when mutually exclusive configurations, orthogonal regions, guarded changes, or event handling improve the subject-domain model. The notation describes possible configurations and changes; it does not replace the direct relation occurrence.
 
-A change arrow represents a proposed or observed change in predicate truth; it is not the world-side change by form. Recover the exact changed object or relation, then use the direct pattern governing that change. Use the Method description for any prescribed Method order.
+A change arrow can describe a possible or observed change. If the model runs, which transitions and actions actually ran? Establish what connects those actions or observations to the truth of the predicate. Recover the changed object or relation under its subject pattern. Any prescribed order of work belongs to the Method description.
 
 When the model needs continuous coordinates rather than discrete labels, use `A.19` for the characteristic space and let the by-value state predicate select a region, band, ordering condition, or other condition. Measurement and evaluation stay with `C.16` and their direct patterns.
 
@@ -133,5 +139,5 @@ When the model needs continuous coordinates rather than discrete labels, use `A.
 
 Use directly governed truth-condition clauses when they suffice for the state claim.
 
-When a `KindSignature`, reference scheme, bridge, or `BoundedModelUseStructure` changes the meaning of a predicate clause, include its edition in `SystemRoleAssignmentStatePredicate` semantic basis and therefore in predicate identity. When it changes only how a separate receiving assertion, comparison, or Work use presents or consumes an unchanged predicate, cite it in that receiving use instead. The generic relation signature remains the two-participant declaration in §4.1.
+When a `KindSignature`, reference scheme, bridge, or `BoundedModelUseStructure` changes the meaning of a predicate clause, include its edition in `SystemRoleAssignmentStatePredicate` semantic basis and therefore in predicate identity. When it changes only how a separate receiving assertion, comparison, or Work use presents or consumes an unchanged predicate, cite it in that receiving use instead. The generic relation signature remains the two-participant declaration in §4.1. See [§6.4](https://fpf.tools/A.2.5:6.4).
 

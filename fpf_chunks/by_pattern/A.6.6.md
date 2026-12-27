@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.6.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
-line_start: 26045
-line_end: 26485
+line_start: 27243
+line_end: 27683
 dependencies:
   - "A.10"
   - "A.14"

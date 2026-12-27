@@ -6,12 +6,12 @@ section_id: "C.31:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:4 — Solution"
-line_start: 80646
-line_end: 80904
+line_start: 84648
+line_end: 84899
 dependencies:
   - "A.10"
   - "A.17"
@@ -27,6 +27,7 @@ dependencies:
   - "C.30.ASV"
   - "C.31"
   - "C.31.ASAP"
+  - "C.31.IA"
   - "C.31.RSA"
   - "C.32"
   - "C.32.P2S"
@@ -50,6 +51,8 @@ C.31 defines and constrains modularity and reusable-structure characteristic ass
 #### C.31:4.1 - Ordinary output: `ModularityVectorLite`
 
 Start with the change someone has to make, such as replacing a module, qualifying an interface or servicing a variant. Identify the characteristics that could alter that action. For a substitution, specify what the replacement has to do with the receiving equipment under its operating conditions. Compare the proposed replacements against those conditions. A shared interface name can help find candidates. A check that covers the required fit and behavior can establish technical eligibility directly. If the governing rule makes that result sufficient for admission, apply it. If the installation requires a separate acceptance decision, recover who holds it and whether they accepted. To claim that changing the interface would save work, compare the installation, migration and qualification work under the alternatives over the same planned uses. `ModularityVectorLite` can retain the account.
+
+If the proposed change is selection, pruning, distillation, ablation, block substitution, memory or cache placement, gating, routing or architecture search, what will actually change? Identify the block, layer, expert, cache, router or gate in that design. Recover the affected relations and the work they support. An operation can point to a change in the options available or in a flow across an interface. A benchmark on its own need not tell you which one. For ambiguous terms use C.30.STRAT.
 
 ```text
 ModularityVectorLite:
@@ -83,64 +86,47 @@ A diagnosis can finish a request to locate a modularity problem. If the commissi
 
 ##### C.31:4.1.1 - Which choices can remain independent?
 
-**Choose a boundary by what can change on either side.** Name the function, who relies on it, the conditions of use and what each designer may vary. Take a change on one side. What must the other still receive? Try stating that promise without disclosing how the first side meets it. If a recipient must revise a choice, find out why. Can a stable interface carry the missing distinction? Can an alternative supply the need? Compare those repairs with making the choice together.
+**Which decisions should a module hide?** Start with the design decisions that are hard to settle or likely to change. For each, find all the work that depends on its outcome, even at different stages. Try assigning the decision to one module. Name the function, who relies on it, the conditions of use and what each designer may vary. Can you state what others need without prescribing how that module provides it? Keep the promise fixed and change the decision. If the others must revise their choices or recover that decision to do their work, find the dependence that escaped the interface. Can a different promise remove it? Can an alternative supply the need? Compare those repairs with making the choice together.
+
+**Who could propose a different boundary?** Trace a promising change across the responsibilities for design. Who can investigate its consequences on both sides and negotiate a different interface before it is fixed? If each group can vary only what lies behind its own side of today's interface, their separate searches cannot supply that change. A stable interface can protect independent improvements and still keep that proposal out of consideration. If you want to reopen the boundary, [find a way for the designers to explore it together](https://fpf.tools/C.32.CONWAY:4.1.1). Conversely, when designers coordinate across an apparently independent boundary, recover the decision they share. Would varying it on one side alone defeat the other's use? A contact can reveal a missing dependence or simply be a means of exploring alternatives. Try the test in [§5.1](https://fpf.tools/C.31:5.1).
+
+For an account of who made a choice, separate the organization and its relations from the allocation of work. Recover actual performers for the dated work through A.13 and A.15.1. State the role classification, assignment and F.6 references when relying on that particular assignment. A description of modules need not establish any of these claims.
 
 **Cohesion and coupling.** For functional cohesion, name the capability a module supplies. Which parts must cooperate to provide it? If a part serves only a different purpose, try separating it. If several purposes share one changeable decision, try keeping that decision in one place. For coupling, identify whose change takes away which options from whom, through which dependence and under what conditions. A shared premise can force two teams to recheck their decisions even when both may retain their designs. For the same proposed changes compare the options lost, decisions to reopen and work to redo, including work transferred outside the boundary ([C.32.ACS §4.2](https://fpf.tools/C.32.ACS:4.2)). Keep the sets when their members matter. For counts, fix the units, changes and exposure. Density by relation type (§4.5) can locate an inquiry. Merging everything eliminates external edges even if every substitution now requires qualifying the whole.
 
-**If every supported choice is to remain available**, can the designers freely combine their choices? Keep the common conditions fixed. Take a complete design known to work for each choice and try combining the chosen parts. One incompatible mix defeats independence. To find the finest disjoint grouping that preserves all choices, take a finite set of decisions. You need a way to find an unsupported mix or establish that none exists and to decide whether a partial choice has any acceptable completion.
+**Which options would we lose by replacing a part?** Fix the starting arrangement and the conditions of use. For each version of the part, find the arrangements of the rest of the whole in which it can serve. Keep the other parts, their connections and their permitted responses together. Include what must hold during replacement. If the old version fits an arrangement and the new one does not, that arrangement shows exactly where the substitution would cost an option. To preserve every old option, the new version must fit at least all the old arrangements. A version can gain options too. To consider a later change back, start again from the new arrangement.
+
+**Which details can we leave out of the description?** Suppose the recipient must tell exactly which arrangements fit, given only that description and the common conditions. Two versions can share a description for this purpose exactly when the same arrangements fit both. Any difference would require two answers from the same description. If they agree, giving the common set suffices. To find a simpler description, try a property the recipient can check. Can two versions with that property still disagree on a fit? For one guaranteed arrangement, try to find one that fits every version still possible. If the recipient can use it throughout, that decision needs no further distinction. If the versions are models, a match today need not let you [recover the same model or the same options after further edits](https://fpf.tools/C.37.MM.IE:4.1). To [design for independent choice](https://fpf.tools/C.32:4), find out which options the recipient was promised.
+
+**If every supported choice is to remain available**, can the designers freely combine their choices? Here we want to preserve **every acceptable complete design**, including every option that appears in one. Keep the common conditions fixed. Take a complete design known to work for each choice and try combining the chosen parts. One incompatible mix defeats independence. To find the finest disjoint grouping that preserves all choices, take a finite set of decisions with at least one acceptable whole design. You need a way to find an unsupported mix or establish that none exists and to decide whether a partial choice has any acceptable completion.
 
 1. Begin with a separate group for each decision. A group's options are exactly the combinations within it that occur in acceptable whole designs.
 2. Find a mix with no acceptable completion. Drop one group's choice whenever the rest still have no completion, allowing the dropped choice to vary freely. Stop when dropping any remaining choice permits a completion.
 3. Join the remaining groups. Any split would let each side take its part of this conflict from an acceptable design. Independent selection would recreate the conflict. Repeat with the joined options until all mixes work. Each join was necessary and each reduces the number of groups.
 
-**From a complete finite list.** Use one row per distinct combination of the selected decisions in acceptable designs. Count it once however many implementations realize it. If the implementation itself changes what the others may do, include that difference among the decisions or fix it in the conditions. With at least one row, multiply the counts of distinct options per group, stopping once the product exceeds the row count. Equality proves free combination because each row contributes a different mix. To find a missing mix without listing them, add one group at a time. Among rows matching the choices so far, select a missing option if there is one. Otherwise take an option with fewer matching rows than the product of the remaining counts. Such a shortage must persist in at least one branch. Use the same list to check completions.
+**From a complete finite list.** With at least one acceptable design, count each distinct combination once. Equality with the product of the groups' option counts proves free combination. If the product exceeds that count, a mixture is missing. [Recover the calculation and find a missing mixture without listing all mixtures](https://fpf.tools/C.31.IA:4.4.1).
 
-A log of successful trials rarely gives that complete list. Use the conditions for acceptable changes to prove compatibility or exhibit a conflict. Keep uncertain combinations open. For one workable arrangement, a restricted menu or an [order of adoption](https://fpf.tools/C.32.MWA:4.3.1), the designers may need much less freedom.
+A log of successful trials rarely gives that complete list. Use the conditions for acceptable changes to prove compatibility or exhibit a conflict. Keep uncertain combinations open. For one workable arrangement, a restricted menu or an [order of adoption](https://fpf.tools/C.32.MWA:4.3.1), the designers may need much less freedom. To [let teams adopt changes in either order](https://fpf.tools/C.31.IA:4.2), which arrangements must you keep available? If only the old and new arrangements must remain available but other acceptable mixes are allowed, tying just two groups together can exclude a conflict. [Could you keep these two changes separate](https://fpf.tools/C.31.IA:4.3)?
 
-**Can each author change a different step?** Must we [finish the work](https://fpf.tools/C.39:4.3.4.17) under any mix? Take a fixed finite set of known situations. Any can be a start. Include the demand to finish. Require a response to every demand and at least one outcome per move. Check that each choice preserves the requirements and stays within the set under all outcomes, including delays and failures. Allow fresh choices at every step. Draw arrows for steps **without** completion.
+**Can each author change a different step?** Must we [finish the work](https://fpf.tools/C.39:4.3.4.17) under any mix? Take a finite set of situations in which work remains. Allow any of them as a start, a fresh choice of step at each visit and every listed outcome of that step. Each situation must say enough about the past that every listed continuation is still possible whenever we get there. Require a next move wherever work remains, a response to every demand and at least one outcome per move. For every outcome, including delays and failures, check that the required conditions hold and that the work finishes or reaches another listed situation. Draw an arrow to each such next situation.
 
-* Can we order the situations so every arrow goes forward? Exactly when we cannot return along arrows. Then order by decreasing length of the longest path left. For a local change check the revised choices against the order and the requirements. Establish that it leaves the other steps and their grounds intact. A step against the order may still work. Look for a way back after removing superseded steps. If you accept the change, restore a valid order before relying on the order again.
+**Will whoever takes over know which steps are still open?** For each decision, compare the situations the performer cannot distinguish then. Only steps allowed in all of them can be offered for free choice. If one step will do, look for a common one. To preserve every choice where it is allowed, make differences in the permitted steps apparent before the decision. Check the resulting procedure for completion and time, including the work of finding out.
+
+* Can we order the situations so every arrow goes forward? A return would require a situation to precede itself and would let us repeat the same steps indefinitely. Without a return, a path can visit each situation at most once. Order by decreasing length of the longest path left. Each arrow goes forward and every sequence must finish. For a local change check the revised choices against the order and the requirements. Establish that it leaves the other steps and their grounds intact. A step against the order may still work. Look for a way back after removing superseded steps. If you accept the change, restore a valid order before relying on the order again.
 * **What must I know about the unchanged part?** At the situations where the parts meet, find which can lead to which through the unchanged part without completion. Combine these connections with the proposed arrows. Expand each connection to recover an actual path. Conversely, every return through both parts still shows up when we shorten its unchanged stretches this way. Check internal cycles too. Changes harmless alone can close a cycle together.
 * If we can add any single arrow between shared situations, we need access to each such answer. Suppose two accounts with no cycles disagree on whether A can reach B. Try adding a step from B to A without completion. Only one now permits a return. We can keep a smaller graph that implies the answers or recover them on demand.
 
 **Which changes can we make independently under a deadline?** Take finitely many moves and outcomes with known additive times. Once returns without completion are ruled out, work backwards. For each outcome take the step time plus the allowance at the next situation, using zero after a finish. At each situation allow the largest such sum across all allowed moves and outcomes. This is the longest possible time to finish, since a longest continuation is possible after the step leading to it. Compare with the deadline at each required start. Keep those allowances. Authors can now change steps independently if every new sum fits the allowance where the step starts and the progress order and other assumptions hold. This proves the bound again. If one sum exceeds its allowance, update affected bounds before reusing them. Spare time elsewhere may suffice.
 
-**What can stay fixed?** If the author fixes a whole method in advance, keep that choice in the situation. Some cycles may then be impossible. Update affected connections before reuse. Compare maintaining the order or the connections with checking afresh.
+**How much freedom can we offer?** Start with a common order and time allowances that respect the deadlines. Retain every proposed step that meets the local requirements, advances in this order whenever work remains and fits the allowance for every outcome. Check that each demand still has a response. Any mixture of the retained steps works. To seek more freedom, vary the order and allowances together. Every family that works under fresh choice has such a common order and allowances: apply the two constructions above to the union of its steps. Thus a conflict with one allocation of time can call for a new allocation. A cycle in the required steps rules out every allocation.
+
+**What can stay fixed?** If someone fixes a whole method in advance, keep that choice in the situation and restrict the starts accordingly. Some cycles may then be impossible. Update affected connections before reuse. Compare maintaining the order or the connections with checking afresh. [When a change of shift matters](https://fpf.tools/C.31:5.2).
 
 #### C.31:4.1a - Filled `ModularityVectorLite`
 
-```text
-ModularityVectorLite:
-  describedHolonRef: ProductPlatform@FieldPumpFamily
-  architectureQuestion: which structural repair would reduce field-replacement and certification burden?
-  intendedArchitectureUse: choose the next modularity repair for field service and procurement
-  claimScopeRef?: field-service and procurement architecture claims
-  qualificationWindowRef?: 2026Q2
-  architectureClaimRef?: ArchitectureClaim@PumpControllerPlatform
-  selectedStructureRefs: PumpControllerModuleInterfaceStructure, PumpControllerEvidencePackageStructure
-  structureKindRefs: ModuleInterfaceStructure, EvidencePackageStructure
-  liveCharacteristics:
-    - characteristicRef: InterfaceStandardizationShare
-      currentCue: three field variants need different wiring adapters behind ports with the same API name.
-      repairDirection: identify the electrical differences the adapters accommodate and which variants must remain in service before changing the shared interface.
-      claimUseClass: local repair cue
-      forbiddenOverread: the public API label is not substitutability or procurement suitability.
-    - characteristicRef: SubstitutabilityWidth
-      currentCue: both candidate boards fit the connector and passed a bench signal test. A is qualified for the required signal, rate and wiring throughout this enclosure's operating temperature range. B's rating excludes the required maximum.
-      repairDirection: if qualification across this range is required, only A qualifies. Establish the range for another enclosure before transferring that judgement.
-      claimUseClass: eligibility of the two boards for this signal and wiring throughout the specified operating range
-      forbiddenOverread: the alternate-board count is not a selection result.
-    - characteristicRef: EvidenceReuseShare
-      currentCue: the electrical result covers A in this wiring and operating range. A different enclosure can expose the board to a higher temperature.
-      repairDirection: use the electrical result within its qualification. Compare the field enclosure against the qualified thermal conditions before commissioning any further test.
-      claimUseClass: local repair cue with possible evidence-package use
-      forbiddenOverread: reused evidence is not assurance sufficiency.
-  observedProblem: the team says the platform is modular because interfaces are public and evidence is reusable, but field replacement and certification still create variant-specific work.
-  relatedClaimPatternLocatorsIfClaimed: A.6.M for the module-interface relation; C.31.RSA if report-only share becomes reusable-structure accounting; A.10 or B.3 only if an evidence-use or assurance-use assertion is being made.
-  stopCondition: A meets the stated full-range qualification. The choice for the platform still requires a comparison of work and costs.
-```
+**How far does the diagnosis take us?** For each proposed substitution separate the conditions for fit from the conditions covered by the evidence. A result covering all required conditions can settle that part of the qualification. A gap tells us what to establish next. The replacement might meet the requirement even where the available result gives no guarantee. If the decision requires prior qualification, set that option aside until the gap is closed.
 
-Excluding an unqualified board leaves its actual performance outside the rating open. Would changing the interface save field service costs? Compare the adapter, migration, service and qualification work on **both** sides for the same required service (§4.1). Greater standardization can increase service costs.
+Ask which substitutions would change the repair. Look for the condition that rules one out and the work it would take to remove that obstacle. Retain a characteristic if losing it could conceal a different choice or a need for another check. Where two proposals have the same value for every retained characteristic and call for different repairs, recover the distinguishing condition or limit the use of the account to what the two share. [§5.1](https://fpf.tools/C.31:5.1) gives a filled account.
 
 #### C.31:4.2 - Characteristic classes
 
@@ -187,9 +173,9 @@ Under E.10 L-EPI-PUB, relationFunctionClaimRef identifies the defining or constr
 
 When an external standard, policy or other non-pattern source carries the relevant authority, use authoritySourceRef for that source instead.
 
-For example, an ordinary InterfaceStandardizationShare account states its subject, the counted interface population, conformance specification, ratio Scale, source/test basis and limitations. It needs no extra rule-identity claim merely to describe that share.
+A count or share under a single agreed specification needs no extra rule-identity claim merely to report it. Identify what is counted and how the specification is applied. For the measurement basis see [§5.1](https://fpf.tools/C.31:5.1).
 
-Where two editions count partial conformance differently, recover their rules under §4.3, using `authoritySourceRef` for an external standard. Reclassify under a common rule or bound the effect of the difference on the comparison. Claim only the order that holds throughout the bounds. The comparison still needs the observations and their measurement basis.
+Where two editions classify the same observation differently, recover their rules under §4.3, using `authoritySourceRef` for an external standard. Reclassify under a common rule or bound the effect of the difference on the comparison. Claim only the order that holds throughout the bounds. The comparison still needs the observations and their measurement basis.
 
 This mapping prepares a C.16-compatible measurement or a report-only interpretation; it does not supply observations or a measurement procedure. Recover the evidence or source relations that the claim relies on. Use `evidenceClaimAbsentBecause` only when the receiving use needs an explanation of that absence; a local cue needs no invented evidence claim. Sharing a bounded account preserves its existing qualification.
 
@@ -224,7 +210,15 @@ A measurement or comparison states the characteristic, bearer, scale, unit inter
 
 #### C.31:4.5 - Seed characteristic heads and repair actions
 
-Ask which repair the intended use could require. Read a defect signal as a reason to investigate. Establish the obstacle, check whether changing the structure can remove it and compare that change with retaining the structure (§4.1). The following heads cover common questions.
+Ask which repair the intended use could require. Read a defect signal as a reason to investigate. Establish the obstacle, check whether changing the structure can remove it and compare that change with retaining the structure (§4.1).
+
+For a proposed division, put the same parts on the two axes of a dependency matrix. For each pair record **which** decision depends on which other one and by what relation. Group the parts on both axes in the same order. Examine the entries outside the diagonal groups. A dense cluster suggests a boundary to try. A single entry outside it may force every replacement to wait. Compare alternative groupings on the same changes (§4.1.1). If a shared component connects many otherwise separate parts, check that the chosen index distinguishes that structure from direct mutual dependence. Keep constraints involving several parts together even when no pair rules out a choice.
+
+For an open interface, who can obtain the specification and have the right and means to implement and test against it? Which alternatives actually qualify, in which operating conditions? For a product line, name the decisions left to each variant, how each is made and what restricts their combinations. Try generating the required variants from the common design. A missing variation, conflicting ways to set it and a one-off departure call for different repairs. Compare the cost of maintaining the variation with the cost of handling the exception. [Check an alternative for field service](https://fpf.tools/C.31:5.1).
+
+**Would a finer division finish the same job sooner?** Identify the work that must still run in sequence outside the parallel phase. Let it take *s* time and let one worker take *w* for the rest. If that work stays fixed and no worker exceeds the original rate, *n* workers need at least *w/n* for the parallel phase. The total therefore takes at least *s + w/n*. To use the bound as a prediction, show how to divide the work evenly and exclude other delays. In a comparison of two realized divisions, subtract the **increase** in time lost to uneven loads, communication, waiting and other extra work from the ideal saving. Count only the change in elapsed time caused by these delays, allowing for overlap. If even the lower bound exceeds the deadline, try more workers where the deadline exceeds *s*. While *w* is positive, no finite number can meet a deadline at or below *s* under these conditions. Change the sequential work, the rate, the job or the deadline. A partition that pulls work out of the sequential part changes the bound. For a stream of orders, compare arriving work with the capacity and timing of each shared service before promising shorter waits. [OPS.8 §4](https://fpf.tools/OPS.8:4) develops the queueing question. [§5.1](https://fpf.tools/C.31:5.1) tests a deadline for one job.
+
+The following heads cover common questions.
 
 | Characteristic head | Intended characteristic interpretation | Typical scale or value form | Declared measurement or comparison basis | Defect signal | Repair direction | Escalation trigger |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -266,7 +260,7 @@ C.31 uses residual heads only as qualitative repair cues. These heads do not cre
 
 #### C.31:4.7 - Proxy-risk discipline
 
-**Can the loss itself silence the warning?** When a decision relies on a proxy, identify how it could diverge from the intended value and how that divergence would be detected. The card can retain these as `proxyRisk` and `auditQuestion`. An observed divergence blocks the unsupported value inference; the measured proxy can remain a valid report within its scope. If the same omission can remove the evidence of failure, compare with the source or an independent observation covering that omission. Treat the following questions as leads until the connection is established.
+**Can the loss itself silence the warning?** Who can improve the reported number and what would they have to do to improve the result instead? Compare incentives to change the work, select easier cases or stop reporting difficult ones. When a decision relies on a proxy, identify how it could diverge from the intended value and how that divergence would be detected. The card can retain these as `proxyRisk` and `auditQuestion`. An observed divergence blocks the unsupported value inference; the measured proxy can remain a valid report within its scope. If the same omission can remove the evidence of failure, compare with the source or an independent observation covering that omission. Treat the following questions as leads until the connection is established.
 
 | Head | Proxy risk | Audit question |
 | --- | --- | --- |

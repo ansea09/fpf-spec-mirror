@@ -6,12 +6,12 @@ section_id: "C.32:End"
 section_title: "C.32:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__014_c-32-end.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:End — C.32:End"
-line_start: 82319
-line_end: 82320
+line_start: 86621
+line_end: 86622
 dependencies:
   - "A.10"
   - "A.15"
@@ -56,10 +56,8 @@ keywords:
   - "CandidateArchitecturePalette@Project"
   - "architecture candidate synthesis"
   - "architecture characteristics"
-  - "candidate configurations"
   - "retained alternatives"
   - "selected structures"
-  - "selected-structure contribution rows"
   - "trade-off front"
 ---
 

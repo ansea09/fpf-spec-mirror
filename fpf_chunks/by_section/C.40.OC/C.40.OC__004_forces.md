@@ -6,12 +6,12 @@ section_id: "C.40.OC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__004_forces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:3 — Forces"
-line_start: 96800
-line_end: 96811
+line_start: 104399
+line_end: 104410
 dependencies:
   - "C.11.CRC"
   - "C.16"

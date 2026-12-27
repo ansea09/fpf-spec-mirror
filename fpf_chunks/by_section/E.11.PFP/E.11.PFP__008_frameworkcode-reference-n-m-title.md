@@ -6,12 +6,12 @@ section_id: "E.11.PFP:section-007"
 section_title: "<FrameworkCode>.Reference:<n>.<m> - <Title>"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__008_frameworkcode-reference-n-m-title.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:section-007 — <FrameworkCode>.Reference:<n>.<m> - <Title>"
-line_start: 118323
-line_end: 118373
+line_start: 128120
+line_end: 128170
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -81,5 +81,5 @@ Treat a compact order as a teaching unfolding of the connected reasoning. Explai
 
 Check what the reader can reconstruct from the publication. Can the reader explain the needed grounds, recognize locally plausible but jointly incompatible answers, and determine which answers a consequential change reopens? Use materially different circumstances when they expose a hidden restriction.
 
-A worked example can answer these questions when its reasoning covers the choices and conditions promised to the reader. If it shows what happened on one occasion, identify what the reader would still need in order to use the method elsewhere. For a mnemonic, recalling the sequence with the stated cues supports a claim about recall under those conditions. Reading a displayed sequence supplies different evidence. Claims about improved learning, memory or field performance require evidence of the particular gain.
+Answer these questions first from the explanation and its public sources. If a worked example is where the author supplied a missing condition or choice, restore how to find and use it in the method. For a mnemonic, recalling the sequence with the stated cues supports a claim about recall under those conditions. Reading a displayed sequence supplies different evidence. Claims about improved learning, memory or field performance require evidence of the particular gain.
 

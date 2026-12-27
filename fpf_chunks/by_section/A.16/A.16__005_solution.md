@@ -6,12 +6,12 @@ section_id: "A.16:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:4 — Solution"
-line_start: 36562
-line_end: 36658
+line_start: 38061
+line_end: 38161
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -142,6 +142,10 @@ Open route plurality is not a lineage fork. A multi-route state keeps several di
 `EndpointAdmissionProfile` can specify when given content qualifies as input for a later task. Include only inputs required by the proposed use: the relevant `C.2.2a` position, selected `C.2.LS` facet readings, any route condition from `B.4.1`, any prompt-entry conditions from `B.5.2.0`, and the witness or grounding conditions it consumes. Apply it to decide whether the content meets the entry conditions for the intended use: relation-like content toward `A.6.P`, an open question and rival set toward `B.5.2.0`, evaluative content toward `C.16.Q`, ambiguous affordance-like wording toward `A.6.A` and then the recovered subject, viability or other quality-family content toward `C.25` when quality-family decomposition is the question, and content proposed for action under `A.15`. Apply the selected pattern's own tests. A.6.A may return a sufficient claim, question or missing basis; that recovery establishes no common invitation relation. Tone, style or apparent explicitness supplies no subject result by itself. The admission result creates no authority, responsibility, permission, commitment, publication, gate, or Work state.
 
 #### A.16:4.7 - One history threshold
+
+**What must the history still let us establish?** For each permitted later question, identify which source occurrences could settle it. May a different occurrence answer each part, or must one occurrence support the whole conclusion? In the second case intersect the sets of suitable occurrences before choosing what to keep. Each set can be nonempty while their intersection is empty.
+
+If the question will be chosen later, preserve an answer for each allowed combination that the original evidence could settle. For a finite family where any subset of the tests may remain, compare occurrences by the tests each fails. Another occurrence failing only a subset can stand in whenever the first qualifies. [A.15.9 §4.3](https://fpf.tools/A.15.9:4.3) derives which representatives to retain and how independent losses change the requirement. When the question names the occurrence itself, a substitute may supply the same verdict but cannot establish that history.
 
 Local publication content is sufficient when the move or short chain is reconstructible without extra lineage machinery. Use `A.16.0` only when at least one of these is load-bearing:
 

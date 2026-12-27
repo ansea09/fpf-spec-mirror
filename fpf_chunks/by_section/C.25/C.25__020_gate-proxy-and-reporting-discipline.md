@@ -6,12 +6,12 @@ section_id: "C.25:19"
 section_title: "Gate, Proxy, and Reporting Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__020_gate-proxy-and-reporting-discipline.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:19 — Gate, Proxy, and Reporting Discipline"
-line_start: 69842
-line_end: 69870
+line_start: 72714
+line_end: 72746
 dependencies:
   - "A.15"
   - "A.18"
@@ -52,13 +52,17 @@ Count each affected request once in the union. Its size lies between the largest
 
 `max(0, N − Σ fᵢ) ≤ joint successes ≤ N − maxᵢ fᵢ`.
 
-With only these totals both ends are attainable. Nest the smaller sets inside the largest or spread them over distinct requests until you run out of requests or marks. Use C.2.2:4.3.1 when a specified number of passes suffices.
+With only these totals both ends are attainable. Nest the smaller sets inside the largest or spread them over distinct requests until you run out of requests or marks. Use [C.2.2 §4.3.1](https://fpf.tools/C.2.2:4.3.1) when a specified number of passes suffices.
 
-A minimum at or below the lower bound is met. A minimum above the upper bound is missed. In between, establish the size of the corresponding union. For confirmation include requests lacking confirmation on at least one required test. For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. For an upper bound subtract from `N` only the largest count of known failures. If neither bound settles the target, try matching the records and resolving the outstanding cases. Missing confirmation alone cannot establish failure.
+A required minimum at or below the lower bound is met. Above the upper bound it is missed. Between them, ask whether the union exceeds the allowed number of unsuccessful requests. For confirmed success include in the union every request lacking confirmation on any required test.
 
-**Can any one reply qualify?** Check for one usable reply meeting all conditions. A count of requests with a quick reply and a count with a fresh reply bound how often both kinds arrived. Even if both counts equal `N`, quick stale replies and late fresh replies could account for every request. Establish coincidence on the same reply or show why the protocol guarantees it. Count each request with at least one qualifying reply once.
+For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. An upper bound is `N` less the largest count of known failures on any one test. If the bounds leave the decision open, try matching records or resolving unknowns. Missing confirmation alone cannot establish failure.
 
-**Return to a designated reply.** Two stages test the same designated reply for each of 100 requests. Each stage fails one reply. At least 98 pass both. For 99, check whether they failed the same reply. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
+**What if we know only the pooled total?** Suppose each of `N` requests has one designated result, each with `m ≥ 1` definite checks. Of the `mN` checks, `F` fail. The failures must affect at least `⌈F/m⌉` requests and at most `min(N,F)`. Pack them into as few requests as possible or give one to each distinct request before assigning a second. Thus `max(0,N − F)` to `N − ⌈F/m⌉` results pass all checks. These bounds are sharp given only those counts. If we know more, use it. With two tests and `d` double failures, exactly `N − F + d` pass both ([§5](https://fpf.tools/C.25:5)). If at most `B` requests may fail, it suffices to establish whether `d ≥ F − B`. Check the denominators before using a pooled ratio.
+
+**When only successful results advance**, count first failures along that route. If every request enters once, all and only those passing each stage proceed to the next required stage, and all tests reached yield definite results, the first-failure groups are disjoint. Subtract their sum from the original total. A later test describes the survivors it received. A change in order can expose other requests to it.
+
+**Can any one reply qualify?** Totals of requests with some passing reply per test bound the number with all the kinds of reply. To count requests with one reply passing all tests, establish coincidence on that reply or show why the protocol guarantees it. Count each qualifying request once ([§5](https://fpf.tools/C.25:5)).
 
 Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
 

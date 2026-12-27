@@ -6,12 +6,12 @@ section_id: "C.28.CM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:7 — Conformance Checklist"
-line_start: 73274
-line_end: 73286
+line_start: 76768
+line_end: 76780
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -20,6 +20,7 @@ dependencies:
   - "C.16"
   - "C.27"
   - "C.28"
+  - "C.28.IE"
   - "C.28.MR"
   - "C.29"
 keywords:

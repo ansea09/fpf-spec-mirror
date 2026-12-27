@@ -6,12 +6,12 @@ section_id: "B.5.FM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:11 — SoTA-Echoing"
-line_start: 51958
-line_end: 51981
+line_start: 54122
+line_end: 54145
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -32,9 +32,9 @@ Reusing a calibrated domain model is cheaper when it expresses the proposed chan
 
 **Qualitative consequences and application.** The [ISLE explanation by Etkina and Brookes](https://www.islephysics.net/why-isle.html) connects observation, proposed explanation, predicted consequence, testing and application, first qualitatively and then quantitatively. Use that progression in :4.4–:4.6 when a physical prediction needs examination and application. A formal construction can instead proceed from its formation rules and a derivation, as in :5.3.
 
-**Finding a question through a scheme.** Compare two practical starting points: follow a provisional question into a small model (:4.1–:4.5), or use an understood scheme to expose a question (:4.2.1). Give both routes the same workshop facts, knowledge of the attempt/feedback relation and a hand calculation. The first can begin with “Can this plan provide the intended practice?”, select the instructor's time, derive 72 minutes and revise the arrangement. With independent stations it changes the model and withdraws the serial restriction. Both routes can obtain these results.
+**Finding a question through a scheme.** With a clear question, work back from the consequence needed to the relations that could establish it (§§4.1–4.5). When an apparently adequate account leaves the question unclear, work forward from a familiar relation to a consequence the account cannot yet support (§4.2.1). Both routes can reveal the same restriction on a plan (§5.4).
 
-Use the scheme-based entry when an apparently adequate account, such as a seating plan, leaves the relevant question unclear. Its applicability table distinguishes an unknown relation from one that is inapplicable, inexpressible or in conflict with the case. In :5.4 the demonstration-only variant drops the individual-practice question instead of treating it as a missing provision. Recovering and trying a scheme has a cost: use the direct construction when the distinction and question are clear.
+The applicability table distinguishes a missing fact worth obtaining from a relation that does not apply, conflicts with the case or cannot be expressed in the current account. The scheme earns its cost when that distinction changes what to investigate or do.
 
 Gentner and Hoyos, [Analogy and Abstraction](https://doi.org/10.1111/tops.12278), 2017, §§1.2–2, provide a historical structural-alignment account. Adapt relational rather than name matching in :4.2.1; the reviewed transfer effects depend on their task and comparison conditions.
 

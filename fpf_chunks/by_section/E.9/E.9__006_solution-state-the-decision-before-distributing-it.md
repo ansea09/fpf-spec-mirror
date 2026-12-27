@@ -6,12 +6,12 @@ section_id: "E.9:4"
 section_title: "Solution — state the decision before distributing it"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__006_solution-state-the-decision-before-distributing-it.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:4 — Solution — state the decision before distributing it"
-line_start: 111069
-line_end: 111229
+line_start: 120853
+line_end: 121013
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -74,7 +74,7 @@ Keep a rejected alternative only when it explains the selected answer, a live bo
 
 Before adopting a language, ontology, or authoring rule for wider use, apply it to at least one real host and its proposed replacement, including their dependencies. At comparable effort, compare the recognizable entry, required inputs, first action, practitioner vocabulary, formality and assurance burden, first useful result, stop or return, preserved useful ideas, and direct consumers.
 
-Use that comparison for the uses and conditions it reaches. For a rule proposed across a wider range, show which feature of the rule preserves the required work as the objects, their organization or the reader's conditions vary. A general argument can occur inside the host comparison. A successful use with the original conditions supplies a result for those conditions.
+Use that comparison for the uses and conditions it reaches. For a rule proposed across a wider range, show which feature of the rule preserves the required work as the objects, their organization or the reader's conditions vary. If you derived the rule from that comparison, give its grounds in the selected answer. Which conditions can change without defeating the reasoning? A successful use with the original conditions supplies a result for those conditions.
 
 The proposed wording must pass the E.8 first screen and the `F.19` kind-preserving plain-rewrite test. A schema, invented fact pack, unrelated lane test, checklist, or promised review cannot replace this comparison. If the pilot makes the host harder to use without a compensating semantic gain, repair or reject the rule before applying it elsewhere.
 

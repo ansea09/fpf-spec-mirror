@@ -6,12 +6,12 @@ section_id: "C.41:0"
 section_title: "Use and combine the checklist Methods"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__002_use-and-combine-the-checklist-methods.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:0 — Use and combine the checklist Methods"
-line_start: 99162
-line_end: 99216
+line_start: 107153
+line_end: 107211
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -42,23 +42,25 @@ Start where help is missing. For a new form choose the questions first. For exis
 
 #### C.41:0.2 - Subjects, descriptions and useful characteristics
 
-**What does a positive answer establish?** Identify the subject, the description and its [use as a specification](https://fpf.tools/E.10.D2:4). A template describes questions. A completed record reports answers from one use. Human or technical agents may check. A file may specify twenty cards with wording v2. The packer reports what the set contains. The facilitator needs readable cards that work for the exercise. Which of these conditions does the answer actually establish? Why does it matter in use?
+**What does a positive answer establish?** Distinguish the subject, its description and the [use of that description as a specification](https://fpf.tools/E.10.D2:4). A template describes questions. A completed record reports answers from one use. For each answer ask what a human or technical agent actually checked. Which condition of delivery follows? Which condition of use still needs grounds?
 
-A criterion gives an answer its meaning. “All twenty are present” and “the wording matches v2” call for different grounds. Observe directly, use a competent result or obtain a reasoned judgement. A blank field or a plausible entry alone settles neither.
+A criterion gives an answer its meaning. To establish that all required contributions arrived, match each requirement to what can fulfil it. Where separate items are due, each needs its own match. A correct total can conceal a missing item and an extra copy of another. To check the content of what arrived, identify the governing description and compare the relevant properties. Use an observation, a competent result or a reasoned judgement.
 
 Which description governs delivery? What use is intended? A mismatch can call for changing the item, the description or the use. Check who may amend the agreement and which legal provisions apply.
 
 #### C.41:0.3 - Change, simultaneous work and the whole result
 
-**What could invalidate another answer?** Trace [states](https://fpf.tools/A.3.3:4) and [transformations](https://fpf.tools/A.3.4:4). Wording can change in an assembled set. Replacing a card may upset the count. Preparations can overlap. A [view of the structure](https://fpf.tools/A.22:4) can help locate dependencies. Row order alone establishes none. A context state in E.18 concerns bindings and locality. Identify the state of the actual subject too.
+**What could invalidate another answer?** Locate the [state](https://fpf.tools/A.3.3:4) the judgement concerned. Trace [transformations](https://fpf.tools/A.3.4:4) that could change a premise of the answer, including work performed in parallel. Use a [view of the structure](https://fpf.tools/A.22:4) to locate dependencies. The order of questions may differ from the order of work. E.18 context states describe bindings and locality. Establish what happened to the subject too.
 
-**What must work together?** Projecting an example can test the display and prepare the session. Sharp projection of obsolete material defeats that combination. The projector enables the test. What work was actually done? [Trace what the methods share](https://fpf.tools/B.1.5:4) and [revisit changed premises](https://fpf.tools/A.15.10:4).
-
-Justify how the changes combine. Counting cards supplies no missing judgement about instructional examples. Get help with that choice. If three people need the same room at incompatible times, a shared account can reveal the conflict. Someone still has to arrange feasible use.
+**What must work together?** [Trace what the methods share](https://fpf.tools/B.1.5:4). Can one performance serve both purposes under the same conditions? Can all the performers use what they need when they need it? Find a feasible arrangement or report what remains to be secured. [Revisit changed premises](https://fpf.tools/A.15.10:4) before using the answers together.
 
 #### C.41:0.4 - Choosing and combining the Methods
 
-For a recurring omission, choose questions, prepare the template, arrange first use and obtain answers (§0.1). [Compare the gain with the burden](https://fpf.tools/C.11.MV:4). [Use experience](https://fpf.tools/A.3.1.MI:4) to change the wording, occasion or support, or retire the aid.
+> **Mantra — from omission to a worthwhile aid**
+>
+> What could we miss? What work would suffer? What would this plan set in motion? What should we change before committing? Which question could reveal it, to whom and by when? What would let them answer and act? What must the answers establish together? What could undo an answer? What did asking change and what did it cost?
+
+Reuse adequate questions, forms and checking means. Obtain the missing contribution in §0.1. After an interruption recover the question, the grounds already obtained and the first unresolved decision. If the answers suffice, [compare the gain with the burden](https://fpf.tools/C.11.MV:4). [Use experience](https://fpf.tools/A.3.1.MI:4) to change the wording, occasion or support, or retire the aid.
 
 For shared work qualify uncertain checks. One list can suffice with common access and little burden. Independent users may prefer local lists. Where participants rely on one another, reconcile the shared claims, test the joint result and revisit conclusions after change. Work can overlap until one step needs another's result. Prefer the simpler adequate arrangement, allowing for upkeep of the connections.
 
@@ -70,7 +72,9 @@ Recognise the need from §0.1. For assurance, what warrants the coverage (§4.2)
 
 **Who judged what?** With an approved list and supplied reading, a performer may judge compliance. To credit selection of sources or questions, recover the design or revision, including what the brief, form or helper supplied. To judge those choices recover the reasons.
 
-Constructed illustrations explain use. For evidence on human and AI performance see [§11](https://fpf.tools/C.41:11) and the supplying Methods. Adoption depends on capability, access, working conditions and need. Keep inquiry open to tacit knowledge, rare events and concerns unsafe to voice. Revise or retire an aid that displaces work, invites prefilling or uninterpretable answers, or encourages reliance beyond its scope.
+**Was it worth asking?** Trace the answer to a decision and then to the work actually done. A detected omission may have been caught later by another means. Compare with the best simpler arrangement, including direct skilled attention. Where the effect is uncertain, [observe comparable work](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Include cases the list failed to flag, effort moved elsewhere, training, support and other changes that could explain the difference. Separate use of the aid, detection, correction and the outcome. A record of ticks alone establishes none of the later results.
+
+For evidence on human and AI performance see [§11](https://fpf.tools/C.41:11) and the supplying Methods. Look outside the record for tacit knowledge, rare events and concerns unsafe to voice. Revise or retire an aid that displaces work, invites prefilling or uninterpretable answers, or encourages reliance beyond its scope.
 
 #### C.41:0.6 - What the checklist account preserves and where to return
 

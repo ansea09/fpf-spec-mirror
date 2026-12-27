@@ -6,12 +6,12 @@ section_id: "C.32.ACE:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:2 — Problem"
-line_start: 84019
-line_end: 84026
+line_start: 88425
+line_end: 88432
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -37,7 +37,7 @@ dependencies:
   - "E.23"
   - "G.5"
 keywords:
-  - "architecture fitness-function source wording"
+  - "architectural fitness functions"
   - "architecture-characteristic eval program"
   - "comparison input"
   - "current-architecture evaluation"
@@ -51,9 +51,9 @@ keywords:
 
 ### C.32.ACE:2 - Problem
 
-Architecture synthesis is an optimization and learning activity under competing characteristics. It needs evals: deliberate measurement, simulation, benchmark, scenario, review, or monitoring runs that say how a current architecture or candidate architecture reads against declared criteria.
+Which arrangement is proposed or prescribed? What effects, if any, are predicted for it, and under which conditions? Even if the implementation follows the decision and the new function works, the system may perform earlier work less well.
 
-Testing for errors is a neighboring use. A test asks whether an expectation is violated. An eval asks how variants compare, how a candidate changes the trade-off front, which constraint is hit, or whether the next synthesis pass should open. A candidate that loses the eval is not automatically an error; it may be a deliberate probe that improves the architecture team's knowledge of the solution space.
+One evaluation can answer several questions. Does this design pass? How far is it from the limit? What did we gain or lose compared with another design? A test for a violation can settle the first and leave the others open. A design can lose a comparison without violating any expectation. Which feature of it could improve the next design?
 
-Evolutionary-architecture sources often say "fitness function". Recover the operation, rule or expression meant by that source term before identifying its FPF use. When an architecture evaluation needs framing over declared criteria or structures, use this pattern; an individual test, monitor or expression keeps its own meaning within that framing. Automation does not change the kind of the program record.
+A source may call a test, a monitor, a mathematical expression or an evaluation procedure a “fitness function”. Recover which operation it supplies and what its output establishes.
 

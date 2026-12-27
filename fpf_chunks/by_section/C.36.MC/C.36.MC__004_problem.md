@@ -6,12 +6,12 @@ section_id: "C.36.MC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__004_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:2 — Problem"
-line_start: 102404
-line_end: 102411
+line_start: 111708
+line_end: 111715
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -24,9 +24,9 @@ keywords:
 
 ### C.36.MC:2 - Problem
 
-Training is called adoption. Publication is called institutional memory and practitioner retention at once. A mandatory field is called Method enactment. Individual card selection is reported as population cultural selection. Several cases, organizations, and time periods are combined into one diffusion story. Authorization to edit project material becomes authority over the practice.
+If all we count is attendance, what would distinguish training from adoption? If we count publications, what would distinguish an institution’s memory from practitioners’ retention? The same problem arises with a mandatory entry and the performance it is meant to record.
 
-These compressions make cultural claims impossible to falsify. The team cannot tell which relation changed, whether the intended population received or selected anything, what consequence followed, who was authorized to intervene, or what evidence would justify continuation.
+Identify whose history we know. A local success or one person’s selection of a card can leave the wider pattern of use unknown. Combining unrelated cases, organisations and periods can give the appearance of a single history of diffusion.
 
 Correct classification alone does not repair this difficulty. A team can distinguish teaching, a description and later Work yet leave unexplained what the recipient must learn or obtain, how the contributions work together, and how a useful new result returns to the repertoire. The practice then depends on the few participants already able to reconstruct the missing connections.
 

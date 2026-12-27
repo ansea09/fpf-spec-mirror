@@ -6,12 +6,12 @@ section_id: "G.13:6"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__007_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:6 — Archetypal grounding"
-line_start: 149496
-line_end: 149510
+line_start: 159512
+line_end: 159536
 dependencies:
   - "A.18"
   - "A.19"
@@ -46,6 +46,16 @@ keywords:
 ---
 
 ### G.13:6 - Archetypal grounding
+
+**Worked mapping.** Suppose a review needs the number of distinct research articles in a named collection first published during 2025, and source-grounded ClaimSheets about their methods. The available index supplies records with `work_id`, `year`, `record_type`, a citation and an abstract. In this illustrative provider contract, `year` means first publication year, `work_id` identifies a work across duplicate records, and `record_type = research_article` is the relevant inclusion class.
+
+Filter the collection by year and class, group qualifying records by `work_id` and count the groups. Three qualifying records with `work_id` values `w1, w1, w2` establish two works in that slice. One further qualifying work outside it raises the lower bound to three. An exact total needs complete coverage or evidence accounting for the remainder. A DHC measurement also requires the C.16 result and C.21 replay basis.
+
+For the ClaimSheets, the citation leads to the article text. The reviewer extracts the method claim with its tested population and conditions under G.2; an abstract that omits those conditions leaves an extraction gap to settle from the article. The count and metadata alone supply no performance claim.
+
+If `work_id` instead identifies an index entry, two distinct entries can still describe a single work. Obtain a rule or matching method that identifies the works before returning their count.
+
+If `year` records ingestion, search across ingestion years and establish which works were first published in 2025. Keep the same coverage limit. The ingestion field alone dates the records, not the articles.
 
 **System.** *Software architecture portfolio design.*
 A cache study reports lower latency on a read-only workload. Keep the tactic for investigation. Can the service adopt it when records also change? Cite the index and study editions. In the ClaimSheet retain the workload and tested performance. Use G.3 to type those features. Establish performance under the intended mix of reads and updates or leave that claim open. Include the tactic for deployment with this gap only if the applicable rule permits it and the remaining requirements hold. For a G.5 selection or declaration, give the warranted outcome and its basis. A shipped pack cites the interop surface.

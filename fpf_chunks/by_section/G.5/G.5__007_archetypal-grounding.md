@@ -6,12 +6,12 @@ section_id: "G.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__007_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:5 — Archetypal Grounding"
-line_start: 146012
-line_end: 146043
+line_start: 155989
+line_end: 156041
 dependencies:
   - "C.11"
   - "C.18"
@@ -56,6 +56,27 @@ keywords:
 
 ### G.5:5 - Archetypal Grounding
 
+**Attributing a choice in a catalyst search (§4.4a).**
+
+- A catalyst-search team is choosing among three method families for the same declared `TaskSignature` and `C.22.1` adaptation signature.
+- For each of the first two families the team tests a research setup using the member it would choose for each task. The setups start below the common threshold, with comparable prior exposure, the same check schedule and budget, and the same assistance available in testing and in the intended work. By the first scheduled check, the first setup passes and the second still falls short. The second passes at a later check. On the adjacent tasks the second setup performs better under the same test conditions.
+- The first two pass the gates. The third fails `MinimalEvidence`. The project values passing the first scheduled check and higher performance on adjacent tasks. Under Pareto dominance each eligible family gains on one criterion and loses on the other. This triage keeps both in an unordered `Shortlist`. Record the trade-off in the DRR and SCR. For attribution of transfer to training see C.22.1:8.
+- **Who made that selection?** For `CatalystFamilySelectionAction-17`, A.13 identifies `CatalystSelectorSystem-17 : U.System`. `CatalystSelectorBoundary-17` includes the deployed runtime, effective policy state and registry/evidence interfaces. The rows, `TaskMap`, result records, assignment and containing team are outside. The system applied the selector to the three families in `CatalystFamilySelectionClaimScope-17`, `CatalystSearchSelectionSituation-17`, 2026-07-30 from 10:00 to 10:08 UTC. Recover `CatalystTaskSignature-17`, row and map editions, evidence, comparison policy and adaptation signature.
+- A.2 membership in the local agential kind `CatalystMethodSelectorSystemRole` requires stable family selection regulated under `CatalystSelectionAdmissibilityNorm-17`. Apply current gates, retain eligible non-dominated alternatives and abstain or escalate when none qualify. `CatalystSelectorDecisionTrace-17` records the exclusion, retained pair and absence of a scalar winner. Boundary and runtime records establish how the selector responds as conditions change. Together they ground the system’s classification independently of the assignment or Work (A.10).
+- `CatalystSelectorAssignment` is a direct species of `U.SystemRoleAssignment` with a predicate relating holder, assigned kind and task signature. For the three values above, `CatalystSelectorAssignment-17` holds throughout the stated scope, situation and window within its maximal uninterrupted interval.
+- With that performer established, A.15.1 admits `CatalystSelectionWork-17 : U.Work` from the action history, enacted `CatalystFamilySelectionMethod`, time extent and containing relation to the independently identified `CatalystSearchTeamSystem`. Recover the candidate, criteria and A.19 `SelectionSlot` bindings of `CatalystSelectApplication-17` separately.
+- For F.6 attribution, the selection record directly links this Work to that assignment. The holder matches and the assignment covers the Work. Another assignment covering the same period for this holder would need its own link.
+- A persisted shortlist assertion is a separate C.2.1 episteme; its DRR or SCR references do not by themselves prove the exclusion facts, warrant the result, authorize downstream action, or make that episteme available to an audience.
+
+**Which declaration completes the work (§4.4d)?**
+
+| Receiving situation | Complete result and changed action |
+| --- | --- |
+| The pump decision in §0.5 retains both Methods, with no admitted ordering. | Emit its unordered `Shortlist`; the receiver still has a choice to make. |
+| A declared comparator orders family_B before family_A for the specialist handoff. | Emit a `RankedShortlist` with `[family_B, family_A]`, the comparator and supporting basis pins, and the handoff use. A request for an order alone supplies no comparator. |
+| The cohort decision includes `FPF@C`, `Domain@D` and `Local@L` together. | Emit the §4.4b `JointUseSet` with all three editions and the conditions under which the cohort is to use them. |
+| Required selection grounds are missing, or the established gates exclude every candidate and prevent selection. | Emit `AbstainOutcome` with the respective unknown or failed condition and its basis. Use `EscalationOutcome` only for a justified further inquiry or action. If an admitted Select application instead returns an empty set under its declared criteria, preserve that actual result and explain its scope. |
+
 
 The selector-bearing **System** selects among rival families under the declared measurement, crossing and evidence conditions. When a result **Episteme** is needed, it keeps the comparison basis, audit pins and refresh conditions recoverable. A joint-use declaration states that all its named members are included for its stated use. Describing them as alternatives would leave any one of them optional.
 
@@ -82,7 +103,7 @@ If the dependence model is missing, use the clause's `unknown` branch rather tha
 
 **Why the same correspondence can serve one use and fail another.**
 
-Use G.7 §4.5's `VehicleTransportOrder` row from C.3.3 to select among independently admitted Methods for a transport review. The task's applicability comparison uses only the preserved transport/passenger order and explicitly ignores propulsion. When receiving admissibility, fresh target classification of the subject vehicles, the bounded comparison conditions and matching reliance pass, that row can support Method eligibility under the task's other rules. Keep those premises with the result.
+Use the `VehicleTransportOrder` row constructed in [G.7 §5](https://fpf.tools/G.7:5) from the two correspondences in [C.3.3 §9.1](https://fpf.tools/C.3.3:9.1) to select among independently admitted Methods for a transport review. The task's applicability comparison uses only the preserved transport/passenger order and explicitly ignores propulsion. When receiving admissibility, classification of the vehicles under the current receiving criterion, the bounded comparison conditions and matching reliance pass, that row can support Method eligibility under the task's other rules. Keep those premises with the result.
 
-For a second task that requires battery-health evidence, the same CL^k=2 row loses the necessary EV distinction and cannot support that criterion. Return the missing battery premise through the existing unknown/abstain or evidence-request branch. Raising a scalar summary or citing a waiver does not restore that distinction. G.7 reports the correspondence; the exact TaskSignature and receiving rules decide each selection use.
+For a second task that requires battery-health evidence, the same row loses the necessary EV distinction and cannot support that criterion. Return the missing battery premise through the existing unknown/abstain or evidence-request branch. Raising a scalar summary or citing a waiver does not restore that distinction. G.7 reports the correspondence; the exact TaskSignature and receiving rules decide each selection use.
 

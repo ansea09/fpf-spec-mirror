@@ -6,12 +6,12 @@ section_id: "A.15.5:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.5/A.15.5__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.5 — Work-Entry Readiness and Full-Kit Preparation"
   - "A.15.5:intro — Intro"
-line_start: 33528
-line_end: 33549
+line_start: 34919
+line_end: 34940
 dependencies:
   - "A.10"
   - "A.15"
@@ -36,6 +36,7 @@ keywords:
   - "blocked readiness overread"
   - "commitment disposition"
   - "full-kit condition"
+  - "full-kitting"
   - "launch gate"
   - "planned slot fillings"
   - "prospective permission inputs"
@@ -53,7 +54,7 @@ keywords:
 
 **At a glance.** Work back from the promised result to what must be secured before work begins. This gives whoever admits jobs a criterion for the intended range. To judge one proposed start, apply the criterion to that WorkPlan and PlanItem at the relevant time. Keep the grounds for the verdict available to the recipient. Identify a separate checking Work when its occurrence is claimed.
 
-**Use this when.** You need a rule for admitting work or a verdict on a particular proposed start. A rule for recurring work can be designed before any individual job has been planned.
+**Use this when.** Can I start? If I can, what could still interrupt the work before I obtain the result? Use [§4.2](https://fpf.tools/A.15.5:4.2) to design an entry rule, even before individual jobs have been planned. For a verdict on a particular proposed start under a given rule, use [§4.1](https://fpf.tools/A.15.5:4.1).
 
 **Primary EntityOfConcern.** The C.2.1 readiness-result episteme has the `U.WorkPlan` being judged as its exact EntityOfConcern. Its ClaimGraph designates the relevant `PlanItem`, intended performance, criterion, evaluated facts, verdict, and applicability window. Preserve the plan's exact intended-work kind or work-family classification when that distinction is current; it remains ClaimGraph content and does not instantiate a dated `U.Work`. The plan may specify a Method family. Identify the exact `U.Method` if the criterion needs it. Cite a separately constituted `U.MethodDescription` episteme only when the readiness criterion or planned use relies on that exact description. The intended-performance designator, intended-work kind, plan item, method, and description are not a dated target `U.Work` occurrence.
 

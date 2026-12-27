@@ -6,12 +6,12 @@ section_id: "B.5.WN:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:11 — SoTA-Echoing"
-line_start: 50156
-line_end: 50169
+line_start: 52004
+line_end: 52017
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -26,13 +26,13 @@ keywords:
 
 ### B.5.WN:11 - SoTA-Echoing
 
-**How can notes develop thought?** Adapt Sönke Ahrens, *How to Take Smart Notes* (revised edition, 2022), chapters 2 and 10–13. Formulate what you understand, connect it and draft to expose gaps. The appendix allows abbreviated and unresolved notes. Stable addresses leave classification open.
+**How can I get beyond what I went looking for?** We adapt Sönke Ahrens, *How to Take Smart Notes* (revised edition, 2022), chapters 2 and 10–13. Put the thought in your own words and try it in a developing argument (§§4.2, 4.6). Follow [Luhmann’s proposal](https://ckrybus.com/static/papers/luhmann1981.pdf#page=5) to seek a connection outside the heading that suggested itself. In §4.4 leave a way in for someone who does not yet suspect the answer. A title naming the finding helps someone who already does (§5.1).
 
-[Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) describe designers discovering unintended relations in sketches. In §4.3 rearrange notes to invite another reading. Whether it prompts a useful discovery remains to be seen.
+**How could a second arrangement suggest a new operation?** We adapt [Kirsh, Fig. 6](https://doi.org/10.1007/s00146-010-0272-8) on rearranging material to expose a relation and [Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) on the interplay between a new idea and a further discovery in a sketch. In §4.3 try a grouping that brings together work with different purposes. Take a distinction discovered there back to the sources. Our test in §5.3 asks whether we could carry the observation itself over. The design studies give no assurance that rearranging these notes will yield an insight.
 
 **Alternatives.** A chronological record suffices for the bench calculation (§5.1). A linked note costs work but can prompt a later comparison without recalling the bench. For the assigned question in §5.2, draft directly from the theorem and two cases. In §5.3 resume from the case record. Use the network to pursue the question across cases and establish what transfers under the changed conditions.
 
-Luhmann's 1981 account, [*Kommunikation mit Zettelkästen*](https://ckrybus.com/static/papers/luhmann1981.pdf), is a historical example of sustained practice. Andy Matuschak's [daily working log](https://notes.andymatuschak.org/Daily_working_log) and [writing strategy](https://notes.andymatuschak.org/Executable_strategy_for_writing) provide inspectable digital-practice alternatives. Their descriptions are method accounts, not controlled efficacy comparisons.
+We adapt Andy Matuschak’s [daily working log](https://notes.andymatuschak.org/Daily_working_log) for a cue worth expanding while its context is still available (§4.1). His [two routes into writing](https://notes.andymatuschak.org/Executable_strategy_for_writing) suggest different starts. Let a question emerge from connections (§4.3) or begin with an assignment and seek reasons (§4.6). These are accounts of practice. Decide which work is worth repeating by what it contributes here.
 
 **Decision and cost.** Give independently usable thoughts stable addresses and a return to source. Keep project views where arguments develop differently. Relate the work of writing and linking to the inquiry it enables. Neither note counts nor a fixed sequence of promotions decides that.
 

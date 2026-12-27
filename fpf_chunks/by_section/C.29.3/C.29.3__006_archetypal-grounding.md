@@ -6,12 +6,12 @@ section_id: "C.29.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:5 — Archetypal Grounding"
-line_start: 75881
-line_end: 75990
+line_start: 79733
+line_end: 79852
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -27,7 +27,7 @@ These constructed cases expose different realization failures. They establish co
 
 #### C.29.3:5.1 - Carry a calculated count through a finite command interface
 
-A robot's supplied motion model uses rolling without slip, effective wheel radius 0.05 m, ten motor revolutions per wheel revolution and one thousand commanded increments per motor revolution. Positive motor increments produce forward travel. Successful execution completes the requested relative increment.
+The controller has to deliver the requested count. To interpret that count as travel we need a motion model. A robot's supplied motion model uses rolling without slip, effective wheel radius 0.05 m, ten motor revolutions per wheel revolution and one thousand commanded increments per motor revolution. Positive motor increments produce forward travel. Successful execution completes the requested relative increment.
 
 For a requested distance d, calculate and round:
 
@@ -62,6 +62,10 @@ The required totals are 63,662 and 64,961. Repeating a rounded one-metre count f
 In §4.3.1 both A and B are the integers from 1 through 32,767. The radius report identifies the required count in R. For a total of 64,961 the first command must supply at least 64,961 − 32,767 = 32,194 increments. For 63,662 it must supply at least 30,895. Any first count from 32,194 through 32,767 leaves a positive remainder that fits in both cases. For example, send 32,194. When the report arrives, subtract that count from the required total. Send 31,468 for the larger wheel or 32,767 for the smaller one.
 
 Now suppose that with either wheel the report might arrive only after the second command is due. In its absence, the same two commands would have to produce different totals. That guarantee is impossible under these assumptions. An earlier report, a local way to identify the wheel or a change to the permitted procedure would reopen the calculation.
+
+**Reverse the order.** To see why the first commitment matters, suppose the required total is 1 or 3 counts. The controller learns the total after the first opportunity to act and before the second. It can issue or skip a one-count increment at the first step and a two-count increment at the second. Issue 1 first. Skip the second increment for 1 and issue it for 3. Reverse the available increments. Issuing 2 now rules out 1, while skipping it rules out 3. Both totals are possible with either order if the target is known at the start. Section 4.3.1 asks what remains possible on the information actually available.
+
+**Who did the calculation?** Suppose a service computes a count from a wheel radius supplied by its caller. The count alone leaves open who established the radius and whether the controller used this reply or a value it already held. Look for the measurement and for the controller’s record of the value it used (§4.7).
 
 The result is a command procedure with a stated input range and composition rule. To assess travel, determine whether the commands were completed and use a measurement or physical relation that accounts for consequential slip and effective radius.
 
@@ -130,4 +134,10 @@ A second entrance can share the same stock or receive a partition of it, such as
 Partitioning can cause waiting at one entrance while a card is free at the other. Moving an existing free card preserves the total; creating another accepted card changes it. This separates the capacity property from the additional question of useful service across entrances.
 
 The result is a conditional admission arrangement, its preserved bound and an occupancy bound derived from the free stock. The administrative method supplies controlled entry, exclusive possession and return. The mathematical construction makes explicit which physical and procedural properties the computation consumes.
+
+#### C.29.3:5.4 - What the separate results leave open
+
+**Where should we choose the lots?** Two packing lists can have the same total and name entirely different lots. If the lists have no lot in common and the sender cannot tell which list applies, the sender cannot reliably name even one lot. Can the sender request the amount and leave the selection to a storekeeper who can see the list? That works only if the storekeeper can reserve and dispatch suitable lots in time and the agreement allows that choice (§4.3.1).
+
+**Did the sampler supply the required pair?** We need two independent fair bits. They differ on two of the four equally likely pairs, giving a probability of one half. Reporting the same fair bit twice produces two individually fair outputs that never differ. Testing each output separately would miss the failure. Return to §4.5 to derive the probability for the joint event.
 

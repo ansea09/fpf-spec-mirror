@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__004_forces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:3 — Forces"
-line_start: 84348
-line_end: 84358
+line_start: 88737
+line_end: 88747
 dependencies:
   - "A.10"
   - "A.12"
@@ -43,6 +43,12 @@ dependencies:
   - "G.5"
   - "U.Structure"
 keywords:
+  - "Conway’s law"
+  - "architecture influence"
+  - "correspondence"
+  - "design organization"
+  - "mirroring"
+  - "qualified pair"
 ---
 
 ### C.32.CONWAY:3 - Forces

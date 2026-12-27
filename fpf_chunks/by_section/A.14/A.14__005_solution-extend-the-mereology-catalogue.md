@@ -6,12 +6,12 @@ section_id: "A.14:4"
 section_title: "Solution — extend the mereology catalogue"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__005_solution-extend-the-mereology-catalogue.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:4 — Solution — extend the mereology catalogue"
-line_start: 31026
-line_end: 31040
+line_start: 32344
+line_end: 32360
 dependencies:
   - "A.1"
   - "A.15"
@@ -66,4 +66,6 @@ Two neighboring distinctions govern how these relations are used:
 - **Use the collection's own belongs-to rule.** State who or what may belong, what makes belonging begin and end, and how recurrence and past belonging are handled. FPF does not use one public `MemberOf` relation for unlike collections. Belonging alone establishes neither holonhood nor parthood, and it does not rule out a separately grounded constructive part relation after all six A.1 matters pass.
 
 The classical pair **ComponentOf** (structural, discrete) and **ConstituentOf** (conceptual, logical/epistemic) remain as in the kernel; § 6 distinguishes them from **PortionOf**, **AspectOf**, **PhaseOf**, and collection belonging.
+
+**Is the contributor itself part of the whole?** Identify the particular assembly or body of content at issue. For a structural claim, locate the candidate in that arrangement. Which connections or constraints integrate it there? For a content claim, trace which assertion, rule or expression the construction incorporates, and how. Could the same contribution arrive from outside? Find what would distinguish that supply from incorporation. A source may remain external while a rule taken from it forms part of the argument. To establish a history of inclusion, use the construction rule to find what would bring the part in, what would remove it and [whether a later inclusion begins a new occurrence](https://fpf.tools/A.6.REL:4.3).
 

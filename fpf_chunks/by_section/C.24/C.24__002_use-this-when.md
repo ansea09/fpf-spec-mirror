@@ -6,12 +6,12 @@ section_id: "C.24:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:0 — Use this when"
-line_start: 69075
-line_end: 69161
+line_start: 71907
+line_end: 71993
 dependencies:
   - "A.10"
   - "A.15"
@@ -47,7 +47,7 @@ keywords:
 Use `A.15.7` first when ongoing Work still needs the next action to be chosen from current facts within a domain Method. Enter `C.24` only after that action is fixed and tool or service calls must be planned. A call plan is neither the situation-responsive decision nor proof that the chosen action was performed.
 
 
-Once the action is fixed, **what will the performer still be able to do after each call?** Plan the Methods, order, budget and stopping conditions. Return a `CallPlan` or the result of a route probe (`CheckpointReturn`). Keep generation, selection among open options, execution and scoring with their own Methods.
+Once the action is fixed, **what can you still do after each call?** Plan the Methods, their order, budget and stopping conditions. Return a `CallPlan` or the result of a route probe (`CheckpointReturn`). If the price of a call changes, [which other routes become possible](https://fpf.tools/C.24:4.2)?
 
 #### C.24:0.1 - What goes wrong if missed
 

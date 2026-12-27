@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SOURCE-SET-SPACE-SUBSTRATE.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
-line_start: 38712
-line_end: 39112
+line_start: 40229
+line_end: 40633
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -215,6 +215,10 @@ When declaring one substrate-bearing line, proceed in this order:
 
 0. **Entry test.** Confirm that the line needs source-set plus search/outcome-space plus relation/posture discipline. If it only needs `CharacteristicSpace` typing, use `A.19`. If it only needs publication or policy, apply the governing pattern that carries that publication or policy question.
 1. **Choose or recover the source basis.** Derive the eligible members and necessary coverage from the question. If the work prescribes an archive, use its identity and membership for the stated edition. If several sets contribute, use `SourceSetComposition` to identify them, their families and how their members contribute, including overlaps where they alter the answer. Designate a primary source when the receiving use singles one out. Add `SourceSetRef` or a citation where needed to fix the identity. If the question concerns who chose the coverage, distinguish a prescribed archive from a set or inclusion rule the investigator selected. Use grounds for that choice. A member list can establish the composition regardless of who chose it.
+
+   **What would warrant a conclusion about the full set?** Follow eligibility through generation, examination and retention. At the first loss, could an omitted member supply a missing result, complete a combination or generate a successor that would change the answer? A bound on all omitted members can settle the first question while leaving the others open. For continued search, [trace what the retained alternatives can generate](https://fpf.tools/C.18:4.4.3). Failure to find a member rules out existence only over the domain covered by the argument.
+
+   When joining several views, match entries through the underlying participants and how each entry was derived. Respect shared sources and restrictions on reuse. If the correspondence was lost, retain every jointly possible matching. If no consistent matching exists, recheck the assumptions and data before drawing a conclusion. A conclusion shared by all surviving matchings can settle the use even when the pairing is unknown.
 2. **Recover the space refs.** Point `SearchSpaceRef` and `OutcomeSpaceRef` to already-declared `CharacteristicSpace`.
 3. **Choose the ref-to-ref relation kind.** Declare `sameDeclaredSpaceAs` when both references resolve to the same A.19 space by value, and `distinctDeclaredSpaceFrom` when their defining contents establish distinct values. If that identity question is unresolved, retain the uncertainty rather than inferring difference from two declarations.
 4. **State the source-to-outcome relation.** Give direction, mode, and carrier. If one named `OutcomeMapRef` or another declared interpretive qualifier carries the relation, cite that qualifier. Otherwise state the relation definition or supplying operation in prose.

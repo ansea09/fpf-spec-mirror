@@ -6,12 +6,12 @@ section_id: "A.6.REL:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:5 — Archetypal Grounding"
-line_start: 17846
-line_end: 17906
+line_start: 18693
+line_end: 18755
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -56,7 +56,9 @@ A maintenance planner checks the roster once per shift for three days. How many 
 
 **Change what counts.** If the planner needs evidence of two completed inspections, look for the work performed on each occasion (A.15.1). Two assignments alone leave that question open.
 
-**For other relations.** Keep the rule that separates occurrences and the evidence that ruled out a smaller number. When the requirement changes, check which of those grounds still apply before arranging new work.
+**How many by Tuesday?** Suppose only B and C survive, with both breaks confirmed. For this count use the time of the roster check for each reported assignment. A new finding establishes that the extracts concern different roster checks. Each could concern Wednesday. At most one can do so. Of the two assignments described, at least one was in force by Tuesday’s check. B on Wednesday and C on Monday show why we cannot promise two. A manager deciding on Tuesday had no information about the assignments then. Receiving both extracts and the new finding on Thursday establishes the earlier minimum. It cannot establish that the manager could rely on it on Tuesday. With both extracts but without the new finding, both could still refer to Wednesday (§4.2.1).
+
+**For other relations.** Keep the rule that separates occurrences and the evidence that ruled out a smaller number. When the decision calls for a different count, check which of those grounds still apply before arranging new work.
 
 #### A.6.REL:5.2 - Hypothetical installed-part boundary
 

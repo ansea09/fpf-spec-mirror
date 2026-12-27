@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.43"
-pattern_title: "Connect Observation, Choice and Action in Control"
+pattern_title: "Control a Process: Coordinate Planning and Correction"
 section_id: "C.43:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
-  - "C.43 — Connect Observation, Choice and Action in Control"
+  - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:1 — Problem frame"
-line_start: 100579
-line_end: 100596
+line_start: 108682
+line_end: 108699
 dependencies:
   - "A.12"
   - "C.11"
@@ -20,24 +20,27 @@ dependencies:
   - "C.30.LCA"
   - "C.32.LCA"
   - "C.40.OD"
+  - "C.43"
+  - "C.43.CT"
+  - "C.43.EX"
 keywords:
 ---
 
 ### C.43:1 - Problem frame
 
-Use this pattern when observations, rules for influencing a system, performed actions and their consequences have to be connected to answer a question about control, but the separate accounts do not yet provide that answer. You may need to explain what an existing arrangement does, including why it works badly, or decide how to continue and what to change. The connections matter in both uses; the required results differ.
+Use this when you have to **control a process while it keeps changing**. What can you let the regulator correct between revisions of the plan? Which corrections must the planner hear about before committing to the next move? You may have to act again before you can see the result of your last command. [Find what must come back inside the controller](https://fpf.tools/C.43:4.1.5).
 
-A researcher can reproduce a recorded response with two different mechanisms and not know which observation would distinguish them. In practical work, a forecast can be sound while its proposed response arrives too late. A profitable change can consume the capacity needed for another commitment. A useful measurement can arrive when the action it would have changed is no longer available.
+A forecast can be accurate and leave no time to act. A local correction can use the capacity needed for the next commitment. Even when you can explain the response so far, the next change of reference may defeat the regulator.
 
-**First useful move.** Identify the consequential change or maintained condition and recover how the available arrangement influences it. Ask what information reaches which rule or participant, what action follows, how it affects the system and what can be observed afterward. Keep an unsupported connection as a question to resolve.
+**First useful move.** Find the first deviation that could defeat the plan. When would a correction still work? Put the next effective change of plan beside that time. If it would come too late, what could the controller already in place do? Follow that action through to the next choice. Did the correction use up a reserve, change the estimate or make a planned move impossible? Use the answer before issuing the next command.
 
-For explanation, work the proposed relations through to a consequence that could distinguish competing accounts. For a practical continuation, take the next consequential choice: explain what is currently known, what can be done, what each continuation could change and what would change the choice. Follow the unresolved necessary connection far enough to supply the receiving answer or identify the condition that prevents it.
+If there is time for one decision, work out what to do with what you can know by then (§4.2). If several decisions have to run at different rates, work out what each can leave to the others (§4.1.5). Check what you can guarantee. If the decision permits risk, compare the consequences and their chances (§§4.4, 5.1).
 
-**What this buys.** An explanatory use returns supported control relations, their consequences under stated conditions and any unresolved alternative. That can explain an unsuitable response without prescribing a redesign. A practical use returns what to do, why it is a suitable continuation, how it can take effect and how later information will change it. It can justify continuing an existing practice, taking a bounded action under uncertainty, obtaining information, or changing the goal, model, method or control architecture. Neither use requires a new document when the working explanation is already available.
+**What do you have to deliver?** To [explain a control response](https://fpf.tools/C.43.EX), establish how the regulator could have produced it and which alternatives the evidence rules out. To [design a control architecture](https://fpf.tools/C.32.LCA), settle how observations, decisions and means of intervention will work together. To [change controllers in service](https://fpf.tools/C.43.CT), establish how to get from the present arrangement to one that can take over. Here the job is to **steer**. Use those results where needed, act from the state you have reached and revise the course as you learn what your actions did. [The control mantra](https://fpf.tools/C.43:4.9) brings these decisions together.
 
-The intended reader is a practitioner or researcher who can obtain the subject knowledge required by the question. The common Method organizes that knowledge; a claim about a machine, organization or organism needs the relevant subject explanation and evidence.
+Practitioners and researchers can use this method with control distributed among participants as well as with a single controller. Claims about machines, organizations and organisms need the corresponding subject knowledge and evidence.
 
-Use an adequate controller, plan or established response when it already supplies the needed connections. Apply **A.15.7** to select the next action within an understood working Method. Apply **C.32.LCA** when the unresolved result is the construction or alteration of the control arrangement. Here the arrangement may remain unchanged: the missing result is a coherent continuation through its observations, choices and actions.
+Use an adequate controller, plan or established response directly. Apply **A.15.7** to select the next action within an understood working Method. Use **C.32.LCA** to construct or alter the arrangement. Return with the proposed change to §4.5 when you also need to get there from the present one. You can often restore a missing connection in the explanation while keeping the arrangement in place.
 
-When explaining observed control, an attributed goal or internal model is a hypothesis to test, not an instruction addressed to the observed system. Explaining how a person, animal or organization acts and deciding what it ought to do are different receiving questions.
+When explaining how a person, animal or organization acts, treat an attributed goal or internal model as a hypothesis. Deciding what they ought to do takes a further judgement.
 

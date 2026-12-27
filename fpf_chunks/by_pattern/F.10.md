@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.10.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
-line_start: 137539
-line_end: 137875
+line_start: 147395
+line_end: 147737
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -93,7 +93,7 @@ A compact status label is useful and easy to misread. The same label often hides
 
 **Start with the decision the status will inform.** Check whether the rule already specifies the subject, the cases to include, the period and the result to use. Where a choice remains, ask what could change the decision while the displayed value stayed the same. Find the rule that connects the result for that subject to the status the recipient wants to use.
 
-**Find out how the condition entered the work.** If someone requested a feature, ask what they hope to do with it. What would prevent that use without the feature? What else could serve the purpose? As the intended use changes, check which predictions about the design still hold (E.10:0.2b.1).
+**Find out how the condition entered the work.** What does the requester hope to do? What would prevent that use without the requested feature? What else could serve the purpose? When designing behaviour, [express the intended use in a test programme](https://fpf.tools/SYSE.2:4). The test says what to expect under given conditions. Whether it captures the use is a hypothesis. Check it again as the use changes (E.10:0.2b.1).
 
 **What follows if the condition fails?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
 
@@ -113,7 +113,7 @@ A project may define local sublevels or labels, but each label resolves under on
 
 For an earlier `RequirementStatus` entry, identify the subject, the period and the rule used at the time. Use `ClauseStatus` for a status assigned to an identified clause. If the entry reports what a device can do, keep that engineering result. Check whether anyone also used it to evaluate a clause.
 
-A register headed *requirements* may mix requests, forecasts, physical limits and clauses. For each entry ask which question the recipient can answer from it. A measured limit can settle feasibility. To report a waiver, identify the clause, who could grant the exception, and what the exception covers. The physical limit still constrains the design.
+A register headed *requirements* may mix requests, predictions, tests, physical limits and clauses. Ask separately what behaviour was expected, what anyone undertook to do and what happened. A measured limit can settle feasibility. To report a waiver, identify the clause, who could grant the exception and what it covers. The physical limit still constrains the design.
 
 #### F.10:4.2 - Status value, use occurrence, assertion, and display
 
@@ -196,8 +196,8 @@ These are relation positions, not system-role-kind qualifier slots, a record sch
 
 1. `Observed` — seen or recorded once under declared observation conditions.
 2. `Measured` — supported by a declared measurement method, model, calibration basis, value, and uncertainty.
-3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Two experts can independently interpret one temperature record. That gives two judgements about one observation.
-4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence. Two modes of one instrument may vary the conditions while retaining the same observer.
+3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Trace each conclusion back to the observations it uses. Establish independence at the point where the claim needs it (§5.2).
+4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence.
 5. `Refuted` — counter-evidence defeats positive evidential standing inside the same scope and window.
 6. `Inconclusive` — available input results and evidence-use relations are insufficient or mixed for the target claim.
 
@@ -258,7 +258,9 @@ Keep three questions separate:
 
 A standard-approved method description may be admissible for selection under that profile. It does not show that the method was enacted or that a runtime clause was satisfied.
 
-Check which input the evaluation rule calls for. An evaluator can use runtime measurements directly when they provide the specified evidence. When the evaluator relies on a status assigned to that evidence, check the interpretation of the status under §4.6. For approval of a method, passage through a gate or release of a product, consult the rule governing that decision.
+Check which input the evaluation rule calls for. Use runtime measurements directly when they meet the rule. If the evaluator relies on a status, check its interpretation under §4.6.
+
+**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. Keep only combinations compatible with each other and with the evidence of how the rule was applied. If none fit, resolve the conflict. Otherwise report what follows in every remaining case. Where the answers differ, seek the evidence that would distinguish them. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
 
 ### F.10:5 - Archetypal grounding
 
@@ -282,6 +284,8 @@ One exact safety-controller MethodDescription has `StandardStatus=Approved` unde
 
 For a controller run independently admitted as `U.Work` under A.15.1, keep that occurrence separate from its response-time measurement result. That result and its evidence-use relation can enter direct clause evaluation. A separate clause status may follow from the evaluation; it does not inherit `Approved` by label or family edge.
 
+Suppose two experts independently interpret the same temperature record from the run. They provide two judgements about one observation. Repeating the test in two modes of one instrument may satisfy a request to vary conditions. If the question is whether both readings could share a calibration error, trace their dependence on the same calibration (§4.5).
+
 #### F.10:5.3 - Model card and a fairness clause
 
 A model card reports high cross-validation AUC. Recover the exact predictive-performance result and claim episteme first; distinguish that claim from the card's publication or display. F.10 may assert an `EvidenceStatus` for that predictive claim under its validation scheme and window.
@@ -291,6 +295,8 @@ The AUC result leaves the clause “demographic parity delta ≤ 0.1” open. Ap
 #### F.10:5.4 - Status display cue
 
 A dashboard shows `Ready` beside lot L. The shift lead wants to know whether its dimensional inspection is complete. The dashboard legend defines `Ready` for that inspection, and the current signed entry identifies lot L, the drawing revision and the completed check. The lead can report completion for that lot and revision. To decide whether it may ship, consult the applicable release rule. If the signed inspection entry itself authorizes shipment under that rule, cite it; if release requires another decision, identify its holder and whether it has been made.
+
+**Could the decision stand even if the test never ran?** A team requires a GitHub Actions job for merging. The job would run the acceptance test, but its condition was false. GitHub treats the skipped job as successful for this check. Passing this check alone would also be consistent with a successful run. The recorded reason for skipping resolves the difference (§4.7). Suppose the team merges with no other attempt. If it promised to run that job’s test on that revision before merging and no exception applied, it missed its commitment. A test afterwards can still tell the team how the revision behaves.
 
 ### F.10:6 - Bias-Annotation
 
@@ -361,11 +367,11 @@ F.17/F.18 govern local sense and designation; F.9 governs cross-local sense brid
 
 | Practice question | Exact source and source-use status | F.10 adoption and rejected overread | Currentness and reopen condition |
 |---|---|---|---|
-| How should a clause status stay attached to an exact clause and evaluation use? | [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html), confirmed current in 2024, is a **current standard reference** for requirements-engineering processes and information items. It does not supply F.10's status algebra. | **Adapt.** `ClauseStatus` concerns one clause. Its applicability follows from the rule and scope, its satisfaction from an evaluation, and its waiver from an authorized exception. Reject *compliant* without the clause, applicable rule, and result; neither a requirement document nor its lifecycle label proves satisfaction or waiver. | Reopen when 29148 is revised or a stronger cross-domain requirements source changes which clause, applicability, evaluation, or result distinctions must remain visible. |
-| How should a standard's edition and lifecycle standing remain distinct from approval of a method or configuration? | ISO's [international harmonized stage codes](https://www.iso.org/stage-codes.html) and [standards-development stages](https://www.iso.org/stages-and-resources-for-standards-development.html) are **current primary ISO process references** for publication, review, confirmation, revision, and withdrawal states. | **Adapt only the separation between an edition and its status.** `StandardStatus` names the exact source edition, target, scheme, window, and use. Reject the inference from a source's publication or confirmation state to enactment, runtime satisfaction, permission, compliance, or project approval. | Reopen when ISO changes the stage model or when another governing source family used by FPF needs a materially different distinction between edition and currentness. |
-| What does provenance establish, and what does it not establish about evidence standing? | W3C [PROV-O](https://www.w3.org/TR/prov-o/) (2013) is a stable Recommendation retained as **provenance lineage and reference**; it distinguishes entities, activities, agents, and qualified provenance relations. | **Adapt the separation, not a truth claim.** Recover the exact observation or result, source, provenance relation, and evidence-use relation before assigning `EvidenceStatus`. Reject provenance presence as target truth, corroboration, assurance, or sufficient evidence by itself. | Reopen if W3C supersedes PROV or a current evidence standard changes the provenance-to-evidence-use boundary consumed by F.10. |
-| How should cross-local status words remain local rather than becoming global synonyms? | [ISO 704:2022](https://www.iso.org/standard/79077.html) is a **current terminology standard** linking objects, concepts, definitions, and designations; F.9 supplies FPF's current relation between exact local senses. | **Adapt.** Recover each local value cell and use the separate interpretation rule for the receiving question; add an obtaining F.9 Bridge, bounded-use claim and current reliance only when that use needs semantic correspondence between different local-sense projections. Reject shared spelling, a family edge, or a mapping card as explanation, evaluation, substitution, or global identity. | Reopen when ISO 704 or the F.9 relation model changes the distinction between designations and concepts or the cross-local mapping used here. |
-| Why are a credential or dashboard view, its status, and a relying decision different objects? | W3C [Verifiable Credentials Data Model v2.0](https://www.w3.org/TR/vc-data-model-2.0/) (2025) is a **current W3C Recommendation** that separates issuer, subject, holder, verifier, credential, presentation, and credential-status information, and leaves authorization decisions outside the data model. | **Adapt.** A visible credential, register row, or dashboard cell is a cue or presentation. Recover the source assertion, target, status value, currentness, and actual receiving use separately. Reject display, verification, or credential status as permission, gate passage, assurance, system-role assignment, or relying decision. | Reopen when the VC Recommendation or its status standards change the boundaries among issuer, status information, presentation, and verifier that this example uses. |
+| Did passing a required check establish that the promised test ran? | [GitHub Actions, job conditions](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-jobs-with-conditions) documents success for a skipped job. [ISO/IEC/IEEE 29148:2018, scope](https://www.iso.org/standard/72089.html) distinguishes processes and their information items. | **Adapt** that distinction to the agreed work and any separate duty to submit its record (§4.2). **Reject** inferring performance or waiver from the decision alone when the same result admits different histories (§§4.7, 5.4). Check applicability, evaluation and authority for an exception separately. | Consult the job history when the distinction matters. Reconsider when the rule, execution evidence or promise changes. |
+| Does confirmation of a standard approve its use here? | ISO's [stage codes](https://www.iso.org/stage-codes.html) and [development stages](https://www.iso.org/stages-and-resources-for-standards-development.html) identify publication, review, confirmation, revision and withdrawal. | **Adapt** the distinction between an edition and its standing (§4.5). Apply the rule that connects the edition to local approval. Even approval leaves enactment and performance to be established (§5.2). | Recheck when a stage changes meaning or the local policy adopts a different edition or gives the stage a different effect. |
+| Do two reports provide independent evidence? | W3C [PROV-O](https://www.w3.org/TR/prov-o/) (2013), `used`, `wasGeneratedBy`, `wasDerivedFrom` and their qualified forms, relates entities and activities. | **Adapt** these relations in §§4.3, 4.5 and 5.2. Trace the agents, observations and judgements behind each report. Counting reports can count the same observation twice. A recorded origin alone establishes neither independence nor truth. | Reopen if further dependencies emerge or the claim needs a different kind of independence. |
+| Can two practices rely on the same status word? | [ISO 704:2022, scope](https://www.iso.org/standard/79077.html) distinguishes objects, concepts, definitions and designations. | **Adapt** this distinction in §§4.2 and 4.6. Resolve each local value. Test the interpretation rule for this use even when a mapping exists. Where meanings must correspond, establish the F.9 Bridge and its present applicability to this inference. | Reopen when the local senses, correspondence or intended inference change. |
+| Does verification authorize action? | W3C [Verifiable Credentials Data Model v2.0](https://www.w3.org/TR/vc-data-model-2.0/) (2025), especially §5.9, distinguishes issuer, subject, holder, verifier, credential, presentation and status information, leaving authorization to further rules. | **Adapt** the separation to a dashboard (§§4.2, 5.4). Recover the source assertion behind the display. To act on it, check what the decision rule permits for that target at that time. | Reopen if a new credential, presentation or status mechanism changes what the recipient can establish, or if the authority or decision rule changes. |
 
 ### F.10:12 - Relations
 

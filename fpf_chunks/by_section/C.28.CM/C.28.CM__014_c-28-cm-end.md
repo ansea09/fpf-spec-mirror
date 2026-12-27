@@ -6,12 +6,12 @@ section_id: "C.28.CM:End"
 section_title: "C.28.CM:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__014_c-28-cm-end.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:End — C.28.CM:End"
-line_start: 73335
-line_end: 73336
+line_start: 76831
+line_end: 76832
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -20,6 +20,7 @@ dependencies:
   - "C.16"
   - "C.27"
   - "C.28"
+  - "C.28.IE"
   - "C.28.MR"
   - "C.29"
 keywords:

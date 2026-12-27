@@ -6,12 +6,12 @@ section_id: "A.6.B:4"
 section_title: "Solution — the Boundary Norm Square"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__006_solution-the-boundary-norm-square.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:4 — Solution — the Boundary Norm Square"
-line_start: 16258
-line_end: 16328
+line_start: 16774
+line_end: 16852
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -78,9 +78,9 @@ keywords:
 
 #### A.6.B:4.1 - Four claim jobs and their grounds
 
-The **Boundary Norm Square** distinguishes four jobs in a boundary account. A definition can remain fixed while a gate changes; a duty can obtain while its bearer fails to perform it. An earlier observation may still be valid evidence when a changed admission condition leads to refusal. Establish the observation’s fitness for the new check, then apply that condition to decide admission. Keeping those claims distinct makes their dependencies available for a change or audit decision.
+The **Boundary Norm Square** distinguishes four jobs in a boundary account. A definition can remain fixed while a gate changes. A duty can obtain while its bearer fails to perform it. An earlier observation may still be valid evidence when a changed admission condition leads to refusal. Establish the observation’s fitness for the new check, then apply that condition to decide admission. Keeping those claims distinct makes their dependencies available for a change or audit decision.
 
-Classify what the sentence asserts, then establish its grounds. For example, a declared entry predicate belongs in A and the result of applying it to one request belongs in E. A claim that a grant currently permits an action belongs in D; the instituting act, an evaluation of that grant and an actual exercise of it have their own E claims. The predicate definition and the individual claims remain description content, with different subjects and adjudication conditions.
+Classify each assertion by what would settle it. Vary the facts of performance while holding the definition, the admission rule and the terms in force fixed. Which assertion could change? Next keep the facts fixed and change one of those grounds. A finding can depend on a rule while still reporting the result of applying it. Identify the subject and basis of each assertion in the description. [Follow the same grant from its institution to a later entry decision](https://fpf.tools/A.6.B:8.4.5.4).
 
 #### A.6.B:4.2 — The square
 
@@ -99,7 +99,7 @@ Classify what the sentence asserts, then establish its grounds. For example, a d
 
 **Normative rule (single quadrant).** Each **atomic** boundary claim **MUST** be assigned exactly one job under L/A/D/E. Recover an unresolved meaning before assigning it. A condition or reference within one coherent claim does not by itself add another asserted claim.
 
-**Normative rule (mixed claims).** A conforming boundary text **SHALL** separate independently asserted claims with different jobs. For example, a duty to enforce an entry rule and a report of one enforcement result have separate D and E claims referring to the A rule. Preserve the logical connection when splitting the wording. When one duty can be fulfilled in any of several ways, keep those alternatives within the duty. Making each way mandatory would change the claim.
+**Normative rule (mixed claims).** A conforming boundary text **SHALL** separate independently asserted claims with different jobs. Preserve the logical connection when splitting the wording. When one duty can be fulfilled in any of several ways, keep those alternatives within the duty. Making each way mandatory would change the claim. Keep the conditions on combining the alternatives and the right to choose among them. [Separate what the rule requires from what the handler did](https://fpf.tools/A.6.B:8.2).
 
 #### A.6.B:4.3 — Canonical placements in the Signature Stack
 
@@ -116,19 +116,23 @@ A publication face **MUST NOT** introduce new semantic claims outside this L/A/D
 
 Start with the boundary passage, its available sources and the reader's question. The square helps recover what each claim contributes and what would settle it. The explanation connects the claims needed for the reader to interpret, use or change that boundary.
 
-**1. Recover the question and the claims already made.** Establish which understanding or decision the text must support. Interpreting a metric, deciding whether a request may enter and determining whether a duty was fulfilled need different answers. Recover the draft's asserted content, modality and scope. If a word such as *guarantees* leaves the intended assertion open, use A.6.C:4.3 with the author or source to resolve that meaning. Keep a consequential unresolved meaning explicit until its source is available.
+**1. Recover the question and the claims already made.** What would the reader need to interpret, decide or establish? Recover the draft’s asserted content, modality and scope. Where two readings would call for different grounds, [recover the intended claim](https://fpf.tools/A.6.C:4.3) from the author or source. State what remains open if the difference matters and the source cannot yet settle it. [Which claims does the reader need for a dated result?](https://fpf.tools/A.6.B:8.4.3.2)
 
 **2. Establish the grounds of the answer.** Split independently asserted jobs and classify them through §§4.1–4.3. Use §4.5 for permission wording and §8.4.1 for help with the rewrite. Recover the definition for a meaning claim, the declared predicate for an entry condition, the normative or constitutive basis for a duty or right, and the facts for an occurrence or finding. Preserve the source's conditions and qualifications. A missing ground requires a targeted return to the source or the responsible practice. If the work calls for a new rule or commitment, develop and establish it through its governing practice before treating it as current boundary content.
 
-**3. Select the claims and detail on which the reader's answer depends.** Work backward from that answer. A reported measurement needs its quantity, population, conditions and interpretation; judging fulfilment of a commitment additionally needs that commitment and its comparison rule. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
+When [designing behavior at a boundary](https://fpf.tools/SYSE.2:4.0), express the intended use as a test. Keep the hypothesis that the test captures that use open to challenge. Classify what is actually asserted. What counts as satisfying the test is a definition (L). If the outcome governs entry, identify the rule for that decision (A). Who, if anyone, owes the performance or the test (D)? What happened under the test conditions, and on what evidence (E)? Changing the proposed test leaves an earlier undertaking in force unless its own terms or an effective change provide otherwise. [Which population does a latency figure describe?](https://fpf.tools/A.6.B:8.4.3.2)
+
+**3. Select the claims and detail on which the reader's answer depends.** Work backward from that answer. Which facts would the conclusion require and under what interpretation? For a reported measurement recover the quantity, population, conditions and interpretation. Compare the observations with the population at issue [before any selection](https://fpf.tools/A.6:4.1.1). Could an omission change the answer? Which rules governed the decision at the time? To judge fulfilment, recover the commitment and the rule for comparing what was done with what was owed. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
 
 **4. Compose the explanation around that reasoning.** State the answer in the reader's working terms, connect its supporting claims, and make the conditions that limit its use recoverable. Place a definition beside the claim that needs it and an observation beside the inference it supports. IDs or canonical locations preserve material dependencies under §6.1; the accompanying explanation supplies their meaning for this reader. Use a Claim Register or separate Tech and Plain forms when the reuse or publication conditions call for them. Selection and recomposition preserve the source claims; a new semantic constraint first needs its own canonical claim.
 
-**For a duty, compare what counts as fulfilment.** Hold the bearer, conditions and time fixed. Could the bearer fulfil the duty as stated in the source yet fall short of what the explanation requires? Could the explanation count something the source rules out? In either case restore the missing possibility or restriction. Where the parties can choose, check who chooses and by when (A.2.3 §4.1.1). Then ask whether every way of fulfilling the duty would give the recipient what they need (A.6.C §4.3.1).
+**For a duty, compare what counts as fulfilment.** Hold the bearer, conditions and time fixed. Could the bearer fulfil the duty as stated in the source yet fall short of what the explanation requires? Could the explanation count something the source rules out? Check in both directions for whole combinations of actions. At each choice compare who can still choose what, by when and on what information ([A.2.3 §4.1.1](https://fpf.tools/A.2.3:4.1.1)). The same final outcomes can be possible with the choice in different hands. Restore any lost option or restriction. [Try changing who chooses the record](https://fpf.tools/A.6.B:8.2).
+
+**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first establish that the parties can meet the terms together in every case the agreement must cover. For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](https://fpf.tools/A.6.C:4.3.1)). If we need to [restrict the reporting options](https://fpf.tools/A.6.RO:4.5), who can [make the new terms effective](https://fpf.tools/A.6.RO:4.6)? Distinguish a proposed restriction from a duty already in force.
 
 **5. Return the text to the reader's work.** Follow the intended interpretation or decision using the explanation. Identify any consequential premise the reader would have to invent, obtain that premise or state the precise unresolved question, and revise the affected connection. Consider a relevant change of condition: show which claim must be reconsidered and which grounds remain usable. Stop when the text supports the assigned understanding or decision with its limits. A later question can require a different selection from the same canonical claims.
 
-The cases in §8.4 show these authoring choices. Their claims about latency, coaxiality and project entry are the material being explained; the reusable operation is selecting and connecting that material for a reader's question.
+[§8.4](https://fpf.tools/A.6.B:8.4) shows how changing the reader’s question changes which claims to connect.
 
 #### A.6.B:4.5 - What does “approved” allow?
 
@@ -143,5 +147,9 @@ The cases in §8.4 show these authoring choices. Their claims about latency, coa
 | **Conflict** `A6-AW-CONFLICT` | Which norm governs where their effects conflict? | **E** for the finding | State where the rules overlap, what conflicts and which rule or authorized decisions settle the use. For a grant use `PermissionNormConflictFinding@Context` (A.2.8.PER §4.6). Establish all required decisions and authority. An unresolved conflict blocks reliance. A settled one can bar the action. |
 | **Source or display only** `A6-AW-SOURCE` | Does the sentence only say that a permit, badge, registry entry, message, or carrier exists, displays, or evidences something? | **E** for an observed carrier/evidence claim; **L** for its definition | Use §5.4's evidence-use route and the applicable publication or carrier pattern for the relation being claimed. Visibility or publication alone establishes no grant, exercise, finding or resolution. |
 
-For a decision to act, check all necessary rights and every relevant restriction under A.2.8.PER. Use A.21 for any separate admission decision. A displayed approval can help locate the grounds. Establish what it changes under the governing rule.
+For a decision to act, check all necessary rights and every relevant restriction under A.2.8.PER. Use A.21 for any separate admission decision. Determine whether the communication reports a decision or helps institute a right, or does both. In the latter two cases establish what takes effect, for whom and when, under the grant row above. Count only rights effective for the intended action.
+
+**Does the successor need more than the decision?** Hold fixed the decision as reported and everything else the successor can tell in time. Check that at least one situation fits. If none does, resolve the conflict in the grounds. Vary what the evidence leaves open, including who holds which right and when. In each situation keep the actions that meet the need, are available to that successor and satisfy the applicable terms. Where even full information would leave no permitted action, return to the assignment or the grant.
+
+For one immediate choice, take the actions common to all the remaining situations. Any such action works throughout. Every other action fails in at least one situation the successor cannot rule out. If each situation allows action but none works throughout, [work out what the sender can tell the successor](https://fpf.tools/A.6.3:4.1). Check again after any change to the rights themselves. When later decisions depend on the first one, retain a first action only with a way to continue on what each participant can then tell. [What does a refusal still leave open?](https://fpf.tools/A.6.B:8.4.5.4)
 

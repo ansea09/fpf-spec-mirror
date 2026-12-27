@@ -6,12 +6,12 @@ section_id: "C.40.JF:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:1 — Problem Frame"
-line_start: 97715
-line_end: 97724
+line_start: 105332
+line_end: 105339
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -25,11 +25,9 @@ keywords:
 
 ### C.40.JF:1 - Problem Frame
 
-**Use this when** a direction looks worthwhile, but it is not yet clear that its necessary changes, resources, support, and permissions can hold together for this subject and horizon. The warning sign is “each step is possible” without an answer to “can these steps work together here?”
+**Use this when** each step seems possible but you need to know whether they can all work together. What does the earlier step leave for the next? Can the same people, resources and permissions cover everything due at once?
 
-Start with the proposed direction and name the condition most likely to defeat its reachability. Inspect the existing result for that condition, then check how it interacts with the other necessary conditions. The first useful result is a bounded reachability claim, a conditional direction with its missing premise stated, or rejection of the affected transition.
+Start with a proposed change. Take a condition that could defeat it and examine what the others would demand under the same circumstances. A route may be possible, possible only under a condition still to be established, or ruled out. Reaching a result on one route and guaranteeing it for any permitted request are different claims.
 
-Development-opportunity construction and development-direction advising are applications of this joint-qualification Method. *Reachability* means that the proposed transition is supported as possible under stated conditions; it is not an observed effect, a recommendation, or permission to perform it. A person exploring their own direction can use this pattern without an adviser.
-
-**Ordinary non-use boundary.** Reuse an adequate current reachability account when only retention, recommendation, choice, or execution remains. Enter from adequate direction descriptions; no earlier opportunity inquiry is compulsory. If the change itself is unspecified, return that gap to C.40.DC or the practice constructing it. If a domain practice already owns the complete feasibility question, request or reuse its result rather than building a second feasibility model here.
+**When to start elsewhere.** If you cannot tell what would change, use C.40.DC. If the responsible practice already answers the joint question, use its answer within its terms. A recommendation, permission to proceed and the observed effect call for separate grounds.
 

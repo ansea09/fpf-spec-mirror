@@ -6,12 +6,12 @@ section_id: "A.9:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.9/A.9__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
   - "A.9:11 — SoTA-Echoing"
-line_start: 29199
-line_end: 29214
+line_start: 30478
+line_end: 30493
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"
@@ -34,7 +34,7 @@ keywords:
 
 The selected line separates the subject model from the permitted computation. For the reliability branch, the NIST/SEMATECH *e-Handbook*, [§8.1.8.2, series model](https://www.itl.nist.gov/div898/handbook/apr/section1/apr182.htm), and [§8.1.8.3, parallel model](https://www.itl.nist.gov/div898/handbook/apr/section1/apr183.htm), supply competing laws with their independence and failure-event assumptions.
 
-**Adopt** that event-first choice in §4 steps 1–3 and §5's .72/.98 cases. With the same component data, neither a familiar product nor a minimum answers both questions. A minimum can still supply a bound where the intended event warrants it. These sources support those non-repairable or first-failure reliability models; they establish no law for every aggregate.
+**Adopt** the event-first choice for the non-repairable or first-failure models above. [Endre Boros, *Polynomially computable sharp probability bounds*, PDF pp. 13–19](https://rutcor.rutgers.edu/Boros.pdf#page=13) gives the Fréchet bounds and Hailperin’s formulation by sets of events. Section 4.1 derives the limits and uses the same unknowns to find what a further joint observation would have to distinguish. Listing sets can take exponential space. Use a sufficient bound directly.
 
 For computation, [MPI 5.0, §7.9.1, Reduce](https://www.mpi-forum.org/docs/mpi-5.0/mpi50-report/node132.htm), supplies the practical comparison. Its reduction contract permits regrouping under associativity and, where applicable, reordering under commutativity. It also recognizes that floating-point addition can change under those freedoms and advises enforcing an evaluation order when the application requires it. The source supplies both a parallel-reduction default and an explicit-order alternative, not proof that a caller's domain operation has the assumed properties.
 

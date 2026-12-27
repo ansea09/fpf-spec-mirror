@@ -6,12 +6,12 @@ section_id: "C.29.BB:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:4 — Solution"
-line_start: 76138
-line_end: 76207
+line_start: 80000
+line_end: 80077
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -23,15 +23,15 @@ keywords:
 
 ### C.29.BB:4 - Solution
 
-Choose the quantity and boundary, account for changes in each included part, and combine only matching transfers. Use the resulting balance to answer the question at the needed resolution.
+*What must we account for, where and when? → Which parts can we add? → What crossed each boundary? → What changed inside? → Which transfers cancel? → Can we recover the requested amount at every required time?*
 
 #### C.29.BB:4.1 - Choose an additive quantity and a common interval
 
 Start from where and when the recipient needs the result. Identify what would count there and which things belong to that total. Choose the quantity Q, its unit or counting rule and the interval. When the boundary is yours to choose, try treating a consequential exchange as an internal transfer by including both sides. Can you then recover the requested total from the larger amount and what was added? At a smaller boundary, net transfers and internal production or removal can establish the change in stock. To obtain an ending stock from that change, also establish the starting stock or a sufficient bound. An observation of the ending stock can settle the question directly. Choose the boundary whose terms and return to the requested quantity can be established. Let S consist of disjoint included parts, or account for overlap before summing.
 
-For disjoint parts with amounts q_i, additivity means that Q(S) = sum q_i. The rule needs a basis in the model or counting definition. For a population, assigning each included job to one stage can provide it. For physical storage, use the physical quantity and law.
+For disjoint parts with amounts q_i, additivity means that Q(S) = sum q_i. What warrants adding them? For a count, assign each included member exactly once at the instant in question (§5.2). For physical storage, derive the additive amount from the material, state and physical law (§5.1). For averages, recover the underlying amounts with the appropriate weights (§5.3).
 
-For stored thermal energy, construct an additive quantity from the material and state relations. A question about the maximum temperature needs a measured maximum, the local temperatures or another relation from which that maximum follows. If the question asks only whether a temperature limit holds everywhere, a suitable upper bound can suffice. Use a sum when its relation to the requested result supports the inference.
+What can a total settle? If the question concerns the largest local value, vary the distribution while keeping the total fixed. Can the maximum change? Obtain the local values, a measurement of the maximum or a relation that determines it. For compliance with a limit everywhere, a justified upper bound may suffice (§5.3).
 
 Keep all amounts on the same interval. A transfer that leaves one store before the endpoint but reaches another afterward requires an in-transit store or separate boundary crossings. For snapshots at different times, first recover their relation to the requested interval.
 
@@ -41,7 +41,7 @@ For each included part, distinguish the amount crossing into it, the amount cros
 
 Orient each transfer once. When a transfer from part i to part j removes amount f from i and adds the same amount to j over the common interval, use -f and +f in their accounts. If a connector stores some of the quantity, its incoming and outgoing amounts can differ; represent that store or retain both crossings.
 
-Production and removal depend on the quantity. A reaction can change the amount of one chemical species within a vessel. Completing a job removes it from the population of unfinished jobs. Determine those terms from the physical or counting rule. Assign each contribution once: classify completion as a crossing out of the population or as removal under its counting rule, and use that convention throughout.
+Production and removal depend on what is counted. Derive them from the physical law or from the conditions for entering and leaving the count. What can change the amount without crossing the chosen boundary? Count each change once. If losing membership already counts as an exit, leave that change out of internal removal (§5.2).
 
 Do not set an unobserved term to zero merely because the first diagram omitted it. Use a supplied law, a justified approximation, a bound, or an unresolved term according to what the answer needs.
 
@@ -61,7 +61,11 @@ For a differentiable rate model, the corresponding instantaneous relation is
 
     dQ(S,t)/dt = inward rate - outward rate + production rate - removal rate.
 
-Use the finite-interval form for discrete events or when a rate description adds no help. If the boundary moves, count crossings relative to that moving boundary using the transport relation.
+Use the finite-interval form for discrete events or when a rate description adds no help. For a moving boundary find how fast the material crosses relative to the boundary. In a continuum subtract the boundary velocity from the material velocity, take the outward normal component, multiply by the amount per unit volume and integrate over the surface to obtain the net outward rate carried by the moving material (advection). Use this calculation where the fields are defined. Matching normal velocities make that contribution zero (§5.1). Can the quantity also move relative to the material? Include any such flux, for instance diffusion, under its own transport law.
+
+**How much must we start with?** From the proposed schedule compute the cumulative net change `D(t)` from the start to each time the limits must hold. Include the start with `D = 0` and any intermediate state a transfer can expose. To keep the amount between `L(t)` and `U(t)`, the opening amount must lie in every interval `[L(t) − D(t), U(t) − D(t)]`. This follows by subtracting the same `D(t)` from the two limits on the amount at time `t`. Adding it back proves sufficiency for these limits. With finitely many checks, take the largest lower endpoint and the smallest upper one. Suppose the lower endpoint at `s` exceeds the upper one at `t`. No opening amount can support this schedule. With limits fixed, `D(t) − D(s)` must fall by at least that excess. Only changes between those two times affect the difference. If `t` comes first, increase the net gain from `t` to `s` instead. Check the revised schedule against all the limits. For a given opening amount and fixed changes, work the other way. The least constant upper limit that contains every required state is the opening amount plus the greatest cumulative net increase, or its supremum when there is no greatest one. The bound includes every state, and any smaller bound misses at least one. Check whether each part can realise the proposed schedule (§5.2).
+
+This calculation holds for changes fixed independently of the opening amount. For one opening amount that must work across several such histories, intersect their intervals too. If an action depends on a reading or the stock itself, follow the changes that can actually ensue from each starting amount and available response ([C.43 §4.3](https://fpf.tools/C.43:4.3)).
 
 A closed boundary eliminates crossing terms only when the model excludes those exchanges. Constancy of Q additionally requires net internal production and removal to cancel. Preserve that premise in any conservation conclusion.
 
@@ -71,21 +75,25 @@ When enlarging S, include the added stores and their changes. Transfers between 
 
 When shrinking S, formerly internal transfers can become inputs or outputs. A direct balance around the smaller region uses those crossings. To recover its amount by subtraction, use the larger total and the amount in the removed region at the same time under compatible counting conventions. A direct reading or a justified bound can also settle what the recipient asks.
 
-Check the two descriptions against each other: the larger total equals the sum of its disjoint parts, and their changes agree after shared transfers cancel. This comparison can expose an omitted connecting store without resolving every internal rate.
+In both descriptions the larger total must equal the sum over its disjoint parts. Compare changes after matching transfers cancel. This can expose an omitted store without resolving every internal rate (§5.1).
 
-Changing the parts over time can also change membership. Include that effect through boundary crossings or a population rule; keep it visible when comparing successive totals.
+**Did the quantity move, or did the boundary move?** Compare both scopes at one instant. Their common part cancels in the difference. Add the amount in the new scope alone and subtract the amount in the old scope alone. This can explain a change with no transfer at all.
+
+If both time and scope change, first balance the old scope over the interval. Then apply the scope difference at the end. This requires a reading or reconstruction for both scopes then. If only successive arrangements are known, balance each interval on its own scope and account for each change of membership where it occurred. Establish the order at a boundary change if it affects attribution. The [advective flux relative to a moving boundary](https://fpf.tools/C.29.BB:4.3) already includes what the boundary sweeps across. Adding that amount again would count it twice.
 
 #### C.29.BB:4.5 - Use uncertainty or discrepancy to choose the next move
 
 Substitute the available amounts and compute the requested consequence. If some terms are bounded, propagate the bounds through the signed sum. Combining separate extremes can give an outer bound even when those extremes cannot occur together. Use it when it settles the requested threshold. For an attainable value or a guarantee that the outer bound leaves open, use the jointly allowed transfers and stores. A permitted case can refute the guarantee.
 
-For observations, subtract the change predicted by the recorded transfers and internal terms from the observed change in storage. Propagate their uncertainties and shared constraints into a range for this discrepancy. If the range excludes zero, the records and balance cannot agree under those assumptions. If it contains zero, establish whether jointly admissible values actually give zero before claiming agreement is possible. Equal unrecorded inflow and outflow can cancel even when the discrepancy is exactly zero. To locate a fault, examine a term or an independent observation that could distinguish its possible causes.
+For observations, subtract the change predicted by the recorded transfers and internal terms from the observed change in storage. Propagate their uncertainties and shared constraints into a range for this discrepancy. If the range excludes zero, the records and balance cannot agree under those assumptions. If it contains zero, establish whether jointly admissible values actually give zero before claiming agreement is possible. Equal unrecorded inflow and outflow can cancel even when the discrepancy is exactly zero.
+
+**What could settle the discrepancy?** Keep the reported balance fixed. Vary one uncertain contribution and derive the compensating change the other terms would have to supply. Can they supply it together? Eliminate impossible explanations. If two remaining explanations call for different actions, try a boundary or an interval that includes one of the compensating changes and excludes the other. If the two always occur together, seek a separate reading of one contribution. Derive the readings each explanation now permits, including measurement errors. Where the ranges are disjoint, a reliable reading can distinguish the two. Where they overlap, work out which actions remain justified for a reading in the overlap ([B.5.MPC.R §4.3](https://fpf.tools/B.5.MPC.R:4.3)).
 
 Resolve a remaining term when the commission requires it or when it could change the answer enough to justify the work. A bound that settles the decision is a usable result. An unresolved cause can remain open when the decision tolerates the resulting uncertainty.
 
 #### C.29.BB:4.6 - Preserve the balance in a computation and return its result
 
-When implementing a partitioned calculation, represent a shared transfer consistently on both sides. Use the same orientation, interval and quantity conversion. Recover total amounts with the cell volumes or population weights before comparing them.
+When implementing a partitioned calculation, represent a shared transfer consistently on both sides. Use the same orientation, interval and quantity conversion. Recover total amounts with the cell volumes or population weights before comparing them. To find how much must be kept available at once, include each temporary store from the moment it receives a contribution until it can release it. [Compare keeping, forwarding and regenerating it](https://fpf.tools/MMP.22:4.4) if the computation can change.
 
 Derive the aggregate change from the proposed updates. If a numerical approximation changes the balance, determine whether the discrepancy fits the receiving use or repair the update. Balance preservation addresses one property of the computation; accuracy of the local solution requires its own approximation argument.
 

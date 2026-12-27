@@ -6,12 +6,12 @@ section_id: "C.39.MF:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__008_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:6 — Bias-Annotation"
-line_start: 92747
-line_end: 92755
+line_start: 99703
+line_end: 99711
 dependencies:
   - "A.15.6"
   - "A.3.1"

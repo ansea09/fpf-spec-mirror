@@ -6,12 +6,12 @@ section_id: "A.15.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:5 — Archetypal Grounding"
-line_start: 35759
-line_end: 35822
+line_start: 37258
+line_end: 37321
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -20,6 +20,9 @@ dependencies:
   - "C.11.DUA"
   - "C.40"
   - "C.40.CD"
+  - "C.43"
+  - "C.44"
+  - "C.45"
   - "E.11"
   - "E.23.CAE"
   - "E.23.CDI"
@@ -34,7 +37,7 @@ The cases below are constructed examples of the method, not measurements of its 
 
 A team estimates six hours to add a chart to a weekly report. The existing report already supports the current staffing decision. Their planning sheet asks only how long the addition will take, so that estimate is taken as a reason to start implementation.
 
-A planner adds one question beside the estimate: “Which decision becomes better with this addition, compared with the report we already use?” The linked instruction explains how to compare an attainable addition with the current arrangement. For this example, adding and using the question takes ten minutes.
+Before anyone starts building the chart, the planner puts a question beside the estimate. “Which decision would this addition improve compared with the report we already use?” The planner links an instruction that explains how to compare an attainable addition with the current arrangement (§4.2). For later additions the team can ask the same question before estimating the work. Preparing and using the question takes ten minutes.
 
 For this staffing use, the team finds no improved decision and keeps the current report. Under the stated estimates, preparing and using the cue takes five hours and fifty minutes less effort than adding the chart. Who can use the time saved, and when? A different benefit of the chart would reopen the comparison.
 
@@ -64,11 +67,11 @@ Beside the export command I put the question “Which answers could I still give
 
 **Could the prompt let the assistant skip a report?** Before export, ask how many of reports A and B say “below 5”. All four pairs of marks are possible. A service sees both marks and uses a fixed rule known to the assistant. Before opening either report, the assistant knows whether the service sent a prompt or chose silence. The assistant has no other clue to the marks.
 
-How can we keep both reports necessary in every case? With A fixed, changing B changes the count. If it also changes the signal, the assistant can infer B from A and the signal. So keep the signal the same when only B changes. For the same reason keep it the same when only A changes. Changing one mark at a time connects all four pairs. To keep the count open after either first report, prompt the same way on all four or on none.
+How can we keep both reports necessary? With A fixed, changing B changes the count, so link the two possibilities for B (§4.3). Do the same with B fixed. Changing one mark at a time connects all four pairs. Prompt the same way on all four or on none. What if the assistant knows that B is an exact copy of A? With a constant prompt the count could still be either zero or two. Reading either report settles it. No choice of prompt can make both readings necessary for that answer.
 
-Now suppose the assistant has already read A and only the need to check B matters. You could prompt just when A says “below 5”. Giving that prompt before either reading would reveal A’s mark, so the assistant could get the count from the signal and B alone.
+Return to the four possible pairs. Now suppose the assistant has already read A and only the need to check B matters. You could prompt just when A says “below 5”. Giving that prompt before either reading would reveal A’s mark, so the assistant could get the count from the signal and B alone.
 
-**Back to arranging the encounter.** Arrange the cue before evidence disappears so that someone can still save it. When the later cue brings the evidence back, can the recipient tell which question it answers? To observe independent work, find what choice remained open and what the performer actually used. Having to find out more does not show how they did it.
+**Back to arranging the encounter.** Arrange the cue before evidence disappears so that someone can still save it. When the later cue brings the evidence back, can the recipient tell which question it answers? To observe independent work, find what choice remained open and what the performer actually used. Having to find out more does not show how they did it. Asking for the pair count supplies the question. The assistant may still notice what the export loses and devise a comparison. To attribute either choice, recover what the assistant did before anyone suggested it (§4.5). To find out who first thought to ask for the count, go back to the work before that question was put to the assistant.
 
 #### A.15.11:5.3 - A teacher distinguishes noticing from movement capability
 

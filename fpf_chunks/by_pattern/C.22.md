@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
-line_start: 67036
-line_end: 67501
+line_start: 69836
+line_end: 70303
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -33,7 +33,7 @@ keywords:
 > **Status:** Stable
 > **Type:** Calculus (C)
 
-**Purpose.** Declare a minimal, portable `TaskSignature` for selector-facing use after the problem-side episteme is stable enough for Principles-to-Work, eligibility, acceptance, or policy-governed choice. `C.22.2` carries the first problem-framing episteme for a messy signal.
+**Purpose.** Declare a minimal, portable `TaskSignature` for selector-facing use after the problem-side episteme is stable enough for [Problem-to-Work](https://fpf.tools/E.18.1:4.0), eligibility, acceptance, or policy-governed choice. `C.22.2` carries the first problem-framing episteme for a messy signal.
 
 Use C.22 to constitute one CHR-grounded `U.Signature` and, when a receiving use is current, relate the exact problem-side episteme to that signature through `TaskSignatureAssignmentRelation`. Typed characteristics and unknowns stay visible. The declaration includes scope and only those basis, currentness, evidence-use, or crossing relations on which the receiving use relies; none adds a generic setting, carrier, or organization as a participant.
 
@@ -82,7 +82,7 @@ Describe the task by the distinctions needed for the selector's decision. Once t
 
 #### C.22:1.2 - ProblemCard relation
 
-`ProblemCard` is the C.22.2 C.2.1 episteme used to stabilize one problem-side representation before downstream Principles-to-Work.
+`ProblemCard` is the C.22.2 C.2.1 episteme used to stabilize one problem-side representation before downstream Problem-to-Work.
 
 A ProblemCard can prepare `TaskKind`, scope, and characteristic bindings for a candidate TaskSignature. Identify which adequate signature was adopted for this problem-side episteme and receiving use under §5.2. Other adequate descriptions may be available. If adequacy or adoption is unresolved, retain the candidate signatures and identify what would settle it.
 
@@ -254,7 +254,9 @@ One occurrence is identified by the three participants plus its maximal continuo
 
 Two E.17 publications, database rows, cards, or files may present the same edition when they resolve to the same tuple and add no new claim. A `ProblemProfile` may cite the signature and assignment or include the declaration content. Test TaskSignature membership and C.2.1 identity from that content; the assignment relation remains separate.
 
-**Minimality rule.** With the task vocabulary and use fixed, try omitting an optional position. Can you still determine what the receiving decision requires with the available information? If yes, remove that position and test the next on what remains. Recheck combined omissions. An indispensable distinction can be exposed by two possible tasks requiring different answers (§5). This gives no minimum across other vocabularies or encodings.
+**Which distinctions must survive?** Hold the receiving use fixed. Group feasible tasks by everything the chooser could still distinguish at decision time after omitting a proposed position. Keep the other required inputs to the choice available on the same terms. For an exact eligibility list, all tasks in a group must give the same list. To support just one admissible choice, the group must have a choice in common. Otherwise the same information would have to lead to incompatible decisions. Check the entire group even when every pair has an option in common. Include any required grounds in the answer to be preserved. Show how the chooser can actually obtain that answer in time, or retain what the computation needs.
+
+**Minimality rule.** Remove an optional position only if the remaining declaration is valid and sufficient. Repeat on what remains. Suppose omitting any one remaining trait loses information needed for the decision. With fixed meanings and the freedom to ignore extra information, no proper subset of those traits suffices. Otherwise one could drop any one position outside that subset and ignore the rest of the surplus. Recheck declaration requirements separately. Different removal orders can leave sufficient descriptions of different sizes. For the least costly fixed set of observations under unchanged working conditions, use [C.39 §4.3.4.2](https://fpf.tools/C.39:4.3.4.2).
 
 Values are CHR-typed and tied to the exact measurement, evidence-use, source-use, representation, or scope relation that justifies their use when such a relation is current. Each reliance-bearing field basis names that relation and its subject pattern; generic provenance or support wording is not a replay basis. Unknowns preserve their direct missingness semantics.
 
@@ -273,7 +275,7 @@ Stop relying on the assignment for the current use when its problem-side epistem
 
 Identify the resulting episteme and apply C.22:5.2's signature-membership and edition-continuity checks when a direct declaration field, Vocabulary, Law, Applicability claim, `EntityOfConcernRef`, or effective reference scheme changes. Lower or remove one vocabulary position when its filler kind, scale, unit, polarity, reference plane, direct basis relation, or subject pattern cannot support the claimed use. Preserve `unknown` only when the position remains live and admitted. Split any selected method, selector outcome, acceptance result, plan, or Work occurrence into its subject pattern.
 
-A changed or invalid signature position reopens an earlier downstream result only when that result relied on the changed position. The downstream pattern repairs or supersedes its own result. A revised signature does not imply that the actual Problem disappeared or that prior Work did not occur.
+On a change, revisit any downstream result whose grounds could change, including reliance on an earlier exclusion or on the sufficiency of the remaining traits. Can the tasks with the same description still be served together under §5.2? A new method can make a previously omitted distinction matter. The downstream pattern repairs its own result. Earlier Work and the history of the Problem retain their own grounds.
 
 ##### C.22:5.2b - Evolution and currentness boundaries
 
@@ -295,7 +297,7 @@ A specialization claim identifies the holder, dyad, team, or scoped portfolio, t
 
 Low-human-overlap or newly discovered task families remain admissible when those task-family or signature references are explicit by value.
 
-When a low-human-overlap comparison matters to the receiving use, identify the target task family and a bounded reference set of documented human practice. Define the task correspondence through the inputs, objectives, constraints and conditions relevant to that use. State the direction, weighting or coverage rule and the local threshold meant by "low". These choices make the comparison reproducible; an ordinary task-family declaration needs no such comparison.
+When a low-human-overlap comparison matters to the receiving use, identify the target task family and a bounded reference set of documented human practice. Define the task correspondence through the inputs, objectives, constraints and conditions relevant to that use. State the direction, weighting or coverage rule and the local threshold meant by "low". These choices make the comparison reproducible; an ordinary task-family declaration needs no such comparison. For coverage by matches, divide the weight of matched target classes by total target weight. Use nonnegative weights with a positive total. Add the weight of unresolved classes to the numerator for an upper bound. To establish coverage strictly below a threshold, even the greatest feasible coverage must fall below it. If the bounds straddle the threshold, seek the missing matches or restrictions on their joint occurrence.
 
 For example, suppose one of five equally weighted target task classes has a match in a completely examined finite reference set. Directional coverage is 1/5, below a declared threshold of 1/4. If one class is matched, two are known not to match and two remain unclassified, possible coverage instead ranges from 1/5 to 3/5, so that evidence cannot settle the same low-coverage claim. The result concerns this reference set and task correspondence. Task admissibility and the holder's specialization retain their own tests.
 #### C.22:5.3 - Provenance, schemes, and planes

@@ -6,12 +6,12 @@ section_id: "C.30.LCA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:5 — Archetypal Grounding"
-line_start: 79694
-line_end: 79700
+line_start: 83648
+line_end: 83664
 dependencies:
   - "A.10"
   - "A.20"
@@ -51,4 +51,14 @@ keywords:
 |---|---|---|
 | System | A plant, controller, or supervisor diagram is treated as if the drawing itself established the controlled system's behavior. | The controlled system, controller, observer, planner, supervisor, boundaries, rate bands, control relations, and selected control structure remain separately recoverable. For a tank with a level sensor, “the shutdown controller samples once a second” states a timing condition. To establish shutdown before overflow, start from a reliable level reading and its uncertainty. Establish that the shutdown threshold will trigger action on the rising trajectories of concern and that the valve will stop inflow within the assumed interval, including sampling, command delay and valve travel. Compare the least free volume consistent with the reading with an upper bound on the increase in stored volume at any time from that reading through shutdown. The final volume alone can hide an earlier peak. Free volume strictly above the bound rules out overflow throughout that interval. |
 | Episteme | A control-description publication is read as structure, `U.View`, or proof because it uses familiar control labels. | The description episteme has one selected-structure EntityOfConcern; it is a view only through E.17.0 conformance. Representation, publication, and proof-like claims stay separate. |
+
+“Supervisor S is to send allowed-mode commands to controller C and receive its status.” The drawing can warrant that account of the proposal. To establish how an executable drawing affected the plant, find which revision of the function-block diagram the interpreter loaded and which output it chose. The drawing prepared for review can look the same even if a different revision ran (§4.1).
+
+In a view of control at pump and station scales, identify the pump quantity and the station quantity, which observation and intervention serve each, and how the pump participates in station delivery. One controller may regulate both. In a view of the functional layers regulating one pump, identify the functions grouped for observation, planning or regulation and the estimates, targets or commands they exchange. Name an inter-layer control relation where a decision in one layer can actually constrain or redirect a decision in another. [C.43 §5.7](https://fpf.tools/C.43:5.7) shows how pump pressure can rise with no increase in delivery.
+
+**What does the display show?** A safety note claims that a plant is safe because the supervisor monitors the lower controller. A display can show measurements even while commands run on a timer. For feedback between the supervisor and the lower controller in one episode, establish what the supervisor observed about the lower controller, how the rule or judgement in use depended on that observation, and which resulting influence reached the lower controller. A timestamp can fit both a fixed schedule and an observation-dependent rule. Records of the input and decision can distinguish them even when both would issue the same command. A claim about the physical effect of that command needs evidence of the plant response. To extend the feedback claim to another operating mode, check the signals available in time, the rule enabled in that mode and the return to the controller. To assess safety, identify the hazard and establish how the response addresses it under the conditions at issue.
+
+**Which update could first affect the drive?** A source calls the arrangement a control stack. For a timing view, record the pressure sensor’s sampling interval, the regulator’s command-update period and the planner’s target-update period when those quantities are periodic. For an event-triggered command, name its trigger and the required delay from detection to application at the drive. Follow a pressure change just after sampling. Which sample could first cause the regulator to act, and at which update could the drive use that command? Can a later update replace the request before the drive acts? A target change can alter both timing and response. Check the remaining phases or establish a bound covering them before promising a response time. Compare the two schedules in [C.43 §5.7](https://fpf.tools/C.43:5.7).
+
+**Can we attribute a mode change?** A subsystem is supervised by an external controller System. The C.30.LCA note cites the observation and returned-influence relations together with B.2.5's compound assertion and its coupling basis. Suppose the log identifies the system that changed the mode and the rule it ran. The assignment records are missing for the interval in question. We can trace the intervention to that system. To attribute it to a particular duty holder we still need evidence of which assignment was in force (§4.1).
 

@@ -6,12 +6,12 @@ section_id: "E.10.ROLE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ROLE/E.10.ROLE__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.ROLE — Recover What “Role” Means in This Claim"
   - "E.10.ROLE:4 — Solution"
-line_start: 115133
-line_end: 115178
+line_start: 124923
+line_end: 124968
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -38,7 +38,7 @@ keywords:
 Use the sentence's intended claim, not the trigger word, to select the result.
 
 1. Quote or locate the bounded phrase only when its source identity matters.
-2. Write the ordinary sentence the reader should understand, naming the recognizable object and action or relation.
+2. Write the ordinary sentence the reader should understand, naming the recognizable object and action or relation. When the wording still [allows several readings](https://fpf.tools/F.0.1:4.1), state what follows on each. Use their common consequence if it settles the question. Otherwise identify the fact or passage needed to distinguish them.
 3. Select one branch below from that recovered claim. The examples are non-exhaustive; they illustrate result families and do not define a new role taxonomy.
 4. Apply the selected pattern only as far as the receiving claim needs. Add a Tech designation, occurrence identity, predicate, assertion, reference, evidence, or assurance only when omitting it would change truth, action, reuse, or reliance.
 5. For one recovered claim, stop when you have selected its particular object or relation and the applicable pattern. Otherwise identify the claim that lacks a governing rule (`missing-governor`), state what information is missing, or return the quote-only or ordinary-non-use result.

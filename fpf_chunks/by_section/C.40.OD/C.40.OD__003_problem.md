@@ -6,12 +6,12 @@ section_id: "C.40.OD:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:2 — Problem"
-line_start: 98452
-line_end: 98459
+line_start: 106090
+line_end: 106095
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -24,9 +24,7 @@ keywords:
 
 ### C.40.OD:2 - Problem
 
-Useful local results can fail to become development. A research finding does not reach an engineering choice; a course supplies knowledge without the conditions for its use; a new arrangement performs well only while its designer supplies every judgement; or support remains organized around an earlier problem after its recipient has changed.
+Research can produce an explanation without changing what a practitioner can do. A service can deliver a result while leaving its recipient unable to reproduce it. A practitioner can learn the operation while the provider continues to choose every occasion for using it.
 
-A single lifecycle diagram hides these failures. It can put an epistemic result, a person's capability, an organization and a provider's work into successive boxes as though one object passed through them. An organization chart can hide the same problem from the opposite side: every box has an owner, but the required work and its conditions do not connect.
-
-The practitioner must construct a connected whole without turning it into a compulsory universal sequence. Different subjects, questions and time scales need different Methods and different evidence. Some work can proceed independently. Some results need one another, some merely share scarce means, and some reveal a need to revise a previous decision.
+These losses can survive a division of labour in which every participant fulfils their assignment. The missing work often lies between them. How do we find and supply it without turning every inquiry into an obligation to teach, build a product or set up an organisation?
 

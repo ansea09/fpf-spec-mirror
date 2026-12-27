@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:10 — Rationale"
-line_start: 84549
-line_end: 84556
+line_start: 89040
+line_end: 89049
 dependencies:
   - "A.10"
   - "A.12"
@@ -43,9 +43,17 @@ dependencies:
   - "G.5"
   - "U.Structure"
 keywords:
+  - "Conway’s law"
+  - "architecture influence"
+  - "correspondence"
+  - "design organization"
+  - "mirroring"
+  - "qualified pair"
 ---
 
 ### C.32.CONWAY:10 - Rationale
+
+Conway’s observation matters before the first design review. The way we divide the work changes who can ask a question that cuts across the division. The inverse maneuver gives those people a way to develop the architecture we want. Its success depends on what they can actually do and how the design evolves.
 
 Architectures do not act. Actual Work requires the A.13 performer basis and independent A.15.1 occurrence admission; precise assignment-bound attribution additionally uses F.6. Architectures, selected structures, Work arrangements, communication structures, constraints, and candidate-synthesis results can nevertheless influence which transformed architecture is feasible. C.32.CONWAY is useful because it relates those facts without merging them.
 

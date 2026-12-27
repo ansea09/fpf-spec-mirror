@@ -6,12 +6,12 @@ section_id: "C.45:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__011_architectural-rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:10 — Architectural Rationale"
-line_start: 101690
-line_end: 101695
+line_start: 110869
+line_end: 110874
 dependencies:
   - "A.15.11"
   - "A.16.1"

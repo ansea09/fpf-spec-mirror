@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:4 — Solution"
-line_start: 15882
-line_end: 16012
+line_start: 16387
+line_end: 16521
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -23,6 +23,8 @@ keywords:
 ### A.6.RSIG:4 - Solution
 
 #### A.6.RSIG:4.1 - Recognition-cue discipline
+
+*What did I find? What work could this description guide? Where is it defined? What would I have to check before using it?*
 
 A recognition cue makes the description, its purpose and relevant applicability conditions recoverable, with a reference to its defining account. Identify the encountered carrier or projection when that distinction affects recognition.
 Reject a nearby reading or wrong defining `U.Episteme` only when it passes F.19's
@@ -39,6 +41,8 @@ The encountered carrier or projection may help recognition; it does not become
 authoritative merely by being encountered.
 
 Point to the defining `U.Episteme` through the available publication. Identify the E.24.PUB publication occurrence separately when its identity changes which definition or use is available. The publication and its carrier keep their own identities.
+
+Will the cue still identify the account where a reader actually encounters it? Take away everything that stays behind when the description travels. Keep what the reader can recover from the new surroundings and what they already know. If two uses now look alike but require different passages, restore the distinction there or show how to obtain it before choosing. If both lead to the same first inspection, defer the distinction until it matters. [What can drop out of an interface description?](https://fpf.tools/A.6.RSIG:5.2)
 
 `A.6.RSIG` does not govern:
 
@@ -96,19 +100,19 @@ Use this sequence when authoring or reviewing one recognition-signature repair:
    lexical repair, or cross-pattern comparison, apply the appropriate neighboring pattern instead of
    stretching `A.6.RSIG`.
 
-The result is the recognition statement, its defining source reference and the useful next inspection or limitation. Include a false-neighbor correction only under §4.1.
+Try the short cue in the intended setting. Which passage would the reader inspect first, and what support would they find there for each condition the cue asserts? Check both directions. The cue may accurately quote the passage yet leave out a restriction the reader needs to choose. A cue can name all the right restrictions and cite a passage that establishes only some of them. Correct the cue or the reference and try again. To learn what readers actually recognize without help, observe their first choice before revealing the passage.
 
 ##### A.6.RSIG:4.2.2 - Which account does a fragment point to?
 
-A phrase can fit several descriptions, even in notes you wrote yourself. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters.
+A phrase can fit several descriptions, even in notes you wrote yourself. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters. [What is the comparison meant to settle?](https://fpf.tools/A.6.RSIG:5.3)
 
-**To recover the source**, follow a surviving reference or an established connection between the fragment and the defining account. Check the passage that supplies the operation and its conditions. For an earlier note, check when the reference entered the text. A later editor may have added it to recommend a method. If several sources still fit, leave the origin open.
+**To recover the source**, follow a reference known to have identified the source at the time or an established connection between the fragment and the defining account. Check the passage that supplies the operation and its conditions. For an earlier note, check when the reference entered the text. A later editor may have added it to recommend a method. If the connection is missing or several sources still fit, leave the origin open. A contradiction can disqualify a proposed source even when no alternative has been identified.
 
-**To continue the work**, use the question you need to answer now to choose the account worth inspecting. You can supply a new pointer for that use even when the original source is unknown. If it matters who recognized the need, recover what the performer had already chosen before the pointer appeared. A.15.11 §4.5 covers the origin and use of the cue.
+**To continue the work**, use the question you need to answer now to choose the account worth inspecting. You can supply a new pointer for that use even when the original source is unknown. If it matters who recognized the need, recover what the performer had already chosen before the pointer appeared. [A.15.11 §4.5](https://fpf.tools/A.15.11:4.5) covers the origin and use of the cue.
 
 #### A.6.RSIG:4.3 - Common uses
 
-The same recognition question occurs in several settings:
+Compare the recognition needed for a [boundary condition](https://fpf.tools/A.6.RSIG:5.1), an [interface](https://fpf.tools/A.6.RSIG:5.2) and a [method](https://fpf.tools/A.6.RSIG:5.3). In each setting, recover the question before turning to the description.
 
 - **boundary-description recognition**: can one reader recover what one
   boundary-presented description is for before the reader needs to classify its

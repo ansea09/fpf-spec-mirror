@@ -6,12 +6,12 @@ section_id: "A.2.6:7"
 section_title: "Scope Algebra"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__008_scope-algebra.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:7 — Scope Algebra"
-line_start: 7798
-line_end: 7914
+line_start: 8082
+line_end: 8202
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -114,6 +114,10 @@ The Bridge establishes the direct semantic correspondence. The separate claim se
 An A.10 `pass`, or a B.3 `AssuranceResult` with `disposition=supported-for-use`, supports only the named use; neither authorizes it. A direct domain rule may require an assurance claim, but it must be stated separately.
 
 Observed mismatch, calibration error, and counterexamples are evidence about the use claim. The permitted loss is the tolerance inside that claim. If the rule and tolerance permit translation only for part of the source scope, identify that part and return its target image. Neither the Bridge nor the claim supplies direct support for adding a slice, and neither makes membership true. The exact `deriveTranslatedScope` application remains an A.6.1 operation application; the claim and reliance basis do not prove that it occurred.
+
+**Which receiving conditions keep a guarantee?** Start with a proposed receiving slice. Under the supported correspondence, recover all source slices that could account for it. Keep dependencies between selectors. If no source slice corresponds, seek other grounds. If the receiving rule requires the guarantee in every compatible case, exclude the receiving slice as soon as one compatible source slice falls outside the supported scope. To include it on these grounds, establish coverage of the entire nonempty set. An unresolved correspondence can leave the decision open.
+
+For a closed source interval `[L,U]`, suppose the source values compatible with reading `t` fill `[t−a,t+b]`, with fixed nonnegative allowances. The lower end must reach at least `L` and the upper end at most `U`. Thus keep exactly `L+a ≤ t ≤ U−b` within the calibrated domain, holding the other conditions fixed. If `a+b > U−L`, no reading qualifies by this rule. If the supplied interval merely encloses the possibilities, fitting it inside the limits suffices. An overhang alone then leaves failure unproved.
 
 #### A.2.6:7.6 - Δ‑Operations (Widen, Narrow, Refit)
 

@@ -6,12 +6,12 @@ section_id: "C.29.PO:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 76531
-line_end: 76534
+line_start: 80415
+line_end: 80418
 dependencies:
   - "A.18"
   - "A.19"

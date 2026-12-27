@@ -6,12 +6,12 @@ section_id: "A.10:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:5 — Archetypal Grounding"
-line_start: 29540
-line_end: 29555
+line_start: 30812
+line_end: 30844
 dependencies:
   - "A.10"
   - "A.13"
@@ -65,4 +65,21 @@ The reporting question is clear. To rely on the report we still need the evidenc
 **Credential display.** A credential view can support credential currentness when the issuer or trust-root object and relation, verifier, relying use, and applicable verification facts are recoverable and the required checks establish currentness. Retain validity limits when present or required, status-source/register and revocation facts when the mechanism is present or the selected verification/use policy requires them, and holder binding when that claim or regime requires it. A bearer credential need not identify its holder, and a holder need not be the credential subject; neither case relaxes the selected policy.
 
 Permission remains with A.2.8.PER, commitment with A.2.8, an issuing act with A.2.9, and a system-role-assignment occurrence with A.2.1. A status assertion requires its status pattern; an entry predicate requires its defining pattern and A.6.B boundary classification; gate passage remains with A.21. Display presence creates none of them.
+
+**Two displays (§4.6a).** A genuine credential badge still shows yesterday’s status. A new entry in the governing register has already superseded it. An authentic copy of an approval names a different service. In the first case check which entry was effective at the time of use. In the second compare the approved scope with the service in question. Neither display settles the proposed use.
+
+**Which fault was found?** A repair team receives a report about one fault and finds a second fault in the same material. Was it present in the version the checker saw? Suppose it was. An independently verified record of the checker’s original findings, matched to this check, records both faults. The report sent to the team lists only the first. Under [§4.6b](https://fpf.tools/A.10:4.6b) we can establish detection of both. If we had only the report and it could have been shortened, detection of the second would remain open.
+
+Suppose the team used the report to identify the item and independently worked out how to fix it. The report helped select the item. Who devised the fix is a different question (§4.6). Did fixing the first fault also remedy the second? In [the catalogue example](https://fpf.tools/C.41.QC:5), checking the stored identifier and trying to retrieve the item answer different questions.
+
+**What could the recipient rely on (§4.6b)?**
+
+| Situation | What the evidence supports or calls for | What would still need grounds |
+| --- | --- | --- |
+| Software supply-chain attestation is cited near a release conversation. | The attestation may evidence its named bounded origin, build-method, or production-trace claim. Recover the verifier-rule, holder, and currentness facts that this claim or its verification/use regime requires. | Runtime safety, release approval, gate passage, or assurance unless `B.3`, `A.21`, or another relation that carries the asserted use is established for that use. |
+| A verified provenance credential, watermark, or authenticity mark appears on a publication face. | The mark may evidence where the carrier, signature, assertion, or manifest came from under the verifier regime. | Truth of the represented world-state, safety, permission, or adequacy by provenance alone. |
+| A confidence interval or calibration result is used for one reversible act. | State the act, context, calibration condition, and bounded evidence use, with the applicable window, unsupported-use boundary, and stop condition. | Global readiness, trust, safety, release reliance, or engineering justification. |
+| A generated explanation or summary says a result is reliable. | Keep source-finding or explanation use until the operative claim has a recovered source basis or independently established inference/result under its rule and bounded A.10 reliance. | Evidence, approval, gate passage, Work or assurance inferred from fluent wording alone. |
+| Contest or redress is claimed after a source relation, selected source `U.Episteme`, publication occurrence, publication form, or evidence carrier is challenged. | State the disputed claim, affected use or harm, available challenge or redress relation, allowed challenge evidence, possible disposition change, outcome route, and reopen trigger. Add future-review responsibility only when that stronger claim is current. | Claim truth, compliance proof, completed redress, or social-effect acceptance by appeal-channel presence. |
+| A harmed party gives challenge evidence that could change the disposition, but the receiving System answers "evidence insufficient" without naming the missing evidence kind or decision point. | Treat the refusal as `RelianceDisposition=reopen` or invalid `RelianceDisposition=evidence-needed`; name the missing evidence kind, decision point, available challenge route, and possible disposition change. | Closed refusal, completed redress, or `RelianceDisposition=blocked-current-use` by vague insufficiency. |
 

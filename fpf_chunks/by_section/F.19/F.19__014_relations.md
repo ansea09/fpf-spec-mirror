@@ -6,12 +6,12 @@ section_id: "F.19:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__014_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:12 — Relations"
-line_start: 142636
-line_end: 142652
+line_start: 152605
+line_end: 152623
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -33,6 +33,8 @@ keywords:
 ---
 
 ### F.19:12 - Relations
+
+For a rewrite of an FPF claim, use the relevant definitions and checks below in §4.3 steps 2–7 and in checking the result. Revisit a wording decision when a definition or a check on which it depended changes.
 
 | Related pattern | Relation |
 |---|---|

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ACS.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
-line_start: 83639
-line_end: 83930
+line_start: 88040
+line_end: 88336
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -54,23 +54,20 @@ keywords:
 
 ### C.32.ACS:1 - Problem frame
 
-Use this pattern when a project needs to decide which characteristics of a proposed architecture can rule it out, which distinguish the qualifying choices, and what an improvement must preserve. The resulting criteria guide development and comparison of candidates and later evaluation.
+Use this pattern to decide which characteristics can rule out a proposed architecture, which distinguish the qualifying designs and what an improvement must preserve. An architect can start with a broad quality name or a specific difficulty in use.
 
-Primary working reader: an architect or architecture-responsible practitioner turning broad quality names into project criteria rows for the next improvement cycle.
+* “Can we replace each unit on its own and still lose the service?” ([§5](https://fpf.tools/C.32.ACS:5))
+* “Maintainability matters. Whose work would change if we moved this interface?”
+* “We can optimise only a few indicators. Which losses do we still have to watch for?”
+* “Does teachability concern the Method or its description? What do the results of a particular class tell us?”
+* “Can I trust the answer from this AI workflow? Which properties must hold together?”
+* “Can a change of assignment leave the same role in place but break continuity?”
 
-Typical entry phrases:
+**First move.** Name the subject of each criterion and [work back from the result needed](https://fpf.tools/C.32.ACS:4.2). What must hold for one part? What depends on how the parts work together? If only the part is in question, keep that scope. Identify the conditions, scale or comparison, what a proxy could miss and when to return to the source. Use C.31.ASAP for a preference about scaling over a defined range.
 
-```text
-"Maintainability matters, but which bearer and scale make it an architecture criterion here?"
-"We can optimize only a few rows; which characteristics drive optimization and which guard against loss?"
-"Architecture around a Method, local system-role kind, separate System-classification judgment, assignment, AI workflow, or built asset has trustworthiness or teachability pressure; what is the characteristic bearer and which Q-Bundle slot or ACS row is current?"
-```
+These criteria can guide construction of alternatives in C.32, work on residuals in C.32.MLAO and evaluation in C.32.ACE. The set and its rows are local records. They refer to the characteristics and their uses. Each starter pack, Q-Bundle, measurement, evaluation, candidate set and subsequent choice or decision retains its own meaning and grounds.
 
-**First-minute use slice.** A field-service operator requires continuity during replacement and prefers less service work among designs that meet this requirement. Use continuity in the permitted replacement conditions as an admission criterion and field work as a preference. Two designs can give the same downtime for each unit but different service availability when their outages can coincide. If the commission concerns one unit, retain that boundary. For each criterion identify the bearer, applicable conditions, scale or comparison, consequential limitations of any proxy, and grounds for returning to the source. A scale-amenability preference across a defined window belongs to C.31.ASAP.
-
-This pattern constructs a project architecture-characteristic criteria set for the receiving improvement or evaluation question. The optional records below can keep its bindings recoverable. Its rows can supply C.32 synthesis, C.32.MLAO residual work, C.32.ACE eval programs, and later patterns for the next questions. The named set and row records are C.32.ACS-local forms, not new `U.*` kinds; starter packs, `U.Characteristic` values, Q-Bundles, measurement methods and results, eval programs and results, candidate palettes, comparison rules, selection results, G.5 result declarations, actual publications, local choices, and architecture decisions remain separate objects.
-
-Ordinary working move: identify the bearer and scale of the characteristic, then state the decision each use of its value supports. A binding limit determines admission. A preference can use the same quantity to rank the admitted candidates. Record the uses separately when their decision rules differ.
+How will you use each value? Violating a binding limit rules out the design. Meeting it can leave other conditions open. A preference can use the same quantity to rank admitted candidates. [Separate the two uses](https://fpf.tools/C.32.ACS:4.3).
 
 The first useful result is a set of criteria with their meanings, use classes and necessary bindings. Use `ArchitectureCharacteristicCriteriaSet@Project` when a record helps:
 
@@ -171,7 +168,7 @@ Construct or reuse criteria from the project improvement question, architecture 
 
 `ArchitectureCharacteristicCriteriaSet@Project` is a C.32.ACS-local project working record: it holds criteria-row references and use classifications for improvement work. Each `draftProjectCriteriaRows` entry is another local record form, not the referenced `U.Characteristic`, Q-Bundle slot, scale, predicate, measurement result, eval program, or eval result. The set and rows create no new `U.*` kind and replace none of those objects.
 
-A characteristic matters to an architecture decision when it can admit or exclude a design, distinguish eligible designs, or protect a result at risk. The same constraint can reject every candidate examined. A 10 A limit rules out two designs that each require 12 A, even though their current demands are equal. Conversely, a fixed interface can leave only one permitted design to check. Identify the bearer, conditions and architectural dependence. A proposed change in a characteristic needs grounds in that dependence before it can count as a gain.
+A criterion can exclude a design, distinguish eligible designs or protect a result at risk. It can still matter when every candidate fails or when other constraints leave only one design to check. Identify the bearer, conditions and architectural dependence. How could changing the arrangement affect this characteristic? What else might the same change affect? Follow the consequences into use before claiming an improvement ([§5](https://fpf.tools/C.32.ACS:5)).
 
 A C.25 Q-Bundle is the structured form for a composite quality family. A scale row binds one characteristic or Q-Bundle slot to a bearer, scale form, use class, and receiving use. A row whose scale form exposes exception growth, interface variation, or another scale-sensitive characteristic remains a criterion row; a preference between architecture alternatives over a declared scale window is a separate `C.31.ASAP` claim. An architecture-characteristic eval program belongs to `C.32.ACE`; it frames evaluation of one declared row, coupled rows, Q-Bundle slots, or C.32 candidate palettes while each typed result remains under the pattern that defines and tests that result.
 
@@ -180,22 +177,24 @@ A C.25 Q-Bundle is the structured form for a composite quality family. A scale r
 Work in this order:
 
 1. Name the described holon, architecture use, and improvement cycle or one-pass eval use. Connect the receiving role and situation to a needed result, the quality that matters, the structures or binding constraints that determine it, and an observation, justified bound or existing result that can answer the criterion. Keep a Method, its description, a performed Work occurrence and the performing System distinct when choosing that bearer. For every admitted row, bind the claim scope and relevant context slices, effective reference scheme and applicable plane, with any qualification or evaluation window required by the criterion or receiving use. Preserve every declared slice selector. A proposed row can retain a missing binding as an explicit question until admission. Designate a selected A.1.1 `BoundedModelUseStructure` only when it independently changes that row's interpretation.
+
+   **Where does the limit come from?** Work back from the result needed in use. Vary what the proposed design contributes, keeping dependencies intact. Which values still allow that result with the other contributions? For a guarantee cover the promised range. Use a limiting combination only when it bounds the others. If the boundary depends on another property, keep that [relation](https://fpf.tools/C.25:4.4) in the criterion. Test both properties when a change that helps one could harm the other.
 2. Use C.32.HCS when a family starting point is needed. Directly recoverable project pressure or adequate existing criteria can supply the starting point. Source catalogues supply possible heads whose project bindings need examination.
 3. Build draft project criteria rows. There may be dozens of draft rows when broad scanning is needed, but each row must have a possible bearer, use reason, and pattern for the next question.
 4. For each source or starter head, decide whether it is one architecture characteristic, one C.25 Q-Bundle, one Q-Bundle slot, or only source vocabulary.
-5. Narrow the optimization indicators where this preserves the choice. Could alternatives agree on the retained rows and still change order under an applicable preference? Could dropping a row reverse a trade-off? Preserve those distinctions, every binding constraint and the necessary guardrails. Three to five indicators can be a starting point for discussion.
+5. Narrow the optimization indicators where this preserves the choice. Could alternatives agree on the retained rows and still change order under an applicable preference? Could dropping a row reverse a trade-off? Preserve those distinctions, every binding constraint and the necessary guardrails. When dropping several rows, repeat the comparison with earlier omissions still in force.
 6. Classify remaining admitted rows as `monitoredGuardrail` or `contextOnly`. A guardrail protects a binding condition or guards against a loss caused by optimizing another row; a context-only row helps interpretation but does not drive optimization now.
 7. Bind each admitted row to its bearer or selected structure, scale form, applicable polarity, current reading or no-reading reason and receiving use. Examine material proxy risk and protect the characteristics or constraints it could compromise. Add a source-return condition when returning to omitted source detail can change that use.
-8. Reference `C.32.ACE` only after the row exists and an eval program is needed for current characterization, candidate comparison, monitoring, or preparing inputs for `A.19.SelectorMechanism`.
+8. Which observations can answer several of these questions? Compare the effort of obtaining and renewing the evidence for the set, allowing for shared data. Keep an unanswered criterion visible if the affordable observations miss the distinction it needs. Use [C.32.ACE](https://fpf.tools/C.32.ACE:4) to develop an evaluation for the declared rows, including inputs to `A.19.SelectorMechanism`.
 9. Reopen the criteria set when the holon family changes, a B.2 whole reidentification changes the bearer, a guardrail degrades, an eval program no longer fits its use conditions, including a parity frame when the inference relies on one, or the source-currentness relation changes the acceptable trade-off.
 
 #### C.32.ACS:4.3 - Row use classes
 
-Use `optimizationIndicator` when the quantity guides a proposed change or distinguishes eligible alternatives under the current preference (§4, step 5).
+Use `optimizationIndicator` when the quantity guides a proposed change or distinguishes eligible alternatives under the current preference (§4.2, step 5).
 
 Use `monitoredGuardrail` when the row protects a binding condition or guards against a loss caused by optimizing another row. Guardrails can have readings and eval results, but they do not define the cycle's optimization direction.
 
-One quantity can serve both decisions. If the service must respond within 100 ms and faster service is preferable among qualifying designs, use one row for admission and a second for the preference, with the same applicable latency measure. A lower price cannot compensate for breaching the hard limit. Identify whether that limit applies to every request, to a specified proportion or to the declared aggregate.
+When one quantity serves both purposes, give the binding condition and the preference separate rows. Apply the limit to the unit it governs. Does it concern every use, a specified proportion of uses or an aggregate? For selection, apply the preference among qualifying designs ([§5](https://fpf.tools/C.32.ACS:5)).
 
 Use `contextOnly` when the row helps interpretation but should not drive improvement, comparison, or selection in the current cycle.
 
@@ -234,7 +233,13 @@ The row prepares improvement work. It does not carry a claim outside its declare
 
 ### C.32.ACS:5 - Worked slices
 
+**Service during replacement.** Either of two units can carry the full load. Service stops if both stop. A replacement takes one hour in both designs. In one design we can replace the units in turn and keep the other unit running throughout each replacement. In the other, opening the shared enclosure for either unit requires both to stop. If the service must continue, reject the second design even if replacement takes less work. Compare labour among the designs that qualify. For a question about one unit’s replacement time alone, that hour gives the answer ([§4.2](https://fpf.tools/C.32.ACS:4.2)).
+
 **Manufacturing cell.** If the operator must keep the cell available during setup changes and wants to reduce work per change, evaluate continuity under the permitted change and compare setup work among the designs that qualify. A further criterion belongs in the set when its outcome could change the commissioned finding or choice. C.32 can use the resulting criteria to develop fixture candidates.
+
+**Both designs draw the same current.** The cell has 10 A available. Either fixture would draw 12 A, ruling both out. What limit should a redesign meet? A second load draws 2 A. If the two draws add and can coincide at their peaks, at most 8 A remains for the fixture. If an interlock excludes any overlap, the full 10 A is available to it. Could waiting for the other load to stop interrupt the service we meant to preserve? Return to [§4.2](https://fpf.tools/C.32.ACS:4.2).
+
+**Two uses of response time.** On the specified workload the longest response time must be at most 100 ms. Among eligible designs prefer a smaller maximum. A lower price cannot compensate for a single late reply. Reuse the same maximum for two different rules ([§4.3](https://fpf.tools/C.32.ACS:4.3)). [Would every late reply rule out the design under a different promise?](https://fpf.tools/C.32.ACE:5)
 
 **Method-family architecture.** A review lead needs a method that detects affected dependent claims without repeating unrelated reading. HCS supplies evidence reuse, change reach and exception growth as possible heads. ACS prepares criteria for comparing a fixed local search with a method that follows the changed claim into its direct uses. Compare what each finds with an independently established set of affected claims, including indirect consequences. Otherwise both methods can miss the same dependency and still appear complete. The bearer is the Method; the relevant structure is the connection between source recovery and dependent-use comparison. Candidate rows concern missed dependent claims under the declared task family and effort to obtain a useful review, with preservation of correct content as a guardrail. Known defective and difficult admissible cases can support a bounded comparison; a claim about actual release effort requires observations from performed Work. Teachability remains a C.25 question when learner preparation and support matter.
 
@@ -310,15 +315,15 @@ These rows document how source practice contributes to criteria-row fields, use-
 
 | Source to inspect | Why this source is load-bearing here | Transfer into ACS | Blocked overread |
 |---|---|---|---|
-| FPF presentation *Three Prototypes, Three Errors* (in Russian, 26 March 2022) | The presentation distinguishes eval from test and requires characteristic cards, scale procedures, fair comparison, explicit indicatorization, hard constraints, optimization goals, and risk signals. | Put characteristic rows and use classes before any ACE eval program or explicit comparison. | An eval, test, dashboard, score, or hard constraint is not the architecture characteristic or project criterion by itself. |
+| Anatoly Levenchuk, *A Mistake Is Not an Alternative!* (Russian seminar, 22 March 2026), slides 3–4 and 10 | Distinguish hard limits, improvement goals and risk signals. The seminar suggests focusing on one to three goals for the cycle. | In §§4.2–4.3 separate the uses even for one quantity. Drop an indicator only after checking what its loss could conceal. | A small number of goals sets no limit on the evidence or safeguards needed. |
 | ISO/IEC 25010:2023 (`https://www.iso.org/standard/78176.html`) and SQuaRE quality-model practice | Standard source for product quality vocabulary and measurement context. | Use standards as source catalogue material that must be rebound to the described holon, bearer, scale, and use class. | A standard quality-model characteristic is not automatically an FPF project criterion, scale row, eval program, or holon ontology. |
 | Richards and Ford, `Fundamentals of Software Architecture`, 2nd ed. (`https://www.oreilly.com/library/view/fundamentals-of-software/9781098175504/`) | Practitioner treatment of architecture characteristics as criteria for success, trade-off analysis, scope, and governance. | A synthesis, optimization, measurement or governance claim that relies on a criterion requires its binding. Candidate construction can help expose which draft criterion needs further work. | A broad architecture-characteristic list is not a project criteria set. |
 | Ford, Richards, Sadalage, and Dehghani, `Software Architecture: The Hard Parts` (`https://www.oreilly.com/library/view/software-architecture-the/9781492086888/`) | Mature practitioner line for least-worst trade-offs among competing architecture characteristics. | Keep explicit protected losses; explicit comparison belongs to `A.19.CPM` when comparison is being made. | No single criterion or local gain may dominate without naming the losses it can hide. |
-| Ford, Parsons, Kua, and Sadalage, `Building Evolutionary Architectures`, 2nd ed. (`https://www.oreilly.com/library/view/building-evolutionary-architectures/9781492097532/`), `Software Architecture Metrics` (`https://www.oreilly.com/library/view/software-architecture-metrics/9781098112226/`), and `C.32.ACE` | Practitioner treatment of guided change and repeatable eval over architecture characteristics. | Restore source-side fitness-function wording as eval programs over declared ACS rows. | An eval program or metric is not a characteristic kind, project criterion, selected architecture, or decision. |
+| Ford, Parsons, Kua, and Sadalage, `Building Evolutionary Architectures`, 2nd ed. (`https://www.oreilly.com/library/view/building-evolutionary-architectures/9781492097532/`), `Software Architecture Metrics` (`https://www.oreilly.com/library/view/software-architecture-metrics/9781098112226/`), and `C.32.ACE` | Practitioner treatment of guided change and repeatable eval over architecture characteristics. | Identify what the source calls a fitness function. When evaluation is needed, use [C.32.ACE](https://fpf.tools/C.32.ACE:4) to relate the operation to the declared criterion or Q-Bundle slot. | An eval program or metric is not a characteristic kind, project criterion, selected architecture, or decision. |
 | Current FPF `C.25` and `E.13` | Local receiving law for composite quality families and proxy-for-value drift. | Keep Q-Bundle structure and proxy repair outside ACS while carrying the needed links. | A composite quality family is not one scalar row, and a convenient indicator is not the declared architecture concern. |
-| ATAM lineage and ATRAF 2025 (`https://arxiv.org/abs/2505.00688`) | Architecture-evaluation practice binds quality attributes to scenarios, trade-offs, sensitivity points, risks, and repeated refinement. | Before a criterion supports a claimed improvement or preference, establish its bearer, scale, applicable polarity, protected losses and receiving use. An exploratory draft keeps missing bindings explicit. | Scenario analysis and trade-off vocabulary do not compare or choose candidates until the receiving comparison, selection, choice, or decision pattern is being used. |
+| [ATAM](https://www.sei.cmu.edu/library/atam-method-for-architecture-evaluation/) and [ATRAF, §5.1.4](https://arxiv.org/abs/2505.00688) | Trace the effects of architectural choices in scenarios. An element with a strong effect on one quality may also affect another. | In §§4.1–4.2 follow the same change into both criteria and identify the losses to protect. | An effect in a scenario needs grounds for extension to other uses or designs. |
 
-For the role-to-result construction in §4.2, Crawley, Cameron and Selva, *System Architecture*, Global Edition (2016), chapter 11, supplies a developed systems treatment of beneficiary, operator and supplier interests, benefits, goals and constraints. **Adapt:** recover these distinct interests before selecting structure and observation. Richards and Ford, *Fundamentals of Software Architecture*, second edition (2025), chapters 4–6, supplies the software branch of structural relevance; its non-domain criterion is not generalized to all bearers. Ciceri et al., *Software Architecture Metrics*, finished May 2022 edition, chapters 7 and 10, supplies the goal/question/measure and collection-cost connection. Together these contributions support §4.1’s use-relative architecture condition; they do not establish a universal catalogue or arithmetic over ordinal preferences. Reopen the transfer when the target bearer, domain or decision cannot be represented by that connection.
+For the role-to-result construction in §4.2, Crawley, Cameron and Selva, *System Architecture*, Global Edition (2016), chapter 11, supplies a developed systems treatment of beneficiary, operator and supplier interests, benefits, goals and constraints. **Adapt:** recover these distinct interests before selecting structure and observation. Richards and Ford, *Fundamentals of Software Architecture*, second edition (2025), chapters 4–6, supplies the software branch of structural relevance; its non-domain criterion is not generalized to all bearers. In *Software Architecture Metrics* (2022), see chapters 7 and 10. In chapter 10, Michael Keeling connects goals and questions to measures and then to data. We use his comparison of signal, collection cost and reuse in §4.2, step 8. Together these contributions support §4.1’s test of relevance. They establish neither a universal catalogue nor arithmetic over ordinal preferences. Reopen the transfer when the target bearer, domain or decision cannot be represented by that connection.
 
 **Source-currentness boundary.** Use each source row only for the ACS field, use-class rule, or receiving-pattern boundary named in that row. Recheck the row when a named standard, book edition, source presentation, FPF pattern for the next question, or current architecture-evaluation line changes the transferred move. If the project wants measurement, eval-program design, comparison, selection, selected-set result declaration, actual publication, local choice, evidence, assurance, or decision use, leave ACS and open the pattern for the next question.
 

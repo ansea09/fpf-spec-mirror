@@ -6,12 +6,12 @@ section_id: "C.45:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:7 — Conformance Checklist"
-line_start: 101670
-line_end: 101678
+line_start: 110849
+line_end: 110857
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -35,7 +35,7 @@ keywords:
 
 ### C.45:7 - Conformance Checklist
 
-- Whose work and whose subsequent ability matter? What is the last choice each can still change?
+- Whose work and whose subsequent ability matter? What can each still change, and when?
 - Which situations can still look alike to each participant? What common move, inquiry or new distinction would suffice? Who could initiate it?
 - Following the familiar reading, where would the agent stop? With no reading yet, what difference can they return to and develop?
 - What will the proposed sign elicit, what will become observable and what will disappear? How can the reply still affect the work?

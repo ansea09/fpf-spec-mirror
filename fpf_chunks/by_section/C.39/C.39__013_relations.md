@@ -6,12 +6,12 @@ section_id: "C.39:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:12 — Relations"
-line_start: 90680
-line_end: 90698
+line_start: 96489
+line_end: 96508
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -38,6 +38,7 @@ C.39.QR returns work through a part, case, model or other intermediate construct
 
 C.39.MC continues a connected Method-development question after a result or changed condition. It preserves applicable qualification, composition, description and support results while returning only the affected question to its supplier. Use it when that continuation is unresolved; an adequate direct MethodDescription remains the sufficient return.
 
+- C.39.INV helps invent an operation for an effect you need. C.39.PAR helps you change how you devise methods, even before you have a new task.
 - C.39.RO constructs a reusable operation from a working case, retaining input meanings, application conditions and the reason for its result.
 - B.5.RC recovers a described construction; B.5.TU makes an available theory usable for the working question.
 - C.38 constructs comparable whole ways for one result after sufficient obtaining content is available.

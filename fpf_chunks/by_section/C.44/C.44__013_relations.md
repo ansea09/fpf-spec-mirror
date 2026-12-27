@@ -6,17 +6,18 @@ section_id: "C.44:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:12 — Relations"
-line_start: 101497
-line_end: 101502
+line_start: 110394
+line_end: 110399
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
   - "C.39.QR"
   - "C.43"
+  - "C.44.BR"
 keywords:
 ---
 

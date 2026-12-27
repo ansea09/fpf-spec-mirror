@@ -6,12 +6,12 @@ section_id: "C.11.DUA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:1 — Problem frame"
-line_start: 61511
-line_end: 61524
+line_start: 63918
+line_end: 63931
 dependencies:
   - "A.10"
   - "C.11"
@@ -20,6 +20,9 @@ dependencies:
   - "C.19.2"
   - "C.28"
   - "C.28.CM"
+  - "C.28.IE"
+  - "C.43"
+  - "C.46"
   - "D.4"
   - "E.11.PUA"
   - "E.19"
@@ -33,7 +36,7 @@ keywords:
 
 If the advice could change the very evidence you need, start [before the first question or suggestion](https://fpf.tools/C.11.DUA:4.2.2).
 
-**What would a better answer let the recipient do?** The same uncertainty can justify different amounts of work. For example, an engineer recalls a discharge limit below the incoming background level. To explain what such a limit might govern, distinguish the total level from the contribution of the operation. To publish who set this limit, look for the record of that decision. The purpose of the inquiry determines which evidence is worth seeking.
+**What would a better answer let the recipient do?** Explaining what a limit means, establishing who imposed it and advising what to do under it can call for different evidence (§5.1). The same uncertainty can justify different amounts of work.
 
 Examine the **advice, proposed criterion or rule** that calls for the work. An empirical claim may inform a choice. A recommendation proposes a course of action. An instruction may describe an operation needed to achieve the result by a particular Method. A rule or undertaking can make that operation binding for a particular participant. Establish which of these grounds apply before asking the recipient to act.
 

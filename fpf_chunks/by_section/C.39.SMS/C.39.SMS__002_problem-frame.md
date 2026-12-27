@@ -6,12 +6,12 @@ section_id: "C.39.SMS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:1 — Problem frame"
-line_start: 90707
-line_end: 90714
+line_start: 97095
+line_end: 97102
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -28,7 +28,7 @@ keywords:
 
 **Use this when** several schools appear to address the same subject and you want a method for a family of tasks. You know some of the schools. You still have to discover who else has made progress, which achievements belong together and what a practitioner could work out from them. You can also start from a practice that has spread across a community. People may know how to choose and adapt methods without remembering where they learnt to do it.
 
-**What can we learn once across schools?** A **methodological synthesis** gives practitioners a common vocabulary for the things they reason about, how to tell them apart and what relates them. It explains shared operations and, where the methods depend on each other, how one school can supply what another needs. With that explanation and each school's own premises, practitioners can derive, combine and revise methods for a family of tasks. A compact synthesis replaces several explanations they would otherwise have to learn separately. Section 5.1 applies this principle to the methods of synthesis themselves.
+**What can we learn once across schools?** In a **methodological synthesis** we put the achievements of several schools to work together. Give practitioners a common vocabulary for the things they reason about, how to tell them apart and what relates them. Recover shared operations. Find where one school can supply what another needs. With that explanation and each school’s own premises, practitioners can derive, combine and revise methods for a family of tasks. A compact synthesis replaces several explanations they would otherwise have to learn separately. Section 4 does this for methods of synthesis themselves. Section 5.1 illustrates the result.
 
 Compare known alternatives directly. C.39:4.3.3 can suffice for devising a method from known achievements. F.0.2 can settle how two accounts relate. Continue here when a discovery could change which tasks, methods or achievements belong together.
 

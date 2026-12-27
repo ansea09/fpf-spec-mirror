@@ -6,12 +6,12 @@ section_id: "A.1.CSD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:4 — Solution"
-line_start: 4398
-line_end: 4473
+line_start: 4567
+line_end: 4650
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -33,23 +33,30 @@ dependencies:
   - "C.29"
   - "C.30.ILC"
   - "D.1"
+  - "D.6"
 keywords:
 ---
 
 ### A.1.CSD:4 - Solution
 
-Discover outward from concrete possibilities, preserve the status of every relation and bearer claim, and stop at the smallest account that supports the receiving decision or investigation.
+What would it take for a System to experience the change? What would it take for you to find out? Compare the two. The same change can affect a System and make it harder to observe. Follow the connections far enough to support the decision or investigation, keeping what might happen distinct from what has happened.
 
 #### A.1.CSD:4.1 - Perform the Move
 
-1. **Identify the use.** Establish whether the recipient needs a possible consequence, a claim about what occurred, a complete register, or a decision about a property that several Systems affect. Ask which choices of boundary, model or criterion the investigator has been asked to make.
+1. **Identify the use.** Do you need a possible consequence, a finding about what happened, a complete register or a decision about a property that several Systems affect? Which choices of boundary, model or criterion are yours to make?
 2. **Set the terms of the claim.** Name the proposed or observed focus, configuration and receiving decision or investigation. Establish the place, period and criterion for including a System or treating a change as material. For a comparison, examine both configurations over the same horizon under comparable external conditions. Allow the change itself to alter demand or use. An absolute limit can be tested directly.
-3. **Generate change-producing possibilities.** Consider intended and plausible Work, realization, operation, use, maintenance, misuse, failure, recovery, adaptation, continuing change, retirement, and later conditions that matter here. These are examples of possibilities, not a lifecycle or mandatory sequence.
-4. **Trace paths and challenge the boundary.** Follow supported obtaining direct-relation occurrences separately from modal path claims. For a modal claim, name the proposed relation kind, candidate participants, conditions, support, and uncertainty. Then ask which Systems capable of bearing the stated change remain outside the current frame.
+3. **Generate possibilities.** Even when everything works as intended, what could change and how? Follow the work of making, operating, maintaining, adapting and retiring the System. Vary the use, its extent and its duration. Include misuse, failure and restoration. What effects could emerge only after successive changes or long after retirement?
+4. **Trace paths and challenge the boundary.** Follow what could change for the next System through each connection or shared resource. Then start from the places, times and activities the change could reach. Which Systems outside the account could undergo it? Work back from each to what it could encounter or lose. How could that happen? For each possible link identify the participants, relation, conditions, grounds and uncertainty. Establish actual connections separately (step 5).
+
+    Who could experience the consequences without using the System? Which users had no say in the change? Check what the account leaves out with those who bear the consequences where possible. Who else can describe the work from their side? Establish separately who may speak or act for them.
+
+    Could the criterion itself hide a consequence? Where the grounds are in question, ask [who defines success and who ought to have a say](https://fpf.tools/D.6:4.1). What would change if you used the measure or evidence another party proposes? Follow any newly relevant path, including effects over a different period. If the criterion is fixed for the present decision, give the answer under it and put any proposed revision to whoever can decide it.
+
+    **Could the change hide its own effects?** Find what must still work for someone to notice the change, pass on the finding and respond in time. Try the same conditions on those Systems (step 7). When service returns, what will the Systems need together to resume (step 8)?
 
     To choose the necessary composition scales and levels of model abstraction, keep the facts reported about a constituent fixed and vary its enclosing arrangement or use. Then keep a reported whole result fixed and vary its distribution across constituents, recipients or times. If a permitted difference changes the decision or its grounds, follow the connection, represent the difference or find a bound that covers it. Stop when the remaining distinctions cannot affect the requested conclusion. Use C.39.SA when the investigator must design this scope. A Work can enact a Method and an episteme can describe the Work. Each link supplies its own grounds for a conclusion about the System that bears a consequence.
 
-    **When replacing a tool, who could lose a choice even if today's answer stays the same?** Compare what can enter the tool with what reaches each participant in time. Which inputs would the replacement treat alike? Find the work in which that difference could matter, including later tests or revisions. Check what other means the participant has of telling the cases apart. For example, a review service may still recommend the same design but stop showing why it excluded another one. If the requirement changes, who could now recognise that the second design deserves another trial? If the investigation also asks who actually reconsidered an option, follow the earlier result into the work that used it (E.18.NET:4.7).
+    **Who could lose a choice while today's result stays the same?** Vary an input, a later use or a condition for reconsidering the decision. What would each participant need to tell apart then? Which inputs could a replacement tool treat alike that the old one distinguished? Follow that difference to the work where it could matter. Compare [what each participant could still tell apart in time](https://fpf.tools/A.6.RO:4.2) under each arrangement, including what they could learn elsewhere. [Could a change to the tool obscure a reason to reconsider](https://fpf.tools/A.1.CSD:5)? To establish who actually reconsidered an option, follow the earlier result into the work that used it (E.18.NET:4.7).
 5. **Recover relation status and holon basis.** Establish every claimed world-side relation occurrence—such as part-whole, participation, dependency, crossing, or exposure—only through its direct governor. Recover an environment from one focal System delimitation, exact external referents, supported crossing relations, and the selected use; recover a delimitation or boundary through its own FPF construction and supporting facts, retaining its kind under the direct pattern. A boundary label alone establishes no relation occurrence.
 
     Support a containing-System claim through the exact part-whole relation and construction. A context or declared scope remains a use-bounding fact and does not by itself make a world-side relation obtain. Use exact construction facts rather than a level word. Use B.2 or B.2.2 only when current facts create a real whole-reidentification question, then inspect possible bearers on both sides.
@@ -60,13 +67,15 @@ Discover outward from concrete possibilities, preserve the status of every relat
 
     Identify the property to which the criterion applies. It may concern the change for each System, a population mean or shared demand. To rule out a material change, exclude the values that count as material for that property. At a numerical threshold, specify whether equality qualifies. An estimate about a population requires its own uncertainty qualification.
 
-    To infer absence from silence, establish that every relevant occurrence would have left a recognisable signal and that the available evidence rules out those signals over the claimed extent. A file covering only voluntary reports can settle how many reports it contains. If detection is imperfect and its performance is known, the evidence may still support a bound or a probability under a stated risk criterion. Specify what the bound covers. Practical equivalence of a population mean leaves individual effects open.
+    **Who could be missing from the records?** Start with what would qualify a System, independently of what gets recorded. Under each arrangement, find the first point where such a System could drop out of view. Where coverage is in doubt, either limit the claim or compare the records with evidence that could still reveal an omission there. Could the same change defeat both sources? Resolve discrepancies or limit the claim. A count of reports can be complete even when the reports cover only part of what happened.
+
+    To infer absence from silence, take each way the change could occur. Silence rules out a possibility when a recognisable signal would necessarily have reached the investigator by the relevant time and the available evidence rules out its arrival. Could the change interrupt detection, reporting or receipt? To conclude that no change occurred, exclude every way it could have happened within the scope of the claim. For imperfect detection, establish its performance under those conditions and the uncertainty rule before using silence to estimate a probability or bound an effect. State what the bound covers. Practical equivalence of a population mean leaves individual effects open.
 8. **Establish what the effects imply together.** Keep each bearer's changed characteristic, conditions, horizon and evidence. Identify the property of the receiving whole or the shared constraint that connects several bearers. Establish which effects can coincide or accumulate in sequence, which uses overlap, and which rule or observation supports the combined result. The largest effects found separately may require incompatible conditions. A bound for the whole can suffice without enumerating every individual.
 
     If the recipient relies on a guarantee, one admissible combination in which its prescribed response fails defeats the guarantee for that arrangement. When an action remains to be chosen, ruling out the guarantee requires grounds covering every available strategy. For a positive claim about operating capability, establish that the model admits a service situation. If a choice is still open, determine what the operator can know when committing. Situations still indistinguishable at that moment must allow a common authorised action with a workable continuation as further information arrives. Evidence obtained later can establish a past event. An earlier decision may rely only on what was available then.
 
     When several participants choose separately, test each choice on what that participant can know in time. Check that their choices work together. A coordinator with all their reports might be able to choose a combination that the participants cannot arrange separately (C.27.RTA:4.4). When several participants rely on a service you plan to replace, which of them could keep working as before under the same repair (C.32.LCA:4.4.3)? Distinguish a system that may lose a capability from one you might modify to restore it.
-9. **Connect the result.** For each material claim, state whether the receiver needs a constraint, alternative, evidence-producing probe, specialist return, monitoring condition, reversible step, or explicit unresolved gap. Route a stronger claim to the pattern or practice that defines and tests it.
+9. **Connect the result.** For each material finding, what choice, obligation or investigation does it affect? If new evidence could matter, identify the choice it could change, who could still make it and by when. For [engineering consequences](https://fpf.tools/SYSE.17:4.1), which tests of the proposed use would reveal this consequence and which would miss it? Could every test pass while a condition that matters to an affected System is violated? [What should happen in the enclosing System](https://fpf.tools/SYSE.2:4.0)? Return the constraint, alternative, test, monitoring condition, reversible step or unresolved question to the relevant practice. Take any stronger claim to the method or specialist competent to establish it.
 10. **Select further inquiry by contribution and burden.** When a particular missing bearer or path could change the receiving use, apply `C.11.DUA` to what attainable observations could establish and its full preparation, access, performer, interpretation, delay, displaced work, and downside. Compare further inquiry with using the present account, retaining a constraint or alternative, or stopping.
 
     Compare feasible programmes. What could these observations establish together? Removing one can destroy the value of another even when neither alone could change the decision. Conversely two useful inquiries can compete for the same capacity or jointly miss the window. Prioritize by consequences and reversibility, keeping poorly observed sides and their original coordinates visible.

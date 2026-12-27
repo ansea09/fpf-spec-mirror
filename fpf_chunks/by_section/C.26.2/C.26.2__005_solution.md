@@ -6,12 +6,12 @@ section_id: "C.26.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:4 — Solution"
-line_start: 70769
-line_end: 70972
+line_start: 73704
+line_end: 73898
 dependencies:
   - "A.10"
   - "A.15"
@@ -37,25 +37,19 @@ Ground the reading in observed coordinated work or behavior and its evidence. Di
 Recover the enacted pattern before asking how it arose:
 
 1. Locate the participants, actions and relevant times in the available observations or records. Distinguish an observed action from a report, plan or copied statement about it.
-2. Connect the actions through the relations that support the proposed collective reading: for example, work handed between teams, jointly held releases, coordinated routing or use of a shared artifact. Preserve gaps in that connection; simultaneous traces alone may support only parallel activity.
+2. Establish which contributions depended on each other, what connected them and which commitment or result they served together. If simultaneous observations fit a parallel response just as well, retain the local findings and seek the missing connection (§4.3.1).
 3. State the narrow state claim those observations support for the declared bearer and window. A routine, command or shared stimulus may explain that same state rather than refute it. A claim about unspoken agreement, a new mechanism or durable culture needs the additional grounds that distinguish it from those explanations.
 4. Examine serious alternatives only where they change the current reading or its use. Return the supported claim, or name the missing observation or relation that prevents it. If an existing routine or subject account already answers the receiving question, use it directly.
 
 This separates two questions: what the collective was doing, and why it did so. The account need not posit an unexplained coordination residue.
 
-*What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → What could the recipient infer or do if the report lost that connection?*
+*What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → Were we ready together, and who could tell in time? → What could the recipient infer or do if the report lost that connection?*
 
 Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and, where needed, its cause or remedy (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
 
 #### C.26.2:4.1 - Minimal claim principle
 
-Preferred wording stays close to observed work:
-
-- "During window W, the incident-response organization acted consistently with a rollback-readiness posture, evidenced by release timing, escalation criteria, and shared trace use."
-- "The service mesh exhibited a coordinated throttling regime under policy P, evidenced by route changes and saturation traces."
-- "Market traces support an expectation-shift claim under probe Q, with media amplification still a rival explanation."
-
-Avoid wording that asserts a heavier claim, such as "the organization decided", "the market knows", or "the team has a distributed mind", unless another FPF pattern and evidence requirement independently support it.
+Start with the narrowest claim that would let the recipient act. Name the participants, what they did together and for how long the evidence supports it. Separate following a standing instruction, taking a decision together and responding independently to the same event. If the work fits several accounts, keep the result they all establish. To claim a decision, recover who could decide and how they exercised that authority. To claim a change in expectations, find what the participants anticipated and how you know. Compare the readings in §5 and §5.2.
 
 #### C.26.2:4.2 - Finish conditions
 
@@ -85,11 +79,19 @@ Consider these alternatives when they change the proposed claim. Explaining obse
 
 ##### C.26.2:4.3.1 - Did the next participant use the result?
 
-The two stations may have a common schedule and also check admission. Which decision, if any, used the first result? Recover the rule in force and follow the answer through dispatch and receipt. Which value did the chooser actually use, and when? Look for an applied rule branch or the grounds of an actual decision. A copied identifier can connect records while leaving use open. A result can also be used when a separate condition already settles the verdict.
+**Trace one dependence at a time.** Which choice was still open when the result reached the chooser? Follow the value from production through dispatch, receipt and interpretation to the rule actually applied or the grounds of the decision. An answer arriving after commitment cannot have informed that commitment. It may still have guided a later revision. An earlier arrival establishes opportunity only. Applying a rule to the value can establish use even if a second condition independently settles the verdict.
 
-For example, one team tests compatibility and another measures performance. A shared morning list and independent checks could yield the same afternoon list of joint successes as screening by the first team. Pick a proposal that failed compatibility. If performance testing started before the compatibility result existed, that result could not have admitted the proposal. It could still have affected a later choice. A later start alone leaves both accounts open.
+**What survived the handoff?** Start with a distinction that could change the next action. Follow how people and equipment stored it, changed its form, combined it with other results or left it out. Include what a participant could recover locally. At each transformation try two inputs requiring different uses. If the two inputs leave the recipient with the same output and the same other evidence, can the recipient still do the required work (§4.4)? A copied identifier can link the records without showing that anyone consulted the result. Conversely, an earlier decision can shape the work of a later participant who never receives the original value.
 
-A trace of the scheduler reading the result and applying the admission rule establishes use by the scheduler. The second team may receive only the filtered queue. Recover who chose the rule, who configured it and who can change it. To isolate a contribution, change the performer or the rule alone where possible. To replace both, assess the proposed pairing through to use. The new performer may need information the new rule omits (E.18.NET §4.7, B.1.5.EW §4.3).
+**Did a proposal change the plan before anyone acted on it?** Find who anticipated a consequence, who could still revise the choice and how the forecast entered that choice ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). The revision may avert the very event the warning described. To establish collective coordination, connect the participants’ contributions to that revision. Establishing who used the warning leaves open what would have happened without it.
+
+**Did the way of working change?** Recover what the participants expected to do, how they used that understanding to organise or explain the work and what they actually did. Look for a departure. Who noticed it? What did they retain, teach or revise? Follow it into the next occasion on which the old and revised ways would lead to different choices. Check which one guided the work and why. A departure can be confined to one performance. A revision can also spread before anyone updates the written rule.
+
+Trace the effects on neighbouring work. If a participant can change the order, timing or content of a handoff, which adjustments are the others relying on? Can they tell that an adjustment is needed while it is still possible? A local improvement can remove a recipient’s opportunity to act. To claim that a group can absorb the change, show how the participants can continue together on what each can tell in time (§§4.7, 5.1).
+
+**What would changing the performer or the rule contribute?** Identify who chose, configured, applied and could revise the rule. Compare performers under the same rule where possible. Compare rules with the same performer. Hold the relevant starting conditions and receiving demand fixed ([E.18.NET §4.7](https://fpf.tools/E.18.NET:4.7), [B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). These comparisons isolate different changes. If a pairing is impossible, record why. Use [causal grounds](https://fpf.tools/C.28.CM:4.4) before attributing an observed difference to the change.
+
+If both are to change, follow the **proposed pairing** through to use. The new performer may need information the new rule omits. On one additive scale, subtract the old rule’s result from the new rule’s result for each performer. Take the change for the new performer minus the change for the original performer. A nonzero difference means that the gain or loss from changing the rule depends on the performer. To recover the joint result, add this difference to the original result and both gains measured separately from the original pairing. This calculation requires all four comparable results or grounds that determine them. To decide whether the new pairing itself suffices, a direct test of it against the demand can be enough (§5.1).
 
 **If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
 
@@ -103,7 +105,7 @@ To establish a loss in export, identify
 - what would have counted as faithful enough for the current decision;
 - what state, coordination, evidence path, timing, role alignment, option structure, survivor relation, or use limit was lost.
 
-Two admissible histories indistinguishable to the recipient given the report and other available information and requiring incompatible decisions establish its insufficiency for this use. A cause or remedy requires further grounds. Where could timing, role, measurement, translation or a change in state account for the loss? Could a different report, observation or window preserve the missing distinction?
+First check that at least one history fits the records. To test what the recipient can recover, try to reconstruct the claimed relation from the report and what else the recipient can use together by the deadline. Could it hold in one compatible history and fail in another? If so, find what distinguished the histories before export. If the source already left that question open, seek a better observation. If the recipient needs only an action, check for one feasible response across the entire group of histories still possible ([C.22 §5.2](https://fpf.tools/C.22:5.2)). Two histories indistinguishable at that point requiring incompatible actions suffice to refute the report’s adequacy. Even when each pair permits a common response, the whole group may lack one. Trace any loss back through the timing, roles, measurement, translation and changes of state before prescribing a remedy. Could a different message, observation or window preserve the distinction? Check that the sender can make it in time and may disclose it.
 
 #### C.26.2:4.5 - Compound-state decomposition card
 
@@ -128,20 +130,14 @@ The useful state claim retains the collective bearer and boundary, the observed 
 
 Read the timing condition from the decision. Some decisions combine separately completed checks. For an ordered handoff, follow the same item from completion by one part to receipt by the next. For joint readiness, identify the required instant or period. A single observation can establish the joint state at an instant. Observations made at different times can also suffice when other evidence establishes the necessary overlap. One verified interruption during a period of required continuous readiness defeats that claim. When every history compatible with the observations satisfies the specified timing condition, accept it. When every such history violates it, report failure. When some satisfy it and others do not, retain the local readings and leave joint readiness open. If the observations conflict so that no history fits them, resolve that conflict before using them together.
 
-This pattern is useful because many work states are enacted before they are articulable. For example:
-
-- A team may behave as if a release freeze exists before any single person states it cleanly.
-- A service mesh may exhibit one routing posture before any one dashboard carries the whole situation.
-- A market may shift expectations before any one survey faithfully exports the shift.
-
-These enacted patterns can support bounded state claims. The carrier remains distinct from the state.
+A group may act together before any participant describes what it is doing. Start with the work even when the description arrives later. To carry a conclusion from the first window into the next, identify what had to persist, what could disrupt it and what evidence covers the gap (§5).
 
 #### C.26.2:4.7 - Operational evidence sequence
 
 1. Name the collective bearer as a declared `U.System` and state its boundary; a bare social label does not establish that System.
 2. Name the coordinated work, behavior, or trace pattern being read: actions, routines, commitments, role-work, service behavior, market participant traces, artifacts, or timing. For a particular dated Work claim, use the `A.15` alignment route through `A.13` and independent `A.15.1` admission; add `F.6` only when the receiving use needs precise assignment-bound attribution through the same obtaining assignment.
 3. Identify the observations or records and what each supports. Use `A.10` when a replayable source-to-use account is needed; the empirical claim always retains its required support.
-4. State the time window and any serious alternative that changes the reading. Add persistence support, decay/refresh conditions and reprobe cost only when they affect the claim or receiving action, following :4.11. When considering another observation, weigh what it could add against its effects on participants and on the evidence. For example, a quick follow-up in a small team could reveal who gave a response or change what participants report next.
+4. State the time window and any serious alternative that changes the reading. Add persistence support, decay/refresh conditions and reprobe cost only when they affect the claim or receiving action, following :4.11. When considering another observation, weigh what it could add against its effects on participants and on the evidence. Could asking reveal who contributed or change what anyone will do or report next?
 5. Connect the observed actions under the declared bearer and formulate the smallest supported collective-state claim. Keep its causal explanation distinct; a supported routine or command may explain that state.
 6. When an attempted export carries the claim, state its fidelity criterion and loss. Otherwise retain the supported local reading.
 7. State the supported use and any material limitation. Name another subject question only when it remains needed.
@@ -149,11 +145,13 @@ These enacted patterns can support bounded state claims. The carrier remains dis
 
 Return the supported distributed-state reading and its necessary qualifications, or the gap that prevents it. A useful result may preserve only observations or a narrower trace-population claim when collective-system identity or coordinated organization remains unestablished.
 
-For this incident define rollback readiness as a hold, support rerouting and a rollback prepared for the held version, all in force together.
+**Were the participants ready together?** Establish that some history fits the evidence (§4.6). Identify the conditions required for the same work and the evidence for the periods when each held. Intersect those periods, accounting for endpoint conventions. Any common instant suffices for momentary readiness. For a required duration, find an uninterrupted common interval that long. A gap in the evidence can leave readiness open. If the timing is uncertain, check whether the necessary overlap occurs in every compatible history. This can establish that there was an overlap without locating an instant common to all histories.
 
-> At time t in W the logs confirm that the hold and rerouting were active and the rollback for the held version was ready. The execution records link all three to the same incident instruction. The survey asks only whether each happened during W. The same answers would fit preparation after the hold ended.
+**Could they tell in time?** For each history that fits the record, go back to the person who could start the joint work. At each opportunity recover what they knew then. Restore any alternatives they could rule out only later. Would an instruction then have reached everyone in time for the work in every situation they still had to allow for? A record compiled afterwards can establish overlap even if nobody could have identified a usable occasion. To [arrange a start next time](https://fpf.tools/C.27.RTA:4.4), repeat the comparison for the courses the new arrangement must handle and the evidence it will supply. Did someone else have the missing observation by then? [Could an earlier message have sufficed](https://fpf.tools/C.44:4.2), and what would sending it have taken away from the work? To establish actual use, follow the instruction into the work (§4.3.1).
 
-The records support coordination and readiness at that moment. The survey alone leaves coincidence open. To advise on later triage, establish which of those conditions will still hold.
+For a finite set of opportunities, suppose one participant who remembers earlier observations can start once or wait, and waiting for the next observation leaves a known set of possible courses. At each opportunity consider all courses still possible **then**, including those a later record rules out. Can one permitted instruction start the work in time on all of them? Account for delivery, preparation and the duration required after the start.
+
+If the only choices before starting are to wait or to start, start at the first such opportunity. For a guarantee that the work can begin, every possible course of waiting must reach such an opportunity. Otherwise any rule serving that course would have to act where some course still indistinguishable would defeat it. Earlier decisions to wait would also have been the same there. The first safe start suffices when starting once fulfils the demand and no further choice among starts matters. If a choice of how to prepare, ask or wait affects later opportunities, [compare the continuations](https://fpf.tools/C.26.3.OR:4.7). For a missing opportunity in an incident record see §5.
 
 #### C.26.2:4.8 - Well-formed EDSE record
 
@@ -178,7 +176,7 @@ EnactedDistributedStateEvidence(
 )
 ```
 
-The syntax is illustrative. A decision-use record retains the distinctions on which its supported claim or action depends. For an explicitly momentary, local use, follow :4.11 and omit persistence, decay, or reprobe-cost detail when those values cannot change the claim or action.
+A decision-use record retains the distinctions on which its supported claim or action depends. For an explicitly momentary, local use, follow :4.11 and omit persistence, decay, or reprobe-cost detail when those values cannot change the claim or action.
 
 Well-formedness constraints:
 
@@ -200,18 +198,11 @@ The pattern keeps four objects separate:
 | Probe / approximation | The survey, dashboard query, interview, trace query, report request, metric, or publication act that frames the state reading. |
 | Distributed-state reading | The minimal `U.Episteme` claim inferred from coordinated work or behavior under carriers, window, rivals, and export limits. |
 
-A survey operation probes; its response records carry outputs. A policy claim can explain an observed routine, while a publication of that policy carries its text. A dashboard can display evidence and act as an instrument in a behavior-changing probe. In each case, recover the operation, content and carrier used; none is automatically a faithful representation of the collective state.
+Follow the use of the same object in each role. A record of a rule can guide action and become evidence about what someone saw. Establish separately whether the rule was applied and what effects followed. When the inquiry itself could have changed the answer, [reconstruct the operation](https://fpf.tools/C.26.1:4.4).
 
 #### C.26.2:4.10 - Case bank and near misses
 
-| Case | Supported C.26.2 reading | Near miss or neighboring-pattern handoff |
-| --- | --- | --- |
-| Incident release freeze | Teams stop releases, prepare rollback evidence, redirect support work and change escalation. | A clear command can explain the freeze. It changes what may be inferred about spontaneous agreement, not whether the observed freeze occurred. |
-| Service-mesh throttling regime | Route changes, saturation traces, retry patterns and on-call routines show a coordinated throttling state under policy P. | A controller rule may adequately explain the same state; reuse that account when it answers the receiving question. |
-| Market expectation shift | Pricing, support inquiries, partner messages and risk notes move together after a public signal. | A shared stimulus can account for parallel movement without establishing changed expectations or coordination among participants. Preserve only the supported claim and the bearer's established kind. |
-| Team "already decided" posture | Backlog changes, review comments and assignments can establish what the team is doing. The same pattern may follow a standing rule or a newly adopted decision. | For a claim about the practice, use the traces covering it. For a claim that the team made a decision, establish who could decide and what they did, or leave that history open. |
-| Survey of culture | Survey answers conflict, but work traces show a stable escalation habit. | Treat the survey as a probe and state any export loss in its answers; do not make those answers the state itself. |
-| Dashboard-following organization | Teams coordinate around the public metric after it becomes visible. | The induced pattern can still be an enacted-state claim. Use `C.26.1` when the metric's output is being taken to describe an unaffected state. |
+**Which rival account would change the next action?** Try to reproduce the observations without the proposed connection. Then keep the connection but change the explanation. A reading can survive the second test even when the explanation fails. If rival accounts differ only after a condition changes, seek that occasion before advising a change of practice. In [the cases in §5.2](https://fpf.tools/C.26.2:5.2), compare what you could report immediately with what you would need to establish separately.
 
 #### C.26.2:4.11 - Evidence posture and confidence
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.29 — Mathematical Lens Use"
-line_start: 73528
-line_end: 74508
+line_start: 77293
+line_end: 78277
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -149,13 +149,13 @@ Its Solution constructs a transferable consequence, a justified bound or a speci
 
 The needed answer is identified, but the available representation and operations do not yet explain how to obtain it. Use **C.29.2 - Computational Formulation** to select the distinctions retained in computational state, construct a procedure or solver formulation, establish the claimed result and estimate the cost that matters to its use.
 
-Translate the required distinctions into operations on encoded inputs. Which answers are still obtainable with the representation and resources at hand? If two inputs require incompatible answers, check where they must remain distinguishable. Change the encoding or the procedure there (§4.1.3 for execution).
+**Work back from the required effect.** For each possible situation, find the answers that would serve. An encoding may give the same value to several situations. With no further information, a rule using that value alone must return one answer acceptable in *all* of them. Intersect their sets of acceptable answers ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4)). An empty intersection locates a loss even when every pair has an answer in common. Separate enough cases to restore a choice, or arrange to obtain the missing distinction before it matters. A common answer at each value settles what the information permits. We still need an affordable way to compute it.
 
 ##### C.29:4.1.3 - Realize the computation and read its result
 
 A computation is available, but how a concrete system performs it is unsettled. Use **C.29.3 - Computational Realization** to connect input preparation, system actions and result interpretation, then compare the required result with the interpreted execution. For a design calculation, the comparison uses the supplied system model; a claim about an actual run uses its observations.
 
-Follow those distinctions through preparation, operation and readout. If the command field is too narrow, rescale at both ends within tolerance or split the command where the actions compose (C.29.3 §5.1). If the required travel exceeds a physical limit, change the arrangement or the plan. If the representation itself loses a required choice, return to C.29.2. For a correction to the physical account or mathematical question use B.5.MPC.
+For each available instruction, follow preparation, execution and readout in each situation it could face. To guarantee the effect, keep the instruction in a situation only if it can be executed there and every admitted execution gives an acceptable result. Use these sets of instructions in §4.1.2. If a situation has none, a finer description of that situation alone cannot help. Can the device produce the effect even with the correct command? If a physical limit rules it out, change the arrangement or the plan. If the representation loses an attainable choice, return to [C.29.2](https://fpf.tools/C.29.2). If every situation offers a choice but the choices have no common member, look for information the executor could obtain in time ([B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3)). A new way to act can also restore a common choice. A narrow command field may allow rescaling at both ends within tolerance or splitting a command where the actions compose (C.29.3 §5.1).
 
 #### C.29:4.2 - Mathematical Lens Use Principle
 
@@ -464,7 +464,7 @@ State the declared lens use in `declaredLensUse` and its stopping or return boun
 
 ##### C.29:4.4.2 - From lens to local action
 
-Use the mathematical consequence where the recipient needs it. For example, on a line where every job visits the same station, derive a throughput limit from that station’s maximum service rate. Attaining that rate requires compatible flow elsewhere. To schedule successive jobs in a given order on an unblocked line with no other constraints, carry forward each station’s next free time and start each job when both job and station are available. For actual deliveries, a complete record of arrivals may settle the count directly. Bring missing subject results back from :4.4.6.
+**What must a model of proposed work retain?** Start with the quantity that would settle the choice. A sustained rate depends on how much work each completion requires from each shared resource. For each resource, obtain a lower bound on its average use per completion at the required mix. Over a long run with bounded initial work in progress, multiply the proposed rate by that bound. Compare the product with an upper bound on the supply per unit time. If demand still exceeds supply, the rate is impossible. Meeting each bound leaves open whether the resources can be used together. For a deadline, derive the completion times from what must be ready together at each start, including the availability of the resources left by preceding work. Count the completions by the deadline. A change that brings a completion forward can leave the sustained rate unchanged (§4.4). For an actual count, a complete record of completions may suffice. See §4.4.6 for the additional grounds each use needs.
 
 **Which contributions can I recover, construct or commit?** For an additive result, fix a contribution and ask whether the rest can supply the difference. Given the total, [recover the possible contributions](https://fpf.tools/C.29.1:4.4.1.2). To produce it, [construct a selection that attains it](https://fpf.tools/C.29.2:4.3.1). To start before the required total arrives, [keep first actions that leave every required difference attainable](https://fpf.tools/C.29.3:4.3.1). If the first action changes what can follow, derive the remaining choices from that action.
 
@@ -612,7 +612,11 @@ Use the evidence appropriate to the claim. Verification checks whether the equat
 
 Recover known failures and counterexamples relevant to the proposed use, and perform the failure or robustness examination that use requires. Where no counterexample is known, do not manufacture one or treat its absence as validation.
 
-To evaluate a probabilistic prediction, choose a scoring rule appropriate to its forecast form. Use a proper rule when the score should favor reporting the assessed distribution without distortion in expectation. The Brier loss for binary events and logarithmic scores for predictive densities are examples. State which direction is better and compare forecasts against the same observations. [Gneiting and Raftery (2007)](https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf) explain these scoring choices.
+**What outcome was the forecast about?** Identify the plan and the response to the forecast assumed in the prediction. Compare forecasts for the same target against observations that represent that target. Choose a proper scoring rule to reward honest probability assessments in expectation under a fixed outcome law. State which direction is better. [Gneiting and Raftery (2007)](https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf) cover logarithmic scores for predictive densities and quadratic scores for probabilities.
+
+For a binary event with probability `q`, the expected Brier loss for a report `p` is `q(1 − p)² + (1 − q)p² = (p − q)² + q(1 − q)`. A smaller loss is better. At fixed `q`, reporting `q` minimizes it. When people act on the report, replace `q` by the probability `q(p)` after that response. Now even the second term can change with the report. At an interior point where `p = q(p)` and the response is differentiable, the slope of expected loss is `(1 − 2p)q′(p)`. If it is nonzero and nearby reports on both sides are allowed, one of them has lower expected loss. See [Oesterheld et al. (2023), §§2–3](https://proceedings.mlr.press/v216/oesterheld23a/oesterheld23a.pdf#page=2) for the distinction between a self-consistent forecast and a score-maximizing one.
+
+A warning about the original plan may lead to its revision ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). To check that forecast, look for comparable work carried out under the original conditions. If only certain plans survive a warning, account for that selection or bound the missing outcomes (C.28 §4.4). The revised plan supplies observations under different conditions. To evaluate the warning as a way of managing work, compare the consequences of the two ways of planning, including proposals dropped before execution ([C.28 §4.3](https://fpf.tools/C.28:4.3)).
 
 ```text
 MathLensUse.LearnedLensOverlay@Context :=

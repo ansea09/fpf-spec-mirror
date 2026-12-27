@@ -6,12 +6,12 @@ section_id: "C.17:10"
 section_title: "Manager quick start"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__012_manager-quick-start.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:10 — Manager quick start"
-line_start: 64699
-line_end: 64721
+line_start: 67356
+line_end: 67378
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,7 +55,7 @@ keywords:
 2. State the smallest supported difference and consequence; stop if that answers the question.
 3. When numbers matter, select the space and specification and build each coordinate through C.16 or C.2.1.
 4. For a comparison of profiles, apply the declared eligibility and dominance rules. Preserve open comparisons and established incomparability. For a single collection, report the set reading the question needs. For a change in that reading, identify the collections the change relates and compare them under the declared policy (§5.1).
-5. If the evaluation exposes a missing alternative, check whether you can recover it from earlier work. If you still need to produce it, apply the relevant generation Method or develop a variation with `C.40`. Use `C.18` for generation and retention claims, `C.19` for pool policy, `G.5` for a selector-facing declaration and `C.11` for a choice. Pass on the results each use requires.
+5. **Where could a missing alternative come from?** Identify the requirements that no assessed candidate met together. For each one, look for a prior attempt that met it. Did that result fail another requirement or disappear before evaluation? Recover the grounds for exclusion. Where two attempts supply different parts of what is wanted, try combining them. If one would undo an effect needed in the other, find the interfering action and check whether the effect could be used earlier ([C.39.INV §4.4](https://fpf.tools/C.39.INV:4.4)). Use C.40 for developing a variation, C.18 for generation and retention claims, C.19 for pool policy, G.5 for a selector-facing declaration and C.11 for a choice.
 
 #### C.17:10.1 - Optional one-page comparison brief
 

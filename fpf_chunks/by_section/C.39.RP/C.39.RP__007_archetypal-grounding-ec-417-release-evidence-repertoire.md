@@ -6,12 +6,12 @@ section_id: "C.39.RP:5"
 section_title: "Archetypal Grounding — EC-417 Release-Evidence Repertoire"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__007_archetypal-grounding-ec-417-release-evidence-repertoire.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:5 — Archetypal Grounding — EC-417 Release-Evidence Repertoire"
-line_start: 93311
-line_end: 93350
+line_start: 100309
+line_end: 100356
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -39,6 +39,14 @@ The resulting relevance criterion is narrow: an entry must contribute to verific
 | `C-AI-Trace-Review`, human-governed candidate Method account | AI trace prompt `ATP-2`, confidentiality rule, human-decision record set `HDR-TraceAcceptReject-17`, and decision-result set `RES-TraceAcceptReject-17` | `ATP-2` contributes prompt-and-guard description content to the candidate account; `HDR-TraceAcceptReject-17` evidences the bounded human Work set `W-TraceAcceptReject-17` performed by `TraceReviewer-17`, with the A.13 assignment basis and independent A.15.1 Work admission established for those occurrences, and links each occurrence to its corresponding result in `RES-TraceAcceptReject-17`; the candidate account is documented as derived from `ATP-2`, `HDR-TraceAcceptReject-17`, and `RES-TraceAcceptReject-17`; the AI provider remains a separate System | no evidence of autonomous authority, effectiveness, or transfer outside the named information boundary; none of these relations establishes Method identity, family membership, causation, superiority, applicability, or composition |
 
 For the `D-21` through `D0` use window, the project relies on the contributions and conditions in the table.
+
+**Could the release team start (§4.1)?** Try using just the instructions that concern signed evidence. Suppose the approval service needs the number of the revision to be signed. The proposed reconciliation instruction tells the team to take that number from the signed approval. Even if each document refers to the other, the team still has no way to obtain the first number. The integration record identifies the revision actually used. Can the supplier identify the revision to be signed from that record under the agreement? If so, add the lookup, the correspondence on which it relies and the condition for using it. If the supplier can sign a different revision, the team still has to compare the two. The lookup alone cannot settle release.
+
+**Which entries can we offer together?** Now take one step in that comparison. Assume both records are present and each names a unique revision. The supplier can prepare an extract with both revision numbers (N), with both authenticated references to the underlying files (F), or with both kinds of identification (B). A number check needs the numbers and a file check needs the references. Each check can use B. There is no way to recover one kind of identification from the other in time. Suppose these are the only alternatives, and either check with the required inputs settles the same question about the two records.
+
+One heading offering free choice from both lists would allow the number check with F. Two headings suffice to offer every working pair. List N and B with the number check, F and B with the file check. The supplier and checker must know which heading governs before choosing independently.
+
+Suppose instead the supplier has already chosen an extract. The checker has to reserve the means for a check before receiving the extract. Only a timely, reliable message from the supplier can guide that decision. Either check can be reserved in time. To leave the checker every supported choice, the supplier needs three messages. N permits only the number check, F only the file check, and B both. To secure any one suitable check, two messages suffice. Tell the checker to reserve the number check for N or B and the file check for F. N and F have no common check. If the supplier must prepare a single extract before learning which check the recipient will insist on, only B works. These comparisons concern uses of records. They establish no new Method identity.
 
 If a new export or edition changes only their layout while the relied-on claims, configuration, access and use remain the same, retain the repertoire without a new search, trial or renewal record.
 

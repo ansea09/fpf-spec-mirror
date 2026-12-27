@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:intro — Intro"
-line_start: 84148
-line_end: 84156
+line_start: 88581
+line_end: 88589
 dependencies:
   - "A.10"
   - "A.12"
@@ -43,6 +43,12 @@ dependencies:
   - "G.5"
   - "U.Structure"
 keywords:
+  - "Conway’s law"
+  - "architecture influence"
+  - "correspondence"
+  - "design organization"
+  - "mirroring"
+  - "qualified pair"
 ---
 
 ## C.32.CONWAY - Architecture-Influence and Transformed-Architecture Correspondence
@@ -51,6 +57,6 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 > **Tech-name:** `Architecture-Influence and Transformed-Architecture Correspondence`
-> **Plain cue:** compare an architecture that influences the change with the architecture being changed
+> **Plain cue:** Conway’s law. Do module boundaries follow our teams? Which designs could we be overlooking? Who would need to work together to explore them?
 > **Lineage and search cue only:** Transformer and Transformed Architecture Correspondence
 

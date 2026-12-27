@@ -6,12 +6,12 @@ section_id: "A.1.CSD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__009_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:7 — Conformance Checklist"
-line_start: 4528
-line_end: 4544
+line_start: 4711
+line_end: 4727
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -33,6 +33,7 @@ dependencies:
   - "C.29"
   - "C.30.ILC"
   - "D.1"
+  - "D.6"
 keywords:
 ---
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.5.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
-line_start: 59822
-line_end: 59973
+line_start: 62167
+line_end: 62320
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -51,7 +51,7 @@ keywords:
 
 Teams need a quick answer to a planning question: is this local kind intended as a curated instance-like cohort, a behavioral pattern, a formal invariant-bearing kind, or a kind considered up to structural equivalence? The answer can guide where declaration rigor and assurance effort are likely to pay off. An ordinary description of those planning needs is sufficient when a shared tag adds no useful distinction.
 
-**K0–K3 describe the intended treatment of a kind.** To compare models on L0–L4, fix the question and interpretation ([B.5.MR §4.3](https://fpf.tools/B.5.MR:4.3)). Suppose one-day and three-day schedules both satisfy a service policy. A revised model keeps the earlier commitments and limits the interval to at most two days. If the one-day schedule is still feasible, the three-day schedule shows which previously possible answer the model excludes. The kind of service order can keep the same K tag throughout.
+**K0–K3 describe the intended treatment of a kind.** For L0–L4, compare what the models let you conclude about a fixed question under a shared interpretation ([B.5.MR §4.3](https://fpf.tools/B.5.MR:4.3)). A consistent revision that retains all earlier constraints and excludes a previously admissible answer narrows the possible answers. The same kind with the same K tag may occur in both models.
 
 ### C.3.5:2 - Orthogonality and rationale
 
@@ -101,7 +101,9 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** A class whose candidate identity matters beyond the declared structure is not K3.
 
-**Planning.** For a use that relies on equivalence, make the equivalence witnesses explicit and establish receiver acceptance. If the recipient must continue a construction, does each permitted change have a permitted counterpart with the required result? Check both directions for interchangeable representatives. High `CL^k` is justified only when the obtaining bridge and its assertion demonstrate preservation of the relevant equivalence structure.
+**Planning.** State which structure a correspondence must preserve. Show the correspondence and establish that the recipient accepts it for this use. Does the membership verdict survive the substitution? If the use also depends on particular conditions of the criterion, check each of those separately. A changed condition can leave the verdict intact. High `CL^k` requires grounds that the obtaining bridge preserves the relevant equivalence structure.
+
+**Will the recipient keep working on the result?** Recover the permitted operations on each representative. Include which parts the agent can select and change. Match each permitted choice to one that leaves corresponding results **with the rights and means for the next choice**. Can the agent identify and carry out a matching choice with the information available then? Before cases can be distinguished, one choice must work across them. If every step preserves the correspondence on these terms, repeat the match to carry across any finite sequence. For interchangeability check both directions on the same corresponding pairs. If a match fails, identify the property or permission on which it turned. Require that too in choosing a representative, restore the option separately or limit what the substitution promises. A fixed goal may still be reachable. For the case where the agent chooses the operation but cannot select its result, see [C.40 §4.12.1](https://fpf.tools/C.40:4.12.1).
 
 ### C.3.5:4 - Manager heuristics (informative)
 

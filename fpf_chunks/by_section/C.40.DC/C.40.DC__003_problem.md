@@ -6,12 +6,12 @@ section_id: "C.40.DC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:2 — Problem"
-line_start: 97470
-line_end: 97477
+line_start: 105085
+line_end: 105088
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,9 +25,5 @@ keywords:
 
 ### C.40.DC:2 - Problem
 
-A direction can sound concrete because it names a product, course, Method, or person. Yet the proposed intervention may address only one fragment of what makes the later contribution possible. Training alone does not establish access; naming a model does not establish evaluation or receiving-holder support; a provider offer does not establish a usable result or a continuing arrangement.
-
-Another failure compares fragments under different assumptions. One direction includes feedback and transition time while another is credited with its advertised benefit alone. A path compares every later step with today's baseline, hiding the configuration and costs that earlier steps create. “Learn this pattern” supplies no usable next development step when neither its complete contribution nor representative use is recoverable.
-
-The practitioner needs possible configurations that expose what changes, what must support the change, what may worsen, and what remains to be established before reliance.
+A decision about development can go wrong twice. First we attribute to a performer what others made possible, or blame the performer for what nobody could do there. Then we compare the full cost of repairing one arrangement with the advertised benefit of one ingredient of another. How do we build alternatives that reveal what each would take?
 

@@ -6,12 +6,12 @@ section_id: "C.32.ACS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:1 — Problem frame"
-line_start: 83645
-line_end: 83734
+line_start: 88046
+line_end: 88132
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -49,23 +49,20 @@ keywords:
 
 ### C.32.ACS:1 - Problem frame
 
-Use this pattern when a project needs to decide which characteristics of a proposed architecture can rule it out, which distinguish the qualifying choices, and what an improvement must preserve. The resulting criteria guide development and comparison of candidates and later evaluation.
+Use this pattern to decide which characteristics can rule out a proposed architecture, which distinguish the qualifying designs and what an improvement must preserve. An architect can start with a broad quality name or a specific difficulty in use.
 
-Primary working reader: an architect or architecture-responsible practitioner turning broad quality names into project criteria rows for the next improvement cycle.
+* “Can we replace each unit on its own and still lose the service?” ([§5](https://fpf.tools/C.32.ACS:5))
+* “Maintainability matters. Whose work would change if we moved this interface?”
+* “We can optimise only a few indicators. Which losses do we still have to watch for?”
+* “Does teachability concern the Method or its description? What do the results of a particular class tell us?”
+* “Can I trust the answer from this AI workflow? Which properties must hold together?”
+* “Can a change of assignment leave the same role in place but break continuity?”
 
-Typical entry phrases:
+**First move.** Name the subject of each criterion and [work back from the result needed](https://fpf.tools/C.32.ACS:4.2). What must hold for one part? What depends on how the parts work together? If only the part is in question, keep that scope. Identify the conditions, scale or comparison, what a proxy could miss and when to return to the source. Use C.31.ASAP for a preference about scaling over a defined range.
 
-```text
-"Maintainability matters, but which bearer and scale make it an architecture criterion here?"
-"We can optimize only a few rows; which characteristics drive optimization and which guard against loss?"
-"Architecture around a Method, local system-role kind, separate System-classification judgment, assignment, AI workflow, or built asset has trustworthiness or teachability pressure; what is the characteristic bearer and which Q-Bundle slot or ACS row is current?"
-```
+These criteria can guide construction of alternatives in C.32, work on residuals in C.32.MLAO and evaluation in C.32.ACE. The set and its rows are local records. They refer to the characteristics and their uses. Each starter pack, Q-Bundle, measurement, evaluation, candidate set and subsequent choice or decision retains its own meaning and grounds.
 
-**First-minute use slice.** A field-service operator requires continuity during replacement and prefers less service work among designs that meet this requirement. Use continuity in the permitted replacement conditions as an admission criterion and field work as a preference. Two designs can give the same downtime for each unit but different service availability when their outages can coincide. If the commission concerns one unit, retain that boundary. For each criterion identify the bearer, applicable conditions, scale or comparison, consequential limitations of any proxy, and grounds for returning to the source. A scale-amenability preference across a defined window belongs to C.31.ASAP.
-
-This pattern constructs a project architecture-characteristic criteria set for the receiving improvement or evaluation question. The optional records below can keep its bindings recoverable. Its rows can supply C.32 synthesis, C.32.MLAO residual work, C.32.ACE eval programs, and later patterns for the next questions. The named set and row records are C.32.ACS-local forms, not new `U.*` kinds; starter packs, `U.Characteristic` values, Q-Bundles, measurement methods and results, eval programs and results, candidate palettes, comparison rules, selection results, G.5 result declarations, actual publications, local choices, and architecture decisions remain separate objects.
-
-Ordinary working move: identify the bearer and scale of the characteristic, then state the decision each use of its value supports. A binding limit determines admission. A preference can use the same quantity to rank the admitted candidates. Record the uses separately when their decision rules differ.
+How will you use each value? Violating a binding limit rules out the design. Meeting it can leave other conditions open. A preference can use the same quantity to rank admitted candidates. [Separate the two uses](https://fpf.tools/C.32.ACS:4.3).
 
 The first useful result is a set of criteria with their meanings, use classes and necessary bindings. Use `ArchitectureCharacteristicCriteriaSet@Project` when a record helps:
 

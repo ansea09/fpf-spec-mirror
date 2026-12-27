@@ -6,12 +6,12 @@ section_id: "C.26.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:4 — Solution"
-line_start: 70457
-line_end: 70639
+line_start: 73365
+line_end: 73532
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -79,19 +79,13 @@ Give the supported interpretation or the gap. A change of procedure or further i
 
 #### C.26.1:4.3 - Probe-coupled context-cut worked use slice
 
-In this workshop suppose that comparing recovery paths leads the teams to adopt a new escalation rule. What can a participant infer about their earlier practice?
+Use the [workshop in §5](https://fpf.tools/C.26.1:5) to see why an accurate final map can leave a question about earlier practice open.
 
-Ask whether the bounded-context cut was only discovered or whether the interaction changed alignment, ownership, vocabulary, export validity, or viability. Examine the workshop, dashboard use, API extraction, bridge use, split, merge, or orchestration involved.
+**What did the inquiry itself settle?** Start with an action that depends on the boundary. For each participant recover who could decide, which local distinctions the action used and what crossed the boundary. Work back to the first proposal or question that could have changed the answer. Recover what people could do and what they actually did before that point.
 
-| Slice field | Example content |
-| --- | --- |
-| Case | A product organization considers splitting payment handling out of a checkout bounded context after repeated payment-failure incidents. |
-| Ordinary DDD finding | Checkout and Payment use different local meanings for `Order.status`, `PaymentFailure`, and `Retryable`; an ordinary `F.9` bridge is needed. |
-| Probe / intervention | The event-storming workshop starts from payment-failure dashboards and asks teams to place incidents by owner, customer impact, and recovery path. |
-| Post-probe reading | Product, Support, and Payment start treating payment failure as a customer-risk gate, not only a technical retry condition. |
-| Subsequent observations | After agreement, incident labels are reclassified, escalation changes, backlog priority changes, and the dashboard query is rewritten. |
-| Export loss | Copying `PaymentFailure = customer risk` into both contexts loses the difference between retryable technical failure, promise breach, and support escalation trigger. |
-| Decision output | The agreement supports the new rule. Earlier agreement and the cause of later changes need separate grounds. Recover the separate local senses and their `F.9` correspondence/loss before export. Assess the proposed split and escalation promise under their ordinary design and authority grounds; the probe effect alone does not select or authorize them. |
+Compare the earlier work with the proposed division, the agreement in force and its later use. A map can record an agreement made while drawing it. Check who could bind whom and for which decisions. To establish earlier agreement look for earlier grounds. To establish a change in the work follow the first affected decision through to its consequences.
+
+Before carrying a term across the boundary, compare the actions that its local meanings permit. Which cases treated alike in the export must the recipient still distinguish? Recover their correspondence in F.9. If the distinction has disappeared, restrict the use, restore it or change the proposed arrangement. The evidence about an inquiry can change a design choice without conferring authority to make it (§5).
 
 #### C.26.1:4.4 - Boundary interaction under concern and operational sequence
 
@@ -102,23 +96,21 @@ The useful result is a supported reading of that output, a corrected use, or the
 Operational sequence:
 
 1. State the quantity or condition the receiving decision needs, its bearer and relevant time. Locate the output in the procedure, interface description, question sequence or available trace.
-2. Reconstruct the order of operations that can affect that quantity: preparation, sampling or questioning, state changes, output construction and later use. Read interface contracts, query definitions, timestamps, question wording or observed actions for those steps. Keep an unavailable step explicit rather than filling it with an assumed passive read.
-3. Trace a plausible effect from the operation to the reported quantity. For example, a query may populate a cache, publishing a score may change what people report, or discussion may change the agreement later summarized. Use existing mechanism or causal grounds; `C.28.CM` can develop an unresolved causal account. Temporal succession alone does not establish the effect.
-4. Determine whether the output concerns the state before, during or after that effect. Compare the intended interpretation with the procedure and observations. An operation that changes later state does not automatically invalidate an earlier reading. Distinguish an actual change in the subject from a changed label, carrier or interpretation.
+2. Reconstruct the order of operations that can affect that quantity: notice of the proposed check, preparation, sampling or questioning, state changes, output construction and later use. Read interface contracts, query definitions, timestamps, question wording or observed actions for those steps. Keep an unavailable step explicit rather than filling it with an assumed passive read.
+3. Trace how the operation could affect the reported quantity, including changes to the subject, the participants’ actions and the production or selection of records. Establish the effect with evidence about the mechanism or a supported causal comparison (C.28.CM). Sequence alone leaves the cause open.
+4. Determine whether the output concerns the state before, during or after that effect. Compare the intended interpretation with the procedure and observations. An operation that changes later state does not automatically invalidate an earlier reading. Distinguish an actual change in the subject from a changed label, carrier or interpretation. If the performer could anticipate the check, work back to the first difference in what they expected. A record made before questioning can already reflect an announced review. For the effect of asking, compare procedures from that earlier point ([C.28.CM §4.6.2](https://fpf.tools/C.28.CM:4.6.2)).
 5. Retain the effects, export losses, order, memory or frame conditions that matter for this use. Seek an existing trace or procedural fact that distinguishes material alternatives. For an optional comparison or probe, weigh the attainable gain against the cost (C.11.DUA §4.2). Meet any separate measurement or reporting obligation. If the distinction remains open, state its consequence.
 6. Return the supported reading and choose any needed continuation: qualify the output, redesign the probe or export, change the boundary arrangement, or use the subject method for the remaining question. A sufficient reading finishes here.
 
-For example, suppose an API request measures a cold-cache response and then fills the cache. The first response time can still support a cold-cache claim; a later response time cannot be used as that same cold-cache observation without further grounds.
-
-Recover the cache initialization, write point and measured interval from the procedure or trace. When those are unavailable, the unresolved point is which cache regime the timing represents.
+Locate the sampling interval relative to any change the operation could cause. If the required value concerns an earlier state, determine whether it was sampled while that state still held and preserved up to delivery. If the change and sampling can overlap, compare the readings possible under each allowable order. Can the receiver still draw the same conclusion? Obtain the missing timing or restrict the claim if the conclusion depends on it (§5.1).
 
 ##### C.26.1:4.4.1 - Why did reversing the checks change the results?
 
 **Follow one case from entry to use of its result.** Who fixed the order and stopping rule, who implemented them and which rule actually ran? Start with the cases offered, including those screened out. Distinguish a check never made, a missing record and a recorded failure. Compare the readings with the report under the same case identifiers, units, cutoffs and times. A change of grouping, a retry counted twice or a lost link may explain the difference.
 
-**Try selection alone.** Suppose each case has a fixed pass or fail on A and on B. In either order only passes continue, and every such case gets a second result. Reversing the order can change who reaches the second test. Its pass rate can change even if the very same cases pass both.
+**Try selection alone.** Suppose each case has a fixed pass or fail on A and on B. In either order only passes continue and every such case gets a second result. In a common intake of `n > 0` cases let `a` pass A, `b` pass B and `k` pass both. For the whole intake the success proportion stays `k/n`. With A first, B now tests `a` cases and its pass proportion when `a > 0` is `k/a` instead of `b/n`. Reverse the roles to obtain the load and rate for A. Compare each operation with itself, including what work it receives.
 
-For example, of four cases, one passes both tests, one only A and two only B. With A first, one of two passes B. With B first, one of three passes A. These second stations do different tests on different groups. **Compare B with itself.** When first, B passes three out of four. When second, B passes one out of the two that passed A. For the whole intake, either order yields one double pass in four. For the load on the second station, the difference of one check matters.
+The two second stations test different properties on different groups. A difference between their pass rates can arise even with fixed answers. To decide whether reversal is feasible, use the **numbers reaching** the stations and the work required there. To assess an effect on results, follow what happens to the same cases on the same test (§5.2).
 
 **Can fixed answers explain the record?** Compare AB and BA on the same n distinct cases, once per order, with equivalent starting conditions. Establish how the initial state was restored or reproduced, including any memory of the first run. Use the same test meanings, with accurate recording and no other losses. Let a and b count first passes in AB and BA respectively. Let u and v count passes on both in those same runs.
 
@@ -128,7 +120,7 @@ With only totals and no other restrictions on pairing, fixed answers fit exactly
 
     u = v = k,     max(0, a + b − n) ≤ k ≤ min(a, b).
 
-Indeed the four groups passing both, A alone, B alone and neither must have sizes k, a−k, b−k and n−a−b+k. Nonnegative whole sizes construct a fit. For instance, with four cases and three first passes each way, one double pass each way is too few. At least two must belong to both sets. Equal totals alone miss this contradiction.
+Indeed the four groups passing both, A alone, B alone and neither must have sizes k, a−k, b−k and n−a−b+k. Nonnegative whole sizes construct a fit. Agreement of the double-pass counts alone leaves the lower bound untested.
 
 **How many cases must conflict even after the links are lost?** Count a case once if its two records disagree on any check observed in both. With the same coverage and unrestricted pairing, the least possible count is
 
@@ -138,13 +130,15 @@ Pair as many double passes as possible. They agree only with double passes, givi
 
 If some links survive, this remains a lower bound. Where only permitted pairs and one-to-one matching constrain the links, give a conflicting pair cost one and any other allowed pair cost zero. Minimize the total over complete matches ([SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1)). Include any constraints on combinations before claiming the minimum is attainable. If no complete match is possible, revisit coverage, identities and recording assumptions.
 
-**What would distinguish two accounts?** Return to the four cases yielding one in four. The totals also fit two cases initially able to pass both, one passing only B and one passing neither, if for one of the first two cases either first test spoils the second. Two cases now pass both *first* tests, against one in the passive example. If you can link first results only before removing identifiers, count that intersection while you can. One number distinguishes these accounts. Identifying a particular case for retesting needs more.
+**What would distinguish two accounts?** With totals alone, the pairing that explains them may differ from the one that occurred. Before discarding links, compute the overlap of the two first-pass sets. Equality of its size with both double-pass counts can still leave open whether the same cases passed. A second-pass set could exchange a member of the overlap for another first passer in that order. If the next decision needs that identity, compare membership while the links remain available. To test the account against actual work, use the observed links and establish which procedure produced the results. A possible matching alone cannot supply those facts.
 
-**Change the stopping rule.** Suppose A fails when first. In reverse order B passes and A then fails. Every observed result fits fixed answers. If you now continue after A fails, what will B do? It could still pass, or the failed A could have damaged what B tests. The missing result is B *after that failure*. Obtain it under those conditions or establish it from the mechanism before relying on it.
+If the two counts agree, test whether the observations you can still retain would differ between a selection account and a change in what the second test finds. Preserve enough detail to resolve the intended question. A count may distinguish two specified accounts while leaving open which individual to retest (§5.2).
 
-If a fixed reading fails, locate the first conflict where links permit. Check preparation, elapsed time, state updates between readings and the actual reporting rule. For instance, compare the second reading with a reading at the same elapsed time after the same preparation with the first operation omitted. A change during the wait can mimic a probe effect. Establish what else is held fixed and how assignment was made before drawing a causal conclusion (C.28.CM §§4.4–4.6). Without reproducible starts, fresh comparable groups can support a rate comparison under its own assumptions. They supply no pairing of individual histories. For a testable restriction on ordered response probabilities see C.26 §4.6.
+**Change the stopping rule.** At the first previously untested branch, determine the result **after** the first failure. The reverse order can tell us the second test’s answer when given first. To transfer that answer establish that the failed operation leaves it unchanged. If both preservation and a change still fit, obtain the result in the required state or restrict the conclusion. Check whether announcing continuation would itself change the first result.
 
-**Before changing the order**, distinguish the decision from its explanation. A breach under the actual rule can settle today's decision (C.25 §19.3). For a guarantee, check what the authorized performer could do after each attainable observation, including silence, in the state the observation leaves (C.24 §4.1, C.26.3 §4.5). If access will end, decide what needs preserving for another developer. Retaining linked first answers may be the last chance to distinguish the accounts. Use C.39.MC §4.4.1 for checks known to leave each other unchanged.
+If a fixed reading fails, locate the first conflict where links permit. Check preparation, elapsed time, state updates between readings and the actual reporting rule. To separate elapsed time from exposure, compare the second reading with a reading at the same elapsed time after the same preparation with the first operation omitted. A change during the wait can mimic a probe effect. Establish what else is held fixed and how assignment was made before drawing a causal conclusion (C.28.CM §§4.4–4.6). Without reproducible starts, fresh comparable groups can support a rate comparison under its own assumptions. They supply no pairing of individual histories. For a testable restriction on ordered response probabilities and on repeating an answer see [C.26 §4.6](https://fpf.tools/C.26:4.6).
+
+**Before changing the order**, distinguish the decision from its explanation. A breach under the actual rule can settle today's decision (C.25 §19.3). For a guarantee, check what the authorized performer could do after each attainable observation, including silence, in the state the observation leaves (C.24 §4.1, C.26.3 §4.5). If access will end, decide what needs preserving for another developer. Retaining linked first answers may be the last chance to distinguish the accounts. Use C.39.MC §4.4.1 for checks known to leave each other unchanged. When checking can consume what the response needs, [choose the observation and response together](https://fpf.tools/C.26.3.OR:4.3).
 
 **Can we change tomorrow's order using only AB?** Suppose the same n cases will return and there is independent reason to rely on fixed answers. Reversing to BA still gives u double passes. But how many cases will reach A? Of the a cases that passed A, exactly u passed B. Among the n−a that failed A, the answer to B is missing. If these are the only constraints, the load on A can be any whole number from u to u+n−a. For a proposed load t in that range, assign t−u of the untested cases a pass on B and the rest a failure.
 
@@ -158,13 +152,7 @@ A positive probe-coupled claim identifies the interaction, the relevant state or
 
 A useful result remains incomplete when the receiving use still depends on an unexplained output-producing step, an unsupported effect or a lost condition. State that specific gap. Evidence, command, measurement and semantic correspondence retain their distinct relations when more than one is used.
 
-A minimal supported result may be:
-
-- "this dashboard value evidences readiness behavior while the displayed score is used to allocate staffing";
-- "the signed workshop agreement records the new escalation rule. Check later incidents for its use",
-- "this API response contains the value sampled before the write."
-
-Add a limit or further route only for a live unsupported use.
+State which observation still bears on which decision and under what operating conditions. Give the time of the state it describes and the change that restricts later use. Mark any further application that needs its own evidence. For a question about prior practice, return to §4.3. For a reversal or a different stopping rule, return to §4.4.1.
 
 #### C.26.1:4.6 - Probe, observable, output, and carrier split
 
@@ -179,34 +167,31 @@ Distinguish what is being read from the method used to read it, the resulting ou
 | State update | What behavior, alignment, meaning, trust, priority, escalation, or timing changed because of the probe? |
 | Evidence carrier | Which log, dashboard export, meeting note, trace, decision record, ticket history, context map, or API result carries the output? |
 
-This split prevents a common mistake: "the dashboard says ready" hides at least four objects. The dashboard definition, the displayed result, the behavior it changes, and the readiness decision are distinct.
+Locate the rule for producing the reading, the instance delivered, any effect of its use on the next observation and the separate rule for deciding. A change to any one of these can require a new comparison (§5.1).
 
 #### C.26.1:4.7 - Reroute and disambiguation guide
 
 Use this guide when a draft says that a boundary, system, team, or service is "coupled", "aligned", "interacting", "measured", "exported", "synchronized", or "read".
 
-| Trigger surface | Question that changes use | Supported effect | No relevant effect established |
+| Intended use | Question that changes use | Supported effect | No relevant effect established |
 | --- | --- | --- | --- |
-| "The dashboard shows readiness." | Did publishing or using the score change the behavior that this output is taken to report? | Qualify the readiness claim using the supported effect and timing. | Use an adequate reporting or measurement account; if the effect remains material and unknown, retain that uncertainty. |
-| "The workshop discovered the boundary." | Did discussion change the local meaning, ownership or agreement described by the final map? | Distinguish the resulting arrangement from the pre-workshop arrangement; add `F.9` only for an actual cross-context sense correspondence. | Use the supported domain account, or state which step or effect remains unknown. |
-| "The API read returns state." | What value is sampled relative to cache updates, mutations and response construction? | Interpret the output at that point in the sequence; redesign if the needed state is not recoverable. | Use adequate interface semantics, measurement or freshness grounds; do not infer a pre-state or post-state value from the verb "read" alone. |
-| "The message transferred the decision." | Did transmission or reception change the authority, trust, timing or meaning needed by this use? | Qualify the carried claim and use the applicable work or authority method. | Keep the supported transfer; identify any unresolved relation needed by the receiving use. |
-| "The split improved viability." | Does the evaluation depend on a change caused by the split or by the observation procedure? | Use `C.26.3` for the envelope and the probe account for the affected observation. | Use an adequate boundary or quality account, retaining a material unknown where necessary. |
+| Assess readiness | Did publishing or using the score change the behavior that this output is taken to report? | Qualify the readiness claim using the supported effect and timing. | Use an adequate reporting or measurement account; if the effect remains material and unknown, retain that uncertainty. |
+| Recover an earlier boundary | Did discussion change the local meaning, ownership or agreement described by the final map? | Distinguish the resulting arrangement from the pre-workshop arrangement; add `F.9` only for an actual cross-context sense correspondence. | Use the supported domain account, or state which step or effect remains unknown. |
+| Read a state through an interface | What value is sampled relative to cache updates, mutations and response construction? | Interpret the output at that point in the sequence; redesign if the needed state is not recoverable. | Use adequate interface semantics, measurement or freshness grounds; do not infer a pre-state or post-state value from the verb "read" alone. |
+| Act on a transmitted decision | Did transmission or reception change the authority, trust, timing or meaning needed by this use? | Qualify the carried claim and use the applicable work or authority method. | Keep the supported transfer; identify any unresolved relation needed by the receiving use. |
+| Evaluate a proposed split | Does the evaluation depend on a change caused by the split or by the observation procedure? | Use `C.26.3` for the envelope and the probe account for the affected observation. | Use an adequate boundary or quality account, retaining a material unknown where necessary. |
 
 Use the direct relation pattern when the relation and participants are known, `A.6.P` when their meaning remains unclear, and `F.18` when the settled relation needs a reusable name.
 
 #### C.26.1:4.8 - Positive examples and near misses
 
-| Case | Supported C.26.1 use | Near miss and neighboring-pattern handoff |
-| --- | --- | --- |
-| Readiness dashboard | The readiness score changes team behavior: teams stop surfacing borderline failures because the dashboard is watched by release management. The score is probe-coupled evidence, not a passive readiness copy. | If the dashboard only reports a well-defined measure with no behavior-changing or frame-changing effect, use `C.16` and the direct pattern for any evidence claim that is current. |
-| API consistency check | A request warms the cache and changes later latency. Recover whether each timing was measured before or after warming; a later warm-cache result cannot by itself establish cold-cache performance. | If the interface and measured interval already settle that question, use the adequate API and measurement account directly. |
-| Survey order | Asking "who owns incidents?" before "which context owns payment failure?" changes the resulting context map and escalation plan. | If different answers merely reveal unresolved meanings, use `F.9` / `A.6.P` first. |
-| Event-storming workshop | The workshop produces a map and also changes team alignment, local vocabulary, and backlog priority. | If it only documents known differences, use ordinary DDD and bridge fields. |
-| Service split | To learn how Checkout normally handles failures, the team separates Checkout and Payment during a trial. Its routing log then records recovery under the split. To apply that reading to the original service, establish which recovery paths the trial preserved or use evidence from the original arrangement. | A prediction of how a proposed split would affect support load can be assessed under the boundary and quality patterns. |
-| Incident metric | Publishing "cache failover is the primary risk" shifts attention, staffing, and reproduction work. | If the metric is only a report of already-carried evidence, use `A.10` for any source-recovery or bounded-reliance question, and `B.3` only for a named assurance claim. |
+**Did using the output change what we next observe?** To decide whether a probe changed the reported state, compare its actual use with a plausible alternative account in which only the description changed. Recover the evidence that would tell them apart. Compare the interventions and near misses in §5.1.
 
-These cases stipulate the effects. Establish any effect in your own work from the interaction (§4.4). Use an adequate ordinary explanation directly. Retain QL only for a contextual-model obstruction that survives the ordinary explanation and changes what can be inferred or done (C.26 §4).
+**What would happen under the rule we are about to use?** If a prediction guides action, trace who sees it, how they can respond and whose outcomes then enter the record. Separate a change in reporting from a change in outcomes. Compare proposed rules on the people and conditions each rule would bring about. To reuse the old observations, justify the transfer to those conditions. Where comparable outcomes are unavailable, identify which comparison remains open (§5.1).
+
+Which predictors minimise the loss on the distribution produced by the current predictor? The current predictor is performatively stable if it is among them. To predict whether retraining will reproduce the current predictor, establish which data and fitting rule it uses and how it resolves ties. To choose what to deploy, ask instead how each predictor would fare on the distribution **it** would produce. A predictor can be best on its own data even though a different deployment would lead to lower loss. Revisit both questions when access, incentives or the action taken on a prediction changes.
+
+If the ordinary measurement, domain or causal account already answers the question, use it directly. Retain a quantum-like model only when a specified obstruction survives that account and changes what can be inferred or done (C.26 §4).
 
 #### C.26.1:4.9 - Evidence posture for probe-coupled claims
 

@@ -6,12 +6,12 @@ section_id: "A.6.P.WMR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:5 — Archetypal Grounding"
-line_start: 23384
-line_end: 23498
+line_start: 24536
+line_end: 24664
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -48,11 +48,15 @@ Now a traveler says, `raw stock WP-204 and cutting fluid CF-17 are inputs; the m
 - `Cutting-fluid quantity CF-17 was consumed by W-204-MACHINE during I-204 under MachiningWorkConsumesResource.`
 - `T-WP204-GEOMETRY is the bounded geometry change of continuing WP-204; W-204-MACHINE caused it under MachiningWorkCausesGeometryChange.`
 
-The workpiece remains `WP-204`, not a newly constituted output. A report binding or inception claim stays open until its own application or A.15.PROD basis is present. If the consumption fact fails, the proposed positive fluid claim is `factually unsupported`; if it is unavailable, return `missing-information`; if the relation governor is absent, return `missing-governor` and name the missing machining-resource predicate and its defining pattern or declaration.
+The sentence about `CF-17` already makes a positive historical claim about a particular use during a particular interval (§4.2). The workpiece remains `WP-204`, not a newly constituted output. A report binding or inception claim stays open until its own application or A.15.PROD basis is present. If the consumption fact fails, the proposed positive fluid claim is `factually unsupported`; if it is unavailable, return `missing-information`; if the relation governor is absent, return `missing-governor` and name the missing machining-resource predicate and its defining pattern or declaration.
 
 A later measurement-result episteme `R-204`, diagnostic finding, evaluation verdict, or accepted-deliverable claim is a separately governed claim; delivery or physical transfer of continuing `WP-204`, and transfer or publication of `R-204`, are separate again. Shared chronology and one machining case entail none of them: each current claim needs its own direct governor and facts.
 
-**Case declaration and facts.** Relation-declaration episteme `MFG-WORK-REL-2026` contains the defining ClaimGraph for these case-local predicates:
+Now withhold the consumption fact. Suppose the log has no entry for `CF-17`. Would every consumption of that quantity by `W-204-MACHINE` during `I-204` have required an entry? If so, a complete log establishes non-consumption. A gap that could hide the entry leaves it open. A diameter recorded in `R-204` settles neither fluid use nor the identity of the inspector.
+
+Suppose the upper tolerance limit for the diameter is 20.00 mm. One rule accepts measured values up to that limit. Another uses a guard band of 0.02 mm and accepts up to 19.98 mm. At 19.99 mm the verdict changes with the rule. Given the measurement and a rejection, could we recover the rule? Yes, if the inspector applied exactly one of these rules correctly and rejection depended solely on this comparison. At 20.01 mm both would reject. Look for the decision rule and its source in the certificate. To assess the risk behind the margin, recover the uncertainty information and the grounds for that choice (§4.7).
+
+**Case declaration and facts for the original machining claim.** Relation-declaration episteme `MFG-WORK-REL-2026` contains the defining ClaimGraph for these case-local predicates:
 
 | RelationKind | Direct participants and extent | Obtaining condition and applicability |
 | --- | --- | --- |
@@ -67,6 +71,8 @@ An ETL note says, `RawOrders is the source input and WarehouseOrders is the deli
 
 Write: `RawOrders_0811 participated as the source dataset in ETL_Nightly_0811`, and `WarehouseOrders_0811 participated as the destination dataset in ETL_Nightly_0811.` Those facts establish neither delivery nor use by analytics. If decision Work `D-0811` is now claimed to use `WarehouseOrders_0811` as a premise but no premise-use, reference-use, or application-binding governor is available, stop with `missing-governor` and name the missing analytics-decision predicate and receiving use. This case demonstrates a positive direct relation followed by a distinct blocked receiving use.
 
+**Which column supplied the amount?** An execution trace for this run shows that it took `amount` from each order and kept only orders with `paid = true`. Both fields participated. Only the first supplied the amount. If every order was paid, dropping the filter would give the same rows. The record of the applied filter can settle its use even then. To establish which version reached the warehouse, check the transaction outcome. A write can leave a lineage record even after rollback. The question about use by analytics remains open (§4.3).
+
 Before calling `WarehouseOrders_0811` a new output, decide which dataset continues. If the ETL job updates the same dataset in place, identify that dataset's bounded change under A.3.4. If a derived dataset begins, apply its dataset-identity rule and use A.15.PROD only when the exact inception basis closes. When a catalog entry, lineage view, or publication is the source from which a reader reaches either dataset, use C.2.P to identify the exact source expression, source-to-use path, allowed use, and reopen condition. An E.17 face or form, or an E.24.PUB publication or availability occurrence, neither creates the dataset nor proves that analytics used it. Row-count, quality, latency, and drift results remain separate measurement or evaluation objects; each evaluation names its own criterion and predicate and cites the `SubjectPatternLocator` for their defining or constraining content.
 
 #### A.6.P.WMR:5.3 - Clinical work: administration is not a health outcome
@@ -80,6 +86,8 @@ Administration is only one possible relation for `MedicineDose_8472`. The same m
 Keep a measured value, diagnostic finding, evaluation verdict, and claimed health effect as four different objects or claims. A discharge summary may cite any of them without becoming them. Each current claim names its own participants, temporal extent, predicate, criterion when applicable, and the content that supplies that predicate or criterion; a measurement or diagnosis does not establish a verdict, and a verdict does not establish the patient's later health effect.
 
 #### A.6.P.WMR:5.4 - Pump 14: continuing entity and later decision use
+
+Before looking at the adjustment, take the word *inspection* (§4.8). An inspection method gives a way of doing it. A planned inspection of Pump 14 states an intention. To report an inspection on 15 July 2026 from 09:10 to 09:34, apply A.15.1 at that granularity. If the occurrence cannot be established, retain what can be identified and say what is missing. Check the report's inception under A.15.PROD and the measurement, diagnosis and verdict as in §5.1.
 
 A P2W note says, `the pressure problem was the input, adjustment was the work, and restored pressure was the result`. What must the reader explain? Why the team chose the work calls for evidence from planning. What changed the pressure calls for the connection between the performed adjustment and the physical change. What the operator relied on afterwards calls for the measurement and its use in a decision. Follow the question that was asked. Keep accepted `ProblemCard@Context PC-P14-PRESSURE` as the separate problem-side object. Do not say that this accepted pressure-problem claim guided `U.WorkPlan WP-P14-2026-07-15`: neither an applicable rule nor an admitted derivation under §4.3 supplies that connection. Return `missing-governor` naming the ProblemCard and WorkPlan participants, proposed planning-use predicate, affected planning use, and absent definition; name a future declaration need only if one is identifiable. Do not infer that the problem caused `W-P14-ADJUST-1010-1020`. A.15.1 identifies that Work; A.3.4 identifies `T-P14-PRESSURE-RISE` as a bounded change of continuing `HydraulicLoop_P14`. Relation-declaration episteme `P14-REL-2026` contains the defining ClaimGraph for `AdjustmentWorkCausesPressureRise` and `MeasurementResultUsedByDecisionWork`; separate case facts satisfy both predicates.
 
@@ -143,9 +151,15 @@ For a claim about the content alone, identify the ClaimGraphs and the derivation
 
 Without that dependency information even the viewing use is open. Recover the dependencies or widen the check. Continued applicability alone cannot show that maintenance Work preserved a condition throughout an interval (§4.7).
 
-**What if the reviewer can set a new limit?** Suppose a service compared the proposal's certified error bound with 8 ms and reported only whether it was at most that large. The reviewer now asks whether the same bound is at most 6 ms. An old failure still fails. Only a pass can require further evidence. For example, 5 ms and 7 ms both passed and now give different answers. To preserve the answer for either limit, report “meets both”, “meets only 8 ms” or “meets neither” (C.29.1 §4.4). Who chose the limit and whether the reviewer used the report still require separate facts.
+**What if the reviewer can set a new limit?** The service compared the proposal's certified upper bound on error with 8 ms. A reviewer wants to compare the very same bound with 6 ms. If the exact bound exceeded 8 ms it also exceeds 6 ms. A pass leaves both 5 and 7 ms possible. Only an old pass needs the extra distinction. At 7 ms the certificate fails the tighter test. The actual error could still be below 6 ms.
+
+If the service knows the bound and must report before the choice, it can say “meets both”, “meets only 8 ms” or “meets neither”. When all three ranges are possible and the report is all the reviewer has, fewer answers will not do. Any two ranges disagree on at least one test.
+
+Now suppose the available record places the bound anywhere from 5 to 7 ms. The record confirms 8 ms just as an exact bound of 7 ms would. At 6 ms the interval leaves the answer open while 7 ms gives a definite failure. Keep both answers as in §4.7. Who chose the limit and whether the reviewer used the report still require separate facts.
 
 **Keep availability and transfer at their own scope.** `DraftFile_31` is a separately identified physical or digital entity whose actual state yields the selected expression, not DraftEpisteme_31. File inception and episteme inception are separate A.15.PROD questions. Rendering work or changed bits alone settles neither. When publication is current, occurrence `PUB-31` obtains under E.24.PUB while its five fixed participants—the selected episteme edition, audience declaration, bounded-use declaration, independently identified expression and presentation carrier—satisfy its availability predicate. Together with the maximal continuous availability interval, they identify the occurrence. Any reusable form constrains the expression separately; broader availability can survive a changed expression or carrier under E.24.PUB:4.2.1. E.17 governs the multi-view face or form instead. The declaration-local phrase `selected episteme edition` creates no edition continuity.
+
+Did the author's transfer supply the reviewer's copy? If the reviewer could have fetched it from the publication instead, dispatch and possession together leave this open. Trace the item from this sender to this recipient in one transfer (§4.1).
 
 Availability enables the named audience to obtain the content. Check access, delivery, acceptance, transfer, reliance and review use separately. If “handed off” already identifies a transfer, apply its rule. Check any record's claims and grounds. Use E.10.MOVE only for a still hidden move, workflow, next action or readiness claim. Interpreting those words grants no permission and establishes no occurrence by itself.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
-line_start: 131019
-line_end: 131815
+line_start: 140848
+line_end: 141650
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -459,43 +459,11 @@ When an encountered card, table, schema, diagram, or record is current, apply th
 
 Introducing an ontic organizes kinds, direct relation rules, declarations, and named dependent-pattern reliance in FPF. It does not create or individuate any project-side relation occurrence. For each such occurrence, apply the direct predicate and domain identity rule under A.6.REL. A designator may designate the already reidentified occurrence; a governed reference may resolve to it; an assertion or description episteme may carry a claim and designation about it. A publication occurrence makes one selected episteme edition available. Under terms that make authorized publication the act of putting a rule or appointment into effect, establish those terms and the qualifying act. For a report about a separately arising occurrence, establish that occurrence on its own grounds.
 
-Worked durable-branch replay:
+**What holds the Episteme ontic together?** The primary kind is `U.Episteme`. The [constitution rule](https://fpf.tools/C.2.1:4.1) identifies one episteme by its claim content, subject and effective interpretation. The rules for empirical grounding, [edition continuity](https://fpf.tools/C.2.1:4.5), viewpoint conformance and publication use that identity. `EpistemeOntic` coordinates the five rules, including what plays each part, when each relation holds and what identifies each occurrence.
 
-Use this replay only after the first-use thresholds select a durable ontic. Its pre-judgment subject is `EpistemeOnticProposal_v1`, identified under C.2.1 by `EpistemeOnticProposalClaims_v1` about source construct `E24-Episteme-Ontic-Candidate-v1` under `FPF-Ontic-Proposal-Scheme-2026`; it exists before and is not identical to the selected `EpistemeOntic`.
+**Why keep each rule?** Without constitution we cannot establish that the other judgements concern the same episteme. Hold its identity fixed. Which observations ground its empirical claims? Does it continue a particular predecessor? Does it conform to a chosen viewpoint? Who can access it for the intended work? The same claims can be grounded in different observations. Independent authors can arrive at the same content without using a proposed predecessor. A different viewpoint can require a distinction the content lacks. Withdrawing the last usable carrier can remove access while the content and its evidence stand. These differences concern the grounds for distinct judgements. Retain the rule governing each independent judgement. A particular use may need only some of them. Changing a governing rule calls for reconsidering the identity of the ontic. Changing a fact to which it applies calls for reconsidering the affected judgements.
 
-The replay applies the object map to a pump-maintenance specification. C.2.1 selects an identity-bearing constitution relation for the Episteme ontic; the named project triple is one witness. Other ontics use their own identity rule and need not imitate this relation shape.
-
-```text
-OnticIntroductionDecisionReplay:
-  primaryGovernedSubjectKind: `U.Episteme`.
-  receivingUse: FPF authors compare and maintain dependent episteme patterns against one shared identity and relation set; maintenance engineers then apply those rules to the PumpStation37 specification while its grounding, views, evidence, editions, and publications change.
-  decisionEpistemeIdentity:
-    claimGraph: `PumpMaintenanceOnticDecisionClaims_v1`.
-    entityOfConcern: `EpistemeOnticProposal_v1`; this fixed proposal episteme is not the selected ontic.
-    effectiveReferenceScheme: `FPF-Ontic-Decision-Scheme-2026`.
-  ontologyDispositionResult:
-    disposition: durable-ontic.
-    durableOnticResult: `E24-OS-EPISTEME-ONTIC-02`, selecting `EpistemeOntic` under E.24.
-  e24FamilySettlement:
-    decisionMode: ontic-only.
-    existingUKindAdmissionResultRef: `E24UK-AR-UEPISTEME-RG-01`.
-    onticSettlementResultRef: `E24-OS-EPISTEME-ONTIC-02`.
-    atomicCoDecisionRef: none; no new public U-kind is proposed in this replay.
-  onticRootIfSelected: `EpistemeOntic`, one designated ontology-unit individual of kind `U.Ontic`. Its identity includes the primary subject kind `U.Episteme`, the exact C.2.1 constitution rule and the minimal relation set below, including each relation's participant meanings, obtaining predicate and occurrence-identity rule. `EpistemeConstitutionRelation` is the selected identity-bearing direct relation. The ontology unit, the kind and each PumpStation37 episteme have their respective identities.
-  identityBearingDirectRelationIfSelected: `EpistemeConstitutionRelation`, governed by C.2.1. Its participants are the complete semantic claim content, one independently identified EntityOfConcern, and the effective designation and interpretation rules. C.2.1:4.1.1 recovers and compares the two epistemic constituents; the subject pattern identifies the entity. The relation obtains when the scheme makes that content interpretable and evaluable as claims about the entity and the three participants form one claim-bearing whole; their triple identifies the occurrence. The PumpStation37 witness uses the exact content `MaintenanceClaims_v7`, entity `PumpStation37`, and effective rules `StationMaintenanceReferenceScheme_2026`. Those labels require the corresponding content, entity identity, and rules; they are not a classification test for all claim contents or schemes. That project occurrence neither is nor identifies `EpistemeOntic`.
-  reusableDeclarationsIfNeeded: C.2.1:4.2.1 supplies the constitution declaration for reusable EntityOfConcern designation with `EntityOfConcernSlot`, `U.Entity` and `U.EntityRef`; :4.3 and :4.5 supply grounding and edition declarations. For typed replacement of constituents, :4.1.2 supplies `NonemptyClaimContent` and `EpistemeInterpretationScheme`, with complete A.6.5 SlotSpecs supplied by the receiving declaration. Those bounded ranges establish neither general `U.ClaimGraph` nor `U.ReferenceScheme` admission. E.24.PUB supplies exact publication and supporting declarations when that typed interface is needed.
-  minimalGovernedRelationSet:
-    instanceLayer: `EpistemeConstitutionRelation` relates actual claim content G, EntityOfConcern T and effective interpretation R and is identity-bearing; `EpistemeEmpiricalGroundingRelation` connects designated empirical claims with mappings involving the grounding holon; `EpistemeEditionRelation` supplies source-based continuity between distinct epistemes; `EpistemeViewpointConformanceRelation` supplies exact E/P conformance; `EpistemePublicationRelation` supplies exact E/A/U/X/C availability through expression and bearing. C.2.1, E.17.0 and E.24.PUB govern those predicates and identities. E.24.PUB also supplies conditional form conformance, form-mediated claims and broader availability. A.6.3 construction and A.10 evidence use join under their own current governors.
-    ontologyDeclarationLayer: this decision episteme says that `EpistemeOntic` coordinates the `U.Episteme` identity rule and those exact relation rules and declarations for the named dependent patterns. It asserts no world-side relation whose participants are `EpistemeOntic`, `U.Episteme`, a relation kind, a signature, or a pattern.
-  claimBearingEpistemesIfNeeded: the independently identified `EpistemeOnticProposal_v1` remains the decision's EntityOfConcern. The PumpStation37 episteme and its constitution occurrence are separate consuming witnesses; a separate assertion about that occurrence is added only when that claim is current.
-  viewIfNeeded: exact maintenance episteme E is the same individual as a `U.View` only when E.17.0 conformance to exact maintenance viewpoint P obtains; any source episteme and A.6.3 construction remain separate.
-  representationIfNeeded: a wiring diagram has identified elements, interpretation and correspondence to independently recovered objects; use A.6.3.RT/A.6.3.RT.OE for expression construction and C.29 when mathematical inference or transfer is required.
-  publicationOccurrenceIfNeeded: if the specification is available to the maintenance team for scheduled repair work, identify E, audience declaration A, bounded-use declaration U, particular expression X and carrier C under E.24.PUB. The five participants and maximal continuous interval identify the exact publication; a broader availability claim retains its permitted alternative expressions and carriers.
-  publicationFormIfNeeded: name reusable form F and establish `PublicationFormConformanceRelation(X,F)` when the use depends on its rules. For form-mediated availability, the same X must express the required E content, conform to F and be recoverable from C.
-  presentationCarrierIfNeeded: independently identify the actual physical or digital entity C as a `U.Entity`, state its file-object, snapshot-value or copy-token identity as appropriate, and establish `PublicationExpressionBearingRelation(C,X)` through its relevant state or realization.
-  dependentPatterns: Which question about this same E would the remaining rules leave open? Constitution identifies E. Grounding connects its empirical claims to observations. Edition connects E to its source. Viewpoint conformance tests E against P. Publication establishes access to E for A and U through X and C. Even with the same expression on the same carrier, access can cease. Each connection needs its own grounds.
-  blockedLocalOverread: grounding holon, viewpoint, view, evidence, edition work, publication occurrence, form, carrier, and representation are not extra participants of `EpistemeConstitutionRelation`.
-```
+Identify the proposal before judging it. Its identity must remain available whatever you decide. If you select a durable ontic, show how each rule governs a judgement in a dependent pattern. Justify the identity rule for the subject in question. One project occurrence can illustrate that rule without identifying the ontic ([§5.1](https://fpf.tools/E.24:5.1)).
 
 Record a branch result for each candidate, but ordinary direct, bounded, and unresolved cases stop at the one-screen card. Open the full form only when dependent patterns will rely on a proposed durable ontic, the current claim changes admissible use, or a receiving use needs a replayable reason why bounded C.2.1 coordination was insufficient. The durable branch meets the first condition: multiple current patterns must rely on it.
 
@@ -655,9 +623,47 @@ These examples illustrate different ontic-introduction decisions. Their order do
 
 The ontology-unit individual `EpistemeOntic` coordinates the shared episteme constitution and the minimal relation rules used across current patterns. E.24.UK retains `U.Episteme` as the primary kind; C.2.1 identifies each episteme. The ontology unit is identified under :4 by that kind, the exact constitution rule and the included relation meanings. The PumpStation37 specification is one consuming example. Changing the example's publication or view leaves the ontology unit unchanged; changing a governing relation in its minimal set reopens the ontology unit's identity.
 
-The coordination is needed because these uses must agree on which episteme they concern. Empirical grounding selects claims of that episteme; edition continuity compares distinct episteme identities; viewpoint conformance tests an identified episteme against an identified viewpoint; publication makes a selected edition available. C.2.1's constitution rule provides their common subject identity, while each direct pattern retains its own predicate. A content or interpretation change therefore reopens the dependent conclusions that use it, whereas a carrier change alone leaves that identity fixed. Without this shared rule, those patterns could silently evaluate, continue, or publish different knowledge objects under one name.
+Use §4.3a to recover the common identity and what each relation contributes. Here the maintenance specification can stay the same while its availability changes.
 
 The coordination uses independently recoverable content and interpretation rules. C.2.1:4.1.2 supplies bounded ranges for their typed substitution; :4.2.1 and A.6.5 govern the receiving declaration. The ontology unit contributes the shared connection among these uses. It grants no missing participant identity, range membership or obtaining relation. A proposed general public U-kind still needs E.24.UK.
+
+**Which judgements use the same maintenance specification?**
+
+Use this replay only after the first-use thresholds select a durable ontic. Its pre-judgment subject is `EpistemeOnticProposal_v1`, identified under C.2.1 by `EpistemeOnticProposalClaims_v1` about source construct `E24-Episteme-Ontic-Candidate-v1` under `FPF-Ontic-Proposal-Scheme-2026`. It exists before and is not identical to the selected `EpistemeOntic`.
+
+The replay applies the object map to a pump-maintenance specification. C.2.1 selects an identity-bearing constitution relation for the Episteme ontic. The named project triple is one witness. Other ontics use their own identity rule and need not imitate this relation shape.
+
+```text
+OnticIntroductionDecisionReplay:
+  primaryGovernedSubjectKind: `U.Episteme`.
+  receivingUse: FPF authors compare and maintain dependent episteme patterns against one shared identity and relation set; maintenance engineers then apply those rules to the PumpStation37 specification while its grounding, views, evidence, editions, and publications change.
+  decisionEpistemeIdentity:
+    claimGraph: `PumpMaintenanceOnticDecisionClaims_v1`.
+    entityOfConcern: `EpistemeOnticProposal_v1`; this fixed proposal episteme is not the selected ontic.
+    effectiveReferenceScheme: `FPF-Ontic-Decision-Scheme-2026`.
+  ontologyDispositionResult:
+    disposition: durable-ontic.
+    durableOnticResult: `E24-OS-EPISTEME-ONTIC-02`, selecting `EpistemeOntic` under E.24.
+  e24FamilySettlement:
+    decisionMode: ontic-only.
+    existingUKindAdmissionResultRef: `E24UK-AR-UEPISTEME-RG-01`.
+    onticSettlementResultRef: `E24-OS-EPISTEME-ONTIC-02`.
+    atomicCoDecisionRef: none; no new public U-kind is proposed in this replay.
+  onticRootIfSelected: `EpistemeOntic`, one designated ontology-unit individual of kind `U.Ontic`. Its identity includes the primary subject kind `U.Episteme`, the exact C.2.1 constitution rule and the minimal relation set below, including each relation's participant meanings, obtaining predicate and occurrence-identity rule. `EpistemeConstitutionRelation` is the selected identity-bearing direct relation. The ontology unit, the kind and each PumpStation37 episteme have their respective identities.
+  identityBearingDirectRelationIfSelected: `EpistemeConstitutionRelation`, governed by C.2.1. Its participants are the complete semantic claim content, one independently identified EntityOfConcern, and the effective designation and interpretation rules. C.2.1:4.1.1 recovers and compares the two epistemic constituents; the subject pattern identifies the entity. The relation obtains when the scheme makes that content interpretable and evaluable as claims about the entity and the three participants form one claim-bearing whole; their triple identifies the occurrence. The PumpStation37 witness uses the exact content `MaintenanceClaims_v7`, entity `PumpStation37`, and effective rules `StationMaintenanceReferenceScheme_2026`. Those labels require the corresponding content, entity identity, and rules; they are not a classification test for all claim contents or schemes. That project occurrence neither is nor identifies `EpistemeOntic`.
+  reusableDeclarationsIfNeeded: C.2.1:4.2.1 supplies the constitution declaration for reusable EntityOfConcern designation with `EntityOfConcernSlot`, `U.Entity` and `U.EntityRef`; :4.3 and :4.5 supply grounding and edition declarations. For typed replacement of constituents, :4.1.2 supplies `NonemptyClaimContent` and `EpistemeInterpretationScheme`, with complete A.6.5 SlotSpecs supplied by the receiving declaration. Those bounded ranges establish neither general `U.ClaimGraph` nor `U.ReferenceScheme` admission. E.24.PUB supplies exact publication and supporting declarations when that typed interface is needed.
+  minimalGovernedRelationSet:
+    instanceLayer: `EpistemeConstitutionRelation` relates actual claim content G, EntityOfConcern T and effective interpretation R and is identity-bearing; `EpistemeEmpiricalGroundingRelation` connects designated empirical claims with mappings involving the grounding holon; `EpistemeEditionRelation` supplies source-based continuity between distinct epistemes; `EpistemeViewpointConformanceRelation` supplies exact E/P conformance; `EpistemePublicationRelation` supplies exact E/A/U/X/C availability through expression and bearing. C.2.1, E.17.0 and E.24.PUB govern those predicates and identities. E.24.PUB also supplies conditional form conformance, form-mediated claims and broader availability. A.6.3 construction and A.10 evidence use join under their own current governors.
+    ontologyDeclarationLayer: this decision episteme says that `EpistemeOntic` coordinates the `U.Episteme` identity rule and those exact relation rules and declarations for the named dependent patterns. It asserts no world-side relation whose participants are `EpistemeOntic`, `U.Episteme`, a relation kind, a signature, or a pattern.
+  claimBearingEpistemesIfNeeded: the independently identified `EpistemeOnticProposal_v1` remains the decision's EntityOfConcern. The PumpStation37 episteme and its constitution occurrence are separate consuming witnesses; a separate assertion about that occurrence is added only when that claim is current.
+  viewIfNeeded: exact maintenance episteme E is the same individual as a `U.View` only when E.17.0 conformance to exact maintenance viewpoint P obtains; any source episteme and A.6.3 construction remain separate.
+  representationIfNeeded: a wiring diagram has identified elements, interpretation and correspondence to independently recovered objects; use A.6.3.RT/A.6.3.RT.OE for expression construction and C.29 when mathematical inference or transfer is required.
+  publicationOccurrenceIfNeeded: if the specification is available to the maintenance team for scheduled repair work, identify E, audience declaration A, bounded-use declaration U, particular expression X and carrier C under E.24.PUB. The five participants and maximal continuous interval identify the exact publication; a broader availability claim retains its permitted alternative expressions and carriers.
+  publicationFormIfNeeded: name reusable form F and establish `PublicationFormConformanceRelation(X,F)` when the use depends on its rules. For form-mediated availability, the same X must express the required E content, conform to F and be recoverable from C.
+  presentationCarrierIfNeeded: independently identify the actual physical or digital entity C as a `U.Entity`, state its file-object, snapshot-value or copy-token identity as appropriate, and establish `PublicationExpressionBearingRelation(C,X)` through its relevant state or realization.
+  dependentPatterns: Which question about this same E would the remaining rules leave open? Constitution identifies E. Grounding connects its empirical claims to observations. Edition connects E to its source. Viewpoint conformance tests E against P. Publication establishes access to E for A and U through X and C. Even with the same expression on the same carrier, access can cease. Each connection needs its own grounds.
+  blockedLocalOverread: grounding holon, viewpoint, view, evidence, edition work, publication occurrence, form, carrier, and representation are not extra participants of `EpistemeConstitutionRelation`.
+```
 
 
 #### E.24:5.2 - Multi-Pattern Subject Matter as an Ontic-Candidate Archetype

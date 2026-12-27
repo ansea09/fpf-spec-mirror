@@ -6,12 +6,12 @@ section_id: "C.16.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:5 — Archetypal Grounding"
-line_start: 62784
-line_end: 62840
+line_start: 65336
+line_end: 65398
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -27,7 +27,7 @@ keywords:
 
 #### C.16.MR:5.1 - Recover an open-circuit voltage from a loaded indication
 
-An ideal source of voltage E in series with resistance Rs ≥ 0 drives a voltmeter of input resistance Rm > 0. It reads the terminal voltage V exactly. For their common current I,
+Do we want the voltage with the meter connected or the voltage before we connected it (§4.1)? An ideal source of voltage E in series with resistance Rs ≥ 0 drives a voltmeter of input resistance Rm > 0. It reads the terminal voltage V exactly. Assume the source parameters at the two times agree. For their common current I,
 
     E = I*Rs + I*Rm
     V = I*Rm
@@ -55,13 +55,19 @@ Thus p = (q − f)/(s − f) when s differs from f. At equality the expected fra
     p_after = g*(1-p_before) + (1-d)*p_before
     p_before = (p_after-g)/(1-d-g)    if d+g differs from 1.
 
-Use actual fractions of gains and losses with whole counts. An empty group contributes zero. With transition probabilities these equations concern the **expected** later fraction. One observed count generally cannot determine that expectation. If the same g and d apply to all starting fractions compared and g + d = 1, all give g. This later fraction alone cannot distinguish them.
+With fixed transition probabilities this relation gives the expected later fraction. One observed count generally cannot determine that expectation. With fixed actual rates it relates actual proportions (§4.4). When the same g and d apply to all the starting fractions compared and g + d = 1, all give g.
 
-**How much difference survives?** With fixed g and d, a difference Δ between earlier fractions becomes (1 − d − g)Δ. Substitute into the response equation with fixed rates for the later assessment. The difference in expected responses is (s − f)(1 − d − g)Δ. If an estimate of each expected fraction has a guaranteed error at most ε, the ranges are disjoint when |(s − f)(1 − d − g)Δ| > 2ε.
+**How much difference survives?** Hold g and d fixed across the starting fractions compared. Use the same later response rates s and f throughout. An initial difference Δ gives a later difference (1 − d − g)Δ and hence a difference (s − f)(1 − d − g)Δ in the expected fraction of positive responses. Apply §4.4 to compare its magnitude with twice the error bound on each estimate. When the rates can vary, compare the possible responses under their joint limits. Even a perfect count of present ability cannot restore a distinction erased from that count during learning.
 
-For example, three of four can now do the work. Nobody lost the ability and at most half the initially unable **actually gained** it. Thus p_before ≤ 0.75 and 0.75 ≤ p_before + (1 − p_before)/2, so p_before ≥ 0.5. Three with no gain or two with one gain fit. At least half could do it before help. We cannot tell whether at least two thirds could.
+With three of four able now, no losses and at most half of the initially unable gaining, §4.4 gives `0.5 ≤ p_before ≤ 0.75`. Two initially able with one gain and three with no gain both fit. At least half could do it before help. The two-thirds threshold remains open.
 
-A learning probability of 1/2 supplies no such bound. Even four beginners learning independently could produce three successes. With uncertain inputs carry their joint limits through the calculation ([C.16.IR §4](https://fpf.tools/C.16.IR:4)).
+**Could we have promised to tell whether at least half were able before help?** With no losses, apply §4.4 at `k = 2`. If just one learner could do the work, one of the other three could learn it. We would then count two. We could get the same result if two were able from the start and nobody gained the ability, or if all four started as beginners and two learned to do the work. Even a perfect test afterwards might leave the question open. If we need that guarantee, [arrange to keep evidence before the change](https://fpf.tools/C.16.RM:4.3). Which part of the work can you let the learner attempt unaided? Could the preparation itself [give away the choice](https://fpf.tools/A.15.11:4.3)?
+
+Suppose for the moment we could establish each learner’s earlier ability exactly without affecting anyone. We have checked three and found one able. If the fourth was initially able, two could remain able. If the fourth was unable, that same learner could gain the ability. Even identifying both learners afterwards need not settle the question. If the first three had already included two able, we could have stopped. In an actual assessment, what does a first attempt establish about ability? Could watching another learner change it before the attempt? If a learner follows a partner’s gesture, what did the gesture leave them to decide? Could repeating the same interval after every beat also have passed the test?
+
+If the question is which thresholds the original count reached, a record saying only “at least two” can fail even with the later count. Two initially able and three initially able could both give three later. [Can the observer keep a short note and still stop early](https://fpf.tools/C.28.IE:5.3)?
+
+A learning probability of 1/2 does not limit actual gains to half the group that started without the ability. Even four beginners learning independently could produce three successes. With uncertain inputs carry their joint limits through the calculation ([C.16.IR §4](https://fpf.tools/C.16.IR:4)).
 
 Three in four leaves open which three. Individual assessment needs individual evidence. The fractions alone establish neither first choices nor causes.
 

@@ -6,12 +6,12 @@ section_id: "E.21:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.21/E.21__004_forces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.21 — FPF Pattern-Quality Evaluation CharacteristicSpace"
   - "E.21:3 — Forces"
-line_start: 128631
-line_end: 128641
+line_start: 138448
+line_end: 138458
 dependencies:
   - "A.17-A.19"
   - "A.19.ECS"
@@ -40,7 +40,7 @@ keywords:
 |---|---|
 | Comparability vs false precision | Pattern versions must be comparable, but ordinal qualities cannot be averaged. |
 | Completeness vs affordability | Evaluate every coordinate. Its rationale and evidence can be brief. |
-| Maturity vs length | A short pattern is mature only when selected mature-pattern ingredients are present in the body or neighboring pattern governing the claims. |
+| Maturity vs length | A brief explanation can do the same work as a more elaborate one. What can the reader obtain from each? |
 | Ontology vs usability | Names and kinds must be precise enough for the governed use without burying the first user-facing action. |
 | Semio precision vs semio-bias | Episteme and publication distinctions matter, but non-semio patterns lead with their own `EntityOfConcern`. |
 | Open-ended improvement vs stop | Improvement can continue forever, while one version needs a scoped stop condition. |

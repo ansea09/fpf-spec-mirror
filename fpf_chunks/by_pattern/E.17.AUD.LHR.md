@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.LHR.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
-line_start: 123869
-line_end: 124208
+line_start: 133686
+line_end: 134025
 dependencies:
   - "A.10"
   - "A.15"
@@ -181,7 +181,7 @@ Do not use it to rescue a unit whose publication-unit reading still shifts, and 
 Use this order when one local lexical head is carrying too much:
 1. name the overloaded word;
 2. restore the lexical-head kind;
-3. recover the supported reading. If several remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work;
+3. [recover the supported readings](https://fpf.tools/F.0.1:4.1). For each, [state what is related to what](https://fpf.tools/A.6.P:4.1) and who or what can take each place. If several readings remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work.
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
 5. restore the carried action or question under repair, if any;
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;

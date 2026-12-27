@@ -6,12 +6,12 @@ section_id: "C.21:6"
 section_title: "Archetypal Grounding (five domains)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__008_archetypal-grounding-five-domains.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:6 — Archetypal Grounding (five domains)"
-line_start: 66901
-line_end: 66936
+line_start: 69701
+line_end: 69736
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -74,9 +74,9 @@ Count that directed relation once in the numerator of AlignmentDensity and the c
 
 #### C.21:6.4 - Decision-making: entropy and concentration stay separate
 
-Draw twice independently from the same distribution of traditions. The probability of a match is HHI, the sum of squared shares (`TraditionShareConcentration`). `1 − HHI` gives the probability of different traditions. For uncertainty about one draw use Shannon entropy `−Σ pᵢ log₂ pᵢ` over positive shares. Here `TraditionShareEntropy` divides this value by `log₂ K` for a fixed set of `K > 1` categories.
+For two independent selections of work, the chance of encountering different traditions is `1 − HHI`. For the expected information in the tradition of a single draw, use entropy (§4.1). Here the category set stays fixed at three.
 
-**Both can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
+**Both HHI and entropy can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. HHI reaches `19/32`, so the probability of drawing different traditions falls to `13/32`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 

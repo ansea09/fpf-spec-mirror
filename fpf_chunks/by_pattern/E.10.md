@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
-line_start: 111841
-line_end: 113613
+line_start: 121625
+line_end: 123397
 dependencies:
   - "A.10"
   - "A.15"
@@ -520,12 +520,12 @@ If none fits, establish what is missing. Seek missing facts from their source. W
 
 ##### E.10:0.2c.18 - `strong`, `stronger`, `weak`, `weaker`, `support`
 
-Use strength wording only when the sentence makes the comparison dimension clear. Examples of more precise wording:
+Use strength wording only when the sentence makes the comparison dimension clear. What does the change affect?
 
 - For the content of a claim, would establishing one establish the other under the same assumptions? Check both directions. A guarantee over more conditions may entail the earlier guarantee without the converse.
 - For the evidence, specify the support class, need for world contact or authority, or threshold for admission. Raising the threshold can leave the claim unchanged.
 
-When comparing renderings, identify any `source-loss mode` (`A.6.3.CSC`) and its effect on what a reader can recover. For a decision, state what the evidence permits or when to abstain or reopen.
+When comparing renderings, identify any `source-loss mode` (`A.6.3.CSC`) and its effect on what a reader can recover. For a substitution, hold the subject, assumptions and use fixed. Could one rendering warrant a conclusion or action the other leaves open? Check in both directions, including conditions for abstaining or reopening the decision. If the original entails the revision but the revision leaves an earlier conclusion open, name what the reader can still infer and where to find the omitted grounds. A promise to preserve meaning also requires the same referents and interpretation (§6.2.2).
 
 Treat `support` as a cue to write the concrete subject, predicate, object, and use. If that sentence states a clear direct relation, use the pattern that defines or constrains it. If the predicate or a participant remains unclear, use `A.6.P`; if both are clear and no current pattern supplies the rule, use `A.6.RCD`. Use `A.6.6` when the claim concerns basedness.
 
@@ -595,9 +595,9 @@ Do not perform a global string replacement. Use search only to locate candidates
 
 ##### E.10:0.2c.23 - `case`, `scenario`, `example`, `pilot`, `anti-case`
 
-Use `F.19` to ask which step each illustration helps the reader follow. Usually give the proposition first. When starting from a case, make the question clear in time to interpret it and return to it. If a list could pass for a complete classification, justify its coverage or mark it as open. A single argument can cover the range. When readers must choose a case or construct the explanation, show how.
+Use `F.19` to ask which step each illustration helps the reader follow. Usually give the proposition first. If a case introduces the question, return to the question with an argument the reader can follow without the illustration ([E.7 §4.1](https://fpf.tools/E.7:4.1)). Give the grounds for choosing among cases when the practitioner must choose. If a list could pass for a complete classification, justify its coverage or mark it as open.
 
-If the word also carries an exact FPF use, name that use directly—for example a project situation, worked example, pilot, negative control, evidence case, comparison case, or source example—and apply its subject pattern. Do not reproduce this menu in the repaired prose.
+Give the material its actual role in the sentence. Did the author observe the event, propose a way to proceed, or construct a comparison to explain a choice? Where the role has a precise FPF meaning, apply the corresponding pattern.
 
 When a case also supplies a premise, evidence, source, test or counterexample, retain what warrants that use even if the recommended action stays the same.
 
@@ -1070,10 +1070,10 @@ Use Tech names in **Conformance Checklists, predicates, type signatures, and acc
 **At most one** plain twin per Tech designation for one stated local meaning and didactic use. Synonym piles are non-conformant because they create uncontrolled vocabulary sprawl (see F.14).
 
 **CC‑TWIN‑10 - Registry entry and DRR.**
-Every admitted plain twin has a **registry entry** recording `tech`, `plain`, `referenceScheme`, `localSenseClaim`, `sourceOrPracticeBoundary`, `didacticUse`, `head`, **SenseFidelity = {3,2,1,0}**, ambiguity notes, counterexamples, and DRR id. A change opens a **DRR**.
+Every admitted plain twin has a **registry entry** recording `tech`, `plain`, `referenceScheme`, `localSenseClaim`, `sourceOrPracticeBoundary`, `didacticUse`, `head`, `SenseFidelity`, ambiguity notes, counterexamples, and DRR id. For `SenseFidelity`, record the grounds for the equivalence required by CC‑TWIN‑2. Resolve each expression in its intended passage, including the first-use gloss. Which other reading could change what the reader identifies or believes they may do? Show what in the passage rules it out. If it remains possible, revise the wording or keep the Tech designation. A change opens a **DRR**.
 
 **CC‑TWIN‑11 - Tests.**
-Twin entries pass the **Twin Harness** (see F.15): *Head term*, *Kind consistency*, *same value and local meaning*, *Stop-list compliance*, and *First-use gloss*. When a `SchemeSenseCell` is current, the harness also checks the exact cell.
+Apply the [twin-register checks in F.15 §10](https://fpf.tools/F.15:10) to the expressions as readers encounter them. Check the head, kind, named value, local meaning, placement and conditions of reuse. Apply the stop-list and first-use gloss rules above. When a `SchemeSenseCell` is current, check the exact cell.
 
 ### E.10:7 - Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous
 

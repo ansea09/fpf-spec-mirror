@@ -6,12 +6,12 @@ section_id: "C.40.OCN:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__011_architectural-rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:10 — Architectural Rationale"
-line_start: 96470
-line_end: 96473
+line_start: 104083
+line_end: 104086
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -28,5 +28,5 @@ keywords:
 
 ### C.40.OCN:10 - Architectural Rationale
 
-The complete account connects changes in the question, receiving contribution and obtaining way. Its inquiry, characterization, search and qualification Methods remain independently usable. Their conditional connections produce the opportunity; the publication order imposes no work order. Subject practices provide the mechanisms and evidence for each contemplated change.
+The same effect links a search for uses to a search for means. A change in what a recipient would accept can alter which means qualify. A change in what can be delivered can expose another worthwhile use. Keep the two searches available separately when only one is needed.
 

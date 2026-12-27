@@ -6,12 +6,12 @@ section_id: "C.3.5:3"
 section_title: "Anchors K0…K3 (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.5/C.3.5__004_anchors-k0-k3-informative.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
   - "C.3.5:3 — Anchors K0…K3 (informative)"
-line_start: 59854
-line_end: 59895
+line_start: 62199
+line_end: 62242
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -70,5 +70,7 @@ keywords:
 
 **Non-example.** A class whose candidate identity matters beyond the declared structure is not K3.
 
-**Planning.** For a use that relies on equivalence, make the equivalence witnesses explicit and establish receiver acceptance. If the recipient must continue a construction, does each permitted change have a permitted counterpart with the required result? Check both directions for interchangeable representatives. High `CL^k` is justified only when the obtaining bridge and its assertion demonstrate preservation of the relevant equivalence structure.
+**Planning.** State which structure a correspondence must preserve. Show the correspondence and establish that the recipient accepts it for this use. Does the membership verdict survive the substitution? If the use also depends on particular conditions of the criterion, check each of those separately. A changed condition can leave the verdict intact. High `CL^k` requires grounds that the obtaining bridge preserves the relevant equivalence structure.
+
+**Will the recipient keep working on the result?** Recover the permitted operations on each representative. Include which parts the agent can select and change. Match each permitted choice to one that leaves corresponding results **with the rights and means for the next choice**. Can the agent identify and carry out a matching choice with the information available then? Before cases can be distinguished, one choice must work across them. If every step preserves the correspondence on these terms, repeat the match to carry across any finite sequence. For interchangeability check both directions on the same corresponding pairs. If a match fails, identify the property or permission on which it turned. Require that too in choosing a representative, restore the option separately or limit what the substitution promises. A fixed goal may still be reachable. For the case where the agent chooses the operation but cannot select its result, see [C.40 §4.12.1](https://fpf.tools/C.40:4.12.1).
 

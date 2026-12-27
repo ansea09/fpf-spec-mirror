@@ -6,12 +6,12 @@ section_id: "A.4:9"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.4/A.4__010_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.4 — Compare a System's Intended Design with Its Operating Conditions"
   - "A.4:9 — SoTA-Echoing"
-line_start: 15183
-line_end: 15198
+line_start: 15604
+line_end: 15619
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -32,13 +32,13 @@ keywords:
 
 **Practice question.** How can an operating observation answer a design question while preserving the selected requirement, comparable conditions and a separate decision about what to change?
 
-First identify what the comparison is meant to establish, then apply an explicit decision rule. The distinction in the NASA *Systems Engineering Handbook*, Rev. 2, NASA/SP-2016-6105, [§2.4](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/) is useful here: compliance with specified requirements and suitability for intended use in the intended environment answer different questions. This supports §4 steps 1–3: a passed flow requirement is not by itself proof of operational suitability. NASA's wider life-cycle process is outside this bounded method; its source role here is the separation of comparison purposes.
+**Which comparison can settle the question of use?** The NASA *Systems Engineering Handbook*, Rev. 2, NASA/SP-2016-6105, [§2.4](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/) distinguishes verification against specified requirements from validation in the intended environment. Retain the two questions. Knowing which comparison a test passed still leaves open what that pass predicts for the enclosing System. Adapt the approach in A. Levenchuk, *Systems Engineering*, R8, chs. 3 and 8. In §4, step 1, link the tests across scales from the start. This costs an observation of the whole in use where the inference from the local test is in doubt. It can expose a mistaken expectation even when the supplier has met every commitment.
 
 For a quantitative requirement near a measurement limit, the competing answers are simple acceptance and guarded acceptance. [JCGM 106:2012, §§8.2–8.3](https://www.bipm.org/en/doi/10.59161/jcgm106-2012) supplies both: simple acceptance compares the measured value directly with the tolerance; guarded acceptance narrows the acceptance region to reduce false acceptance. The former is a suitable choice when the parties accept its risk and the measurement uncertainty is adequate for their purpose. The latter can cost more false rejections. Neither changes the specified tolerance itself.
 
-Apply §4 steps 2–4. Follow the governing decision rule and recover its uncertainty basis. If the parties can choose, compare the protection each rule affords with the required protection and cost of false rejections. The availability of an uncertainty estimate alone does not settle the choice.
+[JCGM 106:2012 §§9.3–9.4](https://www.bipm.org/en/doi/10.59161/jcgm106-2012) distinguishes the risk for a particular measured item from the two joint probabilities for an item drawn from the process. Apply §4 steps 2–4. Follow the governing decision rule and recover its uncertainty basis. If the parties can choose, compare the protection each rule affords with the required protection and cost of false rejections. The availability of an uncertainty estimate alone does not settle the choice.
 
-The exact-value pump comparison in §5.1 needs no extra uncertainty calculation. In a separate constructed variant, the available estimate is `105 L/min`, its justified coverage interval is `97–113 L/min`, and the minimum requirement remains `100 L/min`. Simple acceptance accepts the point value. A selected rule requiring the entire interval to satisfy the minimum withholds acceptance because `97 < 100`. Both use the same observation; the second result does not establish that the pump delivers less than 100. This is why step 4 distinguishes an evidential limit from an established discrepancy, and step 5 leaves any response to its own authority.
+**When should we look again?** [Waymo, *Safe to Deploy* (2025)](https://waymo.com/blog/2025/06/safe-to-deploy/) describes comparing predictions made before deployment with performance observed afterwards. Adopt this return to the prediction in §4, steps 1–4. A change of operating conditions calls for checking comparability before counting an observation against the prediction. The account describes one company's practice. Our test of the inference across scales in §5.1 is a separate construction.
 
 Reopen the chosen rule if the uncertainty or condition-translation basis changes, or the receiving use changes the tolerated decision risk. If the selected account instead contains a descriptive prediction, return to step 2 and recover its prediction-comparison rule; a conformity-assessment source does not authorize recalibrating the prediction or revising a requirement.
 

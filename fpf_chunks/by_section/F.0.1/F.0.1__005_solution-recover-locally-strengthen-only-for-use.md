@@ -6,12 +6,12 @@ section_id: "F.0.1:4"
 section_title: "Solution — recover locally, strengthen only for use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__005_solution-recover-locally-strengthen-only-for-use.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:4 — Solution — recover locally, strengthen only for use"
-line_start: 133170
-line_end: 133233
+line_start: 143007
+line_end: 143070
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -36,7 +36,7 @@ keywords:
 1. **Name the question.** What does the reader need to understand or do, and what would reading this expression differently change? The question may concern the wording itself or something the passage describes.
 2. **Identify the source.** Give the exact source and edition. A discipline or shelf label is not enough.
 3. **Locate the passage.** Point to the claim, definition, example, rule, or other passage used.
-4. **Test the readings.** For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For an independent reading, establish what the reader inferred and what help they received.
+4. **Find and test the readings.** If the meaning is uncertain, [find the action or relation in the source](https://fpf.tools/F.2:6.1). What could occupy the expression’s place in it? Recover [who or what can play that part](https://fpf.tools/F.3:6.2), when and under what conditions. Does the passage describe what happens, what can happen or what someone must do? Substitute each plausible reading in the passages that rely on it, including any exceptions. For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For an independent reading, establish what the reader inferred and what help they received.
 5. **Return the meaning to the question.** If the reader asked what the expression means here, give the supported reading. Where several survive, carry them to the decision or name what would distinguish them. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
 
 The source, edition, expression, passage, and plain meaning are the ordinary minimum. A brief scoped heading may keep an already established source in view; repeated source tags are unnecessary when the reading remains unambiguous.

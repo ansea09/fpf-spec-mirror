@@ -6,12 +6,12 @@ section_id: "A.15.11:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:11 — SoTA-Echoing"
-line_start: 35870
-line_end: 35895
+line_start: 37369
+line_end: 37394
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -20,6 +20,9 @@ dependencies:
   - "C.11.DUA"
   - "C.40"
   - "C.40.CD"
+  - "C.43"
+  - "C.44"
+  - "C.45"
   - "E.11"
   - "E.23.CAE"
   - "E.23.CDI"
@@ -30,13 +33,13 @@ keywords:
 
 The method combines arranging an encounter, showing relevance, enabling use and comparing the cost and result with leaving the work alone. No study below establishes the whole method across domains.
 
-**Consider what the helper selected.** In [Shafto, Goodman and Griffiths (2014)](https://doi.org/10.1016/j.cogpsych.2013.12.004), §6, learners’ judgements depended on how they believed examples had been selected. Section 4.3 asks what selecting the occasion can disclose. Its deduction concerns possible answers under a known rule. It does not predict what a recipient will infer.
+**Consider what the helper selected.** [Shafto, Goodman and Griffiths (2014)](https://doi.org/10.1016/j.cogpsych.2013.12.004) varied both how category examples were chosen and how the choice was described to learners (§8, Figs. 8–9). Both affected how broadly learners generalised in that task. In their causal learning task (§10, Figs. 13–14), only the group that had first chosen interventions to teach someone else showed the predicted differences for both surprising events. Those participants chose what to show without seeing the outcome of those interventions. Section 4.3 asks what the choice of occasion can disclose under a known rule. That deduction limits the possible answers. What the recipient actually inferred requires separate evidence.
 
-**Adapt relational comparison; reject a hint as proof of spontaneous use.** Gick and Holyoak's [Schema Induction and Analogical Transfer](https://doi.org/10.1016/0010-0285(83)90002-6) (1983) remains a historical experimental anchor for this distinction. Their comparison of example structures informs §4.2; their prompted and unprompted conditions inform §4.5. A principle or diagram added to one story did not reliably produce the same benefit as their richer comparisons.
+**Compare the relations and distinguish spontaneous use from use after a hint.** In Gick and Holyoak’s [Schema Induction and Analogical Transfer](https://doi.org/10.1016/0010-0285(83)90002-6) (1983, Experiment 4, Table 5), all participants were asked to compare two stories. Of those given two analogues, 45% reached the target solution before a hint to apply the stories to the new problem, compared with 21% of those given one analogue and a control story. The comparison of problem structures informs §4.2. The authors’ record of solutions before and after a hint informs §4.5. Adding a principle or diagram to one story gave no reliable advantage in Experiments 2–3. The authors found benefits with two analogues in Experiments 5–6.
 
-These bounded tasks do not prescribe an example quota or establish transfer to all work. Relational comparison is worth its added effort when a simple pointer leaves applicability unclear.
+These bounded tasks establish neither a required number of examples nor transfer to all work. Where a simple pointer leaves applicability unclear, what choice could a comparison change? Weigh that gain against the work it takes (§4.6).
 
-**Adapt cue placement and cost comparison.** Tsai and Gilbert's [Strategic reminder setting for time-based intentions](https://doi.org/10.3758/s13421-025-01708-x) (2025) examines short laboratory intentions, reminder effort and cue visibility. It informs §§4.3 and 4.6: an external cue changes both the remembering task and the ongoing work. The alternative is using the support already available.
+**Adapt cue placement and cost comparison.** Tsai and Gilbert's [Strategic reminder setting for time-based intentions](https://doi.org/10.3758/s13421-025-01708-x) (2025) examines short laboratory intentions, reminder effort and cue visibility. In [Experiment 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12589243/), reminders improved accuracy on the ongoing task when participants had to reveal the clock. With the clock always visible that gain was not established. In §§4.3 and 4.6 keep the usual aids available and check both timely action and ongoing work.
 
 These experiments concern known intentions and cannot establish discovery of an unnoticed method. Use their contribution after identifying a candidate occasion; do not generalize their brief delays or participant exclusions into everyday guarantees.
 

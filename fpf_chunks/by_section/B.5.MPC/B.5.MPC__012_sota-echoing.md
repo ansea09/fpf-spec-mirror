@@ -6,12 +6,12 @@ section_id: "B.5.MPC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:11 — SoTA-Echoing"
-line_start: 50627
-line_end: 50662
+line_start: 52501
+line_end: 52536
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -21,6 +21,7 @@ dependencies:
   - "B.3.3"
   - "B.5"
   - "B.5.4"
+  - "B.5.MPC.IC"
   - "C.11.DUA"
   - "C.16"
   - "C.29"
@@ -28,6 +29,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.39"
+  - "C.39.INV"
   - "C.40"
   - "U.Dynamics"
 keywords:
@@ -45,7 +47,7 @@ The source develops a framework for experimental-physics modeling; it supplies n
 
 **What makes a mathematical result usable after changing its representation or receiving operation?**
 
-Fong and Spivak's preservation-under-composition account supplies a comparison where category-theoretic structure is applicable. **Adapt** it through C.29.1 and :4.3 to the equality, bound or behavioral relation needed. Compared with transferring a result because formulas look alike, this exposes a failed operation or a lost distinction. [Source, §3.3.2](https://arxiv.org/pdf/1803.05316).
+Fong and Spivak's definition of a functor (Definition 3.35, preservation of identities and composition) supplies a comparison where category-theoretic structure is applicable. **Adapt** it through C.29.1 and :4.3 to the equality, bound or behavioral relation needed. Compared with transferring a result because formulas look alike, this exposes a failed operation or a lost distinction. [Source, §3.3.2](https://arxiv.org/pdf/1803.05316).
 
 Mathematical preservation does not establish the physical account. Use a less elaborate argument when it supplies the same comparison; reconsider the chosen relation when the receiving operation or tolerated loss changes.
 
@@ -57,7 +59,7 @@ This is an account of physical computation, not a universal criterion establishe
 
 **When should notation be changed during the reasoning?**
 
-The operative-notation accounts discussed in :10.3, together with Zhang and colleagues' *How Notations Evolve* (2026), support relating meaningful distinctions to the expressive and perceptible differences of a notation. **Adapt** that question in :4.3: construct an expression and try the operation it should support. Compared with assessing the appeal of isolated symbols, this can expose an omitted count meaning or an unusable compound expression. [Contemporary study](https://glassmanlab.seas.harvard.edu/papers/notationsCHI26.pdf).
+The operative-notation accounts discussed in :10.3, together with Zhang and colleagues' *How Notations Evolve* (2026), support relating meaningful distinctions to the expressive and perceptible differences of a notation. **Adapt** that question in :4.3: extend an existing feature or use another, then check the intended operation and the reading of earlier expressions (§5.1). Compared with assessing the appeal of isolated symbols, this can expose an omitted count meaning or an unusable compound expression. [Contemporary study, §§3.1.5, 3.2.4–5](https://glassmanlab.seas.harvard.edu/papers/notationsCHI26.pdf).
 
 The historical analysis supports notation-design questions; it does not demonstrate that these expressions improve human or AI performance. Reconsider the scheme when the intended operation cannot be performed or a meaningful difference cannot be recovered at acceptable effort.
 

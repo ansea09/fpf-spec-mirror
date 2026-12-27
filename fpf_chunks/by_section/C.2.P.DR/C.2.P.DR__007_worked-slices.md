@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__007_worked-slices.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:5 — Worked slices"
-line_start: 58631
-line_end: 58731
+line_start: 60960
+line_end: 61060
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,19 +51,19 @@ keywords:
 
 Wording: "The P2W path routes the team from principle to work."
 
-What would the team need the highlighted path to establish? To inspect which records connect a principle to work, follow the represented links and check what each link relates. To decide who should act next, check which sequence or next choices the applicable instruction or plan permits, under whose authority and who is assigned. The task order can change even while the same record links stay highlighted. The repair records the first use:
+What does the highlighted path itself establish? To inspect which records connect a principle to work, follow the represented links and check what each link relates. If the team used a first principle, which distinction about the problem made it relevant? How did it affect the question or the answer? To decide who should act next, check which sequence or next choices the applicable instruction or plan permits, under whose authority and who is assigned. The task order can change even while the same record links stay highlighted. The team records what the path shows about the links.
 
 ```text
 DeclarativeRepresentationRepair:
   VisibleExpressionOrArtifact: P2W graph expression with a highlighted path or path slice
-  CurrentDirectObjectOrRelation: exact E.18 `PathSlice` and E.18.1 carry-through relation among the named records when those objects are current
+  CurrentDirectObjectOrRelation: the selected E.18 `PathSlice` and the links actually represented between the records
   RepresentationOrCorrespondenceUse: highlighted nodes and edges render the selected E.18 `PathSlice`; the highlight adds no work ordering
   SourceOrPublicationRelation: none
   DisputedInference: ordered work route for the team
-  RecoveredGoverningPattern: E.18.1, with A.15.2 or A.15.1 only if planned or dated work is current
-  RetainedUse: selected graph path and carry-through relation for inspection
+  RecoveredGoverningPattern: E.18 for the path. Use E.18.1 to examine how an accepted claim about the problem affects the use of a linked record. Use A.15.2 for planned work and A.15.1 for dated work.
+  RetainedUse: inspect the selected graph path and what each link connects
   ConclusionAndGrounds: no work route or prescribed workflow by path shape alone
-  StopOrReopenCondition: stop at inspection of the selected path and carry-through relation; use A.15.2 for a prescribed work sequence. If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
+  StopOrReopenCondition: stop at inspection of the selected path and its links. Use A.15.2 for a prescribed work sequence. If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
 ```
 
 #### C.2.P.DR:5.2 - Evidence path near release
@@ -108,7 +108,7 @@ Return to the wording. The pruning argument supplies a law. For a `U.Mechanism`,
 
 Wording: "The preserved heat-flow path authorizes the valve change."
 
-What can the highlighted path settle? In any diagram-based decision, identify the relation its marks describe. From the proposed conclusion work back to any further relation it would require. A route drawn on a site plan can show where a passage is represented. To say who approved using it, find the applicable decision or rule. The distinction also determines what can be returned from this graph.
+What does the highlight tell us about the flow? Which decision or rule, if any, permits the operator to act?
 
 Repair:
 

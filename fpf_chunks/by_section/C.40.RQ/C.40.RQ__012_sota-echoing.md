@@ -6,12 +6,12 @@ section_id: "C.40.RQ:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:11 — SoTA-Echoing"
-line_start: 98405
-line_end: 98416
+line_start: 106049
+line_end: 106060
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -26,11 +26,11 @@ keywords:
 
 **Practice question.** How can an opportunity inquiry respond to changed premises without either replaying every result or preserving unsupported opportunities and advice?
 
-**Best-known line for this use.** Qualify the claim-sized change, establish reliance, and return the affected question to its owner. This pattern **adopts** A.10.1's bounded source-to-use discovery only for that source-change question in `:4.2`, and **adapts** the professional follow-up distinction among observation, interpretation, advice, decision, and implementation in `:4.5`–`:4.6`. C.40.PC, C.40.DC, C.40.JF, C.40.OP and the applicable professional engagement Method supply the opportunity-specific result being reconsidered; G.11 retains currentness and refresh work.
+**Adopt** [A.10.1](https://fpf.tools/A.10.1:4) in §4.2 for finding and reconsidering uses of a changed source within a stated reach. A reference search can recover the citation while missing an uncited assumption. In §5.2 the known use can be corrected even though the recipient’s copy remains beyond inspection. A search result identifies where a judgement is due. The supplying practice still has to establish what applies there.
 
-**What needs rechecking?** Recheck the whole when the affected grounds cannot be separated. The manual route in §5.1 has independent permission. In §5.2 updating the citation alone would miss the change to the claim it supported. Trace the affected premise into use. Where the search has limits, report what remains open.
+**What needs rechecking?** Reconsider the whole argument where its grounds cannot be separated. When one conclusion stands independently, preserve it and recheck the comparison that used the others. In §§4.5–4.6 **adapt** [PSDA.15 §§4.1–4.6](https://fpf.tools/PSDA.15:4.1) to distinguish observation, interpretation, advice, decision and implementation. In §5.3 a limit on who can advise leaves an independent technical result available. G.11 addresses source currency and refresh. Return a changed opportunity to the relevant work in C.40.PC, C.40.DC, C.40.JF or C.40.OP.
 
-**AI-specific source return.** The current [NIST AI RMF Playbook, MAP 1.1](https://airc.nist.gov/airmf-resources/playbook/map/) emphasizes receiving context, assumptions, operational requirements, and downstream effects of system changes. This pattern **adapts** that line in `:4.1`, `:4.3`, and `:5.1`: a changed configuration or use requires qualification of the receiving contribution, not merely a fresh product label. The source does not supply the client's evaluation, permission, or causal result.
+**Adapt** the [NIST AI RMF Playbook, MAP 1.1](https://airc.nist.gov/airmf-resources/playbook/map/). Start with the actual setting, the people affected and how a change in system performance could alter subsequent decisions. A narrower evaluation can miss consequences for work routed elsewhere. In §§4.1 and 4.3 follow the displaced work through shared resources to the people still relying on them (§5.1). Check those effects even if the name of the product and the terms for the other users are unchanged. The Playbook prompts that inquiry. Evidence for permission, performance and causal effect must come from the use in question.
 
 **Limits and reopen.** The cases are constructed probes of the distinctions, not evidence of field effectiveness. Reopen the relevant requalification rule when actual uses reveal missed dependence, an inadequate discovery frame, unaffordable burden, or a stronger direct-domain method. Changes to the guidance itself go to its maintainer.
 

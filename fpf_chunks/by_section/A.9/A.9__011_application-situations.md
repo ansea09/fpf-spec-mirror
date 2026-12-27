@@ -6,12 +6,12 @@ section_id: "A.9:10"
 section_title: "Application situations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.9/A.9__011_application-situations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
   - "A.9:10 — Application situations"
-line_start: 29195
-line_end: 29198
+line_start: 30474
+line_end: 30477
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"

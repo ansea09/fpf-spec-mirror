@@ -6,12 +6,12 @@ section_id: "C.36.RP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 102298
-line_end: 102307
+line_start: 111599
+line_end: 111608
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -20,6 +20,7 @@ dependencies:
   - "C.19"
   - "C.2.8"
   - "C.36"
+  - "C.39.INV"
   - "C.40"
   - "E.10.INT"
   - "E.23.CAE"

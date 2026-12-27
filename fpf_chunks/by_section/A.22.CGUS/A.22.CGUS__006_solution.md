@@ -6,12 +6,12 @@ section_id: "A.22.CGUS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22.CGUS/A.22.CGUS__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
   - "A.22.CGUS:4 — Solution"
-line_start: 43574
-line_end: 43734
+line_start: 45116
+line_end: 45278
 dependencies:
   - "A.10"
   - "A.15"
@@ -200,7 +200,9 @@ If a durable name or a relation between local senses is the question, use F.17, 
 
 **What changed?** Recheck identity if a constituent, selected relation occurrence, applied constraint or use frame changed. Recheck membership if a locus binding or potential continuation changed. For a new fact, test result, evidence item or time window, replay the affected judgements and current set from their basis rows (CC-CGUS-4). For a changed omission, reconsider the use of the description. Check a changed neighboring claim under its own pattern.
 
-**What will lifting a restriction make possible?** Where could it first have affected the work? For example, did the generator withhold a proposal or did the checker reject it? A complete list of submissions to the checker can omit proposals withheld earlier. For successive decisions to pass a proposal unchanged or stop it, C.40 §4.2.1 shows which answers can be inferred and which to obtain before losing access.
+**What will lifting a restriction make possible?** Start with the first choice the restriction could have changed. Which proposals could that choice now produce or let through? A complete list of submissions can omit proposals withheld during generation. For successive decisions to pass a proposal unchanged or stop it, [C.40 §4.2.1](https://fpf.tools/C.40:4.2.1) shows which answers can be inferred and which to obtain before losing access. For a change in restrictions on the proposed action see [A.21 §4.6](https://fpf.tools/A.21:4.6).
 
-**Back to your case.** With that restriction lifted, can the successor produce the missing input, arrange the trials and use the findings in time? A prediction may settle which proposal to pursue. If the agreement calls for every trial, establish each performance even when the first failure settles the verdict.
+If the only change is to relax a necessary condition, each previously available continuation still meets it and all its other conditions. If the step itself will go, set aside its outputs too. Did it supply a finding, a reservation or the occasion for someone to act? Follow each lost contribution to the first decision or performance that used it. Could another source supply what is needed in time? If only the refusal needs to change, try retaining the operation that supplied the contribution.
+
+Can the successor produce the missing input, arrange the trials and use the findings in time? A prediction may settle which proposal to pursue. If the agreement calls for every trial, establish each performance even when the first failure settles the verdict.
 

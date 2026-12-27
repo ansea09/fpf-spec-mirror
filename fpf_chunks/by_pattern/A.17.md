@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.17.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.17 — Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured"
-line_start: 37459
-line_end: 37598
+line_start: 38964
+line_end: 39107
 dependencies:
   - "A.17"
   - "A.18"
@@ -75,6 +75,10 @@ When measurement concepts are not kept distinct, several issues arise:
 ### A.17:4 - Solution
 
 **Establish “Characteristic” as the one canonical construct for “what is measured.”** In every FPF context, the _aspect or trait_ being measured MUST be referred to as a **Characteristic**. This term replaces “axis” or “dimension” when they are used as names for the measured aspect; Plain aliases must keep that mapping clear. By fixing a single name and schema, we separate a **Characteristic** from its **Scale** (and **Unit**), and from any observed **Value/Level** on that scale. The solution also differentiates single-entity vs multi-entity cases and binds all measurements to the standard CSLC sequence.
+
+**Which aspect matters?** Work back from the act that could fail. What would count as enough, for whom and under which conditions? Vary the counterpart while leaving the proposed bearer unchanged. If the answer changes, a reading about that bearer alone leaves something out. You may need the relation, or separate readings and a rule connecting them.
+
+Suppose the available amount must meet the requirement on each occasion. Match them on the **same** occasion. If the least supply covers the greatest requirement, all matches work. If it falls short, can those extremes occur together? To rule out a guarantee, find a possible match in which supply falls short. Where subtraction is meaningful, subtract the requirement from the supply in each allowed match. A nonnegative lower bound on these margins suffices. If someone must also decide which amount to change, check whether the margin alone still suffices.
 
 **Recover the same aspect.** Identify a Characteristic by the aspect it distinguishes, the domain and arity of its possible subjects, the roles of an ordered subject tuple when relevant, and the conditions constitutive of that aspect. A changed reading, bearer, observation window or description does not by itself define a new Characteristic. A different Scale can express the same aspect through a justified conversion. Conversely, an unchanged name does not preserve the Characteristic if it now distinguishes another aspect or changes the subject roles. Preserve the original definition and establish the correspondence needed by the receiving comparison; unresolved equivalence is not identity. A content evaluation and a physical observation can both use this rule without being the same measurement practice.
 

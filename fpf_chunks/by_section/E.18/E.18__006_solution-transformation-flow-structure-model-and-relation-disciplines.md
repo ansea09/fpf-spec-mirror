@@ -6,12 +6,12 @@ section_id: "E.18:5"
 section_title: "Solution - Transformation-flow structure model and relation disciplines"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__006_solution-transformation-flow-structure-model-and-relation-disciplines.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:5 — Solution - Transformation-flow structure model and relation disciplines"
-line_start: 124689
-line_end: 125075
+line_start: 134506
+line_end: 134894
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -44,7 +44,7 @@ Use a GateCrossing for a governed change of binding and a LaunchGate for a gover
 
 #### E.18:5.1 - S1 - Selected Structure (conceptual)
 
-Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. For example, a Method can call for a check, a technician can perform it during a job, and a report can state its outcome. To explain what happened, establish which performance produced the outcome used in this case. To design a repeatable arrangement, specify how the required check will be provided under the allowed conditions. A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
+Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. Distinguish a required operation, an actual performance and a report of the result. Which performance produced the result used here? To design a repeatable arrangement, specify how the operation can be performed under the allowed conditions. A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
 
 When a result from one independently identified flow is used in another, [E.18.NET:4.7](https://fpf.tools/E.18.NET:4.7) shows how to follow that connection through the performers and the methods they use.
 
@@ -59,13 +59,15 @@ This selection identifies an organization; it does not create its participants o
 
 An occurrence may itself be a constituent participating in another relation. An exact scope or budget contributes to S through C when it is an applied selection constraint; a record, diagram, selecting system or valuation is not an extra identity discriminator.
 
-The plant’s blend-preparation method includes a mass-dosing submethod for adding syrup to the mixing vessel. That is a relation between two methods and can be specified before a batch is run. In the creation flow, the record for Tuesday’s batch identifies the dosing unit that applied the submethod and delivered the measured syrup into the vessel. The mixer combined it with the other ingredient. The filler then used the resulting blend to fill bottles. The constituent relation tells the designer where to look for dosing instructions. Read the target mass and stop rule in the recipe and dosing procedure. Delivery, mixing and filling explain what the participating systems actually did to the material and where the result went. The dosing unit can remain the same unit and retain its dosing capability after the transfer. To rely on it for a later lot, establish its condition, available time and supply for that lot.
+**Which method is part of which?** [Read the construction rule for the whole](https://fpf.tools/B.1.5:4.1). Does it require this method or admit it as one way of making a required contribution? In either case it is a part if the contribution participates in the whole method’s reusable action. Merely using a result that could come from elsewhere leaves that question open. Where can you find the instructions? To explain a particular transformation, establish which alternative was used, who or what supplied the contribution, what changed, and what the next operation received. What remained available for another use? Establish the condition and means of the performer for that use ([§6](https://fpf.tools/E.18:6)).
 
 A.6.1:4.5 supplies actual application and declaration-local argument/result bindings. Use the subject's direct rules for physical transfer, Work, actual Transformation, production, causation, source use or other participation. A local compound claim can state what follows from established base relations without becoming an additional relation occurrence in R.
 
-**Follow the transformation the question concerns.** In a filling plant, metering, blending and filling can be grouped by what they contribute to the batch. To establish that one group supplied the next, trace which material or result passed between them. Two dosing pumps can supply the same blend without either waiting for the other. Where liquid recirculates, trace the return in the operating mode of interest. For the batch under investigation, follow the material through the connections actually used.
+**Follow the transformation the question concerns.** Trace the input the performer actually received, how it was interpreted, which action followed and what effect reached the next participant. When a description also directs action, identify the revision in use. To predict the effect of editing it, compare the actions the two revisions would select under the same starting conditions. Follow each through the responses it would provoke, including [feedback](https://fpf.tools/C.43:4.1.1). A later correction can restore the final result while changing the work it took to obtain it.
 
-The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. To attribute a change to that setting, compare command selection at the two settings for the same input, holding other relevant conditions fixed. Link the actual command to the running revision and the batch observations. To attribute a difference in amount, follow both settings through valve response and feedback under comparable external conditions. A separate cutoff could end both deliveries at the same point. E.18.2 describes a selected flow mathematically when that is the result needed.
+**Where did a result actually pass from one operation to another?** Separate contributions can reach one result in parallel. Establish a transfer by following what one supplied and another used. Where material returns, trace its path in the operating mode of interest, using the connections actually in service.
+
+An expression can describe a transformation, supply an input to it or do both. To isolate a change in command, compare how each revision interprets the same input and chooses the action. To establish a change in the result, follow the action through the response under comparable external conditions. Could an independent limit give both courses the same outcome? See [§6](https://fpf.tools/E.18:6) for dosing and [E.18.2 §4.3](https://fpf.tools/E.18.2:4.3) for a mathematical description of the selected flow.
 
 If the required governor is absent, return missing-governor; if a deciding fact is unavailable, return missing-information; if sufficient facts fail the positive test, return factually unsupported. A negative conclusion requires its own applicable non-obtaining criterion. A proposed arrangement can remain useful as a description or model while the stronger selected-structure claim is unresolved.
 
@@ -136,7 +138,7 @@ Facts or claims establish the case values. A declaration or rule supplies only t
 
 A gate decision evaluates the crossing under A.21 and does not establish the underlying facts or apply a rule by itself. A permission claim is separate under A.2.8.PER and is cited only when authorization is current. None of those items entails another.
 
-For example, an analytical use can change its unit binding from metres to centimetres using the applicable conversion and the actual source values. Retain those from/to values and the conversion basis. A gate is needed only if a current profile governs that change. A regulated calibration change before launch retains its applicable gate, required checks and any separate authorization; an unavailable case value remains missing information. If no governing rule states the conversion, return missing-governor.
+When a value changes units, keep both values and the conversion basis. Establish the case values and the applicable rule separately. Apply a gate only when the current profile requires it. Check any separate authorization on its own grounds (§6).
 
 | Changed binding or separately placed retargeting | Basis to distinguish, or honest stop |
 | --- | --- |
@@ -217,7 +219,7 @@ Minimum split-and-join use names the selected `TransformationFlowStructure`, the
 
 Apply the definitions and tests in `A.19.CPM`, `A.19.SelectorMechanism`, `C.18`, `C.19`, and `G.5` when comparator, selector, archive, pool, or result-declaration claims are current; use `E.17` for a source-backed publication face and return to source, `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability, `A.21` for a gate claim, and `G.11` for a refresh claim.
 
-For evolutionary-engineering work, the same selected structure may contain, for example, loci for variant generation, retention, archive or front treatment, comparison, selected-set result declaration, actual publication, architecture-candidate movement, planning, performed work, effect measurement, residual triage, and refresh.
+Which positions can the same selected structure contain? Identify the contributions that the question requires, including the actual use and revision of results where these affect the answer (§6).
 
 E.18 defines the selected organization, its position and occurrence resolution, crossings, valuations, pins and dependency-addressed refresh.
 
@@ -251,7 +253,7 @@ Every included and boundary position must resolve through `FlowPositionRef` in t
 
 The tuple is the complete `SubflowRef` identity. Replacing the parent, an included position, an included internal relation occurrence, or a boundary position gives another reference; reidentifying the parent invalidates the old resolution. Changing only a valuation, path or slice, tag, actual filling, graph, mathematical description, publication, or demonstrative view leaves the reference unchanged while the tuple still resolves. Branching, joining, or cycling inside the portion does not make it a network.
 
-**Quick discriminator.** Grinding, dosing, and wetting may be shown as a coffee-preparation subflow while their positions, internal relation occurrences, entry, and exit all remain in one coffee-brewing TFS. If heating instead has its own TFS identity and boundary and an identified relation connects it to preparation, use `E.18.NET` for that connection. The network members are heating and brewing. Locate preparation within brewing by `SubflowRef`.
+**Is a network needed?** Has another structure been identified with its own boundary and a relation connecting it to this one? Use E.18.NET for that connection. Keep a reference to a portion inside its own parent (§6).
 
 #### E.18:5.3 - S3 - Publication discipline (faces)
 

@@ -6,12 +6,12 @@ section_id: "A.1.CSD:0"
 section_title: "Practitioner Entry"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__002_practitioner-entry.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:0 — Practitioner Entry"
-line_start: 4328
-line_end: 4365
+line_start: 4497
+line_end: 4534
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -33,6 +33,7 @@ dependencies:
   - "C.29"
   - "C.30.ILC"
   - "D.1"
+  - "D.6"
 keywords:
 ---
 
@@ -42,7 +43,7 @@ keywords:
 
 **Working question.** Which Systems could undergo the change that matters to this decision, and what would establish that the answer covers the cases the recipient relies on?
 
-**First useful move.** Name the focus and what the recipient must decide. Identify the change that counts, when and where it matters, and who can determine that criterion. Use a rule covering the domain if one already settles the question. Otherwise trace a supported relation or possible path. Could a wider arrangement change the answer while everything reported about this System stays the same? Could the total stay the same while one recipient loses service?
+**First useful move.** Name the focus. What do you or others need to decide or find out? Identify the change that counts, when and where it matters, and who can determine that criterion. Use a rule covering the domain if one already settles the question. Otherwise trace a supported relation or possible path. Who or what could experience the change and leave no trace in the records? Could a wider arrangement change the answer while everything reported about this System stays the same? Could the total stay the same while one recipient loses service?
 
 **First useful result.** One supported possibility can justify retaining an alternative. A complete list requires grounds for every inclusion and for coverage of all qualifying Systems in its domain. The list can be empty. A bound on a shared property can settle a decision while individual effects remain unknown. Give the finding, its basis and the limit that matters to the recipient.
 

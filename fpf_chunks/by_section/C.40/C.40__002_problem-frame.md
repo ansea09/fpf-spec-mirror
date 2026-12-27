@@ -6,12 +6,12 @@ section_id: "C.40:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:1 — Problem frame"
-line_start: 93977
-line_end: 93997
+line_start: 101075
+line_end: 101095
 dependencies:
   - "C.11"
   - "C.18"
@@ -23,11 +23,11 @@ keywords:
 
 ### C.40:1 - Problem frame
 
-Use this when you need to develop alternatives from reusable material, design how someone could find and examine them, or establish what a search actually tried and found. A sound workshop can alter its own recording, an investigation team its view of permitted records and a coding team a working program. The eventual use may be open. For **knowledge accumulation in search**, start at §4.2. See [how the methods work together](https://fpf.tools/Library.Reference:9.1.1.1) when a new explanation changes which variants to seek.
+**How can I develop another way of doing this, even when the present one works?** Start with material you can vary, including a method in use or an intermediate result. What did you have to supply? What else did the work produce that you set aside or took pains to undo? Either question can suggest a new line of search (§4.1).
 
-An evolving construction, a working Method or a retained intermediate result can be material for search. The commission determines whether the recipient needs a new variation, a way of finding one, or knowledge of what earlier work produced.
+You can develop alternatives before you know their eventual use. You can also design the search itself or reconstruct what earlier attempts produced. For **knowledge accumulation in search**, start at §4.2. See [how the methods work together](https://fpf.tools/Library.Reference:9.1.1.1) when a new explanation changes which variants to seek.
 
-When commissioned to vary the material, make a feasible change, examine the difference and retain what the next use needs. When commissioned to design the search, explain how future practitioners will generate, distinguish and use possible results. For an inquiry about earlier search, work from the evidence of the actual attempts. Each return has its own grounds for stopping.
+To develop a variant, make a feasible change, examine the difference and retain what the next use needs. To design the search, work out how to generate, distinguish and use the alternatives. To reconstruct a search, look for evidence of the actual attempts. Each question has its own grounds for stopping.
 
 Sections 4.5–4.12 develop conditional uses:
 
@@ -40,5 +40,5 @@ Sections 4.5–4.12 develop conditional uses:
 - representations built together with their useful changes; and
 - materially different continuations made available for further development or use.
 
-None is required for an ordinary material variation. Use C.40.CD, also reached from section 4.3, when problems and ways need development together. Ordinary variation does not require inventing a new problem. Reuse a sufficient existing result or way without entering a search. If the missing operation is how to obtain a local result at all, C.39 supplies that constructive explanation; a settled ultimate goal is not the discriminator.
+For a single variation under a fixed question, §4.1 can suffice. If all you need is a result you already have, use it. If you need to [construct a result](https://fpf.tools/C.39:4.3), a single construction can suffice even with the final use still open. To [invent a missing operation](https://fpf.tools/C.39.INV:4), start with the effect it must produce. Use [C.40.CD](https://fpf.tools/C.40.CD:4) when developing a method changes the problem worth tackling and vice versa (§4.3).
 

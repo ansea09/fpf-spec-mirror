@@ -6,12 +6,12 @@ section_id: "D.4:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__015_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:11 — Relations"
-line_start: 103633
-line_end: 103640
+line_start: 113013
+line_end: 113021
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -30,6 +30,7 @@ dependencies:
   - "D.3"
   - "D.5"
   - "D.6"
+  - "D.7"
 keywords:
 ---
 
@@ -38,6 +39,7 @@ keywords:
 - Uses `D.3` to recover the conflict and its sides; identify the description episteme when the receiving use needs that reference.
 - Coordinates with `D.1` and `D.2` when value frame or the account of who may benefit or bear harm is incomplete.
 - Coordinates with `D.5` when bias, fairness, impact audit, causal-fairness audit consumption, or ethical assurance is current.
+- Use [D.7](https://fpf.tools/D.7:4) to develop protection on the terms being compared. Return any new burden to §2.1.
 - Coordinates with `A.10`, `B.3`, `C.11`, `C.11.DUA`, `C.28`, `C.29`, and `C.30.ILC` when evidence, assurance, choice, inquiry value, causal, mathematical-lens, or architecture-residual questions are current.
 - Uses `B.5.QD.CF` and `C.39` when a conflict over the proposed means calls for another construction; `A.1.CSD` supplies inquiry into a consequential missing party.
 

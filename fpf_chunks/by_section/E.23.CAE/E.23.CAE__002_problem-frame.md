@@ -6,12 +6,12 @@ section_id: "E.23.CAE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:1 — Problem frame"
-line_start: 130728
-line_end: 130759
+line_start: 140551
+line_end: 140582
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -41,7 +41,7 @@ keywords:
 
 > This holder has a qualified capability claim or prior result for this Work family under these conditions. The present demand is not met. Before choosing more development, compare available observations under a qualified reference condition and under the present demand. Reuse them when the holder, relevant conditions, update state and evidence requirements match the receiving question. A separately commissioned fresh attempt or independent observation is due on its own terms. For the diagnostic conclusion, obtain the missing safe contrast, without further development, and identify what it distinguishes. Report which failure came first when the observations establish an order. If that reference cannot be obtained, return the missing basis or an unresolved disposition.
 
-**First useful result.** Return the controlled observations, one or more qualified differential dispositions, the strongest surviving rival (if any), the limits of the result, and candidate routes to the patterns or domain Methods that could receive it. The disposition can inform a later choice. It does not choose or authorize the next Work or establish that the Work was performed. The probe result alone does not establish hidden memory or a causal mechanism. Either claim needs further grounds specific to this holder.
+**First useful result.** Return the controlled observations, one or more qualified differential dispositions, the competing explanations still relevant to the inquiry, the limits of the result, and candidate routes to the patterns or domain Methods that could receive it. The disposition can inform a later choice. It does not choose or authorize the next Work or establish that the Work was performed. The probe result alone does not establish hidden memory or a causal mechanism. Either claim needs further grounds specific to this holder.
 
 **What changes in practice.** One failed performance alone does not show that the capability or memory disappeared. Ask whether the claimed demand, configuration, cue or routing, applicability selection, response access, adaptation, and enactment can be separated by a safe contrast. If an existing instruction selects development or redesign when the observed condition obtains, apply it within its terms. Where the choice remains open, obtain the authorized steering decision. Establish separately what was carried out.
 

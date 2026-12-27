@@ -6,12 +6,12 @@ section_id: "C.27:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:4 — Archetypal Grounding"
-line_start: 71594
-line_end: 71670
+line_start: 74812
+line_end: 74898
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -83,6 +83,8 @@ reopenTrigger:
 
 Suppose the team needs at most 40 items left at the end of the second one-week sprint. It starts with 120 comparable items, has a baseline net reduction rate of 20 per week, and expects no new arrivals or reopened items. At 40 per week, exactly 40 would remain. This calculation settles whether the proposed rate would be enough. To select extra reviewers on the ground that they can achieve that rate, establish what they can complete and what the shared approval step can absorb. If every one of the 120 items still needs a new approval before it can leave, and the approver can pass only 20 per week, at most 40 can leave in the two weeks. Extra reviewers alone cannot bring the backlog down to 40. With 40 approved items waiting for final review, approving another 40 during the two weeks would supply all 80 for that review. To promise 80, check whether the remaining reviews can all finish by the deadline given the timing of the approvals. An approval at the end of the second week may come too late for the final review. Locate the starting backlog and the timed constraint before deciding where to add capacity.
 
+**How much earlier must approvals come?** Keep the 40 approvals already in hand. Suppose 60 final reviews can start together on the first Friday and 20 on the second Thursday. These are the only starts and all can finish in time. Ten more approvals are due before the first start, another 20 between starts and the last 10 after both. We would have 50 ready for the first 60 places and 70 in all for 80 places. Are we short of 20 early approvals? By [§3.1](https://fpf.tools/C.27:3.1) we must advance at least 10. If the approver can move the last 10 ahead of the first start without displacing any others, those same 10 close both gaps. Moving 10 from the middle to the first batch leaves the second gap open.
+
 If the measured first-sprint reduction is 20, there is progress, but the uniform 40-per-week estimate is not met in that sprint. Reassess ramp-up and the remaining estimate before relying on the second-sprint forecast; the first sprint alone does not determine the two-sprint outcome. No boundary-crossing profile is needed for this local use.
 
 #### C.27:4.2 - Braking to Protect Viability
@@ -90,6 +92,8 @@ If the measured first-sprint reduction is 20, there is progress, but the uniform
 Source claim: “Slowing rollout for two weeks will keep CheckoutSystem-1 inside its usable envelope.”
 
 Apply §3.1 to the proposed change of setting. Use the exact slow-rollout claim as `sourceTemporalClaimRef`, its two-week cadence claim under C.27.TA as `positiveTemporalAspectClaimRef` and the separate C.26.3 envelope claim for this A.1 System. The proposal delays feature availability. Service demand can continue.
+
+What would establish that “the engineer slowed the rollout”? Find the engineer’s actual change to the release setting and when it took effect. If the team simply issued the assignment and no one used that setting, the plan can still enter the comparison. The attribution needs its own evidence ([§3.2](https://fpf.tools/C.27:3.2)).
 
 The proposal and bounds let the team compare scenarios. To choose this one on the grounds that it preserves viability, establish what the slower rollout does to the constrained quantities **throughout** those weeks, including effects that could defeat it. A C.26.3 analysis can already supply this result. For spot checks try §3.5. Reconsider if demand, disturbances, bounds or the rollout change. If the effect is still uncertain, a limited trial needs its own authority and risk decision.
 
@@ -126,4 +130,10 @@ Comparable records before and during the scheduled period can establish a change
 | “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
 | “This chapter accelerates orientation.” | Stop at ordinary prose unless used to explain a change, decide, compare, promise or intervene. | §0 |
 | Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |
+
+#### C.27:4.5 - Did the alignment hold between checks?
+
+A printer checks the alignment of two colours. The absolute error can change by at most one micrometre per second. The limit is 10 micrometres. Exact readings of 6 and 8, six seconds apart, cover four seconds from the left and two from the right. Their intervals meet at second 4 ([§3.5](https://fpf.tools/C.27:3.5)). The limit held throughout. Using only the larger reading and the distance to the nearest sample gives a loose bound of 11 and leaves the question open. Change the last reading to 9. A straight rise from 6 to 9 fits. So does a rise at unit speed to 10.5 at 4.5 seconds followed by a fall at unit speed to 9.
+
+The last two histories agree at both checks and disagree about the breach. A reading at 4.5 seconds could tell these histories apart. To establish compliance from whatever readings we get, check consistency and coverage again. To decide whether to continue before the next reading arrives, [count only what the operator can use then](https://fpf.tools/C.27.RTA:5.2).
 

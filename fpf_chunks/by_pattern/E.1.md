@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.1 — Vision & Mission"
-line_start: 104074
-line_end: 104186
+line_start: 113770
+line_end: 113882
 dependencies:
   - "E.2"
 keywords:
@@ -32,7 +32,7 @@ keywords:
 
 ### E.1:1 - Problem frame
 
-Use this charter when proposing an FPF rule or artifact and deciding whether it serves the framework's purpose. Identify the work the proposal would affect, show which core invariant the rule supports, and state a measurable stakeholder benefit or justify its omission. Use §4's short route and §5.2's worked decision. When the claim also proposes a material realization or physical intervention, apply the separate feasibility branch in §5.1.
+Use this charter when proposing an FPF rule or artifact and deciding whether it serves the framework's purpose. Identify the work the proposal would affect, show which core invariant the rule supports, and state a measurable stakeholder benefit or justify its omission. Use §4's short route. Section 5.2 illustrates the decision. When the claim also proposes a material realization or physical intervention, apply the separate feasibility branch in §5.1.
 
 Engineers, researchers and learners can use FPF to compare claims, reach a decision or implement a change. An organization may use the same grounds to answer a question or act as a whole. A shared vocabulary is useful only where it helps a named use; the charter does not by itself demonstrate improvement over a domain's existing practice.
 

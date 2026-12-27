@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.33.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
-line_start: 87087
-line_end: 87306
+line_start: 92228
+line_end: 92449
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -115,7 +115,7 @@ StructuralInformationAdequacyNote@Context:
 
 After using C.33, another practitioner can recover the captured structure and the use it supports. State missing structure, excluded uses and the question or test needed to recover it when they affect that use or a plausible continuation. Record a stable reference only when that next use must travel independently.
 
-What C.33 buys in practice: the practitioner can use a partial carrier within its limits. The pattern turns "this diagram, ADR, graph, report, or observation is useful" into a reviewable statement about captured structure, missing structure, missing-structure return, and the next claim or test that needs that structure.
+A partial view can settle where a result must go while leaving open who can change the rule that sends it there.
 
 Read the statement, diagram or observation for the decision at hand. Identify the relation it shows and how the source established it. If the decision turns on an omission, find out which relations the source would have shown.
 
@@ -153,6 +153,8 @@ Common failures:
 Start with the question the reader must answer or the decision this work must support. Which relation would settle it, and what does this view record about that relation? A confirmed entry can establish that one connection exists within the stated scope. To infer from an empty result that there is no such connection, establish that the source covered the relevant entities, relation and period and that its selection and display would have exposed a match. A filtered view can be complete for that particular inquiry.
 
 First establish that the entries you rely on can hold together. Resolve a conflict affecting the choice or justify the action on independent grounds. Compare the result the recipient needs across the arrangements still consistent with the record. If one action is justified in every case, a request to choose that action can finish. To describe the actual arrangement, list all permitted alternatives or explain why an outcome occurs, preserve the distinctions that change that answer or its grounds. Look for the assignment, rule or observation that can resolve a consequential difference. It may already be in the record.
+
+**Who could change the way the result is obtained?** Trace the result back through its use, its production and the choice of rule. Could the same links appear if a different participant had chosen the rule or put it into effect? Compare what the instructions had already fixed with the choices recorded during execution. Follow the rule back to its adoption if the instructions fixed it. For a handover, follow a proposed revision from the person or service allowed to make it to the operation that would first use it. Which intervening update or agreement would the successor need to secure?
 
 Work in this order:
 

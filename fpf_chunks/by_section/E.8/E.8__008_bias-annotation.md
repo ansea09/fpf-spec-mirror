@@ -6,12 +6,12 @@ section_id: "E.8:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__008_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:6 — Bias-Annotation"
-line_start: 110348
-line_end: 110351
+line_start: 120116
+line_end: 120119
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -58,5 +58,5 @@ keywords:
 
 ### E.8:6 - Bias-Annotation
 Lenses: **Gov**, **Arch**, **Onto/Epist**, **Prag**, **Did**. Scope: **Universal** for the authoring conventions in this pattern.
-The emphasis on readability and a recurring form can lead an author to move a needed premise to a later lesson or repeat a proof. If the argument works in one case, keep it there. At the choice, state what changes the decision and direct readers to that argument. Check that they can identify which conditions to establish afresh.
+A recurring form can lead an author to postpone a premise until a lesson or repeat a proof in every application. Give the argument once in the explanation. At each dependent choice, state what can change the decision, direct readers to the argument and show which conditions they must establish afresh.
 

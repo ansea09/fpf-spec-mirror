@@ -6,12 +6,12 @@ section_id: "B.5.4:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:11 — SoTA-Echoing"
-line_start: 54075
-line_end: 54090
+line_start: 56354
+line_end: 56369
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -24,7 +24,7 @@ keywords:
 
 In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources must remain distinguishable and proposes their connection. That route can solve §5.2. A sketch of exclusive conflicts gives {A,C} and \{B\}. Checking for omitted interactions can expose the shared current limit.
 
-Here the reader gets stuck at “propose their connection” but understands a candidate concept. Steps 3–4 work back from its relation. Which tests cannot share a slot? Fill the two places with A and B and find what prevents sharing. Repeat for B and C and check A with C. This recovers the reason for each edge before colouring. With the 5 A supply, check what the empty graph permits. Each pair fits. Can we run all three? They draw 6 A.
+Here the reader understands a concept but cannot yet use it. Steps 3–4 start from the places in its relation. Fill them with participants from the situation, recover what makes the relation hold and check what is lost by keeping only that relation. In §5.2 this exposes both the causes of the edges and the joint restriction an empty graph would miss.
 
 This takes extra work for each participant in the relation, using the same data. With the correspondence in hand, return to the calculation. When no usable relation has been selected, B.5 retains the wider search. Comparative learning speed and transfer remain empirical questions.
 

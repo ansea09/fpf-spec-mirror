@@ -6,12 +6,12 @@ section_id: "G.7:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 146901
-line_end: 146915
+line_start: 156905
+line_end: 156919
 dependencies:
   - "A.21"
   - "B.3"
@@ -58,7 +58,7 @@ keywords:
 * **Bridge‑by‑prose (“they have the same sense”).**
   **Avoid:** establish the exact sense relation and its endpoints, then cite its calibration basis and row scope. Publish BridgeCards and UTS rows under their applicable kit and naming rules.
 * **Scope or sense relation used as a kind bridge.**
-  **Avoid:** state the channel in `RowScopeId` and use its direct governor. A C.3.3 correspondence needs its kind endpoints and separate receiving classification; cite CL^k and any loss policy only when that calibration or reliance account uses them.
+  **Avoid:** state the channel in `RowScopeId` and use its direct governor. A C.3.3 correspondence needs its ordered kind endpoints. Check receiving admissibility and classification when applying it to classify a candidate. Cite CL^k and any loss policy only when that calibration or reliance account uses them.
 * **Plane blindness (“concept = world”).**
   **Avoid:** identify the actual plane relation, its rule and evidence; record policy pins when that use consumes them, keeping plane effects separate from CL/CL^k semantics.
 * **CL smoothing / averaging.**

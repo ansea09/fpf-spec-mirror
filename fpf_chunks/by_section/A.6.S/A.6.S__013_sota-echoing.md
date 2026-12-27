@@ -6,12 +6,12 @@ section_id: "A.6.S:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__013_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:11 — SoTA-Echoing"
-line_start: 27558
-line_end: 27571
+line_start: 28807
+line_end: 28826
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -40,15 +40,21 @@ keywords:
 
 ### A.6.S:11 - SoTA-Echoing
 
-* **Adopt: algebraic effects and effect systems separate operation signatures from handler semantics.**
-  The cited effect-system work describes operation signatures independently of how effects are handled (Leijen 2017; Hillerström & Lindley 2018). A.6.S adopts that separation: a TargetSignature declares the boundary, while operation application, construction Work and operational enforcement retain their own identities and rules.
+* **What must happen after a reply?**
+  Adopt the separation of the operation declaration from handling in [Leijen (2017), §§2.3–2.4](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/algeff.pdf#page=3). A handler can stop or resume a computation more than once. [Hillerström and Lindley (2018)](https://www.research.ed.ac.uk/en/publications/shallow-effect-handlers/) compare deep and shallow handlers. In §§4.1 and 5.1, matching the result type leaves the continuation to check. If further requests can arise, determine which handler then applies. A software rule alone cannot establish delivery.
 
-* **Adapt: categorical optics treat “focus” and “round‑trip laws” as a disciplined interface for bidirectional structure.**
-  Categorical optics make preservation and round-trip laws explicit for bidirectional structure (Pickering, Gibbons & Wu 2017). A.6.S adapts the practice of stating the laws a constructor use needs. An A.6.3 viewing or A.6.4 retargeting still follows its own rule; this analogy alone establishes neither an optic nor a round-trip law for a particular constructor.
+* **Which edit laws does the recipient need?**
+  Adapt the two laws for a fixed source type and view type in [Pickering, Gibbons and Wu (2017), §6](https://mpickering.github.io/papers/profunctor-options.pdf#page=23). [Foster et al., pp. 6–7](https://www.cis.upenn.edu/~bcpierce/papers/lenses-full.pdf#page=7) treat overwriting earlier edits as a separate, optional law. §§4.2 and 5.2 show where the first two leave an earlier edit visible. Revisit the laws if some writes become unavailable or the source must retain history. A viewing or retargeting arrow alone supplies no update operation.
 
-* **Adapt: architecture-description practice relates views to viewpoints and stakeholder concerns.**
-  ISO/IEC/IEEE 42010:2022 contributes that discipline. FPF's local adaptation identifies the `U.Viewpoint` episteme and tests the selected episteme's `U.View` membership through E.17.0 conformance; a publication face remains the separate form over its source for a bounded reader/use, with membership and A.6.3 construction conditional under §4.4. Any separate `responsibility` or `view-accountability` claim needs its participants and governing predicate. A ConstructorSignature is added only when a named receiver reuses the view-producing operation declaration; it is not required to explain how every view was produced.
+* **What can a reader recover from a view?**
+  Adapt [ISO/IEC/IEEE 42010:2022, §§3.7–3.8](https://www.iso.org/standard/74393.html). A viewpoint frames concerns and the view addresses them. §4.4 uses this distinction to find a question a faithful publication might leave unanswered. Recheck on a change of reader or concern. E.17.0 governs any FPF view membership claim. A reusable operation for producing such views is a further choice under §4.2. To assign responsibility for a view, identify the parties and the rule that makes one answerable for it.
 
-* **Adopt in spirit: behavioural protocol disciplines treat boundaries as typed interaction protocols with safety commitments.**
-  Session and behavioural type practice treats boundaries as protocols with progress and safety properties, which matches the A.6 split between signature laws and mechanism entry gates. A.6.S does not import tooling or typechecking, but it adopts the practice of making boundary interactions explicit and law‑governed (the MPST sources discussed in A.6.1).
+* **Can each participant follow a rule for the whole exchange?**
+  Adapt the distinction between allowed sequences and local implementability from [Li and Wies (2025), §1, Fig. 1](https://drops.dagstuhl.de/storage/00lipics/lipics-vol352-itp2025/LIPIcs.ITP.2025.15/LIPIcs.ITP.2025.15.pdf#page=2). A condition on a message can use information unavailable to its sender. §§4.1 and 5.1 apply that test to who can revise or omit a term. Recheck on a change in order, permitted messages or knowledge. The test for a particular conflict gives no general proof of progress for an asynchronous protocol.
+
+* **Can we recognise a retry and still honour a second refund?**
+  [Stripe’s refund operation](https://docs.stripe.com/api/refunds/create) identifies a payment and permits partial refunds. Its [API v1 retry policy](https://docs.stripe.com/api/idempotent_requests) associates a result with a request key for a limited time. [Amazon Builders’ Library](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) explains why the caller supplies an identifier and why recording it and making the change need to be atomic and isolated from concurrent attempts. [§5.1](https://fpf.tools/A.6.S:5.1) applies these distinctions to an edit of the law for a single ledger. Check other effects and replies separately.
+
+* **Where did the expected answer come from?**
+  [Schemathesis](https://schemathesis.readthedocs.io/en/stable/reference/checks/) tests generated requests against response conditions that depend on the schema and check settings. [Playwright](https://playwright.dev/docs/test-snapshots) can take the reference image from an actual rendering. Both can detect discrepancies. In [§5.3](https://fpf.tools/A.6.S:5.3) ask which discrepancies can disappear when the reference changes. Establish the rule for selecting it before accepting agreement as evidence of compliance.
 

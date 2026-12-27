@@ -6,12 +6,12 @@ section_id: "C.25:14"
 section_title: "Slot Interaction Law"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__015_slot-interaction-law.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:14 — Slot Interaction Law"
-line_start: 69706
-line_end: 69725
+line_start: 72578
+line_end: 72597
 dependencies:
   - "A.15"
   - "A.18"
@@ -49,7 +49,7 @@ Redundancy may be required for resilience and certification for publication. Che
 
 #### C.25:14.3 - Declare windows that affect the claim
 
-Include the rolling window, observation period, maintenance interval or disruption horizon when changing it could change the truth of the claim.
+Retain any observation period, rolling window, maintenance interval, disruption horizon or recovery time that can change the verdict. For an early warning, [work back from when an intervention could still help](https://fpf.tools/C.27.RTA:4.4.1). If even the quickest warning could arrive too late, what protection could be in place before the loss? When a longer window shows excessive loss, test a recent interval for continuing loss. Could one earlier burst account for both readings? Check the timing and volume of relevant work. Test the original objective over its own interval.
 
 #### C.25:14.4 - Report-only summary proxies
 

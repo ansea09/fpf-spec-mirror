@@ -6,12 +6,12 @@ section_id: "G.7:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__006_archetypal-grounding-system-episteme.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:5 — Archetypal Grounding (System / Episteme)"
-line_start: 146867
-line_end: 146876
+line_start: 156826
+line_end: 156880
 dependencies:
   - "A.21"
   - "B.3"
@@ -54,6 +54,51 @@ keywords:
 ---
 
 ### G.7:5 - Archetypal Grounding (System / Episteme)
+
+**Row scopes and losses (§4.5).**
+
+> The first four comparisons identify what to calibrate and where comparison stops. No calibration minimum is inferred. Each receiving use has a separate rule and loss tolerance.
+
+1. **Preference‑learning objective (Method; RowScope = “training‑objective‑intent”).**
+   *Compare* the training objective of `RLHF@Context‑A` separately with those of `DPO@Context‑B` and `IPO@Context‑C`.
+   *Loss notes:* different inductive biases (reward model vs direct preference likelihood; sensitivity to preference noise model; implicit regularisation forms).
+   *Proposed use:* a didactic comparison of objective intent. Its separate claim must limit the comparison to that intent and retain the listed differences; method eligibility and acceptance require their own rule.
+
+2. **Robustness evaluation (Measurement; RowScope = “metric‑family‑intent”).**
+   *Cells:* `Accuracy@IID` ↔ `Robustness@ShiftBench` (for example, a declared distribution-shift benchmark)
+   *Loss notes:* shift taxonomy differs; comparability depends on pinned protocol editions and window selection; “robustness” is not a scalar substitute for accuracy.
+   *Receiving question:* an archive recognizer scored 96 correct pages out of 100 clear pages. The curator asks about faded pages. The curator can cite 96/100 for these clear pages. To estimate faded-page performance, use observations on comparably faded pages or a supported estimate of how fading changes recognition under the same scoring rule.
+
+3. **Quality‑Diversity archive comparability (Measurement; RowScope = “DescriptorMap‑only”).**
+   *Compare* how the same descriptor is assigned to a cell in the `MAP‑Elites` grid, the `CVT‑MAP‑Elites` tessellation and the specified `CMA‑ME` archive. Establish the grid-to-tessellation and grid-to-archive mappings separately.
+   *Loss notes:* discretisation vs centroidal tessellation. Recheck cell assignment after a distance change and retention after an insertion policy change.
+   *Proposed use:* cross-reporting only the named descriptor-map relation under explicit edition pins and an affirmative bounded-use claim with passing reliance. Edition pins alone do not make the telemetry comparable.
+
+4. **Open‑ended transfer semantics (Method; RowScope = “transfer‑rule intent”).**
+   *Cells:* `POET-class transfer rule` ↔ `Enhanced-POET-class transfer rule`
+   *Loss notes:* environment validity region differs; transfer timing and selection pressures differ; pinning transfer rule editions is mandatory for audit.
+   *Receiving question:* one benchmark tests immediate transfer to a new puzzle. Another permits practice first. For immediate unassisted transfer use the first unassisted attempt with the solver frozen before practice on that puzzle. For assisted transfer match the help to the intended use (C.22.1). A post-practice result alone answers only the question about performance after that allowance.
+
+**Paired receiving case — Vehicle to TransportUnit.** Build a row from the two correspondences in [C.3.3 §9.1](https://fpf.tools/C.3.3:9.1). Keep the exact source and target kind declarations, scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record both obtaining KindBridges, the preserved PassengerCar/Vehicle subkind order and the losses. Battery-electric and combustion-only passenger cars both map to PassengerTransportUnit. Battery health is also lost. This combination of preserved order and collapsed subkinds fits the *medium* description in [C.3.3 §8.3](https://fpf.tools/C.3.3:8.3). This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
+
+For a G.5 shortlist of independently admitted Methods for a transport review, suppose the applicability criterion uses only the preserved transport/passenger order and explicitly ignores propulsion. The row can support that narrow applicability comparison once the receiving use is admissible, the stated eligibility of the vehicles is established under the target classification rule, and the evidence supports reliance for this use. An existing classification can supply this ground when it covers those vehicles and this use. The Methods' other eligibility criteria remain applicable.
+
+For a battery-health review whose Method-selection rule needs EV/battery information, the same correspondence fails that use because the required distinction is lost. A favourable CL value or a waiver cannot supply the battery premise. The correspondence and calibration can stay unchanged while these two use conclusions differ. If the task calls for the original test records, [which batches would cover the vehicles](https://fpf.tools/C.3.3:9.1)? A missing test still needs separate attention.
+
+Use these two questions as a paired RegressionSet probe when this row is reused: recover the transport-order premise for the first and expose the missing battery premise for the second. Recheck the affected use after its criterion or the row's preservation/loss basis changes.
+
+In [C.3.3 §9.3](https://fpf.tools/C.3.3:9.3), AdultPatient requires a minimum age of 18 and AdultPerson_Y a minimum of 21. Record the distinction lost when the only age information available is a pass on the lower threshold for the same date. If both 20 and 22 are possible at the target date, a waiver leaves the age test for 21 unresolved. An admitted lower bound of 22 settles it. Check any other target conditions separately.
+
+**Choose pins for the actual use.** These cases apply the same conditions to a compact result and to the fuller kit:
+
+| Use | What the result must retain |
+| --- | --- |
+| VehicleTransportOrder kind-only calibration | both C.3.3 kind relations, endpoints, assertions, preserved order, basis for the qualitative rating in C.3.3 §8.3, battery-health loss, row/freshness and kit references; a live sentinel can use PatternScopeId. No sense Bridge, plane relation or loss policy follows from this row. |
+| F.9 sense-only calibration | exact F.17 sense endpoints, BridgeCard with its claim mode, obtaining Bridge for actual reuse and any reported CL basis; add neither a kind correspondence nor a plane claim without its own basis. |
+| Plane-only calibration | the independently governed plane relation, planes and calibration rule/basis; add a numerical loss policy only if that receiving model is used. Plane change alone supplies no F.9 Bridge. |
+| A G.2 harvest with no crossing, or a suite contract reused on another entity of the same kind | ordinary source/edition and applicability information; no crossing pin set is instantiated merely from the harvest, entity change or a new declaration edition. |
+| A use relying on both a sense and kind correspondence | both independently established relations and their receiving conditions; neither channel replaces the other. |
+| A safety-assurance comparison using an F.9 calibration, a defined plane-loss model and an A.21 gate | the exact Bridge/Card and row, BCT/regression/freshness evidence, actual plane relation and model/policy pins, matching A.10/B.3 reliance and assurance grounds, and every required gate anchor. A required missing pin leaves that use unresolved; favourable calibration alone grants no permission. |
 
 **System case:** *Cross-standard comparison of safety claims about one physical system.*
 A team must compare a safety assurance claim across two regulatory Traditions (e.g., a “functional safety case” tradition and an “ML system testing” tradition) for the *same physical system scope*. Where “hazard”, “evidence carrier” or “pass criterion” has distinct source-local meanings, the team establishes the corresponding F.9 relations and uses G.7 to calibrate them. It records losses and any plane relation used in the comparison, then watches the affected uses so a protocol-edition change reopens their dependent claims under G.11.

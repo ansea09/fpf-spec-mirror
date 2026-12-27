@@ -6,12 +6,12 @@ section_id: "A.6.4:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:9 — Consequences"
-line_start: 22305
-line_end: 22312
+line_start: 23456
+line_end: 23463
 dependencies:
   - "A.10"
   - "A.15"

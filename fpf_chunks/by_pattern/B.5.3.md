@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.3.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
-line_start: 53888
-line_end: 53979
+line_start: 56161
+line_end: 56254
 dependencies:
   - "A.13"
   - "A.15"
@@ -66,7 +66,9 @@ How can teams keep their vocabulary and still say which FPF kind or relation a c
 
 ### B.5.3:4 - **Solution**
 
-1. Start from the expression, source, edition and passage. Recover the source-local claim (F.0.1). **Who chose this reading?** A translation can already pick the process to explain. Hold the observation fixed and try another boundary. Would you have to investigate something else? Recover the investigator's own question before crediting them with that choice.
+1. Start from the expression, source, edition and passage. Recover the source-local claim (F.0.1). What did the author include? For an exchange, locate both ends relative to the chosen boundary. An exchange crossing one boundary can be internal to a larger whole. For a duration, recover the events that start and end it. Would the proposed reading change what the investigator would need to explain?
+
+   Hold the observation fixed and vary the contribution in question. Where a total is the sum of that contribution and the rest, subtract the change in the rest from the change in the total. A rise in the total establishes a rise in the contribution if every compatible increase in the rest falls short of the total rise. If the rest could account for the whole rise, the term used for the total cannot settle the issue. Seek the missing distinction ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Recover the investigator’s own question before crediting them with that choice.
 2. If the local claim suffices, stop. For an FPF claim, identify the value or relation needed and use the pattern that defines it. For example, “sensor” might lead to a claim about a System, measurement capability, publication or system-role assignment.
 3. For a kind, recover the candidate domain and membership distinction (C.3). Use E.24.UK for another durable public FPF U-kind. When *role* matters, distinguish a local system-role kind, classification, assignment, participation, responsibility or ordinary language (E.10.ROLE, A.2).
 4. Recover any F.17 cell the claim needs and test its basis relation. To relate two distinct local meanings, test the proposed Bridge between their cells (F.9). Check the named use separately under F.9:4.2, including direction, rule of correspondence, tolerated loss, polarity and what change would reopen it. Evidence reliance needs the A.10 path, obtaining relations and local RelianceDisposition for that use. Apply B.3 for a named assurance claim.
@@ -94,7 +96,7 @@ The reports may concern the same engine. The gas and the gas with the piston are
 * Processing stays at 6 ms and the rest grows from 2 to 34 ms.
 * Processing grows from 6 to 38 ms and the rest stays at 2 ms.
 
-The change in processing time plus the change in the rest of the trip is 32 ms. If the rest of the trip grew by less than 32 ms, processing took longer. An upper bound of 32 still admits the first account. Before asking why processing slowed, recover the events timed and what limits the rest of the trip.
+Here the increase is 32 ms. An upper bound below 32 ms on the increase in the rest would establish slower processing. A bound of 32 ms still allows the first account.
 
 **Conformance Checklist**
 

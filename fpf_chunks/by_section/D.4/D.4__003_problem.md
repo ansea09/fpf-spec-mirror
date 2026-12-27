@@ -6,12 +6,12 @@ section_id: "D.4:1.0"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:1.0 — Problem"
-line_start: 103408
-line_end: 103411
+line_start: 112756
+line_end: 112759
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -30,6 +30,7 @@ dependencies:
   - "D.3"
   - "D.5"
   - "D.6"
+  - "D.7"
 keywords:
 ---
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
-line_start: 56195
-line_end: 56537
+line_start: 58488
+line_end: 58834
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -121,7 +121,7 @@ For claim `c`, distinguish required premises, sufficient alternatives, complemen
 
 **What difference could dependence make?** If the conclusion needs a quantity, express it in terms of the contributions. Use compatible scales and a justified model (B.3). Trace repeated observations, data and common causes of error back to their sources. Keep each shared unknown the same wherever it enters the calculation. Can it cancel? If it remains, find how far it can change the result and which comparison could settle the question.
 
-For example, two conditions each hold with probability 0.9. Both hold with probability `0.8 + q`, where `q` is the probability that both fail. Subtracting both failure probabilities counts simultaneous failures twice. Independence gives 0.81. The marginals alone give [0.8, 0.9]. A target of at least 0.85 for the conjunction thus requires `q ≥ 0.05`. To infer the same lower bound for success from the conjunction alone, establish that the two conditions together suffice (B.1.3 §4.3).
+For two conditions, count occasions when neither holds. Subtracting both failure probabilities from one subtracts simultaneous failures twice, so add their probability `q` back. With each condition holding with probability 0.9, both hold with probability `0.8 + q`. Independence gives 0.81. The marginals alone give [0.8, 0.9]. A target of at least 0.85 for the conjunction thus requires `q ≥ 0.05`. To infer the same lower bound for success from the conjunction alone, establish that the two conditions together suffice ([B.1.3 §4.3](https://fpf.tools/B.1.3:4.3)).
 
 **What can you still find out about a particular lot?** Now take two tests A and B, each applied once to the same *n* units. Given *a* passes on A and *b* on B, what is the number *x* of units that passed both? At most the smaller count. Even if all *n − a* units failing A passed B, at least *b − (n − a)* B passes would still have to be among the A passes. Hence
 
@@ -129,9 +129,13 @@ For example, two conditions each hold with probability 0.9. Both hold with proba
 
 If any pairing is possible, every integer in this interval works. Put *x* of the B passes among the A passes and the rest among the A failures. For batches partitioning the lot, use each batch's counts. Add the lower bounds and the upper bounds separately. Other restrictions can exclude pairings. For shared measurement errors, see C.16.IR §4.3.
 
-For example, in a lot of 100, suppose 90 units passed A and 90 passed B. Between 80 and 90 passed both. The number failing both is `100 − 90 − 90 + x = x − 80`. To decide whether at least 85 passed both, ask whether **at least five of the ten A failures also failed B**. With a list of A failures and access to individual B results, look up just those ten by unit identity. If instead you have only the totals and must open one unit's pair of results at a time, you may need **99** such reads (C.29.1 §4.4.1). If all failures are already known to lie within one batch of 15, the other 85 passed both and no lookup is needed. These conclusions concern this lot. A probability for future production needs its own grounds.
+You can use the same return to failures on a fixed lot. Let *y* count units failing both tests. Then `x = a + b − n + y`. To decide whether `x ≥ h`, compare *y* with `h + n − a − b`. When the bounds leave this open, a list of failures on one test lets you look up the other result for just those units. With only the totals, opening paired results can take all but one unit ([C.29.1 §4.4.1](https://fpf.tools/C.29.1:4.4.1)).
+
+For 90 passes on each test out of 100, at least 85 passed both exactly when at least five failed both. The list of ten A failures cuts the worst case from 99 paired reads to ten B lookups. If all failures are known to lie within one batch of 15, the other 85 passed both and no lookup is needed. A probability for future production needs its own grounds.
 
 **Before access ends**, find who can still make the comparison and what they can return. To apply that one threshold, a warranted verdict suffices. To answer for any threshold chosen later, retain *x* or a way to recover it. Two possible counts separated by a later threshold require different answers. For separate decisions by batch retain that information per batch. To identify a failed unit retain the relevant links. Credit the choice of comparison, the match and the use of the result separately (C.2.P §4.1.3).
+
+**Must we recalculate everything after a revision?** Start with the verdict. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise narrow the range using joint constraints or obtain the missing values. You can settle the verdict while the revised score remains unknown (§5.2).
 
 **Other support.** A maximum can select the strongest sufficient argument on a common scale. Corroboration requires checking what the sources add. Different methods may exclude different rivals or share a bias. Neither a universal minimum nor a ceiling at the strongest source follows. Keep the `G_path` slices distinct (A.2.6). Where `p` and `¬p` conflict, separate cases only on established grounds. Preserve contrary evidence. Narrow, qualify or withhold a conclusion where needed. A study that tells us little, insufficient support overall and evidence against the claim have different consequences.
 
@@ -191,7 +195,7 @@ A quantitative loss model names the receiving quantity and scale, input meanings
 
 For a loss-only interpretation on an ordered scale, worsening fit cannot by itself count as an improvement in warrant. The model must justify any pathwise CL minimum, repeated-loss treatment, or neutral term for an absent relation. Preserve separately justified ordinal chain-congruence operations in C.3.3; they do not provide a numerical R penalty.
 
-**Example of a probability bound.** For the same use, suppose `P(A) ≥ 0.82` and `P(¬B) ≤ 0.15`. Since `A ∩ ¬B` lies within `¬B`, `P(A ∩ ¬B) ≤ 0.15`. Thus `P(A ∩ B) ≥ max(0, 0.82 − 0.15) = 0.67` even without independence. This bounds the conjunction. The deduction depends on the event meanings and bounds. The 0.15 comes from evidence about failure of B. A CL rank cannot supply it.
+**How much support can a failed condition cost?** If `P(A) ≥ p` and `P(¬B) ≤ q`, at most `q` can be lost by requiring B as well. The lost event `A ∩ ¬B` lies within `¬B`. Hence `P(A ∩ B) ≥ max(0, p − q)` without an independence assumption. With `p = 0.82` and `q = 0.15` the lower bound is 0.67. Both bounds must apply to the same use. A CL rank supplies neither.
 
 **Reuse conditions.** Apply a relation's justified admissibility or protection condition to the named use before relying on it; neither this pattern nor a bare CL rung creates a universal waiver obligation. If the condition is unsupported, limit or stop that reliance while retaining any independently supported source conclusion.
 
@@ -276,11 +280,11 @@ If track telemetry is used as evidence for the road claim, establish the grounds
 
 **What if preprocessing changes?** Keep the items and reference labels fixed, with *a > 0*. Find the predictions you can still justify. A change to a shared normalization can affect even unedited items. Of the predictions you can keep, let *b₀* be positive and *x₀* true positives. Let *u* and *v* count the items still in question with positive and negative reference labels respectively.
 
-For a required F1 of at least *t* in [0,1], test whether `2x − t(a+b) ≥ 0`. Start with `s = 2x₀ − t(a+b₀)`. Each further positive prediction adds *2 − t* on a positive item or subtracts *t* on a negative one. Hence
+Apply §4.3 at threshold *t* in [0,1]. Start with `s = 2x₀ − t(a+b₀)`. Each further positive prediction adds *2 − t* on a positive item or subtracts *t* on a negative one. A negative prediction adds zero. Hence
 
 `s − tv ≤ 2x − t(a+b) ≤ s + (2 − t)u`.
 
-A nonnegative lower bound settles a pass. A negative upper bound settles a failure. Otherwise tighten the bounds using shared constraints or request predictions under the new preprocessing and update the counts. Either extreme may be unattainable. If you cannot obtain the missing grounds, leave the verdict open.
+Pass if the lower bound reaches zero. Fail if the upper bound falls short. If neither settles the verdict, check which changes the shared normalization allows or obtain new predictions.
 
 Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where the earlier search stopped. Can the recipient vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
 

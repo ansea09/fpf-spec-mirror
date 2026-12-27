@@ -6,12 +6,12 @@ section_id: "E.18.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:4 — Solution"
-line_start: 126365
-line_end: 126609
+line_start: 136180
+line_end: 136426
 dependencies:
   - "A.10"
   - "A.15"
@@ -122,6 +122,8 @@ Each Method, qualifying MethodDescription, WorkPlan, work-entry result, dated Wo
 #### E.18.3:4.0 - Ordinary start and conditional formal recovery
 
 Begin with the alternatives the recipient is considering. Which part of the transformation, other participant or enclosing arrangement could enable one of them or exclude it? Trace the necessary conditions to where they hold, and ask which differences among possible cases change the answer. For two stages that must join, both may be individually enabled yet their outputs may belong to incompatible configurations. Check the configuration when the recipient needs the joint continuation. When one established condition already excludes that continuation, that fact can settle the question. An ordinary explanation can also identify what remains unknown. Use it directly when sufficient.
+
+[Find when the conditions must hold together](https://fpf.tools/A.22.CGUS:4.1.1). For a choice depending on a test, determine what the decision maker can know by then. A test that returns an inconclusive result can activate a specified alternative. When no message arrives, establish what the rule permits in silence. If these histories look alike at the decision, find one authorised continuation for both or restore the distinction in time.
 
 Use the numbered recovery branch below only when a named use depends on the identity and qualification of the unfolding organization as an E.18.3 structure. Comparison, publication and stronger reliance retain their own requirements for the claims made. That recovery preserves the membership and current-result distinctions; it is not a prerequisite for understanding or correcting an ordinary route-like card.
 

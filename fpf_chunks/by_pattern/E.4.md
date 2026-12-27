@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.4 — FPF Ecosystem Architecture: Framework Families, Products and DPF Suites"
-line_start: 104786
-line_end: 105192
+line_start: 114484
+line_end: 114890
 dependencies:
   - "C.20"
   - "C.33"
@@ -249,11 +249,11 @@ First test whether the apparent overlap is a general Core Method, an independent
 
 Develop the Suite as a framework under E.4.DPF and E.8. Its entrance explains the composite field, the contribution of each constituent and the important relations between them. A long mantra can help a practitioner retain a connected Method, but neither that phrase nor a Reference substitutes for the Methods it recalls.
 
-Give a Method for the whole its own pattern when it is independently reusable and removes a recurring difficulty that the constituent Methods do not independently solve. State its problem frame, problem, forces, construction and limits. Ground the choice the practitioner faces (E.7). The construction may consume results from several DPFs and return questions to them. If a contribution is transdisciplinary, develop it in Core instead of hiding it in a Suite introduction. If the missing work is specific to one subdiscipline, develop it there. If it reveals another field, reopen the field architecture rather than stretching a pattern or an appendix around it.
+Which recurring job would lead a practitioner to choose a Method for the whole? They may recognise the job before knowing which disciplines to draw on. If they need to recognise, choose and apply a distinct Method for it, give that Method its own pattern (E.4.CM §4.5). Where another Method can also do the job, show what would lead them to choose between the two. State the problem frame, problem, forces, construction and limits. Ground the choice the practitioner faces (E.7). The construction may use results from several DPFs and return questions to them.
 
 Expose enough of the language for a reader to select constituent Methods, understand their contributions, combine them where justified and retain their separate assurance obligations. Preserve alternative configurations; a Suite is not a mandatory sequence through every DPF. Use E.11.PFP for the Suite's framework entrance and constituent frameworks. Use E.11.DSG to develop the Suite's architectural reference, including useful problem-led entries. It covers the whole's architecture and can return both constituent and external contributions, labelled by their relation.
 
-Develop a missing operation or composition where the practitioner needs it. Complete the existing pattern when the operation is part of its promised Method. An independently reusable Method with its own working problem and result can warrant a separate E.8 pattern. The architectural reference explains how contributions fit together and directs readers to the construction they will use.
+Develop any missing operation or connection. Complete an existing pattern where the work belongs to its promised Method. Reuse sound explanations, including a complete construction in a Suite introduction. Does the Method itself have a pattern? Keep the reasons for the connections and the way into each Method in the Architectural Reference. Develop a transdisciplinary Method in Core and a Method specific to one subdiscipline in its DPF. If the work reveals another field, reopen the field architecture.
 
 Keep explanations and cases needed for use or adaptation with the language. A Guide or course with its own learning goal serves as a pedagogical companion. If the framework and companion share a publication, let the practitioner reach the method and the learner reach the instruction independently (E.11.PFP:4.4).
 

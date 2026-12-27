@@ -6,12 +6,12 @@ section_id: "C.39.GA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:2 — Problem"
-line_start: 92146
-line_end: 92149
+line_start: 98982
+line_end: 98985
 dependencies:
   - "C.39.RO"
   - "C.39.SA"
@@ -24,5 +24,5 @@ keywords:
 
 ### C.39.GA:2 - Problem
 
-An author knows why a choice worked here. In explaining the method, the author carries that choice into the instructions as if someone else had already made it. Every sentence about the case can be true while the reader has no way to choose under different conditions. The same loss occurs without a story when an argument for one permitted arrangement stands in for all of them. The given argument can even be valid throughout its range. An author who promises to teach how to build an explanation may demonstrate why a finished design works and leave the reader to invent how to choose its parts or develop the explanation.
+An author knows why a choice worked and carries it into the instructions as if someone else had already made it. The same loss occurs without a story when an argument for one arrangement stands in for every permitted one. Even a proof that a finished design works can leave the reader to invent how to choose its parts.
 

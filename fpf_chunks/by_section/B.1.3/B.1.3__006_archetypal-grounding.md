@@ -6,12 +6,12 @@ section_id: "B.1.3:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:5 — Archetypal grounding"
-line_start: 44722
-line_end: 44775
+line_start: 46311
+line_end: 46372
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,13 +61,17 @@ A supported explanation of the disagreement or a corrected source result reopens
 
 For **Γ_epist^compile**, map the retained claims into the journal's scheme, carry the same limitations and any justified recalculation, and preserve the source-contribution account with any SCR or carrier-integrity details required by the receiving use. C.2.1 identifies the target-scheme episteme “Guidance Statement v1.0”; later journal publication remains a separate occurrence.
 
+**Can we credit the compilation?** The name of the journal alone leaves its interpretation rules open. Suppose a researcher shows how the team mapped the outcomes of anonymous records under those rules. The editorial office’s work history establishes that it compiled the statement even though the editor of one entry is unknown. “The engineer compiled the guidance” would require evidence about that engineer’s work. The office’s contribution and the researcher’s explanation do not establish it (§4.2).
+
 #### B.1.3:5.2 - Episteme — **Controller proof and a real protective function**
 
-* **Inputs:** a requirement specification, hazard analysis, test logs, and a proof of controller property P under assumptions A. Preserve each source's formal basis and support. No common R scale follows from four labels or formality levels.
+* **Inputs.** The team designs the controller's behavior as [acceptance tests](https://fpf.tools/SYSE.2:4.0). The team also has a hazard analysis, test logs and a proof of controller property P under assumptions A. If an earlier specification records an obligation, keep its scope and authority. Preserve each source's formal basis and support. No common R scale follows from the labels or formality levels.
 * **Formal receiving question:** “Does A entail P in the stated model?” Retain the valid proof and its assumptions as the useful result. An empirical study is not needed to turn that result into an invented empirical R; F describes the expression properties; the probability that the actual controller is safe needs its assurance basis.
-* **World-facing receiving question:** “Does the installed controller deliver the protective function in these operating conditions?” Expose the reliance on A, the implementation/model correspondence, and the operating scope. If A is unsupported for this use, the proof alone does not establish the world-facing claim. If logs show an edge case violating A, the theorem A ⇒ P still holds. Its proof leaves the real function in that case unresolved. Other evidence can settle the assurance question over its intended operating range.
+* **What reaches the installed system?** Suppose a recorder must preserve the last complete measurement when the next write is interrupted. The controller must select the address of that record. The proof establishes that selection under A. A trial that compares only the selected address with the model's prediction can pass even if the write also damages the previous record. In the recorder test, interrupt the write and read the selected record back. Compare it with the last complete measurement. If it differs, the controller's selection may still be right. Check which writes can affect the retained data (§4.4, rule 7).
+* **How far does the proof reach?** Establish that the installed controller implements the model under the conditions of use. If the logs reveal a case outside A, the theorem A ⇒ P still holds. Use other evidence to check protection in that case. A successful read in one trial establishes that result for the trial. To rely on it across interruptions, establish what covers the other writes and interruption times.
 * **Threshold case:** a receiving acceptance clause requires a justified probability of at least 0.95 for the real protective function. Substituting a high F or its rescaled value cannot meet it. A declared ordinal checkability comparison remains usable as an ordinal comparison. Acceptance can follow from a justified lower bound at or above the threshold. An upper bound strictly below it establishes failure to meet the clause. Where neither conclusion follows, return the narrower formal result and identify the unresolved system assurance.
-* **Positive quantitative case:** suppose the real protective function requires two conditions, each with probability 0.9. Under independence the probability of both is 0.81. The function can be present only when both hold, so its probability is at most 0.81. This rules out a 0.85 threshold. The probability of success equals that of the conjunction exactly when the probability of failure with both conditions present is zero. Without independence the probability of both lies between 0.8 and 0.9. Even one necessary condition with probability 0.9 rules out the 0.95 threshold. The formal proof remains available under its own assumptions.
+* **What is already ruled out?** Suppose the real protective function requires two conditions, each with probability 0.9. Under independence the probability of both is 0.81. The function can succeed only when both hold, so its probability is at most 0.81. This rules out even a proposed threshold of 0.85. The probability of success equals that of the conjunction exactly when the probability of failure with both conditions present is zero. Without independence the probability of both lies between 0.8 and 0.9. Even one necessary condition with probability 0.9 rules out the 0.95 threshold. The formal proof remains available under its own assumptions.
+* **What would suffice?** Consider the proposed threshold of 0.85 separately, with the same marginal probabilities but without assuming independence. Suppose joint observations and an applicable argument establish an overlap of at least 0.88. Then a conditional failure bound of `1 − 0.85/0.88 = 3/88` within that overlap would suffice. A bound of 0.03 there gives at least `0.88 × 0.97 = 0.8536`. This would still fall short of the original threshold. A failure rate measured on a different mix of writes would need grounds for transfer (§4.3).
 
 For **Γ_epist^compile**, map the retained claims to the certification scheme. Where local meanings differ, identify source and receiving `SchemeSenseCell` values, test the F.9 Bridge, state the bounded certification use and permitted loss, and establish relied-on use separately. C.2.1 identifies the resulting episteme. Certification, authorization, a publication occurrence, and system protection remain separate claims.
 
@@ -87,9 +91,13 @@ Selecting that target within one replaceable-scheme argument also requires the d
 | Order/time | Argument order; C.2.1 episteme identities and edition relations; A.14 proper temporal restrictions; B.1.4 aggregation of recovered order or temporal relations | A.15.1 for assembly Work and its temporal parts; A.14 for proper phases of enduring carriers; B.1.4 for aggregation of recovered order or temporal relations |
 | Work/cost | Resources spent in synthesis, compilation or validation Work, aggregated under B.1.6 | Resources spent in assembly or operation Work, aggregated under B.1.6 |
 
-**Example of a lost distinction.** In B.1.2 §4.3 a team needs a test at a particular input. Suppose now that two laboratories each report separate tests at 9 and 10. Each record identifies the version, input and result. For this version the developer needs a report on **each input**, from either laboratory. An editor groups the records by laboratory. The recipient now checks for a report from **each laboratory**.
+**Example of a lost distinction.** In [B.1.2 §5.0](https://fpf.tools/B.1.2:5.0) a team needs a test at a particular input. Suppose now that two laboratories each report separate tests at 9 and 10. Each record identifies the version, input and result. For this version the developer needs a report on **each input**, from either laboratory. An editor groups the records by laboratory. The recipient now checks for a report from **each laboratory**.
 
 With all four records, or after any one withdrawal, both checks succeed. Suppose both records for 10 are withdrawn. Both laboratories are represented but the developer must recover a result for 10. Withdrawing both records from one laboratory would leave both inputs covered yet fail the recipient's check. Two withdrawals are necessary and sufficient to expose a difference. If withdrawals are by laboratory, either laboratory covers both inputs. The recipient's rule requires both laboratories. Losing one laboratory now separates the accounts in one event.
 
 **Back to the transfer.** Keep the link from record to input when reports must establish input coverage. The recipient can regroup the records even if the publication sorts them by laboratory. If a fresh test is needed, use B.1.2 §4.3 to decide whether the recipient can secure that test. If the test ran, establish separately whose result informed the decision.
+
+**Could the notice give counts alone (§4.5)?** The two minimal losses for the developer are both records for 9 and both for 10. Exchanging laboratories at the same input preserves this family. Report the number withdrawn at each input. Either count reaching two defeats coverage. Counts by laboratory alone can conceal that failure. If each laboratory withdraws one report, both could have withdrawn 9, or one could have withdrawn 9 and the other 10. Exchanging the inputs at just one laboratory changes the family.
+
+Now require all four reports. Each single withdrawal defeats coverage. Any exchange permutes the four minimal losses, so the total number withdrawn suffices. Return to the original question if a recipient needs to recover a particular test result or attribute it to a laboratory.
 

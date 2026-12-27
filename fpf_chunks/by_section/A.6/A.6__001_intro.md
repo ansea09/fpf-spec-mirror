@@ -6,12 +6,12 @@ section_id: "A.6:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:intro — Intro"
-line_start: 15229
-line_end: 15277
+line_start: 15658
+line_end: 15708
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,9 +67,11 @@ keywords:
 >
 **Governing classification.** A.6.B defines the Boundary Norm Square, its quadrant conditions and cross-quadrant dependencies. This overview maps those claims to declaration, consequence/evidence and publication positions.
 
-**Use this pattern when.** Use A.6 when a boundary package, API, protocol, contract, compliance statement, SLO/SLA, connector, interface, or publication boundary mixes definitions, admissibility predicates, duties, evidence, and work effects into one account.
+**What can I change at an interface that already works?** Start with something the other side can do or establish today. Which declaration, admission rule, right, obligation or observation makes that possible? A replacement can return the same answer and still take away a later choice. Follow the dependency through [the change](https://fpf.tools/A.6:4.7), including [changes to several reports together](https://fpf.tools/A.6:4.7.1).
 
-**What this buys.** The project gets an L/A/D/E-classified claim set with source references and stack placement. Material dependencies name the source claim by ID or canonical location, so work, reliance, evidence, commitment, and gate uses can return to their subject patterns; publication faces cite the same claims.
+**Which claims have to be separated?** Use A.6 when a boundary package, API, protocol, contract, compliance statement, SLO/SLA, connector, interface, or publication boundary mixes definitions, admissibility predicates, duties, evidence, and work effects into one account.
+
+Classify the claims by L/A/D/E and locate each in the stack with its source. Material dependencies name the source claim by ID or canonical location, so work, reliance, evidence, commitment, and gate uses can return to their subject patterns; publication faces cite the same claims.
 
 Use as much classification structure as the work or reliance claim needs. Split a statement when different claim kinds, governing bases, participants or consequences would otherwise remain ambiguous. Ordinary atomic prose can suffice. Keep existing stable claim references; use a Claim Register when it helps maintain the references needed for reuse, publication or reliance. Modifiers that leave one coherent claim need no separate entries.
 
@@ -77,11 +79,11 @@ Use as much classification structure as the work or reliance claim needs. Split 
 
 **Common neighboring-pattern mistakes.** For cue preservation or an early unresolved cue, use `A.16` or `A.16.1`; if a qualified relation, quality term, or action invitation is itself being repaired, apply `A.6.P`, `C.16.Q`, or `A.6.A`; if duties, commitments, promise content, work effects, and evidence are being mixed into one contract sentence, split them through `A.6.B` and `A.6.C` rather than writing another undifferentiated contract paragraph.
 
-**Causal and authority claims.** In “deploy because it would reduce harm”, C.28 determines what the causal evidence supports; A.6.B separately classifies the boundary claims. Select an `A6-AW-*` row from A.6.B §4.5 for each permission-looking claim. Causal support alone leaves permission, duty and gate claims to their own bases.
+**Causal and authority claims.** For claims about the consequences of acting, C.28 determines what the causal evidence supports; A.6.B separately classifies the boundary claims. Select an `A6-AW-*` row from A.6.B §4.5 for each permission-looking claim. Causal support alone leaves permission, duty and gate claims to their own bases.
 
-**What does approval change?** The badge “API-7 approved for production” reports a display (`A6-AW-SOURCE`). To rely on a right to deploy, identify the rule and qualifying facts or the grant covering that deployment (`A6-AW-NORM-GRANT`). A gate can require more. Separate its predicate from the actual decision (`A6-AW-GATE`). Check dated Work to establish exercise (`A6-AW-EXERCISE`). A finding of no prohibition (`A6-AW-WEAK`) answers another question. If norms clash, recover the terms of resolution and what the outcome permits (`A6-AW-CONFLICT`). Use the [six choices and their grounds in A.6.B §4.5](https://fpf.tools/A.6.B:4.5).
+**What does approval change?** To move from a reported display (`A6-AW-SOURCE`) to a right to act, identify the rule and qualifying facts or the grant covering that action (`A6-AW-NORM-GRANT`). A gate can require more. Separate its predicate from the actual decision (`A6-AW-GATE`). Check dated Work to establish exercise (`A6-AW-EXERCISE`). A finding of no prohibition (`A6-AW-WEAK`) answers another question. If norms clash, recover the terms of resolution and what the outcome permits (`A6-AW-CONFLICT`). Use the [six choices and their grounds in A.6.B §4.5](https://fpf.tools/A.6.B:4.5).
 
-When agreement-like wording leaves an ambiguity that changes interpretation or use, use `A.6.C` to separate promise content, the instituting speech act, governance, Work, consequence, and evidence. For “recommended”, use A.16/A.6.A for a cue, `A6-AW-GATE` for an entry criterion, or A.2.8 only for recommendation-as-duty. Before action or reliance, return to the governing claim. Use A.15.4 while appearance hides the required prerequisite; use A.15 when the question is enactment alignment.
+For clear terms, [what does each party still owe](https://fpf.tools/A.6.C:4.1), and [would every permitted way of meeting the terms deliver the needed result](https://fpf.tools/A.6.C:4.3.1)? When agreement-like wording leaves an ambiguity that changes interpretation or use, use `A.6.C` to separate promise content, the instituting speech act, governance, Work, consequence, and evidence. For “recommended”, use A.16/A.6.A for a cue, `A6-AW-GATE` for an entry criterion, or A.2.8 only for recommendation-as-duty. Before action or reliance, return to the governing claim. Use A.15.4 while appearance hides the required prerequisite; use A.15 when the question is enactment alignment.
 
 **Credential and register use.** Recover issuer, holder, verifier, status and currentness where they change the claim. A displayed register entry may have institutional force under its governing rule; in that case identify the object created or changed under the corresponding `A6-AW-*` row. Use A.2.4 for a first evidence-use or status-use classification and A.10 when a replayable source-to-use account is needed, rather than treating every display as an evidence relation.
 
@@ -97,7 +99,7 @@ For an incident-learning use, record the displayed phrase, intended Work or reli
 
 **Statement identifiers (recommended):** Adopt the quadrant‑prefixed ID scheme from **A.6.B:0** for classifiable statements:
 `L-*` (law or definition), `A-*` (admissibility gate), `D-*` (deontic or commitment), `E-*` (effect or evidence).
-Other sections and faces **SHOULD** cite the canonical claim ID or location. Face prose may explain or faithfully paraphrase the claim without creating another specification.
+Normative face content **MUST** cite the canonical claim by ID or location and name its direct object (§4.3). Other uses of the claim in sections and faces **SHOULD** cite that ID or location. Face prose may explain or faithfully paraphrase the claim without creating another specification.
 Stable IDs are useful when a duty or evidence claim refers to an entry predicate. Use the Claim Register in A.6.B:7 when it helps maintain those references across faces.
 **Non-collision note (informative):** The `A-*` prefix here is “Admissibility”, not Part‑A numbering and not MVPK’s `AssuranceLane` face designator. If this is a readability hazard in your program, prefer an explicit `G-*` (“Gate”) local convention while keeping the quadrant name “Admissibility”.
 

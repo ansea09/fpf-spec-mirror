@@ -6,12 +6,12 @@ section_id: "E.18.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:4 — Solution"
-line_start: 126118
-line_end: 126231
+line_start: 135931
+line_end: 136044
 dependencies:
   - "A.10"
   - "A.15"
@@ -94,7 +94,7 @@ For a guaranteed ceiling, a bound covering all admissible outcomes suffices if t
 | tuple, record, slot relation, or typed relation expression | slot positions, relation arity, locus typing, and value placement | not a new U-kind and not a replacement for A.6.5 slot discipline |
 | morphism, composition, category, operad, optic, or wiring expression | composition, interface, substitution, transfer law, or decomposition of selected transformations | use the mapping and grounded premises about interfaces, capacity, access and timing to establish the compatibility or feasibility they support. Actual execution has its own occurrence |
 | quotient, fold, coarsening, refinement, or factorization | coarser or finer partitions, aggregation, retained or lost structure, and alternative decomposition | Compare the answer before and after this operation using §4.1. To claim strict model refinement under B.5.MR:4.2, hold the inquiry and interpretation fixed, show a feasible completion, establish preservation by all new completions and identify a previously admissible answer now excluded. |
-| algebra, semiring, equation system, or constraint system | operation law, conservation, admissible composition, or constraint propagation over the selected structure | Apply A.6.0 for a separately needed formal-substrate declaration, A.6.1 for a reusable law-governed operation declaration and its application or realization claims, and the relevant subject and evidence patterns for any empirical-law claim. The mathematical expression alone establishes none of those claims. |
+| algebra, semiring, equation system, or constraint system | operation law, conservation, admissible composition, or constraint propagation over the selected structure | Apply A.6.0 for a separately needed formal-substrate declaration, A.6.1 for a reusable law-governed operation declaration and its application or realization claims, and the relevant subject and evidence patterns for any empirical-law claim. For a proposed cycle, [what must return to its starting value](https://fpf.tools/C.29.BB:4.3)? What may change while [leaving the next use possible](https://fpf.tools/PHY.3:4.1)? [Check any discrepancy](https://fpf.tools/C.29.BB:4.5) against the exchanges accounted for and the uncertainty in their values. |
 | learned representation, embedding, simulation object, or differentiable surrogate | approximate structure, optimization, similarity, or predictive proxy over transformation-flow structure | not architecture adequacy, OOD guarantee, causal proof, or release readiness by itself |
 
 Use these families to recognize expressions. They introduce no new FPF kinds. A local expression may combine several families; the record still names exactly one selected TFS or network subject, one current described part when relevant, and the declared use.
@@ -108,14 +108,14 @@ If the claim selects one TFS or its internal flow structure, use E.18.
 If the claim selects independently identified TFS or nested-network members and the relation occurrences that obtain across their boundaries, use E.18.NET.
 If the claim describes exactly one selected TFS or network with mathematics, use E.18.2.
 If the claim evaluates that mathematical lens use, use C.29 with the E.18.2 description reference.
-If the claim publishes a graph, table, equation, diagram, card, or other face, use E.17 and the relevant view or architecture-description pattern.
+To publish a graph, table, equation, diagram or card under the rules of a publication form, use E.17 and the relevant view or architecture-description pattern.
 ```
 
 The same visible source may require several records, but each E.18.2 description chooses one described ontic subject branch.
 
-Ask what happens to the expression itself. A paper flowsheet on a wall can describe valve operations. A controller can also interpret an approved, machine-readable flowsheet to dispatch those operations. To change the drawing for a reader, edit its published representation. To change the running sequence, establish which revision the interpreter loads, what its instructions mean and which commands reach the actuators. For the actual valve movements establish the response of each actuator under load. A rendering can change while those instructions stay identical. An edited instruction can change the executed sequence when it reaches the running system. For an inquiry into that processing, the interpreted flowsheet is an input to another transformation; for an inquiry into what it describes, retain its correspondence with the equipment (E.18:5.1).
+**Does a system use the expression to act?** Distinguish a change to what readers see from a change to the instructions that reach the performer. [Trace the revision in use to the action and its effect](https://fpf.tools/E.18:5.1). To describe the interpretation itself, follow the expression as input to a transformation. To describe its subject, establish how the same expression corresponds to that subject ([§4.5](https://fpf.tools/E.18.2:4.5)).
 
-A refrigerator principle scheme may include an E.17 publication face, a functional-architecture view, one selected E.18 TFS, a thermodynamic mechanism claim, and an E.18.2 graph or equation description. A network diagram may similarly publish an E.18.2 description of one already selected E.18.NET network.
+Identify what each description contributes. One publication can combine a functional view, a claim about the mechanism and a mathematical description. For a network description, first identify the selected network under E.18.NET.
 
 To assess the expression as a lens, apply C.29. To check what a rendering shows, inspect the expression as it appears on its carrier. If the commission calls for a publication face, use E.17 to relate that face to the source and the intended reader's use. Establish membership in a view or architecture description when the claim depends on it. These representations retain the selected TFS or network as their subject.
 

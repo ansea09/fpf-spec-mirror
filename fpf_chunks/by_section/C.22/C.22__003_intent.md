@@ -6,12 +6,12 @@ section_id: "C.22:1"
 section_title: "Intent"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__003_intent.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:1 — Intent"
-line_start: 67061
-line_end: 67096
+line_start: 69861
+line_end: 69896
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -58,7 +58,7 @@ Describe the task by the distinctions needed for the selector's decision. Once t
 
 #### C.22:1.2 - ProblemCard relation
 
-`ProblemCard` is the C.22.2 C.2.1 episteme used to stabilize one problem-side representation before downstream Principles-to-Work.
+`ProblemCard` is the C.22.2 C.2.1 episteme used to stabilize one problem-side representation before downstream Problem-to-Work.
 
 A ProblemCard can prepare `TaskKind`, scope, and characteristic bindings for a candidate TaskSignature. Identify which adequate signature was adopted for this problem-side episteme and receiving use under §5.2. Other adequate descriptions may be available. If adequacy or adoption is unresolved, retain the candidate signatures and identify what would settle it.
 

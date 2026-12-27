@@ -6,12 +6,12 @@ section_id: "A.15.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.3/A.15.3__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.3 — SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member"
   - "A.15.3:intro — Intro"
-line_start: 32740
-line_end: 32785
+line_start: 34089
+line_end: 34134
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -52,7 +52,7 @@ keywords:
 > **Used by:** planners who need to record a future participant, operation argument, expected result or other value for a declared member
 
 
-**At a glance.** Use `SlotFillingsPlanItem` when a plan must preserve a choice before Work begins—for example, `Robot_8_Ref` as the planned holder for a future system-role assignment, with the assignment species named separately, or `Pump_37_Ref` as the planned `candidate` in a recognition operation. Point to the declaration member that already defines that position, and record the planned value and conditions. When a later question asks whether the choice was used, compare the established actual facts with the preserved plan. A field name, compatible type, Method phrase, form position, or plan label is not such a declaration.
+**At a glance.** Did my test plan fix the instrument or leave me a choice? What shows which one I used? For ordinary equipment planning use [A.15.2 §4.2](https://fpf.tools/A.15.2:4.2). If the plan specifies a value for an existing declaration member, such as the instrument argument of a measurement operation, use `SlotFillingsPlanItem`. Identify the member, record what you fixed in advance and say how to settle any remaining choice ([§4.2](https://fpf.tools/A.15.3:4.2)). Compare the plan with independent evidence of use ([§4.5](https://fpf.tools/A.15.3:4.5)). A field name, compatible type, Method phrase, form position or plan label alone establishes neither a declaration nor use.
 
 **Use this when.** Use this pattern only when the choice points to a member already defined in a `RelationSignature`, an A.6.1 `OperationDeclaration`, or another declaration whose own pattern states both the member's meaning and the rule for its later actual use. If the plan merely says *use this method*, *reserve this resource*, or *meet this threshold* without reusing such a member, keep ordinary A.15.2 plan content.
 
@@ -63,12 +63,12 @@ keywords:
 1. Identify the `U.WorkPlan` episteme and the future performance being planned. Keep the WorkPlan's already identified present EntityOfConcern unchanged.
 2. Open the declaration that will be used later and choose one member it defines. Verify that the declaration's own pattern states both what that member means and what must hold for actual use.
 3. Record the declaration episteme, its local member designator, and the planned value or designation. Do not substitute a description, record, form field, or matching label.
-4. Apply the member's ValueKind, designation rule, and semantic cardinality. Check rows for the same use together. Resolve conflicts before relying on the choice. Conditions that determine an earlier action must be decidable then. Pin editions where they matter. State prohibitions, exclusions, and completeness as separate plan claims; omission is not prohibition.
+4. Apply the member's ValueKind, designation rule, and semantic cardinality. Check rows for the same use together. Resolve conflicts before relying on the choice. For alternatives, identify what determines the selection and when. Conditions that determine an earlier action must be decidable then. Pin editions where they matter. State prohibitions, exclusions, and completeness as separate plan claims; omission is not prohibition.
 5. When a later question requires comparison, establish each claimed relation participant or operation binding independently. Identify a dated Work under A.15.1 only when that occurrence claim is needed. Compare actual with planned under the applicable policy, preserving the plan as the baseline.
 
 **Ordinary use.** For a single choice one row may suffice. Give the declaration episteme, member designator, planned value or designation and any condition on its use. The declaration's own pattern must already define the member and its later actual-use rule.
 
-**Reliance-bearing use.** Add concrete reference kinds, declaration or value episteme pins, alternative-selection conditions, target-declared cardinality, and a later comparison policy only when coordination, replay, audit, or work-entry preparation would change without them.
+**When a later decision depends on the choice.** Cite the exact rule and reference when coordination, replay, audit or readiness depends on them. Recover the member’s cardinality and required reference kind from its declaration. Include the conditions for choosing among alternatives, the relevant edition pins and the later comparison policy where they affect the decision.
 
 **Stop condition.** Finish with one of these results.
 
@@ -81,7 +81,7 @@ Do not invent a SlotSpec, wrapper declaration, generic field, or actual-use rela
 
 **What goes wrong if missed.** A plan silently turns method prose or a schema field into a slot, treats type compatibility as planned or actual participation, treats omission or an empty filler as a prohibition, or later edits the baseline to match what happened.
 
-**What this buys.** The team can later say what it intended, what actually happened, and whether the two differ, while the declaration, plan, work, and actual participation remain separate objects.
+**What this buys.** You can tell what the plan settled, what remained open and, given evidence of actual use, where it differed from the plan.
 
 **Not this pattern when.** Use the declaration predicate and ClaimGraph located through `A.6.5`, `A.6.1`, or another declared-member source when defining the member; use A.15.2 for ordinary intended work without a planned filling; use A.15.1 for dated work; and use the applicable predicates for actual relation participation, operation bindings, methods, evidence, assurance, gates, acceptance, results, publication, or representation.
 

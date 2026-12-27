@@ -6,12 +6,12 @@ section_id: "G.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:4 — Solution"
-line_start: 144000
-line_end: 144317
+line_start: 153973
+line_end: 154290
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -186,7 +186,7 @@ Apply the following operations to the declared source population. A conforming p
    Derive the search boundary from what the receiving practitioner must compare. Work back from the possible answers to the claims that could distinguish them. If one source describes a method, another reports an occasion when it was used and a third describes its result, identify what connects those claims in this use. To move from a constituent to the whole, look for evidence about how it was used in the encompassing arrangement. To draw on a more general model, establish which of its conclusions carries into the receiving conditions. These needs determine which source regions to seek and which can be omitted. Evidence already qualified for the whole question can settle a bounded inquiry. If a rival explanation would put an achievement outside these selection rules, examine what that exclusion costs the synthesis. [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) explains how an achievement in use can reopen the initial choice of traditions. Record a revised search boundary when it changes the work of this inquiry.
 
 2. **Discover and triage sources (ledger‑first).**
-   Identify the supplied or previously qualified corpus in `CorpusLedger` and use it when its coverage meets the commission. For a search entrusted to the practitioner, record the work actually done:
+   Identify the supplied or previously qualified corpus in `CorpusLedger` and use it when its coverage meets the commission. When the practitioner must discover the sources, [search from what the work requires](https://fpf.tools/F.1:4.4). If the starting vocabulary could exclude an achievement, [look for it where practitioners have to obtain the same effect](https://fpf.tools/C.39.SMS:4.2.1). When the search is part of the commission, record the work actually done:
 
    * record the seed sources and whether they were supplied or chosen by the searcher,
    * extend the search through citation chaining or related terms where needed within its authorized boundary,
@@ -209,7 +209,7 @@ Apply the following operations to the declared source population. A conforming p
    If a `G.2` pack publication asserts fusion or substitution across sources or across `Tradition` records (beyond mere “parallel divergent claims”), it **MUST** emit `GammaEpistSynthId` records per `G.2:Ext.GammaEpistSynthesis` (provenance union + explicit object alignment refs + assurance tuple refs), and it **MUST** apply `CC‑GCORE‑PEN‑1` to its loss assessment and any numerical assurance penalty.
 
 7. **Ground the reasoning.**
-   Let readers follow a decisive inference for each load-bearing claim family. One passage may serve several. Show how to revise the answer under a consequential change or, for a singular claim, where its support ends. Each retains the source and edition, claim region, EntityOfConcern, comparison basis, intended use and evidence carrier or A.10 evidence-provenance path.
+   For each load-bearing claim family give the premises and the inference that yields the result. For a method, show how to obtain the premises in use and how a change in one of them could alter the choice. Keep this reasoning available independently of the illustration. For a singular finding, show where its support ends. Give the source and edition, claim region, EntityOfConcern, comparison basis, intended use and evidence carrier or A.10 evidence-provenance path. One passage can serve several claims.
 
 8. **Apply gates and record repairs.**
    Apply the fixed HarvestPolicy basis and count its distinct units before comparing coverage with `FamilyCoverageFloorK` (and apply any optional diversity-by-distance gate under its own basis). Missing count semantics returns an unassessable result and the exact missing basis. If a defined gate fails:
@@ -219,7 +219,7 @@ Apply the following operations to the declared source population. A conforming p
    * if the search or repair is warranted and covered by the commission or a standing duty, carry it out and recount under the declared policy. When only a coverage report is due, identify the useful further search and the gap it could resolve. Record what was done and the new result in `FlowRecord`, citing any affected `CorpusLedger` entries. Pin the new references for any justified change to the policy or criteria and keep the earlier judgement with its original basis;
    * otherwise return the scoped claims and failed or incomplete pack judgement, its receiving-use limit and any precise remaining inquiry. Preserve the failed gate rather than treating the partial result as a conforming pack.
 
-   For example, an exhausted bounded population containing two method families fails a declared `k=3` method-only gate. A further report about either family does not change that count. A known unexamined source region may justify another search; without one, the count and coverage failure can be the completed bounded answer. Missing population or equivalence rules instead leave the count judgement unassessable.
+   For the effect of changing the counting policy see [§5.1](https://fpf.tools/G.2:5.1).
 
 9. **Emit hand‑off manifests and export views.**
    Produce explicit manifests to:
@@ -307,7 +307,7 @@ Apply the following operations to the declared source population. A conforming p
 **Notes (extension discipline):**
 * If DHC alignment summaries are emitted, this extension ensures the DHC method edition and the cited evidence paths are visible.
 * AlignmentDensity uses C.21's Unit `obtaining_relations/100_compared_cells`: fix the exact compared F.17 cell set and count the exact obtaining directed F.9 relations, retaining each relation's orientation and admitted-use qualifier. Keep observed loss in its evidence account. A CL calibration label does not include or exclude a relation by itself. Any independently justified receiving-use filter must name its own policy and resulting population; it is not a C.21 CL threshold.
-* For example, three obtaining directed relations in a fixed set of 100 compared cells give a density of 3 in that Unit. Changing a CL label while relation truth, population and admitted-use qualifier remain fixed leaves the density 3. A fourth calibration row labelled CL=2 with no obtaining relation adds nothing. If a use condition actually changes which relations qualify, restate that changed population before comparing densities.
+* Check what actually changed when a calibration is revised. Recompute the density if the counted relations or compared cells changed ([§5.1](https://fpf.tools/G.2:5.1)).
 
 ##### G.2:4.5.4 - GPatternExtension: NQDAnnex
 

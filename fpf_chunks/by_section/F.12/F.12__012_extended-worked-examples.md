@@ -6,12 +6,12 @@ section_id: "F.12:11"
 section_title: "Extended worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__012_extended-worked-examples.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:11 — Extended worked examples"
-line_start: 138377
-line_end: 138400
+line_start: 148277
+line_end: 148302
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -54,6 +54,8 @@ keywords:
 Promise content: p95 end-user latency ≤ 200 ms per region per month. For each region establish which requests count, including how to treat requests that received no response. Match those requests to the delivery Work in that month. Evidence: response-time observations tagged by region and path. If probes measure the promised characteristic directly, use C.16 and A.10 without a proxy. If they indicate a distinct user-experience characteristic, name the exact probe-to-user relation, its defining or testing pattern, and last-mile loss.
 
 Evaluation Work applies the regional rule to its observations. A numerical p95 needs a nonempty population with the required measurement basis. If the population was empty, use the contract’s specified empty-region treatment. Missing observations alone do not establish an empty region. A single region that breaches its threshold suffices to reject a promise made to every region. To accept it, the evidence must cover them all. A separate promise about the pooled population uses that population’s latency distribution and can give a different answer.
+
+**Can we discard the individual times?** A second agreement sets a 120 ms limit for the 95th percentile. It uses the value at ascending rank $\lceil 0.95n\rceil$ for $n>0$ eligible requests. Out of 100 requests, 94 took at most 100 ms, two took over 100 and at most 150 ms, and four took longer. Both middle requests could have taken 110 ms or both 140 ms. Those same counts allow either verdict ([§7.2](https://fpf.tools/F.12:7.2)). Keep the count through 120 ms and the population size for this rank test. For another percentile using the same rank convention and time limit, change the required count. For a different time limit you may need a count at another boundary (§§6.1, 7.2).
 
 #### F.12:11.2 - Stroke care door-to-needle
 

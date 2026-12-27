@@ -6,12 +6,12 @@ section_id: "C.40.NU:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:2 — Problem"
-line_start: 97068
-line_end: 97075
+line_start: 104687
+line_end: 104690
 dependencies:
   - "C.17"
   - "C.18"
@@ -29,9 +29,5 @@ keywords:
 
 ### C.40.NU:2 - Problem
 
-A search can inherit its answer from the first suggestion. Searching for better courses still assumes that learning is the needed change; searching for better models still assumes that the model is the limiting part. Different brands are then mistaken for different opportunities.
-
-Unbounded brainstorming fails differently. It accumulates possibilities without a recoverable receiving use, generating operation, source limit, or next discriminating question. Idea count and novelty replace usefulness; checking every lead consumes the time intended for development.
-
-The practitioner needs enough contrast to expose consequential unknowns, without claiming an exhaustive possibility space or making evidence qualification a prerequisite for imagining anything.
+A search can inherit its answer from the first suggestion. Seeking better training assumes the performer needs to learn something. Seeking a better model assumes that the model limits performance. A long list can hide this dependence. How do we find a different possibility worth investigating before we know which change would help?
 

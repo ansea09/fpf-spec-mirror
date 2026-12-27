@@ -6,12 +6,12 @@ section_id: "C.28:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:0 — Use This When"
-line_start: 72273
-line_end: 72343
+line_start: 75588
+line_end: 75658
 dependencies:
   - "A.10"
   - "A.15"
@@ -81,7 +81,7 @@ Assessing the evidence may finish a review. An explanation also needs a mechanis
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** Suppose teams choosing method A completed more tasks than other teams. Report the association. Could task difficulty or prior capability explain both uptake and success? Find a design or evidence distinguishing those accounts before crediting A.
+**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. Which difference in the explanations would matter to the recipient? What observation or argument would settle it (§5.1)?
 
 That answer can stand alone. For separate references use:
 

@@ -6,12 +6,12 @@ section_id: "C.32.ADR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__004_forces.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:3 — Forces"
-line_start: 86635
-line_end: 86645
+line_start: 91774
+line_end: 91784
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,6 +50,6 @@ keywords:
 | Section variation | ADR templates and engineering memos differ, while the decision functions must remain recoverable. |
 | Publication and decision separation | The record publishes a description of the decision; it does not become the decision relation. |
 | Architecture and method coupling | A record often needs to cite both target structures and required developer methods. |
-| Evolution | Supersession, violation detection, and update conditions must be visible without making the record a governance system. |
+| Evolution | Readers need to know which decision applies. Those checking it also need to detect violations and know when to seek a change. |
 | Cross-domain use | Software ADR practice must generalize to other holon kinds without importing software-only assumptions. |
 

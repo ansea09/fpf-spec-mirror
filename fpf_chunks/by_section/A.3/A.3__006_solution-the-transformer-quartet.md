@@ -6,12 +6,12 @@ section_id: "A.3:5"
 section_title: "Solution — The Transformer Quartet"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3/A.3__006_solution-the-transformer-quartet.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
   - "A.3:5 — Solution — The Transformer Quartet"
-line_start: 10138
-line_end: 10198
+line_start: 10426
+line_end: 10488
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -83,6 +83,8 @@ An assertion or description episteme about one Work occurrence makes recoverable
 **Who chose how to do it?** Could the same performer have done the same work if someone else had already chosen the method? Find out which alternatives each participant could distinguish at the time and whose choice determined how the work was done (A.15 §4). Even when working alone, you can follow an instruction you wrote earlier. When did you choose the method? Did you reconsider it this time? A later account can explain why the choice works without showing what prompted it.
 
 If several ways of working would explain the same observations, use A.3.1.MR §4.2 to find what could tell them apart. If the way is known and the question is who devised it, look earlier. Who devised the rule for generating alternatives? Who decided which ones to test? Which proposals could never reach the recorded comparison? Use C.40 §4.2.1 when you need to change that selection.
+
+**What would a replacement have to do?** Work back from the result to the choices that made it possible. Establish what will come with the request and who will still supply each contribution. In [a trial of the replacement](https://fpf.tools/A.3.1.WT:4.1), leave it the choices it must make in use. Supplying an intermediate result can test the later operations while leaving the ability to obtain that result untested.
 
 #### A.3:5.6 - Didactic dictionary
 

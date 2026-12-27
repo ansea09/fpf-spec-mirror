@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.PFP.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
-line_start: 118044
-line_end: 118496
+line_start: 127841
+line_end: 128293
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -269,7 +269,7 @@ Restore missing content at its source or repair its presentation and return, the
 | Problem | Which inquiry, intended transformation, opportunity, or recurring difficulty needs an answer? What remains unresolved with the available approach? |
 | Forces | Which competing requirements, resource limits, evidence conditions, or values shape the choice of Methods? |
 | Solution | Which Methods and pattern contributions answer the problem? How do their results connect, which choices change the route, and where can the reader enter directly? |
-| Archetypal Grounding | How can the practitioner use the rule to draw the required conclusion or make the choice entrusted to them? A direct argument, a comparison or a worked case can show how. If a branch or limit matters to that work, what lets the practitioner recognize it? |
+| Archetypal Grounding | Which step in the explanation does the reader need help recognising or carrying out? Show how a practitioner applies it, including how to recognise a consequential branch or limit. Can the reader still find the reasoning in the method without the illustration? |
 | Bias-Annotation | Which assumptions, perspectives, exclusions, or access conditions affect whose work the language serves and where its claims travel? |
 | Conformance Checklist | Which substantive questions establish correct use at this scope? Which answers can be inherited, and which changed conditions need their own judgement? |
 | Common Anti-Patterns and How to Avoid Them | Which documented failures, text-invited misreadings, or consequential neighbouring cases need a practical correction? Apply the grounded-guard rule in E.8 and F.19. |
@@ -359,7 +359,7 @@ Treat a compact order as a teaching unfolding of the connected reasoning. Explai
 
 Check what the reader can reconstruct from the publication. Can the reader explain the needed grounds, recognize locally plausible but jointly incompatible answers, and determine which answers a consequential change reopens? Use materially different circumstances when they expose a hidden restriction.
 
-A worked example can answer these questions when its reasoning covers the choices and conditions promised to the reader. If it shows what happened on one occasion, identify what the reader would still need in order to use the method elsewhere. For a mnemonic, recalling the sequence with the stated cues supports a claim about recall under those conditions. Reading a displayed sequence supplies different evidence. Claims about improved learning, memory or field performance require evidence of the particular gain.
+Answer these questions first from the explanation and its public sources. If a worked example is where the author supplied a missing condition or choice, restore how to find and use it in the method. For a mnemonic, recalling the sequence with the stated cues supports a claim about recall under those conditions. Reading a displayed sequence supplies different evidence. Claims about improved learning, memory or field performance require evidence of the particular gain.
 
 ### E.11.PFP:5 - Archetypal Grounding
 

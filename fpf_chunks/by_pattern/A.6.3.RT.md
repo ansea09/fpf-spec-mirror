@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
-line_start: 20670
-line_end: 21188
+line_start: 21562
+line_end: 22087
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -114,14 +114,18 @@ Start with the supplied target if there is one. Build or repair only what the in
 
 1. What does the user need to compare, inspect, traverse, calculate, communicate or replay? Can they read the notation?
 2. Locate the source. Recover the givens and unfinished work, including constraints, claims, commitments, uncertainties and references that matter. Keep unknowns visible.
-3. Choose a form and medium the user can work with. Establish how to form and read the expression. For a physical arrangement or learned representation, what makes a reading or comparison possible and warranted here?
-4. Arrange the parts for that operation. For example, make a shared element recognizable in two groupings or align signs with a time reference. Explain any unfamiliar use of position, timing or marks. See A.6.3.RT.OE for constructing the expression.
+3. Which operation could the user perform in a familiar form and medium? Work back from its result. What would the inputs have to mean for that result to answer the question? Can you obtain them from the source without already knowing the answer?
+4. Choose the form and medium. Arrange the inputs so the user can [recognise and combine them](https://fpf.tools/A.6.3.RT.OE:4.3). Show how to form and read the expression, including any unfamiliar use of position, timing or marks. For a physical arrangement or learned representation, what warrants the reading here?
 5. Compare with the source. What survived? What stands out, moved, disappeared or became harder to recover? Which apparent links did the representation introduce?
-6. Where a short trial can decide, perform the operation by the subject Method. Judge or repair the representation from the result.
+6. Follow the operation through to the conclusion or decision the user needs. For a general claim, show how it follows from the subject rules under the stated conditions. Where a trial can settle a remaining question about use, perform the operation under the conditions that matter. Which part of the arrangement helped or got in the way?
 7. Describe changes in the representation and reasoning medium where they affect use or invite a stronger reading.
 8. State the supported use. What might a reader plausibly infer from the source or the representation that would change their action without grounds? Where that risk matters, say where to stop or what to reopen and when.
 
 For a supplied target a grounded judgement can suffice. For a new one provide the target and its note. Credit the givens for preserved claims. A new finding about the same subject needs grounds in the construction, observation or argument that produced it.
+
+**What should I put together?** Trace a comparison back to where you had to search for its other term. Group the entries by the relation you used to find it. What else must match for the comparison to hold? Keep that condition with the entries. If finding the relation itself takes most of the work, [prepare the part that stays fixed across uses](https://fpf.tools/C.40:4.6). What change would require you to do it again?
+
+**Which way should I read the relation?** Suppose you know which outcomes each action could produce under which conditions. Group the entries by outcome, keeping their conditions. You can now look up candidate explanations of an observed result or means to a desired end. To guarantee the end in one step, return to the entries for each candidate action. Can you take it in time in every situation still possible? Must it finish with an acceptable result in each? A missing entry rules out a possibility only where the source is complete. If no single step suffices, [work back from what would let you finish](https://fpf.tools/C.39.INV:4.3).
 
 If the language cannot express a needed distinction, change languages or design signs and formation rules. Use A.6.0 for reusable terms and laws, A.6.1 to declare operations.
 
@@ -242,9 +246,11 @@ Both profiles retain the same EntityOfConcern. A correspondence by itself establ
 
 #### A.6.3.RT:4.4 - Recurring moves and useful deltas
 
-**Who chose the correspondence?** Follow one claim into the new form. For instance, what does a new edge mean and which way does it point? Does the source warrant that reading? If the target groups two items together, vary one feature it leaves out. Would a different grouping change a decision? Check which choices the instructions left open and what the performer did.
+**Who chose the correspondence?** Follow one claim into the new form. What does a new edge mean and which way does it point? Does the source warrant that reading? Hold the new representation fixed and vary [what it omits, including joint changes](https://fpf.tools/B.5.MR:4.2.2). Could the answer change? Check which choices the instructions left open and what the performer did.
 
 For example, one row per report may turn a second assessment into a second trial. If the next designer must regroup trials, recover which reports concern each trial (A.6.REL §4.2.1) and which features can affect the new test. A supplied table can already embody those choices. Trace a match back to the rule used and who chose it. For changing totals see C.29.1 §§4.4.1–4.4.2. For a change of notation or a diagram, show how to inspect an argument position or follow a dependency. Describe changes in salience, topology, apparent authority, calibration, interaction or use of signs where they affect the work.
+
+**What did I gain?** From the same starting material, can you [replace each new operation](https://fpf.tools/C.39:4.3.4.8) by familiar ones in the previous medium? If each replacement preserves what the user can observe, choose and do next, including on failure, you can reproduce any finite construction by replacing one step after another. The new arrangement may still help you discover the method or finish on time. Compare the work of finding, preparing, using and maintaining the inputs. A failed replacement identifies a step to investigate. Another way to the same result may remain.
 
 #### A.6.3.RT:4.5 - Preservation, loss, decode, and composition
 
@@ -448,7 +454,7 @@ Probe run P-8 is tied to model-state log M-12 and evaluation bundle EV-4. If the
 10. **CC-RT-10 — Occurrence, Work, and description stay distinct.** The participant tuple identifies the occurrence; Work and production claims remain separate; the transition-description episteme has the occurrence as EntityOfConcern and its own C.2.1 identity.
 11. **CC-RT-11 — Occurrence identity.** Only a changed participant reidentifies the occurrence; repeat Work, evidence, publication, layout, carrier, description edition, or C.29 output does not.
 12. **CC-RT-12 — Reuse is local.** When the source or target, delta, dependency, loss, use, evidence, or return changes, reopen only the affected part of the account.
-13. **CC-RT-13 — Construction and subject result.** The target representation supports the named operation. For an expression, identify the conventions used to form and interpret it. For a physical or learned representation, establish the correspondence or checked means of reading it that the inference needs. Try the operation when the trial can decide usefulness. A new conclusion keeps its grounds in the subject work that established it.
+13. **CC-RT-13 — Construction and subject result.** The target representation supports the named operation. For an expression, identify the conventions used to form and interpret it. For a physical or learned representation, establish the correspondence or checked means of reading it that the inference needs. Justify the operation for the stated range. Try it where a trial can settle the remaining use question. A new conclusion keeps its grounds in the subject work that established it.
 
 #### A.6.3.RT:7.2 - Counterexample replay
 
@@ -509,7 +515,7 @@ An expression can help obtain a result by keeping relevant parts available for j
 
 Compare the answers with the same source, target, reader preparation and requested operation. For example, `A then (B or C)` and `(A then B) or C` use the same labels and can both be well formed. Checking the represented dependency finds that only the first requires A before either continuation. The comparison in §4.1 asks the reader to inspect that dependency; a format or readability check can leave it unexamined. The selected answer spends effort on the distinction that changes the next action. It accepts that additional comparison cost rather than promising a cheaper conversion. Reuse an applicable semantic-preservation result when one already answers the receiving question.
 
-Preparing an operative expression adds a second useful choice. In §5.1.a, keeping the same segments identifiable as radii and triangle sides supports the geometric argument; in §5.1.b, coordinating syllables with the hand cycle supports the rhythmic construction. A polished copy with those relationships hard to recover can preserve individual labels while remaining unsuitable for the operation. The cases justify trying the intended operation when that trial can decide usefulness, with its subject rules and preparation stated. They do not rank one medium above all others.
+Preparing an operative expression adds a second useful choice. In §5.1.a, keeping the same segments identifiable as radii and triangle sides supports the geometric argument. In §5.1.b, coordinating syllables with the hand cycle supports the rhythmic construction. A polished copy with those relationships hard to recover can preserve individual labels while remaining unsuitable for the operation. Separate the derivation under the stated rules from evidence about a performer’s ability to use the arrangement.
 
 **How the choice shapes RT.** Section 4.1 combines target construction with source comparison and a conditional trial of the intended operation. Section 4.3 states the source and target semantics for a stronger preservation claim; §4.5 exposes loss and decoding assumptions. CC-RT-1 and CC-RT-13 check these moves, and §5 shows their use. This choice rejects syntax, visual appeal or decoder fluency as sufficient evidence of semantic preservation. Technical translation or causal-intervention claims require the semantics and tests appropriate to those claims; the ordinary comparison in §4.1 remains available when the practitioner needs none of them.
 
@@ -518,6 +524,7 @@ Preparing an operative expression adds a second useful choice. In §5.1.a, keepi
 
 | Source and role in the comparison | Contribution | Rejected inference | Practical effect in RT |
 | --- | --- | --- | --- |
+| [Larkin and Simon (1987), §5](https://mechanism.ucsd.edu/bill/teaching/F12/cs200/Readings/larkin.whyadiagramissometimesworth.1987.pdf#page=34) | Putting related items together can reduce search, simplify matching and let a reader see a relation directly. | Equivalent information implies equal effort, or every diagram helps. | In §§4.1 and 4.4, locate the search the arrangement would replace and the work of preparing it. |
 | Danielle Macbeth, [“Seeing How It Goes: Paper-and-Pencil Reasoning in Mathematical Practice”](https://doi.org/10.1093/philmat/nkr006), 2011, especially pp. 16-18 and 31-42; Catarina Dutilh Novaes, *Formal Languages in Logic: A Philosophical and Cognitive Analysis*, 2012, §§3.2, 5.2 and 6.1. Conceptual basis for the selected operative-expression line. | Prepare expressions, preserve common parts across useful groupings, and connect manipulation with interpretation and learned capabilities. | An expression is only a secondary illustration, or a semantically equivalent notation offers the same reasoning operations and effort to every user. | Grounds target construction and the Euclidean example. These arguments support the operation; they supply no measured learning gain for this pattern. |
 | David P. Nelson, *Solkattu Manual: An Introduction to the Rhythmic Language of South Indian Music*, 2008, exercise 7. Constructive case supporting the vocal-gestural application of that line. | Coordinate syllable durations with a learned hand cycle and construct a phrase ending at a cycle boundary. | A symbolic or calculated alignment establishes a performer's fluency. | Supplies the duration assignments and six-pulse preparation in §5.1.b; the representation and the performance have separately assessable uses. |
 | Stefan Hallerstede and John Hatcliff, “A mechanized semantics for component-based systems in the HAMR AADL runtime” (2025), DOI `10.1016/j.scico.2025.103312`; Jason Belt et al., “Model-driven development for the seL4 microkernel using the HAMR framework” (2023), DOI `10.1016/j.sysarc.2022.102789`, including the applied unmanned-aircraft case. Candidate basis for explicit semantic preservation in technical translations. | Prefer explicit source and target semantics, machine-checkable translation, named preserved properties, and an exercised analysis, verification, or generation path over language or diagram status. | An architecture-language label, visual model, code generator, verified platform, or standard conformance by itself proves lossless same-concern continuity, whole-system validity, or downstream authority. | Grounds technical model-to-analysis and model-to-implementation cases: state the source/target meanings, translation, checked property, residual loss, bounded use, and return. |

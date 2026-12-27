@@ -6,12 +6,12 @@ section_id: "A.6.S:4"
 section_title: "Solution - start with the direct move; add a ConstructorSignature for named reuse"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__006_solution-start-with-the-direct-move-add-a-constructorsignature-for-named-reuse.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:4 — Solution - start with the direct move; add a ConstructorSignature for named reuse"
-line_start: 27375
-line_end: 27470
+line_start: 28573
+line_end: 28690
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -54,7 +54,21 @@ When dated authoring, deriving, materializing, validating, storing, or publishin
 
 Start with the **TargetSignature**, the `U.Signature` to construct, stabilize or revise. From partial input recover its subject, value or result range, vocabulary, laws and applicability (A.6.0 §§4.1–4.2). Establish any gate, duty, evidence or performed construction Work separately.
 
-Add a **ConstructorSignature** when a named receiving use needs reusable constructor-operation vocabulary, laws and applicability under A.6.0:4.8. This may serve later editioning, another authoring System, publication or another use that would otherwise reconstruct the same declaration. A concrete anticipated use can justify it; an observed second consumer is not required. A one-off edit, assertion, arrow, application or Work occurrence by itself supplies no such need.
+**Which law does the input establish?** Take an application where two plausible readings would permit different results. Look for a definition, decision or other applicable constraint that settles the difference. An observed result can show that a choice was made while leaving both rules possible. If the source leaves a choice open, retain that freedom in a reconstruction.
+
+**Did the rule change or did we change the way we test it?** Where two rules compete, pick an input on which they disagree. Trace the expected answer back to its source. Keep the way of producing that answer fixed and vary the declaration it reads. Then hold the declaration fixed and vary how the expected answer is obtained. Which change affects the law and which affects our ability to detect a breach? If a defective result could itself determine the expected answer, who could still recognise the error? [Trace the test from its construction to the decision](https://fpf.tools/B.1.5.EW:4.3). Generating a test can leave the signature untouched. [Follow a boundary change into the next test](https://fpf.tools/A.6.S:5.3).
+
+**Who chooses?** Work back from what users must be able to do. For each choice a user is entitled to make, establish how they can make and convey it in time. Check every effect and reply the provider could produce for that choice against [what was promised](https://fpf.tools/A.6.C:4.1). [Would keeping those promises suffice](https://fpf.tools/A.6.C:4.3.1) for that use? Could the provider do nothing at all? Check [progress under the actual protocol](https://fpf.tools/A.6:4.7).
+
+Vary just the user’s choice. By the time the provider has to act, could it have exactly the same information for two choices requiring incompatible effects? If so, preserve a distinction all the way to that decision or change the terms. If a user may ask for the same thing again, compare a new request with a retry. When their effects must differ, specify how to recognise the same request, for whom and for how long. Could concurrent attempts both act before either has recorded the result? Specify what must happen together and which other attempts must be excluded.
+
+**Who can change the reports?** If providers can decide separately how to report a result, [which choices could we allow together](https://fpf.tools/A.6.RO:4.2)? Try holding the user’s evidence fixed while varying the result the user must establish. Check the [permitted combinations](https://fpf.tools/A.6.RO:4.5), including those a single revision would never produce. A restriction needed to protect this use still needs a decision by whoever can change the terms ([§5.1](https://fpf.tools/A.6.S:5.1)).
+
+**Can the participants make these changes?** At each choice, group the permitted histories by what the participant can tell at that point. If the participant must choose one action, find an action with a permitted continuation throughout each group. Check the choices together, finding [a rule for each participant to follow on their own evidence](https://fpf.tools/A.6.RO:4.6). [Regroup at later choices](https://fpf.tools/A.6.1:4.8) using only the histories still possible under that proposal and the information then available. If no choice leads to a workable continuation throughout a group, reconsider any earlier choices you can change. Where a choice is guaranteed to someone, keep every alternative promised to them. Which distinction is missing at the first conflict? Who could supply it in time and may they do so? Otherwise revise the division of work or the promise ([§5.1](https://fpf.tools/A.6.S:5.1)).
+
+**What happens after a reply?** A declaration of possible results can leave open whether the caller continues, how many times and under which rule. Keep the offered result the same and vary the permitted continuations. Where that changes a promised outcome, specify the required effect and its scope. Check separately what [realises the operation](https://fpf.tools/A.6.1:4.6) and what ran.
+
+Add a **ConstructorSignature** when a named receiving use needs reusable constructor-operation vocabulary, laws and applicability under A.6.0:4.8. This may serve later editioning, another authoring System, publication or another use that would otherwise reconstruct the same declaration. A concrete anticipated use can justify it. An observed second consumer is not required. A one-off edit, assertion, arrow, application or Work occurrence by itself supplies no such need. [Compare a one-off revision with a shared rule for making revisions](https://fpf.tools/A.6.S:5).
 
 The two signatures remain separate C.2.1 epistemes. State only the relation that is current:
 
@@ -68,7 +82,13 @@ The two signatures remain separate C.2.1 epistemes. State only the relation that
 
 #### A.6.S:4.2 - Choose the constructor vocabulary that the receiving use needs
 
-**What must the next author be able to change?** Identify the starting declaration, the changes that count as this operation and which laws and limits of applicability it must preserve. Can the author distinguish a permitted revision from one that would alter another promise? Declare those distinctions as the operation’s vocabulary, laws and applicability. Choose only the operation families the receiver will reuse. Both the slot operations and the declaration-change labels below are optional.
+**What must the next author be able to change?** Identify the starting declaration, the changes that count as this operation and which laws and limits of applicability it must preserve. Vary the part open to revision and try to change a result that has to remain fixed. What condition on the operation would exclude such a revision? Can the author still make each change the users require? Declare those distinctions as the operation’s vocabulary, laws and applicability. Choose only the operation families the receiver will reuse. Both the slot operations and the declaration-change labels below are optional. [Which law limits the edit?](https://fpf.tools/A.6.S:5.1)
+
+When the law changes, which uses must keep their earlier meaning? Check [the authority](https://fpf.tools/A.6:4.2.1) to change the declaration, alter the implementation, [retarget a reference](https://fpf.tools/A.6.S:4.3) or stop a proposed change separately for each action at issue. A rule for revising the signature may have to preserve what earlier references select. Who will need to [check that on the next revision](https://fpf.tools/A.6.S:5.3)?
+
+**What must survive an edit through a view?** First decide what counts as the same source and the same view for this use. Suppose an editor accepts a replacement view of the same kind and revises the source accordingly. For every admitted source and replacement, read the revised source through the same view rule. Do you get the requested value? Next supply the existing view as the replacement. Do you retain the source? Each question needs a separate answer.
+
+If only the last request is to matter, compare writing two successive replacements with writing the second alone, starting from the same source. Check that both routes are possible wherever promised and leave equivalent sources. For arbitrary finite sequences this pairwise test suffices when all replacements remain available and equivalent sources stay equivalent under further writes. Collapse adjacent writes until only the last remains. If earlier changes must survive for some users, state what those users must still be able to recover. [What can change even when both first tests pass?](https://fpf.tools/A.6.S:5.2) For independently editable views, [derive the update rules together](https://fpf.tools/C.37.MM.IE:4.1).
 
 **Designation operations, when current.** Use A.6.5 for designations governed by a compatible RelationSignature SlotSpec: supplying or replacing a designation, typed substitution, reference retargeting and reference resolution. Keep the declaration, designation and actual participant distinct. Operation arguments and results remain A.6.1 declarations, and durable naming follows F.18. A reference retargeting and a change in its referent are different operations; ordinary wording may state either without a new SlotSpec.
 
@@ -78,14 +98,14 @@ The two signatures remain separate C.2.1 epistemes. State only the relation that
 
 **Publication operations, when current.** For E.17 publication, a ConstructorSignature may declare a reusable publication or view-producing operation when its named receiver needs that declaration. Apply A.6.3 only when the operation uses a mathematical source-to-receiving viewing construction; identify those epistemes and the viewing rule. Keep the publication face faithful to its source and apply §4.4 for any separate `U.View` claim. For publishing a face, writing a carrier, committing a file, or issuing a release, distinguish any claimed operation application under A.6.1, any actual changed-object or effect claim, and Work admitted under §4.0. Neither signature performs those actions.
 
-The test is practical: remove the proposed operation family. If the named receiver can still perform or assess its use without reconstructing a shared vocabulary or law, leave that family out.
+**What can you omit?** Set aside a proposed operation family. For each use, can the author still make every change the use leaves open and respect every restriction? Can whoever assesses revisions still distinguish the changes allowed from those ruled out? Ask each question where the use calls for it. Omit the family if all the required work remains possible without reconstructing the shared vocabulary or law. Repeat with only the means still present. Otherwise two substitutes could each justify removing the other. If several reductions would work, compare what the receiver must reconstruct under each ([A.11.OP §4.2](https://fpf.tools/A.11.OP:4.2)).
 
 #### A.6.S:4.3 - Change discipline: Viewing vs Retargeting vs editing
 
 When more than one distinction is current, classify each move separately rather than forcing all four buckets into every revision:
 
 1. **Publication form and conditional viewing.**
-   A *presentation* change (views, stakeholder cards, projections) may be an E.17/E.24.PUB form or carrier change. Use A.6.3 only when a mathematical source-to-receiving viewing construction is current, preserving the EntityOfConcern; E.17.0 separately governs any `U.View` membership claim.
+   A *presentation* change may be an E.17/E.24.PUB form or carrier change. Use A.6.3 only when a mathematical source-to-receiving viewing construction is current, preserving the EntityOfConcern. E.17.0 separately governs any `U.View` membership claim.
 
 2. **Direct edits and conditional declaration history.**
    State a one-off vocabulary, law, applicability, or reference change directly. Use A.6.5 only when a compatible RelationSignature SlotSpec governs the needed declaration or designation operation; other references retain their direct rules. Use A.6.6 declaration history only after the actual base-dependence relation is stated and a named receiver needs that history.
@@ -108,9 +128,11 @@ For an actual measurement, actuation, validation run, carrier write, or other ef
 
 #### A.6.S:4.4 - Add publication and claim controls only when they are current
 
+**Can this reader answer the question?** Identify the concern the viewpoint frames. Try two admissible source declarations that call for different answers. Can the reader tell them apart from the view and the other information available for this use? If both can yield the same evidence, [restore the distinction](https://fpf.tools/A.6.RO:4.4) or narrow the use. If the source itself leaves the answer open, return to [§4.1](https://fpf.tools/A.6.S:4.1).
+
 For E.17 publication, choose a faithful publication form for the bounded reader/use and point to the source episteme edition. Preserve E.17's no-content-extension rule: informative explanation may expose source meaning without adding boundary commitments. Only when the selected episteme's `U.View` membership is asserted or needed, resolve its viewpoint and E.17.0 conformance; add an A.6.3 source-to-receiving construction only when that separate relation is current. The publication occurrence, carrier, viewpoint use, conformance claim, and any publication Work remain separate. When E.17's CC-MVPK-3b boundary claim-set condition applies, keep normative face text traceable to that A.6.B claim set, with informative commentary; a face does not become a second boundary specification. No MVPK package is required merely because a signature changed.
 
-Classify atomic boundary claims under A.6.B: law content; entry or continuation conditions for a named action or application; generic prescriptions, individual commitments or grants; and observed, measured or evaluated results retain their distinct meanings. Evidence use and actual Work need their own basis. Correct classification needs no register by itself. Use the applicable claim register when stable identifiers serve reuse, a decision, audit or cross-face citation, retaining a claim ID or canonical source location for a material dependency. Keep a TargetSignature focused on its declaration content; ordinary claims and their direct patterns suffice when no register is needed.
+Classify atomic boundary claims under [A.6.B §4.1](https://fpf.tools/A.6.B:4.1). Distinguish the law, any entry or continuation conditions, the applicable prescriptions, commitments or grants and the actual observations, measurements or findings. Evidence use and actual Work need their own basis. Use a claim register when stable identifiers serve reuse, a decision, audit or cross-face citation. Preserve each material dependency by claim ID or canonical source location. Keep the TargetSignature focused on declaration content. Ordinary claims under their direct patterns suffice when no register is needed ([§5.1](https://fpf.tools/A.6.S:5.1)).
 
 #### A.6.S:4.5 - Signature-construction relation in a transformation-flow structure (informative)
 

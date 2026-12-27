@@ -6,12 +6,12 @@ section_id: "G.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:4 — Solution"
-line_start: 145562
-line_end: 146011
+line_start: 155550
+line_end: 155988
 dependencies:
   - "C.11"
   - "C.18"
@@ -190,6 +190,8 @@ When the declared task family is heterogeneous, the selector may return one `Spe
 **S4 — `Composition and fallbacks` templates (design‑time).**
 A library of composition shapes—`preconditioner -> solver -> verifier`, cascades, and meta-selectors—remains available **as design-time templates**, admissibility-checked and pinned. A template is a description or policy-bound arrangement for possible composition; its existence, diagram order, registry placement, or selection does not create a Method, `methodPartOf` occurrence, obtaining relation, or selected Structure.
 
+**Will a fallback still be available?** [Work back from the result](https://fpf.tools/B.1.5.CM:4.1) to what the alternative needs at the switch. Follow the first attempt up to the moment someone could recognise the need to switch. What will be left then, including time, usable inputs and authority? Allow for the work of stopping or reversing the attempt. If a switch would come too late, [return the forecast to the initial choice](https://fpf.tools/C.43:4.3). What would have to be reserved, started or observed earlier? Check that the preparation still permits the first attempt to succeed where it should. Require one plan for the branches it promises to cover, with each [participant able to choose](https://fpf.tools/C.32.LCA:4.4) on the information available to that participant in time.
+
 If exact A.3.1 Methods, exact B.1.5 `methodPartOf` occurrences, all other required whole-forming claims and constraints, whole semantics, interface boundary, and reidentification rule qualify one already identified candidate as a composite `U.Method`, consume that exact Method through the B.1.5 branch. If independently identified Methods and already-obtaining relations are instead organized for one use without constituting one Method, consume an independently selected A.22 `U.Structure` only after its exact constituents, selected obtaining relation occurrences, applied constraints, and named selection-use frame are present. `MethodRelationStructure` may remain a local readable designator for that actually selected Structure; it is not a U-kind, relation kind, Method holon, registry-row identity, or generic `@BoundedContext` object.
 
 A C.2.1 episteme may describe either governed object. A.3.2 applies only when the episteme's `EntityOfConcern` is one already admitted Method and its claims substantively describe that Method; an episteme whose concern is the selected Structure is not thereby a `U.MethodDescription`. Concrete strategy semantics stay in the referenced method families; G.5 only carries the composition template, selector relation, registry row, exact consumed Method or Structure reference, or selected-set result. None of those G.5 artifacts supplies the B.1.5 or A.22 construction facts.
@@ -237,15 +239,7 @@ Method- and generator-specific pressures such as `QD` archives, open-ended decla
 
 #### G.5:4.4a - Worked selector slice
 
-- A catalyst-search team is choosing among three method families for the same declared `TaskSignature` and `C.22.1` adaptation signature.
-- For each of the first two families the team tests a research setup using the member it would choose for each task. The setups start below the common threshold, with comparable prior exposure, the same check schedule and budget, and the same assistance available in testing and in the intended work. By the first scheduled check, the first setup passes and the second still falls short. The second passes at a later check. On the adjacent tasks the second setup performs better under the same test conditions.
-- The first two pass the gates. The third fails `MinimalEvidence`. The project values passing the first scheduled check and higher performance on adjacent tasks. Under Pareto dominance each eligible family gains on one criterion and loses on the other. This triage keeps both in an unordered `Shortlist`. Record the trade-off in the DRR and SCR. For attribution of transfer to training see C.22.1:8.
-- **Who made that selection?** For `CatalystFamilySelectionAction-17`, A.13 identifies `CatalystSelectorSystem-17 : U.System`. `CatalystSelectorBoundary-17` includes the deployed runtime, effective policy state and registry/evidence interfaces. The rows, `TaskMap`, result records, assignment and containing team are outside. The system applied the selector to the three families in `CatalystFamilySelectionClaimScope-17`, `CatalystSearchSelectionSituation-17`, 2026-07-30 from 10:00 to 10:08 UTC. Recover `CatalystTaskSignature-17`, row and map editions, evidence, comparison policy and adaptation signature.
-- A.2 membership in the local agential kind `CatalystMethodSelectorSystemRole` requires stable family selection regulated under `CatalystSelectionAdmissibilityNorm-17`. Apply current gates, retain eligible non-dominated alternatives and abstain or escalate when none qualify. `CatalystSelectorDecisionTrace-17` records the exclusion, retained pair and absence of a scalar winner. Boundary and runtime records establish how the selector responds as conditions change. Together they ground the system’s classification independently of the assignment or Work (A.10).
-- `CatalystSelectorAssignment` is a direct species of `U.SystemRoleAssignment` with a predicate relating holder, assigned kind and task signature. For the three values above, `CatalystSelectorAssignment-17` holds throughout the stated scope, situation and window within its maximal uninterrupted interval.
-- With that performer established, A.15.1 admits `CatalystSelectionWork-17 : U.Work` from the action history, enacted `CatalystFamilySelectionMethod`, time extent and containing relation to the independently identified `CatalystSearchTeamSystem`. Recover the candidate, criteria and A.19 `SelectionSlot` bindings of `CatalystSelectApplication-17` separately.
-- For F.6 attribution, the selection record directly links this Work to that assignment. The holder matches and the assignment covers the Work. Another assignment covering the same period for this holder would need its own link.
-- A persisted shortlist assertion is a separate C.2.1 episteme; its DRR or SCR references do not by themselves prove the exclusion facts, warrant the result, authorize downstream action, or make that episteme available to an audience.
+To reconstruct a selection, recover the actual alternatives, their eligibility, the selection rule and any preferences used. Which comparison results did the choice depend on? What outcome did the selector return? To attribute the choice, establish which system made it. If the claim concerns work under an assignment, establish that link separately. [Follow the catalyst search in §5](https://fpf.tools/G.5:5) to distinguish the selection from its attribution.
 
 - When one upstream `C.19` pass has already narrowed the live pool to one internal retained subset over registered families, `G.5-6 DeclareSetResult` may declare that result as one `Shortlist` with one `ShortlistId` and explicit basis pins only when selector-facing result declaration is now the question. Until that declaration occurs, the internal retained subset is not yet one G.5 shortlist result.
 - When one upstream `C.11` pass has already fixed one local choice over one declared source set, `C.19` has fixed one retained pool treatment, an accepted decision has fixed all-member inclusion, or `C.24` has produced one enactment-facing narrowed handoff, use `G.5-6 DeclareSetResult` when selector-facing set-result content is now the question. Until that declaration occurs, the `ChoiceResult`, `PoolPolicyResult`, accepted inclusion basis, `CallPlan`, or `CheckpointReturn` is not itself that G.5 result. A `JointUseSet` over non-Method members uses `DeclareSetResult` and does not pass through `RegisterFamily` or `G.5-3 Select`; ordinary generator selection retains the S1′/S3 branch.
@@ -368,12 +362,7 @@ When the source is `TraditionFront` or `TraditionArchive`, keep its base `SoTAPa
 
 #### G.5:4.4d - Worked result-declaration closure slice
 
-| Receiving situation | Complete result and changed action |
-| --- | --- |
-| The pump decision in §0.5 retains both Methods, with no admitted ordering. | Emit its unordered `Shortlist`; the receiver still has a choice to make. |
-| A declared comparator orders family_B before family_A for the specialist handoff. | Emit a `RankedShortlist` with `[family_B, family_A]`, the comparator and supporting basis pins, and the handoff use. A request for an order alone supplies no comparator. |
-| The cohort decision includes `FPF@C`, `Domain@D` and `Local@L` together. | Emit the §4.4b `JointUseSet` with all three editions and the conditions under which the cohort is to use them. |
-| Required selection grounds are missing, or the established gates exclude every candidate. | Emit `AbstainOutcome` with the respective unknown or failed condition and its basis. Use `EscalationOutcome` only for a justified further inquiry or action. If an admitted Select application instead returns an empty set under its declared criteria, preserve that actual result and explain its scope. |
+What can the recipient still decide? Check whether the result leaves alternatives open, supplies a justified order or calls for joint use. If the list is empty, did an admitted comparison yield no members, or did selection stop before it could return a set? [Compare the declarations in §5](https://fpf.tools/G.5:5).
 
 The following extensions apply only when their corresponding mode is active. Their declared `Uses` and pins cite the governing semantics.
 

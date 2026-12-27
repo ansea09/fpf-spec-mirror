@@ -6,12 +6,12 @@ section_id: "C.39.RQ:5"
 section_title: "Archetypal Grounding — EC-417 Situational Criteria"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-ec-417-situational-criteria.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:5 — Archetypal Grounding — EC-417 Situational Criteria"
-line_start: 93549
-line_end: 93614
+line_start: 100590
+line_end: 100681
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -83,7 +83,33 @@ If the team copied the links only out of habit, the reviewer could ask for the t
 
 Return to the case where nobody uses copying as a check. Change only the reviewer's access to the original. Suppose that access ends before the later review and the second copy will then be the only source of the links. Before proposing to dispense with it, find another way for the reviewer to recover the links in time. Check separately that the reviewer can still establish which verification results apply to the release (`SC-TRACE-01`).
 
+**Would either export do?** Suppose both exports copy every link. One names the configuration on each result. The other gives a key that identifies it uniquely in the relevant edition of the supplier’s index. While the reviewer has authorised access to that index and time to consult it, either can identify the configuration. Now let access to the index expire before the later review. The supplier can reuse a key in a later edition for a different configuration. Nothing else the reviewer has kept identifies which configuration the key denoted. Ask the reviewer whether identifying the configuration at the first review alone suffices. Here it must remain identifiable later. Require that ability (§4.1, step 3). The first export still provides it. The second could also qualify if the project can retain the corresponding entries and the reviewer can use them in time. The copy rule still applies.
+
+**Let the supplier choose between two editions of the index.** The reviewer can now consult both, but the export gives just the key. The same key denotes different configurations in the two editions. Nothing else tells the reviewer which edition the supplier used. Retaining both tables and every row of the export still loses the distinction. If the supplier can choose the edition and the reviewer can independently choose a table, choosing the wrong table defeats the guarantee. Agreeing on one table would take away the supplier’s choice. If that choice must remain open, include the edition with the key and require the reviewer to consult the matching table. This works when the reviewer can follow that instruction in time. It requires changing any rule that gives the reviewer an independent choice of table (§4.1, step 3).
+
 In the recommendation, name the rule and identify who can amend it. The release decider can change the rule only if the decider also holds that authority.
 
 If the change cannot take effect in time, the team needs a way to comply within the available time or a later release slot. The recommendation can stand. Choose a further investigation only if what it could reveal would change the judgement enough to justify its full cost.
+
+#### C.39.RQ:5.2 - Can two examiners check an assessment plan?
+
+In a [Gherkin](https://cucumber.io/docs/gherkin/reference/) acceptance scenario, *Given* sets the context, *When* the event and *Then* the expected outcome. Who will read those words before acting? If the outcome names the omission a learner must notice, showing the scenario can give away part of the answer. To assess [checklist](https://fpf.tools/C.41:4.2) use, include the intended help.
+
+Suppose the user will accept either of two assessment plans. One asks whether the learner notices an omission unaided and withholds the checklist until after the choice. The other asks whether the learner can use the checklist and supplies it before the choice. In each plan the stated aim, the timing in the instructions and the proposed conclusion must agree. Assume these are the only alternatives and all other conditions hold.
+
+Read each of the three items alone. Every item in a mismatched plan could come from an acceptable one. Instead ask one examiner to compare the aim with the instructions and another to compare the instructions with the conclusion. If both see the **same definite timing**, agreement on both comparisons carries through all three. If each can see a different revision, one might approve instructions that withhold the checklist and the other a claim based on giving it early. Establish which instructions govern this trial. To judge what the learner actually did, recover [what they had seen before choosing](https://fpf.tools/A.3.1.WT:4.1.2).
+
+When both examiners have the governing version, the timing determines the only acceptable aim and the only acceptable conclusion. That is why the overlapping checks then suffice under §4.1.1. The reasoning for choosing the timing is in [C.39.QR §5.4](https://fpf.tools/C.39.QR:5.4).
+
+**Can the tutor carry out both plans?** If one tutor must be ready to carry out either plan, what tells the tutor when to show the checklist? In a trial the tutor sees the aim. At work the organiser might remove it from the invitation. If nothing else reveals the aim in time, the two timing requirements now conflict. The organiser could send the timing instruction alone. That restores the lesson but leaves the tutor no need to derive the timing from the aim (§4.1.1).
+
+**Can we choose the next check in time?** Suppose the aim and conclusion now agree by construction. The two plans use different delivery systems. For unaided recognition the platform must keep the checklist closed until the learner submits a first attempt. For assisted use the tutor must supply the checklist before the attempt. The two providers each run a rehearsal. The user requires evidence only for the plan selected. The examiner can inspect one of two independent records before deciding. The platform log settles whether access was withheld. The tutor’s register settles whether the checklist was supplied in time. Either provision can succeed or fail independently of the other and of which plan is selected.
+
+If the examiner knows the aim before requesting a record, request the platform log for the first plan and the register for the second. With correct records available in time, this settles the delivery question in both cases. If the choice of record must be made before the aim is known, either choice can miss the relevant failure. Even knowing the aim later cannot recover the missing entry. What if one person sees the aim and another requests the record? Pass on which record to request before the choice closes (§4.1.1).
+
+These records settle delivery during rehearsal. The learner could still have seen the checklist elsewhere. Showing it now to find out whether the learner recognises the omission can teach the very comparison at issue. What evidence of the first attempt is still available ([A.3.1.WT §4.1.2](https://fpf.tools/A.3.1.WT:4.1.2))?
+
+#### C.39.RQ:5.3 - When is evidence of a missing condition useful?
+
+**Choosing a reporting deadline.** A board needs a supplier's signature to close a case. An adviser can report today that it is missing. Securing it is a different assignment. Set the adviser’s deadline by when the board can still obtain the signature and act, if that is the intended use of the report.
 

@@ -6,12 +6,12 @@ section_id: "G.6:4"
 section_title: "Solution — cite independently governed objects and relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__005_solution-cite-independently-governed-objects-and-relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:4 — Solution — cite independently governed objects and relations"
-line_start: 146255
-line_end: 146418
+line_start: 156253
+line_end: 156416
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -143,7 +143,7 @@ G.6 defines no fallback core edge vocabulary. Legacy or display labels such as `
 
 Bind the citation to the exact graph edition, represented relations and qualifications used. A `PathId` identifies one claim-local path inside an `EvidenceGraph`. A `PathSliceId` identifies the same path under a declared time window, reference plane, bounded context, edition, bridge, policy, or selected object/relation subset.
 
-To choose the contents of a slice, work back from the inference its recipient must replay. Suppose an archive needs to establish that an index takes readers to the intended passages of a translated catalogue. The translator approved the text of edition 2 and the indexer checked the references against edition 1. Both approvals can be traced. For joint use, recover what connects the indexed references to the passages the reader will see. An established correspondence covering those references may suffice across editions. If it covers only some of them, carry that scope into the citation. To answer the narrower question of which text the translator approved, the translator's record alone may suffice.
+To choose the contents of a slice, work back from the inference its recipient must replay. At each step, [compare the claim supplied with the premise needed](https://fpf.tools/A.10.1:4.2). Do the subject, conditions and applicable edition match? Where they differ, identify the correspondence or transformation that would preserve this premise and include its grounds. For a claimed guarantee, could everything cited still hold while the conclusion fails? For a statistical claim, recover the assumptions and uncertainty needed for the stated inference. Supply the missing support or narrow the conclusion.
 
 Use this compact record:
 

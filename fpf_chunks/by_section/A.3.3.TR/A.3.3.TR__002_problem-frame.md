@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:1 — Problem frame"
-line_start: 13854
-line_end: 13865
+line_start: 14224
+line_end: 14235
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -27,9 +27,9 @@ keywords:
 
 ### A.3.3.TR:1 - Problem frame
 
-Use this pattern when you can describe a situation's state but need to work out how it can change. A connection limits two bodies' positions but leaves their acceleration to be determined. Each participant in a computation has a valid procedure, yet their interleaving can produce an unexpected result. A transformation preserves a mathematical property but can repeat forever.
+Use this pattern when you can describe a state and need to construct or revise a rule for how it can change. Where several parts contribute, how do their operations and interactions determine the change? What load does a coupling carry even when the motion is known? How can two correct increments lose one update? Could the temperature have crossed a limit between equal readings? Which transformations preserve a value yet run forever?
 
-**First useful move.** Choose one possible change and write which values it reads, which values it changes, what must hold for it to occur and which other values stay fixed during that step. For a participant that has saved a counter value r, its later write sets x' = r + 1. It need not produce x' = x + 1: another participant may have changed x since the read. This small rule exposes the lost-increment case in :5.1.
+**First useful move.** Take one change. What must hold for it to happen? Which values enter it, when are they taken and what can change in between? Write what the change determines and what stays fixed. For motion, start with the forces on the body whose acceleration you need ([§5.2](https://fpf.tools/A.3.3.TR:5.2)). For a program, find which value each instruction actually uses ([§5.1](https://fpf.tools/A.3.3.TR:5.1)).
 
 The Method constructs a rule relating states or describing their continuous evolution under stated inputs. “Allowed” means permitted by that model. The resulting rule can support a conditional calculation, reveal competing continuations or identify a missing interaction, operation or input. A.3.3 supplies the criteria for a U.Dynamics episteme and connects its state space, transition law and observation account.
 

@@ -6,12 +6,12 @@ section_id: "C.37.MP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__009_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:7 — Conformance Checklist"
-line_start: 88777
-line_end: 88789
+line_start: 94007
+line_end: 94020
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -28,6 +28,7 @@ keywords:
 - [ ] Every row names one receiving System, Method-related action or decision and situation, with any qualification window or stop needed for that use.
 - [ ] Every row carries the complete applicable C.37 selection basis defined in §4.2.
 - [ ] A later use that needs retention can recover the complete selection basis once in its owning result; an immediate sufficient answer requires no new record.
+- [ ] Where a result passes between users of different editions, what it established then suffices for the conclusion drawn now, or the missing grounds are identified.
 - [ ] Each representation kind is established by its direct FPF governor rather than by layout, title, carrier, or profile membership.
 - [ ] Each row preserves the subject and status distinctions defined in §4.2; the carrier does not supply a missing governed result.
 - [ ] Project, process, and case accounts retain their recovered direct subjects; co-use for one action has its own complete C.37 basis, and every claimed view has its own conformance result.

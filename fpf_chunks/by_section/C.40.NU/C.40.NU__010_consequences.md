@@ -6,12 +6,12 @@ section_id: "C.40.NU:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:9 — Consequences"
-line_start: 97216
-line_end: 97221
+line_start: 104837
+line_end: 104840
 dependencies:
   - "C.17"
   - "C.18"
@@ -29,7 +29,5 @@ keywords:
 
 ### C.40.NU:9 - Consequences
 
-The practitioner can explain how a search changed the possibilities under consideration and why it stopped. An old capability with better support can remain alongside a new technology. Rejected or unresolved leads retain reasons that make later reconsideration local.
-
-The cost includes generating contrasts and retaining their source and difference basis. Search can end without a positive opportunity, and relevant unsearched areas may remain. The result supports the next inquiry; it supplies neither the receiver's value evidence nor the subject's feasible development change.
+The practitioner can explain what might become possible, which condition matters and why the search stopped. Checking that condition can cost more than finding the lead. None of the leads may prove worthwhile.
 

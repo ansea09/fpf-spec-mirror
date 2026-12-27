@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.34.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
-line_start: 87307
-line_end: 87519
+line_start: 92450
+line_end: 92668
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -124,6 +124,10 @@ C.34 makes the preservation claim explicit before the result is used.
 
 State the decision that will use the correspondence. Identify the entities being matched and the relation on which the decision depends. A conclusion about the source carries over in the direction for which the mapping preserves the facts needed to reach it. To infer absence in the target from absence in the source, also show why any relevant target occurrence would have a source counterpart. Extra target connections can change the answer.
 
+**Can we make the changes in the order shown?** A view can group several configurations together. One change may leave a configuration from which the next change is impossible, even though another member of the group permits it. Start with the allowed initial configurations in the first group. At each step follow the proposed change from every remaining configuration. Keep all results in the next group shown. At the end keep only acceptable finishes. Carry forward anything that constrains later changes, including outstanding commitments and authority. You can keep exact conditions in place of lists. Each retained result comes from a configuration already reachable. Trace one predecessor at a time back from a qualifying finish to recover a possible sequence. One such sequence can settle possibility without exploring the rest.
+
+If nothing survives, check coverage. Did you allow every possible start and every permitted way of making each change? Only then does the empty result exclude this sequence. At the first failure compare the configurations reached by all the preceding steps with those from which the next step can succeed. If the view grouped them together, [refine the grouping](https://fpf.tools/CMP.13:4.5) so the search can tell them apart. To change the design, work back from the required finish as well. Which attainable configuration could you [connect to one from which the rest works](https://fpf.tools/C.39.INV:4.4.1)? Check other sequences separately. If the team must succeed despite uncertainty, [check what each participant can decide in time](https://fpf.tools/C.43:4.3).
+
 For a grouping, ask how membership is determined. If both models define membership by the same rule and the correspondence preserves everything that rule uses, derive the target grouping. If membership is assigned independently, inspect the assignments or an applicable allocation rule and the facts it uses. For an assignment whose preservation is in doubt, keep the matched entities and links fixed. Could two different assignments fit them? When this changes who may act, the correspondence alone leaves that decision open. Correspondence between two disciplinary models can matter even when both are at L2. A claim of model refinement has its own test in `B.5.MR:4.3`.
 
 To review a correspondence, establish what the commission supplied and which choices it left open. A registry may fix the entities and the meaning of its fields while leaving the matching rule to a service or team. Inspect how the contributors justified that rule and where it can be used again. An earlier work record can show who chose it and what help was available. Running a supplied match can establish the comparison requested. To credit independent construction, establish the consequential choices the performer made under the stated conditions. Use `C.39.QR:4.3` when that attribution changes what work you can entrust to them.
@@ -236,6 +240,8 @@ Architecture preservation is use-relative. The same two structures can be equiva
 This keeps C.34 separate from its neighbors. `C.29` defines mathematical-lens-use accounts. `C.30.AD` and `C.30.ASV` govern architecture-description and structural-view adequacy, with records for uses that need them. `F.9` defines cross-context Bridges. `F.15` supplies static and regression conformance tests over a finite slice of governed objects and versions for one receiving use. `C.32` describes candidate synthesis. C.34 contributes the preservation claim those uses may need, but it does not replace them.
 
 The source families explain the safeguards. Structural-equivalence research shows that symmetry can compact search only under explicit conditions. Applied category theory explains the capabilities of preservation maps; they remain formal lenses until tied to the architecture use. MBSE view practice makes projection and omitted structure ordinary. Sapunov and ToCS, plus GonzoML, show why observed relation maps and neural substitution labels need typed relation, confidence, and source-label recovery before architecture use.
+
+[Seipp and Helmert (2018), Algorithms 1–2](https://ai.dmi.unibas.ch/papers/seipp-helmert-jair2018.pdf) test a plan found in an abstraction against the underlying planning task and use a failed step to refine the abstraction. Here a change shown in a view can stand for several detailed changes. Section 4 keeps all their possible results until the required sequence rules them out.
 
 ### C.34:11 - SoTA-Echoing
 

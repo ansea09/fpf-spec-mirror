@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.12.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
-line_start: 30434
-line_end: 30761
+line_start: 31733
+line_end: 32066
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -118,7 +118,11 @@ ActingSideExternalization@Context:
   evidenceRelationRefs?
 ```
 
-Identify the occupant of each position when the claim depends on it. At the scale of a choir, the same continuing System may organise its rehearsals and improve its coordination. To attribute the improvement to the rehearsals, establish that contribution. To say which singer acquired a capability, establish that singer’s change under the relevant conditions. An observation of the choir’s improvement alone can stand without using this acting-side outline. `changedSubjectRef` is a question-local position, not a U-kind or union ValueKind: its value retains its independently admitted kind and identity rule. A presentation carrier does not become a `U.Holon` by filling it. Fill `transformationRef` only when A.3.4 establishes a bounded change of that same continuing referent.
+**Who changed what?** Trace the action through the response of the affected subject. If it followed an instruction, what did that instruction settle and what did the performer still have to decide? Follow the alternatives back to [who could choose among them](https://fpf.tools/A.13:4.1). For a claim about the whole, establish how the participants’ actions combined to change it. For a claim about a particular participant, identify the change in that participant. The same performance by the whole can result from changes in its members, in how they work together or in the support they receive.
+
+A choir can organise its rehearsals and improve its coordination. Establish that the comparison follows the same continuing choir. That observation alone calls for no acting-side outline. To credit rehearsals with the gain, establish how they contributed. For a claim about one singer’s gain, compare what that singer could do before and after under comparable conditions.
+
+`changedSubjectRef` is a question-local position, not a U-kind or union ValueKind: its value retains its independently admitted kind and identity rule. A presentation carrier does not become a `U.Holon` by filling it. Fill `transformationRef` only when A.3.4 establishes a bounded change of that same continuing referent.
 
 Use the complete A.1 criterion or an applicable established A.1 result before classifying the acting entity as a `U.System`. When this account needs recognition and it is not established, retain the entity and its `recognized | rejected | unknown` disposition or blocker. Leave `actingSystemRef` unfilled until recognition is established; once recognized, it names the same entity under `U.System`. Tight coupling or membership in a larger holon does not merge the acting and changed positions.
 
@@ -149,6 +153,8 @@ When the receiving question also asks how that Work changed the subject, use A.3
 A physical account may need the interacting participants, an applicable response law and preparation under A.3.3.TR; a boundary-exchange question additionally selects the quantity, boundary and interval under C.29.BB. Develop only the connection the receiving question consumes. Section 5.3 shows a local contribution claim and the separate question of a durable crossing reference.
 
 #### A.12:4.2 - Reflexive Split
+
+**Which parts would explain the change?** Start at the scale where the effect matters. What property of the whole changed? Trace how its value depends on the states and interactions of the parts. Locate a change that could have produced the effect and establish which change occurred. From the other end, trace the instruction or initiative to the system that acted, if any. Where did it act, when and under what conditions? Connect the action to the change through the response of the affected subject (§4.1). A command can reach the intended performer without the action reaching its target. If several internal accounts still fit, retain what can be said about the whole.
 
 Use Reflexive Split when the acting and changed participants are two distinct entity parts or subsystems of one containing holon, with an independently obtaining part relation for each. Establish those premises before using this frame; the word "self-" alone does not establish them. If the source supports another reading, keep that acting-side or relation account and leave any unsupported internal-parts claim open.
 

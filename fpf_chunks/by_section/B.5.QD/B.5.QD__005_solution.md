@@ -6,12 +6,12 @@ section_id: "B.5.QD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:4 — Solution"
-line_start: 52593
-line_end: 52739
+line_start: 54803
+line_end: 54945
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -50,7 +50,9 @@ If an inference lacks a step, ask for it. If an operation succeeds, where else w
 * **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, where would the two accounts call for different action? Can you still make an observation there?
 * **Looking for another way to build something?** What does every available alteration preserve? Try changing that feature directly under the actual requirements. If you succeed, find the operation that imposed the restriction. Could you replace it? A feature shared by the examples might vary in the very next proposal. Check the generating rules.
 
-One construction can serve both purposes (§5.3). Work from the actual choices of what to vary and what to inspect. The answers alone can conceal both. If the proposed change is impossible in the subject or makes no useful difference, look elsewhere. Failure to find a compensation can leave the question open.
+**Can a hidden change reveal a missing operation?** Suppose the reports give totals for specified groups of quantities. For each quantity introduce one unknown change. Set the sum of changes within each reported group to zero. To investigate a particular missing total over unrestricted real quantities, set the sum over its group to one. Solve these simultaneous linear equations. Any change affecting that total could be scaled to give one, so inconsistency rules out all such changes under these assumptions. With restrictions on values, seek a nonzero difference allowed by the restrictions. Two possible arrangements with identical reports and different required totals establish that the reports cannot settle the question.
+
+Now suppose each permitted operation adds the same amount to every member of one such group and leaves the rest alone. Use the hidden changes as weights on the quantities. Every operation changes the weighted total by the amount added times the sum of the weights in its group, hence by zero. A desired operation that changes this total requires another means. Look for a group whose weights do not sum to zero. Measuring it distinguishes the two arrangements. Allowing a nonzero uniform change on it breaks this particular restriction. Either result can leave other obstacles. The two lists of groups can differ. Check the cancellation for the list that governs each inference (§5.3).
 
 Use variations that have a reason in the work. The following are common ways to construct them.
 
@@ -68,22 +70,14 @@ Combine or repeat variations that expose a useful answer.
 
 When requirements seem incompatible, use B.5.QD.CF to recover the conflicting premises. Could you change a means or representation and meet the same need? If the premises must stand, a proof of impossibility may suffice.
 
-**What did I decide by asking the question this way?** Which replacement would you accept or rule out without checking? Why? Can each method do the other’s job? Try both directions. If you would permit both exchanges or rule out both, could one method do both jobs and the other just one? If you always choose the higher rating, what useful ability could you lose? Look for a substitution on which two plausible rules give opposite answers. What would you do differently depending on the answer?
+**What did I decide by asking the question this way?** Recover the rule that would make a method eligible. Derive a question on which two plausible rules require opposite answers. For substitutions, keep the tasks, means, deadlines and permitted adaptations fixed.
 
-**Example of developing a question about how to choose methods.** You know a method that serves one task and a second method that serves another. You have established why the first method cannot do the second job. Can the second method do the first job? Try two conjectures about which methods can serve which tasks. Keep the tasks, means and permitted adaptations fixed.
+Take two methods, each known to serve its own task. The first cannot do the second job. Can the second method do the first job?
 
-* *Which kind does the task call for?* Give each method and each task one label. Suppose a method can do a job exactly when the labels match. Methods that share a task can then do all the same jobs. This rule predicts **no**. The two successful pairs need different labels, or the first method would also suit the second task.
-* *How much can the method do?* Rank all the methods on one scale. Suppose a method can do a job exactly when its rating reaches the task’s minimum. This rule predicts **yes**. The second method reaches a minimum the first misses, so it clears the first task’s minimum too.
+* **Matching.** If eligibility means that method and task carry the same label, the answer must be no. Each successful pair shares a label. The two pairs must carry different labels since the first method cannot do the second job.
+* **Ranking.** If eligibility means reaching a minimum rating for each task on one common scale, the answer must be yes. The second method reaches a minimum the first misses, so it also clears the minimum for the first task.
 
-For instance, you are designing a portable instrument from a finite kit. You may add modules but cannot remove or replace any already chosen. The first task is to rule out some impossible selections while keeping every one you can complete. What could no addition put right? Excess mass. A quick check of the mass so far lets you discard selections over the limit.
-
-The second task is to decide for any selection whether you can complete the design. Consider two selections of the same mass, both within the limit. You can finish the first. The second still needs a compulsory module heavier than the remaining mass allowance. The quick check gives the same answer for both.
-
-Suppose you can check all possible completions against all the design limits in the time available. Can this exhaustive test also do the first job? Yes. Discard a selection when no completion works. Matching one label would have hidden this use.
-
-Now add a third task. Do the same preliminary screening under a deadline only the quick check can meet. Each method can do a job the other cannot. Each would have to rank above the other. To speed up the second task, try the mass check first. Examine the possible completions of every selection still in doubt. Does the time saved on rejected selections cover the cost of weighing every selection? Will you finish on time even when the quick check rules nothing out?
-
-**What carries over.** Test the disputed substitution on its merits. What can the method deliver, for whom and at what cost? One failed attempt can leave that question open. A result can rule out one conjecture while leaving the other to be tested elsewhere. If one method serves both tasks, what gives it that advantage? If each does something the other cannot and you need both contributions, how could you combine them?
+Look for the missing answer in the work. A failure to find a method tells us little if the selection rule itself excluded it. A change of deadline can change eligibility. To refute a single ranking, find two tasks that require opposite strict rankings of the same methods. To refute matching, find a shared task and a task on which those methods differ. Either result can leave other rules in contention. To test a proposed ranking, distinguish [three tasks](https://fpf.tools/B.5.QD:5). For the first task, exclude some impossible candidates while retaining every feasible one. A complete decision must classify each candidate correctly. When there are impossible candidates it also supplies the first result if it finishes in time. Tighten the deadline for the preliminary check. Can a faster test now do something the complete procedure cannot? If combining the tests, allow for the time spent on both when the first excludes nothing.
 
 ##### B.5.QD:4.2.1 - Which substitution should we investigate?
 
@@ -94,7 +88,7 @@ Make a table with one row per method and one column per task, using finite lists
 Suppose the known answers are all you have to go on and each further test settles just one yes or no under the same conditions. Can each rule in §4.2 account for the record? Choose labels, ratings and minima freely.
 
 * **Labels.** For each known yes, link the method and task. Follow the links in either direction. All the methods and tasks you can reach from one starting point must share a label. A no within any such group rules out matching. Otherwise give each group its own label, including each isolated method or task.
-* **Ratings.** For each task put every method with a no below every method with a yes. A chain that puts a method below itself rules out a single scale. Otherwise rank the methods from bottom to top, each time taking any remaining method with none still below it. For each task set its minimum at the lowest rating known to suffice, or above all ratings if it has no known yes.
+* **Ratings.** For each task put every method with a no below every method with a yes. A chain that puts a method below itself rules out a single scale. Otherwise rank the methods from bottom to top, each time taking any remaining method with none still below it. Such a method exists because otherwise following predecessors on a finite list would revisit one and close a cycle. For each task set its minimum at the lowest rating known to suffice, or above all ratings if it has no known yes.
 
 If a rule fails, the record already refutes it. Check any surviving rule against the work before relying on it.
 
@@ -130,6 +124,8 @@ To see what two tests together could establish, allow time to check both P and Q
 
 **Find the distinction without guessing its name.** Where do you drop information? Recover two ways of reaching the same outcome. Choose an operation that uses something you left out. If only one start permits it, ask about feasibility. If both permit it, try it on both in thought, on a model or in the work. Where would a difference show before a correction hides it? In §5.2, letting time pass lets us investigate motion by reading position again.
 
+**What if everything works separately?** Which jobs might draw on the same resource? If each unit can serve only once, vary the overlap while keeping the numbers available to each job fixed. Use up all the units that can serve one job. What can still be done alongside it? [Which two jobs should I try first](https://fpf.tools/C.29.1:4.4.1.3) if all I know are the counts?
+
 If the answers must differ, the old account cannot predict both. If they can vary, compare the chance of the same answer after the same action. Two different readings alone could be chance variation. What could explain the divergence? Vary that while protecting the old answer. Where would a rival explanation predict otherwise (B.5.2)?
 
 **Will asking spoil my next question?** A test can work before you know why. To infer the earlier condition, justify how the response depends on it. To compare two interventions, [recover what the second needs](https://fpf.tools/C.39:4.3.4.3). Otherwise you may learn only how the second works *after the first*. That can itself be worth asking.
@@ -142,7 +138,7 @@ For a finite model with one outcome per available action, [split groups by where
 
 #### B.5.QD:4.3 - Give the question an answer form
 
-State what you want to explain, build, bound or rule out. What can vary? Which premises matter? What would the answer enable? An odd cycle explains why a proposed division fails. Returning a division or an obstruction settles feasibility.
+State what you want to explain, build, bound or rule out. What can vary? Which premises matter? When failure of the construction matters too, ask for either a solution or an obstruction. Derive a condition every solution must satisfy, then see whether a failed step lets you recover a violation of that condition. To claim the procedure decides the question, establish termination and one of those two results on every permitted input.
 
 A procedure that can run forever suggests “When does it stop?” or “Which one will always stop?” A failed answer can leave a good question.
 

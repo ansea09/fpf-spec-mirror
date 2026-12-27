@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.4.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
-line_start: 53980
-line_end: 54102
+line_start: 56255
+line_end: 56381
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -53,11 +53,15 @@ The missing contribution is the passage from the encountered situation to a usab
 1. **Name the question.** Say what the interpretation should enable: reducing glare, explaining a changed reading, arranging compatible activities or choosing an observation. This determines which distinctions matter.
 2. **Describe the situation at a useful scale.** Indicate the relevant region, objects, time and conditions. Separate available observations from your proposed explanation. Try another boundary or viewpoint when the first description hides an interaction. If choosing the concept is part of your task, ask what difference in the situation could change the answer. Look in the domain account for a relation that could explain that difference. For example, to decide which tests can run together, ask what prevents simultaneous operation before choosing a representation of conflict. If a concept is given, start from the relation it proposes.
 3. **Recover the candidate concept through its relations.** Consult its explanation, examples and conditions. Identify its participants, how they are related, and the consequences relevant to the question. When a live alternative would change the answer, identify a consequence that distinguishes them. Use the domain account to supply knowledge omitted by a short definition.
-4. **Construct the correspondence.** Point to what supplies each participant here and explain the relations between them. Use a sketch, gesture, annotated observation or short account. If mathematics helps, connect each variable or mathematical object to its interpretation and identify consequential simplifications.
+4. **Construct the correspondence.** For each place in the relation ask what could fill it. Trace the interaction that would make the relation hold here. What could you observe at either end? What does the proposed representation permit? Try to construct a permitted arrangement that violates an actual condition and a feasible arrangement it would exclude. Use the distinction to revise the correspondence. A sketch, gesture or annotated observation can help. Connect each mathematical object to its interpretation.
+
+   **When are pairwise conflicts enough?** Take a finite list of activities. Suppose each can run alone and removing activities from a feasible group leaves it feasible. Then a group containing an incompatible pair cannot run. For the converse, can every infeasible group be shown to contain such a pair? To isolate one obstruction, remove members one at a time while the conflict remains. If a minimal conflict needs three or more members, each pair fits and a graph of forbidden pairs alone loses that restriction. Retain the condition on the group. Pairwise checking suffices if every minimal conflict is a pair.
 5. **Derive and examine a consequence.** Work out what should follow in this situation and compare it with relevant available observations or constraints. When an unresolved correspondence or condition can change the needed answer, examine it through a variation, counterexample or feasible trial, or retain it as unresolved. Where competing interpretations support the same sufficient action, keep that bounded answer.
 6. **Return to the question.** Give the explanation, construction, action or next observation supported. When a consequence fails, revisit the object boundary, relation, condition, representation or candidate concept that produced it. Identify the missing domain contribution if the available account cannot resolve the question.
 
-An interpreted sketch and a next action can suffice. Record the reasoning when someone will need it. If a later change is in scope, ask which different grounds could produce the same sketch. Keep those whose difference can change the next answer (§5.2). Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
+An interpretation and a next action can suffice. For later revision, find different grounds for the same relation. Which permitted change would remove it under one account and leave it under another? Retain what distinguishes those grounds. If the relation holds exactly while at least one of its causes remains and up to `k` named causes can be removed together with no other effects, keep the set of causes up to size `k`. Above that size the relation survives every allowed removal. For two distinct sets of size at most `k`, removing the smaller set, or either in a tie, distinguishes them ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). This assumes all those removals are available.
+
+Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
 
 ### B.5.4:5 - Archetypal Grounding
 
@@ -79,7 +83,7 @@ If A and C also need the same observer throughout and the observer can attend on
 
 **Would a second fixture let A and B run together?** Return to the original graph. Yes, if the fixture was their only conflict and both tests can use the new arrangement. Suppose instead an observer has to supervise A and B one at a time. C needs no observer. We would have drawn exactly the same graph. Now the second fixture leaves AB in place.
 
-What must we learn while we can still inspect the laboratory? Each cause is a failed condition for sharing a slot. If any one cause can be removed independently without other effects, mark the edge with its sole cause or “several”. For up to `k` removals in any combination with no other effects, apply [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2). At `k + 1` distinct causes mark “survives”. With fewer, keep the complete set. The edge disappears exactly when all its causes go. To distinguish two such sets remove the smaller, or either in a tie.
+For one independent removal, keep the sole cause of each edge or mark it “several”. The second fixture can remove the edge only when the conflict it resolves was the only one (§4).
 
 **Where does the graph fail?** Now let the only constraint be one 5 A supply. Each test draws 2 A. Every pair fits. The empty graph misses the overload when all three run. Keep the currents and the capacity constraint for each slot.
 
@@ -118,7 +122,7 @@ Following a consequence connects interpretation to action. Reversing that passag
 
 In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources must remain distinguishable and proposes their connection. That route can solve §5.2. A sketch of exclusive conflicts gives {A,C} and \{B\}. Checking for omitted interactions can expose the shared current limit.
 
-Here the reader gets stuck at “propose their connection” but understands a candidate concept. Steps 3–4 work back from its relation. Which tests cannot share a slot? Fill the two places with A and B and find what prevents sharing. Repeat for B and C and check A with C. This recovers the reason for each edge before colouring. With the 5 A supply, check what the empty graph permits. Each pair fits. Can we run all three? They draw 6 A.
+Here the reader understands a concept but cannot yet use it. Steps 3–4 start from the places in its relation. Fill them with participants from the situation, recover what makes the relation hold and check what is lost by keeping only that relation. In §5.2 this exposes both the causes of the edges and the joint restriction an empty graph would miss.
 
 This takes extra work for each participant in the relation, using the same data. With the correspondence in hand, return to the calculation. When no usable relation has been selected, B.5 retains the wider search. Comparative learning speed and transfer remain empirical questions.
 

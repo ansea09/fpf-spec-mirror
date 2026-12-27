@@ -6,12 +6,12 @@ section_id: "C.32:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:7 — Conformance Checklist"
-line_start: 82193
-line_end: 82205
+line_start: 86495
+line_end: 86507
 dependencies:
   - "A.10"
   - "A.15"
@@ -56,10 +56,8 @@ keywords:
   - "CandidateArchitecturePalette@Project"
   - "architecture candidate synthesis"
   - "architecture characteristics"
-  - "candidate configurations"
   - "retained alternatives"
   - "selected structures"
-  - "selected-structure contribution rows"
   - "trade-off front"
 ---
 
@@ -74,5 +72,5 @@ keywords:
 | `CC-C32-5` | Compressed, generated or view-derived candidates carry a source-return condition when omitted distinctions change their receiving use. | Keeps dependent source-use or decision claims tied to recoverable grounds. |
 | `CC-C32-6` | Archive, front, pool-treatment, G.5 result declaration, publication availability, local choice, and decision uses have named patterns for the next questions. | Keeps synthesis separate from downstream receiving claims. |
 | `CC-C32-7` | Each configuration explains how its selected structures work together toward the required result and which dependencies constrain it. | Makes the synthesis usable beyond a list of parts. |
-| `CC-C32-8` | If an independently typed source constrains transformed-side architecture content for a changed referent, `C.32.CONWAY` is opened before Conway, mirroring, or inverse-Conway language is used as guidance; the source kind, its obtaining direct relation or precise provisional disposition, and both C.30 architecture sides or modal claims are named without inferring acting, Work, or transformation facts. | Keeps influence-source and transformed-side content distinct while making correspondence synthesis constructive. |
+| `CC-C32-8` | When a source limits which designs people can explore or how they can realise one, consult [C.32.CONWAY §4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1) before relying on Conway’s law, mirroring or the inverse maneuver. Identify the kind of source and the direct relation or precise provisional status. Recover the C.30 relation or modal claim for each architecture involved, including both for a correspondence. Establish acting, Work and transformation facts separately. | Distinguishes a constraint on the design search from one on the use of a design and allows for both. |
 

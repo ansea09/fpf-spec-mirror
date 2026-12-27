@@ -6,12 +6,12 @@ section_id: "A.1.SCR:5"
 section_title: "Archetypal Grounding — Seven Heterogeneous Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__007_archetypal-grounding-seven-heterogeneous-worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:5 — Archetypal Grounding — Seven Heterogeneous Worked Cases"
-line_start: 4206
-line_end: 4240
+line_start: 4369
+line_end: 4409
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -58,4 +58,10 @@ Use the six A.1 components and acting eligibility (§4.3). `true` indicates join
 | `InternetAccessArrangement-CA17`, beside promise, permission, state, bearer, Work, and evidence readings | `true`: `CustomerTerminal-CA17`, `Gateway-7`, `ProviderEdge-CA17`, `LinkCarrier-CA17`, and `RouteController-CA17` are constituents under obtaining part/link relations and one operational assembly; circuit/account continuity plus allowed failover reidentifies the arrangement; end-to-end packet exchange belongs to the whole. `ProviderDeliveryAssembly-CA17` requires continuity of circuit and account across the five interfaces through allowed failover. They retain both and jointly meet its measured limits of availability at least 99.9%, latency at most 60 ms and throughput at least 100 Mb/s. This working arrangement can act. A bare access-availability state has no constituents or assembly and fails only if substituted as the proposed whole; its bearer and state claim remain separately governed. | Use `A.6.P` for service/access recovery. `Gateway-7` remains a separately identified constituent and bearer. |
 
 Across all rows, first preserve the entity named by the proposed system reading.
+
+**After the reconnect (§4.6).** The same dispatch instance used to receive replies already matched to requests. A replacement provider forwards the replies alone. Two requests are outstanding. Either order of replies is possible and nothing available to the instance tells it which request each reply concerns. Swap their origins. It sees the same replies but must route them differently. Keeping the instance and reconnecting both succeed. Matching still fails. Have the provider return a distinct request identifier with each reply and let the instance retain the correspondence until the reply arrives. Test both orders and check that the instance can still use the correspondence after reconnecting.
+
+For example, “My service stopped” might report that work ceased, equipment failed or a provider missed an availability target. The customer might want to know whether an access arrangement still works after a change of equipment. A test of one device may locate the equipment failure while leaving the availability claim open.
+
+**Changing the creator (§4.7).** A team changes the layout of a factory. The factory is the system in hand. The machines its extended enterprise supplies remain the product SoIs. A proposed layout can describe a future factory before we can identify it as an actual system. Suppose the team agreed to demonstrate that two lines can feed one test station at their promised rates. A trial with equivalent loads can settle that capability if it reproduces the joint demand, changeovers and staffing conditions that matter. The team can close on those terms while the machines’ own performance remains to be tested ([A.1.STM §4.1.1](https://fpf.tools/A.1.STM:4.1.1)).
 

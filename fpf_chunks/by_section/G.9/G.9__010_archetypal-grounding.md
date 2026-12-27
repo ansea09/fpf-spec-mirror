@@ -6,12 +6,12 @@ section_id: "G.9:8"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.9/G.9__010_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
   - "G.9:8 — Archetypal grounding"
-line_start: 147981
-line_end: 147998
+line_start: 157953
+line_end: 158016
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -48,6 +48,52 @@ keywords:
 ---
 
 ### G.9:8 — Archetypal grounding
+
+**Which comparison changes when a candidate enters?** Under componentwise minimization, A=(8,3) and B=(10,2) trade cost against time. An admitted comparison can return the singleton `{A ∥ B}`. If A and B are all eligible candidates, both are nondominated. Add C=(7,2) and the frontier becomes `{C}` while the relation between A and B stays the same. Under a comparator that admits intervals, take A=(8,[3,4]) and B=(10,2). Every allowed value for A’s time still gives incomparability. With A’s time in [1,4], A may dominate B or the two may trade off.
+
+**Compare two pump-triage method rows.** The team from the G.5 example wants a reproducible comparison of the two exact selector-row editions, not a claim that one Method is universally better. Both rows use the same scheme, units, and ReferencePlane, so no normalization or crossing branch is needed.
+
+```text
+ParityPlanRef = <PumpTriageParity, E2>
+targetRefs = [<ThresholdTrendReview-local, R3>,
+              <SpectralResidualReview-local, R2>]
+entityOfConcernRef = absent
+groundingHolonRef = PumpMaintenanceProgram-H1
+referencePlaneRef = PumpVibrationTriage-RP1
+claimScopeRef = PumpFleet-F7-VibrationTriageClaims-E1
+EvaluationWindow = 2026-08-01T00:00Z .. 2026-08-07T23:59Z
+BaselineSet = [<ThresholdTrendReview-local, R3>,
+               <SpectralResidualReview-local, R2>]
+BaselineBindingRef = PumpTriageBaselineBinding-E1
+FreshnessWindows = { sensorSeries: at-most-24h-old-at-run,
+                     evidencePath: at-most-72h-old-at-run }
+CNSpecRef.edition = PumpCN-E2
+CGSpecRef.edition = PumpCG-E4
+ComparatorSpecRef.edition = PumpTriageComparator-E3
+TaskSignatureRef = PumpVibrationTriage-T1
+TaskMapRef = absent                         // this G.5 case uses no G.4 CAL gate
+ParityPinSet = [PumpCN-E2, PumpCG-E4, PumpTriageComparator-E3, PumpVibrationMeasureSpec-E2]
+EvidenceGraphId = PumpTriageEvidence-E5
+PathId[] = [PumpReadings-P7]
+PathSliceId = PumpParitySlice-S2
+EvidenceRequirements = readings, comparison inputs, outcomes and paths, including stops
+PortfolioMode = Archive (G.5 default)
+requested selector output = unordered Shortlist if selection is supported
+```
+
+The plan explicitly says that `BaselineSet` and `targetRefs[]` contain the same two row refs. `EvaluationWindow` bounds the observations and results included in the comparison. `FreshnessWindows` asks a different question at run or reuse time: whether each required input and evidence path is still recent enough to rely on.
+
+For this example the team requests an unordered shortlist. The comparison report carries `parityPlanRef=<PumpTriageParity, E2>`, `BaselineBindingRef=PumpTriageBaselineBinding-E1` and the actual harness and policies, including `Archive`, and paths for the readings and comparison (`ComparatorRun-P3`). If the commission ends with comparing these rows, deliver the established comparison relation.
+
+**Which rows can the planner retain?** Suppose `PumpTriageEligibility-E1` in [G.5 §0.5](https://fpf.tools/G.5:0.5) still covers this use. Both Methods can review the specified 24-hour series within 30 minutes. The decision keeps both and gives no preference. Apply `DeclareSetResult` to return the unordered shortlist of ThresholdTrendReview-local R3 and SpectralResidualReview-local R2 with those conditions and that decision as its basis. The request in the plan alone would not justify this result.
+
+For a new selection, use G.5 S3 with the current task and evidence. If the additional calibration rule of [G.5 §0.6](https://fpf.tools/G.5:0.6) applies and calibration evidence is missing, that rule requires abstention. The plan above imposes no such rule by itself.
+
+**Conditional specialization case.** Loop-engineering parity may add further pins after the ordinary comparison boundary above is complete. An evaluation program, benchmark script, or dashboard is part of the evaluation or comparison procedure; it is not the Characteristic being improved.
+
+- Two agentic search setups both claim bounded specialization on the same declared task family.
+- Hold the target, checking schedule, budget, available assistance, relevant exposure and entry conditions fixed. Setup A passes at the first check. B passes only at a later check. This establishes the order of observed passes. At the retention check only B passes, and only B succeeds on the specified unpractised tasks. Establish any attribution of transfer to training separately.
+- Their `ParityReport` names the controls, evidence and telemetry. With A and B the only eligible alternatives, a Pareto frontier on earlier observed success and better later performance retains both. The comparison still needs its subject, scope, windows, baseline binding and comparator editions.
 
 **Show-A — Multi-tradition parity for decision systems.**
 Decide whether two reported methods were compared on the same decision problem. Suppose one report measures the error in predicting tomorrow’s failure; another measures the downtime after choosing whether to intervene. A common week of observations does not turn prediction error into downtime. To compare interventions, specify the two decision rules, common outcome and exposure conditions, then establish or calculate that outcome for both. The two original reports can still answer their own questions. ParityPlan pins the evidence window and comparator references. ParityReport publishes what the comparison established and the supporting evidence. A commissioned selection adds its declared outcome. Preference-learning comparators, causal decision pipelines, offline-RL evaluation pipelines and robust BO-style selectors remain illustrative families until a G.2 SoTA pack or named current source identifies the family actually compared.

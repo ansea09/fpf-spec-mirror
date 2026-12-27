@@ -6,12 +6,12 @@ section_id: "C.40.OP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:11 — SoTA-Echoing"
-line_start: 98163
-line_end: 98178
+line_start: 105807
+line_end: 105822
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -34,11 +34,11 @@ keywords:
 
 **Serious alternative and trade-off.** Retaining only the current front is useful when immediate comparison is the whole question. It loses a presently weaker candidate whose supported enabling relation matters to a later use. Keeping an unrestricted backlog avoids that loss but hides retention costs and defeated premises. Give the reason for keeping the option and what each stage adds to its maintenance burden. Compare that burden with the value of the choices it protects.
 
-**Choosing in advance what to make available later.** [Jannis Kurtz, *Bounding the optimal number of policies for robust K-Adaptability* (2026), §5, especially the construction following (9)](https://link.springer.com/article/10.1007/s10107-026-02329-1) shows how to cover a finite set of scenarios with policies prepared in advance. In problem (9), with no first-stage variable, a feasible policy can cover a scenario by costing no more in that scenario than the optimal worst-case value. Section 4.4.1 adapts that construction by asking what each case requires and what the chooser can distinguish. Requiring the cheapest way in each case can demand a different selection (§5.4). The test using shared services follows from the stated rule for losing a service.
+**Which guarantee must the prepared alternatives preserve?** **Adapt** [Jannis Kurtz, *Bounding the optimal number of policies for robust K-Adaptability* (2026), §5, construction following (9)](https://link.springer.com/article/10.1007/s10107-026-02329-1). With finite scenarios, no further first-stage decision and the scenario known when choosing, cover each scenario with a feasible policy costing at most the optimal worst-case value. To retain the cheapest service in each situation we need the individual minima instead. In §4.4.1 a dispatcher may have less information. Cover each group by a plan acceptable throughout it. When we pay for readiness too, compare the cost of keeping the choices with what we pay to use them (§5.4). The calculation for one dispatch and the test for losing a shared service depend on the terms specified there.
 
-**Retaining tests for a changing set of alternatives.** [Schrijver, *Combinatorial Optimization*, §77.6, Theorem 77.1](https://www.lamsade.dauphine.fr/~cornaz/Enseignement/M2_MODO/DATA/C8.PDF#page=5) recovers the inclusion-minimal edges of a hypergraph from its minimal covers. Section 4.4.1 uses the complement construction from that argument to exhibit a shortlist that passes a reduced test and fails the original one. The construction applies to the ways and cases actually covered. Keeping the result of every old comparison can still leave the next developer without the case needed to test a new way.
+**Retaining tests for a changing set of alternatives.** [Schrijver, *Combinatorial Optimization*, §77.6, Theorem 77.1](https://www.lamsade.dauphine.fr/~cornaz/Enseignement/M2_MODO/DATA/C8.PDF#page=5) recovers the inclusion-minimal edges of a hypergraph from its minimal covers. In §4.4.1 **adapt** the complement construction from that argument to exhibit a shortlist that passes a reduced test and fails the original one. The witness must itself be an allowed shortlist. When choice is restricted, work from the actual failures of permitted lists instead. Keeping the result of every old comparison can still leave the next developer without the case needed to test a new way.
 
-**Organization-specific source return.** [Proactive portfolio management in mission-oriented innovation policy, OECD, 2025](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/03/proactive-portfolio-management-in-mission-oriented-innovation-policy_6bc6df0e/1ee956a5-en.pdf), sections 2–4, supplies current guidance on complementary activities, development-stage dependencies, resource distribution, adaptation, and termination. This pattern **adapts** those interdependence and reconsideration concerns in `:4.1`, `:4.3`, and `:4.6`. The source's mission-management scope includes selection and funding; opportunity retention here supplies inputs to those separately authorized moves. It establishes neither a universal three-horizon rule nor a person- or AI-development mechanism.
+**Which activities must be kept in step?** **Adapt** [OECD, *Proactive portfolio management in mission-oriented innovation policy* (2025), §§2–4, especially pp. 16–17](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/03/proactive-portfolio-management-in-mission-oriented-innovation-policy_6bc6df0e/1ee956a5-en.pdf#page=16). Sharing resources can economise on upkeep. Complementary work can also depend on a result from another stage while a decision is still open. In §§4.1, 4.3 and 4.6 establish which contribution could change the other, how to keep it available and when to retire the claim (§5.1). A list of active projects can conceal that the occasion for using one result has passed. Choosing and funding a mission portfolio remain separate decisions. The report supplies no universal division into horizons or account of how a person or AI system develops.
 
 **Limits and reopen.** This is not a complete comparison of investment-portfolio or real-options methods. Return such a specialist comparison when the receiving use requires valuation or allocation. Reopen the affected retention rule when a serious alternative preserves the needed possibilities at lower burden, the enabling evidence fails, or the governing use, source, horizon, or resource condition changes.
 

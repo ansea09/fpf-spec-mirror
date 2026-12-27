@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:10"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__018_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:10 — Conformance Checklist"
-line_start: 114953
-line_end: 114985
+line_start: 124743
+line_end: 124775
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -77,8 +77,8 @@ Using `E.10.ARCH` creates none of those objects; the author returns to the rules
 | --- | --- |
 | `CC-E10ARCH-1` | `E.10` remains the compact trigger-and-applicability description; the rule content located at `E.10.ARCH` states the shared algorithm and applicability-row architecture. |
 | `CC-E10ARCH-2` | The shared row identifies recurring wording, the question it can hide and the rule for resolving it. The applied repair identifies the object, claim and grounds, `subjectPatternLocator`, revised wording and surviving reader use. Optional declaration, designation, reference, publication, and representation fields appear only when current. A negative boundary appears only when independent local evidence makes the exact rival reading plausible to the intended reader and deleting it changes use. Ordinary engineers are not required to fill the row. |
-| `CC-E10ARCH-3` | Direct known cases bypass restoration. The installed-bearing report, C.29 graph edge, reusable `ParticipantSlot`, and source-word `input` cases preserve direct relation, assertion, declaration, actual participant, representation, method/work/transformation/result, and subject-pattern boundaries. |
-| `CC-E10ARCH-4` | A new realization pattern is added only when no existing defining or constraining rule and subject-pattern guidance supply the stable recovery shape without duplicating repair-only doctrine. |
+| `CC-E10ARCH-3` | Direct known cases bypass restoration. Where a reading is in question, establish what the wording designates. Distinguish the relation from an assertion about it, a declared place from its actual participant, and a representation from the Method, Work, transformation or result represented. Apply the pattern that governs the recovered subject. |
+| `CC-E10ARCH-4` | The choice of a realization pattern follows the recurring recovery Method (§6). A full pattern teaches each independently selected Method. A shared applicability row meets the separate criteria in §6. |
 | `CC-E10ARCH-5` | Each subject description keeps its primary `EntityOfConcern` and first useful move central and retains only thin first-use cues to precision restoration when wording is hidden. A guard about description or publication use appears only under the `F.19` plausible-intended-reader test and stays with the exact rule whose use it changes; it does not become the subject Solution. |
 | `CC-E10ARCH-6` | Keep ordinary reading instructions ordinary. Use C.2.P for an unresolved source, publication or use distinction and the direct evaluation pattern only when that evaluation claim is current. |
 | `CC-E10ARCH-6a` | Under §2.1 distinguish the identified EntityOfConcern, declaration-local `EntityOfConcernSlot`, references and designations. For `publicationUnitPrimaryEntityOfConcern` apply the test in C.2.P §4.2.1. Keep E.17.AUD.OOTD's local `publicationUnitPrimarySubject` distinct. Neither designation adds a constitution participant. Use the defining rules for other claims and F.18 for durable naming after recovery. |

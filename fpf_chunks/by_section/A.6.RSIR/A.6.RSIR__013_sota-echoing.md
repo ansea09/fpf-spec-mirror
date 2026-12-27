@@ -6,12 +6,12 @@ section_id: "A.6.RSIR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIR/A.6.RSIR__013_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.RSIR — Relation, Signature, Interface, Role, and Slot Precision Restoration"
   - "A.6.RSIR:11 — SoTA-Echoing"
-line_start: 24207
-line_end: 24218
+line_start: 25397
+line_end: 25408
 dependencies:
   - "A.10"
   - "A.15"

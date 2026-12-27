@@ -6,12 +6,12 @@ section_id: "E.10.INT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.INT/E.10.INT__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
   - "E.10.INT:5 — Archetypal Grounding"
-line_start: 113915
-line_end: 113944
+line_start: 123697
+line_end: 123732
 dependencies:
   - "C.11"
   - "C.16"
@@ -36,6 +36,12 @@ At input 0 both candidates return 0. At input 1 they return 1 and -1 respectivel
 A separate fair coin produces an outcome with one bit of surprisal, but its outcome is independent of which relation holds. Observing the signed response to input 1 yields one bit of information about that relation under the stated equal prior. Tossing the coin yields none. If the controller is already given the relation, it can select the command immediately.
 
 The example constructs an information-seeking policy. Whether a particular controller can execute it is a further capability question.
+
+**Why keep the construction?** A group can test this controller during a maintenance window. The researcher calls input 1 interesting because its response distinguishes two candidate relations. A colleague sees the query construction as material for other unknown interfaces. The maintenance team needs the controller returned to service before the window ends.
+
+Recover three uses. Query 1 if its signed response arrives in time to select the command. Preserve the construction for other interfaces. Fit the trial, the response and the return to service inside the window.
+
+If the relation is supplied, the query is no longer needed to identify it. The potential use of the construction remains, and the window still constrains any remaining controller work. Return to [§4.3](https://fpf.tools/E.10.INT:4.3) to reconsider what to keep.
 
 #### E.10.INT:5.2 - Progress and a stepping stone
 

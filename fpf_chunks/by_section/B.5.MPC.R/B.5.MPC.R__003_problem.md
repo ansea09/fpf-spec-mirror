@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:2 — Problem"
-line_start: 50700
-line_end: 50707
+line_start: 52575
+line_end: 52582
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -28,9 +28,9 @@ keywords:
 
 ### B.5.MPC.R:2 - Problem
 
-Local success can survive a failed joint answer. Algebra can produce a command beyond the device's range. A frequency calculation can correctly analyze samples while those samples are compatible with several physical frequencies. A voltage measurement can be accurate for the connected circuit while the question concerns the circuit before the meter was connected.
+Local success can survive a failed joint answer. The computation can be correct for its input even when the apparatus cannot prepare that input, the representation loses a distinction the physical question requires or the observation changes the very condition we mean to recover.
 
-Trying harder within the successful contribution can leave the failure unchanged. More arithmetic precision does not make an unavailable command executable. More samples taken under the ambiguous sampling relation may preserve the ambiguity.
+Improving the successful contribution alone may leave the failure intact. Numerical accuracy cannot extend the range of an actuator. Repeating a measurement cannot separate physical states that still yield the same record under the allowed repetitions.
 
 The difficulty is to locate which connection fails and change the contribution that can repair it. Several accounts may explain the same discrepancy, so an observed disagreement must not be assigned to a component before the available reasoning distinguishes those possibilities.
 

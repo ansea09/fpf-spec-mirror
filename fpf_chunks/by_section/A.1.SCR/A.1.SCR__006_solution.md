@@ -6,12 +6,12 @@ section_id: "A.1.SCR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:4 — Solution"
-line_start: 4100
-line_end: 4205
+line_start: 4261
+line_end: 4368
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -60,7 +60,7 @@ Once you know the participants, state the claim you need about them. Follow A.6.
 
 #### A.1.SCR:4.3 - Apply A.1 only when systemhood remains load-bearing
 
-When the decision still depends on systemhood, A.1 requires the following six components together with acting eligibility. Establish them all for recognition. Reject the proposed reading as soon as a necessary condition fails or the conditions cannot hold together. If the evidence permits both answers, identify what remains unresolved.
+When the decision still depends on systemhood, apply [A.1 §4.2](https://fpf.tools/A.1:4.2). Check that at least one account fits the evidence. Test the following six components and acting eligibility together for this same entity. Reject the proposed reading when a necessary condition fails or the conditions cannot hold together. If both answers remain possible, identify the difference that would settle the question.
 
 | A.1 component | Practical recovery question |
 | --- | --- |
@@ -97,9 +97,11 @@ After the first result, add only claims consumed by the decision. Shared extent,
 
 When the wording leaves the meaning of service or access open, begin with A.6.P §4.11a. Identify what is offered, who participates, what is done or which entity is in question. Return here for a claim that depends on whether the bearer or the arrangement providing access is a System.
 
-For example, “My service stopped” might report that work ceased, equipment failed or a provider missed an availability target. The customer might want to know whether an access arrangement still works after a change of equipment. A test of one device may locate the equipment failure while leaving the availability claim open.
+Which failure would each reading imply? Follow the work through the change of provider or equipment. What would the recipient still get? Check the ability to provide it and the obligation to do so separately ([§5.1](https://fpf.tools/A.1.SCR:5.1)).
 
-**Which system must now perform the operation?** Locate the choice or change on which the result depends. Could the same System continue to exist while another participant takes over that operation? In the dispatch example in §5.1, a reconnect can preserve the running instance. Suppose an external provider matched each reply to a request. Its replacement forwards replies for the running instance to match. To find out who made a match, trace the work on that request (A.15 §4). To decide whether the instance can take over, specify what it will receive in time and check that ability under the changed conditions (A.2.2 §2.1).
+**Which system must now perform the operation?** Locate the choice or change on which the result depends. If a provider changes, compare what reaches the recipient before and after the change. Which choices will the provider already have made? Which will the recipient have to make from what arrives? To find out who actually made a choice, trace that work (A.15 §4). To decide whether someone else can take over, [check what they can do with the information and time they will have](https://fpf.tools/A.2.2:2.1).
+
+Group the situations the new decision maker cannot distinguish in time. Does each group admit a choice that works throughout it? If even one situation admits no choice, first address that failure. If each allows a choice but the group has none in common, arrange for the missing distinction to reach it in time, keep that choice with a participant who can make it or change the terms of service. Recheck the whole service after the change ([§5.1](https://fpf.tools/A.1.SCR:5.1)).
 
 #### A.1.SCR:4.7 - Connect recognition to the project SoI
 
@@ -116,7 +118,7 @@ A plan or decision can designate the project SoI or select a local subject. Reco
 5. test any technical system-role classification and A.2.1 assignment separately; a local `SystemOfInterestSystemRole` criterion using this Library meaning must express the product's role in the named extended enterprise and its agreed undertaking, rather than select any system being investigated or engineered; and
 6. use A.1.STM when the recognized System or a local result must be connected to the common SoI's intended use. If that basis is already supported, its section 4.4 retains the narrower route: locate the first unsupported dependency, use its subject pattern, and return the answer or a named stop.
 
-For example, a production team can recognize the factory as the actual System whose layout and capabilities it is changing. That recognition supports organizational engineering without making the factory the SoI of those works. The machines that its extended enterprise is organized to supply remain the product SoIs. The project can close when sufficient evidence supports the factory's agreed capability under A.1.STM:4.1.1. A prospective factory design still describes an intended system, and recognition remains open until its actual identity grounds hold.
+Can a project changing the creator close before a product exists? Return to the agreed contribution and its acceptance test. What evidence about the creator operating under the intended conditions would suffice? What would still depend on the product itself ([A.1.STM §4.1.1](https://fpf.tools/A.1.STM:4.1.1), [§5.1 below](https://fpf.tools/A.1.SCR:5.1))?
 
 A future SoI or a series of intended instances can likewise be described before any actual holder exists. Agreement about the SoI role and required kind of holder is not recognition of an individual System. A.1.STM:4.2 keeps these prospective and actual claims distinct.
 
@@ -128,5 +130,5 @@ Infer no project designation from system recognition, affectedness, familiar wor
 
 #### A.1.SCR:4.8 - Use physical grounding without cross-kind identity
 
-Ask how the proposed whole is physically realized, how its constituents interact, where its boundary lies, and what preserves or ends its identity. This pressure helps test a proposed system reading and reject description-only substitutes.
+Ask how the proposed whole is physically realized, how its constituents interact and where its boundary lies. Compare the histories of the proposed whole and its parts. Which replacements or interruptions preserve the whole? Which leave a similar successor? If the evidence fits both histories, follow [A.1.RI §4](https://fpf.tools/A.1.RI:4) before attributing earlier work or a continuing role to the present holder.
 

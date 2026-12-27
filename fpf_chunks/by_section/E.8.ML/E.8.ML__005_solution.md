@@ -6,12 +6,12 @@ section_id: "E.8.ML:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:4 — Solution"
-line_start: 110558
-line_end: 110646
+line_start: 120326
+line_end: 120420
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -39,7 +39,7 @@ Build the language around the questions it must answer and which results each an
 3. **Identify what each body describes or governs.** Use A.3.2.DE to describe how an admitted Method is performed or to improve an account of a proposed way while retaining its unresolved identification conditions.
 
    Keep neighboring selection, evidence, permission, architecture, representation and source-return questions under their own subjects. A body can cite those results without absorbing them.
-4. **Compare the direct alternative.** Try a direct description or existing pattern entry for the same use. Retain a new body or language relation only when it changes a required judgement, its grounds, who chooses, an action, a result or a boundary, or saves material reconstruction at acceptable burden.
+4. **Compare the direct alternative.** Try a direct description or existing pattern for the same use. Would the new account change who chooses, the judgement or its grounds, the action, the result or its limits? What would readers no longer have to reconstruct? Keep additional content or relations only for a useful difference at acceptable cost. Reuse an adequate explanation. If practitioners select the whole Method for a distinct recurring task, give it a full pattern under [E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5), even when you can reuse every step of its description.
 5. **Assign the contributions to bodies.** Give each body its own recognizable problem, useful move, grounding under E.7 and stop. Explain the shared conditions and the reasons for the selected combination in the profile's account of the whole. For each inherited answer, point readers to where the contributing body gives that answer.
 6. **Name the material relations.** State in ordinary language which result another use consumes, what condition enables that use, what is an alternative, what conflicts and where a failed or missing result returns. Apply the defining FPF relation when a stronger relation claim is needed.
 7. **Provide direct reader entries.** A reader should reach the relevant full body from a problem question without reading the complete production account. The explanation of the whole remains available to readers choosing, combining or adapting the language.
@@ -95,9 +95,15 @@ B.1.5.RS supplies the distinct comparison when a constituent is replaced across 
 
 Work back to what the patterns must supply. A prerequisite needs a way to obtain it. Alternatives need grounds for choosing. A specialization needs the conditions under which the inherited step still works. A conflict needs to be visible before the reader combines the methods. A change to a shared justification calls for checking the conclusions that depend on it. Follow each dependence in the direction in which the reader needs help.
 
-Suppose two instructions for arranging independent assessments each explain when to disclose the first verdict. A new coordinator consults both before disclosure and needs just one copy of the rule. You propose to put it in a shared pattern, with a recognizable question in each instruction directing the coordinator there. **Try removing both explanations together.** If the shared answer is inaccessible, the coordinator loses the rule. Yet each pair of these three choices occurs in a usable arrangement. Either instruction can omit the rule while the other retains it, and both can omit it once the shared answer is available.
+**Try all the omissions together.** For each decision the reader must make, set aside every copy you propose to remove. From the remaining entry, can that reader recognise the need, reach the supplier and apply the answer in time? Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
 
-If separate groups must be free to [combine their options](https://fpf.tools/C.31:4.1.1) while preserving every supported arrangement, treat the two omissions and the availability of the shared answer as one joint choice. Splitting them would let someone omit both copies and withhold the answer. For a [managed change](https://fpf.tools/C.32.MWA:4.3.1), make the shared answer reachable first, then shorten either instruction. If an assessor must act from one instruction alone, the other copy never supplied that use. Keep the local rule or provide an accessible equivalent. Even with a shared answer, removing the last cue can defeat discovery. Check the return from the answer to the decision ([C.39.SMS §4.5.1](https://fpf.tools/C.39.SMS:4.5.1)).
+**What freedom do the authors need?** To retain every usable arrangement and let groups [combine their choices freely](https://fpf.tools/C.31:4.1.1), try recombining the choices of different groups. If a reader could lose the explanation, find which choices must stay together. Check whole combinations even when every pair can occur (§5.3).
+
+If only the starting and final arrangements are prescribed, which changes can groups adopt in either order? [Group the changes](https://fpf.tools/C.31.IA:4.3) so that every intermediate arrangement they could produce still serves the readers. Can a group make the shared answer available as it withdraws its own copy?
+
+If the authors can [prescribe an order](https://fpf.tools/C.32.MWA:4.3.1), find which changes have to precede which withdrawals. Can the authors now change the instructions separately? Check actual access between changes, including during the change itself.
+
+If a reader needs to act from one instruction alone, a copy in another may have been of no help. Keep the local rule or provide an accessible equivalent. Even with a shared answer, removing the last cue can defeat discovery. Check the return from the answer to the decision ([C.39.SMS §4.5.1](https://fpf.tools/C.39.SMS:4.5.1)).
 
 #### E.8.ML:4.4 - Explain the profile at its own scope
 

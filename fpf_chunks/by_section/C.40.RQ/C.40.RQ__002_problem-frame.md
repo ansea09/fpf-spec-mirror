@@ -6,12 +6,12 @@ section_id: "C.40.RQ:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:1 — Problem Frame"
-line_start: 98201
-line_end: 98210
+line_start: 105845
+line_end: 105852
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -24,11 +24,9 @@ keywords:
 
 ### C.40.RQ:1 - Problem Frame
 
-**Use this when** something relied on by an opportunity, direction, path, or advising engagement changes, and a practitioner needs to know what can still be used. The change may concern the subject, receiving use, horizon, characteristic, contribution, support, resource, permission, evidence, or an enabling step.
+**Use this when** something you relied on changes. Which options are still open, which claims can you still support and who might now act on outdated advice?
 
-Begin with the changed premise and the opportunity claim that used it. Compare the earlier and current conditions and return the useful result they support. Identify any reassessment already required. Consider an additional check when its likely contribution warrants the cost. The first useful result is an unchanged, narrowed, blocked, revised, or retired contribution for a stated use, with its affected downstream return.
+Start where someone would use the earlier result. Recover the change that matters there. You can often answer for that use while another remains open. Check for work already due before commissioning an additional inquiry.
 
-This is application-specific requalification shared by Construction and Advising. A changed recommendation returns to its advice owner for the affected follow-up question; changed source-currentness or publication work retains its owner.
-
-**Ordinary non-use boundary.** Reuse a current result when no material premise or receiving use changed. A new filename, link, date label, or layout alone does not require reconstructing opportunities. If the current question is only one source's currentness, use G.11; if it is one already-known evidence reliance, use the subject guidance and retain the support needed for that use. Apply A.10 when the source-to-use account remains implicit or must be replayable. Do not create an indefinite monitoring service to answer a bounded change.
+**When to start elsewhere.** A move to a new address may need only a reference update if the content, access and use are unchanged. Use G.11 for source currency and A.10 to recover the grounds for relying on a source. A single update need not initiate a monitoring service.
 

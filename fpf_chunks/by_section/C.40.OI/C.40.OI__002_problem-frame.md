@@ -6,12 +6,12 @@ section_id: "C.40.OI:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:1 — Problem Frame"
-line_start: 96501
-line_end: 96519
+line_start: 104112
+line_end: 104122
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -27,18 +27,10 @@ keywords:
 
 What inquiry is worth conducting when someone says “we should develop,” names a fashionable solution, or asks what to develop next before the receiving change is clear?
 
-Use this pattern when a person, organization, community, AI arrangement, platform, facility, research programme, or another identified subject has a development concern or aspiration but the receiving use, horizon, protected conditions, reason to explore, or affordable inquiry effort is loose. The first useful result is a bounded inquiry that another agent can inspect, or one missing premise that prevents such an inquiry.
+Use this method when you cannot yet tell what needs developing or whether finding out would justify the effort. Ask whose work, service or understanding could change. Which question could we settle in time to influence that change? Return the inquiry worth undertaking and what would count as a sufficient answer, or identify what prevents it.
 
-Begin here without appointing an adviser. A person can bound a self-inquiry and continue into opportunity construction. When a distinct performer is already being asked to advise a named recipient, this pattern can recover the subject, use, and horizon, but the applicable professional engagement Method governs whether the advising relationship itself is admissible.
+You can start for yourself. If asked to advise someone else, recover the purpose here and use the professional engagement method for the advisory relationship. When investigating a lineage, distinguish what accounts for the population change from what a researcher or sponsor might choose to do about it.
 
-**Cheap exit.** Reuse an existing inquiry when it already identifies the same subject, receiving use, horizon, protections, posture, and effort boundary and no material premise changed. If a qualified domain practice owns the whole question, use it. If adequate alternatives already exist and the remaining need is comparison, recommendation, or authorized choice, stop opportunity construction and use the decision-support owner.
-
-**Ordinary non-use boundary.** A research account of change in a non-cultural population or lineage is not advice to that population. A separately authorized researcher may have an opportunity or decision question, but the researcher or sponsoring organization—not the population—then supplies the recipient and authority boundary.
-
-A broad wish such as “develop in AI,” “become more mature,” “modernize the platform,” or “build a learning culture” can point to several different subjects and receiving uses. It may concern a person's capability for later Work, an organization's contribution and arrangement, an engineered system's service, an episteme or problem formulation, a research programme, or a proposed intervention. The same words do not make those subjects develop in the same way.
-
-The practical danger appears before alternatives or advice. A course, tool, reorganization, model, supplier, or PatternID can become the answer before anyone names the receiver, useful difference, protected conditions, or evidence needed. The opposite failure is an unlimited discovery exercise whose growing list never returns a result that can be tested or used.
-
-This pattern governs the inquiry boundary: the identified subject, receiving use, declared horizon, protected conditions, reason to explore, posture, inquiry budget, and first missing result. It does not establish a worthwhile problem, qualified opportunity, recommendation, choice, programme, Guide, performed Work, or observed development effect.
+Reuse an inquiry that still fits the same subject, use, horizon, protections, claim and means. Use a specialist method when it already covers the question. If the alternatives suffice, proceed to the comparison, recommendation or decision that is due.
 
 

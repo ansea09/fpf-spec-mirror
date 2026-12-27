@@ -6,12 +6,12 @@ section_id: "C.40.OD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:7 — Conformance Checklist"
-line_start: 98695
-line_end: 98707
+line_start: 106335
+line_end: 106347
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.0.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
-line_start: 2670
-line_end: 2931
+line_start: 2796
+line_end: 3057
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -122,9 +122,9 @@ This glossary names the generative terms in **Plain** register and ties them to 
 
 #### A.0:4.3 - Putting the glossary to use
 
-1) **Recover the decision before choosing the table.** Who will use the result, by when and with what authority? If they need one workable option, an existing candidate with established fitness may finish the job (C.38). A request for the best option also needs a comparison over the allowed alternatives. To discover new alternatives, choose or develop a way to generate them (C.18, C.40). For a decision left to the recipient, preserve the alternatives they can identify and use in time. Distinguish who set the goal, proposed the candidates and chose the criteria. When designing the search, make and justify the choices left open. When applying a supplied rule, credit those choices to whoever made them.
+1) **Recover the decision before choosing the table.** Who will use the result, by when and with what authority? If they need one workable option, an existing candidate with established fitness may finish the job (C.38). A request for the best option also needs a comparison over the allowed alternatives. To discover a new alternative, [choose a way to generate it](https://fpf.tools/C.40:4.1) or [develop one](https://fpf.tools/C.40:4.11). Ask [what the comparison hides](https://fpf.tools/C.40:4.6). If two candidates tie, vary a condition only one needs. If two tests give the same results, look for a candidate missing something only one test requires. A poor contender can earn a place in the archive (C.18) as the only one that distinguishes the tests. For a decision left to the recipient, preserve the alternatives they can identify and use in time. Distinguish who set the goal, proposed the candidates and chose the criteria. When designing the search, make and justify the choices left open. When applying a supplied rule, credit those choices to whoever made them.
 
-   **Where did a proposal drop out?** Start with the alternatives the recipient was entitled to consider. Was the missing proposal generated? Trace how far it got and what the selector received in time (C.18 §4.3, A.15 §4). For example, a buyer needs to compare delivery dates. A service that keeps the first offer per model can discard the offer with the earlier date as a duplicate. Did the buyer receive both offers and compare them? Even a buyer who chose the rule may never have seen the discarded offer. When revising the service, try the offers together in each permitted order. Each might pass alone.
+   **Where did a proposal drop out?** Start with the alternatives the recipient was entitled to consider. Was the missing proposal generated? Trace how far it got and what the selector received in time (C.18 §4.3, A.15 §4). If proposals compete for a place, try them together. For a guarantee, account for every allowed order that could change which proposals survive. Did the recipient actually get to compare them? Even someone who chose the rule may never see what it discards ([§5](https://fpf.tools/A.0:5)).
 
    Return to what the recipient must be able to compare. For independent screening, locate the restriction with C.40 §4.2.1. If only the first proposal in each group survives, use C.40 §4.2.2. To test whether a particular proposal can disappear, mark it alone. To test whether all suitable proposals can disappear together, mark them all.
 
@@ -134,7 +134,7 @@ This glossary names the generative terms in **Plain** register and ties them to 
 5) **Deliver what the recipient can use.** Keep references to the criteria, evidence and editions used for the result (basis pins). To compare runs on common terms, also record the editions and policies that G.9 requires for that comparison (parity pins). Publish when the receiving use calls for publication, with the applicable **PathIds/PathSliceId**. Add a UTS row for a named governed value when F.17's independent naming and reuse conditions hold. An **Illumination Map** remains **report‑only telemetry** by default.
 
 ### A.0:5 - Archetypal Grounding
-*Informative. The cases below illustrate different uses of the generative terms.*
+*Informative.* **What did the buyer miss?** A buyer needs to compare delivery dates. A service keeps the first offer per model. Submit two offers for the same model separately. Both pass. Submit them together with the later delivery date first. The service drops the earlier date as a duplicate. Reverse the order and the earlier date survives. Neither order gives the buyer both offers. Return to [§4.3](https://fpf.tools/A.0:4.3).
 
 **Show‑A - SRE capacity plan (selector returns a set).**
 *Frame.* The service team will choose how to raise Q4 headroom while meeting its latency commitment. This search is commissioned to keep alternatives available for that later choice.

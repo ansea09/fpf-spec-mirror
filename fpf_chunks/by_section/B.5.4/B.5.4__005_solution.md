@@ -6,12 +6,12 @@ section_id: "B.5.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:4 — Solution"
-line_start: 54009
-line_end: 54019
+line_start: 56284
+line_end: 56298
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -25,9 +25,13 @@ keywords:
 1. **Name the question.** Say what the interpretation should enable: reducing glare, explaining a changed reading, arranging compatible activities or choosing an observation. This determines which distinctions matter.
 2. **Describe the situation at a useful scale.** Indicate the relevant region, objects, time and conditions. Separate available observations from your proposed explanation. Try another boundary or viewpoint when the first description hides an interaction. If choosing the concept is part of your task, ask what difference in the situation could change the answer. Look in the domain account for a relation that could explain that difference. For example, to decide which tests can run together, ask what prevents simultaneous operation before choosing a representation of conflict. If a concept is given, start from the relation it proposes.
 3. **Recover the candidate concept through its relations.** Consult its explanation, examples and conditions. Identify its participants, how they are related, and the consequences relevant to the question. When a live alternative would change the answer, identify a consequence that distinguishes them. Use the domain account to supply knowledge omitted by a short definition.
-4. **Construct the correspondence.** Point to what supplies each participant here and explain the relations between them. Use a sketch, gesture, annotated observation or short account. If mathematics helps, connect each variable or mathematical object to its interpretation and identify consequential simplifications.
+4. **Construct the correspondence.** For each place in the relation ask what could fill it. Trace the interaction that would make the relation hold here. What could you observe at either end? What does the proposed representation permit? Try to construct a permitted arrangement that violates an actual condition and a feasible arrangement it would exclude. Use the distinction to revise the correspondence. A sketch, gesture or annotated observation can help. Connect each mathematical object to its interpretation.
+
+   **When are pairwise conflicts enough?** Take a finite list of activities. Suppose each can run alone and removing activities from a feasible group leaves it feasible. Then a group containing an incompatible pair cannot run. For the converse, can every infeasible group be shown to contain such a pair? To isolate one obstruction, remove members one at a time while the conflict remains. If a minimal conflict needs three or more members, each pair fits and a graph of forbidden pairs alone loses that restriction. Retain the condition on the group. Pairwise checking suffices if every minimal conflict is a pair.
 5. **Derive and examine a consequence.** Work out what should follow in this situation and compare it with relevant available observations or constraints. When an unresolved correspondence or condition can change the needed answer, examine it through a variation, counterexample or feasible trial, or retain it as unresolved. Where competing interpretations support the same sufficient action, keep that bounded answer.
 6. **Return to the question.** Give the explanation, construction, action or next observation supported. When a consequence fails, revisit the object boundary, relation, condition, representation or candidate concept that produced it. Identify the missing domain contribution if the available account cannot resolve the question.
 
-An interpreted sketch and a next action can suffice. Record the reasoning when someone will need it. If a later change is in scope, ask which different grounds could produce the same sketch. Keep those whose difference can change the next answer (§5.2). Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
+An interpretation and a next action can suffice. For later revision, find different grounds for the same relation. Which permitted change would remove it under one account and leave it under another? Retain what distinguishes those grounds. If the relation holds exactly while at least one of its causes remains and up to `k` named causes can be removed together with no other effects, keep the set of causes up to size `k`. Above that size the relation survives every allowed removal. For two distinct sets of size at most `k`, removing the smaller set, or either in a tie, distinguishes them ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). This assumes all those removals are available.
+
+Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.4.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
-line_start: 49069
-line_end: 49318
+line_start: 50833
+line_end: 51086
 dependencies:
   - "A.15"
   - "A.16"
@@ -60,6 +60,10 @@ A cue publication can lose its useful continuations when it is forced prematurel
 Begin with the decision the recipient can make and the time they have to make it. What was actually noticed, about which part, use or occasion? What further result would let this recipient act or answer the question? Work backwards from that result to a possible next action, its actor and its entry conditions. A standing instruction or a reliable result already available may settle which action to take. If you have been asked to devise the continuations, make that choice from the work before consulting the route names in §4.2. Applying a supplied route exercises a different decision.
 
 Choose how far to follow the cue. Hold the local observation fixed and vary its use elsewhere. Then hold an overall reading fixed and vary the affected parts or occasions. Which variation changes someone’s next decision or invalidates its grounds? Retain that distinction and the link to the recipient’s use. A common instruction applicable to all remaining cases can settle the action while their identities or causes remain open. Where the answer differs, look for a timely way to distinguish the cases, state the condition to the recipient, or identify what remains undecidable on the available evidence.
+
+**Which questions can one warning open?** For action, find a response the recipient can carry out in time under the conditions still possible. For an explanation, find an observation on which the competing accounts could differ. For a duty, identify the applicable rule or undertaking. [What made it binding on this party](https://fpf.tools/A.2.8:4.2)? Establish whether the trigger occurred and the duty still holds. Where action could destroy evidence for a second inquiry, locate what can be observed or preserved before intervening without delaying a required response. Distinguish a predicted breach from a trigger that has already occurred. The terms may require action on the forecast itself.
+
+**When the warning concerns elapsed time**, identify the start and end each report actually uses. For the same occurrence and end on a common time scale, subtract the shorter elapsed time from the longer. The common end cancels, leaving the interval between their starts. To attribute it to a particular activity, establish that its boundaries match those starts. To intervene during the interval, work back from [when an intervention could still help](https://fpf.tools/C.27.RTA:4.4.1). Which signal could the recipient recognise and act on in time?
 
 **What would make the recipient choose differently next time?** If the recipient will have to choose again, vary a ground for today's choice while keeping the published result fixed. What would tell them it had changed? Check that following the proposed route leaves them a way to learn that in time (§20.2).
 
@@ -193,7 +197,7 @@ Existing content can serve as that publication when it exposes the needed distin
 ### B.4.1:13 - Worked Route Sets
 
 #### B.4.1:13.1 - Multi-route operator case
-**Which question does a warning justify asking?** Find out what a recipient can change now. A question about immediate action calls for the available means and authority to act. A question about the cause calls for evidence that can distinguish explanations. A question about a duty calls for the rule or undertaking, the party it covers and the circumstances that bring it into effect. One warning can prompt all three inquiries.
+**Which question does a warning justify asking?** Apply §4 to a change in the service. Which decisions can the operator justify from the observed increase alone?
 
 After a configuration change, reported latency rises. The operator can publish these three routes if the recipients need all three inquiries:
 
@@ -270,7 +274,7 @@ For a selected further question or task, continue under the subject pattern when
 Each live route should cite the cue and other grounds supporting it. Supply any missing grounds so readers can assess them.
 
 #### B.4.1:20.2 - Discriminator publication
-Name any missing fact and the question it would resolve. For a recurring choice compare two uses that need different responses. Can the next recipient still tell them apart after the proposed change (§13.2)? Check the whole group when several responses may work (§4). If no observation survives, identify where to retain one or who could intervene earlier (B.4 §4.4).
+Name the missing fact and the question it would resolve. For a recurring choice, carry the proposed response through to what the next recipient can observe before deciding. Among all situations with that evidence, which continuations work in each? A continuation common to all suffices for action. If there is none, even agreement on a response for each pair may leave the recipient unable to choose. [Work back to a source of the missing distinction](https://fpf.tools/B.4:4.4) or find who could act earlier. A signal that a limit is about to be reached may suffice where reconstructing the elapsed time would require several readings (§13.2).
 
 #### B.4.1:20.3 - Multi-route state is not yet a lineage fork
 One routed cue set may keep several candidate routes live without forking lineage. A fork claim requires distinct successor epistemes or project records and the lineage relation under their identity and lineage rules. State the preserved and lost content needed for that claim. Publication availability and any responsibility or authority handoff remain separate claims.

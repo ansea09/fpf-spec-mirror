@@ -6,12 +6,12 @@ section_id: "A.3:6"
 section_title: "Illustrative scenarios (substrate‑neutral)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3/A.3__007_illustrative-scenarios-substrate-neutral.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
   - "A.3:6 — Illustrative scenarios (substrate‑neutral)"
-line_start: 10199
-line_end: 10221
+line_start: 10489
+line_end: 10511
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -42,7 +42,7 @@ The world-side occurrence `lemma-42-check-2025-08-08` is independently admitted 
 
 **What would a replacement have to do in this example?** Ask what will arrive with the request. A checker alone could do the first job if it receives the whole proof, including that step. Otherwise someone must supply the rest. For the second, establish how the server or another participant will obtain a suitable step in time. A test that supplies the step leaves that capability untested.
 
-**For your own trial**, give the replacement the inputs it will have in use. Leave it the choices you need it to make (A.3.1.WT §4.1).
+A trial with a complete proof can still settle whether the new checker accepts that proof under the required rules.
 
 #### A.3:6.3 - Reflexive maintenance — “calibrates itself”
 A technician needs to know what the instrument changes when it “calibrates itself.” In this instrument, the sensor receives a known reference input. Its controller compares the indicated value with the reference and stores the resulting offset for later readings. The controller performs the correction; the offset used to interpret subsequent sensor readings is what changes.

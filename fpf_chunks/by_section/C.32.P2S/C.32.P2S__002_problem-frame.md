@@ -6,12 +6,12 @@ section_id: "C.32.P2S:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:1 — Problem frame"
-line_start: 82922
-line_end: 83073
+line_start: 87310
+line_end: 87461
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -43,7 +43,7 @@ Common starting situations include:
 - An architecture characteristic is failing.
 - A cross-scope residual survives local repair.
 - A modularity, reuse, interface, scale, or description-loss problem blocks action.
-- One typed Work, communication, tool, method, deployment, evidence, selected-structure, or architecture-side source cannot yet sustain the transformed-side architecture content needed for the changed referent.
+- Every proposal keeps the same interface. Could anyone propose another? Or have the designers found a change that the present arrangements for production, testing, delivery or use would rule out?
 - Operation shows that expected structures and actual structures diverge.
 
 The first useful result explains how the architecture pressure bears on the structures needed for the outside use and what the receiving work needs next. An ordinary account can be sufficient. Use `ProblemToStructureArchitecturingFlowCard@Project` when a reusable record helps keep those connections recoverable. The card is a working `U.Episteme` about one project-local P2S architecturing transformation flow; the flow, Method, descriptions, decisions and Work remain independently identified objects.

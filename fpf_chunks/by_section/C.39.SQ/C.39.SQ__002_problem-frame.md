@@ -6,12 +6,12 @@ section_id: "C.39.SQ:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:1 — Problem frame"
-line_start: 91316
-line_end: 91325
+line_start: 98001
+line_end: 98010
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -27,7 +27,7 @@ keywords:
 
 **Use this when** judging synthesis quality. What can several schools now explain or do together? Which of their old arguments could one explanation replace? What can a colleague derive, invent or correct? A synthesis can enable new work even if all the old arguments remain necessary. Decide what to rely on, what to repair and whether a revision helped.
 
-Start with a choice your colleague will still face. *What could change the right answer while leaving the demonstration just as convincing?* Suppose every team in a handbook was chosen for the reader. The instructions may explain admirably how to check a team. Where would the reader get a team to check? If selection was part of the job, you already know one question to put to the author.
+Start with a choice your colleague will still face. *What could change the right answer while leaving the demonstration just as convincing?* Find a choice the author made in advance. Can the reader derive it from what will be available at the time?
 
 Judge **one version of the proposed synthesis for a particular use**, including the parts supplied through other works. A conceptual synthesis can give a common explanation. A methodological synthesis must let practitioners derive ways of working. Judge a collection of separate answers offered in fulfilment of either promise too. You may be the practitioner, the author or someone deciding whether the work is ready to pass on. You need access to the originating problem and the grounds for the relevant achievements of the schools. Ask a specialist about a disputed premise.
 

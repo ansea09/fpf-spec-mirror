@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
-line_start: 133984
-line_end: 134469
+line_start: 143830
+line_end: 144315
 dependencies:
   - "A.10"
   - "A.7"
@@ -200,7 +200,7 @@ After an unhelpful result, ask what that route could have missed. Change the par
 
 Open the candidate with its enclosing heading and the definitions, conditions, examples or dependencies needed to understand the passage. Say how its content could contribute to the current question. A useful candidate can supply a direct answer, an operation, a rival, a counterexample or a limit. Word similarity alone establishes none of those roles.
 
-Compare the material obtained with the contributions the next use needs. New wording, another search route or a different document can still repeat the same contribution. When several aspects matter, identify the one still unsupported and why its absence could change the receiving answer; seek material for that gap. Several documents elaborating one aspect do not supply another. Keep an unresolved aspect visible when its source cannot be inspected. A brief statement of the remaining need suffices.
+Return to the original question (§4.2, step 1). Suppose everything found so far holds. What could still vary and change the answer? Seek the missing grounds for that difference. A new source can repeat a contribution already in hand. A connection between two contributions or a condition both depend on may decide the question even when each is well established. If the search has answered a different question, keep what it supplied and identify what remains open in the original one. Name any material gap you cannot resolve with the available sources.
 
 Distinguish an inspected body passage from a title or reference to an inaccessible original. An excerpt can be returned as inspected material with its missing context stated; it cannot supply an uninspected original's omitted conditions. Recover the source and edition as far as access permits, and retain an unresolved edition identity when it affects use. If a source-role judgement turns on a disputed term, use the ordinary F.0.1 source-local reading and return here or to :4.2.
 

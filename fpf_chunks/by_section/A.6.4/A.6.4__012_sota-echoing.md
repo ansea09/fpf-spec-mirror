@@ -6,12 +6,12 @@ section_id: "A.6.4:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:11 — SoTA-Echoing"
-line_start: 22317
-line_end: 22329
+line_start: 23468
+line_end: 23482
 dependencies:
   - "A.10"
   - "A.15"
@@ -44,6 +44,8 @@ keywords:
 | --- | --- | --- |
 | [Zhao et al., *KBX: Verified Model Synchronization via Formal Bidirectional Transformation* (2024)](https://arxiv.org/abs/2404.18771) | KBX separates formal bidirectional-transformation definitions, generation of a synchronizer, and consistency verification. | This supports the declaration, application, and use-claim split. KBX synchronizes models; it does not decide FPF EntityOfConcern identity or make one bounded use sound. |
 | [He and Zan, *BIT: A template-based approach to incremental and bidirectional model-to-text transformation* (2024)](https://doi.org/10.1016/j.jss.2024.112148) | BIT distinguishes a usable surface language, a formally defined core, executable printer/parser behavior, round-trip properties, and empirical cases. | This supports keeping readable first use, formal declaration, execution, and well-behavedness evidence distinct. BIT's model/text synchronization does not decide whether two FPF epistemes concern different entities. |
+| [Abadi and Lamport, *The Existence of Refinement Mappings* (1991), §2.4, R1–R4](https://lamport.azurewebsites.net/pubs/abadi-existence.pdf#page=17) | Preserve observations, initial states and permitted steps. Check progress conditions on whole behaviours. | ER-6 adapts this proof direction. A local match can leave progress open. |
+| [Howard et al., *Smart Casual Verification of the Confidential Consortium Framework* (2025), §6.2](https://www.microsoft.com/en-us/research/uploads/prod/2024/07/nsdi25spring-final392.pdf#page=7) | Check whether an implementation trace is consistent with at least one behaviour of the specification. | A matching behaviour leaves open what an incomplete trace omitted and what other executions could do. |
 | FPF C.2.1, C.29, and A.6.3.RT | C.2.1 identifies each episteme and EntityOfConcern; C.29 bounds the mathematical lens; A.6.3.RT handles representation change with preserved EntityOfConcern. | These are the direct identity and routing rules. |
 | Fibrations, cospans, Fourier transforms, and data/model mappings | These provide mathematical lineage and stress cases for endpoints, composition, invariants, and loss. | None proves that the EntityOfConcern changed or that a receiving use is sound. |
 

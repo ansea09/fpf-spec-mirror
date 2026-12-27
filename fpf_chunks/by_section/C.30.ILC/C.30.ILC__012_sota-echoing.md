@@ -6,12 +6,12 @@ section_id: "C.30.ILC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:11 — SoTA-Echoing"
-line_start: 80080
-line_end: 80088
+line_start: 84080
+line_end: 84088
 dependencies:
   - "A.10"
   - "A.22"
@@ -46,8 +46,8 @@ keywords:
 
 | SoTA and practice source | What it contributes | FPF adoption stance | Practitioner implication |
 |---|---|---|---|
-| Scenario-based architecture trade-off practice, with ATAM-like reasoning used here as lineage and practice source for concern, scenario, sensitivity point, and trade-off recognition rather than as a decision or evidence method. | Architecture work often starts from cross-concern and cross-scope trade-offs rather than one local measurement result. | Adopt and adapt: use the conflict cue for triage, require declared composition scales or scopes, structure carrying the affected parts or scopes, and subject patterns for final selection, evidence, assurance, and gate passage. | A residual can start an architecture move without becoming a decision, proof, or safety case. |
-| Vanchurin, Wolf, Katsnelson, and Koonin multilevel learning and frustration line, plus the Akhtyrchenko, Katsnelson, and Ustyuzhanin 2026 MSPD paper as selected source pressure rather than full-literature ranking. | Local optimization at one declared composition scale, scope, or relation between affected structures can create persistent residual in another; frustrated optimization and MSPD-like reasoning can be candidate mathematical lenses when a level mapping or scale mapping is recoverable. | Use this line for architecture triage. A remaining mathematical formulation, transfer or reliance question uses `C.29`, with `MLU.Description@MultilevelLearningFrustration` available when that form helps retain the mapping and preservation/loss boundary. | First recover composition scales or scopes, structure carrying the affected parts or scopes, conflict carriers, residual-bearing locus, local repair, and the first architecture move. Keep an adequate domain result; apply `C.32.MLAO` and `C.32` when residual-reducing candidate work is needed and `G.5` when selected-set result declaration is current. |
+| Which shared decision deserves analysis? [Kazman, Klein and Clements, ATAM, 2000](https://sei.cmu.edu/documents/629/2000_005_001_13706.pdf#page=35), on sensitivity and tradeoff points. | Identify the architectural property to which each response is sensitive. A tradeoff point involves different quality attributes. | **Adopt** this way to focus an investigation. **Adapt** it in §4 to trace one decision across uses and scopes, even for one attribute. For incompatibility, derive the choices each demand admits and test the complete choices together. | A shared sensitivity can direct a low-cost inquiry. Opposing changes in performance can still leave room to meet both requirements (§5.1). Reopen the comparison if new uses, joint limits or later information change the available choices. |
+| Can a constraint at one scale still matter at another after it ends? [Vanchurin, Wolf, Katsnelson and Koonin, 2022, E2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8833143/), and [Akhtyrchenko, Katsnelson and Ustyuzhanin, 2026, C5 and §5.1](https://arxiv.org/html/2606.17091v1#S5). | The first relates competing optima across scales to frustration. The second compares how dynamics develop with and without an early spatial constraint against ordinary variation between runs in the models studied. | **Adapt** the question and the comparison in §4 and §5.1. Looking only at the present limits can miss a continuing effect of earlier decisions. Repeated comparisons cost more and require a defensible correspondence between the scales. | A measured difference or a Multi-Scale Path Divergence score alone cannot establish architectural impossibility. Reconsider the diagnosis if the effect disappears on repetition or a permitted intervention recovers the result. For the mathematical model and the limits of transfer use C.29. |
 | Control and cyber-physical systems practice. | Local autonomy, feedback, supervisor relations, and rate separation can create cross-scope conflict. | Reuse through `C.30.LCA`, `B.2.5`, `C.27`, and `A.3.3`; do not let ILC carry control proof. | A control conflict is governed by control-structure or dynamics patterns only when those claims are being made. |
 | FPF source-return and semantic-coarsening discipline. | Compressed views and reusable records can hide distinctions that matter in a wider scope. | Adopt: add `sourceReturnCondition?` when hidden distinctions carry the residual. | A bounded exception or source-return trigger may be the correct first move. |
 

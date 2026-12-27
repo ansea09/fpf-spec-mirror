@@ -6,12 +6,12 @@ section_id: "C.39.WA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:5 — Archetypal Grounding"
-line_start: 92018
-line_end: 92067
+line_start: 98846
+line_end: 98903
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -26,7 +26,7 @@ The following constructed cases expose different transitions in the Method. Thei
 
 #### C.39.WA:5.1 - Mathematics replaced by a multiplication
 
-“2 × 2 = 4” answers a request for that product. An author can draw two rows of two dots and label the first factor ‘rows’ and the second ‘dots per row’. If one dot is added to each row, which factor changes? The editor of a survey of mathematics still needs to explain how construction, proof and the selected branches fit together.
+“2 × 2 = 4” answers a request for that product. An author can draw two rows of two dots and label the first factor ‘rows’ and the second ‘dots per row’. If one dot is added to each row, which factor changes? The editor of a survey of mathematics still needs to explain how construction, proof and the selected branches fit together. The breadth of the survey may still be open. An author teaching explanation design can use the same display for another purpose. What difficulty does labelling the rows resolve? Why add a dot to each row and leave the number of rows fixed? The learner can now see which factor counts the dots in a row. Here the author chooses a contrast and revises the explanation. The learner using the picture to multiply has a different task (§4.3).
 
 #### C.39.WA:5.2 - Rebuild an explanation around the conditions of recovery
 
@@ -38,7 +38,9 @@ Explain why those conditions need to hold together. A running server could lack 
 
 The author then develops the timing paragraph from the same dependencies. In this constructed design the bounds cover successive elapsed intervals: at most 8 seconds from interruption to detection, 12 more until authority has transferred, 15 more until restoration is complete, and 5 more until clients can use the route. These intervals include waits and handovers between the milestones. Adding their bounds covers the entire interruption and gives at most 40 seconds. The text attaches the conclusion to that order and to the replication, authority and timing premises. A reviewer can now follow both questions in the commission: what preserves the acknowledged updates, and what supports the recovery bound. These premises support the bounds for the specified design. An account of recovery at an actual installation would need evidence about that installation and the event in question.
 
-A new requirement of 30 seconds changes the author's comparison. Forty seconds no longer supports it, while the upper bound alone leaves the original design's feasibility unresolved. The author obtains the designers' alternative: maintained warm state reduces the elapsed interval from completed authority transfer to completed restoration to at most 4 seconds, with continuous compute and state-maintenance provision. The account is revised at the affected join: 29 seconds is supported under the new provision, and the state and authority explanation now includes that provision's role. Detection's established bound is retained. If the provision is unavailable, the explanation exposes the unresolved timing or support question for the designers.
+A new requirement of 30 seconds changes the author's comparison. Forty seconds no longer supports it, while the upper bound alone leaves the original design's feasibility unresolved. The author obtains the designers' alternative: maintained warm state reduces the elapsed interval from completed authority transfer to completed restoration to at most 4 seconds, with continuous compute and state-maintenance provision. The account is revised at the affected join: 29 seconds is supported under the new provision, and the state and authority explanation now includes that provision's role. The designers confirm that maintaining the warm state uses separate resources and leaves the bounds for detection, authority transfer and routing intact. If the provision is unavailable, the explanation exposes the unresolved timing or support question for the designers.
+
+**What could pass the appraisal?** Suppose every exercise supplies the four intervals, confirms coverage and asks whether their sum meets a deadline. A guide teaching addition and comparison could pass. Give the reader the design, the interruption and an update acknowledged just before it. Ask when clients can write again, what preserves the update and how a tighter deadline changes the assessment. Let the reader find the events and grounds (§4.5). Now the client wants to see that update on the first read after recovery. Does the read go to the restored writer? An intact log and a recovered writer leave that answer open. If reads can go to other replicas, find out when they catch up or what keeps the client off a stale replica. Reconsider the time bound if opening the route has to wait.
 
 The revision follows the account's organizing grounds. It changes the premises, connection and qualified claim that depend on restoration, while preserving the still-supported contributions. This is the author's construction the reader can reuse when another whole-subject account consists of accurate component descriptions with its decisive relations missing.
 
@@ -55,6 +57,12 @@ To check whether this connection is available in the guide, the reviewer follows
 A second supplied situation concerns readiness for an unknown future incident. The initial entry treats every operating result as an item that can be completed and stored. The author discovers that this common assumption cannot organize the readiness chapters: the required capability must remain available during the covered interval. The entry is revised to explain the relation between receiving result, operating unit and commitment. Its production branch follows completed items; its readiness branch follows maintained availability. Their shared principles concern obtaining usable results under joint conditions, while their different objects select different operating Methods.
 
 The completed entry contains that field explanation and the connections at the four chapter entrances. The reviewer reads those connections against the original commission, including how a changed knowledge claim returns to practice and how a practice finding revises knowledge. The guide now supplies the joins that its departmental outline had left to the reader. Further chapters receive their own place through the same field question and their knowledge–practice relations.
+
+**Did the planner select the model?** Return to admission and allocation (§4.2). Each of two stores closed yesterday with ten unreserved crates. They still hold them this morning. Twenty is the right total. Can the second store receive six more from the first by noon? The only timely run has room for either eight crates or four. Both schedules fit the total. If stock and space on that run are the only limits, the answer turns on how much space is free. A confirmed reservation for six on that run could settle this order. It would leave tomorrow’s capacity open.
+
+To assess model choice, offer the order and the ordinary records. See whether the planner checks the transfer or obtains a sufficient independent assurance. An exercise that supplies the capacity of the timely run and says to compare it with six can test the comparison. It has already selected the decisive distinction. On another order, observe what the planner consults before giving any hint. Ask for the grounds of their choice (§4.3).
+
+Now suppose the stores ask whether the measuring instrument dispatched last week reached the second store. A reliable unique identifier on both records lets the recipient relate the dispatch and receipt to the same instrument. A matching type alone would also fit a replacement. Translating the certificate can give another reader access to the finding while the instrument stays at the store. Establish what moved from evidence about that transfer (§4.3).
 
 #### C.39.WA:5.4 - Organize a theoretical account by the questions its structures answer
 

@@ -6,12 +6,12 @@ section_id: "D.5:6.1"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__010_bias-annotation.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:6.1 — Bias-Annotation"
-line_start: 103819
-line_end: 103828
+line_start: 113248
+line_end: 113257
 dependencies:
   - "A.10"
   - "B.3"
@@ -22,6 +22,7 @@ dependencies:
   - "D.2"
   - "D.3"
   - "D.4"
+  - "D.7"
   - "E.13"
   - "E.5.4"
 keywords:

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.P.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
-line_start: 46774
-line_end: 47024
+line_start: 48464
+line_end: 48716
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -112,11 +112,13 @@ Read the complete natural span with F.19 and E.10's compact cues. If an emergenc
 
 1. **Practical use.** What decision, explanation, design move, or stop depends on the sentence?
 2. **Object and scope.** Which whole, constituent, group or relation is the claim about? Work back from the recipient's decision to the distinctions that matter. A fleet may be a set of vessels for a count, an organized service for a delivery, or the subject of a model whose resolution has changed. For a claim linking these, establish how particular vessels contribute to the service and how the model represents that contribution. A class of vessels and an assembly of vessels require different grounds.
-3. **Claim.** Which fact is claimed about construction, identity, capability, a characteristic value, evidence, publication or representation? Is the change confined to the wording? Keep the subject fixed and vary the report, then keep the reported result fixed and vary its source or organization. Use any difference that changes the intended conclusion to choose what the replacement must distinguish. Mark a consequence derived under design assumptions as conditional.
+3. **Claim.** Which fact is claimed about construction, identity, capability, a characteristic value, evidence, publication or representation? Is the change confined to the wording? Keep the subject fixed and vary the report, then keep the reported result fixed and vary its source or organization. Use any difference that changes the intended conclusion to choose what the replacement must distinguish. For a claim of independent capability, which choices must remain with the performer? Check what the usual help supplies before attributing the ability to the performer. To establish who made the choice on a particular occasion, recover what each participant had already supplied by then. Mark a consequence derived under design assumptions as conditional.
 4. **Subject pattern.** Which pattern defines or constrains that object and claim without using `emergence` as a substitute?
 5. **Disposition.** Give the supported reading or readings. When several readings lead to the same action, give that result at its warranted scope. If the commission asks which reading was intended, use the source wording, facts or clarification that distinguish the readings. Open B.2 for a remaining identity question. Where the wording joins several supported claims, return their connection to the receiving decision.
 
-Retain the source phrase beside the recovered claim and replacement only when that comparison is needed.
+**What does “only together” assert?** Identify the result and the comparison. Did several parties contribute on this occasion? Could none achieve it separately? Does their combination outperform the best way of working separately? Trace the first claim to actual contributions, including who recognised the occasion and chose the combination ([B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). For the second, give each party the starting material, time, permissions and outside help allowed by the claim. A way to succeed alone defeats the claim. To establish it, show what rules out every allowed way for each party and how they can succeed together. For the third, use the same measure for both arrangements. A feasible separate result at least as good as the joint result rules out a strict advantage. A joint result better than an upper bound on all separate results establishes it when higher is better. Improvement over a single attempt leaves the comparison with the best open.
+
+If the result is a promise, work back from what must be available together to who can allocate it and on what terms ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). If it depends on independent choices, ask whether the participants could select a working combination on what each could know in time ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). A supplier may have made that choice for them. Keep the wording at the strength of the supported comparison. Retain the source phrase beside the replacement only when that comparison is needed.
 
 #### B.2.P:4.2 - Claim-Kind Recovery and Subject-Pattern Selection Table
 
@@ -205,9 +207,9 @@ When a physical specimen or observed performance is used as a model, distinguish
 
 What changed in the function, the functional view, the method or its performance? What capability does the evidence support, for whom and under what conditions?
 
-For example, two teams report “Together we generated a method neither team could produce alone.” Who supplied parts? Who chose the combination? Compare what each could construct with the same starting material, permissions, time and outside help. For each team find a way to produce the method or a necessary contribution beyond its reach. One failure can leave this open.
+Two teams report “Together we generated a method neither team could produce alone.” Which team supplied operations? Who knew which combinations to try? The reported success leaves the separate alternatives open (§4.1).
 
-If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To learn whether they can devise a rule, preserve their first attempt before showing one.
+If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To see whether the teams devised a rule themselves, recover the attempt before anyone showed them one. Can they devise one? Give them a fresh combination problem with the usual means of working together. Observe their first attempt before revealing a rule or a worked solution. Check whether their rule works on another combination.
 
 Return to the claim about functioning. Use A.6.F, A.2.2, C.16, A.3.4, C.30.TFS-REL, A.15 or the relevant architecture pattern. Use B.2.4 only if the change raises a question about which whole to identify.
 

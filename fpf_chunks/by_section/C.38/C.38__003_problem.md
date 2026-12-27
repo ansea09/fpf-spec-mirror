@@ -6,12 +6,12 @@ section_id: "C.38:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:2 — Problem"
-line_start: 89251
-line_end: 89258
+line_start: 94696
+line_end: 94703
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -35,5 +35,5 @@ Common option labels name unlike things. *Buy* may name a purchase relation, *pr
 
 The error is not merely missing detail. If candidate rows seek different results, use different acceptance bases, or silently switch situations and horizons, no amount of scoring restores comparability. If possible-future rows are written as facts, capability, authority, Work, provision, delivery, acceptance, and availability are asserted without their direct support.
 
-The needed move is to fix one result question, construct complete-enough materially different ways on one parity basis, keep premise modality visible, and freeze the candidates for choice. It is smaller than a procurement or architecture programme and more complete than a make-or-buy label table.
+What work would each proposal leave to the receiver? Recover the result people need, the conditions for using it and the contributions that could supply it. Compare arrangements that include the work on both sides. Keep what is known, what is proposed and what still needs establishing visible to the chooser.
 

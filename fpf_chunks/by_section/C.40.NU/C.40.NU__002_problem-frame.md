@@ -6,12 +6,12 @@ section_id: "C.40.NU:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:1 — Problem Frame"
-line_start: 97058
-line_end: 97067
+line_start: 104679
+line_end: 104686
 dependencies:
   - "C.17"
   - "C.18"
@@ -31,9 +31,7 @@ keywords:
 
 **Use this when** an opportunity inquiry keeps returning to one course, provider, technology, role, or familiar future, while a different receiving use or support could reveal a more useful contribution. Also use it when idea generation is expanding but nobody can say what difference the next search should expose or when to stop.
 
-Start with one bounded subject, a question worth investigating, a horizon, protected conditions, and an effort limit. The question may concern a known receiver or what a change to available material could reveal. Ask what could change if the receiving use, the way of contributing, a relevant characteristic, or the support were different. The first useful result can be a small set of materially different leads with their generating operations, sources and next question. An examined local result can also be enough to stop this branch.
+Start with a subject, a question, a horizon, what must be protected and an effort limit. You may know the work someone needs done, or only what you can now do. Even the problem can change during the search. A *lead* suggests where to look and why. Whether someone needs the contribution and whether you can supply it may still be open.
 
-This is opportunity-generating search: the worthwhile problem and target contribution may be provisional. A *lead* is a possibility worth examining, not yet a supported need, complete direction, or reachable change. A separate adviser is unnecessary.
-
-**Ordinary non-use boundary.** Reuse an adequate lead or direction set when another search is unlikely to change the current inquiry. If a bounded decision-support question already needs a finite alternative set, use an applicable Method for generating decision alternatives. If one domain practice owns the whole discovery question, use it. If the only question is a requirement's justification, use C.11.DUA with its domain basis without reopening opportunity search. Do not open a generation archive merely to remember two possibilities.
+**When to stop or start elsewhere.** Reuse an adequate set. A useful local result can suffice. For a settled decision that requires a finite set of alternatives, use the applicable decision practice. For a search entirely within an established practice use its method. For the merits of a requirement alone, use C.11.DUA with the relevant specialist.
 

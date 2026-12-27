@@ -6,12 +6,12 @@ section_id: "C.40.OD:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 98708
-line_end: 98723
+line_start: 106348
+line_end: 106363
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -36,5 +36,5 @@ keywords:
 
 **The new AI removes every human purpose.** Recompare the whole allocation against the retained result and duties.
 
-**The example defines the Method.** Keep case assumptions local and test consequential changes that could defeat the promised use.
+**The example defines the Method.** Recover the action and its grounds without the illustration. Use the illustration to clarify a step the reader could find difficult.
 

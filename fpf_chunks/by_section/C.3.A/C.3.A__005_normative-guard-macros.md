@@ -6,12 +6,12 @@ section_id: "C.3.A:4"
 section_title: "Normative guard macros"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__005_normative-guard-macros.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:4 — Normative guard macros"
-line_start: 60019
-line_end: 60120
+line_start: 62366
+line_end: 62467
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -84,7 +84,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **What is promised at the join?** To accept every permitted output, establish compatibility over the whole promised output domain. A proof for one batch covers that batch. Restricting a universal claim (§4.1) uses the other direction. Scope widening cannot fix a mismatch. Declaration compatibility alone classifies no actual output.
 
-A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3). For acceptance of actual work match what was due to what was produced (Annex C §C.2).
+**Could the join lose a result?** A filter can make every forwarded output acceptable by [forwarding nothing](https://fpf.tools/C.3.A:9) (E3). Start with what is due for each required input. Work back from that result through B to what A must supply and by when. Include rejection, delay and rework. For feasibility exhibit a permitted execution that gets there. For a guarantee, consider each possible outcome at each choice. Which responses can still secure delivery? Where the participant making that choice cannot yet distinguish the outcomes, retain a response available to them that works across those cases. Include the time, authority and means to use it. For several decision makers, check their rules together on the information each will have in time. For simultaneous results, check the joint use of resources ([C.43 §4.3](https://fpf.tools/C.43:4.3)). At the first unmet condition return to the choice that could still change it. For acceptance match what was due to what was actually produced (Annex C §C.2).
 
 #### C.3.A:4.4 - Guard_MaskedUse — exact RoleMask use
 

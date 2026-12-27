@@ -6,12 +6,12 @@ section_id: "E.10:6"
 section_title: "Ontology Guards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__008_ontology-guards.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:6 — Ontology Guards"
-line_start: 112674
-line_end: 112858
+line_start: 122458
+line_end: 122642
 dependencies:
   - "A.10"
   - "A.15"
@@ -238,8 +238,8 @@ Use Tech names in **Conformance Checklists, predicates, type signatures, and acc
 **At most one** plain twin per Tech designation for one stated local meaning and didactic use. Synonym piles are non-conformant because they create uncontrolled vocabulary sprawl (see F.14).
 
 **CC‑TWIN‑10 - Registry entry and DRR.**
-Every admitted plain twin has a **registry entry** recording `tech`, `plain`, `referenceScheme`, `localSenseClaim`, `sourceOrPracticeBoundary`, `didacticUse`, `head`, **SenseFidelity = {3,2,1,0}**, ambiguity notes, counterexamples, and DRR id. A change opens a **DRR**.
+Every admitted plain twin has a **registry entry** recording `tech`, `plain`, `referenceScheme`, `localSenseClaim`, `sourceOrPracticeBoundary`, `didacticUse`, `head`, `SenseFidelity`, ambiguity notes, counterexamples, and DRR id. For `SenseFidelity`, record the grounds for the equivalence required by CC‑TWIN‑2. Resolve each expression in its intended passage, including the first-use gloss. Which other reading could change what the reader identifies or believes they may do? Show what in the passage rules it out. If it remains possible, revise the wording or keep the Tech designation. A change opens a **DRR**.
 
 **CC‑TWIN‑11 - Tests.**
-Twin entries pass the **Twin Harness** (see F.15): *Head term*, *Kind consistency*, *same value and local meaning*, *Stop-list compliance*, and *First-use gloss*. When a `SchemeSenseCell` is current, the harness also checks the exact cell.
+Apply the [twin-register checks in F.15 §10](https://fpf.tools/F.15:10) to the expressions as readers encounter them. Check the head, kind, named value, local meaning, placement and conditions of reuse. Apply the stop-list and first-use gloss rules above. When a `SchemeSenseCell` is current, check the exact cell.
 

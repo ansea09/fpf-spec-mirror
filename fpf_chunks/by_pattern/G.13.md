@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.13.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
-line_start: 149230
-line_end: 149618
+line_start: 159250
+line_end: 159644
 dependencies:
   - "A.18"
   - "A.19"
@@ -192,19 +192,15 @@ Start with the input required by the receiving method and records from the exter
 
 1. **Recover the required output meaning.** Read the receiving operation’s input definition and conditions. For a G.2 ClaimSheet, this includes the claim, its subject, scope and source support; for a CHR feature, the subject, characteristic, scale, units and observation basis come from G.3/C.16. For a Bridge hint, preserve the two local meanings and the proposed relation for F.9 to examine. Select only the outputs needed by the receiving question.
 2. **Recover what the available source fields denote.** Inspect actual records together with the provider’s definitions for that edition: the counted or described object, population, inclusion rules, units, dates/windows, missing-value conventions and identifiers. Follow a record’s citation to the underlying source when its metadata does not contain the claim or conditions needed. Use the definition to interpret the field. Check how the provider applies it. If more than one reading is supported, determine whether the difference changes the required output. Resolve it through the provider or the source passage when it does. If every supported reading gives the required answer, give that answer with its grounds. A separately commissioned account of exactly what the field means still requires the distinction to be settled.
-3. **Connect each required output to its basis.** Select the source passage or field that supplies the output, or define the operation that derives it. Direct copying requires compatible meanings. A count requires the population, inclusion predicate and identity/equivalence rule; a unit conversion requires a lawful scale conversion; a claim extraction retains the source’s subject, conditions and contrary evidence under G.2. For a semantic correspondence use F.9’s relation construction and its separate receiving-use test. For a measurement use C.16’s measurement model and G.3’s lawful operations. If those methods leave a transformation unspecified, identify the missing operation. A practitioner entrusted with constructing it can develop and justify it using the domain sources, or seek the contribution that requires another supplier.
-4. **Check the transformation at the reach claimed for it.** Use actual records to establish how the published definition applies and to notice conditions the recipe might have omitted. Vary a condition on which the derivation depends. For an answer about a single record, its source and the obtaining mapping can suffice. For a repeatable recipe, establish which records, editions and cases the rule covers and why its transformation preserves the required output there. A disagreement on one in-scope record can expose a fault. A matching value can illustrate the derivation. A general derivation may also be explained through that record. When a recipient must replay a delivered result, retain the source passage, record and relevant value or a reference that retrieves them, together with the derivation actually applied. Missing values support zero, false or a negative claim only where the source meaning and derivation warrant that result.
+3. **Connect each required output to its basis.** What would have to be true for a source value to supply the result directly? Check the definition, units and scope. For a conversion use the lawful scale operation. For a semantic correspondence construct the relation and check the intended use separately under F.9. For a measurement use C.16 and G.3. A claim extraction keeps the subject, conditions and contrary evidence under G.2.
+
+   **For a count, what does one record tell you about one eligible object?** Establish what counts as one object for this question and how to recognise the same or an equivalent object across records. Apply the inclusion rule to the objects in scope. Identify repeated records of the same object and records that cover several objects. Count the distinct qualifying objects established by those records. What could have entered by another path or left no record? Compare the source’s inclusion process with the population definition. Use an independent enumeration, a coverage argument or a bound on omissions. If identity or eligibility is uncertain, use only combinations consistent with the evidence. An exact count requires at least one admissible account and agreement across all of them. A threshold may be settled sooner (G.12:4.2).
+
+   If no conversion is known, hold the supplied fields fixed and vary the source facts they leave open. Different required outputs identify a distinction to recover from another field or source. If the output is determined but its construction is missing, work back from its definition to the terms an available operation can supply (C.39:4.3). If you can develop the missing operation within your remit, justify it from the subject matter. Otherwise identify the contribution you need and seek a supplier. Check each correspondence at the next operation.
+4. **Check the transformation at the reach claimed for it.** Use actual records to establish how the published definition applies and to notice conditions the recipe might have omitted. Vary a condition on which the derivation depends. For an answer about a single record, its source and the obtaining mapping can suffice. For a repeatable recipe, establish which records, editions and cases the rule covers and why its transformation preserves the required output there. A disagreement on one in-scope record can expose a fault. A matching value can illustrate the derivation. Give the derivation for the class of records separately so the next user can apply it to a new input. When a recipient must replay a delivered result, retain the source passage, record and relevant value or a reference that retrieves them, together with the derivation actually applied. Missing values support zero, false or a negative claim only where the source meaning and derivation warrant that result.
 5. **Return the input or identify what prevents obtaining it.** A mapped result carries its source edition, applicable scope and transformation basis. A failed compatibility condition supports rejection of that mapping. An unresolved field definition, relation, measurement procedure or source claim prevents only the outputs that depend on it. Identify what source, observation or method construction could settle the gap and what can already be used. When the receiving contract requires a complete bundle, retain that unmet condition rather than treating a partial mapping as the bundle.
 
-**Worked mapping.** Suppose a review needs the number of distinct research articles in a named collection first published during 2025, and source-grounded ClaimSheets about their methods. The available index supplies records with `work_id`, `year`, `record_type`, a citation and an abstract. In this illustrative provider contract, `year` means first publication year, `work_id` identifies a work across duplicate records, and `record_type = research_article` is the relevant inclusion class.
-
-Filter the collection by year and class, group qualifying records by `work_id` and count the groups. Three records with ids `w1, w1, w2` establish two works in that slice. One further qualifying work outside it raises the lower bound to three. An exact total needs complete coverage or evidence accounting for the remainder. A DHC measurement also requires the C.16 result and C.21 replay basis.
-
-For the ClaimSheets, the citation leads to the article text. The reviewer extracts the method claim with its tested population and conditions under G.2; an abstract that omits those conditions leaves an extraction gap to settle from the article. The count and metadata alone supply no performance claim.
-
-If the provider instead defines `work_id` as a record identifier, the same three values no longer establish two distinct works: obtain an identity rule or source-level matching method before returning the work count.
-
-If `year` records ingestion, search across ingestion years and establish which works were first published in 2025. Keep the same coverage limit. The ingestion field alone dates the records, not the articles.
+[Follow the article count and claim extraction in §6](https://fpf.tools/G.13:6).
 
 ##### G.13:4.3.2 - Publish and use the established recipe
 
@@ -311,6 +307,16 @@ Use `GPatternExtension` blocks with stable **PatternScopeId**s for provider- and
 * Establish source-entity identity through the selected resolution method before docking its external identifiers as aliases. Preserve the basis for identifying two records as one entity, or leave that identity unresolved; publishing an alias does not establish it.
 
 ### G.13:6 - Archetypal grounding
+
+**Worked mapping.** Suppose a review needs the number of distinct research articles in a named collection first published during 2025, and source-grounded ClaimSheets about their methods. The available index supplies records with `work_id`, `year`, `record_type`, a citation and an abstract. In this illustrative provider contract, `year` means first publication year, `work_id` identifies a work across duplicate records, and `record_type = research_article` is the relevant inclusion class.
+
+Filter the collection by year and class, group qualifying records by `work_id` and count the groups. Three qualifying records with `work_id` values `w1, w1, w2` establish two works in that slice. One further qualifying work outside it raises the lower bound to three. An exact total needs complete coverage or evidence accounting for the remainder. A DHC measurement also requires the C.16 result and C.21 replay basis.
+
+For the ClaimSheets, the citation leads to the article text. The reviewer extracts the method claim with its tested population and conditions under G.2; an abstract that omits those conditions leaves an extraction gap to settle from the article. The count and metadata alone supply no performance claim.
+
+If `work_id` instead identifies an index entry, two distinct entries can still describe a single work. Obtain a rule or matching method that identifies the works before returning their count.
+
+If `year` records ingestion, search across ingestion years and establish which works were first published in 2025. Keep the same coverage limit. The ingestion field alone dates the records, not the articles.
 
 **System.** *Software architecture portfolio design.*
 A cache study reports lower latency on a read-only workload. Keep the tactic for investigation. Can the service adopt it when records also change? Cite the index and study editions. In the ClaimSheet retain the workload and tested performance. Use G.3 to type those features. Establish performance under the intended mix of reads and updates or leave that claim open. Include the tactic for deployment with this gap only if the applicable rule permits it and the remaining requirements hold. For a G.5 selection or declaration, give the warranted outcome and its basis. A shipped pack cites the interop surface.

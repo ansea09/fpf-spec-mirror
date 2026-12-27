@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.ARCH.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
-line_start: 114630
-line_end: 115078
+line_start: 124418
+line_end: 124868
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -78,7 +78,7 @@ Use this pattern when a recurring FPF-governed wording problem survives the `F.1
 
 **Failure to recognize.** Subject patterns repeat local wording-recognition tables and teach repair doctrine instead of their own governed object, invariant and first useful move. Readers then lack one stable recovery rule.
 
-**First useful move.** Decide whether `F.19` and compact `E.10` routing can close the wording, whether a subject rule already defines or tests the recovered claim, or whether one shared applicability row is needed. Add that row only for recurring subject distinctions, a stable recovery shape and a useful reader result that no existing rule supplies; §1 gives its content and §6 its admission criterion. Cite a PatternID to locate its rule, and identify an exact `ClaimGraph` only when the receiving use depends on that identity.
+**First useful move.** Decide whether `F.19` and compact `E.10` routing can close the wording, whether a subject rule already defines or tests the recovered claim, or whether one shared applicability row is needed. Section 1 gives the content of a row. Section 6 separates the need for the row from the choice of a pattern for a recurring recovery Method. Cite a PatternID to locate its rule, and identify an exact `ClaimGraph` only when the receiving use depends on that identity.
 
 | Wording | Applicable result | Grounded distinction in this near-miss |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ The patterns divide the work as follows.
 1. The author applies `F.19` to the whole span and uses the compact `E.10` cues to locate an FPF-governed wording use. Close it locally when the object and predicate are recoverable; otherwise select the defining or testing rule, controlled precision-reduction pattern, durable-name application, or fail-closed non-use disposition.
 2. The `E.10.ARCH` text contains the shared recovery algorithm and the `WordingUseRestorationApplicabilityTable`.
 3. The author applies the bounded entry, realization pattern, or direct subject rule selected through `E.10:0.2a` and the applicability table below. The selected content unpacks the wording for one named `semanticArea` and its `ontologicalNeighborhood`. Use `A.6.P.WMR` after generic relation recovery only when one Method and Work boundary claim remains hidden; use `A.6.RCD` only after exact participants are recovered and no current direct relation or already admitted local relation-bearing claim closes the receiving claim.
-4. Add an applicability row, and a realization pattern only if needed, when repeated FPF-governed wording hides a stable primary-EntityOfConcern use field set, a stable recovery shape, and a useful remaining reader use that no existing subject pattern carries.
+4. Apply §6 to the applicability row when repeated FPF-governed wording hides a stable primary-EntityOfConcern use field set, a stable recovery shape, and a useful remaining reader use that calls for shared guidance. Decide separately which pattern teaches the recovery Method.
 5. `E.8` defines pattern-form and placement requirements for wording such as `pattern nest`, and requires authoring prose that uses `ontologicalNeighborhood` to expose the relevant `semanticAreaBaseConcept`, `semanticArea`, and `semanticAreaSenseFamily` rather than treating neighborhood as the semantic unit.
 6. When reviewing a revised pattern under `E.19`, follow the reader from the ambiguous phrase to the rule that resolves it. Check that the revision still takes the reader there. If two instructions give different first actions for the same uncertainty, establish which rule governs that use and revise the conflicting instruction.
 
@@ -169,7 +169,7 @@ For the non-claim-bearing case, use the kind named by value or plain `topic` or 
 - `A.6.3`, its retained `entityOfConcernRef`-preserving specializations, and `A.6.4` carry preservation or retargeting of the EntityOfConcern across episteme morphisms.
 - When an evidence, assurance, gate, work, decision, architecture, characteristic, mathematical-lens, or project-side claim is already recoverable, use the rule that defines or constrains that exact claim or its admissible-use boundary.
 
-This selected-family case is the standing example for recurring hidden-field architecture. When a new hidden-field family recurs, do not add local warning prose to every pattern. Use an existing defining or testing rule when one fits, add one applicability row when shared recovery is needed, and justify a new realization pattern only when the hidden field set, recovery apparatus, and remaining reader use recur across FPF-governed texts.
+This selected-family case is the standing example for recurring hidden-field architecture. When a new hidden-field family recurs, do not add local warning prose to every pattern. Use an existing defining or testing rule when one fits, add one applicability row when shared recovery is needed, and use §6 to locate the pattern for any independently chosen recovery Method.
 
 #### E.10.ARCH:2.2 - Ontic-Level and Facet-Level Restoration Distribution
 
@@ -195,7 +195,7 @@ If `A.22`, `A.19`, `C.30`, `A.3.4`, `C.2.1`, or another pattern already contains
 
 Use a facet-level restoration pattern only when one recurring facet cuts across several ontics or subject patterns and has its own stable ambiguity. Function-like wording under `A.6.F` is the standing example: function wording may point to transformation behavior, performed-work action or another actor-side claim under an exact direct governor, a separately typed architecture or other influence source under its exact relation, mathematical function, module allocation, capability, quality, role, work, method, evidence, assurance, gate, or decision. That facet is too broad to duplicate inside every ontic-level restoration pattern and too specific to leave as ordinary prose.
 
-Do not create one precision-restoration pattern per relation-participant meaning or declaration-local SlotKind. A separate restoration pattern is justified only when the same ambiguity recurs across several patterns, changes the selected FPF kind or direct relation use, and would otherwise force repeated first-stage repair prose. Otherwise use the rule that defines the direct relation and apply `A.6.5` only when reusable declaration is current.
+Use the defining rule for a direct relation and apply `A.6.5` when reusable declaration is current. A change of participant meaning or declaration-local SlotKind can leave that Method intact. Where the same ambiguity changes the selected FPF kind or relation use across patterns, consider a shared row under §6. Does the reader need to choose a Method for recovering the distinction as a whole?
 
 When both an ontic-level restoration pattern and a facet restoration pattern are applicable, apply them by recovered question, not by word order. The ontic-level pattern asks which candidate subject, governed objects, core and neighboring direct relations, and subject patterns are current. The facet pattern asks how the overloaded facet word is assigned after that recovery. For example, transformation wording that includes `function`, `functional`, or `functioning` may use a transformation-ontic restoration pattern to recover `U.Transformation`, `TransformationFlowStructure`, its exact participants and direct relations, or `FunctioningRef?`; detailed function-kind discrimination remains with `A.6.F`.
 
@@ -238,7 +238,7 @@ Use this five-step object-preserving order only for the ontology question that r
 
 Perform a terminology-source audit only when source ontology can change the governed object, direct relation kind, participant meaning, actual participant kind, declaration-local `SlotSpec`, assertion-side participant designation, exact use, admissible use, or the defining or testing rule selected for the claim. Stable ordinary prose remains ordinary. A source tuple or argument place remains representation-side until an explicit correspondence to a declared `SlotSpec` is current.
 
-For unclear collective-work or methodology wording, use E.10:0.2c.7 for result, output, outcome or work product; :0.2c.7a for goal, purpose or Method concern; and :0.2c.13a for contribution. A.6.P recovers the predicate and participants; C.2.P handles an unresolved source/content/use distinction. Continue under the rule for that claim, including the conditional Method/Work branch below. Preserve clear ordinary or locally defined uses. Missing facts and an absent defining rule are different stops. Add a new restoration pattern only if §6 identifies a recurring question the existing methods do not answer.
+For unclear collective-work or methodology wording, use E.10:0.2c.7 for result, output, outcome or work product; :0.2c.7a for goal, purpose or Method concern; and :0.2c.13a for contribution. A.6.P recovers the predicate and participants; C.2.P handles an unresolved source/content/use distinction. Continue under the rule for that claim, including the conditional Method/Work branch below. Preserve clear ordinary or locally defined uses. Missing facts and an absent defining rule are different stops. For a recurring restoration Method, use §6 to locate or develop its full pattern.
 
 #### E.10.ARCH:3.1 - Method, work, and P2W claim-rule constellation in wording restoration
 
@@ -315,6 +315,8 @@ Add or retain a `WordingUseRestorationApplicabilityRow` when it meets all these 
 - no existing subject pattern carries the row without duplicating repair-only doctrine inside subject patterns.
 
 Use an existing subject pattern when it already supplies the rule and practical guidance needed for the recovered object or claim. Record its PatternID as `subjectPatternLocator` and state what the rule defines, constrains or tests.
+
+**Does the recovery Method need its own pattern?** The criteria above concern a shared table entry. Apply [E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5) to the work a reader selects. If a practitioner can recognise a recurring ambiguity and choose a distinct way to resolve it, teach the whole Method in its own pattern. Reuse or complete one that already covers this job. That choice can arise even when every operation is known, the combination is explained and no text has to be repeated. A row can direct readers to that pattern. If only the application of a known rule is at issue, show how to find and apply that rule.
 
 Extract material from a subject pattern when it consists solely of wording-recognition lists, false-friend rows, anti-umbrella prose, or repair fields that must run before the subject pattern can state its own invariant. Leave a narrow first-use cue or subject-pattern relation in the subject pattern.
 
@@ -399,8 +401,8 @@ Using `E.10.ARCH` creates none of those objects; the author returns to the rules
 | --- | --- |
 | `CC-E10ARCH-1` | `E.10` remains the compact trigger-and-applicability description; the rule content located at `E.10.ARCH` states the shared algorithm and applicability-row architecture. |
 | `CC-E10ARCH-2` | The shared row identifies recurring wording, the question it can hide and the rule for resolving it. The applied repair identifies the object, claim and grounds, `subjectPatternLocator`, revised wording and surviving reader use. Optional declaration, designation, reference, publication, and representation fields appear only when current. A negative boundary appears only when independent local evidence makes the exact rival reading plausible to the intended reader and deleting it changes use. Ordinary engineers are not required to fill the row. |
-| `CC-E10ARCH-3` | Direct known cases bypass restoration. The installed-bearing report, C.29 graph edge, reusable `ParticipantSlot`, and source-word `input` cases preserve direct relation, assertion, declaration, actual participant, representation, method/work/transformation/result, and subject-pattern boundaries. |
-| `CC-E10ARCH-4` | A new realization pattern is added only when no existing defining or constraining rule and subject-pattern guidance supply the stable recovery shape without duplicating repair-only doctrine. |
+| `CC-E10ARCH-3` | Direct known cases bypass restoration. Where a reading is in question, establish what the wording designates. Distinguish the relation from an assertion about it, a declared place from its actual participant, and a representation from the Method, Work, transformation or result represented. Apply the pattern that governs the recovered subject. |
+| `CC-E10ARCH-4` | The choice of a realization pattern follows the recurring recovery Method (§6). A full pattern teaches each independently selected Method. A shared applicability row meets the separate criteria in §6. |
 | `CC-E10ARCH-5` | Each subject description keeps its primary `EntityOfConcern` and first useful move central and retains only thin first-use cues to precision restoration when wording is hidden. A guard about description or publication use appears only under the `F.19` plausible-intended-reader test and stays with the exact rule whose use it changes; it does not become the subject Solution. |
 | `CC-E10ARCH-6` | Keep ordinary reading instructions ordinary. Use C.2.P for an unresolved source, publication or use distinction and the direct evaluation pattern only when that evaluation claim is current. |
 | `CC-E10ARCH-6a` | Under §2.1 distinguish the identified EntityOfConcern, declaration-local `EntityOfConcernSlot`, references and designations. For `publicationUnitPrimaryEntityOfConcern` apply the test in C.2.P §4.2.1. Keep E.17.AUD.OOTD's local `publicationUnitPrimarySubject` distinct. Neither designation adds a constitution participant. Use the defining rules for other claims and F.18 for durable naming after recovery. |

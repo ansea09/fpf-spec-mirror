@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.PFR.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
-line_start: 107906
-line_end: 108380
+line_start: 117618
+line_end: 118094
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -303,6 +303,8 @@ Compatibility is pairwise, not a candidate property. Every overlapping establish
 Candidate axes, pairs, conflicts, and receiving-edition distinctions enter the analysis only under that same effect test.
 
 The temporal partition is maximal and non-overlapping under the selected policy and this candidate set. A no-time-dependence policy yields one atemporal cell. Changes to scope, temporal policy, candidate inclusion, or applicability reopen only the assertions and cells whose disposition, use, requested family or grounds can change.
+
+**Where can the answer change?** For finitely many changes, mark the start and end of the period in question and every time a relevant condition, basis or rule takes effect, changes or expires. Examine each intervening period and the boundary instants themselves. An ending and a beginning at the same time can leave a gap or an overlap there. Join adjacent pieces wherever the same applicability, grounds and required answers hold throughout and the policy permits it. If a condition can vary within a piece, establish the result across that variation or refine the division. A reading at a single instant settles only what it represents.
 
 Apply conflict precedence, then exactly one disposition in each cell:
 

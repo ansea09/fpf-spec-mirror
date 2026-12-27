@@ -6,12 +6,12 @@ section_id: "A.2.7:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:10 — SoTA-Echoing"
-line_start: 8943
-line_end: 8954
+line_start: 9231
+line_end: 9242
 dependencies:
   - "A.2"
   - "A.2.1"

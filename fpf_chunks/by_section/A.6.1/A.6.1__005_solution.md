@@ -6,12 +6,12 @@ section_id: "A.6.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:4 — Solution"
-line_start: 18647
-line_end: 18952
+line_start: 19501
+line_end: 19824
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -83,7 +83,7 @@ Use this early object-and-relation guide:
 | mechanism description | A C.2.1 episteme about the `U.Mechanism` episteme when such meta-description is needed. |
 | mechanism publication | An E.24.PUB use that presents the episteme without changing its identity. |
 
-A machine part does not become `U.Mechanism` by being called a mechanism. For example, a pump assembly remains a `U.System`; this pattern defines or constrains a reusable operation declaration to which a realizing entity may be related while retaining its direct kind.
+A part that performs an operation retains its own kind. [Which description could several evaluations reuse?](https://fpf.tools/A.6.1:5.7)
 
 #### A.6.1:4.2 - State mechanism content
 
@@ -150,6 +150,10 @@ A.6.5 SlotSpecs declare participant meanings only inside a `RelationSignature` f
 
 Keep neighboring facts outside mechanism identity-bearing content. Cite an F.9 Bridge only when two `SchemeSenseCell` values are being related across semantic contexts and its predicate obtains. Cite an actual application binding only when the downstream claim asserts which value the application used or returned. Evaluation, subject participation, evidence use, and realization each require their own obtaining predicate.
 
+**What does each call determine?** When laws constrain several values together, fix what is supplied, impose all the laws and find which assignments of values remain. Check that some assignment exists. To claim that the laws determine a particular result, the result must be defined and the same in every such assignment. Other values may still vary. A rule that chooses among possible results needs its own grounds. The order of equations alone supplies no such rule. [What does a connection determine?](https://fpf.tools/A.6.1:5.1)
+
+When a bound depends on argument values, retain each bound with its conditions. For several operations check which values can arise together, including dependencies on earlier results. For additive costs sum the applicable bounds along each possible execution. A common allowance covering all those sums suffices. To prove that less cannot suffice, establish attainable costs or costs approaching the limit. [How much comparison time should we allow?](https://fpf.tools/A.6.1:5.3)
+
 A new neighboring occurrence or binding does not change `U.Mechanism` identity unless it reveals changed semantic content.
 
 A stable designator can refer to a mechanism episteme; file path, publication state, release label, and layout do not enter episteme identity merely because a tool stores them beside the content.
@@ -180,9 +184,9 @@ Third, choose the reliance branch from the consequence of the proposed use:
 
 A.6.1 `AdmissibilityConditions` decide whether the proposed operation application is admitted. Its actual application and bindings remain under A.6.1, while dated Work remains under A.15.1; the Bridge, bounded-use claim, and reliance result retain only their own predicates and results.
 
-For example, let `BridgeDoseTerms-7` be the obtaining F.9 Bridge between cells `WardDoseValueCell` and `ProtocolDoseValueCell` under its `BridgePredicateProfile`. The separate C.2.1 claim for reusing the protocol mechanism in the ward-to-protocol prescribing direction is negative because the use rule cannot meet the ward's zero tolerance for changing the dose unit or scale. That reuse stops before reliance.
+Stop before reliance when the correspondence fails for the intended use or direction, or when the loss exceeds the tolerance. [Can the Bridge hold while this use fails?](https://fpf.tools/A.6.1:5.2)
 
-It also stops when the bounded-use claim is absent, when A.10 does not return `RelianceDisposition=pass` for an ordinary bounded use, or, when an actual named assurance claim is current, when B.3 has no `AssuranceResult` for the same use with `disposition=supported-for-use`.
+Stop also when the bounded-use claim is absent or negative, when A.10 does not return `RelianceDisposition=pass` for an ordinary bounded use, or, when an actual named assurance claim is current, when B.3 has no `AssuranceResult` for the same use with `disposition=supported-for-use`.
 
 None of those outcomes makes the Bridge cease to obtain or makes an operation application admitted or actual.
 
@@ -197,6 +201,8 @@ Use A.19 and the applicable measurement and scale patterns for numeric compariso
 #### A.6.1:4.4 - Separate laws, admission, evaluation, and evidence
 
 `LawSet` states regularities of the declared operations. `AdmissibilityConditions` decide whether one proposed application may proceed under current values and declared conditions. If a mechanism uses `admit`, `degrade`, or `abstain`, those are declared application dispositions with declared effects; they are not automatically the operation's result algebra.
+
+**Does admission depend on what happened earlier?** Hold the proposed arguments fixed. Vary the preceding operations and their outcomes within the claimed scope. If the next call is admissible in one history and barred in another, put the decisive prior condition in the admission rule and state how the realizer can establish it in time. If a condition restricts the joint behavior of calls already admitted, state the law over those calls. When the participant who must act cannot tell which choice to make, [check the exchange among participants](https://fpf.tools/A.6.S:4.1).
 
 A recognition-evaluation operation declares the finite result-value domain `true | false | unknown`. It returns `true` when its governed bound argument values determine that the candidate satisfies the selected world-side criterion, `false` when they determine that the candidate fails it, and `unknown` when missing evidence or an unavailable dependency prevents either determination. Here `unknown` means that the governed values determined neither satisfaction nor failure; the application may still be admitted and occur. Candidate status and any receiving-work disposition remain separately governed.
 
@@ -217,7 +223,7 @@ During application P of declared operation O, value V is bound under argument de
 Application P returns value R under result declaration r.
 ```
 
-An application is an occurrence of the `ApplicationPredicate` declared for operation O. Its declaration supplies the identity and extent rules, including the relevant application locus and boundary: for example, one physical cycle, one calculation invocation from call to return, or one comparison act from selected operands to returned judgment. Use the domain facts that delimit the application.
+An application is an occurrence of the `ApplicationPredicate` declared for operation O. Use the declared identity and extent rules and the domain facts that delimit the application. Identify where it occurs, what starts it, what counts as its end if it terminates and how to distinguish another application, including one that overlaps it. [When does the evaluation end?](https://fpf.tools/A.6.1:5.7)
 
 The phrase *operation application* admits no universal application relation kind or work record. A trace identifier may designate the occurrence, but storage convention alone supplies no identity rule.
 
@@ -243,7 +249,7 @@ Which candidates did the team need to consider? Recover the requirement or the o
 
 If the candidate reached the comparison, check whether the results justify its exclusion under the rule applied there. To explain a past rejection, establish what led to it at the time. A valid reason discovered later can justify a new decision. If the candidate never reached the comparison, check how the proposals were generated, filtered and passed on.
 
-To find out whether an omission mattered, reconstruct the answer with and without the candidate under the original conditions, where the evidence allows. Could both calculations give the reported answer? If so, seek evidence of the inputs actually used (§5.3). Check the actual return before attributing the reported set to this invocation. A service could have supplied an earlier set after the call failed.
+To find out whether an omission mattered, reconstruct the answer with and without the candidate under the original conditions, where the evidence allows. Could both calculations give the reported answer? If so, seek evidence of the inputs actually used (§5.3). Check the actual return before attributing the reported set to this invocation. Trace the origin of a reused result as well as the current application.
 
 **Who made each choice?** The designer may have fixed the rule, a service may have applied it and another participant may have chosen among the returned options. At each choice, identify what the participant could still vary. If a service had already narrowed the list, who set that filter? Look for the instruction or setting in force and what that participant actually did with the result while the choice was open. When attributing a revision, recover the developer’s first proposal and what the developer had already received. Helping a developer locate the omission can change which discovery you can credit to that developer (C.39.QR §4.6).
 
@@ -265,6 +271,10 @@ The relation has these positions when typed reuse needs them:
 | derived realization extent | temporal interval | The maximal continuous interval over which the realization predicate obtains; this is an identity contribution, not a writable participant. |
 
 Within the stated scope and interval the realizing entity must provide the declared operations, enforce the admission rule on proposed uses and preserve the laws on admitted uses. Together these conditions establish realization. Check also the proposals the rule excludes. A correct result on every admissible input can conceal an invalid admission.
+
+**What can a test distinguish?** Start from [the behavior expected in use](https://fpf.tools/SYSE.2:4.0). Find a change of conditions that should change admission or a required effect. Also vary what should leave the effect unchanged. Reproduce the conditions and compare what the proposed realizer actually permits and produces. One counterexample within scope can refute realization. Passing the selected tests warrants a general conclusion only with grounds covering the remaining uses.
+
+If an operation temporarily changes which actions are possible, follow what happens within its scope and what resumes outside it. Which actions or resources must cease to be available on exit? Which earlier choices must survive? Check early exits and work passed on for later execution. When a returned value can cause further work, establish which conditions apply when that work actually runs. [What could a deferred comparison change?](https://fpf.tools/A.6.1:5.3)
 
 A refined mechanism declaration may narrow Applicability or strengthen laws or admission conditions only with the preserved and changed semantic content stated explicitly. The realizing entity realizes the mechanism episteme named in the relation. Any refinement or edition relation is a separate claim under its direct predicate.
 
@@ -292,6 +302,8 @@ One project concern can need several linked values. Recover each by its working 
 
 A MethodDescription may cite a mechanism without selecting a Method. For a selection, check the actual result binding under the declared rule. An operation taking or returning a `U.Method` must respect its declared argument or result meaning. In A.19.SelectorMechanism §4.1 a completed `Select` returns a **set** in `SelectionSlot`. On abstention there is no such binding. Check for a single member before reporting a sole choice. To tell which Method anyone used, follow the choice into the work. A direct constraint relation can separately constrain the Method.
 
+**Who narrowed the choice?** Work back from the options the performer could see and use in time. Compare them with what the operation returned, what it received and what the job required it to consider. At each difference, recover who applied which rule or what prevented delivery. Under a fixed strict partial order, removing a dominated option leaves the Pareto front of a finite list unchanged. Anything it dominated is also dominated by an option that dominates it. Would that exclusion still hold if the alternative that displaced it became unavailable? [Recover the grounds for the earlier exclusions](https://fpf.tools/C.18:4.4.1) before recalculating the front. Check which options actually entered each comparison. The performer may have reused a previous result.
+
 Planned assignment and actual `enactsMethod` remain separate claims. For a dated Work that uses the application, apply the A.13/A.15.1 conditions and conditional same-assignment F.6 in §4.5. Add resource use, affected referents, continuity and consequences only when asserted and independently established.
 
 #### A.6.1:4.8 - State comparison claims among mechanism declarations
@@ -308,6 +320,12 @@ These rows test declaration content; they do not admit a relation kind or occurr
 
 If the declarations serve as models of possible applications, a strengthened condition can leave no admissible application at all. For model refinement, establish a feasible application of the later declaration and why each application it admits satisfies the earlier assertions under the selected interpretation. Which answer to the practitioner's question does the changed condition exclude? It may exclude a binding while leaving all answers to that question available. The distinction matters when deciding what the declared mechanism can still be used for. See B.5.MR:4.2.
 
+**Can a client still get the required result?** Start from the jobs the replacement must serve. Which inputs can the client still choose and supply in time? For each, apply the revised admission conditions and follow the possible returns through the receiving work. Include abstention or no reply by the deadline where possible. Another input might recover a lost result, yet require a fact the client will learn only after making the request.
+
+When the job requires an admitted request followed by one choice, group situations by what the client can tell before the request. Try one input per group, available and admitted throughout it. At the next decision, group the histories possible under that assignment again by what the client can tell then, including any reply. The client may have lost earlier information. [Find one way to continue successfully in each new group](https://fpf.tools/C.43:4.3). If any group has none, reconsider the initial inputs together. A different request can change both the reply and what the client can do next. For finite lists, try the possible assignments of inputs to groups. This covers every rule using only the information available at the first choice. A successful assignment and its continuations give the client a rule for both choices. If the job allows a request to be refused and a refusal can help the client, include the requests allowed to elicit it and test what the client could do with each possible reply or silence. [What could the machinist still ask for?](https://fpf.tools/A.6.1:5.3)
+
+A separate promise to honour every earlier call requires checking each call as made ([A.6 §4.7](https://fpf.tools/A.6:4.7)). Finding another way to get the result can support a change of service even when an earlier call would fail.
+
 If the corpus already admits the comparison relation, use its direct pattern. If one case-specific comparison claim is enough, use A.6.RCD disposition 2 only after its claim subject, constructor, endpoint facts, and preservation facts are recoverable; otherwise preserve the applicable A.6.RCD result, distinguishing missing case information from a missing governor or derivation substrate and from a factually unsupported claim.
 
 When the same predicate must be reused across cases, apply A.6.RCD's reusable predicate-definition branch.
@@ -316,11 +334,11 @@ If a downstream use instead needs comparison occurrences with their own identity
 
 In every branch, identify the endpoint mechanism epistemes, their effective `ReferenceScheme` values, claim scope, comparison predicate, and preserved and changed semantic content. Changed C.2.1 identity discriminators identify another episteme. If historical continuation matters to the comparison or receiving use, test the separate `EpistemeEditionRelation(earlierMechanismEpisteme, laterMechanismEpisteme)` under C.2.1. The two endpoint epistemes remain distinct participants; refinement, extension, equivalence, a shared name, or a later date establishes neither that relation nor one continuing episteme.
 
-**Continuing revision and replacement contrast.** `FixtureSelectionMechanism-R2` has changed claim content relative to `FixtureSelectionMechanism-R1`, so it is another episteme whose declaration content qualifies it as a mechanism. In the continuing branch, the source use and continuity rule identify which claim, EntityOfConcern and scheme features must be preserved or may change; the case facts satisfy that rule. Revision Work, Method, provenance and change facts can support this test. The obtaining `EpistemeEditionRelation(FixtureSelectionMechanism-R1, FixtureSelectionMechanism-R2)` lets G.11 follow the lineage.
+A change to the declaration raises two independent questions. What can the new declaration still provide under the comparison above? Does it continue the earlier declaration under [§4.11](https://fpf.tools/A.6.1:4.11)?
 
-A proposed application or realization of R2 must satisfy R2's own laws, admission conditions and applicability; an R1 realization supplies no automatic R2 result. Existing claims pinned to R1 keep their referent, and only uses affected by the proposed change require reconsideration.
+Check each new application or realization against the declaration actually claimed. Earlier evaluations help where their conditions and tested predicates still hold.
 
-In the replacement branch, `FixtureSelectionMechanism-Alt1` has another C.2.1 identity and no obtaining edition relation to R1. Assess Alt1 under its own applicability and comparison predicate; neither R1 currentness nor realization transfers merely from the replacement.
+A replacement may serve the intended use even when historical continuity fails. [Compare both decisions](https://fpf.tools/A.6.1:5.3).
 
 `transport` is not a generic A.6.1 mechanism relation. If the current question is cross-context `SchemeSenseCell` correspondence, identify the two F.17 cells, test the direct F.9 predicate, and cite a Bridge only when it obtains; infer neither mechanism identity nor equivalence from it. A changed effective reference scheme identifies another episteme; changed `CHR:ReferencePlane` or model-use organization requires its subject pattern. Compare mechanism content only after those endpoints and relations have been recovered.
 

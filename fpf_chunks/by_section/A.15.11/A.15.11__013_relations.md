@@ -6,12 +6,12 @@ section_id: "A.15.11:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__013_relations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:12 — Relations"
-line_start: 35896
-line_end: 35906
+line_start: 37395
+line_end: 37405
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -20,6 +20,9 @@ dependencies:
   - "C.11.DUA"
   - "C.40"
   - "C.40.CD"
+  - "C.43"
+  - "C.44"
+  - "C.45"
   - "E.11"
   - "E.23.CAE"
   - "E.23.CDI"

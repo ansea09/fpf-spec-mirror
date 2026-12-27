@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.0.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
-line_start: 53442
-line_end: 53676
+line_start: 55676
+line_end: 55914
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -104,7 +104,11 @@ Identify the question from what the inquiry asks someone to explain:
 
 Resolve the terms against their intended referents and interpretation. These three elements identify the question together. A change of wording, notation or publication preserves it when those elements retain their meaning. Two questions differ when a change in any element changes what an explanation must answer. A list of rival hypotheses helps compare answers; it need not exhaust the possible answers and does not identify the question by itself.
 
-When an observed case motivates the inquiry, recover the explanatory demand from the commission. The reporter of a delay, the service that sets the question and the team that will use the answer may differ. One trace could prompt questions about a delay in one job, the service’s reported delay or a pattern across workloads. When you may choose the scope, vary a condition the trace held fixed. Would an explanation adequate for this trace answer the commissioned question? Use the consequential distinction to bound the prompt. C.39.SA:4 develops this choice when the relevant composition scales or model distinctions are unclear.
+**What did the report leave unexplained?** Recover the demand from the person or practice commissioning the inquiry. The reporter and the eventual user may be different people. Hold the reported result fixed. Could the underlying work have gone differently? Hold the work fixed. Could selection or measurement have produced a different report? Explanations of the work, of what was reported and of a recurring pattern across occasions can require different grounds.
+
+For a forecast, recover the proposal and conditions it concerned. Did reporting it change the plan ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? A difference between forecast and outcome can arise even if the forecast was sound for the original proposal. Decide whether to explain the predicted consequence, the revision or what actually followed. Keep their connection when that is what the inquiry asks about.
+
+When you may choose the scope, vary a condition the initiating observation held fixed. Would an explanation adequate for one occurrence still answer the commissioned question? Use C.39.SA:4 when the relevant composition scales or model distinctions are unclear.
 
 Distinguish making an existing condition explicit from changing that condition. Use the earlier expression and its recoverable context to establish which happened. If a table drops an essential condition, first restore the damaged expression. When the earlier question cannot be recovered, leave its continuity unresolved; do not carry an earlier answer across the gap as an answer to the new formulation.
 

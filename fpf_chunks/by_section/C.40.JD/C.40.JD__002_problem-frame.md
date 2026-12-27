@@ -6,15 +6,16 @@ section_id: "C.40.JD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:1 — Problem frame"
-line_start: 98772
-line_end: 98777
+line_start: 106408
+line_end: 106413
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
+  - "C.32.MWA.TR"
   - "C.39"
   - "C.40.CD"
   - "C.40.CU"
@@ -26,7 +27,7 @@ keywords:
 
 ### C.40.JD:1 - Problem frame
 
-Use this Method when obtaining a worthwhile result requires coupled changes in a way of doing, its performer or holder, and the conditions that make performance possible. The difficulty can be a good Method that cannot be enacted locally, capable help that bypasses the intended learning, or learning that produces an operation current work cannot use. The result is a jointly workable construction with separate claims for delivery, acquired capability and provision.
+Use this Method when changing how work is done changes what someone must learn or what the workplace must provide. You may have a good method that nobody can use here, expert help that takes over the judgement someone needs to learn, or training for a decision the workplace never lets the learner make. Work out what to change together and how to tell what each change achieved.
 
 An already adequate way, capable holder and sufficient provision can be used directly. A simple request for help belongs with the applicable implementation-support practice or the supplier. This Method does not make every supported episode open-ended development; C.40.OD governs that larger claim.
 

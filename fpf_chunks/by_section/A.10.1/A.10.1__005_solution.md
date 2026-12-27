@@ -6,12 +6,12 @@ section_id: "A.10.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:4 — Solution"
-line_start: 29704
-line_end: 29848
+line_start: 30993
+line_end: 31145
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -26,12 +26,14 @@ keywords:
 
 ### A.10.1:4 - Solution
 
+*Which claim changed? Where was it actually used? What did it let us consider or exclude? Which other premises changed with it? What still follows, on what grounds, and for whom? Where can we stop?*
+
 Use the outline in 4.1 to locate the current move; sections 4.2–4.7 give its comparison criteria, fields, and stop conditions.
 
 #### A.10.1:4.1 - Perform the Nine-Step Move
 
 1. **Start from the changed source, not a presumed receiver.** Name the predecessor and later or replacement source epistemes, the claim set whose change may matter, and the present question that bounds the search. Leave source identity, edition continuity, access, or applicability unresolved when the required fact is missing.
-2. **Compare what receivers can rely on (§4.2).** Where meaning, applicability and all conditions of reliance remain compatible, finish with any needed reference repair. Identify any gap that prevents comparison and the reliance it limits. Follow material differences even if the wording is unchanged.
+2. **Compare what receivers can rely on (§4.2).** Check what publication itself requires, who must act and by when. Attend to obligations that fall due even while the comparison continues. Where meaning, applicability and all conditions of reliance remain compatible, correcting a reference may be all that remains. Identify any gap that prevents comparison and the reliance it limits. Follow material differences even if the wording is unchanged.
 3. **Bound the receiving uses.** State which uses count for the question. If the question concerns named uses, identify them. If you rely on a list to cover a wider frame, establish what makes it complete for that frame. Use the search-frame fields in 4.3 when some uses must still be found.
 4. **State discovery coverage where you search.** Name the source identifiers, aliases and claim addresses used, the included surfaces, the source-outward and receiver-oriented routes, and any material gap in coverage.
 5. **Inspect candidate receiving uses.** Start with the identified uses. Where others must be found, use search, citations, lineage, traces, indexes or relevant practitioners’ knowledge. Inspect the receiving content and identify the premise, evidence use, operation argument, specification, decision basis or other direct relation through which it used the claim.
@@ -42,7 +44,7 @@ Use the outline in 4.1 to locate the current move; sections 4.2–4.7 give its c
 8. **Supply a common account when a receiver needs it.** A sufficient direct subject result can finish the use. If another receiving question needs an overview, cite the independently governed results and summarize only the consequences it needs. That summary neither replaces those results nor changes `A.10 RelianceDisposition`.
 9. **Stop at the completed receiving answer.** Apply the branch conditions in 4.7. Preserve the coverage and direct-use basis needed for the conclusion returned, including material gaps. Name a next actor or reopen observation when the receiving use needs that continuation. An unresolved independent branch need not delay a completed one.
 
-The numbered outline presents the information dependencies of the Method. Discovery, source recovery, subject inquiry and communication may overlap; the numbering alone establishes neither a lifecycle nor a sequence of dated Work. An A.22.CGUS claim additionally requires its independently identified structure and admission conditions.
+The steps show which answers you need for each decision. You can recover sources, search for further uses and examine known ones at the same time. A finding can be ready for an authorised recipient while other branches remain open. Say which part still needs checking.
 
 #### A.10.1:4.2 - Compare the Source at Claim Size
 
@@ -60,7 +62,7 @@ Treat a difference as material here only when it can alter a receiving action, r
 
 Wording can change without meaning changing; one word can also reverse an obligation. A text diff is a locator, not the semantic verdict.
 
-If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Search across uses only if a reliance condition could change, including access, integrity or permission to use the carrier.
+If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Check who must be notified and what, if anything, they must confirm. Search for additional uses only where access, integrity, permission or another condition of reliance could change.
 
 #### A.10.1:4.3 - Bound the Search Frame and Make Coverage Reproducible
 
@@ -79,11 +81,11 @@ These fields apply when affected-use discovery is selected. Set the frame before
 Coverage is adequate only relative to that frame. Use complementary routes:
 
 - **Source-outward discovery** starts from source identifiers, aliases, citations, backlinks, provenance, data or model lineage, declared traces and transformations, using claim addresses where they help locate the relevant content.
-- **Receiver-oriented discovery** inspects the included receiving families for the same or an equivalent premise, limit, parameter, assumption, evidence use, or decision basis, even when the source identifier is absent.
+- **Receiver-oriented discovery** inspects the included receiving families for the same or an equivalent premise, limit, parameter, assumption, evidence use, or decision basis, even when the source identifier is absent. Include decisions about what to admit for consideration. A rejected input can leave no trace among the accepted results.
 
-One justified complete index may cover both directions. Otherwise state both routes and their limits.
+One inspection can do both jobs. Show how it covers the sources and receiving uses in scope, including uses without a citation. If you rely on an index, establish what it includes, how current it is and whether your query can recover those uses.
 
-For every surface, record the query or inspection basis, the source identifiers and aliases used, the date or source value inspected when it matters, and the result or gap. An unsearched, inaccessible, stale, unindexed, or identity-ambiguous surface is a discovery-coverage gap. For an uninspected surface, use occurrence remains unknown; absence from the returned search results establishes neither no use nor no impact.
+For each place searched, give the basis for inspection, any identifiers and aliases used, the date or version where it matters, and what you found. What could you have missed? Account for gaps in access, identification, indexing or currency. Say how you covered the material by other means, if you did. A full inspection can settle the question even without an index. For any remaining gap state which conclusion it limits. An empty result cannot settle whether there are uses outside the coverage established.
 
 #### A.10.1:4.4 - Confirm Direct Reliance Before Following Reach
 
@@ -99,7 +101,13 @@ These dispositions classify direct use. A result can rely on a changed premise a
 
 A citation, a present or missing trace, storage, indexing, carrier co-location, succession, ownership, declared dependency, graph reachability, or a shared keyword does not establish `depends`. A missing trace may be a discovery or coverage gap; it is not impact and it does not prove no impact. Conversely, an undeclared use can `depend` when the receiving content uses an equivalent premise.
 
-Follow the direct uses to the result the recipient relies on. Establish which premises changed in the applicable edition and how the receiving rule uses them together. Replace the affected premises in that rule and derive what it now supports. Two grounds can independently suffice for the same decision. If the edition withdraws both, keeping either old ground in a one-at-a-time comparison would conceal the change. If one valid ground remains, the decision may stand while its justification needs revision. Follow the consequences through later uses as far as they can change a required result, its conditions, its grounds or the action it permits.
+Follow the direct uses to the result the recipient relies on. Establish which premises changed in the applicable edition and how the receiving rule uses them together. Replace the affected premises in that rule and derive what it now supports. Trace apparently separate grounds back to any premise they share. Two grounds can each suffice for the same decision. If the edition withdraws both, keeping either old ground in a one-at-a-time comparison would conceal the change. If one valid ground remains, the decision may stand while its justification needs revision. Follow the consequences through later uses as far as they can change a required result, its conditions, its grounds or the action it permits.
+
+**What if only a summary of the changes reaches us?** Recover the possible changes consistent with the summary and the other evidence available at the decision. First check that at least one fits. For a question with one required answer, establish that answer by cases if all agree. If two require different answers, find what would distinguish them. If any one of several actions will do, look for one permitted action you can carry out with the means available and that achieves the required result in every remaining case. Different pairs can have different actions in common and leave none for the whole group. When the choice still depends on missing evidence, determine which cases must be distinguished and who can still supply that evidence. For withdrawals, [test whether counts by source or by contribution suffice](https://fpf.tools/B.1.3:4.5). If the decision must cite a particular surviving argument, [check that argument throughout the possibilities](https://fpf.tools/B.3:4.8). A justified action can still leave the history of reliance unresolved (§5.1).
+
+**Did the source decide what we would see?** Find the first selection that used it. Work from the candidates before that choice. Which would pass under one rule and fail under the other? Derive the difference from the rules or apply both to the earlier inputs. If only the accepted list remains, what else could the old rule have excluded? Two possible original collections giving that same list but different revised answers show [what the list cannot settle](https://fpf.tools/A.9:4.1). Seek evidence from before selection that distinguishes them. If its absence leaves both answers possible, keep the question open. If the rule can change who comes forward, compare the possible populations under each rule.
+
+Reconsider the decision that used the selection, including an inference from finding no exception. A newly eligible candidate can displace an earlier choice even if the earlier candidate’s assessment stands. Before retaining a decision on [other grounds](https://fpf.tools/B.5.RR:4.3.1), check whether they too relied on the same exclusions. For a synthesis, [return to the search and interpretation together](https://fpf.tools/C.39.SMS:4.6).
 
 For a branch that needs subject judgment, supply the following discovery-and-reach content at the detail required by its receiver. It may already be present in the direct result; no second statement is needed:
 
@@ -126,11 +134,11 @@ Discovery and reach classification prepare the branch for subject judgment. Appl
 | Choice or decision | `C.11` or the applicable subject decision pattern |
 | Assurance | `B.3`, only when a named assurance claim is current |
 | Authority, responsibility, commitment, permission, gate, or release | The direct authority, commitment, permission, gate, or release pattern |
-| Currentness and refresh planning | `G.11` |
+| Currentness and refresh planning | [B.3.4 §4.2](https://fpf.tools/B.3.4:4.2) for the period of support, `G.11` for planning |
 | Planned or performed Work and actual bindings | `A.15.2` for a current WorkPlan/PlanItem question; `A.13` and independent `A.15.1` for a deliberately asserted dated Work; `F.6` only for precise assignment-bound attribution; `A.6.1` for actual operation bindings |
 | FPF pattern-edition continuity | `E.15` |
 
-The practitioner may, by applying the direct subject rule or test, narrow or reject the proposed affected reach. Return the independently obtained result to its receiver: for example, `SYSE.14` for an engineering release decision, `FIN.4` for revising a financial account or forecast, `STR.3` for a needed strategic problem formulation, or `STR.4` for needed scenario construction.
+Applying the subject rule or test can narrow or exclude a proposed dependency. Return the result to the practitioner who needs it for a decision, correction or further question (§§5.1–3).
 
 When a common account is needed, it cites independently governed subject results and is never their own input. The information dependency is:
 
@@ -152,7 +160,7 @@ Prepare a common account only when a receiving question needs an overview beyond
 
 `Preserved`, `narrowed`, `reopened`, `superseded`, `reliance withdrawn`, and `blocked` are local prose summaries, not a universal status vocabulary. When they summarize subject judgments, they require those judgments' basis. They replace neither `RelianceDisposition` nor assurance, permission, authority, release or decision.
 
-Keep earlier source editions and prior results recoverable for their original uses and conditions. A later source does not rewrite what an earlier source meant. Reuse a result directly when its conclusion and conditions remain applicable and the changed content lies outside its consumed basis. If a consumed premise changed, recheck the affected condition or step under the subject rule; retain the result when that check still justifies it, with the updated basis. Unaffected work need not be repeated.
+Keep earlier source editions and prior results recoverable for their original uses and conditions. A later source does not rewrite what an earlier source meant. Reuse a result directly when its conclusion and conditions remain applicable and the changed content lies outside its consumed basis. If a premise changed, recheck the affected step under the subject rule. When the answer stands on different grounds, identify the grounds now in use. Ask what the next decision takes from this step. If it needs only the answer and that answer still holds on the required terms, stop recalculating along this path. If it needs a particular proof, check or permission, establish that too before stopping.
 
 #### A.10.1:4.7 - Stop, Return Gaps, and Reopen Locally
 
@@ -160,12 +168,12 @@ Close the branch that answers the present question:
 
 | Branch taken | Sufficient completion |
 | --- | --- |
-| Compatible meaning, applicability and all conditions of reliance (§4.2); only a reference or carrier changed | Complete the needed reference repair. No affected-use search, separate subject-result record or common account follows merely to certify that stop. |
+| Only the reference or carrier changed and all conditions of reliance still hold (§4.2) | Repair the reference and fulfil any duty triggered by republication. No wider search or separate report is needed solely to confirm the repair. |
 | A claim of no impact within a receiving-use frame | Supply a bounded frame, adequate discovery coverage and the actual-use basis supporting that claim. Equivalent irrelevant mentions may be grouped. Missing coverage limits the claim; absence of a search hit alone does not establish no impact. |
 | Affected uses need subject judgment | Return their independently governed supported results or scoped blockers with the direct dependence, affected reach and material coverage limits. Finish independent resolved branches. A common summary follows only when its receiver needs it. |
 | Comparison, dependence, access or subject qualification remains unresolved | Return the gap and its effect on current use. Preserve independently supported results. Name further Work only when it is needed and selected for the receiving question. |
 
-Retain the history and reasoning needed to reuse the result. State who must receive an unresolved action question or what would reopen a continuing use when that information changes practice; a completed small repair need not create a monitoring arrangement.
+Retain the history and reasoning needed for reuse. When a decision remains, identify who needs the question and what they can still decide. For continuing use, which changes to the grounds now in use would call for another decision? [Who could notice in time, even if the change itself could silence the signal?](https://fpf.tools/C.40.RQ:4.6) A completed one-off repair need not create a monitoring arrangement.
 
-An inaccessible or unsearched surface is not established unaffected. Reopen locally when a source, claim, direct relation, included surface, subject result or applicability condition changes enough to affect the current conclusion. Reassess the affected conclusion on the revised grounds. If that work depends on another practice, use `A.15.9` to determine what it must supply, including any separately agreed assessment. For an optional extension, use `C.11.DUA` to weigh its contribution against its full cost. Preserve the evidence and authority required for the use.
+Leave open the effect on uses the inquiry could not cover. Reopen locally when a source, claim, direct relation, included surface, subject result or applicability condition changes enough to affect the current conclusion. Reassess the affected conclusion on the revised grounds. If that work depends on another practice, use `A.15.9` to determine what it must supply, including any separately agreed assessment. For an optional extension, use `C.11.DUA` to weigh its contribution against its full cost. Preserve the evidence and authority required for the use.
 

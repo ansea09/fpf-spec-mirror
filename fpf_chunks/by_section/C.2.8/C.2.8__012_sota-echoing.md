@@ -6,12 +6,12 @@ section_id: "C.2.8:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:11 — SoTA-Echoing"
-line_start: 58405
-line_end: 58418
+line_start: 60732
+line_end: 60745
 dependencies:
   - "A.17"
   - "A.18"
@@ -36,15 +36,15 @@ keywords:
 
 ### C.2.8:11 - SoTA-Echoing
 
-The computational line in Finzi et al. supplies a bounded-observer structural-information model. Adopt its observer dependence and separation of structural amount from downstream task relevance; adapt its formal use through the correspondence in :4.6. A computational estimate does not by itself establish human reading or learning effects. [Finzi et al., v2](https://arxiv.org/pdf/2601.03220v2)
+**What can a bounded observer extract?** We adopt observer dependence and the distinction between structural amount and downstream value from [Finzi and colleagues, v2, Definitions 7–8](https://arxiv.org/pdf/2601.03220v2). Section 4.6 requires a correspondence to the selected relations. Their criterion chooses a program by total description length. Our question may concern just one dependency. Neither an accurate prediction nor a short program establishes its recovery by a human reader.
 
-MDL supplies the historical model-selection background: compare a model's description with the data description it permits. A small adequate model may explain rich structure, so minimizing total code length and comparing extractable structural amount must retain their different questions. [Grünwald's MDL account](https://homepages.cwi.nl/~pdg/book/book.html)
+**What if a writer makes one relation easier to read?** We use [Grünwald’s account of MDL](https://homepages.cwi.nl/~pdg/book/book.html) to separate the costs of describing the model and the data given it. For a fixed question we instead adapt [Hewitt and colleagues, Definitions 1–3](https://arxiv.org/pdf/2109.09234#page=8) and [Appendix B.3](https://aclanthology.org/2021.emnlp-main.122.pdf#page=10) to compare prediction with and without the added input. In §§4.6 and 5.5 we derive which other questions compete for the same space and when combining fields makes the addition redundant. The choice changes if readers have other evidence or if their access changes.
 
 For human explanation, current preparation-sensitive research supplies a different constraint. The 2025 expertise-reversal meta-analysis supports treating assistance and prior knowledge jointly, with variation by population and domain. Adapt that result as a requirement to qualify a relevant reader comparison, not as an ESI scale. [Tetzlaff et al.](https://doi.org/10.1016/j.learninstruc.2025.102142)
 
-The two 2025 biochemistry populations showed different near-transfer sequencing effects and no significant sequence effect on far transfer. The useful implication is to identify the knowledge and task conditions tested rather than infer a universal instructional sequence from a general expertise label. [He, Fiorella and Lemons](https://link.springer.com/article/10.1007/s10648-025-09993-3)
+**When should help arrive?** [He, Fiorella and Lemons](https://link.springer.com/article/10.1007/s10648-025-09993-3) found a near-transfer advantage for attempting problems first in introductory biology and for instruction first in biochemistry. Neither experiment established a sequence advantage on its far-transfer test. We use this contrast in §4.5 to separate predictions for different tasks and preparations. The studies do not establish that prior knowledge alone caused the difference.
 
-[De Schipper and colleagues](https://doi.org/10.1186/s40536-025-00259-6) used records of interactions with a mathematics task to investigate solution strategies. Some groups were difficult to interpret. For an inference about how someone worked, compare the traces the proposed strategies could have left. A trace that both could produce can leave the choice unresolved.
+**Can the answer identify the strategy?** We adapt [de Schipper and colleagues](https://doi.org/10.1186/s40536-025-00259-6) on interpreting records from a mathematics task. Some groups of responses were difficult to interpret. In §4.5 compare the traces different strategies could have left. A shared trace can leave the choice unresolved even when the answer is right (§5.1).
 
 At comparable effort, ordinary source-based reconstruction often answers which needed relation became available. Use it for that question. Select a coding estimate, repeated reading or transfer observation only when its distinct possible results can change the claim or next action. Reopen a model correspondence or empirical generalization when new evidence contradicts the qualified use.
 

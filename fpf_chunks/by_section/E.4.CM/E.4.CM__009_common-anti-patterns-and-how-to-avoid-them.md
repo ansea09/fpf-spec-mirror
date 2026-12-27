@@ -6,12 +6,12 @@ section_id: "E.4.CM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 105616
-line_end: 105628
+line_start: 115328
+line_end: 115340
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -35,12 +35,12 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “All parts exist, so nothing remains to publish” | Compare the whole's connections and the reader's required reconstruction. |
+| “All parts exist, so nothing remains to publish” | Start before the parts are chosen. Which recurring job calls for the whole, and which pattern teaches it? |
 | “The full account is in a Reference, so it needs no Method owner” | Identify the recurring action and result supplied by that account; give a separately selectable Method an ordinary pattern owner. |
 | One unlabeled axis for composition, generality, disciplines and frameworks | Recover each structure's participants and relations. Name what each arrow represents before using the diagram's vertical or horizontal direction as shorthand. |
 | One new pattern for every row or action | Select independently recognizable recurring difficulties; combine inseparable contributions. |
 | A mandatory tour through all suppliers | State branch conditions and stop when the useful result is supplied. |
-| A card as the only explanation | Develop the reusable Method in a normal public owner, then derive the card. |
+| A card as the only explanation | Give the independently selectable Method a full pattern, then derive the card. |
 | A successful expert trial silently completes the text | Identify the rule the expert added and either supply it or delimit the required preparation. |
 | A source summary placed directly in a pattern | Reconstruct practitioner actions, conditions and results; retain provenance and theoretical limits. |
 

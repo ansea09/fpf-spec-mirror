@@ -6,12 +6,12 @@ section_id: "C.32.LCA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:7 — Conformance Checklist"
-line_start: 82826
-line_end: 82840
+line_start: 87212
+line_end: 87226
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -27,10 +27,10 @@ keywords:
 - [ ] The candidate explains observation, decision and intervention dependencies, including the consequential return.
 - [ ] The retained information supports the needed prediction or bound at the decision time.
 - [ ] The proposed separation preserves shared constraints through a constructed interaction or allocation.
-- [ ] For a guarantee when participants choose separately, each can make its own choice from the information available to it in time, and the choices together secure the promised result. If a choice belongs to a participant, check which options that participant still has after the others act.
+- [ ] For a guarantee when participants choose separately, each can make its own choice from the information available to it in time, and the choices together secure the promised result. If a choice belongs to a participant, check which options that participant still has after the others act. Does the guarantee cover every choice left open or depend on a particular rule for choosing?
 - [ ] When earlier choices bind later ones, the proposed rules work without revising a past choice after a later report arrives.
 - [ ] Alternatives include retaining an adequate arrangement or changing the dependency itself.
-- [ ] The timing calculation includes work, waiting, communication and access to resources up to the last useful action. When authority depends on an event, the performer can tell in time whether the action is permitted.
+- [ ] The timing calculation includes work, waiting, communication and access to resources through the required effect and, where required, its confirmation. When authority depends on an event, the performer can tell in time whether the action is permitted.
 - [ ] Initial conditions and continuation are jointly possible; component claims are not silently promoted to whole guarantees.
 - [ ] A learned contribution is qualified for its function and its changed use is followed through the arrangement.
 - [ ] Compare on the same demand or distinguish the changed commitment as a separate alternative. Include transition costs and burdens moved elsewhere.

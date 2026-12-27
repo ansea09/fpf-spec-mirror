@@ -6,12 +6,12 @@ section_id: "C.40.NU:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:10 — Rationale"
-line_start: 97222
-line_end: 97227
+line_start: 104841
+line_end: 104844
 dependencies:
   - "C.17"
   - "C.18"
@@ -29,7 +29,5 @@ keywords:
 
 ### C.40.NU:10 - Rationale
 
-Searching along several consequential dimensions loosens the first proposed solution without requiring limitless creativity. Naming the generating operation makes a lead criticizable: a receiver can question the use, a specialist can challenge the transferred characteristic, and a support owner can identify the unavailable relation.
-
-Stopping at the next discriminating question converts breadth into a usable return. A missing premise then guides work instead of being hidden by more suggestions.
+One effect can serve several uses. Several means can produce it under different conditions. Following the effect in both directions lets a recipient challenge the proposed use, a specialist question the transfer and a provider identify what they cannot supply. Each answer can redirect the search.
 

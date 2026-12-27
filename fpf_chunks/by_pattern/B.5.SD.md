@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.SD.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
-line_start: 54339
-line_end: 54542
+line_start: 56622
+line_end: 56827
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -65,7 +65,7 @@ Recover an adequate existing answer before assembling new work. Use the explanat
 
 Ask what operations produce the required answer in this subject. An engineering comparison may need requirements, models of alternatives, consequence estimates and an applicability judgement. A source-supported argument may need interpretation of the original claim, its evidence and the receiving use. A causal question needs an appropriate causal method, not an attractive sequence of events.
 
-Obtain the method and identify who can perform the operations, including which contributor can make any judgement the discussion needs. Name the missing professional contribution concretely: “Determine whether changing parameter P invalidates the earlier test,” rather than “bring expertise.” If no available method can produce the required answer, C.39 helps develop the missing construction or return the result that cannot yet be obtained. A meeting technique cannot fill that absence.
+Work back from the conclusion to the first inference the group cannot yet make. Give a potential contributor the grounds on hand and the decision that turns on the missing step. Can they establish the connection, find where it fails or say which information would settle it? Separate a missing fact from a missing way to use the facts. If the work calls for an operation nobody can yet supply, use [C.39.INV](https://fpf.tools/C.39.INV:4.3) to relate the effect required at this step to effects the participants already know how to produce. Return a question for development if the connection is still missing.
 
 Arrange integration as work. Someone must connect the contributions into the answer the receiver needs. This may be a subject expert, a capable facilitator with the necessary subject knowledge, an AI system qualified for the task, or several participants whose contributions fit. The label “facilitator” neither guarantees nor rules out that competence.
 
@@ -82,7 +82,9 @@ Begin with the objects, claims and conditions the answer concerns. Recover ambig
 
 Then connect the claims. Use B.5.RA:4.4a to recover an argument implicit in prose or dialogue, or to examine an already clear argument and the support an objection challenges. For each important conclusion, ask what supplies its ground and what relation permits the next inference. For a proposed action, ask how its contributions produce the receiving result. Trace dependencies in both directions: from the result to what it needs, and from a supplied finding to what it warrants.
 
-In a multi-component system, distinguish the claim that each component works from the claim that they work together. Recover interfaces, interactions, loads and shared conditions that can defeat composition. For a proposed joint service, establish when the needed contributions can coincide. When the group is asked to commit to that service, also establish whose undertaking or scheduling authority can secure those contributions. In a learning design, distinguish exposure to instruction from the operation the learner will later perform.
+**Can the participants rely on one another’s results?** Have each identify what they counted on others to supply, when and under what conditions. Take each reliance to the proposed supplier. What can they meet together with the other demands on them? Where the answers depend on one another, work from what is already available to the first contribution that can actually be made. Two promises conditional on each other can leave the group without a way to start. Return any shortfall to the dependent choices while they can still change ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)).
+
+For a joint service, find when the required contributions can coincide for the full duration. To promise it, establish whose undertaking or scheduling authority can secure that coverage. For an assembly, compare the loads and interactions at each interface with the conditions under which the adjoining components were shown to work. In learning design, distinguish what instruction supplies from what the learner will later have to do.
 
 Use the form best suited to the subject: a calculation, diagram, connected prose, prototype, table with explained relations or another working product. Choose a form that exposes the reasoning. A canvas or checklist can also help notice an omitted concern.
 
@@ -100,7 +102,7 @@ Where confidentiality prevents full inspection, obtain a permitted qualified jud
 
 #### B.5.SD:4.5 - Obtain only the further construction needed for an answer
 
-Locate the consequential gap. Identify the question an additional calculation, experiment, consultation or design operation would answer. Compare the attainable contribution with its cost, delay, risk and displaced work under C.11.DUA.
+Before commissioning a test, ask each side what it could conclude from the same possible report. Could circumstances requiring different decisions still produce that report? Find what the test would have to distinguish ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)) or a course of action justified throughout the remaining uncertainty. If participants would draw different conclusions even with the disputed fact settled, return to the inference or the terms of the decision. Compare the attainable contribution with its cost, delay, risk and displaced work under C.11.DUA.
 
 Consider several continuations. A joint test may answer the interaction question. A narrower claim may be sufficient for current use. A revised design may remove the uncertain interaction. Another available result may apply. Deferral may be warranted if the required basis cannot be obtained. Use present adequate knowledge before demanding new evidence.
 

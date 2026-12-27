@@ -6,12 +6,12 @@ section_id: "F.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:4 — Solution"
-line_start: 135016
-line_end: 135091
+line_start: 144862
+line_end: 144937
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -60,7 +60,7 @@ The following is a content checklist, not a relation signature or mandatory reco
 - the current `KindSignature` edition and effective reference scheme;
 - a short recognition explanation;
 - the candidate-system range, clarifying the broad A.1 meaning of System when the intended reader could otherwise misread it;
-- the smallest direct-feature criteria or invariants needed by the current use; and
+- direct criteria or invariants sufficient to distinguish members in the stated domain; and
 - the boundaries needed to distinguish this description from neighboring claims in the current use.
 
 **Add only when the current use depends on them:**
@@ -116,7 +116,7 @@ Write a description in this order:
 1. Name the described local system-role kind and state its candidate domain, operative membership distinction, one useful member/non-member boundary, and continuity rule. Record source or practice provenance only when it helps the reader locate or compare the definition.
 2. Name the current `KindSignature` edition and effective reference scheme.
 3. Give one short recognition paragraph, including the broad A.1 system range when a cold reader could narrow it incorrectly.
-4. State the smallest direct criteria or invariants that distinguish the kind.
+4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? Apply them to the system named in the question. When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Restore it if a member could be excluded, a non-member admitted or a required judgement left open. Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
 5. State an explicit boundary when the current use could otherwise confuse the description with classification, assignment, capability, Method, Work or another neighboring claim.
 6. Add neighboring references only when the receiving use depends on them.
 7. Use F.18 for a durable public name. Use C.3.3 only when the receiving claim concerns an obtaining relation between exact local kinds; use F.9 only when the receiving claim relates distinct F.17 local-sense cells.

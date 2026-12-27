@@ -6,12 +6,12 @@ section_id: "C.39.SQ:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:2 — Problem"
-line_start: 91326
-line_end: 91331
+line_start: 98011
+line_end: 98016
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -27,5 +27,5 @@ keywords:
 
 Two accounts can agree on every answer printed in a book. One derives them from a common relation. The other calls each school's solution by a common name. As soon as a premise changes, someone has to know what else to revise and what to leave alone. In the second account a specialist may have to invent that connection. Even a perfect set of correct answers can conceal who supplied it.
 
-A change of wording can hide a different loss. “Find out which observations the theory would need” becomes “explain the observations supplied”. The examples, the vocabulary and the marks on the final exercise can all stay the same.
+A change of wording can transfer the decisive choice from practitioner to author while the examples, vocabulary and marks on the final exercise stay the same.
 

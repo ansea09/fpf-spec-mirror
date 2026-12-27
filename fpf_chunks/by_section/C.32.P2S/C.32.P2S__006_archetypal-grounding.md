@@ -6,12 +6,12 @@ section_id: "C.32.P2S:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:5 — Archetypal Grounding"
-line_start: 83247
-line_end: 83290
+line_start: 87643
+line_end: 87690
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.32.P2S:5 - Archetypal Grounding
 
-Carry the outside need through to what the commission requires. An explanation may establish how existing relations produce the relevant property. A design shows how the proposed relations would do so. For installation, establish the work agreed with the recipient, including qualification when it belongs to acceptance. For a capability, establish what the participants can now do under the agreed conditions. When the commission calls for use to start, continue or cease, establish the required start, continuation or cessation in practice. An actual transformation has its own `A.3.4` basis.
+In the layout case, distinguish the grounds for correcting an installation from the grounds for predicting an improvement.
 
 **A throughput shortfall after a layout change.** A plant architect finds that a production cell delivered fewer accepted units per shift than the layout design predicted. The count establishes the shortfall for the observed shifts. It leaves open whether a buffer was installed on a different route, the input mix changed or the cell spent longer waiting for release. Identify which of those differences would change the proposed action.
 
@@ -57,9 +57,13 @@ If a performed review is the subject, recover each performer through A.13 and id
 
 Use `C.32.HCS` and `C.32.ACS` to bind characteristics to the bearer recovered for the question and the required result. Use `E.10.ROLE` to separate any local checker kind, classification, current assignment, direct review-relation position, function claim, organization position, and ordinary audience label. Candidate synthesis develops modal alternatives. Establish any claimed actual subject relations independently. For later actual inspection Work, add F.6 only when the flow or receiving use expressly represents precise assignment-bound attribution. Compare the phase at which the same kinds of errors become detectable under each arrangement. Records of detection can establish when particular errors were found. A rise in recorded early findings may also reflect more errors in the incoming material or a change in recording.
 
-**Architecture-influence and transformed-side co-synthesis.** A team wants a modular product architecture but its toolchain, team communication, release method, and evidence workflow only support one tightly coupled build. The team uses `C.32.CONWAY` within the P2S flow: those typed influence sources and their direct relations remain separate from both C.30 architecture sides, the changed referent, any actual transformation, acting Systems, assignments, and Work.
+**Can we change an invoice layout without replacing the program?** A publisher wants to move existing fields between columns after installation. Today the build tools compile the layout editor’s output into the program that prints the invoices. The only way to change columns is to replace that executable. [Where could we break the dependency](https://fpf.tools/C.32.P2S:4)?
 
-Candidate families include changing the product modules only, changing the influence-source structures only, changing both, or accepting a bounded mismatch while retaining a named correspondence-frame return condition. The decision states which side changes now, what architecture characteristics are protected, what Work and work-to-change relations realize the change, and what operation or delivery feedback can return to the `C.32.CONWAY` correspondence frame or to decision repair.
+The designers of the two programs discuss build failures daily. Their interface agreement requires the editor to supply the layout at build time and the printing program to use only the layout compiled into it. Reviewers must reject any departure. Neither team has a way to reopen the agreement. They might think of reading a layout file at run time, yet they cannot get the change approved. Let the two teams decide together whether to revise the agreement. They can now consider a change that previously had to be rejected, even if they keep building both programs together.
+
+Suppose they implement that design but the installer still replaces the program with every layout update. Shipping a layout file alone to the old program would also fail because it cannot load the file. Let the new program load files and let the publisher install them separately. Once the new program is in place, try installing a second layout without replacing it. If each layout still needs a test with that version of the program, keep the test. Are the fields in the requested columns and the printed amounts still correct? Which rearrangements does the editor allow, and can the installed version handle every one the publisher needs?
+
+Under a different agreement the editor might already produce a layout file the program can load. Then try changing delivery alone. If the publisher needs only a choice among known layouts, a selector in the product could suffice under the old release process. Keeping the original arrangement would require the publisher to accept a replacement with every layout change. State which changes the decision covers. Reopen it if a requested layout needs data the printing program cannot supply. Check what was actually built, delivered and used before attributing a result to the work.
 
 **PumpSkid 7 realization and return.** Architecture pressure calls for a modular pump-skid with selected module and placement structures; use `C.32.PAD` for the project architecture decision.
 
@@ -67,7 +71,7 @@ Assembly work `W-PS7-ASSEMBLY` and later commissioning work `W-PS7-COMMISSION` a
 
 The local `A.15.PROD` entity-identity-inception claim uses the applicable PumpSkid 7 identity-specification edition, its applicability basis, work-to-change and change-to-identity facts, and `inceptionBoundary`; it need not assert a composite transformation. Later commissioning can remain production work until subject-state facts at `completionBoundary` satisfy the applicable production-completion-criterion edition; only then can a separate historically indexed completion claim be written.
 
-A later `C.30.AD` or `C.30.ASV` record describes the actual structure; use `C.32.ACE` to evaluate service-access coupling. If access is worse than expected, compare the installation with the specified placement and check operator availability and operating conditions. Correct an installation error or address a staffing gap where that suffices. Revisit the architecture where a structural dependency calls for it. Neither the description, evaluation, identity-inception claim, completion claim, nor shared assembly work proves conformance to the selected architecture or transformation composition.
+A later `C.30.AD` or `C.30.ASV` record describes the actual structure. Suppose service access was promised for two lengths of filter. The fitted short filter comes out. Will the longer one clear the frame along the [required withdrawal path](https://fpf.tools/C.32.ACE:5)? Compare the installation with the specified placement. If restoring the specified placement still leaves the path obstructed, revisit the layout. Where the path is clear but servicing fails, check the operating conditions and whether a qualified operator can reach the skid. Correct a placement error or staffing gap where that suffices. Neither the description, evaluation, identity-inception claim, completion claim nor shared assembly work proves conformance to the selected architecture or transformation composition.
 
 **Workshop capability with finite acceptance.** A workshop-development project must enable the delivery of machined components with an agreed surface finish under the expected order flow. The workshop and receiving organizations have agreed supply and acceptance obligations for those components. The components are the SoIs of their extended enterprise; the workshop is the architectural subject. One candidate adds a machine, another combines that machine with a revised production Method, qualified operators, suitable measurement and secured material access, and a third obtains suitable external machining. The architect compares their actual capacity, handovers, cost and provision conditions.
 

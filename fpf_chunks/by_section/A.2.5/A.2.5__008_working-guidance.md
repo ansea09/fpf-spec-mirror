@@ -6,12 +6,12 @@ section_id: "A.2.5:5"
 section_title: "Working Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__008_working-guidance.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:5 — Working Guidance"
-line_start: 7287
-line_end: 7296
+line_start: 7566
+line_end: 7575
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -36,7 +36,7 @@ keywords:
 
 1. For future work establish what may be reserved now, by whom and when the holder and state must be confirmed (§4.5). For actual work name the assignment and state condition. Specify the window if the receiving check uses one.
 2. Recover the predicate by value: system-role kind, normalized truth-condition clauses, temporal reading, applicability, and only meaning-bearing semantic-basis editions.
-3. Test the required instants, interval or share of time. Establish actual coverage or state the grounds and remaining conditions for a prospective decision. When the identity of a state occurrence matters, §4.3 determines its maximal uninterrupted extent.
+3. Which conditions must hold together, for which assignment or permitted succession, and when? Test the required instants, interval or share. Respect any requirement for a single holder or episode (§4.5). Establish actual coverage or give the grounds and outstanding conditions for a prospective decision. For occurrence identity use §4.3.
 4. Ask whether the receiving use needs occurrence identity and whether it relies on the state claim. If both answers are no, keep the readable assertion and stop.
 5. For relied-on use, make the assertion episteme, polarity, direct claim-family reference, and required evidence-use relation explicit. Record supported, refuted, or unresolved reliance separately; absent evidence is neither negative polarity nor world-side non-obtaining.
 6. Leave capability fit, Method selection, gate outcome, authority, assurance, and performed Work with their subject patterns.

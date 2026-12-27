@@ -6,12 +6,12 @@ section_id: "E.9:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__007_archetypal-grounding-system-episteme.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:5 — Archetypal Grounding (System / Episteme)"
-line_start: 111230
-line_end: 111269
+line_start: 121014
+line_end: 121053
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -45,11 +45,11 @@ keywords:
 
 #### E.9:5.1 - Decide what support a conversion pattern should carry
 
-An author is revising the date-conversion explanation in E.8:4.2.1.1. The explanation already supplies the essential rule: use the applicable supplier guarantee to choose the date order before running the converter. North guarantees month/day/year, South day/month/year for the files at issue. The same text, `03/04/2026`, accordingly yields March 4 or April 3. The intended practitioner can run a converter with a supplied order. The author can follow that reasoning but has yet to decide whether the public method should prescribe a table, a per-row card or prose alone.
+An author uses E.8:4.2.1.1 to revise a date-conversion instruction. The practitioner already knows to choose the date order from the applicable supplier guarantee before running the converter. North guarantees month/day/year, South day/month/year for the files at issue. The same text, `03/04/2026`, accordingly yields March 4 or April 3. The intended practitioner can run a converter with a supplied order. The author can follow that reasoning but has yet to decide whether the public method should prescribe a table, a per-row card or prose alone.
 
 A first working note says: “Choose a standard date card; include source, raw value, order and converted value.” It proposes a form before establishing whether all four entries are independent user inputs or what their arrangement must let the reader do. Turning those words into a completed Decision would hide the open question.
 
-The author constructs the raw/result expression and its unresolved cell shown in E.8:4.2.1.2. It keeps both possible results visible. Trying to select an output from the raw text alone fails. The supplier difference leads to the source-qualified comparison. This yields a more useful decision question: **which source-to-interpretation connection must the pattern explain, and which expression makes that connection usable without requiring unnecessary repeated entry?** The comparison shows which information must be available and which the user must enter. Removing repeated entry still requires access to the source information.
+The author starts with the two columns in [E.8 §5.3](https://fpf.tools/E.8:5.3). The cell for the result still admits two readings. Trying to select an output from the raw text alone fails. The supplier difference leads to the source-qualified comparison. This yields a more useful decision question: **which source-to-interpretation connection must the pattern explain, and which expression makes that connection usable without requiring unnecessary repeated entry?** The comparison shows which information must be available and which the user must enter. Removing repeated entry still requires access to the source information.
 
 The author now compares three alternatives for practitioners with the same preparation:
 
@@ -64,7 +64,7 @@ The comparison does not demonstrate that every reader is faster with a table. It
 A short decision account can now carry the useful result:
 
 - **Problem frame:** the existing conversion method is available, but authors lack the worked choice between explanatory comparison and a mandatory record for each conversion.
-- **Decision:** develop the expression-construction explanation in E.8:4.2.1.2, with the source-qualified comparison and a conditional reduced view. Preserve §4.2.1.1's source-to-order selection and stop if the order is unresolved and either it changes the date or the user requires the order itself. Do not prescribe a card for every row or change the converter's subject method.
+- **Decision:** explain how to choose the expression in E.8:4.2.1.2. Show the source-qualified comparison and the conditional reduced view in [E.8 §5.3](https://fpf.tools/E.8:5.3). Preserve the selection by source. Stop when the order remains unresolved and either it changes the date or the user requires the order itself. Do not prescribe a card for every row or change the converter's subject method.
 - **Rationale:** the different outputs for identical raw text require an interpretation supplied by the applicable source. A juxtaposed comparison teaches this relation. Re-entering a value already supplied by the session is a separate burden with no additional contribution to that local operation. Detached reuse changes that judgement.
 - **Consequences:** keep the guarantee's scope and source return beside the operation; restore row-level context for mixed or separated use. First draft the explanation and the expressions being compared at the named locus. Examine whether the intended reader can recover and apply the selection under the stated preparation. Do not claim observed learning, speed or universal usability from this construction.
 

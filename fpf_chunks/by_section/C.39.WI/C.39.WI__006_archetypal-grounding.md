@@ -6,12 +6,12 @@ section_id: "C.39.WI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:5 — Archetypal Grounding"
-line_start: 93021
-line_end: 93118
+line_start: 99989
+line_end: 100107
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -61,29 +61,48 @@ Return to the successful first arrangement. A later request for thirty-four acce
 
 The earlier saving supplies resources and a changed starting position; it does not establish which new remedy is adequate. This is a new useful comparison, not a scheduled repeat of the completed improvement survey.
 
+**Could we make the decision sooner (§4.3)?** One package needs an answer within seven hours. From notice of a discrepancy the analysis takes six hours, then the decision takes two. An independent check starts at the notice and takes eight hours. Both results are required and can be used immediately. Saving two hours on the analysis still leaves an eight-hour wait. Even bringing the decision down to zero would leave that wait. Saving an hour on each path suffices if the two changes can be made together. If policy allows the answer without the independent check for this class of package, saving an hour on the analysis now suffices on its own.
+
 #### C.39.WI:5.2 - A costly goal cycle exposes a methodology question
 
-A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. In a hypothetical organization, a scenario calculation places those activities between 3,847 and 7,793 human hours a year. The range comes from chosen participation, frequency and duration assumptions; it is neither a measured organizational total nor proof that the work is waste.
+A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. An hour spent reviewing goals, coordinating work and coaching the team counts once in the total. Model a workforce of 100 over 40 weeks. Assume that the following activities take separate time. The two columns describe alternative schedules, with hours per participant unless otherwise indicated.
+
+| Activity | Shorter schedule | Longer schedule |
+| --- | ---: | ---: |
+| Individual preparation each quarter | 100 × 4 × 2 | 100 × 4 × 4 |
+| Team agreement each quarter | 100 × 4 × 2 | 100 × 4 × 4 |
+| Weekly update | 100 × 40 × 10/60 | 100 × 40 × 20/60 |
+| Progress review every other week | 100 × 20 × 0.5 | 100 × 20 × 1 |
+| Quarterly retrospective | 100 × 4 × 1 | 100 × 4 × 2 |
+| Agreement across teams | 10 delegates × 4 × 2 | 10 delegates × 4 × 4 |
+| Support and data work, total hours | 100 | 300 |
+| Annual person-hours, rounded | 3,847 | 7,793 |
+
+The totals estimate the effort of these schedules. To estimate what adopting one would add, subtract the work it would actually replace and add transition and learning. To decide what an improvement could save on a schedule already in use, find which activities it reaches (§4.2).
 
 The first proposal is to shorten review meetings. Following a representative goal into work instead reveals disputed outcome indicators, unprovided shared contributions, ambiguous aspirational versus committed goals, and revisions made after feedback. Shorter meetings could remove necessary decisions while leaving their causes intact.
 
 A search finds general goal-setting and monitoring Methods. The maintainer can use their adequate operations, but this does not settle the requested professional account. The source literature may explain how to negotiate cross-team commitments, distinguish learning from delivery goals, change an inadequate measure, introduce the practice gradually and separate development conversations from remuneration decisions.
 
-Recover those contributions and their conditions from the assigned sources, then compare the full receiving work with the current framework. Do not make the four initially visible difficulties define all useful content in the sources.
+Recover those contributions and their conditions from the assigned sources, then compare the full receiving work with the current framework. What distinction could “reduce repetitive work” have hidden (§4.4)?
+
+Consider two activities, each taking an hour a week. An operator manually restores a production setting after each automatic reset. A script could do it. The operator must interrupt other work to keep up with the resets. This keeps the service running, has no lasting effect and takes twice as long for twice as many installations. A manager spends the hour setting and grading team goals. Under the SRE definition used here the first goes into the toil estimate and the second into overhead (§11.1). Both hours could merit attention under WI. Neither the duration nor the fact of repetition tells us which remedy to try. In the service, investigate why the setting resets and whether anything depends on that reset. For the goals, ask which later choice would suffer if the meeting vanished.
 
 The possible results differ. An unavailable joining operation calls for construction. A privately understood but unwritten way calls for a developed explanation. An adequate public method with no allocated participant time calls for provision. A mandated but unnecessary weekly update calls for examining the authority and rationale of that demand. A new framework grouping can improve independent use and maintenance even if many constituent Methods remain unchanged.
 
-A proposed 10% reduction of the scenario's hours means 385–779 gross hours before transition and continuing support. It is a sensitivity calculation, not an expected effect.
+**How large a saving would matter (§4.2)?** Suppose the change takes 200 person-hours in all, including support and any extra coordination. On the two schedules it would have to remove about 5.2% and 2.6% of the respective totals to break even on effort. A 10% reduction across the whole would save about 385 or 779 hours gross.
 
-If a fully supported change requires 200 hours, its hour-only break-even reduction is about 2.6–5.2% under the corresponding endpoints. Quality, displaced work, availability and other consequences decide whether to proceed. One poorly formulated goal can also misdirect much more work than the goal-setting hours.
+Now suppose only progress reviews and retrospectives can be shortened. They take 1,400 or 2,800 hours. Saving 10% of those hours costs us 60 hours net on the shorter schedule and saves 80 hours net on the longer one. We need to save one seventh of the reachable hours on the first schedule or one fourteenth on the second to break even. Before commissioning the change, find out how many hours actually go to those meetings and whether participants can still make the necessary decisions. A saving of 10% was an assumption.
 
-The figures establish the scale at which an improvement could repay its cost. To choose the improvement, establish which difficulty actually interferes with the practitioners' work and how the proposed change would reach it. If the needed operation exists and people can use its account but have no time to perform it, the next decision concerns provision. If the operation is missing, construct it. The savings estimate can inform either decision.
+If only an improvement in goal choice could warrant the effort, trace a disputed goal through the later work it directs. Which different decision would the proposed change enable before commitment?
+
+The same burden can warrant developing an operation, explaining one already known or making time to use it. That depends on where the practitioners lose the choice.
 
 #### C.39.WI:5.3 - Less agent activity, better development work
 
 An AI-assisted author repeatedly starts new source searches after it already has a supported answer to a bounded question. The search and subsequent reconciliation consume time and context, delaying an assigned explanation. A proposed remedy shortens the instruction to “do less research.”
 
-The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis.
+The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
 
 On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when its answers would leave the decision unchanged? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
@@ -99,6 +118,8 @@ The maintainer recovers the rejected passages, authors' recorded revisions, revi
 
 These observations connect production of the defect, its acceptance by review and the ineffective repair: improving the examples left the criterion that had induced and approved the extra text in place.
 
+Who was supposed to update the template? If nobody had been assigned to maintain it, appointing someone with the means to change it would address that gap. If the editor already had that duty, ask what prevented the update. The meeting record alone cannot distinguish the two (§4.4.1).
+
 The maintainer changes the criterion at its maintained source: inspect whether a credible mistaken use changes the reader's action or result, and require the corresponding caution when it does. The release form displaying that item is regenerated and compared with the source.
 
 Another meeting would add effort while preserving the known contradiction; deleting every caution would remove the two independently warranted overwrite instructions. The supported change repairs the criterion and its working form while retaining the useful subject judgements.
@@ -109,7 +130,7 @@ The corrected five guides reach customer distribution. An additional guide used 
 
 At the next release in the constructed case, the reviewer applies the corrected criterion to a navigation instruction and to an import that overwrites settings. The first needs no caution; the second retains its overwrite instruction. This establishes a corrected source, restored affected guides and use of the new criterion in that release.
 
-Whether later releases require less rework remains a further question for ordinary release observations.
+Whether later releases require less rework remains open. Suppose in two later releases there are ten new instructions each. Using the same criterion throughout, the provider inspects all ten in the first release and finds three needing rework. In the second it inspects six and finds one. Between one and five instructions in the second release need rework (§4.1). Exactly two of the four unexamined instructions would have to need rework to match the earlier three. Finding three such instructions would establish an increase even without inspecting the fourth. Even a complete count would leave the reason for the change open.
 
 **Change the source-use relation.** Suppose the maintained template already agrees with the rule, but a pinned link opens an obsolete copy. The same visible demand for generic cautions calls for repairing that access route and following the uses of the obsolete copy. Rewriting the correct source criterion would leave the failed relation unchanged. The affected set now follows use of that copy, so the earlier five-guide boundary must be reconsidered.
 

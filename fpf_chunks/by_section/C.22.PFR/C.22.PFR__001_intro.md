@@ -6,12 +6,12 @@ section_id: "C.22.PFR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:intro — Intro"
-line_start: 67709
-line_end: 67716
+line_start: 70531
+line_end: 70538
 dependencies:
   - "A.10"
   - "A.15.1"

@@ -6,12 +6,12 @@ section_id: "C.32.ACE:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__006_worked-slices.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:5 — Worked slices"
-line_start: 84059
-line_end: 84072
+line_start: 88477
+line_end: 88502
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -37,7 +37,7 @@ dependencies:
   - "E.23"
   - "G.5"
 keywords:
-  - "architecture fitness-function source wording"
+  - "architectural fitness functions"
   - "architecture-characteristic eval program"
   - "comparison input"
   - "current-architecture evaluation"
@@ -51,7 +51,19 @@ keywords:
 
 ### C.32.ACE:5 - Worked slices
 
-**Latency candidate.** For a promise that every applicable request finishes in under 100 ms, one verified 240 ms request in the required operating conditions violates the promise. A computed 240 ms case in the design model defeats that model’s guarantee if the case is admitted. A claim about the installation needs grounds connecting the case and the response to that installation. For a requirement that at least 95 percent of this period’s requests finish in under 100 ms, a complete period of 99 requests at 50 ms and one at 240 ms passes. With a known total below 20, a single slow request defeats the 95 percent requirement, since it accounts for more than five percent. With 20 or more requests and the remaining times unknown, it can leave the verdict open. Keep the operating requirement when exploring alternatives. A candidate that fails it can still help explain the resource or interface trade-off. A different requirement needs a decision by whoever can change the commitment.
+**How much time is left for a cold start?** A team compares two designs for substitutability, evidence reuse and latency subject to a safety constraint. The latency test starts at receipt of a request and ends with delivery of the correct result. Include startup. The operating limit is 100 ms inclusive. On one design, under the specified workload, a warm request takes at most 70 ms and a cold start adds at most 10 ms. Together the bounds give 80 ms. Even if the second bound lapses, a bound of 20 ms extra would suffice. With the warm bound still in force, even 30 ms extra fits the limit. Check each changed interface for evidence reuse and establish the other criteria for the same design. Repeat for the other design. If the operator chooses the mode, include every mode left open.
+
+**A change passes the functional test.** The reply is still correct. The architect predicts that both bounds will hold after this change if the design is followed. The team computes the margin as 100 ms less elapsed time and checks for a negative margin. A cold request takes 106 ms under the specified conditions. The margin is −6 ms. Which earlier ground has ceased to apply?
+
+**Our response time passed the test. Can we add another step?** The design called for one lookup. A trace shows two. Restore the single lookup. Verify that the implementation now follows the design in every respect relevant to the prediction. Repeat the cold request under the specified conditions. At 96 ms the margin is 4 ms. That run passes the 100 ms test and contradicts the predicted bound of 80 ms. Check the two component bounds and whether they cover the entire path.
+
+Suppose the new step adds exactly 6 ms in sequence and leaves the rest unchanged. We need at most 94 ms for the rest. Repeating the 96 ms performance would give 102 ms. With a measurement error of at most 2 ms either way, the same reading allows 94 to 98 ms. It still settles the present test and refutes the prediction. For the proposed change, 100 and 104 ms are both possible if both endpoints are attainable. Measure more precisely or test the changed design before relying on it.
+
+Return to the single lookup without the extra step. If the request instead takes 103 ms end to end even with one lookup under the assumed conditions, enforcing the lookup rule alone will not repair this case. Reconsider the prediction behind that rule. To extend a pass to every request we need a bound or coverage of the full range ([§4](https://fpf.tools/C.32.ACE:4)).
+
+**Changing the promise.** For a different promise that every applicable request finishes in under 100 ms, one verified 240 ms request in the required operating conditions violates the promise. A computed 240 ms case in the design model defeats that model’s guarantee if the case is admitted. A claim about the installation needs grounds connecting the case and the response to that installation. For a requirement that at least 95 percent of this period’s requests finish in under 100 ms, a complete period of 99 requests at 50 ms and one at 240 ms passes. With a known total below 20, a single slow request defeats the 95 percent requirement, since it accounts for more than five percent. With 20 or more requests and the remaining times unknown, it can leave the verdict open. Keep the operating requirement when exploring alternatives. A candidate that fails it can still help explain the resource or interface trade-off. A different requirement needs a decision by whoever can change the commitment.
+
+**One forbidden dependency, again.** A structural rule forbids static references from billing to private catalogue tables. Count each distinct source–target pair once. One old reference to a private price table is tolerated until removed. A patch removes it and adds a reference to a private discount table. The total stays at one. Compare the source and target of each reference with the exception. The patch fails the check for new violations. Apply just the removal instead. The exception lapses. Restoring the price reference later would then fail too. A scan of static references alone leaves open which calls the running system can make ([§4](https://fpf.tools/C.32.ACE:4), step 6).
 
 **BIM digital twin.** The operator must be able to withdraw a filter along its prescribed service path. Compare two proposed placements against the same as-maintained geometry and the same clearance requirement. Both show an access hatch. In one, a fixed beam crosses the filter’s required travel, so that placement fails the modelled access test. An unobstructed service path can settle the clearance row for the other placement. To rely on the result for the installed room, establish that the geometry used for the test still describes it.
 

@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.43"
-pattern_title: "Connect Observation, Choice and Action in Control"
+pattern_title: "Control a Process: Coordinate Planning and Correction"
 section_id: "C.43:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
-  - "C.43 — Connect Observation, Choice and Action in Control"
+  - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:intro — Intro"
-line_start: 100573
-line_end: 100578
+line_start: 108676
+line_end: 108681
 dependencies:
   - "A.12"
   - "C.11"
@@ -20,10 +20,13 @@ dependencies:
   - "C.30.LCA"
   - "C.32.LCA"
   - "C.40.OD"
+  - "C.43"
+  - "C.43.CT"
+  - "C.43.EX"
 keywords:
 ---
 
-## C.43 - Connect Observation, Choice and Action in Control
+## C.43 - Control a Process: Coordinate Planning and Correction
 
 > **Type:** Method pattern
 > **Status:** Stable

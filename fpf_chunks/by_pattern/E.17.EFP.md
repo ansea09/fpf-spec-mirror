@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.EFP.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
-line_start: 122282
-line_end: 122873
+line_start: 132095
+line_end: 132690
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,7 +72,7 @@ Omitting other source content neither claims whole-source coverage nor by itself
 
 The note names a source-to-target relation when the text expresses a separately identified target, including a changed concern or effective scheme. MVPK face, pins, provenance, and other source fields are inherited by reference unless ambiguity or a load-bearing use makes them relevant.
 
-**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop. If a class distinction still changes what to do, use the compact EFP result.
+**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop expanding the reader’s note. Check [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) separately for any required record of the source and reasoning. If a class distinction still changes what to do, use the compact EFP result.
 
 **Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect the status of a participant covered by the decision, or be cited as evidence, approval, engineering justification, gate, or release reliance.
 
@@ -260,14 +260,18 @@ When one rendering needs its own narrower bounded claim or effect line, blocked 
 A publication-side reviewer starts with five questions:
 
 1. Which source edition is intended: what ClaimGraph, EntityOfConcern and effective ReferenceScheme identify it?
-2. What explanation did the reader ask for? Can the reader recover from this text and its accessible source the relation that explains the result over the requested range? If the request includes choosing how to proceed, can the reader also recover how to make that choice? A few claims can supply the full explanation. Retain the qualifications, return to source and omission disclosures that affect this use. An omitted answer-changing condition blocks this use even if the displayed sentences are true.
+2. What explanation did the reader ask for? Can the reader recover the relation and its grounds over the requested range from this expression and the sources they can use in time? Retain the qualifications, source references and omission disclosures that affect this use.
 3. Does the text assert changed content or concern another entity or effective scheme? If so, which exact target and independently obtaining source-to-target relation support its expression?
 4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and which explanation class changes the reader's next action?
 5. Has the expression begun carrying another unsupported claim, relation, reliance or deliberately coarsened use that must return to its direct pattern?
 
-If a prerequisite is missing, return the exact source-identity, source-sufficiency, target-identity or relation gap. Do not manufacture a target from an omission or repair a gap with a class.
+**How do I find a missing condition?** Start where the source gives a reason for a choice. Hold the other grounds fixed where possible and ask what the source warrants if that reason fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the explanation for this choice fails? Recover what distinguishes those situations and show the reader where to establish it.
 
-Once these prerequisites and the action-changing class distinction are recoverable, the compact note is complete. Open a fuller face-by-face record only when a section 4.2 trigger consumes additional fields.
+A record can explain why somebody chose one method on one occasion. If readers must choose on another occasion, look for the rule connecting their circumstances to the alternatives while the choice is open. Can they establish which conditions hold and what follows in each branch without supplying a choice from the illustration? Give the general argument or a usable route to it. Where the source establishes only the earlier decision, state what is still missing for the later one.
+
+**Would a short note suffice?** Try the reader’s task with the note and what it lets them reach. If that supplies the explanation and its limits, ask what different interpretations of the note would change in its use. If the source, relation and permitted use are clear and classification would change nothing, keep the note for that use. Check separately whether [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) requires a review record that identifies the source. Even when a class label would change no action, preserve all the grounds that record requires. If a prerequisite is missing, return the gap to the author. A class label cannot supply it.
+
+Where a distinction between classes matters, record the class that follows from the answers above (§4.3.a). Give further detail for each publication form only where §4.2.a requires it.
 
 #### E.17.EFP:4.2.c - Interpretant-side block
 
@@ -446,7 +450,7 @@ To retain the sentence, constitute exact target episteme `E_robustnessClaim` and
 
 The selection relation and both limits are explicit in the source, so this is ordinary same-ClaimGraph re-expression. It needs no `addedLinkPolicy`. It is not evidence that work occurred, a gate decision, or engineering justification.
 
-These facts can explain this choice of M-2. Suppose the reader must choose a method for a later job in which the window may change. The account of this selection alone leaves open what to do then. If the source gives a selection rule and the grounds for using it across those conditions, carry them into the explanation, even if the source develops them inside this one case. Otherwise return the supported explanation of this choice and identify what remains to learn about choosing a method.
+For the next job the resource window may have closed. The source explains this choice of M-2. It leaves open whether to wait, change the plan or choose another method when the window closes (§4.2.b).
 
 Selection use concerns exact `U.Method` M-2. Planning concerns `U.WorkPlan` WP-17 under A.15.2. Any claim that work occurred requires a dated `U.Work` under A.15.1. Evidence, engineering-justification, or gate use remains under A.10, B.3, A.20, or A.21 only for a claim of that kind.
 
@@ -525,12 +529,12 @@ Compare the forms against their sources and the grounds available to this audien
 | **Human-authored shift note.** An engineer writes two sentences repeating inspection note N-14. The alternative is a source-linked orientation note. | The two sentences name the inspection and direct the reader to N-14. | Check the repeated claims and the conditions attached to them in N-14. | Compare the two sentences with their source. | The shift note serves as orientation and identifies N-14. The inspection record retains the uses supported by its own contents and conditions. A request to find the operating procedure needs a usable return to that procedure. A shift decision requiring two connected conditions must make both recoverable in time. | Where the simple note provides the commissioned orientation, recommend it with the source return and the use limit. An authorized editor can issue it when publication is due. |
 | **Generated incident explanation.** A report of one recovery adds `therefore the design is robust`. The alternative labels it `AI summary` and links the report. | Both versions display the new conclusion. | The source supports the recorded recovery. Design-wide robustness needs its own target claim and grounds. | Compare the scope of the added assertion with that of the source. | The editor can catch the unsupported inference even when the source link resolves. | Remove the unsupported inference. If a wider claim is still wanted, identify and justify it separately before relying on it. |
 
-The first case establishes the simpler-note boundary through unchanged claims, source recovery and a sufficient use limit. The same boundary applies when a generator produces that adequate note. In the second case, the added robustness claim calls for the identity and support check; a human author could make the same addition. The external literature supplies grounds for the generated, model-facing and interactive populations it studies.
+The two editorial decisions turn on what a reader can recover and what the source supports. Swapping the authors would leave both decisions intact. The external studies in §11 concern the particular populations they examined.
 
 ### E.17.EFP:6 - Bias-Annotation
 
 
-Scope: **Conditional** where explanation-class ambiguity changes use. External source grounding is limited to generated, model-facing, retrieval-facing, or interactive explanation. The simpler-note non-use condition applies whenever that note performs the task. Ordinary human-authored use remains a local design branch.
+Scope: **Conditional** where explanation-class ambiguity changes use. External source grounding is limited to generated, model-facing, retrieval-facing, or interactive explanation. A sufficient note can spare the reader a classification. The need to document its grounds still depends on §4.2.a. Ordinary human-authored use remains a local design branch.
 
 ### E.17.EFP:7 - Conformance Checklist
 

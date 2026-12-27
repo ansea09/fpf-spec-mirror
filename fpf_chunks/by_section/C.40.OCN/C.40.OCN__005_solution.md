@@ -6,12 +6,12 @@ section_id: "C.40.OCN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:4 — Solution"
-line_start: 96220
-line_end: 96385
+line_start: 103845
+line_end: 104000
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -28,13 +28,11 @@ keywords:
 
 ### C.40.OCN:4 - Solution
 
-To construct a bounded opportunity, examine neighboring uses and technologies, distinguish the problem from what someone proposes to supply, develop alternatives where they matter and check which combinations can actually be obtained. Return what the recipient can rely on and what could defeat it. If an open question matters to the recipient's next decision, say how its answer would change that decision.
+*Whose work could change? → What difference would matter there? → What could supply it? → Would it work there, in time? → What could we change on either side? → Which uncertainty is still worth settling?*
 
-Its generic participants are the performer or performers conducting the inquiry, the developing holder or subject, possible receivers or users of the later contribution, and sources or suppliers of material premises. They are Method-side meanings, not actual assignments or Work participants. The inquiry performer may also be the subject of the proposed change; no distinct recommendation recipient is an applicability condition.
+Work from either end. From a receiving difficulty, derive what someone would have to supply. From available means, derive which effects a practitioner could obtain. **Bring the answers together under the same conditions.** For each proposed contribution, keep the circumstances in which the change matters and those in which the holder can make it with the support available. Carry the circumstances shared by both into the next step. If the two cannot coincide, locate the requirement or dependency that separates them. Change it or drop that proposal. A known overlap establishes a possible use within those conditions. If overlap is unknown, ask what would establish it (§§4.3–4.5).
 
-The minimum applicability is a recognizable inquiry question, later-Work concern or aspiration, a holder or bounded candidate holder, a useful horizon, and enough context to ask what would matter and what is protected. Some of these may be provisional. If they cannot be made specific enough to distinguish a useful possibility from a slogan, return the missing frame before claiming an opportunity.
-
-The invariant result is an opportunity account or a gap, rejection or stop. It preserves the distinctions among possible value, supplied evidence, conditional reachability, actual access/support, recommendation, choice, plan, Work and effect. Holder, horizon, search seeds, technologies, suppliers and presentation can vary without changing that way of doing. Removing source qualification, treating a candidate as a commitment, or changing the result into advice to a distinct recipient changes the identification question.
+The investigator, the holder whose work could change, the receiver of the contribution and those supplying evidence can be different people or systems. One person can also explore a change for their own use. Locate these roles closely enough to identify the work, horizon and protected conditions. Who will actually perform the work can remain open.
 
 | Ordinary term | Meaning in this Method | Nearest tempting overread |
 | --- | --- | --- |
@@ -48,15 +46,9 @@ The invariant result is an opportunity account or a gap, rejection or stop. It p
 
 When promise content itself becomes a relied-on claim, use [A.2.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a23---upromisecontent--promised-outcomes-and-acceptance-criteria); commitment, provider, access and fulfilment remain separate. When a claim needs an actual Problem or problematic-for relation, use [C.22.PFR — Problematic-For Relation](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c22pfr---problematic-for-relation) to establish the actual condition, the applicable adverse criterion and the entity and use for which it is a problem. This Method can work with explicitly provisional problem statements without inventing those stronger relations.
 
-State the holder, prospective later Work or concern, receiving situation, horizon, protected conditions and inquiry budget. Name what is known, what is merely suggested and which questions the inquiry may investigate. Include permissions needed for the inquiry itself; permission to read or ask is not permission to trial an intervention.
+Start with a concern specific enough to recognise a useful change. Set the time available to investigate and the horizon for making the change. Determine what the inquiry may cost or expose, what the inquirer may do and what must be protected. Permission to ask may leave a trial unauthorised. One existing answer may suffice to settle whether to continue.
 
-Do not demand a fully specified goal before discovery. “Explore a useful contribution to engineering handoffs in the next quarter” can be enough to begin if the possible receivers and stakes are recoverable. “Develop in AI” is not enough to end: it needs a useful problem, contribution and dependency account.
-
-A small reversible inquiry may use a few source checks and conversations. A consequential commitment will need much stronger domain evidence, but that is not a reason to manufacture certainty during opportunity construction.
-
-The following operations develop the opportunity. They express information dependencies and permit iteration; they do not impose a schedule. Return to the earliest changed claim, not automatically to the beginning.
-
-The independently usable opportunity Methods supply the missing contributions: C.40.OI bounds the inquiry, C.40.OC characterizes its subject, C.40.NU searches, C.40.PC constructs the problem and contribution, C.40.DC constructs directions, C.40.JF qualifies joint reachability, C.40.OP retains useful continuations and C.40.RQ requalifies change. Enter at the missing result; an adequate existing contribution need not be reconstructed. The connections below explain how their results form one opportunity account.
+Use the following methods at the point of difficulty. [Bound the inquiry](https://fpf.tools/C.40.OI:4), [characterise the subject](https://fpf.tools/C.40.OC:4), [find uses or means](https://fpf.tools/C.40.NU:4) or [establish what to offer and why](https://fpf.tools/C.40.PC:4). [Develop alternatives with their support](https://fpf.tools/C.40.DC:4) and [check what can be obtained together](https://fpf.tools/C.40.JF:4). [Keep useful possibilities](https://fpf.tools/C.40.OP:4) and [reconsider what changes](https://fpf.tools/C.40.RQ:4). An existing answer can carry you across any of these steps.
 
 
 
@@ -65,7 +57,7 @@ The independently usable opportunity Methods supply the missing contributions: C
 
 Describe what the holder might contribute, for whom, in what situation and over what horizon. Distinguish the receiver's useful result from the holder's desired learning, status, product or technology use. Ask what would remain unsatisfactory if nothing changed, and whether the receiver cares about that difference.
 
-Keep alternative formulations when they materially change the opportunity. One inquiry may concern recovering an acceptance premise; another may concern supporting shift handoffs. Those are not merely two implementations of one already accepted result. Use C.40.PC to develop the worthwhile problem and proposed contribution; retain the material formulation difference and obtain any missing subject contribution before treating a premise as established.
+Keep different problems in view when they would change the contribution. To tell them apart, suppose one were fully solved. What would the receiver still need to do? Where the two answers differ, ask which remaining difficulty matters and why (C.40.PC).
 
 Start from a qualified demand or problem account when one exists. If the reason to explore is only a supplier's enthusiasm, preserve it as a search lead, not as an established need. If a receiver sees no need, check which uses their answer covers. Do other affected parties or protected conditions give reason to continue? Revise or drop the lead accordingly.
 
@@ -76,6 +68,8 @@ Start from a qualified demand or problem account when one exists. If the reason 
 
 Begin in the direction the receiving question leaves open. Work from an affected use towards possible support, from a technology towards other applications, or from a desired characteristic towards ways of obtaining it. Seek another direction where it could change the answer or a range of alternatives was commissioned. For each lead, record its source and the difference that could matter.
 
+**Where might we find a different way?** Take a job for which the usual means works. Which condition could we lose while the result still matters? Look for work already done without that condition. What supplied the effect there? Try the reverse question too. If a means produces an effect we cannot use here, where would that effect change what someone can do? Check the proposed difference with the people doing the work or with evidence from it ([C.40.NU §4.4](https://fpf.tools/C.40.NU:4.4)).
+
 | Search move | Question that changes a candidate |
 | --- | --- |
 | Neighboring use | Where does a comparable receiving difficulty occur, and what changes when users, scale, timing, environment or acceptance conditions differ? |
@@ -83,9 +77,9 @@ Begin in the direction the receiving question leaves open. Work from an affected
 | Neighboring characteristic | Could a different latency, reliability, reversibility, accessibility, interpretability or burden create a useful contribution even without a new technology? |
 | Combination or changed support | Could a known contribution become useful through different access, review, interfaces, resources or a bounded sequence of supported steps? |
 
-Use explicit value questions to generate possibilities, rather than scoring only the first available products. Keeney's [2012 value-focused brainstorming](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251) is a historical Method anchor for that move and for individual generation before group anchoring when a group is involved. It is not a requirement for a workshop, proof of current prevalence or a reachability theory.
+**Where might the first list have missed a direction?** Ask what matters to each affected party and why. Which ends would still matter if the proposed means became unavailable? Take each end in turn, including one the current offers serve poorly. If you were free to pursue that end, what could someone do differently? Work back to a contribution that would let them do it. When people are likely to follow the first suggestion, let each generate possibilities before discussing the joint list. Ask what each separate proposal neglects. Could an operation devised for one end remove an obstacle to another? Return the proposals to all the requirements together. This uses [Keeney’s value-focused brainstorming](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251) and the comparison in [§11](https://fpf.tools/C.40.OCN:11). It can reveal a different use for a familiar ability ([§5.2](https://fpf.tools/C.40.OCN:5.2)).
 
-Name the generation operation used—for example, substitute the receiving use, vary the required characteristic, combine two support contributions or remove an assumed technical constraint. Keep the search scope, source dates and stopping reason sufficient for the next use. Search time, idea count, novelty score and geographic distance from an archive are not evidence of practical value.
+Keep the change that produced the lead, its source and date, the search boundary and the reason for stopping. What would be different for the recipient? Finding something unfamiliar can prompt that question.
 
 Stop widening when the inquiry has enough materially distinct leads to expose the decision-bearing unknowns at its chosen effort, or when a missing domain premise prevents useful further construction. State unsearched areas if their omission can change the return. For a complete set, state its boundary and establish coverage by a rule, a complete source or justified exclusions. Otherwise report the searched extent and any consequential open areas.
 
@@ -94,11 +88,9 @@ Stop widening when the inquiry has enough materially distinct leads to expose th
 
 #### C.40.OCN:4.3 - Turn a lead into a problem and a proposed promise
 
-For each lead worth further inquiry, connect four things in the terms of the work: the receiving situation, the useful difference, the proposed contribution and the evidence or hypothesis linking them. Then ask whose facts or judgment can confirm whether that difference matters at the needed scale.
+**What can we offer?** Start at the moment a receiver would use it. Which decision or action is now blocked? What would become possible if the contribution arrived? What would still be missing? Work back to the content, timing and quality the receiver would need, then to what a supplier can undertake to provide and how the receiver could check it. Where the receiver could obtain the same result already, compare the cost, reach or dependence that would change. If nothing of value changes, set that lead aside.
 
-For example, “use a new model in engineering” may become “help a receiving engineer recover which acceptance conditions a supplied evidence package does not yet support.” The proposed promise concerns recoverable qualification information, not faster approval, higher quality or automatic acceptance. Those stronger benefits need separate evidence.
-
-Keep the niche, problem and promise distinct. A niche names the possible fit. The problem explains why the missing or inadequate result matters. The proposed promise says what could be supplied and judged. A useful research opportunity need not be a commercial offer; it needs a worthwhile question and an inspectable result.
+The **niche** is this possible fit. The **problem** explains why the foregone result matters. The **proposed promise** covers what someone could supply. Identify who could establish each link, including whether the work would actually change. In research, settling a worthwhile question can itself be the contribution.
 
 Reject or revise a lead when evidence defeats it. Where value remains uncertain, keep the hypothesis and the question that could settle it, even if further inquiry would cost too much. A provider's promise shows what it offers. Does the receiver need it? Can the provider deliver it?
 
@@ -107,13 +99,11 @@ Reject or revise a lead when evidence defeats it. Where value remains uncertain,
 
 #### C.40.OCN:4.4 - Construct different directions with their supports
 
-Build the possibilities the inquiry needs for addressing the problem or realizing the contribution. Change the intervention, the work performed, the distribution of contributions, the support, the timing or the proposed result where those differences matter. Distinguish a different result premise from a different way of obtaining one result.
+Hold a required contribution fixed. Trace one way to supply it back to the first dependency that could fail. Can the same holder acquire what is missing, exercise a capability already present or rely on someone else for that step? Could a different arrangement remove the need for that step ([C.40.CU §4.4](https://fpf.tools/C.40.CU:4.4))? Follow each change forward. Which decisions, access and continuing support would it leave to each party? Price the transition as well as use. Compare with the current way, a smaller repair or a staged change where these could suffice.
 
-A direction should say more than “train,” “buy,” “automate” or “hire.” State the prospective contribution, the holder change if any, necessary access and support, protected conditions and the transition that would have to become possible. One option may develop a capability; another may make an existing capability usable through better access; a third may obtain a qualified external contribution.
+**When need and means never coincide**, find the step that requires a condition the receiving work rules out. What must pass from that step to the next? Try moving the step to where it is possible and supplying just its useful result. Or keep the step in place and seek a substitute input that the holder can obtain there. Work back to available means. Then follow the changed sequence forward, including how the receiver could tell when to rely on the result. Which difference could still change the receiver’s decision? A smaller offer works only if it preserves what that use requires (§5.1). If no single condition explains the conflict, check which conditions fail together (§4.5).
 
-Use C.40.DC to construct materially different directions and their support configurations. Use A.15.9 to establish what the available evidence covers for the subject of the proposed change and whether to request more. After one result/use/acceptance premise is stable, an applicable organizational Method can compare whole organizational obtaining arrangements. Before that point, forcing every lead into the same-result comparison would conceal the still-open opportunity question.
-
-Retain the obtaining baseline, a smaller repair, a staged direction or no change when they answer the inquiry. Do not count a fragment as a complete direction merely to populate a table, and do not discard a potentially useful contribution only because its supporting arrangement is not yet designed.
+If the holder can supply only part, return that part to the receiver’s work. Can the receiver still obtain something worthwhile? What demand would the smaller contribution put on others? For a changed result, renew the reason to pursue it (§4.1) and what could be offered (§4.3). For the same result, use C.40.DC and the applicable organisational method to compare complete alternatives. Use A.15.9 to decide which further grounds to seek.
 
 
 
@@ -124,7 +114,9 @@ Identify the premises whose absence would block the proposed transition or chang
 
 Use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a159---use-or-request-a-bounded-result-from-another-practice) to assess the available results. Leave a specialist judgement to a qualified contributor. Check the undertaking. What work is due even if you already know the answer? For a further inquiry you can decline, compare what it would establish with the full burden of obtaining and using the answer.
 
-For each material transition, state the starting condition, the proposed change, the enabling premises, the evidence and uncertainty, and what could prevent completion within the horizon. Keep the joint condition visible: two individually feasible steps may compete for the same performer's time, data access or budget. A chain is not feasible merely because each box sounds feasible.
+Follow each direction from its actual start. At every transition check the enabling conditions and the result needed by the next. Charge concurrent demands to the same available supply and count a shared operation once if one performance serves all ([C.40.JF §4.3](https://fpf.tools/C.40.JF:4.3)). Include ongoing work. With freely interchangeable units in one window, a finite choice of fixed demands and no further scheduling constraints, how much must we keep available? If any one alternative could be required and we will know which before allocating those units, reserve the largest remaining demand. Anything less could rule out that alternative, and that amount covers any one. Add the separate demands if they must all be met (§5.1).
+
+**Can we leave the choice open?** Find the first action that differs between the directions. When will the holder know which contribution is needed? If that will be too late, work back from each use to the preparations from which the holder can still deliver. Can we make one preparation, possibly a plan that adapts to earlier reports, that leaves a route for every use we must cover? If so, check whether the later choices can be made on what the holder will then know ([C.43 §4.3](https://fpf.tools/C.43:4.3)). For each feasible preparation, try to find a situation in which every way of proceeding would fail either there or in at least one situation the holder could not distinguish from it at that decision. Compare everything the holder could tell by then, including prior knowledge, their own actions and observations and the arrival or absence of a report. Such a group rules out that preparation. If no preparation works, identify which uses or later choices conflict. Seek a way to distinguish those uses earlier, supply the missing means or narrow the offer.
 
 Use the strongest supported wording:
 
@@ -135,16 +127,16 @@ Use the strongest supported wording:
 | A qualified condition rules out the proposed transition | Reject or revise the affected direction for that use; preserve another direction whose basis is independent. |
 | The holder's starting condition, required changes or enabling conditions are unspecified | Return an unresolved candidate. Name the missing condition or change and the evidence needed to establish it before claiming a reachable next step. |
 
-A person's capability envelope, an access/expression differential and a recovery test answer different questions. None alone selects an intervention or proves learning transfer. An AI benchmark, an organization allocation result and a provider promise have equally specific boundaries. Do not transfer one holder's mechanism or evidence to another by analogy.
+A person's capability envelope, an access/expression differential and a recovery test answer different questions. None alone selects an intervention or proves learning transfer. Establish who performed which operation, with what help, when applying evidence of success to the proposed change. What will the new holder have to achieve independently? Which enabling conditions and which evidence of success will carry over (§§5.2–5.3)?
 
-To claim that the changes are feasible for this holder and horizon, obtain the human, AI, engineering or other domain result that establishes feasibility. Keep reachability conditional while that result is missing. A curriculum sequence, an archive entry or a “zone of proximal development” label can help identify a possibility to investigate.
+To claim that the changes are feasible for this holder and horizon, obtain the human, AI, engineering or other domain result that establishes feasibility. Keep reachability conditional while that result is missing. Use accounts of possible routes to identify dependencies that still need checking.
 
 
 
 
 #### C.40.OCN:4.6 - Preserve useful stepping stones and return the next question
 
-For a stepping-stone claim, name the option or region it could open, the enabling transition and the evidence that supports that connection. Distinguish a candidate stepping stone from one whose retention is already justified under an applicable policy. A data-access inquiry can be a candidate stepping stone toward representative evaluation; it does not itself demonstrate capability or authorize use of the data.
+For a stepping-stone claim, name the option or region it could open, the enabling transition and the evidence that supports that connection. Distinguish a candidate stepping stone from one whose retention is already justified under an applicable policy. Work back from the later option. Which step would become impossible, arrive too late or need a different source if this candidate disappeared? Test substitutes with everything you plan to release already removed. Include the ability to try a different comparison when that is part of the later work ([C.40.OC §4.2](https://fpf.tools/C.40.OC:4.2)). A candidate may enable the next inquiry even when it cannot supply the final contribution (§5.1).
 
 If a generation archive is useful, use [C.18](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c18---open-ended-search-archive-and-front-stewardship) with this named generator, its operators, descriptors, source/lineage and retention basis. A retained archive can preserve exploration value beyond the current front. Front membership needs its own comparator and admissibility; neither archive nor front is a recommendation or permission.
 
@@ -152,7 +144,9 @@ Claim a changed possibility space only when it matters and the earlier and candi
 
 When choosing which opportunity or question to consider next, declare the receiving policy: relevant value, burden, delay, protected conditions and uncertainty. A partial comparison can be enough. A C.19 pool policy is used only when that pool and policy exist; there is no default explore/exploit setting.
 
-Return the useful opportunity and the unresolved distinction that limits it. Where the recipient needs a next inquiry question, state what its plausible answers could change. Before recommending an additional probe or request, compare its attainable contribution with its full burden and alternatives through C.11.DUA and A.15.9. A selected probe retains its feasibility, exposure, authority, and execution conditions; an inactive probe creates no request or omission record.
+**Which question is worth answering?** Take the next choice that could close a route. Hold the known facts fixed and find plausible answers that would change what can still be offered or what the receiver could use. Who could tell those answers apart before the choice? Compare the gain with delay, effort, risk and displaced work (C.11.DUA, A.15.9). Include what investigating could itself change or foreclose. Return the unresolved condition when we lack authority or the answer would come too late or cost too much. A proposed inquiry places no order.
+
+**Have we explored enough for this choice?** Ask the people affected what still troubles them about the proposed directions. What would change if an omitted consideration mattered, a forecast were wrong or two demands coincided? Try the change with them. If it alters the next worthwhile action or reveals another use, revise the account and test that difference. If it leaves the next step intact, reserve the issue for the choice it could affect. People may reach clarity while a necessary fact remains unknown. They may also be ready to investigate and still disagree about what to choose. State what can be done now and what the person responsible must still settle (§5.2).
 
 #### C.40.OCN:4.7 - Return the opportunity and reopen the affected premise
 
@@ -171,13 +165,9 @@ Use a short account when it carries the needed distinctions. These are content p
 
 The account may return a qualified candidate, a conditional candidate with a missing premise, a rejected direction with its reason, or an unresolved frame. It can stop without a recommendation. A source bibliography, score or diagram alone is none of these results.
 
-Reconsider an opportunity when a relied-on problem, promise, source, holder configuration, dependency, protection, horizon or comparison policy changes. Map the change to the candidate claim and any retained stepping stone or downstream advice that used it. Preserve independent claims.
+Start at the changed premise. Recover each use of it, including uses in advice, access to evidence and the reason for keeping material. Which conclusions still have independent grounds? With changed permissions, ask separately who can inspect each source and which operations they can perform with it. Reconstruct what each surviving way can establish on the material it can still use. Does excluding part of the material also exclude the people or conditions for whom the opportunity mattered? If so, restrict the claim or seek another source. Earlier work remains part of the history.
 
-When the data owner narrows access (§5), check separately what analysts may inspect and what tools may process. Keep the manual route for the full set only if its own permission still covers it. If both lose access, restrict both. Reconsider what either can establish for the intended use. The change in permission leaves the history of earlier Work intact.
-
-If the new source set also excludes the region that a candidate stepping stone was meant to open, revise or remove that retention rationale. Another retained candidate does not become invalid by association. An unchanged decision can still need new grounds. Drop an optional question when its answer can no longer affect the decision, its justification or any other intended use. Carry out promised work unless the undertaking has been validly changed or discharged. Report any obstacle to the responsible party.
-
-A factual change in one application does not automatically change this reusable Method. Reopen the Method's claims when evidence or a stronger practice line shows that its search, problem/promise construction, dependency reasoning, reachability rule or stop omits a material action. G.11 supplies source refresh; C.40.RQ requalifies an affected opportunity. A recurring failure of this Method returns to its maintainer.
+Keep a stepping stone whose next use has independent grounds. If only the lost use justified keeping it, find another use worth its cost or release it when permitted. Drop optional questions that can no longer change the choice, its grounds or another intended use. Discharge commitments or have them validly changed, reporting any obstacle. Use C.40.RQ for the affected opportunity. A recurring omission across different inquiries can call for revising the method itself. Use G.11 to refresh the source basis.
 
 #### C.40.OCN:4.8 - Recognize the contribution and qualify reliance
 

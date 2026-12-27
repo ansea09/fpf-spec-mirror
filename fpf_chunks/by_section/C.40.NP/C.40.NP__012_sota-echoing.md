@@ -6,12 +6,12 @@ section_id: "C.40.NP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:11 — SoTA-Echoing"
-line_start: 99142
-line_end: 99149
+line_start: 107133
+line_end: 107140
 dependencies:
   - "C.18"
   - "C.19"
@@ -28,9 +28,9 @@ keywords:
 
 ### C.40.NP:11 - SoTA-Echoing
 
-C.40.CD already permits a useful construction to change the next problem. C.18/C.19 preserve exploration and selection beyond a fixed objective; E.23 distinguishes improvement from improvement of its means. This Method develops the practical return from a qualified result to a newly attainable problem, including an inquiry whose result is knowledge. It considers the means and cost of pursuing it. If a current practice already supplies that return, use it without another cycle.
+C.40.CD already permits a useful construction to change the next problem. C.18/C.19 preserve exploration and selection beyond a fixed objective; E.23 distinguishes improvement from improvement of its means. This Method develops the practical return from a qualified result to a newly attainable problem, including an inquiry whose result is knowledge. It considers the means and cost of pursuing it. If a current practice already supplies that return, use it without another cycle. Where a different practitioner can try the method, §4.3 also works in the other direction. The difference that explains a failure there can suggest a new comparison here. A report of success or failure alone leaves the change to investigate open.
 
-C.36/C.36.RP supply cultural reconstruction and renewal. The 2024 essays on role communities [inside a company](https://ailev.ru/1741032.html) and [around a company](https://ailev.ru/1741983.html) motivate attention to overlapping organization/community relations, participants' own journeys and competing formal and informal influence. They are conceptual contributions, not evidence for universal predictions about human replacement or office disappearance.
+**Adapt** the distinction in Anatoly Levenchuk’s 2024 essays on role communities [inside a company](https://ailev.ru/1741032.html) and [around a company](https://ailev.ru/1741983.html). The same people can act through an organisation and participate in communities where different people influence what they try. Following assignments alone can miss someone able and willing to develop a variant. In §4.3 find who could arrange a first use and who could put the result to work. The extra inquiry earns its cost when a useful trial, objection or revision would otherwise be lost (§5.2). Revisit it when a participant withdraws or can no longer report the decisive difference. These essays suggest where to look. Establish actual commitments, uptake and [the means of renewal](https://fpf.tools/C.36.RP:4.6) in the practice concerned. They supply no general prediction of which people or offices will be replaced.
 
-The integration-lead and editorial cases are constructed explanations of these connections, not measured effectiveness results. Growth, transfer, retained independence and comparative burden require evidence from their use. Scientific or computational open-endedness mechanisms remain with their research and subject Methods; this general construction does not supply an executable learning algorithm.
+The applications in §5 illustrate the reasoning. Growth, transfer, independence and comparative burden require evidence from use. For a scientific explanation or a computational mechanism of open-endedness, establish what produces continued variation and selection in the subject under study. The return to an attainable question here leaves that mechanism to be explained.
 

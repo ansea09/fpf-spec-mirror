@@ -6,12 +6,12 @@ section_id: "C.16.IR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:4 — Solution"
-line_start: 62944
-line_end: 63035
+line_start: 65502
+line_end: 65603
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -25,15 +25,17 @@ keywords:
 
 ### C.16.IR:4 - Solution
 
+*Whose property, when? What had to happen for us to get this reading? What else could have happened? Which unknowns had to stay the same? What can I already settle, what can I act on and what will I lose if I wait?*
+
 Construct the cases compatible with the indication and relevant conditions. Obtain the sought values represented by those cases, retaining the distinction between feasible cases and bounds that contain all solutions. Use that result to answer the question.
 
 #### C.16.IR:4.1 - Fix the sought distinction and available relation
 
-State the quantity or property being sought, its subject and conditions, and the question that depends on it. Distinguish the state before measurement, the state during interaction and the reported indication when they differ. For the voltmeter case in :5.1, the target is open-circuit source voltage, while the reading is the voltage with the instrument connected.
+State the quantity or property being sought, its subject and conditions, and the question that depends on it. Distinguish the state before measurement, the state during interaction and the reported indication when they differ. When the observation can alter the subject, what connects the observed state to the one in question (§5.1)?
 
 Recover the relation used to interpret the indication, including the domain of each unknown, relevant calibration, influences and error assumptions. Keep a known input as known and an unknown influence as a variable. Derive a missing contribution with C.16.MR before treating it as part of the available relation.
 
-A domain restriction needs its subject meaning. Positive length, a known rotation range and a passive resistance bound can exclude mathematical solutions when those conditions hold. An inconvenient branch is a reason to inspect the model, not a reason to drop that branch.
+Apply a domain restriction only where you can justify it for the subject under the stated conditions. If a mathematical solution falls outside the range, name the condition it violates. If a branch merely looks implausible, inspect the model and the evidence for that restriction (§5.4).
 
 State whether the receiving question needs a point value, an interval, a threshold decision or a comparison. This selects which remaining differences matter.
 
@@ -43,7 +45,7 @@ Substitute the indication into the relation. Include the domains, calibration an
 
 **Was that the original state?** [Work back](https://fpf.tools/C.16.MR:4.2) through the observation and the change to the subject. Which states could have yielded this indication? Which earlier states could have led to those? Carry shared unknowns through both steps. If a calibration already relates this reading to the original state, use it directly.
 
-For example, weighing a dry residue can settle a question about the wet sample. Suppose the only change was loss of water. Then the original mass was at least the dry mass. If the recovered water accounts for the entire loss, add its mass back. If only the residue survives, two initial water contents could leave it in the same state. Even a perfect new weighing of that residue cannot distinguish them. A replacement sample needs its own relation to the original.
+**What has the procedure removed?** Where an additive quantity can only have decreased, the remainder gives a lower bound on the original. Recover the loss or bound it and add it back under the same balance. If two starts can leave the same remainder and all other traces available to you agree, observing just that remainder more precisely cannot distinguish the starts. A replacement sample needs its own relation to the original (§5.4).
 
 With bounded error, include the unknown error in its stated range. If a relation gives an ideal indication f(x,z), x is the sought value, z contains influential unknowns and r is the reported reading, a common model is:
 
@@ -61,23 +63,25 @@ A probability model supplies a different additional contribution. Values inside 
 
 #### C.16.IR:4.3 - Obtain values or bounds without losing alternatives
 
-Try elimination, a direct bound or a small finite calculation. Estimate the work before enumerating cases (§5.3). For a harder numerical formulation see C.29.2.
+For a threshold, try bounding the quantity first. For a value, eliminate shared unknowns where possible. With a finite range of distinct alternatives, estimate the work of considering all of them. A single repeating count can admit many totals ([C.16.MR §4.4](https://fpf.tools/C.16.MR:4.4)). For several such counters with known starts observing the same events, generate candidates from the longest period and check the other readings. If none fit in the complete range, the assumptions and readings conflict. Once one count fits, use the periods to recover the rest. Every other solution differs by a multiple of each period, and adding any common multiple preserves every reading. Thus the least common multiple gives the spacing before imposing the range (§5.3). For a harder numerical formulation see C.29.2.
 
 During elimination, preserve the conditions of each operation. Dividing by an unknown expression can discard its zero case. Squaring an equation can admit additional roots. Test the retained cases in the original relation and domains. Finding one root establishes a possible case; uniqueness requires an argument covering the admitted domain or a sufficient justified restriction.
 
 **Which errors still matter?** After substituting the readings, collect all terms from the same unknown influence before bounding the result. For an affine expression `y = y₀ + Σ cᵢ eᵢ` with `|eᵢ| ≤ Bᵢ`, the deviation from `y₀` is at most `Σ |cᵢ| Bᵢ`. A zero coefficient removes that influence. If all combinations are possible, choosing each error at its limit with the sign of its coefficient reaches the upper endpoint. Reversing all signs reaches the lower. Otherwise these may be outer bounds. A common calibration certificate alone leaves open which errors had the same value.
 
-For example, take the pump in C.2.P §4.1.3. The outlet and inlet gauges read 4 and 2 bar at one operating point. Suppose each shows true pressure plus a stable offset within ±1 bar. In bar, the true rise is `2 − (e_out − e_in)`. A common offset cancels and leaves a rise of 2. With separate offsets and all combinations possible, the rise can be 0 to 4. For a rise below 3 the planner schedules inspection. So the planner needs only to know whether `e_out − e_in > −1`. Apply the same pressure to both gauges while the offsets hold. Subtract the inlet gauge reading from the outlet gauge reading. This gives the offset difference even if you do not know the applied pressure. Later drift could defeat this recovery.
+**Can we measure just the correction we need?** Express the error in the requested result as a combination of unknowns. Look for an input on which the true result is known and the same combination still enters additively. For a difference, try giving both instruments a common input. Subtract the known result from the indicated one to recover the error, then subtract that error from the original result. Check its stability across the two occasions.
 
-Return to the quantity needed. Other influences may stay unknown when every compatible case gives the same answer. In §5.1 two zero readings settle the voltage while leaving internal resistance open.
+**How accurately must we recover a difference?** Let the indicated difference be `d` and the combined additive error be `e`. For a true difference below `T`, we need `d − e < T`, or equivalently `e > d − T`. An observation that settles this comparison suffices even if it cannot determine either offset. Check the strictness at the boundary (§5.4).
 
-**If a full solution costs too much**, distinguish a feasible case satisfying all conditions from an outer bound containing every solution. Two feasible cases can prove ambiguity. A bound entirely on one side of a threshold can settle it. A bound straddling it may just leave the calculation unfinished. For example, if x ≥ 0 and x² = 9, the bound 0 ≤ x ≤ 4 straddles 2 but only x = 3 fits.
+Return to the quantity needed. Other influences may stay unknown when every compatible case gives the same answer (§5.1).
+
+**If a full solution costs too much**, distinguish a feasible case satisfying all conditions from an outer bound containing every solution. Two feasible cases can prove ambiguity. Once feasibility is established, a bound entirely on one side of a threshold can settle it. A bound straddling it may just leave the calculation unfinished. Try to obtain a feasible value on each side or to exclude one side using the original relation (§5.4).
 
 Use a validated enclosure method when the conclusion depends on retaining every solution through numerical calculation. Ordinary sampling can discover a counterexample but can miss another branch. When computation has not established existence, completeness or a needed bound, retain that limitation in the answer instead of interpreting solver termination as the missing result.
 
 #### C.16.IR:4.4 - Test what is resolved for the receiving question
 
-For a point value, do all compatible cases agree? For a threshold, test the condition throughout that set or a sufficient outer bound. First establish that a case exists. To show ambiguity exhibit two feasible cases with the same readings and different answers. A bound crossing the threshold alone leaves that open.
+For a point value, is it defined and the same in every compatible case? For a threshold, test the condition throughout that set or a sufficient outer bound. First establish that a case exists. To show ambiguity exhibit two feasible cases with the same readings and different answers. A bound crossing the threshold alone leaves that open. A particular reading can settle the question even if another possible reading would leave it open. Before changing the procedure, [check what you could promise for every reading](https://fpf.tools/C.16.RM:4.3). If one more original result could reverse the verdict, could changing just that item make the two histories look alike afterwards? Which difference could we still observe now?
 
 An empty set signals a conflict among readings, model and domain. A failed search can leave consistency open. Check recording, uncertainty and a possible change of subject. After a change of readings, uncertainty, calibration or domain, recover the feasible set. If it is a nonempty subset of the earlier set, the old bounds on the same quantity still hold. Justify them separately for any additional cases. Recalculate when the verdict or requested range needs it. Sensitivity within one branch and ambiguity between branches can require different remedies.
 
@@ -93,13 +97,15 @@ With both totals fixed, shifting H adds exactly as much to one part as it takes 
 
 What would the success rate be at a different mix? Each observation succeeds or fails once, the kinds partition them and their sizes `nᵢ > 0` are known. Check the reported total against those sizes. With target shares `wᵢ ≥ 0` summing to one and counts of successes `sᵢ`, the rate is `Σ wᵢ sᵢ/nᵢ`. Thus each success has weight `wᵢ/nᵢ` in §4.4.
 
-**With just a total**, fill the lowest weights first for a lower bound, highest first for an upper bound. Any move to a cheaper open place lowers the sum. With unrestricted outcomes both extremes are attainable, so opposite verdicts leave a threshold open. One lower bound above the other's upper bound establishes a higher rate. This is necessary too if those extremes can coexist. Restrictions may exclude an extreme (§4.2).
+**With just a total**, fill the lowest weights first for a lower bound, highest first for an upper bound. While a success at a higher weight can move to a vacant lower weight, moving it lowers the sum. Once none can move, the lowest places are filled up to ties. Reverse the argument for the upper bound. With unrestricted outcomes both extremes are attainable, so opposite verdicts leave a threshold open. One lower bound above the other's upper bound establishes a higher rate. This is necessary too if those extremes can coexist. Restrictions may exclude an extreme (§4.2).
 
-**Which counters should we keep?** Before observing outcomes, allow all binary assignments and count each observation once in one group. Imagine a borderline pass. Could exchanging one success and one failure tip the verdict? That is how [voting theory distinguishes the influence of two voters](https://arxiv.org/pdf/1411.0944#page=3). Apply the exchange to the comparisons you promise. Pool two observations exactly when no assignment of the remaining outcomes lets a swap change any required answer.
+**Which counters should we keep?** Choose the grouping before observing the outcomes. Suppose all binary assignments are possible, each observation goes into exactly one counter, and only the counts will be available. A counter gives the number of successes in its group. Imagine a borderline pass. Could exchanging one success and one failure tip the verdict? That is how [voting theory distinguishes the influence of two voters](https://arxiv.org/pdf/1411.0944#page=3). Apply the exchange to the comparisons you promise. Pool two observations exactly when no assignment of the remaining outcomes lets a swap change any required answer.
 
 * If swaps AB and BC are harmless, so is AB, BC, AB, which swaps A and C. Swaps within each resulting group connect all allocations with its count. To recover the answers, place its successes anywhere inside it. A harmful swap within a counter would be invisible. So these are the coarsest groups.
 * For exact rates compare the [weights](https://fpf.tools/MATH.11:4.3) at every required mix. If all mixes matter, count each kind separately.
 * For a threshold verdict of at least `T`, separate weights `a < b` exactly when the other successes can contribute `T − b ≤ s < T − a`. Adding `b` reaches the threshold where `a` falls short.
+
+**When will we know the threshold?** Use every threshold the recipient may still select after the individual outcomes are gone. If any threshold is allowed, two different rates must be distinguished. The larger rate is itself a threshold giving opposite verdicts. Keeping the exact rate suffices. For a limited menu, apply the exchange test just to those comparisons (§5.5). When the later user also gets [a new count after a change](https://fpf.tools/C.28.IE:4.5), check what it tells them together with the record.
 
 **Which pairs need testing?** For one threshold, sort contributions. Only test neighbours. With all other outcomes fixed, put one success among three ordered contributions. If exchanging the extremes never matters, the middle placement gives the same verdict. So too for one failure among the three. Thus interchangeable observations form consecutive groups. For several thresholds or mixes sort separately for each comparison. Keep observations together only if they are interchangeable in all of them.
 
@@ -111,7 +117,11 @@ With [overlapping counters](https://fpf.tools/C.29.1:4.4.1), unchanged totals ca
 
 #### C.16.IR:4.5 - Choose the useful return
 
-Return the value, range or comparison with the conditions that support it. Stop when it is sufficient for the intended use. A lower bound can be more useful than an unnecessarily precise estimate.
+Return the value, range or comparison with the conditions that support it. Stop when it is sufficient for the intended use. A lower bound can suffice. If the question is whether the readings determine the answer, two compatible histories giving different answers can complete the inquiry. If a decision is still due, check what you can do under either explanation and every other one that fits.
 
-[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? In §4.2 we might need to retain the water now. If a bound is inconclusive, try tightening it. If two answers fit, that may settle the question of identifiability. For a more definite answer, look for an observation that would separate them. In §5.3 both counters had to cover the same events. Use C.11.DUA to weigh the gain against the work. Consider acting under uncertainty or leaving the question open. B.5.MPC.R connects physical, mathematical and computational revisions.
+[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? What would distinguish two histories that still fit? When could we still arrange to record it? When could we observe it? To combine readings, establish what stays fixed. Include possible changes in the joint relation. Can we eliminate the unknown change when solving for the quantity of interest? If it still affects the answer, what bounds would suffice (§5.1)? Before repeating a measurement, ask what each possible reading could rule out and whether some reading would still leave the question open (§5.2). [Compare the prospective gain](https://fpf.tools/C.11.DUA:4.2.3) with the work and delay.
+
+**Would the distinction change the action?** For each indication take all histories still possible on the operator’s information. Which commands secure the effect in every one of those histories? A command common to all can make the remaining uncertainty immaterial. If there is none, would better information reveal a usable choice, or is the effect unattainable even in a known situation? Check also whether the operator must [remain free to choose the form of command](https://fpf.tools/B.5.MPC.IC:4.2).
+
+For an absolute setting, determine which previous changes it replaces and which reference the device will use. For an increment, recover the state to which the device will add it. For **either** command, what might still change after it finishes and before we need the result? Keep earlier and later contributions together as they can occur in one history. Work back from [the tolerance on the total effect](https://fpf.tools/B.5.MPC.IC:4.4) before choosing what to observe or hold fixed (§5.4). Check any separate obligation to measure or explain what happened.
 

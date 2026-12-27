@@ -6,12 +6,12 @@ section_id: "B.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:4 — Solution"
-line_start: 46444
-line_end: 46606
+line_start: 48130
+line_end: 48296
 dependencies:
   - "A.1"
   - "A.10"
@@ -58,7 +58,9 @@ Establish which prior whole, if any, is being compared. For a first constitution
 
 When the prior identity grounds are unavailable or disputed, use :4.0 to recover or compare their basis if this could change the result. A decision common to the supported identity alternatives can go ahead. An assertion naming the continuing individual still needs grounds that distinguish it. First constitution, recognition and a prospective design supply no prior holon for `existingWholeRef` by themselves.
 
-**If an arrangement is to be designed,** begin with the result its users must be able to obtain or maintain. Check first what the present arrangement can already supply. If its continued use meets the commission, that can settle the design decision. For an unmet condition or an expressly commissioned alternative, trace the required result to the contribution, connection or authority needed at the time of use. Consider whether an allowed change inside the existing whole, an external service or a differently constituted whole could supply it. Choose the constituents and relations the proposed result depends on and test them together under the applicable construction and identity conditions. A sufficient shared constraint can exclude a family of proposals. An unsuccessful trial excludes only the arrangements its result covers. Return the feasible proposal, conditional comparison or established limit requested. Evidence that a proposal was realized belongs to a claim about actual constitution or performance.
+**If an arrangement is to be designed,** start with the result the intended users must be able to obtain or maintain. If the present arrangement meets the commission, that can settle the decision. For a missing contribution or an expressly requested alternative, work back from its use. Who must have what result, information and authority by then? Try changing a constituent within the existing identity rule. Try supplying the contribution across the boundary ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). If a provider cannot make the necessary decision from outside, which observation, right or joint commitment would let it do so? Follow each option forward through the choices it permits. A requirement that conflicts with a condition of continuity rules out keeping that whole for the proposed use. A failed attempt to meet the requirement rules out only what that attempt covers.
+
+For a proposed new whole, identify the organization on which the result would depend. Work through steps 4–5 below under the proposed conditions. Return the feasible design, conditional comparison or established limit requested. A claim about actual constitution or performance still needs evidence of realization.
 
 **For a claim of actual whole reidentification**, compare an established prior whole with the proposed successor:
 
@@ -122,7 +124,9 @@ The profile's complete interpreted claim content and effective reference scheme,
 
 **Did the same whole continue? Could that whole still do the job?** A team can retain its identity and lose the ability to fulfil an order. Showing how it could have continued leaves open what actually happened.
 
-Compare the change with explanations that preserve the existing whole. Consider better parts, corrected relations, improved measurement, method or Work repair, richer phase coverage, capability change, and architecture-view repair only when their patterns make those explanations current.
+Compare the change with explanations that preserve the existing whole. What improved? A different measurement or wider observation period may change the estimate without changing the work. For a reported change in performance, test whether a correction to the account of the architecture explains it. For an actual gain, trace it back to the actions or conditions that could have produced it. Which constituent, connection or external contribution changed? Follow the change forward to check the proposed explanation, then ask whether the identity rule allows it.
+
+**When control changes hands**, trace the first contribution of the previous controller, including recognition of a need while planning. Who can now obtain the information, choose and act in time ([C.43 §4.6](https://fpf.tools/C.43:4.6))? Check separately which of those connections constitute the whole under its identity rule. Losing a service can leave the same whole unable to do the work. Replacing a constitutive connection can end continuity even if another arrangement delivers the same result. For an actual transfer recover who did what ([B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)).
 
 Check which histories fit the governing facts and identity rule (A.1.RI). If none fits, resolve the conflict before judging continuity. Different histories may settle the same question. Use what holds across the remaining alternatives. The same replacement can preserve one whole and end another. For continued use also check what the arrangement must supply.
 
@@ -189,11 +193,11 @@ Recover the admitted System and its agency-relevant characteristic or threshold 
 
 #### B.2:4.6 - Acting-System Participation
 
-When a system changes another holon, recover its participation (A.12), the transformation (A.3.4) and the work (A.15.1) separately. What belongs to the system? What can it control? What else must the explanation cover? A participant can direct an outside service. Even a service beyond its control can affect the result. Establish parthood independently.
+When a system changes another holon, recover its participation (A.12), the transformation (A.3.4) and the work (A.15.1) separately. What belongs to the system? What can it control? What else must the explanation cover? A participant can direct an outside service. Even a service beyond its control can affect the result. Establish parthood independently. Several changes can occur in one job. To use their composition as grounds for identity, apply [A.3.4 §4.2.1](https://fpf.tools/A.3.4:4.2.1). Which rule makes the changes constituents of one transformation? What makes the contributions compatible, and what determines the boundary, interfaces and continuity of that transformation? Without such a rule keep the individually supported changes. The lack of a composition account leaves open whether a change has parts.
 
 #### B.2:4.7 - Mathematical-Lens Separation
 
-A mathematical or analytical result, such as an MSPD measure or graph analysis, can contribute to an MHT claim through a justified correspondence with the objects and relations concerned. Compare models on the question the recipient is asking. Suppose a summary retains total output but omits which installation produced it. It can still establish a production threshold. To identify the installation, see whether its construction and history can be recovered or whether at least one history fits and all that fit yield the same identity under the rule. A history admitted only by the summary is insufficient to identify an actual producer. Carry the conclusion back in the direction supported by the correspondence. Use B.5.MR when the relation between the models themselves is at issue.
+A mathematical result bears on identity through a justified correspondence with the construction and history in question. Compare the histories that the model represents in the same way, whether it uses a graph, a measure such as MSPD or another summary. If two possible histories give different identities under the rule, their common representation cannot settle identity. It may still settle a characteristic they share. Conversely, to infer identity from a model that admits additional histories, establish that at least one actual possibility remains and that every possible history of the subject is covered. Agreement on identity throughout that wider set then suffices. Disagreement confined to the extra histories calls for checking the correspondence. Use B.5.MR when comparing the models themselves.
 
 Use `C.29` when a separate representation-choice, transfer or reliance question remains unresolved. Use B.2 for the consequential whole-reidentification question, beginning with the ordinary existing-whole comparison.
 

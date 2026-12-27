@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.CD.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
-line_start: 95707
-line_end: 95925
+line_start: 103254
+line_end: 103545
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -20,8 +20,10 @@ dependencies:
   - "C.11.DUA"
   - "C.18"
   - "C.19"
+  - "C.39.INV"
   - "C.39.RO"
   - "C.40"
+  - "C.40.CD"
 keywords:
 ---
 
@@ -33,19 +35,21 @@ keywords:
 
 ### C.40.CD:1 - Problem frame
 
-Use this pattern when developing a problem changes the way worth trying, and trying that way can change the next useful problem. A construction fails after a condition changes. A new operation makes a previously inaccessible question approachable. A partial result exposes a smaller answerable question while leaving the original need open.
+**How can changing the method suggest a better question? How could you pose the question so that solving it calls for a different method?** A successful construction can produce something useful you never set out to make. A change of conditions can expose a limit. A partial answer can reveal a smaller question you can settle now.
 
-The subject is the coupled development of problems and obtaining ways. Keep the sought result, conditions and available operations recoverable while changing them. The first useful result is an examined attempt that supports a receiving use or identifies the next worthwhile question and the operation it needs.
+Develop the problem and the method through the **same dependency**. Which operation makes the result possible? What else does it make possible? Change what you ask for and work back to the first operation you would have to change. You can finish with a solution, a supported limit or a more precise question and a way to investigate it.
 
-**First useful move.** Take one result, failed step or changed condition. Say which part of the problem it affects. Work out what the retained conditions already imply. Try a revealing case when its outcome could change the answer or the attempt itself is commissioned. If a conflict prevents a two-session assignment, its structure can support a question about the least number of sessions; the original two-session requirement remains visible.
+You can finish today's job, including any required trial, and decide separately whether to pursue a new possibility. If you choose or have agreed to keep developing the method, which comparison might you lose by committing the material now (§4.5)? You may have to change what you make today to leave that comparison possible.
 
-This Method is for practitioners who can perform, obtain or construct the relevant subject operations. It connects those operations across problem changes. Use an adequate existing answer directly. C.40's ordinary variation is sufficient when only the material needs changing under an unchanged question.
+**First useful move.** If a step failed, find what the remaining conditions still let you do (§4.2). After success, take a difference the old method could ignore. Keep the grounds for its choice fixed and vary that difference. Would it still make the right choice? Now try the converse. What could you change in the way you work while keeping the old answer right? Where would that change make a difference worth asking about? Even if the method works, what task could help you invent a better way to do the same job (§4.6)?
+
+Use the subject operations you can perform, obtain or construct. If one answer you already have meets the whole need, use it. To vary the material under a fixed question, [C.40 §4.1](https://fpf.tools/C.40:4.1) may suffice.
 
 ### C.40.CD:2 - Problem
 
 Work can keep attempting a solution after the question's premises have failed. It can also make an easier question look like the solution of the original one. Conversely, a successful construction can remain confined to its first use because nobody develops the questions its new operation can now answer.
 
-Problems and ways therefore need returns in both directions. The problem determines what a way must obtain; the attempted way reveals missing conditions, useful partial results, limits and further possible uses. Productive development preserves those connections through each change.
+Problems and ways therefore need returns in both directions. The problem determines what a way must obtain; the attempted way reveals missing conditions, useful partial results, limits and further possible uses. Productive development preserves those connections through each change. A choice that improves today's result can remove the last way to discover when to replace the method. Keeping all the alternatives can use up what we need for today's work.
 
 ### C.40.CD:3 - Forces
 
@@ -59,72 +63,120 @@ Problems and ways therefore need returns in both directions. The problem determi
 
 ### C.40.CD:4 - Solution
 
-Recover the problem and an available way, construct a consequential change, establish what the new conditions imply, and use that result to choose the next question or use. Try a target case when its response can resolve the remaining question or the trial is itself owed. Keep the original receiving need connected to any replacement or subsidiary question.
+*What let us solve it? → What else did we produce? → Which condition could we change? → What must still hold? → Which difference could change our way of working? → Can we still bring it out if we make this choice? → How else could we obtain the result? → What does the new way now let us ask? → [Does that change what we should try or keep?](https://fpf.tools/C.40.CD:4.5)*
 
 #### C.40.CD:4.1 - Recover what is being sought and what can already be done
 
-Identify the result being sought, the conditions it must satisfy and the material or situation to which it applies. Distinguish a result someone needs from a constructed challenge used to develop a method. Either can justify inquiry; they give different reasons for continuing it.
+If there is no new question yet, start with the last result, [even if nothing was waiting for it](https://fpf.tools/C.40.NP:4.2). What did you set out to do, under what conditions and on what material? What became possible along the way? Distinguish a result you need from a challenge you construct to develop the method. Either can justify inquiry. They give different reasons for continuing it.
 
-Recover an available way far enough to find its inputs, operations, output and supporting conditions. A worked case may be enough. B.5.RC recovers the construction; B.5.TU makes an available theory usable. Start at the point affected by the new question rather than reconstructing an unchanged whole.
+Recover the available way up to the choice at issue. What inputs, operations and conditions support it? Which of those did the old job happen to supply? Use [B.5.RC](https://fpf.tools/B.5.RC) to recover a construction or B.5.TU to use a theory. If you already have a changed question, start where it first affects the construction.
 
 Keep any protected condition explicit while it matters. A resource limit, physical condition or required output can be changed in an exploratory problem, but the resulting answer then has to be related back to the original requirement.
 
+**If the work must continue**, who has to be able to do what after today's work? There is a difference between trying one alternative, choosing later which alternative to try and being able to devise a new one. [Work back from the intended use](https://fpf.tools/C.40.OP:4.1) to a choice that could take it away. If you have to make that choice now, [plan the comparison first](https://fpf.tools/C.40.CD:4.5).
+
 #### C.40.CD:4.2 - Construct a question that the available result makes worth asking
 
-Locate a consequential change and carry it through the question:
+Choose a starting point in the work already done.
 
-- **A premise or condition failed.** Ask which result remains obtainable under the supported conditions, or which missing condition would permit the wanted result.
-- **A construction succeeded.** Vary an input, condition or required output to find a useful broader operation or its limit.
-- **A new operation became available.** [Trace its effect into other work](https://fpf.tools/C.40.NU:4.2). What problem could someone now solve there?
+- **A condition failed.** Which output loses its grounds first? Keep the results supported independently. Ask what has to replace the missing contribution to finish the job, or which part of the job we can already finish.
+- **The construction worked.** Change an input, withdraw a means or vary a condition the construction needed. How far does the result still hold? At a limit, what would let us extend the method? If we can omit a step, find what supplies its effect instead. Where could we lose that support? Keep the step available and [look for a job that requires it](https://fpf.tools/C.40:4.6.1). Alternatively, change what a later operation will read while keeping the old answer right ([B.5.QD §4.2.2](https://fpf.tools/B.5.QD:4.2.2)).
+- **The same success gave you something else.** What did you know or have partway through that you lost by the end? What did you measure only to check the result? Try making that intermediate result, observation or by-product an output in its own right. What would it let you do? Could you use it sooner, or in place of a separate operation (§5.3)?
+- **We acquired an operation.** [Trace its effect into other work](https://fpf.tools/C.40.NU:4.2). Which requirement could we now consider for the first time? Or find an old refusal that depended on inability to produce that effect. Does the new operation remove the obstacle in time and leave the other conditions intact?
 
-Use B.5.QD to form and examine the new question. Change a named condition, demanded result, available means or composition of operations. Explain how that change affects what an answer would need to establish.
+[Pose the changed question](https://fpf.tools/B.5.QD:4) by specifying the result you now want, under what conditions and with which operations. What would count as an answer? Which steps could you now omit or combine? If a resource limit stopped us, hold the other requirements fixed and ask how little would suffice, provided extra supply can be left unused. Every feasible construction gives an upper bound on the minimum. Find a demand every construction must meet to obtain a lower bound. Where can work be shared? Count only what must be supplied together. When the bounds meet, compare the amount required with what the recipient can actually secure. See §5.2 for the passage from an obstruction to a resource question.
 
 If the opening is an incompatibility, B.5.QD.CF examines the premise that makes the demands conflict and constructs a question about another means or a legitimate distinction. Return its candidate to the retained requirements here; changing an assumption for exploration leaves the corresponding realization question open.
 
 Check the formulation before investing in solving it. Its objects and operations must have meanings, its conditions must be interpretable together, and the proposed answer must be assessable. A question asking whether a configuration is possible can legitimately return an impossibility result. When a task generator promises a solvable challenge, support that promise with a feasible case. Otherwise keep feasibility open.
 
-Where a further attempt can settle an open distinction, select a revealing attainable case. Its result may expose a counterexample, a useful intermediate construction or a missing operation. Leave difficulty relative to the available means and method where it has not been established more generally.
+**What task will someone actually face?** Locate the intended change in the situation, in the operations called for or in the sequence they must form. Trace it from the proposed wording or encoding into the task as presented and scored. If you have to repair the description to make it usable, check again. Could the old way now succeed for the very reason you set out to remove? To compare difficulty, fix the solvers, their means and preparation. What can each complete within the allowance, or how much work does each need to reach the same standard? A task that distinguishes two methods today may cease to do so after practice.
+
+**Where would a trial help?** Take a contribution you credited for success. Which other operation, prior preparation or feature of the task could already have supplied its effect ([B.5.2 §4.2](https://fpf.tools/B.5.2:4.2))? Derive what each explanation predicts when we can remove one source and keep the other. Seek a feasible change on which the predictions differ. If several conditions must change together, derive both predictions for that whole change.
+
+**Turn the comparison round.** Keep the original and the changed task in view. What could a rival method do differently to expose a difference between the tasks? Now hold the two methods fixed. What change to the task would make it matter which method we used? Look for a condition both methods have so far enjoyed, but only one needs. Make it vary where the work permits. Include other ways to obtain its effect. An alternative supply could make the apparent difference disappear. If no available method can reveal the difference, [try to construct one](https://fpf.tools/C.40:4.6) before dropping the task.
 
 #### C.40.CD:4.3 - Construct the way for the changed problem
 
-Use an existing result or derive what the receiving conditions already establish. Apply an operation when its result is still needed. Where the receiving problem breaks the old construction, locate the failed contribution: input meaning, intermediate result, operation, output condition or applicability premise.
+**Work back from what the next step needs.** On the new inputs, which old outputs still meet the requirement? If the old operation returned every eligible answer and only the eligibility condition tightened, filter its results by the added condition. If it selected just one, rejection leaves the other answers unknown. Return to the alternatives before selection. A relaxed condition can require generating answers the old operation never offered. See why filtering a complete answer works in §5.1.
 
-Retain the usable contributions. Transform the input, replace a constituent or compose available operations so that each result supplies what the next step needs. C.39.RO develops that reusable operation and its support. A new physical or professional operation still needs the Method that constructs or performs it.
+**Can we change what guides the operation?** When a method works, find a change by which you could tell that it had succeeded. Could you use it to control the operation itself? If the old signal can now occur both before and after success, look for a different one. What has been supplied, consumed or left? Account for every other contribution to the change. Where a relation holds through all allowed variations, solve it for a reading that guarantees the required result. For an uncertain reading, keep it as a signal to act only if every compatible result after acting meets the requirement. Check whether we can observe and act at that point ([C.43 §4.5](https://fpf.tools/C.43:4.5)). To require completion by a deadline, also bound the progress guaranteed by then. Knowing when to stop leaves open whether we get there. Section 5.3 uses a balance to derive a stopping condition.
 
-Trace the changed way on the target material. Distinguish a derived conditional result, an observation from a performed trial and a proposed operation whose effect remains to be obtained. The target question determines which of these can support the next use.
+Find the first intermediate result the receiving operation cannot use. Can we transform its input without losing what matters later? If the operation still cannot produce what we need, replace it or compose a sequence. At each join check what the preceding step actually delivers against what the next requires, including when and to whom. For a missing step [derive the effect from the requirements and look for a means of producing it](https://fpf.tools/C.39.INV:4.3). [C.39.RO §4.3](https://fpf.tools/C.39.RO:4.3) returns the revision to all uses of the changed choice. Trace the resulting method on the target problem. Which consequences follow from the construction, which require observation, and what remains a proposal?
+
+**Will making the solution destroy the comparison?** Find where the rival constructions start to need different things. Can we perform the common part now and postpone that choice? Check whether the common part already changes the material or conceals what the rival needs to observe. If so, work back further. Take the reading earlier, keep an untouched portion, change the order or devise a construction that leaves the difference recoverable. Include the cost in today's design. [What would have to survive](https://fpf.tools/C.40.CD:4.5) for a new attempt?
 
 #### C.40.CD:4.4 - Examine what the target use establishes
 
-Judge the result against the target's conditions. Recover the failed or satisfied condition and the contribution that produced it. An earlier source success is useful support for trying the operation; the target comparison decides this use.
+Return to the original requirement. A limit on one method can motivate a replacement. To exclude every method, establish the obstruction for every allowed construction. If the obstruction relies on a condition we can change, which change breaks the argument? To claim that the task is now feasible, still supply a way to finish.
 
-For a mathematical construction, an argument may establish the result over the stated inputs. For a physical claim, use the model and observations required by that claim. A generated executable challenge may need both a solving construction and a check that an empty response cannot satisfy its result condition. Select the examination that can change the next action; a local inquiry need not become a separate assurance programme.
+For a mathematical construction, an argument may establish the result over the stated inputs. For a physical claim, use the model and observations required by that claim. A generated executable challenge may need both a solving construction and a check that an empty response cannot satisfy its result condition. What examination could change the answer or the next action? Choose a feasible trial on which the alternatives could disagree (§4.2), or use an adequate argument when the question allows it.
 
-Keep distinguishable the useful result, the part still unresolved and any attempted transfer that failed. When no attempt was performed, retain the proposed way and its missing prerequisite as such.
+**Is the trial itself part of the job?** When it is, carry it out under the agreed conditions even if the decision is already clear. Establish what was tried, what happened and what that settles. If you cannot run it, identify what is missing. Keep the trial open and report separately what you could establish without it. A trial can meet a request for observation without showing what would happen on other jobs.
+
+Which contribution met the requirement? If a transfer failed, locate the first condition the new use no longer satisfies. Separate what you can still use from what remains unproved.
+
+When the attempt also supplies evidence for choosing the next problem, ask which differences the selection of attempts could hide. Try the rivals on work left out of that selection. Derive why it tests the suspected dependence. A win against the very opponents used to shape a method leaves its performance against other opponents open.
 
 #### C.40.CD:4.5 - Use the result to choose the next problem
 
-A sufficient result can close the original problem. When choosing what to do next, [look for a worthwhile question](https://fpf.tools/C.40.NP:4.2). What can the result change in the work that follows?
+What does this result settle for the original job? What remains to do? When choosing what to do next, [look for a worthwhile question](https://fpf.tools/C.40.NP:4.2). What can the result change in the work that follows?
 
-- A **partial result** can support a narrower use while another condition remains open.
-- A **failure witness** can support a revised problem, a necessary-condition question or a justified change of operation.
-- A **successful new construction** can support a further question about changed inputs, composition or use.
-- A **missing contribution** can direct a bounded inquiry or specialist request when its attainable answer warrants the effort.
+- **Partial result.** Where can someone use it now? Which remaining requirement still needs a contribution?
+- **Obstruction.** Can a change in means meet the requirement while protecting the other uses of those means?
+- **New construction.** Which inputs, combinations of operations or uses could you now try? What did the old method require that this one can do without? Which previously excluded tasks are now worth trying? What would still defeat it?
+- **Missing contribution.** Could a specialist supply it in time? What would their answer let us do, and at what cost?
 
-For each continuation, state what it would permit and which earlier requirement it answers, changes or leaves open. A problem constructed for exploration can be retained for a later possible use without claiming present demand. Its interest lies in the further reasoning or action it may enable.
+For each continuation, return to the original requirement. What would the next result answer, change or leave open? A problem can be worth keeping for the distinction it lets us investigate even while demand for a solution remains open.
+
+**What must we keep now to try a different method later?** Start with what a later choice could turn on. When a known answer suffices and will still apply, pass it on with its grounds. To repeat a comparison, recover how to apply both methods to a suitable task and tell their effects apart in time. Which methods, tasks or tests did we prepare with the source we are losing? What can the successor still use and what must they rebuild? Try the comparison with what they can obtain and use in time. To ask whether we could have made it without that source, [start before the source first influenced the methods, task or test](https://fpf.tools/C.40:4.2). To invent another method, find which operation the next developer must be able to change. Could they vary it, restore what the change disturbs and test the result? A record can tell us who won and leave open whether we could repeat the comparison, devise it without the source or invent another method.
+
+**Which results could replace access to the original material?** Suppose the next developer will have to give the exact answer to any one of a known range of questions after access ends. Take two possible versions of the material that would leave the same record. Give the developer the same later question and the same other information they could receive with either. Must the answers agree? If they can differ, find what distinguished the answers before preparing the record. Preserve that difference or compute its consequence while you can.
+
+For a finite list of versions and questions, work out each required answer. For each question, group versions by the same record and the same other information the developer could obtain before the decision. A version can occur in several groups. With one answer throughout each nonempty group, the developer can use it whenever that question, record and other information occur together. If identifying an inapplicable question matters, include that verdict among the answers. Can you supply the means to recover it in time, with permission to use it? This suffices for the answer. It may leave the developer unable to repeat the comparison or change the operation that produced it (§5.1).
+
+**Before dropping a method and a task**, check them together. A discarded method can match the winner on every task we keep. A discarded task can give the same verdicts as a retained task for every method we keep. Only the discarded method on the discarded task might expose the dependence we need. [Recover the missing comparison](https://fpf.tools/C.40:4.6) or show why it cannot affect the continuation promised. Allow another way to expose the same difference. Timely reconstruction can replace storage. A stored procedure without the means or right to vary it may be useless for invention.
+
+**Can the next developer choose the problem later?** For each problem promised, work back from a comparison that would guide the next construction. Try other comparisons and other means of making them. Which preparations would enable each, **after** meeting today's requirements? For each possible preparation, keep track of what its plan will need together: materials, time, skills and permissions. Count the cost of keeping alternatives available now. Do not charge for carrying out mutually exclusive later trials as if both had to run.
+
+Look for [one preparation](https://fpf.tools/C.40.LG:4.2) with a rule for acting on the information that will actually arrive. When you cannot yet tell which job it will be, keep a move only if every job still possible can continue from it. This includes a move to find out which job it is, if there is time. Apply the same condition at the next choice. A different preparation for each job would solve an easier problem: knowing today which change to expect.
+
+For a finite decision tree, [work back from completed comparisons](https://fpf.tools/C.26.3.OR:4.7). Assume one developer remembers the decisions and observations. Include silence, delays and the observations that each move makes possible or destroys. At each decision, group the possible courses by what the developer could tell apart by then.
+
+* In each group, can the developer stop and meet every obligation on every course in it? If not, find one move available throughout the group that meets the requirements as it runs. It must have a possible outcome on each course. After each possible observation the developer must still have one way to finish that works across the resulting group.
+* Keep a preparation only if it covers every possible first observation. Can the next developer still choose **any** promised problem and follow the resulting rule to a finish? A preparation that commits them to one problem does not provide that freedom. If several participants have different information, [check their decisions together](https://fpf.tools/C.32.LCA:4.4). A choice that would work with their pooled knowledge may be unavailable to any one of them.
+
+For [repeated use](https://fpf.tools/C.39:4.3.4.17), making one more attempt possible need not ensure completion.
+
+**What if today's best construction rules out every such preparation?** Identify what it consumes or fixes too early. Return to §4.3 with that restriction on the present method. A less attractive solution today can leave room to change it. If none of the arrangements you found meets both obligations, show what rules out all the alternatives or state which possibilities remain unexamined. Take the conflict to whoever can authorise a change of result, resources or future choice.
+
+**Return from the invention to the problem.** Which difference between successful attempts now matters? If you need a result sooner, check which completions of the work still fit what you know. When can you first give an answer that will remain valid in all of them? If you cannot yet do so, what could you observe or change to settle it then? [Try this with an early comparison](https://fpf.tools/C.40:5.2).
+
+**What should the next design let us observe?** Find two ways the work could have gone that agree on the old result but give different answers to the new question. [Locate a difference before it disappears](https://fpf.tools/C.40:4.2.9). Could we record it then without spoiling the work? Check which answers are still possible on each new reading. Distinguishing that pair need not settle the whole question (§5.3).
+
+Did a limit we have just overcome explain an earlier refusal? If so, recover the first proposal or unfinished construction excluded on those grounds. Which of its other requirements can we now satisfy? Use the remaining difference to pose a new task and reconsider what to generate and keep. When the change was unforeseen, [trace the lost options](https://fpf.tools/C.40:4.2.10) and [revisit the earlier selection](https://fpf.tools/C.40.OD:4.9). The promise for the changes we considered need not cover this one.
 
 To keep a later choice open, [what must the next user retain or distinguish in time](https://fpf.tools/C.40.OP:4.4.1)? Preserve the material and explanation they need. Compare the prospective gain with the cost of the attempt, adaptation and retention, including displaced work. C.11.DUA helps when the value of further information work is unsettled. Close an unwarranted branch without discarding an earlier qualified use of its source method.
 
 #### C.40.CD:4.6 - Coordinate several attempts only when their results warrant it
 
-Several problems and ways may develop together. Try a transfer because a usable constituent or intelligible adaptation could change the target answer. Characterize the difference needed for that choice: for example, which conditions defeat available methods or which new operations a result makes possible.
+**Where is a transfer worth trying?** Compare the two tasks on the same solvers with comparable resources and opportunities to adapt. Decide which differences in performance count. If extremes on either side make no difference to this decision, treat scores beyond each limit alike. Where the evidence supports an order, rank the solvers on each task, retaining ties. Leave unresolved comparisons open. A reversal or the breaking of a tie identifies a pair to investigate. What condition now favours one method? Would supplying that condition or replacing the step that needs it help on the receiving task?
+
+Even identical rankings can hide a shortfall against a required level. Keep the levels needed for that judgement. Before treating two tasks as interchangeable [check what a new solver might reveal](https://fpf.tools/C.40:4.6). Section 5.1 shows how to uncover a reversal with the same two methods.
+
+**Can a new task improve a method that already works?** Look for a step that successful attempts have in common. What condition makes it easy to keep doing it that way? Vary that condition until the old method still gets you started but a change could pay off. If a different operation emerges, try it back on the original task. It may help even without the condition that first made it worth learning (§5.4).
+
+Which step would you like to repair, improve or use for a new purpose? What could another method supply? Would its operation produce the effect here? Can we supply its inputs? For missing inputs, work out the cost of preparing the inputs before dropping the method. Compare it with the cost of obtaining the effect another way. To decide whether the detour was worth taking, include the work of developing the other task and method. To choose between methods already at hand, compare direct use and adaptation with continuing the target’s own development for the same total effort.
+
+A poor direct result can save us the cost of an adaptation trial if direct success is itself required. If only the final result matters, what prevented direct use? Return to the failed step in §4.3. Can we repair it within the same allowance? Find a delay or preparation cost common to all repairs of that step. If even that much would be too costly or too late, could any route avoid the step? Exclude the transfer only when the obstruction covers all the permitted routes. Otherwise distinguish a decision to spend the effort elsewhere from a finding of impossibility.
 
 Use C.18 when archive, front, lineage or possibility-space claims are needed, and C.19 for a resource-bearing continuation policy. A small problem and one useful attempt need neither a population nor an archive.
 
-People, AI agents and teams can contribute different operations to this work. Preserve the receiving participant's means and preparation when passing on a construction. A copyable program or policy can supply executable material; learning how to adapt a method may require separate acquisition or practice. C.36.RP coordinates that continuing availability when it becomes the problem.
+People, AI agents and teams can contribute different operations to this work. Preserve the receiving participant's means and preparation when passing on a construction. A copyable program or policy can supply executable material; [learning how to adapt a method](https://fpf.tools/C.40.LG:4.3) may require separate acquisition or practice. C.36.RP coordinates that continuing availability when it becomes the problem.
 
 ### C.40.CD:5 - Archetypal Grounding
 
-The following constructed cases supply their task conditions and ordinary subject operations. They demonstrate the reasoning and its limits.
+The constructed cases in §§5.1–5.3 give the conditions and operations available for each task. Section 5.4 uses a published experiment to show how work on another task can improve an existing solution.
 
 #### C.40.CD:5.1 - A mixed transfer leaves a narrower comparison available
 
@@ -143,7 +195,15 @@ The changed local problem is to return eligible pairs and expose where no compar
 
 The result permits the S2/warm comparison if it serves the investigation. The S1 question remains open. A next inquiry can seek a comparable S1 record when obtaining it could change the needed explanation; alternatively, receiving work can use the narrower result or stop. The original source operation retains its uses where setup alone was the applicable rule.
 
-The grouping has established eligibility for comparison. A causal explanation would need the separate reasoning and observations for that claim.
+The grouping has established eligibility for comparison. A causal explanation would need the separate reasoning and observations for that claim. Section 4.3 permits filtering here because the first grouping offered every pair that could pass the tighter test.
+
+**What should the analyst send before the source closes?** Suppose the next analyst must also be able to revise the grouping if the investigator later allows a comparison across temperatures within a setup. The list of eligible pairs serves today's request. It cannot support the revision. Change T2's outcome to Error and today's list stays the same, but under the relaxed condition the T1–T2 error/non-error comparison disappears. No operation on that list alone can give the right answer in both cases.
+
+If permitted, send the four records with their fields and the rule for deciding eligibility. The recipient can group by setup and temperature or by setup alone and compare the outcomes within each group. Releasing only T3 and T4 may be cheaper but leaves the next investigator unable to recover the S1 pair. If only the two answers were due and sending both was allowed, computing them in advance could suffice. That would leave the revision to the first analyst.
+
+**Which investigation would show why the two grouping methods differ (§§4.2, 4.6)?** Ask for all and only eligible pairs. With T2 marked Error, both methods pass under both temperature rules. Restore T2 to Acceptable. The grouping by setup alone now wins under the relaxed rule and loses under the strict one if the other method always requires the temperature to match. The comparison needs records that differ in temperature within one setup **and** differ in outcome. To see which records the analyst can select for a given comparison, let them choose before suggesting either change. To see whether they notice the need for that comparison, observe their first use of the records before asking how the methods differ. Could the choice of records shown to them already suggest the comparison?
+
+**Could we let the next analyst do the grouping without giving the names of the temperature regimes?** Suppose the analyst still has record identifiers, setups and outcomes. The only choice is whether to require matching temperatures. For each setup, send which records belong together by temperature, without the temperatures themselves. The analyst can decide whether to keep that division and make the comparisons either way. Neither test asks what a temperature regime is called or compares temperatures across setups. Regrouping therefore needs only the within-setup matches (§4.5). Now allow the investigator to ask for warm comparisons alone. Both T3 and T4 could have been cool instead. The groups would be identical but T3–T4 would no longer qualify. Check what the grouping itself would disclose before offering it.
 
 #### C.40.CD:5.2 - An obstruction changes the mathematical question
 
@@ -157,21 +217,29 @@ If the receiving project has only two sessions, the new mathematical answer iden
 
 The successful three-session construction opens a further question when more conflicts are expected: which additions remain compatible with three sessions? Adding A-D invalidates the old assignment because A and D both use session 1. Retain A=1, B=2 and C=3, and move D to session 2. This changed construction satisfies all five conflicts.
 
-If B-D is then added as well, every pair among the four vertices conflicts. Four sessions are now necessary, and assigning one vertex to each session attains that bound. The successful construction has led to a new question, a local repair and then a limit on that repair. These results distinguish which anticipated conflicts can be accommodated with three sessions and which require changing the allocation conditions.
+If B-D is then added as well, every pair among the four vertices conflicts. Four sessions are now necessary, and assigning one vertex to each session attains that bound. The successful construction has led to a new question, a local repair and then a limit on that repair. These results distinguish which anticipated conflicts can be accommodated with three sessions and which require changing the allocation conditions. Return to §§4.2 and 4.4 to distinguish the failure of an assignment from a lower bound on every assignment.
 
 #### C.40.CD:5.3 - A physical invariant replaces a timed operation
 
-A device should dispense 40 cm³ from a reservoir. An earlier constant-flow model used `V = q t`; with `q = 20 cm³/s`, it prescribed two seconds. The receiving situation has unknown time-varying outflow, so that duration no longer determines the volume.
+**The timer works. Why look at the level?** A dispenser must deliver 40 cm³. At a constant `q = 20 cm³/s`, the timer correctly stops the flow after two seconds (`V = q t`). To check the dose independently, look at what the reservoir lost. Could the check itself tell us when to stop?
 
 The reservoir has constant cross-sectional area `A = 10 cm²`, starts at height `h₀ = 15 cm` and has no inflow or leakage. The supplied model treats the level reading and shutoff as ideal. Conservation and geometry give the dispensed volume:
 
 `V = A(h₀ − h)`.
 
-The changed construction asks which level corresponds to the required volume. It gives `h = 15 − 40/10 = 11 cm`. The new operating rule is to stop outflow when that level is reached. At that event the model gives 40 cm³, independently of the outflow's variation before it. If outflow stops earlier, the desired level is never reached; the volume relation alone supplies no completion guarantee.
+After a correct dose the level is `15 − 40/10 = 11 cm`. Conversely, reaching 11 cm means that 40 cm³ has run out. Use that reading to stop the flow. Both methods work at the original rate. Now ask which can deliver the same dose without knowing the flow rate. With variable outflow, two seconds no longer determine the volume. The level still does. If the flow stops short, however, the level rule alone cannot ensure completion.
 
-This result connects physical conservation, a mathematical invariant and an event-based operating rule. Realizing it requires usable level observation and shutoff through C.16 and C.29.3. This supplies a design result under the model's premises.
+The volume balance supplies a control rule under these assumptions. To build the dispenser, check when the level can actually be read (C.16) and how to compute the command (C.29.3). If flow continues while the valve closes, [work back from the dose](https://fpf.tools/B.5.MPC.IC:4.1). If another `d` cm³ will pass after the signal, give it at `11 + d/10` cm, provided that level is reached and the valve can respond as assumed. If two different amounts could pass after the same signal at the same level, that setting cannot guarantee exactly 40 cm³.
 
-Suppose receiving work also requires completion within eight seconds. The level rule has left that condition open. A supplied bound `q(t) ≥ 5 cm³/s` until the target level makes the accumulated outflow at least `5t`, so 40 cm³ is reached within eight seconds under the same ideal model. If no such flow support is available, keep the deadline unresolved or change the physical arrangement.
+Suppose the dispenser must also finish within eight seconds. A supplied bound `q(t) ≥ 5 cm³/s` until the target level makes the accumulated outflow at least `5t`, so 40 cm³ is reached within eight seconds under the same ideal model. If no such flow support is available, keep the deadline unresolved or change the physical arrangement. Return to §4.3 if either reaching the level or stopping there comes into doubt.
+
+**What can the dispenser measure?** Keep the times as well as the levels. Under the same balance, divide the volume lost between two readings by the elapsed time. The dose and its duration now give the mean flow. Could we tell whether the flow slowed down? First ask whether the **mean** flow was lower in the last second of a two-second dose than in the first. Read the level at the boundary between them. A steady 20 cm³/s and a first second at 30 followed by a second at 10 both deliver 40 cm³ in two seconds. At one second the levels would be 13 and 12 cm respectively. If only these two histories are possible, any exact reading strictly between the start and finish distinguishes them. Their levels differ most at one second. Even there, a possible error of half a centimetre either way would allow a reading of 12.5 cm for both.
+
+With other flow histories possible, exact readings at the start, the common boundary and the end still give both means. If the second mean is lower, some later flow was lower than some earlier flow. Equal means can hide a slowdown. Compare the steady 20 cm³/s with 30 for the first half of each second and 10 for the rest of each second. Both give 15, 13 and 11 cm at the three readings. Halfway through the first second the levels would be 14 and 13.5 cm respectively. An exact reading then separates these two histories. The readings alone cannot tell us the instantaneous flow. To investigate the change, compare designs by which readings they let us take and retain, even among designs that all dispense the right dose (§4.5).
+
+#### C.40.CD:5.4 - Why try the new gait on flat ground?
+
+In [POET, Figure 7](https://arxiv.org/pdf/1901.01753v3#page=17), a simulated walker could cross flat ground in a crouch. Small stumps let it advance but often tripped it. On that terrain it learnt to stand and jump. Clearing the stumps gave no reason to prefer jumps on a flat course. What else had changed? Transferring the learnt policy back let the walker develop a better **walking** gait. After 3,000 iterations on flat ground, the authors report scores of 349 with this transfer and 309 without it. To budget a new search, ask also what it would cost to generate the terrain and train the other walker (§4.6).
 
 ### C.40.CD:6 - Bias-Annotation
 
@@ -183,10 +251,12 @@ An attractive new question can make a partial result look like completion of the
 - A changed question identifies what changed and why its answer could matter.
 - The formulation permits a meaningful construction, observation or impossibility answer.
 - The changed way supplies the needed intermediate results under its retained premises.
-- Target examination identifies the satisfied and failed conditions.
+- Which requirements did the changed method meet, which did it miss and which could we still not judge? Does the argument rule out one construction or every permitted way? What makes the next proposed change consequential?
 - A narrower result leaves the original unmet requirement visible.
-- A next attempt has an attainable contribution and a justified burden, or the development stops.
+- If a trial itself was due, what was done and observed? A proposal or prediction leaves the trial outstanding.
+- For a further attempt of your own choosing, justify the contribution and cost or stop.
 - Retained material can support the stated continuation with the receiving participant's means.
+- If both a working method and further invention are due, the method works under the stated conditions and the next developer can still make the agreed changes or comparisons. What choice today made that possible? Which limits remain?
 
 ### C.40.CD:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -197,6 +267,7 @@ An attractive new question can make a partial result look like completion of the
 | Generating challenges whose meanings or success conditions cannot be applied. | Repair the formulation; distinguish meaningful unknown feasibility from an invalid challenge. |
 | Retaining a description of an attractive result without the construction needed to continue. | Preserve the usable material and explanation for the proposed next operation. |
 | Trying every problem–way combination. | Select a transfer for the contribution its attainable result could make at the available cost. |
+| Saving the best result and a list of possible edits. | Before giving up the old means, establish how the next developer could make a consequential edit, pose a task that would reveal it and assess the result. |
 | Treating a passed artifact as an acquired skill. | Recover the receiving operation, tool and preparation needed for use or adaptation. |
 
 ### C.40.CD:9 - Consequences
@@ -209,23 +280,27 @@ Problem and operation development constrain one another. A changed condition can
 
 B.5.QD constructs the question and C.39.RO constructs an operation for changed or combined use. This Method coordinates their results through target application and the next decision. Ordinary C.40 variation can finish under one fixed question. The coupled Method is useful when the question itself develops or a subsidiary problem must be constructed to progress.
 
-The mathematical obstruction, restricted record comparison and physical invariant have different grounds. Their common contribution is the connection between a changed question, the operation that addresses it and the use its result enables. Subject Methods establish the respective proof, comparison eligibility and physical conditions.
+When further invention is part of the job, the two directions meet before the first choice that could close off a comparison. A change to the problem determines which operations we must still be able to vary. Keeping that variation possible can change how we solve today's problem. In turn, an operation we learn to vary can remove the grounds for rejecting a whole family of tasks. Reconsider their requirements before paying to keep the same material again.
+
+A stronger requirement can preserve the construction on part of its old range. A changed input can invalidate the grounds for a choice even when the requirement stays fixed. A new operation can preserve the requirement by changing what guides the choice. Each gives the next investigation different starting material.
 
 An automated problem generator supplies one implementation of problem construction. Its representation, policy encoding and evaluation thresholds determine which transfers it can try. For people and teams, availability and acquisition of the needed operations enter the same coordination through different means and costs.
 
 ### C.40.CD:11 - SoTA-Echoing
 
-The selected approach connects developing the problem, reusing operations and examining the target. Keep the target fixed when improving the existing method already supplies the wanted result at acceptable cost.
+For one fixed task, improving the method can suffice. To develop problems and methods together, follow a change in the task into the construction, then a change in the construction back into the choice of tasks.
 
-[POET v3](https://arxiv.org/html/1901.01753v3), §3, supplies a paired environment/agent construction with environment generation, optimization and cross-environment transfer. Adapt those connections in :4.2–4.5. Its fixed thresholds and copying of policy parameters belong to that computational implementation.
+[POET v3](https://arxiv.org/html/1901.01753v3), §3, supplies a paired environment/agent construction with environment generation, optimization and cross-environment transfer. Adapt those connections in §§4.2–5. [Figure 7](https://arxiv.org/pdf/1901.01753v3#page=17) shows transfer back to an already solved task. In §4.6 we use that possibility to design a new task. POET did not need to foresee which change would help. Its fixed thresholds and copying of policy parameters belong to that computational implementation.
 
-[Enhanced POET](https://arxiv.org/html/2003.08536v1), §3 and appendices A.1/A.4, distinguishes environment encoding from behavioral characterization and changes when costly transfer adaptation is attempted. Adapt characterization for the transfer choice and attention to adaptation cost in :4.6. A policy that skips adaptation after poor direct transfer is a bounded economy; an intelligible target-specific adaptation can warrant a different choice.
+[Enhanced POET](https://arxiv.org/html/2003.08536v1), §§3.2.1–2 and Appendix A.1, distinguishes environment encoding from behavioral characterization and changes when costly transfer adaptation is attempted. Original POET allowed a gain either directly or after adaptation. The revised rule requires both scores to beat the incumbent’s recent best and tries adaptation only after direct success. In §4.6 use the comparison to decide whether the saving warrants missing transfers that need a change. Revisit that decision when a particular obstacle to direct use has an affordable remedy.
 
-[LLM-POET](https://arxiv.org/html/2406.04663v1), §§2–4, changes the environment generator while retaining the need to make its generated representation usable in the environment. Adapt that validity condition in :4.2. Its reported performance comparison has substantial uncertainty and concerns the tested generators and environments.
+**Which apparent successes could disappear on another task?** [Nolfi and Pagliuca, *Global progress in competitive co-evolution*, Algorithm 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11791907/) use a subset of opponents to generate an update and periodically assess performance against a wider set. Use that separation in §4.4. The second comparison can expose adaptation to a particular set of opponents. It cannot cover every future change. [Enhanced POET §3.2.1](https://proceedings.mlr.press/v119/wang20l/wang20l.pdf#page=4) compares environments through rankings of available agents after scores are clipped. We keep a tie when breaking it could manufacture a difference (§4.6). In §4.5 ask which **future** comparison the present choice would prevent. Two tasks can rank every available method alike yet differ for one we can still devise. Reopen selection when the repertoire or the required judgement changes.
+
+[LLM-POET](https://arxiv.org/html/2406.04663v1), §§2–4, changes the environment generator while retaining the need to make its generated representation usable in the environment. Generated dimensions or symbols may need correction. In §4.2 check which question the correction actually leaves the solver. Its reported performance comparison has substantial uncertainty and concerns the tested generators and environments.
 
 [Environment Evolution for Terminal Agents](https://arxiv.org/html/2609.04128v1), §§3–4, develops tasks through changed situations, operations and sequence length. It realizes those edits as environments and checks solvability and rejection of an empty solution separately. Adapt the constructive connection between a proposed task and its usable examination. The preprint's difficulty account depends on a reference distribution and modeling assumptions; it supplies no observer-independent scale for all problems.
 
-The worked comparisons show why the coupled result can be worth the extra operation. Setup-only reuse produces an invalid pair; adding temperature supplies one usable comparison and identifies the remaining need. Repeating two-coloring cannot supply an impossible assignment; its obstruction supports a minimal-resource question. Reusing a duration loses the volume condition under variable flow; a level construction recovers it while exposing the separate completion-time question.
+A gain over direct transfer alone leaves open what the recipient could have obtained locally for the effort of adapting the source method (§4.6).
 
 Reopen the Method's use when the proposed problem cannot be interpreted or examined, an available operation already supplies the whole wanted result more affordably, or target use reveals a consequential condition that the construction omitted.
 

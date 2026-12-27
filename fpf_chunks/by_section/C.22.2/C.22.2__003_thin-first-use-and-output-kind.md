@@ -6,12 +6,12 @@ section_id: "C.22.2:2"
 section_title: "Thin First Use and Output Kind"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__003_thin-first-use-and-output-kind.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:2 — Thin First Use and Output Kind"
-line_start: 68142
-line_end: 68298
+line_start: 70966
+line_end: 71124
 dependencies:
   - "A.10"
   - "A.15"
@@ -100,19 +100,21 @@ When a downstream reader asks whether intended Work can enter a work boundary, t
 
 #### C.22.2:2.2 - Required Solution Use
 
-Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. If the concern is unclear, compare the events or meanings in the source entries, as in [the support example](#c222201a---compact-p2w-ready-disposition-slice).
+Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. When two accounts disagree, trace each to the event that would justify acting. Under what allowed conditions would one event occur without the other? Follow both decisions from that point. If they differ, recover which event grants the right or creates the obligation. When both rules have the same effect throughout the intended work, a wording difference alone leaves the source of the difficulty open ([the support example](#c222201a---compact-p2w-ready-disposition-slice)).
 
 Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern, effective ReferenceScheme, ClaimScope and claim family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
 
 Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 
-**The order was filled. Who still has a problem?** Work back from what had to be possible. Find the first choice the performer could not make with the information and means available then. Who actually chose, including during preparation? Who can change that step in time and with what authority? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
+**The order was filled. Who still has a problem?** Recover what was promised for the next assignment. Who chose the preparation last time, with what advance knowledge? For each possible preparation, keep its commitments fixed across the assignments still open when it must be made. Work back from each promised result to what has to be ready by then ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)). If each assignment is feasible but there is no common preparation, locate the conflicting requirements on the early choices. A combination of choices can be at issue even when each alone could stay the same. Who could bring that information forward, defer the commitment or change the means available? Recheck the offer after each proposed change. If the requirement is to stand ready now, apply [C.22.PFR §4.6](https://fpf.tools/C.22.PFR:4.6).
 
-In [C.22.1:9](https://fpf.tools/C.22.1:9) the choice of test depends on the request. Suppose a supplier knew the request and fitted the test fixtures. The technician supplied good material. Now fix the fixtures **before** any message and keep them through the test. Any one material could be the sole bad one. The technician receives only a message determined by the pair, then tests one sample reliably. The customer then names the pair. To guarantee a good member, supply a tested good member or, after a bad test, the other. Testing outside the pair could leave either member bad. With one fixture per material, AB, AC and BC need at least two fixtures because no material occurs in all three. DE needs another. Fitting A, B and D suffices if the customer can name one fitted member before testing. Three such messages are necessary too, since each selects just one test. Can the manager extend the bench, or the customer allow a fixture change after the message?
+If an adequate preparation is feasible, what shows that this performer can devise it with the promised help? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
+
+In [C.22.1:9](https://fpf.tools/C.22.1:9) suppose the supplier knew the requested pair and fitted the fixtures. The technician supplied good material. Now fix the fixtures before any message and keep them through the test. The test must cover a member of the requested pair. AB, AC and BC need at least two fixtures because no material occurs in all three. DE needs another. A, B and D suffice if the customer can name one fitted member before testing. At least three messages are needed when each determines a single test, since the selected tests must cover the same pairs. With only two places, can the manager extend the bench, or the customer allow a timely fixture change after the message?
 
 To establish who chose the earlier setup, look for the instructions and setup record. What the technician could devise with room for three is still open. To investigate that, preserve the technician’s first choice and grounds on a feasible task before showing any setup ([C.22.1:7.1](https://fpf.tools/C.22.1:7.1)).
 
-**Return to the next use.** If the reports you see are selected by the method in question, which signal would still reach someone able to revise it? An empty queue could mean that nothing went wrong or that the filter stopped sending cases. Try to find a case **before** selection, or work out what the filter would exclude. If permission to try depends on the missing evidence, [check how a review could start](https://fpf.tools/C.23:4.2.1).
+**Return to the next use.** Could the proposed change also remove the signal that would lead someone to challenge it? At planning time trace which cases the proposal would admit, what could still be reported about the others and who could act on it ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). Compare a history with a missed case against one without it. If both leave the same reports, further reading of those reports cannot settle which happened. Look for an independent consequence or evidence available before selection. To protect a later inquiry, retain access to what would distinguish the histories while that is still possible. If permission to try depends on the missing evidence, [check how a review could start](https://fpf.tools/C.23:4.2.1).
 
 #### C.22.2:2.3 - Relation Boundary Aid
 

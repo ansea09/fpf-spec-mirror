@@ -6,12 +6,12 @@ section_id: "C.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:4 — Solution"
-line_start: 57357
-line_end: 57411
+line_start: 59660
+line_end: 59714
 dependencies:
   - "A.13"
   - "A.15"
@@ -56,7 +56,7 @@ A.18 distinguishes the Characteristic from its Scale and values. A chart slot bi
 
 #### C.2.4:4.5 - Choose a sufficient articulation claim
 
-Start with what the recipient must decide. Recover the subject, semantic branch, participants, conditions and bounds. **Which direction does the wording support?** Suppose a condition holds. Could two courses of action still fit the text? Suppose it fails. Which action does that rule out? Before adding a missing condition, find out who can establish it. Adding an instruction can change a plan (§13.2).
+Start with what the recipient must decide. Recover the subject, semantic branch, participants, conditions and bounds. **Which direction does the wording support?** If a plan allows an action only after an event, it excludes an earlier start. Once the event has occurred, could an instruction to wait still fit the text? If so, recover what else determines the decision and who can take it. Turning a prerequisite into a command changes the plan. Check separately whether the condition was met for the very subject and occasion at issue (§13.2).
 
 Use an adequate direct condition as it stands. For a comparison, chart or threshold on AE, match the content to §4.2 and explain the reading. Reuse it while the edition, scope, branch and conditions still apply. Keep supported possibilities or a consequential unknown where needed. The receiving rule determines what depends on this reading.
 
@@ -74,7 +74,7 @@ When the content, scope, branch or receiving use changes, reconsider the affecte
 - **What rises:** semantic shape becomes more explicit.
 - **What does not follow automatically:** truth, trust, closure, admissibility, or formality.
 
-`AE` is therefore independent from `F`, from closure degree (`CD`, C.2.5), and from endpoint authority.
+Assess `AE`, `F`, closure degree (`CD`, C.2.5) and authority for the intended use on their respective grounds (§4.6).
 
 Use `C.2.8` to compare how much selected structure a reader can correctly extract under stated preparation, access and budget, including when both expressions already meet the same `AE` threshold. Reader recovery supports an `AE` judgment about explicit articulation; it does not turn the `AE0`–`AE5` progression into a scale of extractable structural amount.
 

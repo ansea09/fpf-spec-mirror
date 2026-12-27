@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.4.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
-line_start: 59604
-line_end: 59821
+line_start: 61945
+line_end: 62166
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -33,11 +33,11 @@ keywords:
 
 ### C.3.4:0 - Use This When
 
-Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. Typical cases include accepting `Vehicle` candidates only when they have ABS, using local spelling `X-Auth` for `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
+Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
 
 Pin the base `KindSignature` and name the local constraints or bindings. For a candidate, establish admissibility under both declarations before evaluating the conditions. Stop when that gives the required result. For a new stable kind use C.3.1.
 
-Do not use C.3.4 merely to rename a kind, represent a catalog row, narrow claim scope, or avoid deciding whether another kind is needed. A vocabulary-only change adds no candidate predicate. `not-applicable`, `unknown`, and a guard refusal are different results.
+A free change of spelling needs no adaptation declaration. A procedure that must reproduce a particular binding needs the declaration above. Do not use C.3.4 merely to represent a catalog row, narrow claim scope, or avoid deciding whether another kind is needed. A vocabulary-only change adds no candidate predicate. `not-applicable`, `unknown`, and a guard refusal are different results.
 
 **Depends on.**
 
@@ -115,9 +115,13 @@ For one proposed revision, first check that at least one combination fits the ev
 
 Each row passes exactly when all its failures are dropped. If every such revision is allowed, the answers themselves identify the saved distinctions. Look for the inclusion-minimal sets of waivers yielding `true` and, separately, those allowing a pass. No `true` means the union exceeds the limit.
 
-For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. When testing a single fixed set of outcomes, stop once `k + 1` distinct failures are established ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition. For example, if exactly five of ten signatures are missing and any five could be missing, fewer than five waivers give `false`, five through nine give `unknown` and ten give `true`. With five through nine, all omissions could be waived or one could still matter.
+For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. When testing a single fixed set of outcomes, stop once `k + 1` distinct failures are established ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition.
 
-If the earlier procedure stopped at the first failure, recover a skipped check only where it can still change the answer and can still be performed. If the supplier never sent the candidate, change the selection upstream (C.3.3 §7.2). A new signature today cannot establish who signed yesterday.
+When exactly `r` conditions fail and **any** set of that size is possible, fewer than `r` waivers leave a failure in every case. With at least `r`, a pass is possible. If `r > 0` and even one condition remains, it could fail. Only dropping all the additional conditions guarantees a pass then. With `r = 0` the candidate already passes.
+
+**What could a skipped check settle?** For a proposed revision still giving `unknown`, find a possible pass and a possible failure. Which condition differs? Look for evidence that could distinguish them at the relevant time. For each possible report, keep the combinations consistent with it and apply the same test. To settle the answer in every case, no possible report can leave both a pass and a failure. Include reports that other checks would have to resolve together.
+
+The two summaries above suffice for changing waivers **on the same evidence**. When further evidence rules out a row, a discarded larger failure set may become minimal. Keep access to the underlying possibilities or a way to reconstruct them if this matters. If the supplier never sent the candidate, revisit the earlier selection (C.3.3 §7.2). A check now may establish present membership while leaving earlier membership open.
 
 **When the use moves**, compare base kinds first (KUA-09). Even for the same kind, constraints or bindings can differ. A separate `KindUseAdaptationCorrespondenceDeclaration` may record what carries over (§6.3). Establish the receiving classification on its own grounds. Only distinct kinds can call for a `KindBridge`.
 

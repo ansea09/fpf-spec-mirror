@@ -6,12 +6,12 @@ section_id: "C.32.PAD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:5 — Archetypal Grounding"
-line_start: 86445
-line_end: 86461
+line_start: 91584
+line_end: 91600
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -73,7 +73,7 @@ keywords:
 
 **Method-family architecture.** In a review, what information has to survive a change of reviewer? A new reviewer needs to identify the edition examined and the evidence behind each unresolved finding. The team wants more peers to learn the method, so it chooses rotation with a shared record linking findings to passages and evidence. At handover, the incoming reviewer opens the cited edition and checks that the underlying evidence is still accessible. That extra work takes time but lets the reviewer pursue a disputed finding. It leaves local checklist design open while fixing what the next reviewer must be able to recover. For a disputed meaning of “reviewer”, use E.10.ROLE to distinguish a local kind, an assignment and who actually did the review.
 
-**Architecture influence and transformed-side fit.** An automation project changes both a toolchain and the product it is used to change. A tool that always bundles two modules into one indivisible update cannot deliver independent upgrades by that route. Consider changing the tool, providing another route or renegotiating the upgrade requirement (C.32.CONWAY). C.32.PAD records which toolchain structure is decision-relevant, which product-side structure is selected or intended, which Systems are intended, which assignments and Methods are planned, and which fit change reopens the decision. A current assignment or actual Work appears only when it independently obtains. Performance and actual transformation require their own obtaining relations.
+**Can the modules be upgraded separately?** A tool always reinstalls both modules. If the project need only keep the version of B when upgrading A, check whether the tool can deliver that combination and whether the versions work together. If the agreement forbids reinstalling B, the present tool cannot do the job. Change the tool, provide another route or renegotiate the requirement. This production limit leaves open why the designers chose that module boundary. Could the groups responsible for the modules have proposed and tested a different boundary together ([C.32.CONWAY §4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1))? In PAD record which dependency matters, which product structure the project chose, the intended systems, assignments and methods, and what finding would reopen the choice. To report an actual assignment, work on the tool or a change to the product, establish each on its own grounds.
 
 **Digital-twin structural information loss.** To decide which detail can be left out of a view, ask which decision could change if that detail changed. A built-asset team publishes a 6D-style digital-twin decision view for construction planning. The view omits supplier agreements and temporary works. A planner deciding when a bay can be occupied retrieves the dates for removing temporary supports and the agreements governing their removal. A view of the finished bay alone leaves that choice open. C.32.PAD records the selected building, placement, schedule, cost, operation, and evidence structures that the decision uses; `C.30.AD` keeps the view correspondence and recoverable source structures explicit, and PAD states which accepted loss reopens the decision. Use `C.29` additionally when mathematical representation choice, transfer or reliance remains unresolved. The view count, file, and model do not become the decision authority.
 

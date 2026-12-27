@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.43"
-pattern_title: "Connect Observation, Choice and Action in Control"
+pattern_title: "Control a Process: Coordinate Planning and Correction"
 section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
-  - "C.43 — Connect Observation, Choice and Action in Control"
+  - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:5 — Archetypal Grounding"
-line_start: 100971
-line_end: 101089
+line_start: 109301
+line_end: 109481
 dependencies:
   - "A.12"
   - "C.11"
@@ -20,6 +20,9 @@ dependencies:
   - "C.30.LCA"
   - "C.32.LCA"
   - "C.40.OD"
+  - "C.43"
+  - "C.43.CT"
+  - "C.43.EX"
 keywords:
 ---
 
@@ -39,11 +42,23 @@ Testing pays when the workshop chooses by expected score. For a guarantee, consi
 
 **Suppose both difficulties occur together.** Restoring the report alone still leaves only cautious operation. Restoring the window alone still forces a choice without the report. Restore both and the expected score rises by `53 − 35 = 18` before paying for the repairs. If we can skip the test, however, we can already earn 40. The two repairs together must cost less than 13 to make testing strictly preferable to that course. [Compare the two changes together](https://fpf.tools/C.11:4.2.2) before rejecting either for its performance on its own.
 
+**Can the trial itself pay?** Go back to committing before the report, with no outsourcing. Suppose that making the test piece also completes a separate job worth 6 on the same scale. It adds no further cost, uses no extra operating time and can earn that amount without the report. Without the trial the job goes undone. Testing and choosing in advance now earns 35 + 6 = 41 on average. It beats 40 even though the report still cannot guide this choice (§4.3).
+
 Return to the case where both operating choices remain open when the report arrives. Now suppose outsourcing the batch is feasible, gives 55 under the same basis, and remains available after the test. Without testing, outsourcing is the best available continuation. With testing, choose fast operation after a good result and outsource after a bad one. The expected net score is 0.5 × 76 + 0.5 × 55 − 5 = 60.5. The net informational gain is now 5.5 because the workshop could already earn 55 by outsourcing. Comparing 60.5 with the 40 from cautious operation would wrongly attribute the benefit of outsourcing to the test. Adding a feasible alternative changes both the conditional policy and the value of testing.
 
 If the outsourcing offer instead expires before the test returns, that combined policy is unavailable. Compare its immediate 55 with the original test-based 53.
 
+**Would the test still count as informative if we had to decide first?** Set aside outsourcing and any use of the test piece. To isolate the comparison in §4.7, score only the next observation. This is a different objective from scoring the completed job. Without testing we get a blank. With testing we get one of the two readings at a cost of 5. Assign the three outcomes costs of 0, 5 and 5 in the common preference model. The readings concern the original material, with no other evidence. Given either reading, the probability of the state it names rises from 0.5 to 0.8. The expected gain in information is therefore *0.8 ln(1.6) + 0.2 ln(0.4)*, about 0.193 nats. The blank gives zero.
+
+At a weight of 0.03 per cost unit the extra cost contributes 0.15. The information term outweighs it even if the operator had to commit before the result arrived. Above about 0.03855 per unit the cost outweighs the information term. To improve the actual operating choice, the result must reach the operator before commitment and the operator must still be able to use it. With both methods open, compare 53 with 40. With a binding choice before the result and no other gain, compare 35 with 40.
+
 The value of the test depends on the aim and the choices still open when the result arrives. During use, the operator checks the assumption that test delay leaves both actions available and that the observed test characteristics apply to this material. If either premise changes, revise the dependent comparison. The result does not require redesigning the workshop's control architecture.
+
+**Would the more accurate instrument earn more?** Return to the two operating methods. Neither test does another job. Both report in time. We leave the same fee out of both scores. Among twenty equally probable cases, ten have good material and ten bad. The old test is right in eight cases of each kind. A replacement is right in nine of each kind. Without other evidence the best expected score rises from 58 to 64. After a good reading we would run fast. The new instrument gives an expected score then of 0.9 × 100 − 0.1 × 20 = 88. After a bad reading we would run cautiously for 40.
+
+The workshop also has a material certificate. It tells the operator the state in eighteen of the cases. In the other two it says “undetermined”. One of these two batches is good and one is bad. The new test calls both good. The old test reports each correctly. This is consistent with both accuracy figures. With the old test the operator can always earn 100 on good material and 40 on bad, averaging 70. With the new test the two uncertified batches leave the operator with an expected 40 under either method. The overall average falls to (9 × 100 + 9 × 40 + 2 × 40)/20 = 67.
+
+For this decision, one extra distinction in the uncertified pair would repair the loss. Can the test station recognise that a certificate is inconclusive? If only the operator sees the certificate, the station needs another basis for choosing when to add detail. For the wider promise in §4.4, suppose the station can also read the old result. Sending that result alongside the new one suffices for **any** accompanying evidence. One constant mark cannot suffice, as the two batches show. Two marks therefore attain the minimum here.
 
 #### C.43:5.2 - A feasible local correction can defeat the next commitment
 
@@ -58,6 +73,12 @@ Now suppose the two procedures need incompatible first operations at 10:00 and o
 When the distinct work requires seven hours, possible changes include obtaining another qualified hour usable on the work in time, agreeing with the affected recipient on a different scope or deadline, or asking the authorized participant to choose which consequence to accept.
 
 If another qualified specialist becomes available in time, the team may be able to keep the original promise. If the client can release the team from one of the obligations and does so, reconsider the goal even if the forecast was correct. If neither remedy can take effect in time, reconsider the standing allocation of work or the authority to change it.
+
+**Which decision can wait for the weekly meeting?** Return to the six-hour plan with the shared inspection. The workshop sets next week's staffing on Friday. Each station reports progress every quarter hour. At 09:05 on Monday the inspector learns that the other order now needs its own one-hour inspection before work on it can start at 13:00. A second inspector could do that check from 10:00 to 11:00 while the repair proceeds, but the only substitute must be called by 09:10. The next report at 09:15 misses the choice. The inspector can stop work at this station immediately. That would leave even less time. Who can commit the substitute in time to protect both orders? Arrange a direct call and a timely decision, or reserve cover on Friday (§4.1.5).
+
+**Would a report every ten minutes do?** Two teams release different revisions at 09:10 and 09:16. Both can use the inspector’s reading of spare capacity. Each team allows for the other’s load. At release the teams accept readings up to six and nine minutes old respectively. The first team needs two minutes to act on a reading, the second only one. A reading from 09:04 through 09:08 serves the first team. One from 09:07 through 09:15 serves the second (§4.5.1). At 09:07 a single reading covers both. Taking readings every ten minutes starting at 08:57 works here. Shift that reading to 09:09 and the first team misses out. To cover both releases at any phase, the interval can be at most four minutes.
+
+Now one team changes its estimate of the load. Which conclusion depended on it? Which decision is still open? A team that already acted may need to recall the release. Count that work too. Copying the finding did not occupy the inspector twice. Its two uses can now need different responses ([§4.6](https://fpf.tools/C.43:4.6)).
 
 #### C.43:5.3 - Comparing explanations of an organism's response
 
@@ -86,35 +107,21 @@ To test the proposed division, seek a position estimate available before the cor
 
 #### C.43:5.4 - Develop a capability rather than repeat a successful delivery
 
-Consider a constructed case. A team produces sound diagnoses with one expert's help. Its other members can calculate candidate explanations, but cannot yet recognize when an important modeling assumption has failed. The current work is successful; the wanted development is the team's ability to handle that judgement when the expert is unavailable.
+A team takes punctual deliveries as evidence that its regular schedule works unaided. An expert who sees the original schedule notices repeated changes. Could the team make that judgement after the expert leaves?
 
-The recommender recovers the connection: the team can calculate and can obtain a judgement about a failed assumption from the expert today. To secure that judgement after the expert leaves, establish who must then make it and what help will still be available. It constructs three proposals to examine against the team’s aims and commitments. Continue buying qualified diagnosis as a service; practise contrasting cases and receive feedback on the missing judgement; or change the working Method so ordinary cases are handled locally and exceptional cases obtain a reserved expert contribution.
+If the service overwrites the schedule on every revision, the final record alone can fit both uninterrupted execution and repeated rescue. [Compare the orders at revision](https://fpf.tools/C.39.INV:4.3) and retain the differences needed for review. A change itself leaves open whether it was necessary. Recover when the work could have been ready under the old order. Would it still have met the deadline (§4.6)?
 
-Continuing the service can secure delivery if another qualified contributor will be available when needed. Under the practice proposal the team tries contrasting cases and receives feedback. For a claim about its resulting capability, examine a judgement it makes with the support permitted after the expert leaves. For an exception service to work, the team must recognise when to ask. If that takes the very diagnosis the expert supplies, arrange earlier review or develop a cue the team can use (§4.2). A combination can protect current delivery while development proceeds.
+With that evidence available, compare buying diagnosis, practising the judgement and reserving help for exceptions. An expert can detect the need for revision today. Would the team learn to do it while the expert was doing all the comparisons? A change of order can be visible before the reason is known. If it is the only available sign, can the service cover every change that could call for review (§4.2)? If every job would qualify, compare reviewing them all with improving the evidence.
 
-For the practice proposal, begin with expert feedback on the distinction the team has missed. Later give the team a new request among ordinary cases at a time when help would usually be available, then on a later occasion under the support conditions expected after the expert leaves. Leave the need to examine an assumption for them to recognize. Observe which relation they expect to hold, which observations could distinguish its failure from an error in calculation, and which conclusion follows from the findings. A case announced as “find the failed assumption” can show how the team investigates a named difficulty.
+Suppose the team can reserve two practice periods a week and expert feedback for six weeks while keeping existing commitments. It values the expected gain in independent judgement above other uses of the time. The adviser recommends keeping delivery support and practising the missing comparison. The team accepts and reserves the time. Begin with feedback, then leave it to the team to notice the need among ordinary cases. Check on fresh work under the support conditions expected later. An AI assistant can supply contrasts or perform calculations. Establish who selected the relevant assumption, what distinguished its failure from an error in calculation and which judgement the receiving work confirmed.
 
-Compare the alternatives from the team's present repertoire and commitments. Practice consumes time that could deliver existing work; the expert must have time to give the proposed feedback; continuing external help remains part of the result where required. Choose the combination only if its additional attainable capability and future uses warrant that burden. An AI assistant can supply contrasts or perform calculation, but the comparison asks which consequential judgement the resulting team can obtain and under what continuing help.
+**Can the team choose both times?** For the last two periods the adviser undertakes to get the team to practise both reconstructing the original order and judging whether it could have met the deadline. One exercise gives practice only in reconstruction, the other only in judging feasibility. Either exercise can be repeated. The team will choose and finish one offered exercise per period. In the last period only the missing exercise will do. If the adviser will learn which one the team completed first, both can be offered initially (§4.8).
 
-Suppose qualified expert support remains available for six weeks. Two practice periods each week and the expert's feedback time can be reserved without displacing the team's existing delivery commitments. For its planned work after those six weeks, the team values the expected gain in independent judgement more than the other available uses of that time.
+Suppose the adviser sees only attendance, must make the second offer on that evidence and must allow any exercise offered to be taken. After a free first choice neither exercise works for both histories. Offering both again allows repetition. Obtain a reliable answer about the first exercise in time to offer the other, or agree on an order before starting. Completing both still leaves the team to show that it can notice when a schedule needs examining.
 
-The completed recommendation is: "Retain expert-supported delivery and undertake the bounded practice programme. Use unseen cases to establish what judgement becomes dependable and what help must remain." The responsible team chooses that combination and reserves the means. Capability has to be established through the ensuing work.
+During practice a recommender can examine a new exercise at little cost. If it finds no expected improvement and discussion would interrupt useful work, retain the exercise in use. The comparison can have been worth making even though there is no reason to present the alternative. If instead a new exercise would enable independent work before support ends, bring that possibility to the team while it can still change the programme.
 
-During practice, a new observation makes an exercise variation a plausible way to improve the next session. An AI recommender can compare it at low cost within its available means. Suppose the available comparison supports no improvement in attainable learning or later use over the selected exercise, while discussing the change would interrupt the team's work.
-
-Retain the selected programme. The comparison was worth making if its expected benefit justified the effort before the result was known. Its result gives no reason to present this variation or require the team to investigate it. Reuse that comparison while its basis holds. A newly feasible exercise that develops the missing judgement sooner could instead justify advice even while delivery remains successful.
-
-During implementation, team members examine previously unseen cases, decide which assumption matters and explain the resulting change of diagnosis. The receiving work then checks those judgements with appropriate subject evidence.
-
-Suppose they become dependable with a short independent review supplied by the expert, but not without it. The achieved configuration now includes that review. The next choice can retain it, reduce its burden through further development, or use the supported capability in a new family of diagnoses.
-
-Now suppose the expert announces an earlier departure and the retained review will become unavailable before the next planned reconsideration. Waiting to present this change would leave the team relying on unavailable support.
-
-The recommender raises it in time for the responsible chooser to obtain a qualified replacement, restrict the work to an independently supported scope, or stop the unsupported work. The earlier decision to limit routine advice does not govern this changed continuation. A proposed replacement becomes available only when its required capability, agreement and time are established.
-
-A new family of diagnoses may expose a limit shared by all performers. The next useful intervention can then be development of the diagnostic Method rather than more repetitions of the same exercises.
-
-If the recommender repeatedly prescribes exercises for this shared methodological gap, its diagnostic distinction becomes a candidate for repair. The observed limitation can therefore redirect development to the team's capability, the diagnostic Method, or the recommender's diagnostic distinction. A change to the recommender earns its place through better subsequent development and its full burden, including any additional observations or human interpretation it needs.
+Suppose the team still needs a short expert review. The capability established includes that review. The expert is now leaving before the next planned review of the programme. Waiting for that meeting would also lose the last chance to book a replacement. Tell the team now so it can secure a qualified replacement, limit work to an independently supported scope or stop the unsupported work. Reconsider what the adviser uses as evidence if it prescribes more practice where even the expert could no longer tell which schedule had been followed (§4.8).
 
 #### C.43:5.5 - Explain both effective and ineffective feedback in the same account
 
@@ -130,6 +137,24 @@ If the update changes the gain from 0.5 to 2.5, its being controlled and traceab
 
 Now change the observation condition: the rule receives a delayed state. The original immediate-observation update no longer describes the joined operation. Recover the delayed information and the implemented rule, then evaluate that model or change the arrangement. Do not fix the explanation by declaring the missing timely observation a zero state. These returns preserve the common control relations while changing the subject calculation needed.
 
+**Why should the planner care about a small tracking error?** Use the same plant with unit steps. A planner specifies a constant advance *s* per step for four steps. The regulator can change the input at each step. Let *e* be position minus reference. Then the next error is *e + u − s*. To remove the error in one step, command *u = s − e*. With input between −1 and 1 and a starting error known to the regulator anywhere from −0.2 to 0.2, advances from −0.8 to 0.8 allow that correction. A plan for 0.9 can require 1.1 at the very first step. This rules out that promise of recovery, not every way of advancing by 0.9.
+
+If the regulator only knows the range of the initial error, the two extremes require inputs differing by 0.4 for exact recovery. No single input works even at zero advance. Allow an error of 0.2 either way after the step and the regulator can use *u = s* for every advance from −1 to 1. For exact recovery **after two steps** at 0.9 per step, with the error known at each step, work back from zero (§4.1.5). Before the second step the error must lie in [−0.1, 1.9]. Before the first it must lie in [−0.2, 3.8]. With no intervening position limit this covers the initial range. At its lower end both steps require the full input.
+
+At the first step let *s* be 0.9 and *e* be −0.2. Suppose the drive limits the request to 1. The error at the next step is −0.1. If position reports lag by one step, a controller that knows the limiter can use **internal feedback** of the limited command to request 1 next. Using the original request as if it took effect would predict zero error and lead to a command of 0.9. Here the applied input is known from the rule and the assumptions of the model. With uncertain actuation the copy alone cannot settle the error. The regulator can also return the missed recovery to the planner. Does the next move allow that extra step?
+
+A report from the drive could establish what input it applied. If the drive lies outside the controller, its report crosses the boundary even when it arrives immediately. A measurement of position would tell us about the motion. Predicting the motion from 1.1 could make the missing 0.1 look like an external disturbance (§4.1.1).
+
+**Do we have to identify the plant before setting the gain?** Now allow an unknown coefficient on the previous position. Remove the limit on input. Use the convention in §4.7, *u = kx*, with the sign included in *k*. At zero, feedback alone would keep giving zero and reveal nothing about *a*. Before switching to feedback, suppose we can apply a separate test input of one at zero. The position then becomes one whatever the coefficient *a* is. If *a* could be 1 or −1, the intervals (−2, 0) and (0, 2) do not meet. Waiting for that first reading cannot settle the choice. A further step from position one with known input would reveal the coefficient by subtraction, if that step is allowed, the readings are exact and the result arrives before the gain must be chosen. If independent evidence instead places *a* between 1 and 2 inclusive, *k = −1.5* gives a magnitude factor of at most 0.5 throughout. We can set it without that extra step.
+
+If instead *−1 < a < 1* with no further restriction, *k = 0* allows convergence for every coefficient. From position one, can we promise to halve the magnitude within *n* steps? Whatever positive integer we choose, a coefficient between `2^(−1/n)` and 1 defeats the deadline. With *1 ≤ a ≤ 2* and *k = −1.5*, a single step suffices. The deadline asks more of the evidence than eventual convergence (§4.7).
+
+**Could we choose a rule even without a bound on the input effect?** Take a separate two-coordinate process with the exact linear dynamics of §4.7. With input 1 it goes from (1, 0) to (0, 1). With input 0 it then goes to (0, 0). These two starting states are the coordinate vectors. To act at *(x, y)* multiply the first recorded input by *x* and the second by *y*, giving input *x*. The same combination of next states is *(0, x)*. Applying the rule again gives zero. So two steps suffice for every plant consistent with these records.
+
+The first transition tells us only the sum of the first column of *A* and the input column *B*. They can vary in opposite directions without changing either record. A command other than *x* can therefore have very different effects across the plants. The guarantee attaches to the chosen rule. Check it again if the drive can limit that command.
+
+**How long will a correction help?** In the additive process of §4.5.1, suppose the correlation between disturbances halves every step from an initial value of one. A correction based on this reading takes effect one step later and lasts two steps. The decision depends on the mean of ½ and ¼, or ⅜. Subtracting the entire observed error from the current setting gives a mean squared error of 1¼ times the uncorrected value. Setting the input to minus ⅜ of the recovered disturbance gives 55/64 of it. A further step of delay halves the useful fraction again.
+
 #### C.43:5.6 - Obtain a decisive check before a difficult-to-reverse change
 
 Consider a constructed archive migration. Removing the old service would also remove the team's ordinary recovery route. The responsible operator has authorized removal only after compatibility of the required formats and operations is established. A qualified ten-minute check on an isolated copy can settle that compatibility question under the stipulated migration conditions; it finishes while both migration and retaining the old service remain available.
@@ -141,4 +166,44 @@ The completed advice is: "Perform the compatibility check before removing the ol
 If the selected check is unavailable, other qualified evidence may establish the same compatibility in time. Under an agreement that also prescribes this particular test before removal, other evidence can establish compatibility while the test remains due unless a substitute or exception is authorized (**C.11.DUA:4.2–4.3**). If compatibility has not been established in time, removal remains unavailable under the authorization. Difficulty obtaining evidence does not establish compatibility. The team can retain the service or pursue a feasible revision through the responsible authority. The qualified check supports its stated compatibility conclusion; other migration properties require a basis.
 
 Change the receiving use. The team now needs only an explanation of the formats' conceptual differences and makes no migration commitment. Suppose the available specifications suffice for that explanation and the check's possible outcomes would leave it unchanged. Give the supported explanation with its scope. A later migration reopens the compatibility question. The worthwhile inquiry changed with its receiving use, while the requirement governing removal retained its force.
+
+**When can the adviser offer help without giving away the diagnosis?** In a separate exercise the archive operator must diagnose a migration problem unaided. A colleague must make one standard offer of assistance with the subsequent work. The contact can secure help only at specific times, depending on how much preparation and time for recovery each case requires. There are three opportunities, at minutes 1, 2 and 3. In case A only 1 and 2 work, in B only 2 and 3, and in C only 3. The operator sees the offer immediately. It must give no clue to the difference between A and B through minute 2. Assume the contact has the same form and no other consequences for the attempt.
+
+The colleague recognises A from the start but cannot distinguish B from C until minute 3. Without the restriction, offering at 2 in A and at 3 otherwise would work. With the restriction, offering at 1 or 2 in A requires the same timing in B. This in turn requires it in C, where neither time works. Simply telling the colleague that the deadline in A is near cannot help. The colleague already knows it (§4.6).
+
+Suppose the colleague can privately learn by minute 2 whether the last transfer is complete. It is complete in B and incomplete in C. The colleague can now offer at 2 in A and B and at 3 in C. The operator still has to make the distinction between A and B independently. Whether the operator actually does so requires evidence of the attempt.
+
+#### C.43:5.7 - What does the station control?
+
+A pump’s pressure rises while a bypass returns all the extra flow. Station delivery stays unchanged. The pressure and outlet flow can guide two choices in a single controller. To establish that the delivery method includes adjusting pump pressure, find when that method calls for the adjustment. To attribute a command to a changed display, establish that the operator used it in making the choice (§4.1.1).
+
+**How much power is left for the next run?** Two drives account for all the station’s demand. The limit is 11 kW averaged over one specified ten-minute period. At the midpoint we can set the total power for the remaining five minutes. One display shows 6 kW averaged over the preceding ten minutes, the other shows 4 kW over the preceding five. These are time means. Could we run at 9 kW for the rest of the period?
+
+The first drive can draw anything from 0 to 10 kW. Its means over the two successive five-minute intervals add to 12 kW. Its mean during the five minutes that count could be as low as 2 or as high as 10. It could have run first at 10 and then at 2, or in the reverse order. Together the drives could therefore have averaged 6 to 14 kW in the first half. At the upper end we can still use **8 kW** for the second half, since (14 + 8)/2 = 11 (§4.1.1).
+
+To use 9 we need the first half’s combined mean to be at most 13. The first drive’s contribution must then be at most 9. Was its mean in the five minutes **before** the period at least 3? That single answer would settle the choice. Adding the two displayed values would have allowed 9 whatever the answer.
+
+An inspection report headed *контроль* can record a pressure check. In this use the Russian word means checking or monitoring. A description of *управление* can cover the wider arrangement for controlling delivery. To translate either into English, trace who sees the pressure reading and what they can change (§4.1.4). The inspection could end with a recorded reading even if no one can slow the drive.
+
+**Can the drive respond within 250 ms?** Measure the delay from crossing the pressure limit to the start of deceleration. Sample a sustained excess every 100 ms and issue commands every 200 ms. Retain the request to slow until the drive acts. With both starting at zero, immediate processing, a sample usable in the same slot and no further delay before slowing starts, each excess reaches a command slot within 200 ms. Shift only the command slots to 80, 280, … ms. An excess starting at 1 ms is seen at 100 ms and acted on at 280 ms. The delay of 279 ms breaks the limit at the same two rates. For changes starting just after zero, the delay approaches 280 ms (§4.5).
+
+To place the slots, *g* is 100 ms. The worst delay approaches 200 ms plus the slot offset reduced modulo 100 ms. We may place the first slot from 0 to 50 ms or from 100 to 150 ms inclusive and repeat every 200 ms. If an observation cannot be used in a coincident slot, exclude 0 and 100. Missing that slot could make the delay approach 300 ms.
+
+What if the first sample above the limit can trigger a command immediately? With no lockout, transmission delay or further wait for the drive, the delay is at most 100 ms. A link that guarantees 20 ms from dispatch to receipt would not give us a 120 ms bound if it could postpone dispatch (§4.5.1).
+
+#### C.43:5.8 - Which production decision needs a better report?
+
+“The operating team changes job release using queue information, due dates, capacity and existing commitments.” That gives the team a place to look for the control decision (§4.1.4). Which change of release would keep the commitment?
+
+**What can we add?** The workshop owes ten parts by noon. Its customer can accept at most eleven in all. Depending on how far a previous order has progressed, it will supply seven parts by noon and eight in all, or eight by noon and nine in all. A separate line can supply any whole addition up to three by noon. Its crew has one chance to start the run.
+
+In the first case they need at least three to reach ten and can add at most three to stay within eleven. In the second the two bounds both give two. The crew needs to distinguish the cases before starting. If the customer agrees to take up to twelve in all, adding three works either way. If the old order can supply seven by noon and **nine** in all, adding three to meet the deadline would exceed eleven. Even a perfect report cannot save the original promise. Could someone stop one late delivery (§4.2)?
+
+**Would a faster message suffice?** One operator routes a load to one of two lines according to a local reading. Another must start just the receiving line. A “ready” signal arrives in both cases. The second operator cannot choose from that signal. Naming the line can suffice if the message arrives before the choice and still refers to the right load. If two stations report more often but drop the time stamps the operator used to match reports to loads, check that association again (§4.3).
+
+Now the receiving operator must choose just one of three lines. Exactly one is blocked and any unblocked line will do. Only the sender can see the blockage. Any pair of possible blockages leaves a line free. If all three remain possible, every choice can fail. With [one report](https://fpf.tools/C.32.LCA:4.4) the sender need only tell the operator whether the first line is blocked. If so, use the second. Otherwise use the first. One undifferentiated reply fails, so two replies are enough and necessary.
+
+To let the operator choose freely among **all** the free lines and keep the blocked one off the list, the sender must distinguish all three blockages. Each changes the list. Naming the blocked line suffices. The plant and the requirement to route the load are unchanged. What changed was the freedom the operator had to keep (§§4.2–4.3).
+
+**Who could choose the rule?** Now let the sender and the operator both know which pair of lines the order allows. Only the sender sees the blockage. Every combination of pair and blockage is possible. The two can agree in advance to apply the same plan to each allowed pair. The sender reports whether the lower-numbered line is blocked. The operator uses it unless it is blocked. With a free choice among all unblocked lines in the pair, the operator would also need to distinguish “both free” from “only the lower-numbered one free”. Suppose instead that only the operator sees the allowed pair. Can the sender still use just two messages to secure one free line? If two blockages give the same message, take precisely those two lines as the allowed pair. The operator then needs different answers. Naming the blocked line works for every pair. The change in what they know in common raises the minimum from two to three messages (§4.3).
 

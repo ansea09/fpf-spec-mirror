@@ -6,12 +6,12 @@ section_id: "C.29.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:4 — Solution"
-line_start: 74553
-line_end: 75079
+line_start: 78322
+line_end: 78841
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -23,13 +23,13 @@ keywords:
 
 ### C.29.1:4 - Solution
 
-**Recover the intended conclusion and its source → construct the correspondence → compare the relevant operations and their conditions → determine what merged cases can still answer → derive the exact or bounded consequence → return it, or repair the lost connection.**
+**What will we have to answer or do, and when? Which result might carry over? What represents what? Does it matter whether we act or translate first? What could look the same and need different answers? Which conclusion survives? Can we use it in the original work? If we change the question, what must we still be able to recover?**
 
-The arrows show dependencies. An existing map or proof can supply several steps. A counterexample can send the work back to the choice of representation. A sufficient bound can end the inquiry before an exact answer is constructed.
+An existing map or proof can supply several steps. A counterexample can send the work back to the choice of representation. A sufficient bound can end the inquiry before an exact answer is constructed.
 
 #### C.29.1:4.1 - Recover the result and the direction in which it will be used
 
-What difference will the answer make? A route’s cost and the least possible cost concern the same network but can require different information. To reserve another item you may need only to know whether it is allowed. A temperature bound needs a time.
+What difference will the answer make? Do you need to [check permission once or keep updating it](https://fpf.tools/C.29.1:5.1), [evaluate one option or find a best one](https://fpf.tools/C.29.1:5.2), [check a limit at one time or guarantee it throughout a period](https://fpf.tools/C.29.1:5.3)? To offer a plan you may also have to produce one that achieves the reported result.
 
 Recover the source result, allowed inputs, meaning of quantities, operations or relations, premises and conditions of use. Can you reproduce the relevant step? Use the existing derivation or recover what a final formula omits (B.5:4.2–4.3). Choose the direction of transfer.
 
@@ -44,13 +44,13 @@ The last two uses require more than mapping source cases forward. A relaxation c
 
 #### C.29.1:4.2 - Construct the correspondence from the required distinctions
 
-What variable, relation or operation might carry the answer? Map allowed source cases X into receiving representations Y. Explain the map F in working terms. For example, F(n,r) = n − r retains available stock and forgets the separate totals. A route endpoint can hide which route was taken.
+What variable, relation or operation might carry the answer? Map allowed source cases X into receiving representations Y. Explain the map F in working terms. Starting from the required answer, write down which source differences it depends on and which new quantities you could actually obtain.
 
 Calculate F on source cases. Which ones merge? Try expressing the receiving operation with what remains. Does an omitted quantity cancel? Would a comparison or difference suffice? When changing the quantity changes the answer under the same summary, use §4.4.
 
 * **Several inputs.** Map combinations that can occur together. Separate summaries can admit incompatible parts of a whole. A guarantee on that larger set covers the represented subset if the property carries back. For a feasible arrangement recover one compatible source combination with the required properties.
 * **Several representations per case.** Use the relation explicitly. Selecting one per case needs its own justification. For a coordinate change, construct the inverse if the receiver needs the complete source state.
-* **Where the map applies.** Check for a zero divisor, a sign choice at a square root or a route requiring a particular history. A receiving value outside F(X) needs further grounds before you treat it as possible in the source.
+* **Where the map applies.** Derive the domain of each operation and check where the correspondence assigns a unique value. If several values remain possible, what selects one, or does the answer hold for all of them? A receiving value outside F(X) needs further grounds before you treat it as possible in the source ([§5.4](https://fpf.tools/C.29.1:5.4)).
 
 Moving from a part to its whole changes the subject. To compare levels of model abstraction, fix the question and interpretation and compare the possibilities each model admits (B.5.MR). For a conclusion, preserve the property it uses in the required direction. Give the correspondence as a formula, table, diagram or familiar map.
 
@@ -71,15 +71,17 @@ Compare the outcomes the question uses, whether numbers, states or paths. When t
 
 Derive the equality from definitions or a preservation theorem over the claimed domain. One permitted input on which the results differ refutes exact transfer. Exhaustion can prove the finite case if every permitted input is covered.
 
-**Where is each operation available?** Even perfect agreement wherever both run can miss a forbidden reservation or route. For forward use, find a defined counterpart of each required source step. To decide permission, establish agreement on that condition too. To act, construct an allowed source action giving the result.
+**Where is each operation available?** Compare their domains as well as the outputs where both run. For forward use, find a defined counterpart of each required source step. To decide permission, establish agreement on that condition too. To act, construct an allowed source action giving the result.
 
 For a sequence, compose the equalities. Check that each intermediate result is allowed at the next step. Look for the first step needing information discarded earlier.
+
+**When may I keep just the cheapest beginning?** At a common receiving state, try replacing each discarded beginning by one you keep. Can you still complete every required continuation at no greater total cost? If so, every complete option has a retained counterpart at least as good. If the retained options were allowed originally, the minimum, when attained, is unchanged. In particular, when the same continuations are available and each adds the same cost to any beginning, adding that cost preserves the order. A cheapest beginning then suffices. Check ties separately if you owe all optimal options. If compatibility or cost depends on the history, [refine the state or establish a weaker bound](https://fpf.tools/C.29.1:5.2).
 
 If the input map F is invertible, take `V = G ∘ U ∘ F⁻¹` on the represented input domain. For a state update with `G = F` this is conjugation by F. Check any independently proposed update against it. A bijection alone leaves that check open.
 
 The same comparison can relate transformed inputs and outputs within one model. Set V = U, choose F for the input transformation and G for the output transformation: G(U(x)) = U(F(x)) means that transforming a result agrees with applying the operation to transformed inputs. This is equivariance. Invariance of a quantity q under F means q(F(x)) = q(x). To obtain another solution of the original fixed problem by such a transformation, establish that its defining data and conditions are preserved. When the data change, carry that change into the receiving problem.
 
-Always name the transformation whose effect is being compared. Relabelling two components can preserve a quantity which the time update changes. To establish preservation during evolution, compare q(U(x)) with q(x) for that update.
+Name the transformation. Invariance under a change of description leaves open what happens over time. To establish preservation during evolution, compare q(U(x)) with q(x) for the [actual update](https://fpf.tools/C.29.1:5.3).
 
 ##### C.29.1:4.3.1 - Can we filter before comparing alternatives?
 
@@ -94,15 +96,13 @@ The first answer lies inside the second. Removing failures cannot displace a sur
 
 **Future sets.** Fix outcomes and comparisons, including incomparability. The answers agree on every subset exactly when every dominator of a passer passes too. Try a passer and one failing dominator alone. Only filtering first returns the passer. In C.18 §4.4.3 admit all inputs, let G keep the passers and F take all maximal members in the same order at both stages. Each output needs one input, so pairs suffice.
 
-If only certain sets can occur, the pair alone may be impossible. If the other members affect verdicts or comparisons, use those for each permitted set. In both cases establish the condition for each such set and check that the service preserves the verdicts and comparisons among its returns.
-
-For example, each of three revisions supersedes all earlier ones. Only the first and third pass. Both methods return the third. When only the first two existed, filtering first would have kept the first. Comparing first would have left none after filtering.
+If only certain sets can occur, the pair alone may be impossible. If the other members affect verdicts or comparisons, use those for each permitted set. In both cases establish the condition for each such set and check that the service preserves the verdicts and comparisons among its returns. [Section 5.6](https://fpf.tools/C.29.1:5.6) shows why agreement on the present set can mislead.
 
 **What must the service supply?** The complete M(S ∩ P) suffices if each entry says whether anything in S dominates it. Remove every entry so marked. The inclusion above guarantees completeness.
 
-**Revising the test.** Hold S and its order fixed. If all of S still counts as rivals, apply a stricter test directly to the old answer M(S) ∩ P whenever its entries supply enough evidence. Admitting former failures may require retrieving them.
+**Revising the test.** Hold S and its order fixed. If all of S still count as rivals, apply a stricter test directly to the old answer M(S) ∩ P whenever its entries supply enough evidence. For arbitrary changes, keep the full M(S) and a way to discover which of its members pass. This suffices since only they could appear. If every subset can pass and you must name all winners, the test admitting everyone would itself return M(S).
 
-If **only the remaining passers** count as rivals, a former loser can return (C.18 §4.4.1). Suppose the developer knows the old passers and can request the maximal members of any subset by name. This reveals their whole order. Request each pair. A sole survivor dominates the other. Two survivors are incomparable. Conversely, the order suffices for every such request and may be recoverable from other records. For a narrower family of tests use §4.4 to find what the answers require.
+If **only the remaining passers** count as rivals, a former loser can return (C.18 §4.4.1). Suppose the developer knows the candidates and can make any named subset the new passers, then request all winners. This reveals their whole order. Request each pair. A sole survivor dominates the other. Two survivors are incomparable. Conversely, the order suffices for every such request and may be recoverable from other records. If the candidates include former failures, apply this argument to them too. For a narrower family of tests use §4.4 to find what the answers require.
 
 #### C.29.1:4.4 - Determine whether a merged representation defines the answer
 
@@ -132,7 +132,21 @@ With only traces left, take two plausible histories giving different answers. Wh
 
 **What if the recipient chooses the test later?** Suppose the recipient gets only your mark and a request for any one of `m` yes or no answers. Think of one row of answers per possible input, one column per test. You need as many marks as distinct rows. Different rows disagree on some test. A row identifier and a shared rule for reading it suffice.
 
-Try deriving that rule without building the table. For example, [which predictions still fit a measurement](https://fpf.tools/B.5.2:15.1)? [Which conflicts survive a change of equipment](https://fpf.tools/B.5.4:5.2)? For `n` items each given the shortest fixed width for its codebook, replacing `N` possible inputs by `S` distinct rows saves `n(⌈log₂ N⌉ − ⌈log₂ S⌉)` bits before paying for any extra shared code or table. Can the sender find the mark and the recipient use it with the means each will have?
+Try deriving that rule without building the table. What would change at least one answer? See the applications to [predictions compatible with a measurement](https://fpf.tools/B.5.2:15.1) and [conflicts after a change of equipment](https://fpf.tools/B.5.4:5.2). For `n` items each given the shortest fixed width for its codebook, replacing `N` possible inputs by `S` distinct rows saves `n(⌈log₂ N⌉ − ⌈log₂ S⌉)` bits before paying for any extra shared code or table. Can the sender find the mark and the recipient use it with the means each will have?
+
+**One reading, a later choice of interval.** Suppose each of `m ≥ 1` agreed tests asks whether a reading lies in a specified closed interval with finite endpoints. Both sides know the intervals. To answer any one test later, at most `2m` marks suffice without storing a table of answer rows.
+
+At a value `x`, count lower endpoints at or below `x` and upper endpoints strictly below `x`, counting repetitions. Call the sum `r(x)`. Send zero if no interval contains the reading, otherwise send `r(x)`. An interval containing it contributes its lower endpoint and still excludes its upper endpoint from the count. The nonzero marks therefore run from 1 to at most `2m − 1`.
+
+For any listed interval `[a,b]`, answer yes exactly when `r(a) ≤ mark ≤ r(b)`. Both counts are nondecreasing. Below `a` the count lacks at least that lower endpoint. Above `b` it has gained at least that upper endpoint. Zero fails every test since `r(a) ≥ 1`. Sort the two lists of endpoints for binary search. If you need the fewest marks, count distinct attainable answer rows as above. A new interval can split an old row.
+
+**What if each Level must cover consecutive readings?** A code may reuse “outside” below and above an interval. A report in consecutive bands cannot. For `m` disjoint closed intervals separated by gaps, with all intervals, gaps and both outer ranges attainable, the answers change at every transition. You need all `2m + 1` bands.
+
+**Choose the fewest bands for the work.** Take a nonempty finite ordered list of readings or elementary ranges between allowed cuts. For each, recover the situations that could give it, including measurement error. The recipient gets the band and may have other information by the time they act. Within a proposed band, group the possible situations by what else the recipient will know. Does each group have a response that works throughout it ([C.45 §4.5](https://fpf.tools/C.45:4.5))? For an exact answer require agreement. Apply this test to all promised uses. Where one choice must serve several, check the combined requirement.
+
+Start at the lowest reading. Extend the band as far as that test allows. At the first failure, cut just before the failing addition and start again with it. A failure even on one elementary range calls for a finer observation, other information or a change in the available responses. A larger band cannot repair it.
+
+**Why this takes the fewest bands.** Any part of a working band can reuse its responses. Start with any working partition. Stretch its first band to the end we found. This can only remove whole later bands or shorten one at the front. Repeat on the rest. The count never increases. This assumes fixed observations, freedom to cut between successive entries and independent choices for different bands. If changing a boundary changes the work, [derive the possible responses again](https://fpf.tools/C.43:4.2).
 
 **How do I discover what to represent?** Imagine I could already answer every permitted question from the same mark. What could I measure by choosing which question to ask next? Whatever I recover this way must be determined by the mark. Equal marks give identical answers, hence the same next question at every step. Now reverse the argument. Can I answer every question from just those measurements? Try this before listing the rows (§4.4.1.3).
 
@@ -142,12 +156,11 @@ Try deriving that rule without building the table. For example, [which predictio
 
 Different present groups need separate first marks. Each mark leaves room for at most `2^r` future vectors. Partition each group into blocks of that size or smaller. Send the block number now and the position inside it later. If the first marks have **already been issued**, check every actual mark for agreement on present answers and count the future vectors left under that mark. The bound for a new design may rely on a redistribution you can no longer make.
 
-For example, two present groups have three and one future vectors. With two first marks and one later bit, four message pairs might look sufficient. The group of three needs two first marks of its own. This rules out the design without constructing a table of every message pair. When even counting distinct vectors is costly, bounds that settle the inequality suffice. Verify that the author can distinguish, encode and supply the answers in use.
+When even counting distinct vectors is costly, bounds that settle the inequality suffice. Verify that the author can distinguish, encode and supply the answers in use. [Section 5.6](https://fpf.tools/C.29.1:5.6) shows how an early limit can prevent us from using all the later capacity.
 
-**How many tests to find the mark?** Suppose you can learn one entry at a time. Each test is reliable, costs one unit and leaves the item unchanged. Choose the next test using the answers so far. For example, each task below needs *m* + 1 marks.
+**How many tests to find the mark?** Suppose you can learn one yes or no entry at a time. Each test is reliable, costs one unit and leaves the item unchanged. Choose the next test using the answers so far. To distinguish `N ≥ 1` rows takes at least `⌈log₂ N⌉` tests in the worst case. At depth *d* a binary tree has room for at most 2ᵈ answers to the whole inquiry. If you can always split the remaining possibilities into halves differing in size by at most one, repeated halving attains the bound.
 
-- Test one quantity against *m* distinct upper limits. All *m* + 1 ranges occur. Ask at a limit halving the remaining ranges, rounding up if needed. At worst this takes `⌈log₂(m + 1)⌉` tests. No shallower tree suffices since depth *d* distinguishes at most 2ᵈ rows.
-- At most one test passes. Each can pass alone and all can fail. On the all-fail row you must ask all *m* questions. Any omitted test could be the only pass.
+Look for a row which, for each of several columns, has a possible rival differing in that column alone. On that row you have to test all those columns. Skipping one leaves its rival possible. The [same number of marks](https://fpf.tools/C.29.1:5.6) can thus require quite different work to obtain.
 
 **What if only some answers matter?** In a finite table fix which columns you can test and which you must answer. Let *S* be all rows consistent with observations. If none fit, revisit the table or observations. Let *D(S)* be the minimum worst-case number of further tests. Then `D(S) = 0` if all rows in *S* agree on every required column. To recover the full row, require them all. Otherwise
 
@@ -163,7 +176,7 @@ If the minima differ, order the conditions any way. Assume just the first *i* pa
 
 Before testing *j*, compare the extremes left by each answer. For a pass, does `v({j}) = v(N)`? For a failure, does `v(N ∖ {j}) = v(∅)`? If both hold, apply the same argument within each branch. Take a cheapest option from the end with fewer passes, or report infeasibility for ∞. If either pair differs or *j* is inaccessible, no single test guarantees an answer.
 
-Halving takes at most `⌈log₂ n⌉` evaluations for *n* ≥ 1. Add two for the extremes and at most two for the final comparisons. Can you afford those calculations and still obtain and use the observation? If you stop after finding a feasible option in the all-fail case, you can offer it even if optimality remains open. For a route with fixed nonnegative lengths, find a shortest path on each assumed network (C.2.1 §4.0.11). For a yes or no verdict that can only improve, compare verdicts directly (C.39.MC §4.4.1). With linked outcomes, check the cases that can actually occur and what each observation can reveal.
+Halving takes at most `⌈log₂ n⌉` evaluations for *n* ≥ 1. Add two for the extremes and at most two for the final comparisons. Can you afford those calculations and still obtain and use the observation? If you stop after finding a feasible option in the all-fail case, you can offer it even if optimality remains open. For a yes or no verdict that can only improve, compare verdicts directly (C.39.MC §4.4.1). With linked outcomes, check the cases that can actually occur and what each observation can reveal.
 
 **Which earlier trials would settle a new choice?** Now take the possible fixed rules as rows, cases as columns and yes or no decisions as entries. To guarantee the answers in advance, choose trials separating every pair of rules that disagree on a required case. Otherwise the same trial results allow different decisions there. If the trials separate every such pair, all rules fitting the observations agree on the required decisions. To find who chose the rule, trace the selection itself (A.6.RCD §4.5a).
 
@@ -173,17 +186,17 @@ Halving takes at most `⌈log₂ n⌉` evaluations for *n* ≥ 1. Add two for th
 2. Take two observations. Could the **same later report** accompany either and require different answers? If so, separate them now. Find all such pairs.
 3. Give the observations marks that separate every such pair. To read back, use any row matching the mark and report. Steps 1 and 2 exclude disagreement. If no row fits, check the record and assumptions.
 
-Join observations that step 2 separates by an edge. Valid marks are exactly **proper colourings** of this graph. With freely assignable marks the minimum number is the chromatic number. A colouring establishes an upper bound. A lower bound must exclude every smaller colouring. For example, five pairwise adjacent observations need five different marks.
+Join observations that step 2 separates by an edge. Valid marks are exactly **proper colourings** of this graph. With freely assignable marks the minimum number is the chromatic number. A colouring establishes an upper bound. A lower bound must exclude every smaller colouring. In a set of pairwise adjacent observations each member needs a separate mark.
 
 **Can we skip the graph?** Suppose the only later reports are integers from 0 to n, all possible after each earlier observation. For one fixed yes-or-no question, suppose a yes stays yes as the report increases. Record the smallest report giving yes. Write 0 for always yes and n + 1 for never. If two minima differ, the smaller is a possible report requiring opposite answers. So exactly as many marks as distinct minima suffice and are necessary.
 
-For example, suppose at least k items must pass. Of the h items inspected before we lose access, exactly `a` passed. Later we will learn how many of the n others passed. Write
+**Threshold on a sum.** Suppose the earlier count `a` ranges from 0 to `h` and the later count from 0 to `n`, independently in the sense that every pair is possible. To tell whether their sum reaches the integer `k`, record the least later count that would suffice, clipped to the range from 0 to `n + 1`. The mark is
 
     min(n + 1, max(0, k − a)).
 
-For integer k and all counts from 0 to h possible, subtract the mark at h from the mark at 0 and add one. This counts all the marks since they fall by at most one per step. Even one fixed question can require more than two marks when its answer depends on later successes. If the inspection itself [changes the items](https://fpf.tools/C.16.RM:4.3), derive the possible reports again. If some combinations are impossible, check the separating reports again.
+Subtract the mark at `h` from the mark at zero and add one. This counts all the marks since they fall by at most one per step. Even one fixed question can require more than two marks when its answer depends on a later count. If [observation changes the subject](https://fpf.tools/C.16.RM:4.3), derive the possible reports again. If some combinations are impossible, check the separating reports again.
 
-For a worked example with a later source note see [NOT.5:4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
+For a supplement that depends on which source is still available see [NOT.5 §4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
 
 **What if you have to update the summary?** Take two cases with the same summary. After the same operation, allowed in both cases, do they still give the same summary? If you have to report which operations are available, check that these agree too. For a prediction several steps ahead, check which results can follow from each starting case.
 
@@ -195,20 +208,7 @@ If you have to decide whether the next operation is allowed, a difference in ava
 
 Ask what you must still be able to do after erasing the earlier note. Imagine making a table with one row for each possible beginning and a column for each way the input could continue. Enter the required final answer in each cell. With a complete table, a row is an instruction for answering from the remaining inputs. Give identical rows the same mark. When the next input arrives, keep only the columns starting with it. Drop that input from the column headings. The answers that remain form a row in the next table. Use the mark for that row. You need never recover the earlier inputs.
 
-**Example of two limits that cannot be met together.** A tester learns the product version, then the test mode, then the reading. At each of the two breaks the tester can keep just one mark, chosen from a limited set. At the second break it replaces the first. The rule is known throughout. The tester must return the specified code after the reading. A dash means the combination cannot occur.
-
-| Version | Mode | Code for reading 0 | Code for reading 1 |
-|---|---|---|---|
-| A | 0 | 0 | — |
-| A | 1 | — | — |
-| B | 0 | — | 1 |
-| B | 1 | — | 1 |
-| C | 0 | 1 | — |
-| C | 1 | 0 | 0 |
-
-Allow only two possible marks at the first break. Keep C separate and group A with B. With enough room at the second break, use a mark for the combination of first mark and mode. Together with the reading they give the answer. Now impose the two-mark limit only at the second break. Keeping the version until then lets you record the final code as soon as you learn the mode. The codes in each row agree wherever a reading is possible.
-
-Impose both limits. Mode 0 and reading 0 force A apart from C. Mode 1 and reading 1 force B apart from C. So the first mark must group A with B. After mode 0 that group needs the instruction “copy the reading”. C in mode 0 needs “return 1” when the reading is 0. C in mode 1 needs “return 0” for either reading. No two of those instructions can share a mark. The first two disagree at 0, the first and third at 1, the last two at 0. Three marks suffice at the second break since the A or B group in mode 1 can use “return 1”. The tester can therefore choose where to provide a third mark while designing the procedure. Once the tester has erased the version, enlarging the first note comes too late.
+**How can two attainable limits become incompatible?** At a break, two beginnings need separate marks if the same continuation is possible after either and would require different answers. A tight limit can then force other beginnings together. Suppose there are `k` marks and `k − 1` mutually conflicting beginnings. Any other beginnings that conflict with every one of these must share the remaining mark. Check the consequences of that merger after each common next input. It can [force distinctions at the next break](https://fpf.tools/C.29.1:5.7) that a different first note would have avoided.
 
 **How to design all the updates together.** Use the following finite test for a known number of inputs in a fixed order. Each input has finitely many values. Which sequences are possible is known and independent of your actions. Each possible sequence requires one exact final answer. At each step you know the step, the previous mark and the new input. You can use any deterministic rule based on them.
 
@@ -222,34 +222,25 @@ Impose both limits. Mode 0 and reading 0 force A apart from C. Mode 1 and readin
 
 Why does this settle the question? For a completed table, different rows give different answers on some common continuation, so they require different marks. Conversely the row update attains all the counts together. Any working rules can be extended arbitrarily to inputs they never encounter. Running those rules on every full sequence gives one of the fillings in step 1. Two beginnings with the same mark must then give the same answers on all continuations. So some filling must fit if the rules exist.
 
-To compare allocations of memory, keep the counts for each filling as a list in the order of the breaks. Cross out a list when another needs no more marks at any break and fewer at some break. In the example this leaves two choices, (2, 3) and (3, 2). The cost of making an update may also matter. These counts tell you only what must fit between updates.
+To compare allocations of memory, keep the counts for each filling as a list in the order of the breaks. Cross out a list when another needs no more marks at any break and fewer at some break. Each surviving list gives a possible allocation. To meet specified limits, one list must fit them all. The cost of making an update may also matter. These counts tell you only what must fit between updates.
 
 For one break this recovers the colouring test. Within each colour, fill the blanks alike wherever no answer was required, using the required answer of another row of that colour whenever one exists in the column. For several breaks the best fillings chosen separately may disagree. If you also have to report what can happen next, include that demand before merging rows.
 
-**What if you can choose any one acceptable action?** For a reachable summary y, intersect the sets of feasible, sufficient actions over all compatible sources. One common action suffices if the recipient can use it. The sets may differ. Even if every pair intersects, the whole intersection may be empty. [How many recommendations should you ask for](https://fpf.tools/C.29.1:4.4.3)? If each source x gave one old summary F(x), retaining every exact answer includes retaining a way to recover F(x). You can use it to make any old choice under unchanged conditions. If x could give different reports, [can you lose a choice while keeping every exact answer you could guarantee?](https://fpf.tools/C.39:4.3.5) If you can wait for further evidence, use what the decision maker can know and do then (MMP.8:4.2–4.3). A proof of existence can suffice for a mathematical existence question.
+**What if you can choose any one acceptable action?** For a reachable summary y, intersect the sets of feasible, sufficient actions over all compatible sources. One common action suffices if the recipient can use it. The sets may differ. Even if every pair intersects, the whole intersection may be empty. [How many recommendations should you ask for](https://fpf.tools/C.29.1:4.4.3)? If each source x gave one old summary F(x), retaining every exact answer includes retaining a way to recover F(x). You can use it to make any old choice under unchanged conditions. If x could give different reports, [can you lose a choice while keeping every exact answer you could guarantee?](https://fpf.tools/C.39:4.3.5) [Section 5.12 of C.39](https://fpf.tools/C.39:5.12) illustrates the loss. If you can wait for further evidence, use what the decision maker can know and do then (MMP.8:4.2–4.3). A proof of existence can suffice for a mathematical existence question.
 
-Distinguish defining a value on a merged class from changing the question. “The cost of this route” requires the chosen route's cost. “The least cost among these routes” combines several costs by taking a minimum. The second is a new, potentially useful function; it does not make the first independent of its representative.
+**Has the question changed?** An aggregate over a merged class can be well defined even when the value for one unspecified member varies within it. What do the users need to know about that member? Can they choose which member to use ([§5.2](https://fpf.tools/C.29.1:5.2))?
 
 ##### C.29.1:4.4.1 - Which groups should we count to test a later threshold?
 
-Which outcomes can share a counter? For release decisions start from the test programme. Which tests count towards each one, and how many passes will be enough? Identifying a particular failure may take more information.
+Which outcomes can share a counter? Work back from each promised decision. Which cases count towards it, and how many successes will be enough? Identifying a particular failure may take more information.
 
 Choose the counters before testing. The same method works for a fixed finite population with known memberships and one success or failure per case in any combination. Reports count passes and must support the promised verdicts whatever the results. Thresholds run from one up to the size of the target group.
 
-**Count each observation in just one pool.** Start with a single pool. Split it wherever a decision counts some tests but ignores others. Pool identical memberships and add the counts for the requested group. Why keep those boundaries? In [the exchange test](https://fpf.tools/C.16.IR:4.4.1), a pass inside contributes 1 and one outside contributes 0. With `k − 1` other passes inside, moving that pass across the boundary changes the verdict at `k`. For weighted thresholds a decisive sum can be unreachable.
+**Count each observation in just one pool.** Start with a single pool. Split it wherever a decision counts some cases but ignores others. Pool identical memberships and add the counts for the requested group. Why keep those boundaries? In [the exchange test](https://fpf.tools/C.16.IR:4.4.1), a pass inside contributes 1 and one outside contributes 0. With `k − 1` other passes inside, moving that pass across the boundary changes the verdict at `k`. For weighted thresholds a decisive sum can be unreachable.
 
 **When a case can contribute to several groups**, try counting successes directly for each target. This can save counters when many combinations of group memberships occur. Check again if someone later combines two targets.
 
-**Example of what overlapping counts can lose.** A test service keeps the overall count of passes and separate counts for night tests and weekend tests. There is one afternoon test and one night test on a weekday, and one of each on the weekend. These three totals let the developer check any minimum pass count for all tests, for night tests or for weekend tests. A partition for those questions would need four groups. Can the next developer apply a rule requiring at least two passes among tests run at night or on a weekend, counting each test once?
-
-| Which tests passed? | All passes | Night passes | Weekend passes | Passes at night or on a weekend |
-| --- | ---: | ---: | ---: | ---: |
-| Weekday afternoon and weekend night | 2 | 1 | 1 | 1 |
-| Weekday night and weekend afternoon | 2 | 1 | 1 | 2 |
-
-The last column shows the answer sought. The service reports only the three counts in the middle. For the three tests in the target group we can always tell whether at least one passed. Check whether the night count or the weekend count is positive. We can also tell whether all three passed. Both the night and weekend counts must then be two, and that suffices. A threshold of two is the one we can miss. If we count passes on weekend nights as well, we can add the night and weekend counts and subtract that overlap once.
-
-**How to find the thresholds at risk with any proposed totals.** Try exchanging which cases succeed while keeping all the reports unchanged. A single swap can miss a loss like the one above.
+**How to find the thresholds at risk with any proposed totals.** Try exchanging which cases succeed while keeping all the reports unchanged. A single swap can miss a loss that [a larger exchange exposes](https://fpf.tools/C.29.1:5.8).
 
 1. Give each case one of three marks, A, B or blank. Keep markings for which each reported group has as many A as B. Compare a history where all the A cases succeed and all the B cases fail with one where those outcomes are reversed. Every reported total stays the same. The blank cases keep their outcomes.
 2. Count A and B in the target group of size `k`. Skip ties. Name the larger count `a` and the smaller `b`, exchanging the letters if necessary.
@@ -257,7 +248,9 @@ The last column shows the answer sought. The service reports only the three coun
 
 **Why this works.** Place the same `x` successes among the blank target cases on both sides. The two target counts are `a + x` and `b + x`. There are `k − a − b` blank target cases. The lower count cannot fall below `b`, and the higher cannot exceed `k − b`. For any threshold in the stated range choose `x = max(0, h − a)`. If `h ≤ a`, this takes no blanks. Otherwise `h − a` fits among the blanks because `h ≤ k − b`. The larger count reaches the threshold and the smaller falls short. Conversely, take any two histories with the same reports. Mark as A the cases that succeed only in the first and as B those that succeed only in the second. Each reported group must balance. If the verdict differs, the test will find a marking that explains why.
 
-**Use the failure to design the record.** Find a group you can observe that contains unequal numbers of A and B. Adding that count defeats this exchange. Try the other exchanges too. If you can replace a count, recheck the questions it served. Compare the work of updating several counts with keeping one count per part of the partition. The fewest groups in a partition need not give the cheapest arrangement.
+**Use the failure to design the record.** For each balanced exchange that can reverse any promised verdict, find observable groups that contain unequal numbers of A and B. Adding a count for one of them defeats that exchange. You must do this for every such exchange. That also suffices. Any histories still giving different verdicts with identical old and new totals would supply an exchange missed by the selection.
+
+For a finite list of proposed counts, take an exchange still open. Try each available count that defeats it, dropping all exchanges that count defeats. Continue until none remain or there is no way to defeat the next one. Every solution extending the choices so far must include some count tried at this step. Check whether the chosen counts can actually be obtained together. If some need additional counts or other work, include that provision in the comparison. If you replace a count, recheck the questions it served. Compare the full cost with keeping one count per part of the partition.
 
 **For a report you already have**, look for one history that fits the totals and all other known facts. If none fits, check the data and assumptions. Otherwise try to reverse its verdict while keeping those facts fixed (§4.5). Even a design without a guarantee can settle today’s decision.
 
@@ -271,10 +264,8 @@ If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4
 
 In each old group of `n` cases, let `s` be its recorded successes and `m` the number of its cases in the target. At most `n − m` successes could lie outside. The possible contributions to the target are all integers from `L = max(0, s − (n − m))` to `U = min(s, m)`. Place that many successes inside and the rest outside. Add the lower bounds and the upper bounds separately.
 
-* To test for **at least `h` successes**, stop if the lower sum reaches `h` or the upper sum falls short. Otherwise, in **each group with L < U**, price two ways of finding the contribution. Within the group, read all the results in the target, or read all the others and subtract those successes from `s`. **Add the cheaper prices**, giving `Σ min(cost inside, cost outside)` over these groups. This is the minimum worst-case cost even if you can choose each read after seeing earlier answers.
+* To test for **at least `h` successes**, stop if the lower sum reaches `h` or the upper sum falls short. Otherwise, in **each group with L < U**, price two ways of finding the contribution. Within the group, read all the results in the target, or read all the others and subtract those successes from `s`. **Add the cheaper prices**, giving `Σ min(cost inside, cost outside)` over these groups. This is the minimum worst-case cost even if you can choose each read after seeing earlier answers. See the [change of selection in §5.8](https://fpf.tools/C.29.1:5.8).
 * For an exact count use the same sum of cheaper prices over all groups with `L < U`. If the count is uncertain, knowing it would settle the threshold one above the sum of the lower bounds. If groups overlap or further facts restrict outcomes, return to the compatible histories above. A new run that might give a different result cannot substitute for reading an old one.
-
-**Example.** A method succeeded on 85 of 100 tests. A buyer now counts 90 of those tests. Between 75 and 85 succeeded. The only rival scored 75 on those 90. If more successes are better and either winner will do, choose the first method. To name **all** winners, find out whether it reached 76. With equal prices allow ten reads. Check the ten excluded tests. One failure there settles a strict win. Ten successes mean a tie.
 
 **Why can a single unsettled threshold cost as much as the exact count?** Deduct the fixed contributions from the required count. In each remaining group choose adjacent contributions `a` and `a + 1` so the lower choices together fall short and the upper choices together suffice. To find them, start at all the lower bounds and raise one contribution at a time to the first total that passes. In the group just raised use that last step. In every other group choose an adjacent pair containing its current value.
 
@@ -286,13 +277,13 @@ Reserve the last case on each side. Give one of them the remaining success and t
 
 Why can it cost that much? Use the same adjacent counts *a* and *a + 1*. At *a* there is at least one unit passing just the first test and one passing just the second, since `a < min(s,m)`. Replace these two by one passing both and one passing neither. Both totals stay fixed. In either case the first *n − 2* distinct reads, in any order, can reveal the unchanged pairs. Only the next read forces the choice. Commit to the higher count for the first *d − 1* groups to reach this point and the lower for later groups. This proves the summed cost even when the reader can switch groups after any reply.
 
-For example, if 90 of the same 100 units passed each test, deciding whether at least 85 passed both can take 99 reads. If you kept the identities of the ten failures on one test, ten lookups on the other suffice (C.2.2 §4.3). Compare the cost of keeping and using those identities with the cost of reopening the records. A service that can answer about the overlap directly offers a different choice.
+Compare the cost of keeping and using [one list of identities](https://fpf.tools/C.29.1:5.8) with the cost of reopening the records. A service that can answer about the overlap directly offers a different choice.
 
 ###### C.29.1:4.4.1.1 - Which individual results must I keep alongside two sets of totals?
 
 *Whose result counts in each total? Which outcomes can I exchange without changing any total? Would the exchange matter for my new question? Which individual answers would stop it?*
 
-Keep the same finite cases. Each passes or fails once, in any combination. Group the cases twice, once by row and once by column. Keep every row and column pass count and the two group names of each case. For example, subtract the night and weekend counts in §4.4.1 separately from the total to get the afternoon and weekday counts. One test occupies each crossing. With one pass in each row and column, the passes can lie on either diagonal. Reading any one test settles all four.
+Keep the same finite cases. Each passes or fails once, in any combination. Group the cases twice, once by row and once by column. Keep every row and column pass count and the two group names of each case. [Section 5.8](https://fpf.tools/C.29.1:5.8) shows which exchanges a single reading can prevent.
 
 **How do I choose the readings in advance?** Draw one point per row and one per column. Join them by a link for each case, including separate links for cases at the same crossing. Choose the individual results to record before seeing any answers. Check that you can secure them together. On receipt subtract each known contribution at both ends and remove that link.
 
@@ -303,11 +294,11 @@ Build a spanning forest of links to leave unread, one tree per component. Keep a
 
 **Must I recover every answer?** Suppose you need only the count in a new group of known cases. Mark its links 1 and the rest 0. Work on the unread links. Can you write each mark as the sum of two numbers, one at each end?
 
-Choose a spanning tree of each remaining component. Start one point per tree at zero. Along each tree link subtract the number at the known end from the mark to get the other number. Allow negative numbers. Check the remaining links. If all agree, multiply each point's remaining pass count by its number and sum. Each pass contributes exactly its mark. Add the known passes in the group. If a link disagrees, take it and the tree path joining its ends. Subtract the two alternating sums around this cycle. All the point numbers cancel, leaving exactly the discrepancy on that link. The swap changes the count. In the four tests above, marking night or weekend gives sums 1 and 2 on the two diagonals. This linear test decides the guarantee for **exact counts**. Some thresholds may survive (§4.4.1).
+Choose a spanning tree of each remaining component. Start one point per tree at zero. Along each tree link subtract the number at the known end from the mark to get the other number. Allow negative numbers. Check the remaining links. If all agree, multiply each point's remaining pass count by its number and sum. Each pass contributes exactly its mark. Add the known passes in the group. If a link disagrees, take it and the tree path joining its ends. Subtract the two alternating sums around this cycle. All the point numbers cancel, leaving exactly the discrepancy on that link. The swap changes the count. This linear test decides the guarantee for **exact counts**. Some thresholds may survive (§4.4.1).
 
 **Which thresholds survive?** Before observing any outcomes, find the smallest of the two alternating counts over cycles where they differ. Call it `b`. With `k` cases in the target, including any chosen for reading, **exactly the thresholds `b < h ≤ k − b` can fail**. Without such a cycle all survive.
 
-A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take any exchange preserving all reports and readings. Direct the A links from rows to columns and the B links back. Equal numbers enter and leave each point. Split the exchange into directed cycles. If the two marked counts differ, they differ on some cycle, whose smaller count cannot exceed the smaller count for the whole exchange. Thus one cycle with the least `b` covers every threshold at risk. In the four tests, `k = 3` and `b = 1`. Only the threshold of two is at risk.
+A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take any exchange preserving all reports and readings. Direct the A links from rows to columns and the B links back. Equal numbers enter and leave each point. Split the exchange into directed cycles. If the two marked counts differ, they differ on some cycle, whose smaller count cannot exceed the smaller count for the whole exchange. Thus one cycle with the least `b` covers every threshold at risk.
 
 **How do I find that cycle?** Traverse unread links either way. From row to column add the mark to a running sum at zero cost. Going back, subtract the mark and pay its value. Seek the cheapest closed walk with nonzero sum. Either direction around a cycle works when its counts differ. The cheaper pays the smaller count. Splitting a walk at repeated points preserves the sum and total cost. Some simple cycle must still have nonzero sum at no greater cost.
 
@@ -337,11 +328,9 @@ For independent groups, find the attainable sums A inside the selection of inter
 
 Each retained value has a witness on both sides. Together they give a possible history. If none fit, check the report and assumptions. For a threshold h, pass if the least reaches h, fail if the greatest falls short. Otherwise both verdicts are possible. Membership settles whether a particular value is possible. Only a singleton identifies the actual contribution.
 
-**What passed or failed together?** For disjoint lots tested as wholes, a lot contributes either zero or its full weight. With positive integer weights and no other restrictions, [compute the subtotals by including or skipping each lot](https://fpf.tools/C.29.2:4.3.1). For n single units of which s passed, any of 0 through m could pass among m selected units before imposing that total. The rest can supply 0 through n − m. Requiring both x and s − x to fit recovers the bounds in §4.4.1. With whole lots those bounds may admit impossible answers.
+**What passed or failed together?** For disjoint lots tested as wholes, a lot contributes either zero or its full weight. With positive integer weights and no other restrictions, [compute the subtotals by including or skipping each lot](https://fpf.tools/C.29.2:4.3.1). For n single units of which s passed, any of 0 through m could pass among m selected units before imposing that total. The rest can supply 0 through n − m. Requiring both x and s − x to fit recovers the bounds in §4.4.1. With [whole lots](https://fpf.tools/C.29.1:5.9) those bounds may admit impossible answers.
 
 **What can I discard?** For independent groups with R fixed, apply this test to each group against the rest. Keep just its surviving values. Any tuple of those values summing to R still works, since each group can supply its part independently. If later questions include “Could this group have supplied exactly this amount?” for every group and amount, every difference between these sets matters. For one threshold the two extremes may suffice. Reconsider pruning if the total can change. Compare the cost of combining these sets with keeping the original contributions and computing just the requested answer.
-
-**Example.** Three units came from two sites. Only one unit passed. Site X supplied two units and Y one. If X supplied a single lot, Y passed. If X supplied two singletons, either site could account for the pass. Both packings give the same site totals. Learning to read them cannot recover the lot boundary. Ask X which packing was used. If its units were tested separately, the old result for Y settles which site to credit.
 
 **When the groups change**, ask what the new rule groups. For historical trials, a displaced parent’s features can still determine where to count the attempt. [C.40:4.12.1](https://fpf.tools/C.40:4.12.1) shows what to keep for that count, for a new admission test on the old proposals and for a search that generates proposals from the revised results.
 
@@ -349,24 +338,26 @@ For a new allocation of lots, recover who can commit **which lots** and when ([C
 
 ###### C.29.1:4.4.1.3 - What can a selection rule tell me about a collection?
 
-An editor asks whether a collection of `n` worked examples contains enough suitable examples to fill a whole list of teaching needs. Each place calls for one of `m` features. A feature can recur. Each place needs a **different example** showing its feature. These are the only constraints. The editor knows n and the m features and can obtain exact yes or no answers for any such list against the same collection, choosing afresh each time.
+Suppose you know the size `n` of a collection and a list of `m` features. For each request you can ask whether the collection can fill a list of places. Each place requires one feature and a **distinct member** with that feature. A feature may recur. There are no other constraints. The answer is exact. Every request starts afresh with the same collection.
 
-**What would a replacement for this service have to know?** Suppose two examples show A and two show B. Can we show each twice? Four examples showing A, A, B, B respectively will do. With AB, A, B and one showing neither, only three can help. Which features occur **together on one example** matters even though each place asks for only one feature.
+**Which request could expose a loss in keeping just the separate counts?** Allow every arrangement of features consistent with those counts. If at least two features have positive counts, pick the two least frequent of those, A and B, with counts `a ≤ b`. Can you fill b places for B and one for A? If `b < n`, you can put all A inside B or move one A outside, preserving every count. Only the second collection can fill that list. Every B is needed, so the extra A must come from outside.
 
-To measure something the service cannot say directly, **force all the other candidates into places of their own**. Ask for as many B's as possible. How many A's can you add? Every example with B must fill a B place, so this counts exactly those with A but without B. In the second collection one extra A fits. Of the two A's, one therefore has B. This leaves one B alone and, since n is four, one with neither.
+**Could a shorter list ever do this?** Reject a list asking for more of any feature than its count. On any remaining list of length at most b, fill the A places first. Each other requested feature has at least b eligible members and fewer than b have been taken at any step. Thus the counts settle every such list. Repeated queries within that limit reveal nothing further. If `b = n`, the counts settle every list. Longer lists always fail. The counts also suffice if at most one feature occurs.
+
+**Use selection to measure overlap.** For any two features, recover each count if needed. Ask for that feature alone and find the longest list that fits, searching from zero to n. Now ask for as many B places as fit. How many A places can you add? Every B is occupied and every A outside B is free to serve. Subtract the maximum extra count from the total for A to count members with both features. For [A ⇒ B](https://fpf.tools/C.29.PO:4.2.3), stop once you know whether even one extra A fits.
 
 **Recover the groups without listing every combination.** Start with one group of n. Introduce the features one by one. Each group stands for an exact set of the features introduced so far. We know its size without knowing its members. To split the occupied groups on a new feature X, visit their sets T in increasing order of size.
 
 1. For each group whose set contains a feature outside T, pick one such feature and request it once per member of that group. This list fits by construction. Every match uses up **all** members of those groups, since nobody else qualifies.
-2. The maximum number of X's you can add counts the examples with X among groups whose sets are contained in T. Every such example is free. Subtract the counts with X already found for proper subsets of T. This gives the split of T itself. Keep the old groups until the pass is complete.
+2. The maximum number of X's you can add counts the members with X among groups whose sets are contained in T. Every such member is free. Subtract the counts with X already found for proper subsets of T. This gives the split of T itself. Keep the old groups until the pass is complete.
 
-For a group of size t, the known subtotal plus any trial count from 0 through t gives the length of the X part to try. Halve the range after each answer. At most `⌈log₂(t + 1)⌉ ≤ t` answers suffice. Summed over the groups this gives at most `mn` answers in all. A list can have n places. Budget for finding subsets, forming lists and solving the assignments. If you can read the examples, tally directly. If you need only A ⇒ B, find the maximum number of B places and stop once you know whether one A can be added (C.29.PO §4.2.3).
+For a group of size t, the known subtotal plus any trial count from 0 through t gives the length of the X part to try. A shorter list always fits if a longer one fits. Test the middle count and keep the half still possible. At most `⌈log₂(t + 1)⌉ ≤ t` answers suffice. Summed over the groups this gives at most `mn` answers in all. A list can have n places. Budget for finding subsets, forming lists and solving the assignments. If you can inspect the members, tally directly.
 
-**What can we discard?** Counts of the exact feature sets suffice. Give each group that many anonymous copies and assign the places to distinct eligible copies (C.32.MWA.PP §4.7.1). Conversely, the recovery above determines every count from any exact replacement. When any collection is possible, distributing n examples over `2^m` sets gives `binomial(n + 2^m − 1, n)` distinguishable rows. Place n dots among `2^m − 1` dividers. Names would still require another source.
+**What can we discard?** Counts of the exact feature sets suffice. Give each group that many anonymous copies and assign the places to distinct eligible copies (C.32.MWA.PP §4.7.1). Conversely, the recovery above determines every count from any exact replacement. When any collection is possible, distributing n members over `2^m` sets gives `binomial(n + 2^m − 1, n)` distinguishable rows. Place n dots among `2^m − 1` dividers. Names would still require another source.
 
-**Change the permission to reuse.** With reuse across features only, separate feature counts suffice. With unlimited reuse, presence suffices. Return to distinct examples but forbid repeating a feature on a list. For two features, A and B on separate examples give the same answers as two AB examples on every permitted list. Asking for A twice would separate them.
+**Which permissions matter?** If a member can fill one place per distinct feature, assign each feature separately using its count. With unlimited reuse, presence suffices. With one place per member but no repeated feature on the list, [even a feature count can become unknowable](https://fpf.tools/C.29.1:5.9). To decide whether a quantity survives a restriction on requests, compare the collections giving identical answers to all remaining requests (§4.4).
 
-**When must I name the example?** Suppose just one of two examples works for A under each of two access rules. If I can choose after learning the rule, check the list under each rule separately. To fix the assignment now, obtain a source identifying the same examples under both rules, retain on each only the features available under both, then count and match as above. Even all the separate yes or no answers cannot establish that correspondence. Permute the names under just one rule. The answers stay fixed, yet a common choice can disappear. To carry out the assignment I also need a way to retrieve the examples.
+**Must the assignment work under several access rules?** If the rule is known before choosing, solve each assignment separately. To choose once in advance, identify the same members across rules. Retain for each only the features available under every rule. A fixed assignment works exactly when it fits those reduced sets. Permuting member names under one rule preserves all its counts but can destroy a common assignment. To carry out an assignment you also need a way to retrieve those members.
 
 ##### C.29.1:4.4.2 - How far should I count if results can be withdrawn?
 
@@ -374,7 +365,7 @@ Group trials with known outcomes by their full feature combinations. After up to
 
 **Notices report actual losses by group.** For `nᵢ` distinct successes in group `i`, record `cᵢ = min(nᵢ, H + k)`. After `dᵢ` distinct successes are lost from each group the selected groups `S` pass exactly when `Σᵢ∈S (cᵢ − dᵢ) ≥ h`. Either the sum is exact or one capped group still supplies at least `H`.
 
-After `D` withdrawals overall, shorten each entry to `min(cᵢ − dᵢ, H + k − D)`. Recounting with the remaining allowance gives the same result since `dᵢ ≤ D`. For example, with thresholds up to two and one possible withdrawal, record zero, one, two or “three or more”. After the withdrawal stop at two everywhere.
+After `D` withdrawals overall, shorten each entry to `min(cᵢ − dᵢ, H + k − D)`. Recounting with the remaining allowance gives the same result since `dᵢ ≤ D`. See the [effect of the loss notice](https://fpf.tools/C.29.1:5.10).
 
 Why distinguish all these counts? Consider `a < b` successes in one group with `a < H + k`. If `a < H`, ask for `a + 1` in that group alone. Otherwise withdraw `a − H + 1` successes there in both histories. Only the second still meets `H`. This requires those questions and identical notices to be possible.
 
@@ -386,7 +377,7 @@ Include the cost of matching IDs to contributions when reporting group losses.
 
 For later queries on feature groups, count up to `H` per source within each group. Cross out named sources. Each remaining count is exact or already meets `H`.
 
-**Must you produce the evidence?** Fix the test again. Source `i` supplied `bᵢ` qualifying records. After notice you must produce any `h ≥ 1` distinct survivors. How few records can you keep? First check that the full collection guarantees `h`. Then try a cap of one per source, then two, and so on. At the first cap `t` with `Σᵢ min(bᵢ, t) ≥ h + k·t`, keep exactly `h + k·t` within the cap. At most `k·t` can go. For example, to show two after losing one source, take one from each of three sources. With only two sources you need two from each.
+**Must you produce the evidence?** Fix the test again. Source `i` supplied `bᵢ` qualifying records. After notice you must produce any `h ≥ 1` distinct survivors. How few records can you keep? First check that the full collection guarantees `h`. Then try a cap of one per source, then two, and so on. At the first cap `t` with `Σᵢ min(bᵢ, t) ≥ h + k·t`, keep exactly `h + k·t` within the cap. At most `k·t` can go. [Section 5.10](https://fpf.tools/C.29.1:5.10) shows how concentrating supplies can raise the cost of that promise.
 
 Why is this shortest? Sort any adequate selection by decreasing group size. Let `s` be the size of group `k + 1`. Losing the largest `k` must leave at least `h`. Trimming those `k` to `s` therefore leaves at least `h + k·s` before losses. Thus `s` passes the test, `s ≥ t` and no shorter list suffices.
 
@@ -402,9 +393,9 @@ Visit positions in order. Count the selected intervals covering this position. I
 
 Why does this minimize the number? Take a minimum cover containing all choices so far. If it lacks our next interval, it must have another still unchosen here to fill the shortage. Swap that one out. Earlier positions already have enough. The replacement covers at least as far ahead. Repeat.
 
-In [C.2 §5](https://fpf.tools/C.2:5) a report can cover several settings. In [B.5.MPC §5.1](https://fpf.tools/B.5.MPC:5.1) a code covers a range of wheel calibrations. There the demand is one. In §4.5.1 we choose points to hit intervals instead.
+For a demand of one, [B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3) asks what the performer must still be able to do after receiving a signal. [B.5.MPC.IC §4.5](https://fpf.tools/B.5.MPC.IC:4.5) derives the interval a signal can cover when the target comes later. [Wheel calibration](https://fpf.tools/B.5.MPC:5.1) illustrates the return from that cover to an instrument. In [C.2 §5](https://fpf.tools/C.2:5) a report can cover several settings. Section 4.5.1 considers the converse task of choosing points to hit intervals.
 
-**What if costs differ?** One long report may cost more than two short ones. For nonnegative additive prices per record, the cover just found gives an upper bound. Price the cheapest way to meet each demand separately. The largest of these costs gives a lower bound. If the choice stays open, try a minimum-cost integer circulation solver. Number the positions `1…n`. Make nodes `0…n`. Give each interval `[l,r]` an arc `l−1 → r` of capacity one at its cost. Add free arcs `i → i−1` carrying at least the demand at `i` and at most the number of records. Conserve flow at each node. Take intervals carrying one unit. Across the cut before `i`, the return flow equals the number selected covering `i`. Conversely, each selected interval can send one unit back along its span. Check the selection against the original tests.
+**What if costs differ?** Reaching further can cost more than the saving in other records. For nonnegative additive prices per record, the cover just found gives an upper bound. Price the cheapest way to meet each demand separately. The largest of these costs gives a lower bound. If the choice stays open, try a minimum-cost integer circulation solver. Number the positions `1…n`. Make nodes `0…n`. Give each interval `[l,r]` an arc `l−1 → r` of capacity one at its cost. Add free arcs `i → i−1` carrying at least the demand at `i` and at most the number of records. Conserve flow at each node. Take intervals carrying one unit. Across the cut before `i`, the return flow equals the number selected covering `i`. Conversely, each selected interval can send one unit back along its span. Check the selection against the original tests.
 
 For losses affecting several records together use the actual loss test above. Allowing us to skip some positions changes the problem.
 
@@ -420,18 +411,18 @@ If any set of up to `k` rules can go, stop at `k + 1` distinct failures. With fe
 
 **Must some rules go together?** Keep only permitted revisions dropping all failures found so far. If none remain, stop. Test only unchecked rules some remaining revision keeps. When no such rule remains, every remaining revision admits the proposal. Explaining all failures can require more tests.
 
-**What if we need the worst remaining grade?** For example, a gate may allow a trial with restrictions or block it (A.21 §4.6). Higher grades mean worse outcomes in one fixed total order. The notice names the checks dropped. Each remaining check keeps its grade. Only the maximum matters for this question. At each threshold, ask whether at least one remaining grade reaches it.
+**What if we need the worst remaining grade?** Higher grades mean worse outcomes in one fixed total order. The notice names the checks dropped. Each remaining check keeps its grade. Only the maximum matters for this question. At each threshold, ask whether at least one remaining grade reaches it.
 
 * If any set of up to `k` of the `n` checks can go and `k < n`, sort from worst to best, counting ties. Keep the grade `b` in position `k + 1`. Record IDs and grades only for checks **strictly worse** than `b`. Report the worst such survivor, or `b` if none. At least one of the first `k + 1` survives.
 * This keeps exactly the distinctions the answers require. The lowest attainable maximum is `b`. Remove every worse grade. Now require check `i` to stay. The lowest maximum is its own grade if worse, and `b` otherwise. The answers themselves therefore recover this summary.
 
 **Which grades must I obtain before losing access?** Suppose one query reveals one fixed grade. You know lower and upper bounds for each. For each permitted nonempty set of survivors, take the highest lower bound. Mark each survivor whose upper bound **exceeds** it. Ask once per marked ID across all sets. In each set start with the highest lower bound and raise it to any higher grade reported for a survivor. Unmarked grades cannot raise it.
 
-For losses given by a rule, ask whether one uncertain check can survive while every other check with lower bound at least its upper bound is lost. Such a loss makes the check worth marking by the preceding test. If you cannot settle that possibility while queries are still available, asking for the grade is conservative. Count the cost of the extra queries before relying on this option.
+For losses given by a rule, ask whether an uncertain check `i` can survive while every other check whose lower bound reaches or exceeds the upper bound of `i` is lost. Such a loss makes the check worth marking by the preceding test. If you cannot settle that possibility while queries are still available, asking for the grade is conservative. Count the cost of the extra queries before relying on this option.
 
 With arbitrary losses up to `k < n`, just mark uncertain grades whose upper bound exceeds the lower bound in position `k + 1` when sorted worst first. At least one of those first `k + 1` remains. To expose a marked grade, remove all *other* checks with lower bounds above that cutoff. At most `k` need go.
 
-This query count is exact in the worst case if all grades can be at their lower bounds and any one can rise to its upper bound alone. On the all-low answers, skipping a marked ID would miss that rise in a set where it changes the maximum. That lower bound can fail with shared information. For example, if exactly one of two checks failed, reading either resolves both. Both cannot have passed. As grades arrive, update both bounds and skip any queries no longer needed. For an action subject to several restrictions, use the pass test above on that action (A.21 §4.6).
+This query count is exact in the worst case if all grades can be at their lower bounds and any one can rise to its upper bound alone. On the all-low answers, skipping a marked ID would miss that rise in a set where it changes the maximum. If the possible grades [depend on one another](https://fpf.tools/C.29.1:5.10), the two assignments needed for this argument may be impossible. As grades arrive, update both bounds and skip any queries no longer needed. For an action subject to several restrictions, use the pass test above on that action (A.21 §4.6).
 
 ##### C.29.1:4.4.3 - How many sources should I ask when recommendations can differ?
 
@@ -458,13 +449,7 @@ If you have `b` disjoint batches of size `q`, have the sender indicate one conta
 
 Why can no code do better, even with overlapping batches? Suppose each message used leads to fewer than `q` requests. For each message take an ambiguous list of that length for `k`. For each conflicting row, mark the sources replying outside its `R`. There are at most `k` of them. Could each marked set be contained in some set of unreliable sources that would prompt this message? The containing set may differ by row. If so, all those rows could still give exactly these replies. Additional unreliable sources can imitate reliable ones. So for each message there must be a marked set that rules it out whenever all members of that set are unreliable. Take the union of one such set per message. The union has size at most `bk ≤ f` and cannot be assigned any message.
 
-**Example.** Of eight sources at most two may be unreliable. One bit can select one of two disjoint batches, so use `k = 1`. From the list A, B, C the possible sets of suitable methods are {A, B}, {B, C} and {A, C}. Prepare two batches of the indicated size and ask the one the sender identifies as having at most one unreliable source.
-
-| What reliable sources can say | Requests needed | How to choose |
-| --- | ---: | --- |
-| Each can name either suitable method | 4 | All three pairs together form the minimal conflict (`r = 3`). Take a repeated recommendation. With four replies from three methods there is a repeat and at least one occurrence is reliable. |
-| They agree on either suitable method | 3 | As a common reply, A leaves {A, B} and {A, C} possible, so only A is assured. Likewise for B and C. Thus `h = 2`. Take the majority. |
-| They must name A for {A, B}, B for {B, C}, C for {A, C} | 2 | Each possible common reply now identifies a pair. Thus `h = 3`. For different replies take the method shared by both pairs. One of the two replies must be reliable. For a match use the named method. |
+Under a different agreement the same guarantee about the batch can call for a different number of requests ([§5.5](https://fpf.tools/C.29.1:5.5)).
 
 **How many sources must be available?** The lower bound on requests holds even if there is no room for the disjoint batches. With `b = f ≥ 1`, so `k = 1`, you need exactly **`q + f − 1` available sources**. Reserve `f − 1` sources. Use one message for each of them and one for the remaining `q`. If any reserved source is reliable, the sender points to it and you ask it alone. Otherwise ask the remaining `q`. At most one of them is unreliable.
 
@@ -474,7 +459,7 @@ Why does one fewer fail even if you ask everyone? You would have `L + f − 1` s
 * Each conflicting row originally had at most one reply outside its `R`. If that was the first reply, this set explains all its copies. If it was another, some set for the same message contains that source. If every reply was permitted, any such set works. In each case any other unreliable sources can imitate reliable ones. All conflicting rows still fit the very same message and replies.
 * Thus for each message at least one source belongs to none of its sets. Pick one such source per message. Since there are `f` messages, some set of exactly `f` sources contains all the picks. The sender has no message for that set. Fewer sources cannot help, since extra sources can be ignored.
 
-In the example, the three agreements therefore need five, four and three available sources respectively, while you ask at most four, three and two.
+Return to [§5.5](https://fpf.tools/C.29.1:5.5) to compare the number available with the number asked.
 
 **When do I learn whom to trust?** Keep the early message. Suppose I also learn the unreliable set after the replies, in time to choose. I need at least `f + 1` available sources. Otherwise all could be unreliable. Divide `f + 1` sources as evenly as possible into `min(b, f + 1)` groups. Signal a group containing a reliable source. Ask the whole group, then take a reliable reply. This needs at most `⌈(f + 1)/b⌉ = k + 1` requests. With at most `k` per message, the union of all requests could consist entirely of unreliable sources. Even on learning their identities I could face identical replies in every case.
 
@@ -486,7 +471,7 @@ In the example, the three agreements therefore need five, four and three availab
 
 Derive the receiving consequence from the comparison.
 
-For an exact calculation, substitute the represented inputs and derive the receiving output. When returning an answer, express it in the quantity originally asked for. For a transported derivation, identify which premises and inference steps are covered. For example, an identity built from compositions of the compared operations gives the corresponding receiving identity on represented inputs. If a proof also uses order, division or an existence premise, establish how that contribution applies in the receiving account. A quantified claim depends on the cases over which it ranges.
+For an exact calculation, substitute the represented inputs and derive the receiving output. When returning an answer, express it in the quantity originally asked for. For a transported derivation, identify which premises and inference steps are covered. For an identity built from compositions of the compared operations, apply the comparison at each step. Equality of the source results gives equality of their images, hence the receiving identity on represented inputs. If a proof also uses order, division or an existence premise, establish how that contribution applies in the receiving account. A quantified claim depends on the cases over which it ranges.
 
 A map that combines source cases can erase differences; equality of their images does not establish equality of the original cases. A receiving domain can contain cases outside the map's image; a result proved only for represented cases does not cover those additional cases. Use an inverse, a separate argument, or a narrower conclusion when the receiving claim requires it.
 
@@ -504,15 +489,15 @@ min over T of receiving cost ≤ min over S of source cost.
 
 The reason is that the receiving search includes a cost-preserving image of every source option. Maximization gives an upper bound under the analogous assumptions. An optimal receiving solution that has no source counterpart still supports the bound; it does not supply a feasible source plan. A returned plan requires an allowed source witness. If the plan must be usable in an actual operation, establish that the proposed performers can carry out its steps and handoffs with the access, capability and resources available to them. A budget decision may need less than an optimum. For minimization, any feasible source plan at or below budget establishes feasibility. A proven lower bound strictly above budget excludes every plan. If a lower bound equals the budget, establish that the source permits a plan at that cost before promising delivery. Even an infimum can be approached by feasible costs without being attained.
 
-Where the comparison is approximate, derive the error relation for the needed operation and propagate it through later steps. For example, if a later scalar operation h satisfies |h(a) − h(b)| ≤ K|a − b|, with K ≥ 0, on the relevant interval, an input error at most ε contributes at most Kε at its output. Any additional error introduced by computing h is added to that contribution. Adding the errors of successive steps without accounting for amplification can understate the final error.
+**How accurate must an earlier step be?** Suppose a scalar operation `h` satisfies `|h(a) − h(b)| ≤ K |a − b|` throughout the relevant range, with `K ≥ 0`. An input error of at most `ε` contributes at most `Kε` at the output. If the computed value at that input differs from the exact one there by at most `δ`, the triangle inequality gives `Kε + δ` as an output error bound.
+
+For an output tolerance `T ≥ δ` and `K > 0`, request input error at most `(T − δ)/K`. Repeat backwards through the calculation, then check forwards that each possible input stays in the range used for its bound. If `K = 0`, the exact output is constant on that range. If `δ > T`, improving the input alone cannot make this estimate certify the tolerance. A tighter analysis might still succeed. Where errors share a cause, carry that dependence through the operations before deciding which step needs changing (B.5.MPC §4.4).
 
 ##### C.29.1:4.5.1 - How many groups do two separate reports need to prove a limit on a sum?
 
-Suppose two specialists each report an upper bound on one contribution to a sum. Adding the bounds is safe, even if the two largest contributions cannot occur together. If the sum is too high, ask what you could establish by matching the reports to the same cases before adding. This can settle the question without improving either contribution.
+Suppose two specialists each report an upper bound on one contribution to a sum. Adding the bounds is safe, even if the two largest contributions cannot occur together. If the sum is too high, ask what you could establish by matching the reports to the same cases before adding. This can settle the question without improving either contribution. [Section 5.11](https://fpf.tools/C.29.1:5.11) shows how a report sufficient today can still lose what a successor needs.
 
-For example, two successive operations must finish within 10 minutes. For one kind of job the operations take at most 7 and 2 minutes respectively. For another the bounds are 3 and 6. With no further delay, each kind permits a proof of completion within 9 minutes. Using just the two overall bounds gives 13. Could both teams make a single division of the ten minutes that their bounds justify? To cover the first reported bound we must allow the first team at least 7 minutes on the first kind of job. On the second kind we can allow it at most 4. For this proof we must keep the two kinds separate. The teams may already work fast enough without consulting a label.
-
-**Derive the groups from the required proof.** Use a finite list covering the required cases. For each case let `a` and `b` be the two upper bounds, expressed on the same additive scale, and let `L` be the common limit. In each group we will use only the largest reported `a` and the largest reported `b`. We can choose the groups freely and the bounds remain valid under regrouping.
+**Derive the groups from the required proof.** Use a finite nonempty list covering the required cases. For each case let `a` and `b` be the two upper bounds, expressed on the same additive scale, and let `L` be the common limit. In each group we will use only the largest reported `a` and the largest reported `b`. We can choose the groups freely and the bounds remain valid under regrouping.
 
 * How high an allowance `x` can we give the first contribution while leaving enough for the second? We need `a ≤ x` and `b ≤ L − x`. Each case therefore allows the closed interval `[a, L − b]`. If any interval is empty, even a separate report for that case fails to prove the limit from these bounds. The actual sum may still meet it (§4.5).
 * A group works exactly when all its intervals contain a common point. Any such point covers the largest first bound and leaves room for the largest second bound. Conversely, if those two bounds add up to at most `L`, the largest first bound is such a point.
@@ -521,13 +506,21 @@ For example, two successive operations must finish within 10 minutes. For one ki
 
 **Return to the reports.** Both specialists must be able to justify their bounds for the same groups. For fixed reporting categories, check the intersection within each actual category. A minimum over freely chosen groups does not show that anyone can supply the grouping. A direct bound on the sum can require less reporting. If the groups guide action, also check what the performer can distinguish when deciding (C.39 §4.3.4). For a new limit or a new partner, recompute the intervals. If only group maxima survived, a split may require returning to the original work.
 
-**Which bounds should I keep for a later calculation?** Suppose a later report can tighten each contribution across *all* the original cases. It gives upper bounds `u` and `v`, one for each contribution. Each old pair `(a, b)` still applies to its case. Update it to `(min(a, u), min(b, v))`. Add within each row and take the largest sum. This can beat using only the new report (FPF.Reference §16.5.5).
+**Which bounds should I keep for a later calculation?** Suppose each old pair `(a,b)` still applies to its case. A later report gives upper bounds `u` and `v` applying to *all* the original cases. Take the tighter bound in each entry. Add within each row and take the largest sum. This can improve on either report alone ([FPF.Reference §16.5.5.3](https://fpf.tools/FPF.Reference:16.5.5.3)).
 
-If you need to reproduce that calculation for any later pair of limits, keep one copy of each distinct row for which no other distinct row is at least as large in both entries. A row you omit cannot give a larger sum after the update than a retained row that bounds it in both entries. In a finite list, following successive increases always reaches such a retained row.
+**To recover that bound exactly**, keep one copy of each distinct row for which no other distinct row is at least as large in both entries. A row you omit cannot give a larger sum after the update than a retained row that bounds it in both entries. In a finite list, following successive increases always reaches such a retained row.
 
-Could you keep fewer original rows? For any retained row, try its own two entries as the later limits. It gives their full sum. Every other distinct row falls short in at least one entry and the other is capped. Omitting this row would change the calculated bound. This proves necessity among subsets of rows when every such query is allowed and the exact result of the calculation is wanted. A single threshold test may need less. If someone must explain a particular case or a later change can invalidate a row, keep the identities and grounds needed for that work.
+What must any summary preserve if we may try *every* pair of real caps? The updated maximum equals `u + v` exactly when some old row reaches both caps. Neither contribution after capping can exceed its cap, and one row attains the maximum. Thus the calculation itself tells us which pairs have a row at least as high in both entries. The maximal pairs in that set are exactly the retained rows. Losing even one of them can change the result. This argument concerns what we can calculate for proposed caps. To rely on them we still have to establish them for the same cases.
 
-For example, add a third kind of job with bounds (4, 4) to the example above. It can share a group with (3, 6) for the ten-minute proof. Saving only that group's maxima gives (4, 6). Later bounds of 4 and 6 for every job give updated upper sums of 6, 9 and 8 minutes respectively. With the other group holding (7, 2) alone, the grouped calculation still gives 10. Keeping just enough for today's proof can prevent tomorrow's comparison against nine minutes.
+**What if the only promise is to test one fixed limit `L` after either or both bounds improve?** Keep the union of the closed intervals `[L − b, a]` from the rows with `a + b > L`. Merge overlapping or touching intervals. An empty union means the old report already suffices. If `u + v ≤ L`, the new one suffices. Otherwise the revised calculation fails to prove the limit exactly when the **open** interval `(L − v, u)` meets the union.
+
+Why? In a row, `min(a,u) + min(b,v)` is the least of `a + b`, `a + v`, `u + b` and `u + v`. It exceeds the limit only if all four sums exceed it, and then it must. For the rows and caps still in question that leaves `a > L − v` and `L − b < u`. These are precisely the conditions for intersection. At equality the upper sum can still certify the limit. [Section 5.11](https://fpf.tools/C.29.1:5.11) compares the two ways of keeping the report.
+
+**Work back to a request.** For a proposed first cap `u`, ignore intervals starting at or above it. If none remain, the first cap already suffices with the old report. Otherwise let `r` be the largest right endpoint left. A second cap `v ≤ L − min(u,r)` suffices and any larger cap fails to certify the limit. Indeed, a larger one gives `u + v > L` and reaches into the interval ending at `r`. A smaller one or equality either keeps the two caps within the limit or misses every remaining interval. Which such pairs can the specialists substantiate together, at what cost and by when?
+
+**Could we forget more?** For all real cap pairs the union itself is recoverable from the verdicts. If two finite unions differ, take a point in one outside the other. The other is closed, so some open interval around that point misses it. Use the right endpoint as `u` and subtract the left endpoint from `L` to get `v`. The verdicts differ. If the limit and row entries are integers and all integer cap pairs are allowed, try the open intervals between successive integers. Each stored interval has positive integer length and is the closure of the unit stretches it covers. Those tests therefore still determine the union. With restricted queries compare only the verdicts they can expose (§4.4).
+
+**Which original rows can we drop?** Suppose we will repeat the test on just the retained rows. When the permitted questions determine the union, dropping rows preserves all verdicts exactly when the remaining intervals still cover the union. To retain as few rows as possible give each point of that union demand one and use §4.4.2. For a restricted list of questions, take each cap pair that fails to certify the limit. Mark every row whose capped sum exceeds it. Keep at least one marked row for each such pair. This suffices because deleting rows cannot turn a successful test into a failure. Losing the last witness would change a failure to a pass. If the test needs no witnesses, retain the conclusion that the limit holds throughout the permitted range. For a finite list, try subsets in order of size until one includes a witness for every failure. One row can serve several questions. Keep the scope and grounds of the original assessment. If anyone must explain a particular case, replace an invalid bound or change the limit, keep the identities and grounds that work will need. A failure to certify a limit leaves the actual sum to be investigated (§4.5).
 
 #### C.29.1:4.6 - Return a sufficient result or repair the failed correspondence
 
@@ -546,5 +539,5 @@ If the comparison fails, use the failure to choose the next construction.
 
 After a repair, repeat the affected comparison and the later steps that depend on it. Keep conclusions whose premises and correspondences remain applicable.
 
-Stop when the exact consequence or bound answers the working question. A located failure can also settle the immediate question: “This summary cannot determine availability; retain reserved stock or use available stock.” If the missing contribution is a physical model, a measurement relation, a numerical method or a new proof, name that contribution and return to its practice. B.5.MPC handles the wider coordination when several of those contributions must agree.
+Stop when the exact consequence or bound answers the working question. Locating the failure can also settle an immediate choice [between summaries](https://fpf.tools/C.29.1:5.1). If the missing contribution is a physical model, a measurement relation, a numerical method or a new proof, name that contribution and return to its practice. B.5.MPC handles the wider coordination when several of those contributions must agree.
 

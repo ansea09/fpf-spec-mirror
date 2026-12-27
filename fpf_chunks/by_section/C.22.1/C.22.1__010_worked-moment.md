@@ -6,12 +6,12 @@ section_id: "C.22.1:9"
 section_title: "Worked moment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__010_worked-moment.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:9 — Worked moment"
-line_start: 67604
-line_end: 67641
+line_start: 70426
+line_end: 70463
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -51,7 +51,7 @@ Test a member. Supply it if good, the other otherwise. Testing outside could ret
 
 Try keeping each repeated choice (C.39.SMS §4.3.4). **A C B** needs three replies because each reply selects one test. To generate any deterministic assignment, choose a member per pair, group pairs by that test and send its name. This attains the minimum reply count, the number of distinct tests. Change a generator limited to two replies and any evaluator still rejecting three.
 
-**What if this still fails?** Suppose the generator always chooses the higher member in one strict ranking. All three designs are possible with `B>C>A`, `A>B>C` or `C>A>B`. Any two comparison results fit some ranking. A C B would require `A>B>C>A`. Inspect proposals before filtering. If the ranking binds, try letting specialists name tests independently. If the generator already emits it, find who stops it (§7.1, C.40 §4.2.1).
+**What if this still fails?** Suppose the generator always chooses the higher member in one strict ranking. All three designs are possible with `B>C>A`, `A>B>C` or `C>A>B`. These pairs form a shortest loop (§7.2). Any two of the requested comparisons fit some ranking. A C B would require `A>B>C>A`. Inspect proposals before filtering. If the ranking binds, try letting specialists name tests independently. If the generator already emits it, find who stops it (§7.1, C.40 §4.2.1).
 
 **When must even the old solution change?** Add DE. Keeping A C B takes four replies now. Free to choose again, we need two test options for AB, AC, BC since no material is common to all three, and another for DE. Send the first applicable name from A, B, D. Can the technician receive it and perform that test?
 
@@ -59,13 +59,13 @@ Suppose each test needs its own fixture. Knowing the pair, a supplier always man
 
 **Change what the customer can report.** If they know the bad material, one bit suffices even without testing. Is the alphabetically first member good? On disclosure supply it if yes, the other otherwise.
 
-**Back to messages determined by the pair.** One specialist per pair chooses either test. Agree on the code after their choices but before the request. How many replies suffice for **every** design? Mark both tests in each pair’s row, one column per test. Independent choices need four. A C B D uses four and naming the tests suffices (C.39.SMS §4.6.1).
+**Back to messages determined by the pair.** One specialist per pair chooses either test. Agree on the code after their choices but before the request. How many replies suffice for **every** design? Mark both tests in each pair’s row, one column per test. With [independent choices](https://fpf.tools/C.39.SMS.MP:4.5), A C B D calls for four distinct replies. Naming the chosen test always suffices, since the four pairs can call for at most four different tests.
 
-Under one ranking, join paired materials. In each connected component the lowest never wins. Start with any one lowest and repeatedly rank a neighbour above those ranked. Each addition wins a pair. The maximum across rankings thus equals materials minus components, here three. Fixing fixtures before the specialists choose takes all five under either rule. Each could win.
+Under one ranking the components are ABC and DE. Section 7.2 gives at most three winners, attained by B C B D. Fixing fixtures before the specialists choose takes all five under either rule. Each could win.
 
-For larger offers with one trial and a strict ranking, [§7.2](https://fpf.tools/C.22.1:7.2) gives the reply count. Each material names one test. Each request offers the tests of its members. With pairs and no prior commitments, one material per connected component suffices to start. Earlier choices can require more unused materials.
+For larger offers with one trial and a strict ranking, [§7.2](https://fpf.tools/C.22.1:7.2) gives the reply count. Each material names one test. Each request offers the tests of its members. Earlier choices can require more unused materials.
 
-**Back to acquisition.** To see whether the successor can redesign the selection rule, ask for more distinct winners than the old ranking method permits. First establish that independent choices can meet the request with the available replies and fixtures. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
+**Back to acquisition.** To see whether the successor can redesign the selection rule, ask for more distinct winners than the old ranking method permits or for a combination it excludes (§7.2). First establish that independent choices can meet the request with the available replies and fixtures. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
 
 **Comparing adaptation costs.** In a different example, setups A and B adapt to one catalyst-search family. Require at least 80 accepted predictions on the same 100 held-out cases under a fixed rule at round end. Both start with the same corpus, neither previously exposed to these cases. Count time from starting adaptation and all adaptation and evaluation calls.
 

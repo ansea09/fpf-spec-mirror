@@ -6,12 +6,12 @@ section_id: "C.40.JF:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:10 — Rationale"
-line_start: 97887
-line_end: 97892
+line_start: 105519
+line_end: 105522
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -25,7 +25,5 @@ keywords:
 
 ### C.40.JF:10 - Rationale
 
-Reachability depends on conditions holding together, not merely being individually conceivable. Binding the claim first makes both rejection and retention more precise: evidence can defeat one combination without defeating every use of the contribution.
-
-Separating the qualification of each premise from the joint test also makes work reusable. A current access, capability, or support result can serve several candidates, while each candidate needs its own compatible combination and transition basis.
+A workable allocation shows that the requirements can hold together. A bound on unavoidable demand can exclude a whole family of allocations. A rule for later choices makes explicit which information must arrive before committing the means. Reuse individual results as long as their conditions still hold in the combination.
 

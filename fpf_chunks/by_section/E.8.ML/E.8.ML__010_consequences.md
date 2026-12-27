@@ -6,12 +6,12 @@ section_id: "E.8.ML:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:9 — Consequences"
-line_start: 110701
-line_end: 110706
+line_start: 120485
+line_end: 120490
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -28,5 +28,5 @@ keywords:
 
 The language supports problem-first reuse and makes its connections inspectable. Users can select a small contribution, follow only a necessary dependency and revisit affected claims after change.
 
-The cost is maintaining the cross-pattern explanation and relations. A direct description is preferable when it serves every required use at acceptable effort, including uses that have the same action but different grounds or decision makers.
+Maintaining the explanation and relations across patterns costs work. Prefer a direct description when it serves every required use at acceptable effort. Include the choice of Method itself and uses that share an action but differ in grounds or decision makers. One pattern can supply that description.
 

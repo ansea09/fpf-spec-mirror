@@ -6,12 +6,12 @@ section_id: "C.3.2:9"
 section_title: "Required Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__011_required-worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:9 — Required Worked Cases"
-line_start: 59274
-line_end: 59303
+line_start: 61605
+line_end: 61640
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -32,6 +32,12 @@ keywords:
 #### C.3.2:9.1 - Physical pump
 
 `CoolingPumpSignature-2` admits physical pump candidates and applies in plant slice `S-14`. Pump #14 is independently identified as a physical pump, so the request is admissible. Governed flow, heat-transfer, and operating-state conditions satisfy the criterion; a calibrated measurement result supports that claim without becoming the pump or its performance. The result is `true`. A maintenance-query extension may represent Pump #14 but does not create its classification.
+
+**Can we identify which pumps circulated coolant?** Use [§7](https://fpf.tools/C.3.2:7). We know each pump’s circuit and model and which pumps have replaceable seals. We have exact counts of pumps that circulated coolant through the required part of their circuit in the last 24 hours, once by circuit and once by model. Which pumps with replaceable seals circulated coolant?
+
+* A circuit with one pump settles that pump. Subtract its contribution from the model count.
+* With two circuits, each containing one pump of each of two models, suppose all four counts are one. Make a table with circuits as rows and models as columns. Suppose the plant permits either pair of pumps on a diagonal to do the work. If only the two pumps on one diagonal have replaceable seals, either both circulated coolant or neither did. Recover one pump’s result for that interval to tell. Repeating a circuit count adds nothing.
+* If only the pumps in the first circuit have replaceable seals, its total tells us that one of these pumps circulated coolant. The two possible diagonals disagree on which one.
 
 #### C.3.2:9.2 - Episteme and publication form
 

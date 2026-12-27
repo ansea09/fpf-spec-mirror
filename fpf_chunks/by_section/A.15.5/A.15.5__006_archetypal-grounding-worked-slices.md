@@ -6,12 +6,12 @@ section_id: "A.15.5:5"
 section_title: "Archetypal Grounding - Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.5/A.15.5__006_archetypal-grounding-worked-slices.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.5 — Work-Entry Readiness and Full-Kit Preparation"
   - "A.15.5:5 — Archetypal Grounding - Worked Slices"
-line_start: 33664
-line_end: 33701
+line_start: 35057
+line_end: 35104
 dependencies:
   - "A.10"
   - "A.15"
@@ -36,6 +36,7 @@ keywords:
   - "blocked readiness overread"
   - "commitment disposition"
   - "full-kit condition"
+  - "full-kitting"
   - "launch gate"
   - "planned slot fillings"
   - "prospective permission inputs"
@@ -69,7 +70,9 @@ The C.2.1 episteme `FixtureTestEntryReadinessResult-E1`, whose exact EntityOfCon
 
 #### A.15.5:5.2 - Documentation Repair Probe
 
-Situation: an assisting agent can run a reversible documentation probe to find source-currentness gaps.
+An editor wants to check a manual for obsolete advice. Using a read-only copy, an assisting agent can compare the manual’s citations with the current catalogue. For withdrawn entries the catalogue gives no successor. The editor needs the intervening editions from the archive to judge whether the original advice still holds.
+
+[How far can the editor go with this probe](https://fpf.tools/A.15.5:4.2)? The editor can already ask for a list of matches, differences and unresolved entries. A changed edition tells the editor where to look. The advice itself may still stand. Even a complete list may leave the repair waiting on archive access. If the editor needs a corrected manual without that interruption, secure access before the comparison starts or make sure the editions can be obtained by the time they are needed. If the editor asks only which edition numbers differ, the comparison finishes that smaller job provided every citation has a comparable catalogue entry.
 
 Use A.15.5 for the probe only if its work-entry decision needs a readiness criterion; an ordinary sufficient reversible probe needs no automatic formal plan or readiness result. When that branch is selected, apply the criterion to the probe's WorkPlan and return the bounded value. If the account later claims the performed probe as a dated Work, recover its A.13 core and independent A.15.1 admission, adding F.6 only for precise attribution. A target-repair readiness question is then evaluated separately; the probe plan, readiness, actual occurrence and target-repair result establish different claims.
 
@@ -82,4 +85,12 @@ At `10:05`, the current A.21 application of profile `Release-Core-E4` consumes t
 Separately, A.2.8.PER `GrantedPermissionRelation@Context` occurrence `DeployGrant-12` covers the named beneficiary and deployment action for `[09:00, 11:00)`. `DeployNonProhibitionFinding-E2` reports `nonProhibited` from its named current frame, explicitly complete for this use, in evaluation window `[10:00, 10:15)`; it is not the grant. A `PermissionNormConflictFinding@Context`, if an incompatible current norm is established over the same content and window, would be a third permission-side input and an unresolved disposition would stop the use. If policy requires readiness, passage, the grant and non-prohibition at entry, their windows overlap from `10:05` until just before `10:15`. At `10:10` they support that entry check. Entry at `10:15` needs a fresh non-prohibition finding even if the gate pass still holds. Recheck the affected input on expiry or conflict. Check that the grant also covers the full deployment interval. Actual deployment needs its own A.15.1 grounds.
 
 If a dashboard shows green but the required readiness result or its reliance window, the current A.21 profile application and gate result, or the required permission value and qualification window cannot be recovered, resolve the missing basis under its subject pattern before relying on the affected claim. Recover the gate result directly or through `ReleaseGateLog-12`; loss of the log alone need not block reliance on a fully recoverable result. Open the A.10 evidence-provenance and currentness question when that basis for a consumed claim is unresolved.
+
+#### A.15.5:5.4 - Can we use the same capacity twice?
+
+**Who can use the reserved time?** On a shared test rig, list the sessions each required trial could use. Keep a session only if the inputs will be ready, a qualified performer with the necessary permission can use that rig then and the result can reach its user in time. A Tuesday permit cannot cover Monday's booking. Count one rig session once even if several performers qualify.
+
+When each trial needs one session and distinct sessions are compatible, try assigning a different listed session to each trial. If a session may be cancelled, will the team know in time to rearrange the trials? [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1) shows how to assign the trials and find indispensable sessions.
+
+**When is stock available again?** A workshop is to issue one replacement cartridge to each of two crews on the same day. It has one cartridge and can obtain another only the following morning. Each issue considered alone fits the stock. The first issue exhausts it before the second crew can be served. Under an agreement for just one issue to whichever crew claims it first, that same stock covers the quantity due. Return to the two promised issues. With two cartridges the stock covers both even if they fall due together. If the first crew has already collected one, start the next check with one left and just the second issue due. [Work back from what is due](https://fpf.tools/A.15.5:4.2) before reserving the stock.
 

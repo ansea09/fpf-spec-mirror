@@ -6,12 +6,12 @@ section_id: "A.6.C:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:7 — Conformance Checklist"
-line_start: 17439
-line_end: 17479
+line_start: 18032
+line_end: 18072
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -34,7 +34,6 @@ dependencies:
   - "U.SpeechAct"
   - "U.Work"
 keywords:
-  - "A.6.B separately classifies the claim"
   - "MVPK no-new-semantics"
   - "OPTIONAL or authority-looking wording is ambiguous"
   - "atomic L/A/D/E rows"
@@ -43,6 +42,7 @@ keywords:
   - "description and publication"
   - "four-question contract lens"
   - "gate"
+  - "inside faces)"
   - "marking it informative does not settle the claim"
   - "obtaining versus representation"
   - "promise content"
@@ -50,7 +50,6 @@ keywords:
   - "retain it as bounded source wording with that uncertainty"
   - "separate result and evidence"
   - "speech-act Work"
-  - "the visible keyword alone does not establish its object or whether an individual relation obtains"
   - "use the A6-AW-* choices in A.6.B §4.5. If its object or meaning remains unresolved"
 ---
 
@@ -83,8 +82,8 @@ A boundary description conforms to A.6.C iff it satisfies all items below:
 6. **CC‑A.6.C‑6 (No second contracts via faces).**
    MVPK faces **MUST NOT** add new boundary claims; they publish only the existing canonical L/A/D/E claims under E.17. Informative commentary may explain those claims without adding boundary semantics. An asserted `U.View` separately requires E.17.0 conformance.
 
-7. **CC‑A.6.C‑7 (RFC‑keyword discipline inside faces).**
-   Each MVPK face sentence containing a BCP-14 keyword **MUST** cite its classified claim ID or canonical location, direct object, and selected `A6-AW-*` row when permission-looking. A norm or grant claim cites D. A projection of an entry condition cites its A claim. A projection of an actual gate decision, exercise or evaluated finding cites its E claim.
+7. **CC‑A.6.C‑7 (Normative wording and RFC keywords inside faces).**
+   Normative MVPK face content and every MVPK face sentence containing a BCP-14 keyword **MUST** cite each underlying classified claim by ID or canonical location and name its direct object. For permission wording, cite the selected `A6-AW-*` row as well. A norm or grant claim cites D. A projection of an entry condition cites its A claim. A projection of an actual gate decision, exercise or evaluated finding cites its E claim.
 
 8. **CC‑A.6.C‑8 (Obtaining is not representation).**
    A `Publish` or `Approve` utterance, a document, carrier, or record does not by itself institute or prove a `U.Commitment` or `GrantedPermissionRelation@Context`. The obtaining predicate and cited context policy decide whether the relation obtains.

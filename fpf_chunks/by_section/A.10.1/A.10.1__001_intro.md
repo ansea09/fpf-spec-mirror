@@ -6,12 +6,12 @@ section_id: "A.10.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__001_intro.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:intro — Intro"
-line_start: 29639
-line_end: 29648
+line_start: 30928
+line_end: 30937
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -32,5 +32,5 @@ keywords:
 
 **Normativity.** Normative unless a passage is marked informative.
 
-> **One-sentence summary.** When a claim or the conditions for relying on it change, identify which uses count for the question, look for any that still need to be found, and follow direct uses as far as the change could alter what a receiver can conclude or do. Return each subject result with its limits.
+> **One-sentence summary.** When a claim or the conditions for relying on it change, identify which uses count for the question, look for any that still need to be found, and follow direct uses as far as the change could alter the answer, the grounds a receiver needs or what they can do. Return each subject result with its limits.
 

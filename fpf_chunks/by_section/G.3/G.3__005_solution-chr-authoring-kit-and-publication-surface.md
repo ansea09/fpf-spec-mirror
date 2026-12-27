@@ -6,12 +6,12 @@ section_id: "G.3:4"
 section_title: "Solution — CHR authoring kit and publication surface"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__005_solution-chr-authoring-kit-and-publication-surface.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:4 — Solution — CHR authoring kit and publication surface"
-line_start: 144516
-line_end: 144833
+line_start: 154493
+line_end: 154813
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -141,7 +141,8 @@ RSCRTriggerKindId.BaselineBindingEdit
 **S1 — Charter the measurement scope (scope anchor).**
 If the needed characteristics are not established, use `A.19.ECS:4.2` to derive them from the receiving use and consequential success/failure cases. `G.0:4.5.1` connects that construction to the frame’s comparison and evidence requirements.
 
-Name the entity and what one observation represents. A library reader may care how long one request takes. Measure time until the book is ready or recover it from the actual sequence, including waits. Concurrent and sequential work can take different elapsed times for the same operations. Switching from minutes to seconds leaves the request as the unit of observation. For staff hours instead sum each contributor’s time, counting shared work once across requests. Keep the population, period and dependencies for either decision.
+**What should count as one observation?** Start with the occasion on which the recipient can judge the result. Which events belong to that same occasion? What could make an eligible occasion leave no record or several? Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](https://fpf.tools/C.16:5.3.1) for the chosen quantity.
+
 Identify the exact declared CG-frame (the framing episteme). For this CHR work, state the bearer or bearers and identify each as an `entityOfConcern`. Also state the scope, any applicable qualification and evaluation windows, `ReferencePlane`, evidence basis, intended downstream use, currentness conditions relevant to that use, and any contested expression whose reuse may require an actual `F.9` relation. Output a design-time `MeasurementCharter` and `KindMap`.
 When the receiving use depends on currentness, apply B.3.4 to the exact claim and use. Retain any binding calibration, regulatory or qualification window; use `G.3:Ext.DecayWiring` when pinning a currentness or decay model or policy.
 If evidence-lane tags are used, declare the lane regime and its meanings here so downstream evidence discipline can remain lane-pure. `B.3` and `B.3.3` govern the assurance claim, receiving use and selected contributions; `C.2.2:4.6` defines the KD-CAL `TA`/`VA`/`LA` lanes when that regime is selected. Evidence-path representation and audit remain governed by `G.6`; this pattern records wiring.
@@ -224,6 +225,8 @@ Represent the distinctions needed by the measurement. A scale type may be combin
 * **Interval:** differences are meaningful. Under x′ = ax + b with a > 0 a difference and its limit scale by a alone. Ratios of differences with nonzero denominator persist. Justify a mean separately.
 * **Ratio:** changing the common unit by a positive factor preserves ratios with nonzero denominator. Check units for products and sums. For sums establish additivity and account for overlap.
 * **Counts and rates:** define what counts and the exposure or time base. Convert to comparable units. Divide only by positive exposure. Combine counts and exposure on the same basis before computing a pooled rate.
+
+  **Could a change of mix explain a change of rate?** Divide the exposure into disjoint groups covering the population. Each group contributes its rate times its exposure to the total count. Dividing by total exposure gives a sum of group rates weighted by their shares of exposure. Keep the rates fixed and change the shares. Moving a share `s` from group A to group B changes the total rate by `s × (rate B − rate A)`. To compare rates at a common mix, apply the same agreed shares to both sets of group rates. Establish that each rate applies at that mix before predicting the effect of changing the work. Use the actual mix for the rate experienced across the whole population. A group with no observed exposure supplies no rate to carry into a positive share. If several rates or shares are uncertain, keep their joint constraints, including that the shares sum to one.
 * **Cyclic:** state the period and principal interval. Choose directed displacement or shortest separation and account for wraparound.
 
 **S5 — Define `CoordinatePolicy` (encodings without hidden cardinalization).**

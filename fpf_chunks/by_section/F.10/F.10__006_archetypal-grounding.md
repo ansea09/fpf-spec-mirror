@@ -6,12 +6,12 @@ section_id: "F.10:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:5 — Archetypal grounding"
-line_start: 137759
-line_end: 137790
+line_start: 147617
+line_end: 147652
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -63,6 +63,8 @@ One exact safety-controller MethodDescription has `StandardStatus=Approved` unde
 
 For a controller run independently admitted as `U.Work` under A.15.1, keep that occurrence separate from its response-time measurement result. That result and its evidence-use relation can enter direct clause evaluation. A separate clause status may follow from the evaluation; it does not inherit `Approved` by label or family edge.
 
+Suppose two experts independently interpret the same temperature record from the run. They provide two judgements about one observation. Repeating the test in two modes of one instrument may satisfy a request to vary conditions. If the question is whether both readings could share a calibration error, trace their dependence on the same calibration (§4.5).
+
 #### F.10:5.3 - Model card and a fairness clause
 
 A model card reports high cross-validation AUC. Recover the exact predictive-performance result and claim episteme first; distinguish that claim from the card's publication or display. F.10 may assert an `EvidenceStatus` for that predictive claim under its validation scheme and window.
@@ -72,4 +74,6 @@ The AUC result leaves the clause “demographic parity delta ≤ 0.1” open. Ap
 #### F.10:5.4 - Status display cue
 
 A dashboard shows `Ready` beside lot L. The shift lead wants to know whether its dimensional inspection is complete. The dashboard legend defines `Ready` for that inspection, and the current signed entry identifies lot L, the drawing revision and the completed check. The lead can report completion for that lot and revision. To decide whether it may ship, consult the applicable release rule. If the signed inspection entry itself authorizes shipment under that rule, cite it; if release requires another decision, identify its holder and whether it has been made.
+
+**Could the decision stand even if the test never ran?** A team requires a GitHub Actions job for merging. The job would run the acceptance test, but its condition was false. GitHub treats the skipped job as successful for this check. Passing this check alone would also be consistent with a successful run. The recorded reason for skipping resolves the difference (§4.7). Suppose the team merges with no other attempt. If it promised to run that job’s test on that revision before merging and no exception applied, it missed its commitment. A test afterwards can still tell the team how the revision behaves.
 

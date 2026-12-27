@@ -6,12 +6,12 @@ section_id: "A.6.RCD:5"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__007_archetypal-grounding-worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:5 — Archetypal Grounding — Worked Cases"
-line_start: 23833
-line_end: 23896
+line_start: 25010
+line_end: 25085
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -65,15 +65,17 @@ No production or entity-inception claim is current because `Housing_42` already 
 
 **Disposition and stop.** Stop at disposition 1 under A.2.1 and F.6. Admit no `RoleEnactment` kind, compound relation, occurrence, or `RelationSignature`. If a later use needs another participation or functioning relation in addition to Work attribution, name its direct predicate or return that missing governor instead of generalizing from *enacted*.
 
+**Negative direct-claim case.** A staffing check asks whether Robot_7 is assigned as InspectorSystemRole for Cell_3 during Interval_T under the declared CellInspectorAssignment species of U.SystemRoleAssignment. The species is the relation kind, not an assignment occurrence. A.2.1 and the species definition supply participant meanings and the positive predicate for the holder, cell and interval; taxonomy and reference scheme are not participants. Suppose only an entry in this register can assign the role for that cell and interval. If the complete register for this cell and interval contains no such entry, a C.2.1 episteme can state non-assignment under disposition 1 without identifying an obtaining assignment. If a missing page could contain the entry, the question remains open. Failure to find a positive entry alone cannot establish non-assignment.
+
 #### A.6.RCD:5.3 - Supply-chain reachability: subject-bounded query or reusable predicate definition
 
 **Situation.** One planner asks whether `Supplier_A` can reach `Plant_B` inside `SupplyNetwork_North_2026`. Other planners want the same directed-reachability rule for independently identified supply-network structures.
 
 **Base and derivation.** Name the direct edge-relation kinds, direction, structure parameter, source and target parameters, path or closure rule, zero-length and cycle policies, applicability, and edge-definition editions. A one-off answer is a local compound claim. Repeated queries only about `SupplyNetwork_North_2026` may use a subject-bounded compound-law episteme whose `EntityOfConcern` is that structure and whose reuse boundary excludes other structures. When the same parameterized rule is reused across independently identified structures, publish `DirectedReachabilityPredicate_v1` as a predicate-definition episteme whose `EntityOfConcern` is that reusable definition. If its claim graph supplies A.6.0's subject and value range, Vocabulary, Laws, and Applicability, it may independently satisfy ordinary `U.Signature` membership without becoming a `RelationSignature`.
 
-**Positive case.** Follow current directed links from `Supplier_A`. A path of obtaining edges to `Plant_B` under the stated path rule establishes reachability.
+**Which links are essential?** Suppose the only eligible links are from `Supplier_A` to depot D and from D to `Plant_B`. Both hold in this edition. The chain reaches the plant. Excluding visits to D leaves only the supplier reachable from the supplier, allowing zero steps. Every route uses D (§4.2). We still have no evidence of a shipment.
 
-**Discriminating failure.** A reversed, ineligible or superseded edge can defeat a displayed path. To exclude reachability under ordinary directed closure, exhibit a set containing `Supplier_A`, closed under every eligible outgoing link and excluding `Plant_B`. No path can leave that set. Check any further path conditions separately.
+**Discriminating failure.** Keep the same drawing. The first link held only in the preceding edition and the second only in the current one. If a route must lie within one edition, neither allows it. For the current edition the set containing only the supplier is closed under all eligible outgoing links and excludes the plant. A reversed link into the supplier would leave that proof intact. An unexamined list of possible outward links could invalidate it.
 
 **Disposition and stop.** The one-off query stops at disposition 2. Repeated use confined to one structure stops at disposition 3's subject-bounded branch. Cross-structure reuse stops at disposition 3's reusable predicate-definition branch and may add ordinary A.6.0 `U.Signature` membership. If a subject practice later needs reachability occurrences with action-facing identity, recurrence, continuation, or participation in another relation, the A.6.RCD application records a derived reachability-kind candidate plus a proposed direct subject settlement; apply the E.24 and E.24.UK admission tests and the A.11 parsimony test when current. Create a `RelationSignature` only for an admitted relation kind. Path identity, query-result-row identity, predicate-definition identity, subject-structure identity, and relation-occurrence identity are not interchangeable.
 
@@ -94,4 +96,14 @@ No F.9 Bridge is needed for this case as stated: the two result epistemes enter 
 #### A.6.RCD:5.5 - Primitive-candidate stop test
 
 A practice proposes a primitive relation. If the accepted constructions use only co-occurrence and shared participants, hold both fixed. Does a change in a further fact alter the required decision? Establish that both situations are admissible and give grounds for the different decisions. This rules out those constructions (§4.1 step 7). Still apply the other tests for disposition 4.
+
+#### A.6.RCD:5.6 - A failed test after a software change
+
+**Compliance or regression?** The specification accepts integers from 10 upwards. So did the previous release. The new release requires more than 10. On 9, 10 and 11 it rejects, rejects and accepts. Comparing it with either the specification or the saved answers of the previous release shows the same discrepancy at 10.
+
+Suppose the test record establishes that the expected answers were copied from the previous release. Did the evaluator intend to detect a change, check the specification or do both? Recover the instruction actually followed (§4.5a). If two documents carry the same selected rule, we can establish the content even when the copy consulted is unknown. If the specification changes to require more than 10, the old answers cease to represent it. The new release then meets the revised requirement on these inputs and still differs from its predecessor.
+
+**Did the second check run?** Now require both checks on those inputs. The checker first compares the responses with the applicable specification. If that check fails, it reports failure and stops. If it passes, the checker compares the responses with the saved answers and reports the outcome of this second check. On its own, an overall failure establishes that the first check ran. Either check could have failed.
+
+Apply this procedure under each specification, using the same three responses. Under the original specification the first comparison fails at 10. The checker stops. Under the revised specification the first comparison passes and the second fails at 10. The same overall verdict accompanies different work. In the first run we can work out what the second comparison would have shown. We cannot credit the checker with making it. If the first condition is withdrawn, [recover the second finding or make the missing comparison](https://fpf.tools/C.39.MC:4.4.1) while the necessary evidence is available.
 

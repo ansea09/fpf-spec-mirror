@@ -6,12 +6,12 @@ section_id: "C.39.MF:5"
 section_title: "Archetypal Grounding — EC-417 Release Focus"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__007_archetypal-grounding-ec-417-release-focus.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:5 — Archetypal Grounding — EC-417 Release Focus"
-line_start: 92716
-line_end: 92746
+line_start: 99668
+line_end: 99702
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -46,9 +46,13 @@ The PLM, CI, test rig, AI provider, safety capability, and supplier responsibili
 | relations among verification, integration, approval and release | investigate which evidence integration requires and when it must be available |
 | test-rig support decision | retained as a rival non-Method return, but evidence does not make it the sole focus |
 
-Integration is planned before signature. If signature must come first, even perfect tracing and immediate rig access leave the schedule infeasible. If provisional integration is allowed, check whether reconciliation and the remaining work can finish before release. So recover the applicable rule first. The schedule alone leaves the causes of the eight reopenings open.
+Integration is planned before signature. If signature must come first, even perfect tracing and immediate rig access leave the schedule infeasible. If provisional integration is allowed, check whether reconciliation and the remaining work can finish before release. Recover the rule before committing to that schedule. If access could lapse while the team finds out, check whether it can hold a slot usable under either rule. The schedule alone leaves the causes of the eight reopenings open.
 
-With the rule known, reconsider tracing, rig access or the plan where they could change the decision. A proposal to constitute a single release Method would pose a separate design question.
+Suppose provisional integration is allowed. The engineer can reconcile the signed pinout with the integrated revision from the two original records. The release team could see only a summary showing the latest revision. Two integration histories can leave that summary identical and call for opposite decisions. Try showing the integrated and signed revisions separately. If the engineer can now make the comparison in time, the team has a remedy that keeps the comparison method. If the earlier revision was never recorded, changing the display alone cannot recover it.
+
+**What did our shortlist exclude (§4.1)?** Both revisions can now be retrieved instantly, but the signed one arrives with eight working days left. Reconciliation takes two days and must finish before five uninterrupted days of rig tests. Only the first five days are booked. Even immediate access to the records leaves only three booked days after reconciliation. The project had authorised changes to tracing alone.
+
+The team can extend that booking through day seven. The supplier can sign two working days earlier, but only after an earlier review. Both dates can move. No other changes can affect the timing, and either plan fits the budget. With the extension alone, the team can test on days three to seven. With both dates moved, it can finish reconciliation before day one and test on days one to five. An earlier review alone leaves the old signature date. An earlier signature alone is forbidden. The team can reopen just the booking, or both the review and signature dates. No one of the three has to change in every solution. If the review date becomes fixed, the booking extension becomes necessary. If the extension is then unavailable, the project needs another plan or a different commitment. A proposal to constitute a single release Method would pose a separate design question.
 
 The team also agreed to investigate rig access if two of the next three comparable delays occur with all required evidence ready and the rig unavailable. Check access now if this release already depends on it.
 

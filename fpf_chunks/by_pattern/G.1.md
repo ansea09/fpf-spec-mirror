@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.1.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
-line_start: 143475
-line_end: 143951
+line_start: 153446
+line_end: 153924
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -211,6 +211,8 @@ M2 binds the harvested set to the chassis. When a use relies on coverage, cite G
 
 
 ##### G.1:4.2.3 - M3 — VariantPool (candidate inventory + emitter trace)
+
+**What if all the proposals fail for the same reason?** Take a use the kit must serve. Where would the work first stop without the rejected means? [Look for another source of the effect needed there](https://fpf.tools/C.40.NU:4.2). Can the user capture it where an earlier step already produces it? Could [one action serve across all the situations](https://fpf.tools/C.39.INV:4.1) that the blocked step was meant to distinguish? Check whether the distinction itself is owed. Check the alternative together with the rest of the work. For repeated use, show how the kit can supply such an option and how the user can recognise when it applies. One option can cover several requests that the user cannot tell apart in time. A promise to return every eligible option requires recovering the differences in membership too.
 
 
 **Governs (kit surface):**

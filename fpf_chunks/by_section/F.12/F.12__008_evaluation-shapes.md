@@ -6,12 +6,12 @@ section_id: "F.12:7"
 section_title: "Evaluation shapes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__008_evaluation-shapes.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:7 — Evaluation shapes"
-line_start: 138302
-line_end: 138323
+line_start: 148164
+line_end: 148197
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -49,23 +49,35 @@ keywords:
 
 ### F.12:7 - Evaluation shapes
 
-Choose the calculation by asking how a failure in one case affects the answer. A promise about each occurrence can fail on a single case. For a share, use the threshold and the eligible total to find how much failure, if any, the rule permits. With nine eligible deliveries, for instance, a promise to make at least 90% on time calls for all nine. Eight would give only 88.9% after rounding. For a percentile, use the agreed order and rank convention. A promise about a continuous interval calls for evidence that covers what could happen between readings. The examples include evaluation Work where its history matters.
+Choose the calculation by asking what one failure would do to the verdict. A promise for each occurrence can fail on a single case. For a required share, apply the fraction to the eligible total (§6.2). When cases have equal weight and count in full, round the minimum number of successes up. For a percentile recover the ordering and rank convention. For time, distinguish a duration, selected instants, complete windows and the entire interval. Apply the agreed treatment of missing observations. Bound the effect of unresolved gaps (§6).
 
 #### F.12:7.1 - Availability share
 
-Promise: availability is at least 99.9% for a calendar month. Identify the covered hours, including any during which service was absent. Identify any service-delivery Work that took place. Evidence: observations and measurement results for the promised availability characteristic. A System performs evaluation Work; its A.6.1 application binds the in-scope values and returns the declared result.
+For a share of elapsed time, take the positive duration in scope as denominator. For the lower bound on successful time measure the union of periods known to meet the requirement. For an upper bound add all unclassified time or a justified upper bound on its successful part. Intersect with the period in scope before measuring and count overlap once. Divide each bound by the denominator. When the rule counts whole windows, classify each by the stated test. A brief failure can disqualify an entire window. The number of affected windows alone cannot tell you the total duration lost.
+
+Include all covered time even when no delivery Work took place. Match any such Work to the period it served. For an account of evaluation Work identify the evaluator and the observations used. For the exact A.6.1 application bind the inputs in scope to the declared result ([§9.1](https://fpf.tools/F.12:9.1)).
 
 If the observation model already concerns the promised characteristic, there is no proxy relation. If synthetic probes measure a different characteristic, identify the rule relating it to user experience. State which regions or degradations the probes leave uncovered and how that limits use of their evidence. Without a defining or testing rule return `missing-governor`. If the rule exists, apply it and limit the verdict to what the probe evidence supports.
 
 #### F.12:7.2 - Latency percentile
 
-Promise: p95 response latency is at most 120 ms for a stated request population and window. Evidence: response-time observations for that population. Evaluation Work applies the declared sampling, exclusion, and percentile rule and binds its result on the declared acceptance scale. Sampling bias or missing paths can leave the percentile threshold open. Apply any F.10 status rule or declared local result scale separately.
+Apply the agreed sampling and exclusion rules. Check that the available observations support the stated population. A biased sample can leave the threshold open. For an upper limit on the value at ascending rank $k$ (counting from one), count how many eligible values are at or below the limit. At least $k$ are needed and suffice. A rule interpolating between ranks can depend on the values themselves. Use its formula. Where requests may be missing, check how including them affects the population, ranks and values together (§6.2).
+
+**Before discarding the individual times**, check the stored counts. For an inclusive limit and a rank rule, the cumulative count through the limit and the total suffice when the total determines the required rank. If the limit cuts a histogram bucket, count first those certainly within the limit and then include those that might be. Can the two counts fall on opposite sides of the required rank? Check whether both outcomes fit the evidence. [Prometheus explains how bucket boundaries affect interpolation](https://prometheus.io/docs/practices/histograms/). An agreed calculation on a histogram can yield a definite estimate while the rank test on actual requests stays open ([§11.1](https://fpf.tools/F.12:11.1)).
 
 #### F.12:7.3 - Safety or quality band
 
-Promise: temperature remains within `[L,U]` during the batch phase. Evidence: calibrated temperature observations for the relevant EntityOfConcern and interval. Evaluation Work applies the stated sampling, uncertainty, and band rule; the exact application binds the values and returns a result on the declared scale. A ClauseStatus follows only through its own rule.
+If the promise covers the entire interval, what limits the change between readings? If the equipment changes, check the bound across the switch or assess the two sides and the switch separately. For a reading $x$ with absolute error at most $e$, start from $[x-e,x+e]$. Use [C.27 §3.5](https://fpf.tools/C.27:3.5) to check consistency and mark the times covered. For an inclusive band $[L,U]$ test the upper limit $U$ on the quantity and the upper limit $-L$ on its negative. With absolute change bounded by $vh$ in any elapsed time $h$, mark where $x+e+vh\le U$ and separately where $x-e-vh\ge L$, using $h$ as the distance in time from the reading. The limits can rely on different readings. Each set of marks must cover the full interval, including its ends, to establish compliance this way.
+
+**Does a gap leave both verdicts possible?** Suppose the only restrictions are a nonempty finite set of compatible reading ranges and a common bound on absolute change per unit time. Then take the lowest and highest possible curves $a(t)$ and $b(t)$ from C.27 §3.5. Both can occur. An excursion by either curve makes failure possible. Where $a(t)>U$ or $b(t)<L$ during the required period, failure is certain.
+
+Otherwise a compliant history exists. At each time take the point of $[a(t),b(t)]$ nearest $L$. This gives $\max(a(t),\min(L,b(t)))$. It fits the readings and stays in band during the required period. Taking a minimum or maximum preserves the common rate bound, since none of the arguments changes faster. With additional restrictions, including a shared calibration error, check the candidate histories against them. Failure of one candidate alone leaves others to examine. Without grounds for extending readings, they may settle only the sampled values.
+
+For a promise covering an entire product, also establish what each measurement warrants at other locations. Use the agreed sampling and uncertainty rules for the actual subject. Recover the evaluation Work and its exact application where required (R4). A ClauseStatus follows through its own rule ([§9.2](https://fpf.tools/F.12:9.2)).
 
 #### F.12:7.4 - Incident duration
 
-Promise: restoration occurs within 60 minutes for each in-scope incident. Find all incidents from the agreed starting event. Match each to the handling Work, if any. Evidence: observations of the defined start and restoration events. Evaluation Work applies the elapsed-time rule to those bindings and returns its declared result. A BPMN design may be a MethodDescription under A.3.2, but it is not either Work occurrence or evidence of the result.
+For a limit on each incident, identify all incidents from the agreed starting event and match each to any handling Work. Establish elapsed time to restoration under the terms. Evidence that the incident continued beyond the limit can already settle a failure even if its end is unknown. A last observation before the deadline can leave both outcomes open.
+
+A process design can supply a MethodDescription (A.3.2). Establish separately what work the provider performed and when the service returned. For an evaluation Work account, follow the observations of start and restoration into the elapsed-time calculation and its declared result ([§9.3](https://fpf.tools/F.12:9.3)).
 

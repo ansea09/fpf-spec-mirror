@@ -6,12 +6,12 @@ section_id: "C.40.OD:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:10 — Rationale"
-line_start: 98730
-line_end: 98735
+line_start: 106368
+line_end: 106371
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -24,7 +24,5 @@ keywords:
 
 ### C.40.OD:10 - Rationale
 
-The recurring difficulty is a failure of the connected whole, not necessarily the absence of an elementary operation. Existing FPF and DPF Methods already provide problem formation, construction, realization, capability development, organization design and cultural continuation. This Method makes their receiving relations and returns explicit for continuing development.
-
-Practitioners use the connected description to plan who supplies what to whom. The worked account helps readers follow a handover. For an actual handover, establish what the recipient obtained and could use.
+What one participant supplies can both enable an action and settle a choice. The same result may therefore support delivery and leave the recipient without the means of developing the method. Starting from the next choice exposes the difference. Working forward from actual contributions shows whether the proposed change can reach it.
 

@@ -6,12 +6,12 @@ section_id: "C.17:4"
 section_title: "Core characteristics"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__006_core-characteristics.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:4 — Core characteristics"
-line_start: 64488
-line_end: 64539
+line_start: 67143
+line_end: 67194
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ When comparing representations or observations, identify the bearers and what wa
 
 Identify the Characteristic and Scale editions, corpus and inclusion rule, source editions, window, Method, model or encoder edition, distance definition, invariances, calibration, uncertainty, ClaimScope, evidence and use. A change to a premise changes the comparison basis or result edition (§8). To reproduce it, who can obtain the inputs and run the Method?
 
-**Can I reuse the old maximum?** After withdrawals alone it stands if a closest match remains and similarities stay fixed. Suppose two closest designs come from one supplier. Losing that supplier can remove both. If up to `k` suppliers might withdraw, take each supplier’s maximum first. Keep the leading `k + 1` **distinct suppliers** with their values, or all if fewer. With disjoint collections and at least one supplier left, use the largest surviving value. C.18 §4.4.5 shows why and tests whether the same withdrawals could reverse several choices together.
+**Can I reuse the old maximum?** With fixed similarities and only withdrawals, a surviving closest match keeps the maximum. If up to `k` suppliers could withdraw their disjoint collections, take each supplier’s maximum over comparable members. Keep the leading `k + 1` such suppliers and values, or all if fewer. At least one of any `k + 1` survives. No omitted value can beat the largest surviving one of those kept. If none survives, apply the empty-corpus rule. When one withdrawal can affect several choices, see C.18 §4.4.5.
 
 These extra values serve to recover one maximum. A top-k measure such as a mean over neighbors is a different Method. When a comparison or pool decision depends on Novelty, check sensitivity. For example, examine the nearest matches and distances, vary a plausible corpus or Method, or remove a claimed invariance and report the effect. Claim robustness only to changes the evidence covers.
 
@@ -73,7 +73,7 @@ These extra values serve to recover one maximum. A top-k measure such as a mean 
 
 Use-Value, historically also called `ValueGain`, reports the bearer's supported usefulness or contribution to one declared objective or acceptance criterion. An ordinary usefulness statement may use an ordinal Scale such as `Fail | Partial | Pass`; it does not need a counterfactual merely because the bearer is useful for the stated purpose.
 
-When the result claims an improvement or gain, identify both the baseline and the comparison or counterfactual Method that makes the difference meaningful. One bounded measured construction is `ValueGain = metric_after - metric_before` under a fixed metric and window. An A/B comparison, back-test, or causal-inference Method may provide the comparison when it fits the claim. Cite the before and after measurements and the Work or other evidence on which they rely. A predicted gain identifies its model, error, baseline, and intended later update. Without a baseline and an appropriate comparison Method, say what usefulness is supported; do not report an observed gain.
+For a gain, compare the candidate with what could be done without it under the same requirements. When it would join a set, include what the set already supplies, what the candidate enables in combination and what it would displace (C.11.CRC). For a change over time, `metric_after − metric_before` describes a difference when the Scale admits subtraction and the measurements have comparable grounds, including windows. To attribute the change, establish what would have happened over that period without the candidate (C.28). A prediction needs its model, baseline, uncertainty and conditions for revision. Cite the measurements, Work or other evidence for the comparison you made.
 
 Use-Value may be one member of a declared Q-set, but it is not the whole Q-set by default. If it stays outside Q, name its use as a side condition or tie-breaker. Do not silently promote Novelty, Surprise, `DeltaDiversity_P`, or Illumination into dominance.
 

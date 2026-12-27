@@ -6,12 +6,12 @@ section_id: "F.17:12"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__014_archetypal-grounding-worked-cases.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:12 — Archetypal Grounding - worked cases"
-line_start: 140223
-line_end: 140994
+line_start: 150127
+line_end: 150902
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -50,6 +50,10 @@ keywords:
 ---
 
 ### F.17:12 - Archetypal Grounding - worked cases
+
+**Core term entries for citation.** To look up a settled name go directly to the relevant entry. Sections 12.4d–f give the rows for bounded model use, viewpoint, view and conformance. Sections 12.4h–i give the rows for role and kind distinctions and the Architectural Reference. Section 12.6 gives model refinement, abstraction and their levels. Each entry states a naming decision for the specified use. Follow its references for the grounds of the decision and for the rule governing the value.
+
+The cases in §§12.1–12.4c and §12.4g illustrate when to use, separate or decline a row and how to check availability.
 
 #### F.17:12.1 - System-role-kind name becomes public across two project contexts
 

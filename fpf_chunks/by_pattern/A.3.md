@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
-line_start: 10101
-line_end: 10326
+line_start: 10389
+line_end: 10616
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -120,6 +120,8 @@ An assertion or description episteme about one Work occurrence makes recoverable
 
 If several ways of working would explain the same observations, use A.3.1.MR §4.2 to find what could tell them apart. If the way is known and the question is who devised it, look earlier. Who devised the rule for generating alternatives? Who decided which ones to test? Which proposals could never reach the recorded comparison? Use C.40 §4.2.1 when you need to change that selection.
 
+**What would a replacement have to do?** Work back from the result to the choices that made it possible. Establish what will come with the request and who will still supply each contribution. In [a trial of the replacement](https://fpf.tools/A.3.1.WT:4.1), leave it the choices it must make in use. Supplying an intermediate result can test the later operations while leaving the ability to obtain that result untested.
+
 #### A.3:5.6 - Didactic dictionary
 
 * **Process, workflow, SOP, algorithm, protocol, script, or recipe** is source wording first. Recover whether the current object is a MethodDescription, Method, WorkPlan, dated Work, method-relation structure, or another directly governed object.
@@ -139,7 +141,7 @@ The world-side occurrence `lemma-42-check-2025-08-08` is independently admitted 
 
 **What would a replacement have to do in this example?** Ask what will arrive with the request. A checker alone could do the first job if it receives the whole proof, including that step. Otherwise someone must supply the rest. For the second, establish how the server or another participant will obtain a suitable step in time. A test that supplies the step leaves that capability untested.
 
-**For your own trial**, give the replacement the inputs it will have in use. Leave it the choices you need it to make (A.3.1.WT §4.1).
+A trial with a complete proof can still settle whether the new checker accepts that proof under the required rules.
 
 #### A.3:6.3 - Reflexive maintenance — “calibrates itself”
 A technician needs to know what the instrument changes when it “calibrates itself.” In this instrument, the sensor receives a known reference input. Its controller compares the indicated value with the reference and stores the resulting offset for later readings. The controller performs the correction; the offset used to interpret subsequent sensor readings is what changes.

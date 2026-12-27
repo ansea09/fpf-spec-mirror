@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.29.2 — Computational Formulation"
-line_start: 75347
-line_end: 75750
+line_start: 79197
+line_end: 79600
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -98,9 +98,9 @@ Choose state and operations together. An integer, interval and symbolic expressi
 
 * **State.** How do I initialise and interpret each value? What does each step read, change and preserve? Include control and intermediate values. Recover distinctions between histories requiring different continuations (A.3.3).
 * **Operations.** State what each elementary operation means. Exact addition or wraparound? Compare rationals or rounded readings? Include implementation conditions and cost when consequential.
-* **Equations and constraints.** Connect givens, boundary conditions, admitted solutions and requested outputs by a solver or modelled process. Preserve required solutions and means of reconstructing eliminated outputs. The order may remain open.
+* **Equations and constraints.** Mark what is given, what you can choose and which results must follow. To reverse the question, release the value that is now to be found. Keep independent constraints on it. Isolate an unknown where the relation and its domain allow it. Substitute into the remaining relations and retain the reconstruction rule. Where several values fit, carry every branch needed by the question. Solve the coupled remainder together. Derive consistent initial values from the constraints. A solver’s starting guess supplies no extra condition. Choose the numerical procedure and its accuracy separately.
 
-Starting from a device (C.29.3), which inputs, changes and readings can I produce? What physical model or observation warrants this? For expressions use A.6.3.RT. Invent any missing formation and interpretation rules.
+**How can I give the executor another operation?** Try making the part that varies an input. List the elementary operations the executor already performs. Give each a distinct instruction and specify its operands. To implement a sequence, keep the current values and the position of the next instruction. Apply its operation, update those values and advance the position. Check which expressions the executor can distinguish and how it interprets them (A.6.3.RT §4.1). For a device, establish which inputs, changes and readings it permits (C.29.3). If every sequence misses a required effect, changing the instruction names cannot supply it.
 
 #### C.29.2:4.3 - Obtain the computational construction
 
@@ -108,7 +108,7 @@ Recover a known construction, its inputs, steps and assumptions (B.5). Check exe
 
 **Change what I compute with.** What operation could give the output? How would I get its inputs? Can I [move the question through the program](https://fpf.tools/C.39:4.3.4.4)? For a terminating deterministic step `f` and a test `Q` on its result, derive the earlier test by substituting `f(x)` for that result in `Q`. Simplify before evaluating. If nothing cancels, writing `Q(f(x))` may save no work. Can I use the simplified test on many inputs? Or compute one state for many tests?
 
-For a longer computation derive what to pass between steps and how to combine results. A small case can reveal a dependency. Use the relevant recurrence, optimisation, search or discretisation method. Develop missing operations with C.39. Branch with C.40 once you can vary and test. Specify a missing contribution by inputs, available operations, required result and constraints. For §5.3, seek a representation, update and readout for the circuit family and observable with justified error and peak memory within budget, including conversions ([two directions](https://fpf.tools/Library.Reference:7.3.3.3)).
+For a longer computation, ask what the next step could require from each earlier result. Try retaining just those answers. Can you also update them from what you kept (§4.2 and [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4))? If every available operation preserves a restriction the result must break, work back from the required change and forward from the effects you can produce ([C.39.INV §§4.1–4.4](https://fpf.tools/C.39.INV:4)). Try changing what is represented so an available operation has the required effect. Check the return to the original question. Use C.40 to develop competing constructions. Specify a missing contribution by inputs, available operations, required result and constraints. For §5.3, seek a representation, update and readout for the circuit family and observable with justified error and peak memory within budget, including conversions ([two directions](https://fpf.tools/Library.Reference:7.3.3.3)).
 
 ##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
 
@@ -142,7 +142,7 @@ What operations can the recipient perform on the actual input? A finite string, 
 
 **Can finer readings settle the comparison?** To decide `x ≤ c` for a rational limit *c*, obtain certified bounds `l ≤ x ≤ u`. Accept when `u ≤ c`, reject when `l > c`. Otherwise tighten the bounds, compare directly or reformulate (§5.2). If the distance from *x* to *c* is known to be at least *δ > 0*, an interval narrower than *δ* suffices. Establish what it costs to get one.
 
-Justify the combined bound from input, approximation, arithmetic and output conversion errors. For physical decisions include relevant measurement and model uncertainty. A common error in two readings can cancel in a difference and persist in their average (C.16.IR §4.3). A precision adequate to report a value may leave a threshold decision open.
+Work back from the required accuracy through output conversion, arithmetic, approximation and inputs ([C.29.1 §4.5](https://fpf.tools/C.29.1:4.5)). For physical decisions include relevant measurement and model uncertainty. A common error in two readings can cancel in a difference and persist in their average (C.16.IR §4.3). A precision adequate to report a value may leave a threshold decision open. For a threshold, try carrying the comparison itself back through an increasing function on the relevant domain. When it is strictly increasing, `f(x) ≤ f(c)` is equivalent to `x ≤ c`. You may have an exact comparison even when computing either side to a chosen precision leaves the order open.
 
 Suppose instead that for any positive rational width the supplier can return any closed rational interval of that width containing the same real *x*. You must decide for every *x*. At `x = c` the supplier can always centre the interval on *c*. After any finite number of such answers, a slightly larger *x* fits them all. The procedure would give the same answer where the two cases require different ones. **No procedure using only these replies guarantees an exact verdict in finitely many steps.** The entire sequence with widths tending to zero determines *x*. The recipient cannot wait for the entire sequence.
 
@@ -160,7 +160,7 @@ Count each live allocation once. Two views of a 40 GiB array share its payload. 
 
 Count operations and cost each one. Name the size parameters and derive the dominant term. Arithmetic steps, bit operations on growing integers, memory transfers and elapsed time give different estimates. For continuous dynamics obtain the duration and accuracy relation with C.29.3.
 
-Include conversion, preparation and output. How many uses repay precomputation? An exponential output can dominate even with a small state. If over budget, change the procedure, representation, precision, retained data, resources, admitted inputs or required answer. Recalculate. A limit for one representation can leave others open. Justify any exact reduction or approximation (C.29.1) and check its execution (C.29.3).
+Include conversion, preparation and output. To price reuse on a common additive scale, subtract the cost per use after preparation from the cost per use without it. For constant costs, multiply this saving by the number of uses before the preparation becomes obsolete. Does it cover the extra preparation cost? Also check the first deadline and peak resources. An exponential output can dominate even with a small state. If over budget, locate what causes the excess and change the procedure, representation, precision, resources or agreed question. Recalculate. A limit for one representation can leave others open. Justify any reduction (C.29.1) and check its execution (C.29.3).
 
 #### C.29.2:4.7 - Return the sufficient result and its next use
 

@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.43"
-pattern_title: "Connect Observation, Choice and Action in Control"
+pattern_title: "Control a Process: Coordinate Planning and Correction"
 section_id: "C.43:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
-  - "C.43 — Connect Observation, Choice and Action in Control"
+  - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:9 — Consequences"
-line_start: 101123
-line_end: 101128
+line_start: 109521
+line_end: 109526
 dependencies:
   - "A.12"
   - "C.11"
@@ -20,12 +20,15 @@ dependencies:
   - "C.30.LCA"
   - "C.32.LCA"
   - "C.40.OD"
+  - "C.43"
+  - "C.43.CT"
+  - "C.43.EX"
 keywords:
 ---
 
 ### C.43:9 - Consequences
 
-The practitioner can combine independently useful contributions into a continuation whose assumptions agree, and can revise that continuation without discarding sound work. The account also exposes an unavailable contribution instead of hiding it in a plausible overall narrative.
+The planner can limit a manoeuvre to leave room for correction, change the reference while recovery is still possible or keep a sufficient plan despite uncertainty about the mechanism. The regulator can act between revisions and return a warning in time for the planner to use it. These choices depend on the warranted bounds, signals and means of intervention. Whether the promised performance was achieved is a question about the process in operation.
 
 The cost is attention to dependencies that a familiar routine can leave implicit. Apply the Method at the unresolved connection and reuse an adequate whole. More elaborate representations are worthwhile when their contribution to the receiving explanation, action or assurance justifies their burden.
 

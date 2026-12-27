@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:0 — Use This When"
-line_start: 85101
-line_end: 85134
+line_start: 89805
+line_end: 89840
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -25,11 +25,13 @@ keywords:
 
 Use this pattern when a result depends on how several Methods can be performed and supported together. The work may depend on their composition, on overlap or order in actual Work, on allocation, on relations among Systems and means, on descriptions, on provider access or on cultural relations. A practice or development network can specify the intended transformations while leaving their local performance and support unresolved.
 
-The practical question is how the related contributions can become obtainable together. A Method may need a qualified judgement before work begins, while the proposed expert is available only later. A common service may save preparation but delay local decisions. Learning may consume the only expert time needed for current delivery. Assigning names to boxes does not settle these interactions.
+Should I learn to do this myself, change how I work or use a service? A specialist may be available only after I need to act. A common service may save preparation but delay local decisions. Learning may consume the only expert time available for current delivery. Which contributions can we obtain together, and how? Assigning names to boxes leaves that question open.
 
-Start with what the practice must enable its recipients to obtain or maintain. If several outcomes are due, establish which must hold together and when. Follow the needed contributions to the Methods, performers and support that could provide them. Consider competence, time, equipment, evidence, permission and access where they affect this work. For one feasible arrangement, show how the contributions can meet those conditions together. To compare proposed arrangements, trace their differences through to the recipients. If the commission also asks you to develop another arrangement, change a relevant connection and examine its consequences.
+Start with what the practice must enable its recipients to obtain or maintain. If several outcomes are due, establish which must hold together and when. Follow the needed contributions to the Methods, performers and support that could provide them. Consider competence, time, equipment, evidence, permission and access where they affect this work. For one feasible arrangement, show how the contributions can meet those conditions together. To compare proposed arrangements, trace their differences through to the recipients. To [develop another arrangement](https://fpf.tools/C.32.MWA.PP:4.5), try changing one connection. Who else could supply a contribution? How else could it reach the next operation? What does that enable or rule out?
 
-**What can we hand over and still put right?** [Start with a change that could matter](https://fpf.tools/C.32.MWA.PP:4.5.1). The way we divide the work today can change who will notice, question and correct the next result.
+**How much must we find out before we intervene?** Changing who does the work can remove a need for diagnosis or make evidence disappear. [Work out who will still need help and what it will take to reach them](https://fpf.tools/C.32.MWA.PP:4.7.3). If those requirements already hold under a routine assignment, use it.
+
+**What can we hand over and still put right?** [Start with a change that could matter](https://fpf.tools/C.32.MWA.PP:4.5.1). For an existing service, [which tasks could we give up together](https://fpf.tools/C.32.MWA.TR:4.4) and still be able to notice, question and correct a result? Changing the division can also change who can start something together when the work goes well.
 
 A comparison uses at least two serious arrangements, including the feasible incumbent where applicable, and exposes local gains and burdens moved across participants, scopes, Systems or times. It can retain an incumbent, select a conditional future arrangement, warrant a bounded attempt, return one missing contribution or reject an unavailable promise. It does not itself make proposed relations actual or provide every subject Method needed to realize them.
 

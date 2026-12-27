@@ -6,12 +6,12 @@ section_id: "C.25:4"
 section_title: "Solution - Q-Bundle normal form"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__005_solution-q-bundle-normal-form.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:4 — Solution - Q-Bundle normal form"
-line_start: 69550
-line_end: 69593
+line_start: 72409
+line_end: 72454
 dependencies:
   - "A.15"
   - "A.18"
@@ -41,9 +41,9 @@ keywords:
 
 #### C.25:4.1 - Endpoint split
 
-Use the **single-characteristic branch** when one exact `U.Characteristic`, one declared Scale, and the ordinary CHR laws carry the quality claim. The claim-bearing result is still one `C.2.1` episteme about its exact bearer; C.25 adds no bundle record.
+**Could the same reading mean success in one admissible case and failure in another?** Hold fixed everything the recipient will still know. Vary the rest together, respecting dependencies ([§13](https://fpf.tools/C.25:13)). Use the **single-characteristic branch** if one `U.Characteristic` on its declared Scale, under the CHR laws, settles the question. Its claim is one `C.2.1` episteme about the bearer.
 
-Use the **Q-Bundle branch** when the claim requires contributors with distinct roles, even several measures on the same scale. The ClaimGraph of one C.2.1 episteme then contains the following structure.
+What did the reading leave open? If the uncertainty concerns the value of that one characteristic, [check the measurement](https://fpf.tools/C.16:5.3.1). If the claim needs several contributors together, retain each with its own role, even when their measures use the same scale. State how to combine them. Express this **Q-Bundle** within the ClaimGraph of one `C.2.1` episteme.
 
 #### C.25:4.2 - Q-Bundle shape and identity boundary
 
@@ -53,7 +53,7 @@ The full escalation form is:
 
 `Q-Bundle` names a C.25-local record-shaped portion of one episteme's claim content. It is not a new Kernel kind, an independently identified world object, or a second identity beside the enclosing episteme. That episteme supplies the claim content, one independently identified `QualityBearer` as its EntityOfConcern, and the effective reference scheme under which the quality claim is read.
 
-The `?` marks an optional slot: omit that slot unless changing it could change the current claim or receiving action. A bundle may therefore contain only Name, QualityBearer, Measures, and one load-bearing scope or window. The full tuple is an escalation aid, not a form every author must fill.
+The `?` marks an optional slot. Omit it only if the other information retained suffices for the claim and its intended use. Recheck after each omission (§13). Use only the slots you need.
 
 Changing any bundle content that changes the quality claim changes the ClaimGraph and therefore identifies another episteme under `C.2.1`. A changed layout, form, publication occurrence, or carrier can leave that episteme unchanged.
 
@@ -61,7 +61,7 @@ A gate, publication, proxy, comparison, or roll-up cites the exact episteme or o
 
 #### C.25:4.3 - Field meanings
 
-- **Name.** The engineering quality family label inside the claim content, such as `Availability`, `Resilience`, or `Security`; it is not an identity key.
+- **Name.** The engineering quality family label. It need not identify a particular claim.
 - **QualityBearer.** The one independently identified EntityOfConcern of the enclosing claim episteme. It may be a `U.System`, `U.PromiseContent`, `U.Episteme`, or another entity under its direct identity pattern. When selected organization is the subject, use one `A.22` `U.Structure` with exact constituents, selected obtaining relations, applied constraints, and one selection-use frame. A list of local system-role kinds and assignment occurrences does not by itself identify a bearer.
 - **ClaimScope / WorkScope.** USM sets over `U.ContextSlice` describing where the claim holds or where the capability's deliverability claim may be evaluated. These are **set-valued scope objects**, not characteristics.
 - **Measures[CHR].** One or more admissible CHR characteristics, each bound to one declared scale.
@@ -71,11 +71,13 @@ A gate, publication, proxy, comparison, or roll-up cites the exact episteme or o
 
 #### C.25:4.4 - Guard reading
 
-Read the rule that combines the conditions. For a conjunction, check coverage of the target, the measures on their own scales and each required prerequisite. For alternatives, trade-offs or partial orders, apply the governing decision rule.
+**What would count as passing?** For an intended quality in use, state the conditions and expected result [as a test](https://fpf.tools/SYSE.2:4.1). For each measured contribution give the operation that obtains the value and the rule for judging it. For architecture, [construct the fitness function](https://fpf.tools/C.32.ACE:4). Check coverage of the intended use and any required mechanism or status separately. Apply the agreed rule, including any permitted substitution or trade-off. If it ranks some results only partially, keep incomparable results distinct from ties.
 
-**Where must the conditions coincide?** A supplier may promise a prompt reply. A recipient may need a reply that is both prompt and current for the same request. A late fresh reply and a quick stale reply can each meet one limit. Does the promise concern a designated reply, or would any one usable reply do? In either reading check that the same reply meets both limits. For a service target over many requests, try the bounds in §19.3 before asking for paired records.
+**Where must conditions coincide?** What counts as one success? Find which contributions must serve the same task and which conditions must hold on a single result. If the rule designates a result, test that result. If any one reply may serve, apply all the conditions for a qualifying reply to each candidate in turn. Count a request with at least one qualifying reply once. Where different contributions are required, check each on its own terms and establish how they work together on that occasion.
 
-Two separate targets for speed and freshness may each be settled by a separate count. To establish that both properties held together, tests at different times can suffice if you can show the properties persisted to the relevant moment. Simultaneous readings of different versions can still leave the question open. Before gathering more evidence, check which observations would foreclose others (C.24:4.1).
+Separate totals can settle separate targets. For a joint target, could the failures fall on different requests? [Bound the number affected](https://fpf.tools/C.25:19.3) before asking for matched records ([§5](https://fpf.tools/C.25:5)).
 
-For a guarantee before work begins, find one permitted arrangement that supplies the required combination (C.40.JF:4.3). A tool can finish every test within its space allowance yet leave too little space to use the result. Ask who can change the order, release space or choose a different test (C.24:4.1).
+Measurements taken at different times can suffice if the properties persisted to the relevant occasion. Simultaneous readings can concern different versions. Check what the observations establish about the same subject in the required interval.
+
+For a guarantee before work begins, [find one arrangement](https://fpf.tools/C.40.JF:4.3) that supplies the combination under the conditions promised. Could one test prevent another, or leave too little to use the result? [Check the order and what each step leaves available](https://fpf.tools/C.24:4.1) ([§5](https://fpf.tools/C.25:5)).
 

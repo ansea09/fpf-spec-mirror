@@ -6,12 +6,12 @@ section_id: "B.2.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__002_use-this-when.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:0 — Use This When"
-line_start: 47656
-line_end: 47677
+line_start: 49362
+line_end: 49383
 dependencies:
   - "A.1"
   - "A.10"
@@ -47,7 +47,7 @@ Use this pattern to describe two-sided feedback between one supervising acting s
 
 First identify the decision for which feedback matters. Is the question about a specified exchange, supervision of each member, control of an organized whole or a policy to be designed? Use the observations and actions that could change that decision to select the relevant participants, scope and interval.
 
-**Follow one observation into the choice, then follow the response back.** Whose state was reported? Did the response reach that same holon? Which rule connected them on that occasion? For a claim about every member, apply §4 to each.
+**Where did the report first make a difference?** Begin with the proposed work. A forecast of its consequences can already change the plan ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). For that return inside the planner alone use C.43. For supervision, follow an observation into the choice and the response back. Whose state was reported? Did the response reach that same holon? Which rule connected them on that occasion? For a claim about every member, apply §4 to each.
 
 **What goes wrong if missed.** A control diagram, policy note, dashboard, publication channel, or supervisor word starts carrying part-whole, agency, safety, assurance, timing, gate, or architecture claims that belong elsewhere.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.3.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
-line_start: 59386
-line_end: 59603
+line_start: 61723
+line_end: 61944
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -119,7 +119,11 @@ Another assertion, mapping expression, card, signature, scheme edition, or publi
 **KB-09 (Effect on R only).** After receiving admissibility has been checked and the receiving judgment for an admissible candidate has been established, a claim that relies on both that result and an obtaining KindBridge may apply only the bridge assertion's justified monotone `Ψ(CL^k)` consequence to R, alongside any independently established scope-relation consequence. A `not-applicable` candidate forms no judgment; `unknown` stays `unknown`; F and G do not change.
 **KB-10 (Chaining).** A minimum over comparable link assessments reports the lowest link rank on their common scale and calibration question. It does not by itself assess the composed correspondence. For a receiving use that depends on preservation through the chain, recover the mappings and intermediate interpretations, establish their joint definedness, and check that the required source distinctions survive every link and the composition. Keep each obtaining KindBridge and its assertion distinct. Return the preserved structure, losses and unresolved requirements; use another correspondence, narrower application or additional basis when an essential distinction is unavailable.
 
-Two locally useful mappings can lose different distinctions. For a finite order test on `0 < 1 < 2`, let both monotone maps have values `f(0)=0`, `f(1)=0`, `f(2)=1` and `g(0)=0`, `g(1)=0`, `g(2)=1`. Each preserves a nontrivial distinction in its own domain, but their composition maps every source value to `0`. The lowest link rank cannot establish preservation of the source distinction the final use needs.
+**Where is the distinction lost?** Start with the exact question to be answered from the transferred information. Take two admissible source cases requiring different answers. Follow what the recipient could receive from each through the chain, including any information carried alongside the mapped kinds. Where can the two first give the same complete input to the next step? Any further step using only that input can give the same result in both cases. To recover the distinction, carry the deciding fact past that point or find an independent source the recipient can use in time. The latter can restore an answer without establishing that the chain preserved it.
+
+For an exact answer, work backwards from each reachable final input. If all compatible cases require the same answer, that common answer suffices there. If they disagree, the input cannot settle the question. Check which intermediate values the earlier mappings can actually produce. A later mapping can preserve differences elsewhere while erasing every difference in the range it receives.
+
+For example, take the order `0 < 1 < 2`. Let each of two successive maps take 0 and 1 to 0, and 2 to 1. Each is monotone and preserves some distinction. The second receives only 0 and 1, so the composition is constant.
 
 Conversely, an established composition that preserves the required common structure remains usable. A local law may derive a composition characteristic from a minimum when its domain and preservation argument justify that law; there is no universal chain-minimum rule. Any numerical consequence for R still requires the receiving model under C.2.2 and B.3.
 

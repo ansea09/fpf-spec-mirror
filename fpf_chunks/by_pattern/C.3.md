@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
-line_start: 58786
-line_end: 58960
+line_start: 61115
+line_end: 61293
 dependencies:
   - "A.1"
   - "A.11"
@@ -59,7 +59,7 @@ Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A l
 
 **Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
-**First useful move.** Write the ordinary conclusion first. For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. Pump #14 was running. The meter established coolant flow through the exchanger. Under the operating conditions in that interval only #14 could have driven that flow. Thus #14 met the reporting criterion. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
+**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If a record reports an effect, check which candidates could have produced it before attributing it to one of them. For instance, an operating report counts a pump if it circulated coolant through the exchanger during the interval. The meter established flow and only pump #14 could have driven it. This qualifies #14. Use a separate declaration or list when the recipient needs one.
 
 **Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 
@@ -107,17 +107,15 @@ The kind does not carry scope. A `KindSignature` episteme may carry its own `U.C
 
 Use the lightest object that answers the current typed-reasoning question.
 
-Identify what the term must pick out for the work the recipient is doing. “Repair this stool” designates an individual item. For this catalogue, a stool is a seat designed for one person, with neither back nor arms. Those features settle classification under the agreed rule. For a delivery count, establish what counts as one delivered unit. If a complete delivery contains ten seats and exactly two fall outside the stool criterion, the total is eight. Naming those eight also requires grounds for their identities. A furniture specification can concern a design used for many units. A product family groups models on a stated basis. An individual, a design and a kind have different identity criteria. A catalogue row or a plural noun may refer to any of them. Establish what it denotes before using it as evidence of membership.
+**What are we classifying or counting?** Establish what would count as the same candidate again. Can several records concern one individual, one design have many instances, or one observation cover several instances? A catalogue entry can denote one item, a design used for many items or a family of models. Apply the criterion to the intended unit. For a closed finite inventory of distinct admissible candidates, subtract the number of all actual nonmembers from the total to count members. Negative judgments alone can miss nonmembers among the unsettled cases ([C.3.2 §7](https://fpf.tools/C.3.2:7)). An exact total of nonmembers can settle the count even when their identities are unknown. Naming them requires grounds for their identities.
 
-When a field uses “is a” for two different claims, try the sentence with an actual member of the kind being discussed. Suppose a furniture survey says both “a stool is a seat” and “stool is a furniture category.” Take the stool by the door. The survey’s definition of a stool makes this stool, and every other stool in scope, a seat. The survey counts *stool* itself as one of its furniture categories. Ten stools recorded under that one category contribute ten seats to the stock count and one category to the count of kinds represented.
+**Does the claim concern a kind or each of its members?** To resolve an unfamiliar claim, ask what the speaker or the form classifies. If it classifies the kind itself, apply the receiving criterion to that kind. If it classifies the members, look for the rule that covers them, or check all the relevant members when the question concerns a closed inventory. One member that fits can make the reading intelligible. A member of the narrower kind that fails the broader criterion can rule out inclusion within the claimed scope. The recipient’s question tells you which claim needs support. To establish what the speaker meant, consult the source’s rule, an example that distinguishes the readings, or the speaker. If the reading stays open, carry forward only the conclusions the supported readings share.
 
-To resolve an unfamiliar claim, ask what the speaker or the form classifies. If it classifies the kind itself, apply the receiving criterion to that kind. If it classifies the members, look for the rule that covers them, or check all the relevant members when the question concerns a closed inventory. One member that fits can make the reading intelligible. A member of the narrower kind that fails the broader criterion can rule out inclusion within the claimed scope. The recipient’s question tells you which claim needs support. To establish what the speaker meant, consult the source’s rule, an example that distinguishes the readings, or the speaker. If the reading stays open, carry forward only the conclusions the supported readings share.
+**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Hold that information and the proposed classification result fixed. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, no finer distinction is needed for that guarantee.
 
-When choosing the classification is your task, work back from the receiving use. A buyer ordering replacement fittings may need to distinguish two catalogue stools that take different fittings and group a compatible chair with one of them. Try cases on both sides of the proposed distinction. Keep the conditions that change the order or its required justification. Use the existing catalogue kind directly for a request stated in its terms. F.19:4.3.1 explains how to retain the distinction in working prose.
+If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Which condition makes it fail here? Trace that condition to a feature the recipient can learn before acting. Try the resulting distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
 
-**Can I work from the old list?** Take the new requirement first. Could something meet it without getting onto the list? Look both for an exception to the old criterion and for a case the supplier could miss even if it met that criterion. If every suitable item had to appear, search within the list. Now reverse the question. Does every listed item qualify? That would let you use those entries directly, even if you still had to look elsewhere for others.
-
-For example, to order fittings for **all** compatible seats, the buyer needs a way to find compatible chairs too. If the supplier recorded the mount on every seat, ask for a selection by mount. If the supplier only examined stools, who can check the other seats? For one replacement, finding a single suitable fitting may already settle the order. Return to the actual item and use before judging membership (§4, C.3.2 §7).
+**Can I work from the old list?** Start with the new requirement at the time of use. Could something qualify without appearing on the list? Look for a case outside the old criterion, an omission despite meeting it or a change since the list was made. If every qualifying item had to appear, restrict the search to the list. Now ask whether every listed item still qualifies. If so, each of those entries is usable even if the list is incomplete. For one suitable candidate you may be able to stop at the first confirmed match. For all of them you still need coverage. With both directions established, the list gives exactly the membership needed. To count by rows also check for repetitions and grouped entries.
 
 1. **Recover the kind.** Name the candidate domain, membership distinction and continuity rule (§1). A source change invites comparison. It cannot decide identity.
 2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
@@ -146,6 +144,12 @@ Typed reasoning composes with F-G-R and USM in this order: recover kind compatib
 To compare a constructive trace or working model with its typed or logical representation, name both, the correspondence, the loss and the limits of substitution. Recover F.9 or C.3.3 relations when relied on, and `CL` or `CL^k` when required by the assurance or calibration in use. Keep evidence and proof with their own patterns. See §15 for the optional record and structural analysis.
 
 ### C.3:7 - Archetypal Grounding
+
+**What does a furniture catalogue count?** Under a definition of a stool as a seat designed for one person, with neither back nor arms, each stool is a seat. Ten stools recorded under that single category add ten seats to stock and one category to the count of represented kinds. The same ten stools might belong to several models. To repair the stool by the door we must identify that item ([§5](https://fpf.tools/C.3:5)).
+
+A buyer may need different fittings for two catalogue stools and the same fitting for a stool and a chair. What can the buyer learn about the mount before ordering?
+
+To order fittings for **all** compatible seats, the buyer needs a way to find compatible chairs too. If the supplier recorded the mount on every seat, ask for a selection by mount. If the supplier only examined stools, who can check the other seats? For one replacement, finding a single suitable fitting may already settle the order. Return to the actual item and use before judging membership (§4, C.3.2 §7).
 
 | Situation | C.3 typed-reasoning move | Boundary |
 | --- | --- | --- |

@@ -6,12 +6,12 @@ section_id: "C.40:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:7 — Conformance Checklist"
-line_start: 95540
-line_end: 95568
+line_start: 103085
+line_end: 103113
 dependencies:
   - "C.11"
   - "C.18"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.40:7 - Conformance Checklist
 
-- The material, operations and grounds support the kind of work commissioned. Performing a search requires usable material and means of varying it. Describing a design or recovering past work requires grounds for that claim.
+- The material, operations and grounds support the kind of search or inquiry undertaken. Performing a search requires usable material and means of varying it. Describing a design or recovering past work requires grounds for that claim.
 - The result distinguishes a proposed variation, an available or derived consequence, and a change actually made and examined, as the receiving use requires.
 - Fixed-contribution and unsettled-contribution uses do not require one another.
 - For accumulation, what can someone now understand or do thanks to a previous attempt? What was inherited, reconstructed or invented? Can the successor vary and judge the material with the actual support available?
@@ -32,12 +32,12 @@ keywords:
 - If we want to recover a lost choice, what can we now construct that was out of reach? Can we produce every required candidate? Which forbidden candidate could get through? If the search depends on their chances, what happens when several paths produce the same candidate?
 - Coupled use constructs meaningful problems and judges transfer on the target's own conditions.
 - A mixed or failed transfer changes the next problem or way question as its evidence permits.
-- The return supports the commissioned use. A known option can finish an order for one way. An order for a search design, a performed search or an account of what was tried is complete when its own result is supported.
+- Does the result answer the question that prompted the search? A known option can suffice for a single use. For a search design, check how it would generate and examine alternatives. For a performed search or an account of it, establish what was actually tried and found.
 - Archive, front, selection, capability and permission claims keep their separate meanings.
 - When the candidate is an obtaining way, the comparison identifies its application and produced result, any approximation or inherited state, and the conditions of the receiving-use claim.
 - For a claim about what learning adds, could a supplied rule use the same evidence and means? What difference, if any, results from changing how the performer obtains designs? What could a successor use without learning again?
 - When learning changes the histories later encountered, targets correspond to those reached histories and the learner's available inputs; missing teaching or information has an explicit return.
-- For persistence or recovery, continuation states are realizable and compatible with the rule; original-start ability and functioning after recovery receive the trials required by their claims.
+- For persistence or recovery, which starts are covered? Can the rule act from them and meet the required function for as long as promised, including after repair? Distinguish what follows from the transition law from what has been observed.
 - Adaptive operation choice supplies execution after selection, a result-update rule and the continuation conditions of its comparison.
 - Comparing future development returns a joint account of difference, quality and admissibility to the starting material or mapping; its trial supports only the continuation performed.
 - When a change to the generator is justified by an unreachable child or a lost intermediate, show why the old search could not reach or keep it. Check the proposed child and any required intermediate changes on their own conditions.

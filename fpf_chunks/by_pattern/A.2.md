@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
-line_start: 5064
-line_end: 5506
+line_start: 5303
+line_end: 5745
 dependencies:
   - "A.1"
   - "A.15"

@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__004_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:2 — Problem"
-line_start: 11799
-line_end: 11804
+line_start: 12117
+line_end: 12122
 dependencies:
   - "A.10"
   - "A.15.8.MS"

@@ -6,12 +6,12 @@ section_id: "C.40.OP:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:9 — Consequences"
-line_start: 98151
-line_end: 98156
+line_start: 105799
+line_end: 105802
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -28,7 +28,5 @@ keywords:
 
 ### C.40.OP:9 - Consequences
 
-Practitioners can preserve a weaker current candidate for a specific later use without pretending it is best now. A path exposes what each step inherits and which premise would change the next continuation. A defeated branch can be retired without losing the receiving problem or an independent route.
-
-Retention has a cost, even when only attention is scarce. Some later options remain conditional, and stronger claims need domain evidence. The portfolio can inform recommendation or programme work without deciding either.
+The practitioner can decide which candidates to keep available at a cost and which ones it suffices to remember. A failed branch need not take an independently supported alternative with it.
 

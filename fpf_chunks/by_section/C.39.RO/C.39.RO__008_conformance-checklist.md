@@ -6,12 +6,12 @@ section_id: "C.39.RO:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:7 — Conformance Checklist"
-line_start: 92572
-line_end: 92581
+line_start: 99516
+line_end: 99525
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -30,7 +30,7 @@ keywords:
 - **CC-RO-2 - Meaningful inputs.** Variable inputs and retained application conditions are distinguished.
 - **CC-RO-3 - Obtaining operation.** The proposed steps explain how the inputs produce the result, including any composed or replaced contribution.
 - **CC-RO-4 - Supported scope.** The argument or empirical basis supports the scope claimed for the operation.
-- **CC-RO-5 - Changed use.** The grounds cover the variation claimed. Where a changed use remains uncertain or a trial was commissioned, its result or useful failure is available.
-- **CC-RO-6 - Affordable completion.** The receiving use can continue from the operation or its supported limit; further inquiry is selected for what it can change.
+- **CC-RO-5 - Changed use.** The grounds cover the variation claimed. State any uncertainty that still limits reuse. For each commissioned trial, give the result or report what prevented completion, what, if anything, was established and what remains due.
+- **CC-RO-6 - Affordable completion.** The recipient can use the operation or its supported limit. The expected gain for the conclusion or its use justifies the cost of any optional further inquiry.
 - **CC-RO-7 - Local repair.** A changed condition reopens its dependent operations and conclusions.
 

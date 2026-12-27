@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.TFS-REL.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30.TFS-REL — Use Transformation-Flow Structures and Networks in Architecture"
-line_start: 80114
-line_end: 80585
+line_start: 84114
+line_end: 84587
 dependencies:
   - "A.10"
   - "A.15"
@@ -168,7 +168,9 @@ C.30.TFS-REL is the C.30 entry record to E.18 and E.18.NET when an actual archit
 
 **Which part of a flow matters to this design?** Work back from the effect to the recipient who needs it. Which results must reach that recipient? Which conditions must hold together? Identify the participants in each joint condition and where it applies. For a transfer, trace the production, passage and use of the result. Which alternative sources and paths remain available under the proposed change? Follow the surviving connections forward to check the combined effect. A feasible path can establish possibility. For a required outcome, account for the choices or failures the design must tolerate.
 
-It supplies only the architecture-to-transformation-flow use boundary. The field set in section 1 names the contributions that a use may need. An existing account can carry these contributions if it is sufficient and qualified and has accessible exact returns. No separate form or entries for unused optional fields are required, and no populated field makes a direct relation obtain.
+**Could the result have arrived another way?** To [identify an actual transfer](https://fpf.tools/E.18.NET:4.7), start with the result the recipient used. Work back through the transformations that produced it to the inputs they used on that occasion. Contact with another source can occur without any use of its answer. Does delivery require a fresh contribution from that source? Allow earlier results that remain usable and see whether delivery can proceed without a new contribution. Does it depend on that source at all? Exclude its earlier contributions and anything that relies on them as well. In each test keep the other conditions fixed. Include permitted routes outside the diagram and independent ways to obtain the same result. A surviving route defeats necessity even if nobody used it. To establish necessity, first establish that delivery is possible, then show why all the alternatives fail.
+
+C.30.TFS-REL supplies only the architecture-to-transformation-flow use boundary. The field set in section 1 names the contributions that a use may need. An existing account can carry these contributions if it is sufficient and qualified and has accessible exact returns. No separate form or entries for unused optional fields are required, and no populated field makes a direct relation obtain.
 
 ```text
 ArchitectureTransformationFlowStructureRelation minimum:
@@ -273,7 +275,7 @@ When several transformation-flow variants are kept or compared as candidate arch
 
 | Claim kind being made | Governing pattern to apply |
 | --- | --- |
-| Work occurrence or work result | `A.15.1` for the occurrence; `A.15` for Method/Work alignment; the governing work-result or P2W relation for those claims |
+| Work occurrence or work result | Use `A.15.1` for the occurrence, `A.15` for Method/Work alignment and the applicable result relation for what the work produced. Use `E.18.1` to show how an accepted problem claim affects the question. |
 | Gate decision | `A.21` |
 | Evidence claim | `A.10` for source recovery and bounded reliance; `G.6` for an addressable provenance path; the applicable subject rule to judge whether the evidence supports the named claim or meets the named requirement |
 | Assurance claim | `B.3` |
@@ -449,7 +451,7 @@ This checklist verifies the preceding guidance after the practitioner has chosen
 | **Structure-as-architecture** | The E.18 selected transformation-flow structure is called the whole architecture. | Use C.30 for the actual architecture relation, selected structure, or bounded claim; C.30.AD for description; keep this record only for the transformation-flow use. |
 | **Unnamed network as architecture bearer** | A connected network or its graph is assigned maintainability, capability, responsibility, agency, production, required effect, or actual transformation without a named bearer and the basis for that claim. | Use the applicable branch in :4.4a, restore every characteristic to a named bearer, and preserve the actual or modal status of the architecture claim. |
 | **Graph-description-as-functional-architecture** | A graph-shaped mathematical description or diagram is treated as functional architecture, functional element, or actual change. | Split functional claim, selected TFS, actual transformation, mathematical description, representation, and publication; add correspondence when needed. |
-| **Flow-as-work-log** | Path or slice wording is treated as Work occurrence. | Use A.15.1 for the occurrence and the governing work-result or P2W relation for those claims; keep E.18 to selected structure, path, slice, or valuation. |
+| **Flow-as-work-log** | Path or slice wording is treated as Work occurrence. | Use A.15.1 for the occurrence and establish the relation to the claimed result separately. Use E.18.1 when the question depends on an accepted problem claim. Keep E.18 to selected structure, path, slice, or valuation. |
 | **Crossing-as-gate-result** | A crossing relation is treated as gate passage. | Assign gate-decision claims to A.21 and keep crossing relation under E.18. |
 | **Valuation-as-score** | A flow valuation is used as a generic architecture score. | State E.18 valuation and set-return discipline; assign measurement, characterization, selection, or candidate-set claims to `C.16` or an admitted governing pattern. |
 | **Generated relation-graph proof** | A code-agent relation graph or probe output is used as proof of architecture understanding or safety. | Recover source publication/codebase edition, extraction/probe locus, observation class from {observed, inferred, unknown}, unexplored regions, hidden structure, and direct evidence or assurance application. |

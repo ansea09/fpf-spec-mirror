@@ -6,12 +6,12 @@ section_id: "C.32.ADR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:1 — Problem frame"
-line_start: 86560
-line_end: 86622
+line_start: 91699
+line_end: 91761
 dependencies:
   - "A.10"
   - "A.15"
@@ -44,7 +44,7 @@ keywords:
 
 ### C.32.ADR:1 - Problem frame
 
-Use this pattern to publish a project architecture proposal for discussion or an effective project architecture decision for those who will act on it. A team can use an ADR, a decision memo, a trade-study record or a certification rationale. For a decision in force, identify the `ArchitectureDecisionRelation@Project` or the equivalent decision under the project’s governing practice.
+Use this pattern to publish a project architecture proposal for discussion or to tell readers which project architecture decision is in force and, where needed, how to act on it. A team can use an ADR, a decision memo, a trade-study record or a certification rationale. For a decision in force, identify the `ArchitectureDecisionRelation@Project` or the equivalent decision under the project’s governing practice.
 
 Primary working reader: an architect or architecture-responsible practitioner preparing a decision record for developers, reviewers, maintainers, operators, certifiers, or future architects.
 
@@ -58,7 +58,7 @@ Typical entry phrases:
 "A future team must know when this decision is superseded or violated."
 ```
 
-**First-minute use slice.** A platform architect has a C.32.PAD decision relation selecting event-carried integration with a bounded exception. Using C.32.ADR, the architect creates an ADR projection with section functions for problem frame, candidate options, decision outcome, rationale, consequences, method-use instruction, work split, confirmation eval, source-return links, and supersession. The file is short enough for developers to read, but it remains a publication projection of the decision description, not the decision relation and not the architecture itself.
+**First use.** A platform architect has a C.32.PAD decision selecting event delivery with an exception for payments. What must developers still check before accepting an order? State in the ADR that payment authorization must be confirmed by then. Show the reason for the exception and where to check its scope after a revision ([C.32.PAD §5](https://fpf.tools/C.32.PAD:5)). Link to the alternatives, consequences, work split, instructions and checks the developers need. Identify the governing decision and any successor.
 
 The primary `EntityOfConcern` is `ArchitectureDecisionRecordProjection@Project`: a publication projection of `ArchitectureDecisionDescription@Project` into an ADR-like record or package. Select this pattern only when the work is to publish or package that decision description for a declared reader use; generic ADR advice that cannot be mapped to decision-section functions stays outside C.32.ADR.
 
@@ -70,7 +70,7 @@ A decision record can be small, readable, updateable, and tied to candidate synt
 
 Start with the proposal readers are to discuss or the decision they can act on. Establish its status and choose the content readers need to examine, use or reopen it. For an effective decision, make the PAD decision relation recoverable.
 
-After using the record, a reader can identify the decision to be made, the options and what can be done at the stated status. For an adopted design the reader can recover the outcome, grounds, consequences, changes to methods or work, how to check implementation and when to reopen the choice.
+Readers of a proposal should be able to identify the open question and their part in resolving it. A notice of adoption can identify the effective decision and its scope. To act on or reconsider the decision, readers may also need its grounds and consequences, what changes in their work, how to check the implementation and when to reopen the choice.
 
 Use `C.32.PAD` when the decision content needs development; drafting its record can support that work without a second artifact. Keep an unresolved proposal visibly proposed. Use the subject pattern when the current question is architecture-description adequacy, a general MVPK face, evidence, assurance, gate passage, local choice, performed work or pattern authoring. Use the pattern for the next question named in `Relations`.
 

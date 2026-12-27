@@ -6,12 +6,12 @@ section_id: "B.5.MR:End"
 section_title: "B.5.MR:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__014_b-5-mr-end.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:End — B.5.MR:End"
-line_start: 52143
-line_end: 52144
+line_start: 54347
+line_end: 54348
 dependencies:
   - "B.1"
   - "B.5.FM"

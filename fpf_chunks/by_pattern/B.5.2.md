@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
-line_start: 53153
-line_end: 53441
+line_start: 55385
+line_end: 55675
 dependencies:
   - "A.10"
   - "A.16"
@@ -81,9 +81,15 @@ Abduction develops candidate explanations, models or conjectures for a declared 
 | **3. Apply plausibility filters** | Compare candidates against explicit plausibility criteria. | A short rationale stating why each considered candidate remains live, is deferred or is rejected, and what comparison those grounds support. |
 | **4. Return the supported result** | Select a conjecture when the comparison warrants it; otherwise return the applicable outcome in §14.2. | A hypothesis-bearing `U.Episteme` with its prompt, selection rationale, any live rivals, supports, fragilities and allowed use when a conjecture is selected; otherwise the justified abort, defer or split outcome. |
 
-**Where would a rival explanation come from?** Work back from the contrast. What could produce the observed outcome under one condition and the comparison outcome under the other? Hold that factor fixed. Could an interaction, the way we observed, or an assumption produce the contrast instead? For an apparent theoretical conflict, recover each result’s premises. Vary one that could change what follows.
+**Where would a rival explanation come from?** Work back from the contrast. Which change in the work, in its surroundings or in how we observed it could produce both outcomes under their respective conditions? For a theoretical conflict, recover each result’s premises. Vary one that could change what follows.
+
+**Keep the observation and move the effect.** If several contributions add to the reported result, increase one and decrease another by the same amount. Follow the change through all other observations and constraints ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). What mechanism could make that redistribution possible? Where could we observe the difference before it cancels? Check whether observing it would change the mechanism.
+
+**Has the mix changed?** For a change in a mean, keep the earlier mean within each class and apply the later shares. The difference from the earlier overall mean is what changing the shares alone would produce on that basis. The remaining difference is the sum of within-class changes weighted by the later shares. Opposite changes can cancel. Use comparable classes and an earlier mean for each class with positive later share. Where that is missing, identify the unassessed contribution. The calculation alone does not tell us why the mix or the class means changed.
 
 What do even my rivals assume? Can I explain the contrast without that assumption? Could the [choice of evidence](https://fpf.tools/Library.Reference:9.3.2.2.1) account for the agreement? If so, model the observer’s choice too. Would I still expect the contrast with material selected another way? Keep a candidate when I can show what follows for the prompt. A rival strengthened by deduction, evidence or a probe may lead me to replace, narrow or reopen the prime hypothesis (§14.3).
+
+If the decision needs a deliberate search across different kinds of explanations, [choose what differences to preserve and how to generate them](https://fpf.tools/B.5.2.1:4). If the next question is what to do, [turn the competing accounts into changes you could make](https://fpf.tools/C.39:4.3). Sometimes the same change works under all of them. If no intervention comes to mind, [start with the next action you want to enable](https://fpf.tools/C.39.INV:4).
 
 #### B.5.2:4.3 - Entry discipline via `U.AbductivePrompt`
 
@@ -103,13 +109,17 @@ Choose the filters for the explanatory question and intended use. Give their gro
 
 **Can two observations settle what each leaves open?** What can you adjust in each model to fit one observation? Would the *same* adjustment have to fit a second? Vary a condition under which the rivals predict different changes. Derive the pairs of readings each allows, then the reports the investigator would receive. If the reports can coincide, exhibit how. Guaranteed separation requires disjoint sets of reports.
 
-For example, suppose the rivals predict known responses `f(x)` and `g(x)`, each up to an arbitrary additive constant fixed throughout a series. Each reading can err by any amount from `−e` to `e`, in any combination. There are no other constraints. A single reading fits either account. For a series, subtract `f(x)` from each reading at its setting `x`. One constant fits exactly when the largest and smallest residuals differ by at most `2e`. Their midpoint then works. Repeat for `g`. If neither fits, reopen the assumptions.
+**A fixed offset.** Suppose two accounts predict known responses `f(x)` and `g(x)`, each up to an arbitrary additive constant fixed throughout a series. Each reading can err by any amount from `−e` to `e`, in any combination. A single reading fits either account. For a series subtract the predicted value at each setting from the reading. The unknown constant must lie within `e` of every residual. This is possible exactly when the extreme residuals are at most `2e` apart. Their midpoint then works. If neither account fits, reopen the assumptions.
 
-**Which settings should we request?** First check that we can produce both settings in one series with the offset unchanged and receive the signed change at the assumed precision. Subtraction cancels the constant. The two predicted changes differ by the absolute difference between the values of `f − g` at our settings. Each change can err by `2e`. Stop as soon as a feasible pair gives a difference greater than `4e` (§15.1).
+**Which settings should we request?** Choose two settings attainable in one series with the same offset and establish whether the report preserves the signed change at the assumed precision. Subtraction cancels the constant. Each predicted change allows errors up to `2e` either way. The intervals are disjoint exactly when the predictions differ by more than `4e`. Their difference is the change in `f − g`. Stop when a feasible pair clears that margin (§15.1).
 
 If any two settings in an explicit finite menu can be combined, keep the smallest and largest values seen and their settings in one pass. Their final spread is `D`. For a monotone difference on a closed interval use its endpoints if attainable. To exclude separation, an upper bound of `4e` on the spread suffices. A search cut short without such a bound may leave the question open.
 
 If `D ≤ 4e`, add the midpoint of those extremes to `g`. These curves differ by at most `2e` everywhere. At every setting their halfway reading fits both. Even choosing each new setting from earlier readings cannot guarantee separation. For `0 < D ≤ 4e` a particular change can still fit just one account. Recalculate for a constrained offset, a different error relation or a coarser report.
+
+**Will a later rival still be testable?** For a test on that pair alone, derive the change each rival predicts. With observed change `d`, a prediction `p` fits exactly when `|p − d| ≤ 2e`. Keep the signed change and its conditions or, for an agreed list, [encode which intervals contain it](https://fpf.tools/C.29.1:4.4). For arbitrary real predictions, every two possible changes `d₁ < d₂` are distinguished by `p = d₁ − 2e`, which fits only the first. No finite list of messages will do for a continuous range.
+
+For a test of the whole series, subtract the same reference reading in the series from every reading. Retain all settings, relative readings and measurement conditions, including the reference setting with relative reading zero. Subtract each rival’s predictions at those settings and check the spread of the residuals against `2e`. Subtracting the reference value shifts every residual by the same amount, leaving the spread unchanged. A change between the endpoints alone can hide an incompatible reading in the middle. For a pair where only a range of possible changes survives, a prediction fits throughout when its interval contains the range. It fits nowhere when the two are disjoint. Otherwise identify which possible readings would change the answer. Revisit the comparison if the probe, the warning or the proposed response itself changed what could be observed ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)).
 
 #### B.5.2:4.5 - Abductive Unfolding Structure Block
 
@@ -253,19 +263,11 @@ The evening timing keeps the backup conjecture live. The queue alone cannot rank
 
 Choose two counts attainable together in one series. With a difference of `k` reads, the predicted increases are zero and `qk`. A guarantee requires `qk > 4e`. Maximize the feasible separation if needed. Does the observed change fit either prediction within `2e`? With that margin and assuming one account holds, an increase above `qk/2` selects the second. Applying this to the original spikes still requires comparable conditions.
 
-**What should a successor ask the supplier for?** Who chose the counts, who ran the pair and who used the comparison? If the timing offset can reset arbitrarily between runs, even both readings leave the added delay open. With one offset keep the signed change `d` and the conditions. A new rival predicting change `p` fits exactly when `|p − d| ≤ 2e`. For example, with `e > 0`, changes of `qk` and `qk + 2e` both favour the second account over the first. Only the latter admits `p = qk + 4e`.
+**What should a successor ask the supplier for?** Recover which counts were chosen, who chose them, who ran the pair, which result reached the decision maker and who used the comparison. If the offset can reset freely between runs, even both readings leave the added delay open. With one offset request the signed change `d` and its conditions. For `e > 0`, changes of `qk` and `qk + 2e` both favour the second account over the first with the stated margin. Only the latter admits a new prediction of `qk + 4e`.
 
-**How short a report will do if we choose the rival later?** Suppose the report is our only clue to `d`. Sort the agreed `m ≥ 1` distinct predictions. Those that fit form one block in `[d − 2e, d + 2e]`. Each possible block needs its own mark ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4)).
+For a shared list of predictions use the interval rule in [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) with endpoints `p − 2e` and `p + 2e`. If every `d` in `[a,b]` and no other is possible, a prediction fits throughout if `b − 2e ≤ p ≤ a + 2e`. It fits nowhere if `p < a − 2e` or `p > b + 2e`. For a finite list of possible readings even an interior gap can exclude a prediction. Check the distance to the closest reading.
 
-**How can we read the mark without a table of blocks?** Both sides know the sorted list and `e`. For the window `[x − 2e, x + 2e]`, count the predictions strictly below its left end and those at or below its right end. Call their sum `r(x)`. Send zero for an empty block, otherwise `r(d)`. For a nonempty block the first count is at most `m − 1` and the second at least one. Including zero, `2m` marks suffice.
-
-As the window moves right, neither count falls. When a prediction enters or leaves, at least one count increases. A listed prediction `p` enters at `p − 2e` and stays through `p + 2e`. It therefore fits exactly when `r(p − 2e) ≤ mark ≤ r(p + 2e)`. Find each count by binary search. Compare the cost of maintaining this common list with sending `d`.
-
-Allow **any real prediction** and every difference matters. For `d₁ < d₂`, prediction `d₁ − 2e` fits only the first. No finite codebook covers a continuous range exactly.
-
-**What if the supplier kept only a range?** Suppose every `d` in `[a,b]` and no other is possible. The prediction fits throughout if `b − 2e ≤ p ≤ a + 2e`. It fits nowhere if `p < a − 2e` or `p > b + 2e`. Otherwise the lost reading matters. For a finite set of possible differences, check the nearest to `p`. At least one fits if and only if that distance is at most `2e`. For rounded readings first check the error model.
-
-**How could we have found a different explanation?** Keep even the exact times at both settings. Which part of the delay could move? Suppose the runs share a prefix of reads and we can add individual delays. Under the second account each extra read adds q. For k ≥ 2, move q from the first extra read to the last, if the mechanism allows this. This changes neither endpoint. For the first extra read this rival predicts zero instead of q. This way we can construct a rival before anyone names a particular fault (B.5.QD §5.3).
+**How could we have found a different explanation?** Keep even the exact times at both settings. Which part of the delay could move? Suppose the runs share a prefix of reads and we can add individual delays. Under the second account each extra read adds q. For k ≥ 2, move q from the first extra read to the last, if the mechanism allows this. This changes neither endpoint. For the first extra read this rival predicts zero instead of q. This way we can construct a rival before anyone names a particular fault (B.5.QD §4.2).
 
 Would timing just one more setting help? Suppose stopping after the first extra read preserves the delay up to that point. Compare with the original low setting under the same offset. If `q > 4e` and one account holds, an increase above q/2 identifies uniform delay. For `q ≤ 4e`, the two ranges of possible increases overlap. The earlier guarantee `qk > 4e` can hold while this one fails. If intermediate settings are inaccessible, retaining the old readings more precisely cannot supply that experiment.
 
@@ -289,7 +291,7 @@ A maintenance group models the time needed to process a stream of short and long
 
 The reports could cover different shifts, the matched trials could miss a delay in production, or the submitted mix could have changed. Both reports cover the same daily operating hours. Booking notes say long jobs became more frequent. Try that explanation: three long jobs in eight would give a mean of 5 minutes, and six in eight would give 8 while the class times stayed fixed.
 
-The bookings make the changed mix a live conjecture. Weight each class’s earlier production mean by its later share and sum. Compare that prediction with the later overall mean. This calculation needs an earlier mean for each class with positive later share. Compare the two production means within each class as well. Opposite shifts can cancel. A changed mix and a delay can occur together.
+The bookings keep the conjecture live. Use the actual production shares and class means for the comparison in §4.2. Matched trials alone leave open whether the production times changed.
 
 ### B.5.2:16 - Authoring and Review Guidance
 

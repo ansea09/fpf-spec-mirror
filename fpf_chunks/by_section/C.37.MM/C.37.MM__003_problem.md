@@ -6,12 +6,12 @@ section_id: "C.37.MM:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:2 — Problem"
-line_start: 89089
-line_end: 89092
+line_start: 94324
+line_end: 94327
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -22,5 +22,5 @@ keywords:
 
 ### C.37.MM:2 - Problem
 
-One model can omit a condition another silently assumes. A recipient can also receive all the needed models and still lack the conventions for reading a blank entry, a shared designation or an estimate. Which models, relations and methods must remain available for the recipient's work?
+Agreement on what the models show now can conceal a dependence on how they were produced. One model can omit a condition another assumes. A successor can understand every diagram and still lack the convention for reading a blank entry, a shared designation or an estimate. Which connections must we recover to draw a conclusion, reproduce it or revise the models?
 

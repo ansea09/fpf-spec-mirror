@@ -6,12 +6,12 @@ section_id: "C.40.DC:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__011_rationale.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:10 — Rationale"
-line_start: 97674
-line_end: 97679
+line_start: 105293
+line_end: 105296
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,7 +25,5 @@ keywords:
 
 ### C.40.DC:10 - Rationale
 
-A contribution and its support jointly determine what a proposed change means. A course without representative practice, a model without permitted data, or a provider without a usable interface can be a relevant ingredient without being a way to obtain the contribution.
-
-Finite changes and stage-specific baselines make hidden burden visible. They let a receiver retain a useful possibility while identifying the condition that prevents a stronger claim, and they prevent a gain at one stage from being counted again in every later step.
+The contribution and its support determine what the proposal changes. Holding one fixed and varying the other reveals both hidden alternatives and hidden costs. Using the actual starting point of each step keeps earlier changes visible.
 

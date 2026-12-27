@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TU.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
-line_start: 52145
-line_end: 52348
+line_start: 54349
+line_end: 54556
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -80,25 +80,29 @@ Make an unfamiliar expression operative at the point of difficulty. Determine th
 
 Connect each consequential object and condition to the selected case. Some are supplied by observation or design; some are assumptions of the model; others belong to the theory's mathematical construction. Keep their roles clear where they affect the conclusion.
 
-Work back from what the recipient must do. A planner choosing a combination of jobs needs to know which fit together and which must be performed whole. To exclude a target, a bound over a larger set covering every permitted plan can suffice (:5.3). For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish that correspondence.
+Work back from what the recipient must do. Which proposals are eligible? Which interactions, permissions and limits determine that? For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish the correspondence.
 
-Compose the operations. Does each output supply the next input? An integrator needs a function of its integration variable. A formula that still needs a path or parameter value leaves that input open.
+Follow the operations forward. For every input find what supplies it, when and in what form. Where two operations draw on one input, follow what remains after the first use and what both would require together. A rule for combining operations can require separately supplied inputs (§5.1).
 
-**What can I now build?** What is missing? Can you supply it or do the rules prevent the construction? If an operation is forbidden, is it essential to the result or only to this way of getting it? Try the same operation on an object for which the theory allows it. For example, if you cannot copy the input, could you copy an intermediate result? Work back from both later uses to determine what that result must distinguish (:5.1). Check that the new sequence supplies everything the question requires.
+**Does the theory rule out the result or just this construction?** Find what the missing operation would change. If the starting materials have a property that each allowed construction rule preserves, every finite construction from them has it. To exclude a result by this argument, show why every acceptable realization would lack that property. Include all permitted ways to combine the materials.
 
-A.15.9 helps obtain a missing contribution. C.39 helps develop a way when none is known.
+If only the answers matter, work back from all their uses. Can an early operation consume the scarce input once and leave a reusable result? For exact answers from that result alone, hold it fixed and vary the input. Every requested answer must stay fixed. When this holds and the lookup can be implemented, assign the common answers to each attainable result ([B.5.RR §4.3](https://fpf.tools/B.5.RR:4.3)). Establish separately how to produce that result from the available input.
+
+A.15.9 helps obtain a missing contribution. To invent an operation that can break a proved restriction, start from what keeps the property unchanged ([C.39.INV §4.4.1](https://fpf.tools/C.39.INV:4.4.1)).
 
 #### B.5.TU:4.4 - Obtain and inspect a consequence
 
-Work the selected case far enough to answer the question or expose the gap. Use direct reasoning, a construction, a small computation or an available tool according to the work. Recover the step that makes the consequence follow and the premises it uses.
+Derive the consequence under the theory’s conditions. For a claim about every permitted variation, leave the variation arbitrary and show how its contribution enters the result. A favourable comparison along one chosen direction can leave a better alternative elsewhere.
 
 When computation is involved, interpret its inputs, operations and output. C.29.2 supplies a missing computational formulation; C.29.3 supplies the connection to the system performing it. A successful execution can help locate expression or implementation errors. The argument for what the computation establishes remains tied to the chosen formulation.
 
-Compare with a simple consequence you can inspect when that comparison can reveal an error: a limiting case, a preserved quantity, an input count, a dimensional relation or a small enumeration. Select the relevant comparison; its purpose is to expose a possible failure in this application.
+When a calculation might have been implemented incorrectly, derive a consequence independently from a preserved quantity, a limit or the units. Use it where a disagreement would expose the suspected error. Agreement has only the reach of the comparison.
 
 #### B.5.TU:4.5 - Apply the answer to the question
 
-Read the answer back in the terms of the intended use. If it gives a construction, determine whether the required inputs and operations are available. If it gives a bound, use the exclusion or allowance that bound supports. If it gives a physical prediction, identify the model and operating conditions under which that prediction concerns the system.
+Read the answer back in the terms of the intended use. For a construction, establish that the required inputs and operations are available. For a physical prediction, determine under which operating conditions the model applies.
+
+For a maximum, a valid upper bound over a wider range still holds for all eligible choices. If the allowed values are discrete, tighten the bound to the greatest allowed value at or below it when one exists. A feasible choice reaching the bound proves optimality. A target above it is excluded even if the calculation produced no usable choice (§5.3).
 
 Examine the correspondence at the point where it could change the action. Does a feasible mathematical answer violate a receiving condition? Could two cases treated alike by the formulation require different actions? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
 

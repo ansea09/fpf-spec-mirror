@@ -6,12 +6,12 @@ section_id: "C.40.OD:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__010_consequences.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:9 — Consequences"
-line_start: 98724
-line_end: 98729
+line_start: 106364
+line_end: 106367
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -24,7 +24,5 @@ keywords:
 
 ### C.40.OD:9 - Consequences
 
-The undertaking becomes constructible and revisable across disciplines. The practitioner can locate an unavailable contribution, compare provision and change a failed connection without restarting everything. Development can continue after a bounded success without requiring the same office, provider or project forever.
-
-The Method costs effort in recovering relations and comparing whole configurations. It does not remove professional knowledge, supply missing authority or guarantee cultural uptake. Use an account sufficient for the consequential choices and deepen it where missing structure would change action.
+A practitioner can locate a missing contribution, compare ways of supplying it and revise a connection while preserving independent work. Recovering these dependencies takes time. Describe them as far as choices about the work require.
 

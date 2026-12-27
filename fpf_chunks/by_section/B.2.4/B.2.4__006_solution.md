@@ -6,12 +6,12 @@ section_id: "B.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:4 — Solution"
-line_start: 47531
-line_end: 47577
+line_start: 49233
+line_end: 49283
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,7 +72,11 @@ Perform B.2:4.2's ordinary existing-whole comparison for the named receiving cla
 
 Who diagnosed the failure, chose the revision and put it to work? To test the team's choice, retain the evidence without giving away the supplier's answer (A.2.2:2.1). To judge improvement, establish the earlier ability too (C.40.JD:4.3). A team might still need permission to install a rule it can devise. To decide which permissions to secure before knowing the next requirement, use C.40:4.2.3.
 
-If the same holder with a different allocation or better coordination suffices, finish the comparison here. Better measurement, a clearer account of the flow or a new MethodDescription may even leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. A promise without that help needs its own grounds.
+**Can separate abilities support a joint promise?** Start with the results that can be required together. For each, find what would count as delivery and who is entitled to use it. Which contributions could one performance supply to several recipients on those terms? Count it once wherever the same performance and result suffice. Keep separate demands where the content, timing or permission differs in a way that requires another performance.
+
+Work back to the time and means needed by the remaining contributions. If even their least joint demand exceeds the available capacity in a required interval, that arrangement fails. A total below capacity may still hide a conflict. Show how the contributions fit the actual windows, dependencies and commitments ([B.1.6](https://fpf.tools/B.1.6)). If future requests determine what can be shared, find a preparation possible before those requests are known that will support one rule for responding to all allowed combinations on the information available at each decision ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Report incompatible demands as soon as the proposals reveal them, while the participants can still change what they promise.
+
+If a different allocation or better coordination lets the same holder meet the requirement within its identity rule, finish the comparison here. Better measurement, a clearer account of the flow or a new MethodDescription may leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. For a promise without that help, [go back to the first contribution that would be missing](https://fpf.tools/C.46:4.2).
 
 #### B.2.4:4.4 - When B.2.4 Requires B.2
 

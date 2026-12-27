@@ -6,12 +6,12 @@ section_id: "C.40.RQ:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:2 — Problem"
-line_start: 98211
-line_end: 98218
+line_start: 105853
+line_end: 105856
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -24,9 +24,5 @@ keywords:
 
 ### C.40.RQ:2 - Problem
 
-Practitioners can respond to change too broadly or too narrowly. They repeat every assessment because a source version changed, or merely replace a link while the supported use has narrowed. They discard an independent manual route when one AI configuration loses permission, or carry an old whole-use estimate into a smaller data class.
-
-Another error rewrites the past. A revised opportunity description makes a previous recommendation seem different from what was delivered. A later step is treated as implemented because it was retained in a path. A missed observation is interpreted as evidence that nothing changed.
-
-The practitioner needs a local account of what changed, what depended on it, what is now supported, and who must act on the resulting question.
+A withdrawn premise can leave the answer intact for a different reason. Conversely, a result can remain true and lose its use because the recipient can no longer act on it. How do we find the claims and decisions that have to change, including those that depended on an unspoken assumption?
 

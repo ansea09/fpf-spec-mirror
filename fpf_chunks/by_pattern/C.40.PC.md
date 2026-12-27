@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.PC.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
-line_start: 97253
-line_end: 97451
+line_start: 104870
+line_end: 105068
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -33,21 +33,15 @@ keywords:
 
 ### C.40.PC:1 - Problem Frame
 
-**Use this when** a development lead names an attractive niche, technology, course, service, or provider promise, but the receiving use and the reason to change it remain unclear. Someone may say “we need AI,” “become a leader,” or “offer faster analysis” without identifying whose result is unsatisfactory, what difference matters, or what could be supplied.
+**Use this when** you have a proposal but cannot say whose work would improve, why the change would matter or what you could offer. You may be the eventual user yourself.
 
-Recover from the receiver's account or adequate existing evidence what is missing or foregone in one bounded use. Relate that problem to a proposed contribution and an inspectable acceptance expectation. The first useful result is a supported worthwhile problem or an unconfirmed problem hypothesis, together with the proposed contribution, its material limits and, when needed, a question that could confirm, narrow or reject it.
+Identify the result someone is missing, why it matters and what another contribution could change. Show how the recipient would recognise that contribution. You may find a problem worth tackling, a question to put to the recipient or grounds to drop the proposal. Who would have to develop a new ability? That can be someone other than the supplier or the eventual user.
 
-The subject that might develop and the receiver of its later contribution can differ. A person may explore their own future Work without an adviser; an organization may investigate a contribution for a client; a research programme may seek an epistemic contribution rather than a commercial offer.
-
-**Ordinary non-use boundary.** Reuse an adequate problem/contribution account when its receiving use, evidence, protections, and horizon remain current. Proceed to `C.40.DC` if only the way of obtaining that contribution is missing. Use an applicable problem-structuring Method when a bounded decision-support inquiry needs materially different problem formulations. This pattern does not establish a commitment, choose a direction, or justify intervention by itself.
+**When to start elsewhere.** Reuse a current account if it still covers the use, evidence, protections and horizon. Use C.40.DC to find ways to provide an agreed contribution. Use [problem structuring](https://fpf.tools/PSDA.1:4.2) to develop competing formulations for a decision.
 
 ### C.40.PC:2 - Problem
 
-A niche, a worthwhile problem, and a proposed contribution answer different questions. A niche is a possible fit between a contribution and a use. The problem explains why an inadequate or foregone result matters there. The contribution says what could be supplied and how the receiver would recognize it.
-
-If these are collapsed, a supplier's enthusiasm is treated as demand, a proposed offer as a commitment, and a useful intermediate result as a promise of benefit. “Recover missing evidence” is read as “approve faster,” although neither the time saving nor the approval is established. Alternatively, a practitioner rejects a useful problem merely because no feasible way to address it is known yet.
-
-The needed move is to make the value and contribution claims separately inspectable, preserving uncertainty without losing a worthwhile next question.
+A niche is a possible fit between a contribution and a use. The problem explains why a missing result matters there. An offer identifies what someone could supply. We can mistake enthusiasm for a product for evidence of demand. We can also dismiss a genuine problem because we see no way to solve it yet.
 
 ### C.40.PC:3 - Forces
 
@@ -62,68 +56,70 @@ The needed move is to make the value and contribution claims separately inspecta
 
 ### C.40.PC:4 - Solution
 
-Write a small, source-qualified account of why a change could be worth pursuing and what contribution would answer it. Keep a supported problem, an open hypothesis, and a rejected lead visibly different.
+*What would happen without the offer? → Whose work could change, and at which step? → Who would have to learn to do what? → What would have to reach the user by then? → What could they establish on receipt? → What else would it take to obtain the benefit? → Has the offer shown us a different problem?*
 
 #### C.40.PC:4.1 - Recover the receiver's situation
 
-Name the subject of the proposed change, the prospective receiver, the later Work or use, the horizon, and the relevant conditions. Ask what result is currently inadequate or unavailable, what happens if nothing changes, and which evidence or participant account supports that description.
+Find a piece of work that prompted the request or might benefit from the proposal. What was possible there, with the help actually available? Include the cost of coping, delays, refusals and work that never started. Records of completed work can leave all four out. Ask the people who could have started it and look for the decision or condition that stopped them. Could they [raise the obstacle without first satisfying the disputed condition](https://fpf.tools/IS.6:4.1)?
 
-Use qualified evidence about actual Work or receiving demand when it exists. A receiver's report can establish their stated concern; its causal explanation, scale, representativeness, and effects on others may still need qualification. To infer organization-wide demand from one receiver's preference, establish why it represents the organization.
+Who or what is to change? Who would supply the result, and who would use it later, for what purpose and over what period? Even when one person does all three jobs, ask what they could do on the next occasion with the help then available. Suppose a replacement supplied the same result today. Would anything still be missing? If a particular person, team or system must acquire an ability, find the later work that calls for it and what they must then do for themselves (§5.1).
 
-If the inquiry cannot yet identify a receiving situation, use C.40.OI or C.40.NU to recover a worthwhile next question. When usable material and an available operation permit a revealing local change, their C.40 entry lets that inquiry proceed before its future application is settled. A use suggested by the result is then a problem hypothesis to examine here. Keep an unknown receiver explicit; do not invent a customer to complete the account.
+A report establishes the concern expressed. To attribute it to a wider group, identify whom the report covers and what could differ for those left out. To establish a cause, compare what the competing explanations predict ([C.40.OI §4.6](https://fpf.tools/C.40.OI:4.6)).
+
+If you have an effect but no likely recipient, look for another use (C.40.NU). If you have only material you can change, try a variation (C.40). Bring back [a possible use](https://fpf.tools/C.40.OI:4.2) as a hypothesis and [decide how far to investigate](https://fpf.tools/C.40.OI:4.6).
 
 #### C.40.PC:4.2 - Separate the problem from the proposed answer
 
-Describe the missing or inadequate result without building in one technology, provider, training programme, or staffing answer. Then state the proposed contribution separately.
+Remove the supplier and the proposed means from the request. Which result would still be due or worth obtaining? Follow the recipient’s current way of working to where they first lose that result or incur the burden in question. If the work never begins, include the conditions of entry.
 
-For example:
+Now suppose someone else supplied just enough at that point for the work to continue. What would the recipient do with it? Could a different supplier or method make the same step possible? State what the recipient must be able to do in either case. If the inputs differ, keep each with the conditions that make it usable. Where a particular means matters in its own right, recover the obligation or valued consequence that requires it.
 
-- **Problem:** an acceptance engineer cannot recover which submitted claims lack a sufficient evidence basis before the handoff review.
-- **Proposed contribution:** an inspectable claim-to-evidence account that identifies supported claims, missing premises, and qualification limits in the permitted source set.
-- **Acceptance expectation:** the reviewer can account for the submitted claims covered by the order, trace support where it exists, and identify missing or inadequate support under the review criteria.
-
-Faster approval is a different benefit claim; automatic approval is a different contribution and authority question. Preserve those differences if they become live rather than silently extending the proposal.
-
-Retain rival problem formulations separately when they change the subject, boundary, evidence, intervention family or affected interests, and make those differences explicit. If the grounds do not yet support a formulation, identify what is missing. Use A.15.9 to decide whether to seek help with that part. A change of wording that leaves those consequences identical does not create another worthwhile problem.
+Ask those affected what each account leaves out. Vary whose work has to change, which part of it and how far ahead the result must hold. Where would the accounts first differ over whose interests count, whose later ability matters, what evidence would settle the matter or which actions could help? Keep that difference even if the same action would do for now. A later request may separate the accounts. If only the wording differs, one inquiry can serve both. Where the evidence leaves a material difference open, say what would resolve it or whose judgement is needed ([PSDA.1 §4.4](https://fpf.tools/PSDA.1:4.4)).
 
 #### C.40.PC:4.3 - Establish what makes the problem worthwhile
 
-Ask who is affected, why the missing result matters, at what scale and horizon, and under what burdens and protections addressing it could be worth pursuing. Include material contrary evidence and consequences for affected people or Systems, not only the proposed beneficiary.
+Compare what would happen over the same period if the problem persisted and if the missing result became available. Include what people could do instead and whose work would be displaced. Who gains, who bears the burden and which protections must hold in either case? Trace the difference to a consequence the people concerned value or a requirement that binds them.
 
-Use the domain practice that owns each relied-on claim. A human capability need requires representative later-Work evidence about the person and the permitted support; a service failure belongs with the relevant operations and domain evidence; safety, access, finance, legal, and other specialist claims retain their own qualification. Use `C.40.OC` when the value account relies on unclear or incompatible characteristics.
+What would reverse that judgement? Start with the most favourable credible account of continuing as before. If the benefit depends on how often a difficulty occurs or how many people face it, recover the population at risk before selection and the evidence for the rate. What would leave the recipient just as well off? When gains and costs add on a common scale, hold the service fixed. From the gain over continuing as before, subtract all additional costs except the price in question, counting each effect once. With everything else fixed as the price varies, the remainder is the break-even price. Recalculate if a different price would change the terms or the work (§5.2). A negative remainder rules out breaking even at any nonnegative price. Keep separate constraints where trade-offs are inadmissible. Use C.40.OC when the comparison itself needs work.
 
-Return the strongest supported statement:
+Obtain evidence from the relevant practice. For a capability claim include work representative of the later demands and permitted help. For a service claim include the conditions of operation. A judgement about one recipient can stand even when a claim about the wider population remains open. Seek contrary evidence from those who would bear the costs or lose an option. Check each disputed claim with the practice that can establish it.
+
+How far do those grounds reach?
 
 - a worthwhile problem for this receiving use under stated conditions;
 - an attributed or contested value claim requiring a named resolution;
 - an unconfirmed problem hypothesis with the confirming question; or
 - rejection or revision where the evidence rules out the proposed value at this scale. Inquiry can stop with value still unknown if no further work is justified.
 
-A receiver's desire alone does not defeat a binding protection. Conversely, missing feasibility does not disprove the problem: retain the worthwhile problem and name the unresolved way of addressing it. For a comparative claim such as “worth the transition cost,” obtain the comparison rather than treating this inquiry as its proof.
+A binding protection can rule out the offer. Keep any independently supported problem. To recommend paying for a transition, compare actual ways of obtaining the result, including the transition itself (C.11.CRC).
 
 #### C.40.PC:4.4 - State the proposed contribution and its acceptance expectation
 
-Say what could be supplied, for which receiving use, under what conditions, with what exclusions, and what the receiver could inspect to determine whether that contribution was supplied as proposed. Keep the proposed result, the acceptance criterion, and any acceptance separate.
+**Work back from use to delivery.** Start at the deadline for the receiving result. Work back through the time needed to act, obtain permission and check the contribution, allowing for any overlap. Recover the content and quality the step needs. Name who would supply which part, by when, under what conditions and with what exclusions.
 
-Use [A.2.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when a promise's content must be identified or relied on. Read an existing provider promise from its source; mark a newly constructed promise as proposed. Neither description establishes a provider commitment, capability, access, provision, fulfilment, or achieved benefit.
+**Work back from delivery to evidence.** Could two deliveries look alike to the recipient while only one meets the proposed terms? Take a requirement on which they differ. Identify what the recipient could inspect, obtain from another party or try in time to tell them apart. If that is impossible, narrow the proposed assurance or leave the gap visible. If the recipient inspects only a sample, which failures could remain outside it? A guaranteed verdict needs grounds for ruling those out too. Check all the requirements together. If one observation can prevent another, design [one feasible way to obtain the evidence](https://fpf.tools/C.28.IE:4.3) (§5.1). Actual acceptance remains a separate decision.
 
-A research contribution can be a criticism, a discriminating experiment, a reproducible comparison or a clarification. Specify the claim the inquiry should settle and what would count as evidence for it. A single admissible occurrence can establish possibility or disprove a claim with no exceptions. To establish how often something occurs, or that it holds throughout a class, use evidence that bears on that claim. The research result can be useful in its own right.
+Use [A.2.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when relying on a promise. Read [what the provider offers](https://fpf.tools/A.2.3:4.1) from its source and label a proposal of your own accordingly. Establish separately who has committed, who can do the work and obtain access, [what was delivered and how it was evaluated](https://fpf.tools/A.2.3:4.3). Even fulfilment leaves the benefit to be established.
+
+A research contribution can be a criticism, a discriminating experiment, a reproducible comparison or a clarification. Specify the claim the inquiry should settle and what would count as evidence for it. A single admissible occurrence can establish possibility or disprove a claim with no exceptions. For frequency, recover the population and how cases entered the observations. For a general claim, derive it from what holds throughout the class or show why any exception would appear in the material examined. The research result can be useful in its own right (§5.3).
 
 #### C.40.PC:4.5 - Link the contribution to the problem without assuming success
 
-Explain why the proposed result could address the missing receiving result. Mark that connection as supported, conditional, disputed, or hypothetical according to its evidence. Identify what a plausible contrary answer would change.
+Suppose the proposed contribution arrived as promised, leaving the recipient’s other conditions unchanged. Carry the work forward. Which difficulty disappears? At the first remaining obstacle, find what else could remove it. Then try that other contribution alone.
 
-Suppose the contribution were available now. What difficulty would disappear? What would persist? Try supplying a rival contribution instead. Pursue differences worth resolving. “If the approver were available now, which claims would the reviewer still need to trace? Once traced, what decision would still have to wait for authority?” These questions let both problems surface. “Would you like better AI?” leaves both open.
+If the work succeeds with both but fails with either alone, the proposal and its complement are jointly needed for this approach. If one or both suffice alone, compare each sufficient arrangement with continuing as before and with the other sufficient arrangements. Including both may add cost or interfere with the work. If even the combination falls short, keep track of any gain it makes. What still stands in the way? If it makes no difference, revisit the proposed connection. A different way of working could avoid the dependence altogether (§5.1).
+
+Where the explanations predict different events, ask about the first such event or examine its record. Where they agree, that observation cannot choose between them. Mark what the evidence supports and what remains conditional, disputed or hypothetical. [C.39.INV §4.1](https://fpf.tools/C.39.INV:4.1) develops the substitution when you need to construct another means.
+
+**What did trying the offer make visible?** Trace a newly possible action or a remaining obstruction to the work it would change. Ask who would value that change even if someone achieved it by other means. Set the offer aside and [form the new question](https://fpf.tools/C.40.CD:4.2). Would answering it change what counts as a satisfactory delivery? If so, try the earlier proposals against the revised requirement, including ways you set aside (§§4.2–4.4). A promising use can justify asking the recipient. It gives you no authority to change the order (§5.1).
 
 Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
 
 #### C.40.PC:4.6 - Return the account at the strength it supports
 
-Ordinary prose is enough when the receiver can recover the situation, worthwhile difference or hypothesis, contribution, acceptance expectation, evidence limits and any next question needed by the use. For example:
+State whose work would change, what the recipient lacks, why it matters and what they could check. Include the limits of the evidence, protected conditions and any question on which the recommendation turns. What would you do differently for each answer? A test can remove a doubt about delivery while leaving the decision to pursue the idea open.
 
-> The case's acceptance engineer reports that unsupported claims cannot be recovered reliably from the incoming package, and the stipulated review records support that concern. We propose a source-traceable claim-to-evidence account, not approval; the next question is whether the available records and review criteria cover a representative package without breaching confidentiality.
-
-Use `C.40.DC` when the contribution premise is adequate and materially different directions need construction. Return to `C.40.NU` when the lead must change. When the assignment is to formulate a problem or decide whether this lead merits attention, a problem hypothesis or a reason to close the lead can complete it. If an adequate direction already exists, proceed to the missing reachability, comparison, or advising result; no mandatory cycle through earlier PatternIDs follows.
+A hypothesis or reason to close a lead may settle the request. For a different lead use C.40.NU. To find ways to supply a contribution use C.40.DC. If a direction already exists, address the outstanding question about feasibility, comparison or advice.
 
 Reopen the affected problem or contribution under `C.40.RQ` when the receiving use, value evidence, acceptance expectation, source, horizon, or protected condition changes. A narrower permitted source set can narrow one proposed contribution while leaving the receiver's problem and another direction intact.
 
@@ -135,21 +131,27 @@ Suppose an engineering services unit has ninety days for its inquiry. The accept
 
 The initial offer was to use a model for long records. For one class of package, can the reviewer identify the claims under review, their support and any missing grounds? A limited review can identify the subset it covers. An index compiled by hand and retrieval assistance could both help.
 
-No result yet establishes faster approval or representative model accuracy. The first useful return preserves the worthwhile qualification problem while marking the processing route as conditional on purpose-specific access and evaluation. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible; the original representative-use claim remains unsupported.
+Suppose the reviewer can follow a claim only when they have both the test number and permission to read the corresponding report. Neither is available. The manual index would give them the number. The permission alone would leave them unable to find the report. For these packages, supplying both lets the reviewer reach the report (§4.5). The reviewer still has to establish what the test supports. If the supplier proposes to remove the number as soon as the link opens, can the reviewer still show an independent assessor which report was used (§4.4)?
 
-A rival lead concerns shift exceptions and the next authorized handoff action. That is a different receiving problem, not a second implementation of the same qualification account. The two remain distinct for later direction construction.
+Suppose the approver came at once. The reviewer would still lack the report. Supply both the index and access instead. An absent approver could still delay the decision, even after a sound review. Check when the last missing evidence reached the reviewer and when someone with authority could act. If approval must also come sooner, find which wait could still defeat that aim. Authority to grant approval remains a separate matter.
+
+During a trial, the next shift uses the index to pick up an unfinished case. Does the next reviewer need to reconstruct the grounds after the link expires? Ask before commissioning faster retrieval. If reconstruction is required, try the manual index again with a stable reference and authorised later access (§4.5). If the unit also wants its reviewers to spot omissions themselves, a supplier who flags every gap may satisfy the immediate request. To test the additional claim, let a reviewer try a fresh package with the usual records before anyone points out a gap (§4.1).
+
+No result yet establishes faster approval or representative model accuracy. Using the model still calls for access and evaluation for this purpose. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible. The original representative-use claim remains unsupported.
+
+Choosing who may act on a shift exception poses a further problem. Even perfect reconstruction of the grounds could leave the next shift without that authority (§4.2). Keep the two questions separate when [looking for ways to provide the contribution](https://fpf.tools/C.40.DC:4.1).
 
 #### C.40.PC:5.2 - Receiver inquiry rejects a supplier lead
 
 A supplier offers a dashboard to a small unit as an “AI transformation.” In this constructed case, the unit's current result meets its acceptance needs, its receivers identify no consequential unmet result at the proposed scale, and the proposal adds review burden. No independent protected or foregone-result concern is established.
 
-The inquiry rejects this lead for the current use. It does not claim that the technology is universally useless. Retaining the idea for a different receiving question would require that question and a retention reason, not relabelling the rejected proposal as a worthwhile opportunity.
+With no additional benefit on the stated terms, even a free dashboard leaves the unit worse off by the extra review burden (§4.3). The inquiry rejects this lead for the current use. It does not claim that the technology is universally useless. Keeping the idea for a different use requires a reason to pursue that question.
 
 #### C.40.PC:5.3 - A research problem remains a hypothesis
 
 A research group suspects that an evaluation loses important failure cases when several task types are pooled. The proposed contribution is a reproducible comparison between the pooled and separated analyses, with explicit limits on what any difference would establish.
 
-First establish what the group wants to know. If it needs a conclusion for this dataset, return the two analyses and explain whether pooling changed that conclusion. If the separated analysis reproducibly reveals an important failure that pooling concealed on an admissible dataset, that dataset establishes that such a loss is possible. A change in the numerical summaries alone can leave every important failure visible. Agreement on that dataset leaves the possibility open elsewhere. A claim about how often the loss occurs needs evidence about the population of datasets. If the requested comparison answers the group's question, the work can end there. The group can choose a further inquiry when its answer would matter.
+First establish what the group wants to know (§4.4). If it needs a conclusion for this dataset, return the two analyses and explain whether pooling changed that conclusion. If the separated analysis reproducibly reveals an important failure that pooling concealed on an admissible dataset, that dataset establishes that such a loss is possible. A change in the numerical summaries alone can leave every important failure visible. Agreement on that dataset leaves the possibility open elsewhere. A claim about how often the loss occurs needs evidence about the population of datasets. If the requested comparison answers the group's question, the work can end there. The group can choose a further inquiry when its answer would matter.
 
 ### C.40.PC:6 - Bias-Annotation
 
@@ -187,25 +189,23 @@ A conforming problem/contribution account:
 
 ### C.40.PC:9 - Consequences
 
-The practitioner can distinguish what might be worth addressing from what could be supplied. A useful hypothesis can survive without invented evidence, and a supplier lead can be rejected before it consumes a development programme or procurement budget. Later direction construction has an inspectable premise rather than a slogan.
-
-The cost is receiver and evidence inquiry. Different people may value the proposed change differently, and the available evidence may justify only a narrower problem or an unanswered question. This pattern makes those limits visible; it does not settle domain truth, comparative value, or authority by naming an opportunity.
+A problem worth addressing can survive the failure of a proposal. A supplier can also stop before investing in a solution to a problem the recipient does not have. Investigating the work and the competing claims takes time. The evidence may support only a narrower offer.
 
 ### C.40.PC:10 - Rationale
 
-Separating problem, proposed contribution, and acceptance expectation lets each be challenged without discarding the others. A receiving difficulty can remain valid when one delivery route fails. A contribution can be precisely described while its worth remains hypothetical. The distinction prevents both premature commitment and premature rejection.
-
-An explicit confirming question gives provisional value a practical use. It says what the next answer would change instead of treating uncertainty as either permission to promise or a reason for indefinite research.
+The step at which a contribution would be used connects the recipient’s difficulty with the supplier’s proposal. Working back from the step tells us what to ask for. Following it forward exposes the conditions on which the eventual gain still depends.
 
 ### C.40.PC:11 - SoTA-Echoing
 
 **Practice question.** How can a promising lead become a worthwhile receiving problem and proposed contribution without importing the supplier's preferred solution or overstating benefit?
 
-**Best-known line for this use.** Combine receiver-grounded problem inquiry with an explicit problem/contribution distinction. [ISO 56007:2023](https://www.iso.org/standard/75068.html) supplies the bounded opportunity/concept front-end before solution development. Problem-structuring Methods supply materially different formulations and their evidence consequences; A.2.3 supplies promise-content identity without conflating commitment and fulfilment. This pattern **adapts** those contributions in `:4.1`–`:4.6` to one prospective development contribution and its confirming return. Domain evidence, rather than the source combination, supports the worth claim.
+**When can we work from the brief?** If the user has established the need, can recognise a suitable delivery and still wants it on the proposed terms, use that account. Otherwise **adapt** [ISO 56007:2023, §§4.1–4.3](https://www.iso.org/standard/75068.html). Start from either an idea or an opportunity. Use a test to reduce uncertainty, then decide whether to pursue, revise or set the idea aside (§§4.1, 4.6). The guidance concerns selection for further development. A promising test can leave the user’s need open.
 
-**When to look beyond an offer.** A brief built around an offer can suffice when the recipient has established the need and how to recognise a suitable result. Otherwise find out what the recipient cannot yet do. Helping an engineer check claims leaves approval delays and shift handover open (§5.1). For competing values that change the choice, use an appropriate decision method.
+**Whose problem could we miss?** We **adapt** the treatment of conflicting perspectives in [Mingers and Rosenhead, *Problem structuring methods in action* (2004)](https://www.sciencedirect.com/science/article/pii/S0377221703000560). In §4.2 ask where those accounts would lead to different action. When values themselves remain in dispute, take the alternatives into a decision inquiry. A test of delivery cannot resolve that dispute.
 
-**Source roles and limits.** ISO supplies normative scope, problem-structuring Methods supply formulation guidance, and A.2.3 supplies semantic distinctions. None establishes this receiver's need, a causal benefit, professional authority, or the empirical effectiveness of this cross-holder inquiry. A commercial promise is one possible use, not the template for every epistemic or community contribution.
+**Can the offer change the brief?** We **adapt** the return from a tentative design to the problem in [Dorst and Cross (2001), §3, Fig. 5](https://sites.cc.gatech.edu/classes/AY2018/cs8803cc_spring/research_papers/Dorst_Cross2001.pdf#page=11) and its extension to the brief and later projects in [*Co-evolution and emergence in design* (2019), §§2–3](https://www.sciencedirect.com/science/article/pii/S0142694X19300614). Those observations and arguments warrant looking again. They cannot show that this user values the new possibility.
+
+**What would count as success?** We **adopt** the separation of promise content, delivery and evaluation in [A.2.3 §4.3](https://fpf.tools/A.2.3:4.3). Our additional move is to replace the supplier while preserving the delivery, then supply each missing condition in turn (§§4.1, 4.5). This can expose a requirement on who develops an ability and a separate obstacle to benefit (§5.1). It costs another comparison where the distinction matters. It warrants a revised question even before anyone makes a promise. Actual effects still need evidence from the work.
 
 **Reopen.** Reopen the affected move if current practice supplies a better low-burden way to expose false need, overpromised benefit, or consequential missing participants while preserving a usable first return; or if a relied-on source changes the problem, value, or promise boundary.
 

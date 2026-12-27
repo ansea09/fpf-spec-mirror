@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.P.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
-line_start: 55670
-line_end: 56194
+line_start: 57961
+line_end: 58487
 dependencies:
   - "A.10"
   - "A.15"
@@ -232,9 +232,11 @@ Recover the source expression and the selected episteme. Add the publication occ
 
 **What did “checked against the original” establish?** Start with the premise the recipient needs. What could still be wrong if the reported check succeeded? Recover the actual comparison (A.10 §§4.2–4.3). Whose choices determined the inputs and rule? Who implemented the rule and who ran the comparison (A.15 §4)? From the inputs and operations, did the check cover signs, interpreted quantities or claims? To credit a decision, find what the decision maker used (A.10 §4.6). State just the check you can establish.
 
+**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Where answers diverge, work back from the boundary between decisions to a question the source can settle. For a threshold on a difference, hold the known term fixed and solve the inequality for the missing term. Asking which side it falls on can suffice. If every reading warrants the same action, the ambiguity can remain open for that choice. Reporting the original value or explaining a past choice may still require a return to the source.
+
 For example, suppose a planner schedules a pump inspection when the pressure rise is below 3 bar. A service verified that “4 bar” in an export matches the entry in the pump report. What does the column heading say? Take the pressures as exact for now. If 4 bar was the rise, this rule gives no reason to schedule. If it was the outlet pressure, recover the inlet reading for the same operating point, scale and pressure reference. A 2 bar inlet gives a rise of 2 bar, so the rule calls for inspection. Even if you lose the inlet figure, knowing whether it exceeded 1 bar suffices since `4 − p < 3` exactly when `p > 1` for pressures in bar. To explain a scheduled inspection, establish which result the planner used. For uncertain readings, check which errors affect the rise (C.16.IR §4.3). A new reading under different conditions may answer a new scheduling question.
 
-Back in your own text, follow the unresolved premise to the nearest source that preserved the needed distinction. If the recipient cannot recover it there, identify another way to establish it or limit the conclusion (C.2.1 §§4.0.4, 4.0.11). When the task was only to check the transcription, the match can finish it.
+Follow the unresolved premise to the nearest source that preserved the needed distinction. If the recipient cannot recover it there, seek another observation, derivation or bound applying to the same conditions, or limit the conclusion ([C.2.1 §4.0.4](https://fpf.tools/C.2.1:4.0.4)). When the task was only to check the transcription, the match can finish it.
 
 Reserve `source-return` for going back from a derivative to a named source, for example after a dispute, loss of detail, change in source validity or request for stronger use. In the forward direction name the relation or `source-to-use path`. Treat `source-use` as a cue. Call an endpoint `value` only for a declared value slot. Name a rule-bearing ClaimGraph when later comparison or reuse depends on that rule's identity.
 

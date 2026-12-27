@@ -6,12 +6,12 @@ section_id: "B.5.EA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:7 — Conformance Checklist"
-line_start: 49881
-line_end: 49888
+line_start: 51691
+line_end: 51698
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -25,7 +25,7 @@ keywords:
 
 - A participant can return to the experience or identify the limit of that return.
 - The participant can use or correct the expression. Corrections that change the intended use remain recoverable.
-- For a completed articulation, the intended recipient can recover the distinction and how it bears on a question, interpretation or possible action. If the result is still a cue or a better located question, identify what is understood and what remains open.
+- If someone else will use the distinction, they can recover it and how it bears on a question, interpretation or possible action. If the result is still a cue or a better located question, identify what is understood and what remains open.
 - Experiential fit, shared understanding and warrant for a world-directed claim retain their different grounds.
 - Continuation uses the result or identifies the remaining difficulty without requiring an entire research programme.
 

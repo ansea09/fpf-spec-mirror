@@ -6,12 +6,12 @@ section_id: "C.3:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__009_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:7 — Archetypal Grounding"
-line_start: 58888
-line_end: 58898
+line_start: 61215
+line_end: 61231
 dependencies:
   - "A.1"
   - "A.11"
@@ -45,6 +45,12 @@ keywords:
 ---
 
 ### C.3:7 - Archetypal Grounding
+
+**What does a furniture catalogue count?** Under a definition of a stool as a seat designed for one person, with neither back nor arms, each stool is a seat. Ten stools recorded under that single category add ten seats to stock and one category to the count of represented kinds. The same ten stools might belong to several models. To repair the stool by the door we must identify that item ([§5](https://fpf.tools/C.3:5)).
+
+A buyer may need different fittings for two catalogue stools and the same fitting for a stool and a chair. What can the buyer learn about the mount before ordering?
+
+To order fittings for **all** compatible seats, the buyer needs a way to find compatible chairs too. If the supplier recorded the mount on every seat, ask for a selection by mount. If the supplier only examined stools, who can check the other seats? For one replacement, finding a single suitable fitting may already settle the order. Return to the actual item and use before judging membership (§4, C.3.2 §7).
 
 | Situation | C.3 typed-reasoning move | Boundary |
 | --- | --- | --- |

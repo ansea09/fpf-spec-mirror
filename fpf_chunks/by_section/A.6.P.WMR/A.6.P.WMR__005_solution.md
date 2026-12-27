@@ -6,12 +6,12 @@ section_id: "A.6.P.WMR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:4 — Solution"
-line_start: 23160
-line_end: 23383
+line_start: 24313
+line_end: 24535
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -60,7 +60,7 @@ Keep the four distinctions in §4.2 recoverable wherever they affect the answer.
 | Ask | Write |
 | --- | --- |
 | 1. What thing is this? | Name one referent under its admitted kind. `Input`, `Output`, `Result`, `Outcome`, `Deliverable`, and `Handoff` do not become kinds. |
-| 2. Relative to whom or what? | Identify the Method, plan, dated Work, application, transformation, delivery or receiving use. Split distinct claims. Keep together the participants each requires. For example, a transfer can connect sender, item and recipient in one event. A sender's dispatch and a recipient's receipt of a copy from elsewhere leave that transfer open. |
+| 2. Relative to whom or what? | Identify the Method, plan, dated Work, application, transformation, delivery or receiving use. Split distinct claims. Keep together all participants required in the same occurrence (§5.7). |
 | 3. What direct verb can be said now—or why not? | Write the shortest direct relation sentence, declaration-local binding, local claim, or reason-specific non-assertability result. A synonym, shared time, plan row, diagram edge, or nearby record is not the deciding relation. |
 | 4. Could a claim dimension change the answer? | Only then state the material claim subject, modality and extent, polarity, or recovery or support distinction. Keep them independent. |
 | 5. Does a named later use need the formal governor or assurance replay? | Name the PatternID locator for the defining or testing content, `RelationKind` and relation-declaration episteme, declaration-local predicate, or local-claim rule that makes the answer checkable. Add occurrence identity, evidence, publication, or assurance only when that later use needs it. |
@@ -69,7 +69,7 @@ The practitioner stops after question 3 when the ordinary answer has one clear r
 
 #### A.6.P.WMR:4.2 - Use the four claim dimensions only when they can change the answer
 
-The four dimensions remain independent. Make a dimension explicit when two plausible values would change the sentence, the next action, or the stop. Otherwise let ordinary grammar carry it: `CF-17 was consumed by W-204 during I-204` already states a positive historical subject relation at one extent and does not require the reader to label four axes.
+The four dimensions remain independent. Make a dimension explicit when two plausible values would change the sentence, the next action or the stop. When ordinary grammar already conveys the needed distinctions, use it (§5.1).
 
 | Claim dimension | Recovered answer | Non-inference guard |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ The four dimensions remain independent. Make a dimension explicit when two plaus
 
 When the proposed sentence lacks support, ask what would settle it. Check known facts against the rule, obtain the missing fact or identify the rule still needed (§4.3).
 
-For a current commitment, name its `RelationKind`, participant meanings, extent, obtaining predicate and `SubjectPatternLocator` for its defining or constraining content. A local id such as `COM-17` cannot supply them. A general prescription alone establishes no individual duty. Use A.2.8 when claiming a duty of an actual System or separately governed party. Test fulfilment separately under the rule and facts for the promised delivery. Missing facts can leave it open. A past fact remains true at its own extent even if the relation has since ceased.
+For a current commitment, name its `RelationKind`, participant meanings, extent, obtaining predicate and `SubjectPatternLocator` for its defining or constraining content. A local identifier alone supplies none of these. A general prescription alone establishes no individual duty. Use A.2.8 when claiming a duty of an actual System or separately governed party. Test fulfilment separately under the rule and facts for the promised delivery. Missing facts can leave it open. A past fact remains true at its own extent even if the relation has since ceased.
 
 A change in any dimension is substantive. A plan does not become an actually obtaining relation because its date arrives; a later observation does not retroactively manufacture a missing relation; and stronger support does not substitute for the subject relation's own facts.
 
@@ -118,7 +118,9 @@ For a positive direct claim, recover the kind, predicate, participant meanings, 
 
 A governed negative needs an applicable criterion and facts satisfying it. If the only evidence is an absent entry, show that the rule and coverage exclude an unrecorded occurrence.
 
-A method description, plan entry, compatible type or stored reference alone establishes no actual participation. Check any claim it carries under the direct rule. For example, if a service returned a verdict, what did the recipient do with it? If the issue is what the recipient could still decide, use §4.7. Use A.10 for an implicit or replayable source-to-use account.
+**Did this input take part?** Recover the operation and the version that ran. Match the evidence to the step in question. A declaration can tell you where to look. A run record may establish which source was read. Follow the executed operations to distinguish a contribution to the value returned from a condition that selected what to return. A change to the condition can affect which items survive even if every retained value is copied unchanged. Establish separately which changes took effect and what a subsequent operation used ([§5.2](https://fpf.tools/A.6.P.WMR:5.2)). For an implicit or replayable path from source to use, see A.10.
+
+If all you have is the result, [work back to possible arguments](https://fpf.tools/A.15.3:4.5). First establish an actual return. Include departures from the plan and the possible absence of optional inputs. If nothing fits, resolve the discrepancy. Recover an argument value only when every remaining application requires that value in that position. Its value can be certain even when the particular invocation is unknown. To name the invocation or establish [which candidates it considered](https://fpf.tools/A.6.1:4.5.1), check those claims in their own right. For a verdict see §4.7.
 
 #### A.6.P.WMR:4.4 - Ordinary sentence shapes
 
@@ -169,7 +171,7 @@ Missing governor:
   name a future pattern or declaration need only when one is identifiable. No PatternID or case fact is required for a rule that does not exist.
 ```
 
-To assert `CF-17 was not consumed by W-204`, establish the criterion for non-consumption. Would the recording rule expose any consumption of that quantity in this Work and extent? Did recording cover them? Only then can the missing entry rule it out. Keep distinct a failed positive test, missing facts and a missing rule.
+For a negative based on a missing entry, check what would have required an entry and whether the record covers the whole claim (§§4.3, 5.1).
 
 A practitioner **MAY** retain the trigger word as optional Plain orientation after the direct sentence is recoverable. The direct sentence and its dimensions, not the familiar label or support state, carry the claim into planning, work, evaluation, delivery, acceptance, transfer, or receiving use.
 
@@ -196,7 +198,7 @@ What can the recipient do with this result? Applying a description, accepting an
 - if a condition continued to hold, state that condition over its required extent; attribute its maintenance to Work only through the applicable maintenance predicate and its facts;
 - if an entity first began to exist, or that is the question, open A.15.PROD's entity-inception branch;
 - if one operation application returned a value, state only its A.6.1 result binding;
-- if the referent is a measured characteristic value, keep that value and its direct measurement relation; if it is a comparison, diagnosis, or evaluation claim, identify that C.2.1 episteme and its direct basis;
+- for a measurement, identify what was measured, the values attributed to it and the information needed to interpret them, including uncertainty where material. For a comparison, diagnosis or evaluation identify the C.2.1 episteme and the basis for that judgement. Which decision rule turned the measurement into a verdict ([§5.1](https://fpf.tools/A.6.P.WMR:5.1))?
 - if an entity was delivered or transferred, use the direct delivery or transfer occurrence;
 - if the question concerns fulfilment of a promise, use A.2.3's specified outcome and acceptance conditions;
 - if the claim is a downstream effect, apply the pattern whose Solution answers that effect-relation question;
@@ -204,7 +206,7 @@ What can the recipient do with this result? Applying a description, accepting an
 
 If the selected reading lacks a deciding fact or governor, return its reason-specific non-assertability result. The word `result` does not establish one kind or relation family shared by these different readings. This does not prevent the same established meaning from recurring with different participants, including entities of different kinds.
 
-**Reuse the meaning, then obtain the facts of this case.** A.15.PROD supplies one such repeated meaning: **a produced result of Work is an entity that first exists through that Work's governed effects under its applicable identity specification**. This is a readable summary of its local inception claim, not a new binary predicate. Keep the entity's own kind. A ship and an episteme use different identity specifications while instantiating this same production meaning. The Work, specification and applicability, first-existence boundary, and Work-to-change and change-to-identity grounds remain available in each claim. Use A.15.PROD:4.3–4.5 to obtain that answer; reusing its meaning does not supply a missing fact or subject rule.
+**Reuse the meaning, then obtain the facts of this case.** A.15.PROD supplies one such repeated meaning: **a produced result of Work is an entity that first exists through that Work's governed effects under its applicable identity specification**. This is a readable summary of its local inception claim, not a new binary predicate. Keep the entity's own kind. The identity specification can differ across kinds (§5.7). The Work, specification and applicability, first-existence boundary, and Work-to-change and change-to-identity grounds remain available in each claim. Use A.15.PROD:4.3–4.5 to obtain that answer; reusing its meaning does not supply a missing fact or subject rule.
 
 The same discipline applies to other established relations. A.2.3:8.1 defines `deliversPromisedOutcome(W, OS)` and `fulfilsPromiseContent(W, SC)`; the latter additionally tests acceptance. Their second participants are the OutcomeSpec and PromiseContent epistemes respectively, even when the promised condition concerns a physical entity. Substituting the affected thing for the specification changes the predicate. A Method's intended effect or a plan target does not by itself establish a promise or fulfilment. A.2.8 separately governs an individual duty.
 
@@ -214,13 +216,19 @@ When the same needed rule is repeatedly missing, use A.6.RCD:4.1–4.5. Reuse a 
 
 **Keep useful preservation and later use visible.** Work may achieve its intended benefit by keeping an existing condition within limits. A.3.1 supplies the Method's intended preserved condition. The subject rule and observations over the required interval decide whether that condition held; a further Work-to-maintenance claim needs its own applicable basis. Unchanged endpoints alone establish neither continuous preservation nor its attribution. A new object is unnecessary for this benefit. Performing Work alone does not establish a change of the referent whose condition was preserved.
 
-Several recipients can use the same description without producing it again. A.6.1 can establish a declared application binding. A.6.RCD:4.5a covers formal derivation and criterion selection between exact ClaimGraphs. For consultation, actual Work use or benefit, apply the receiving subject's rule. Obtain a missing use fact or develop a missing definition (§4.3). Either gap leaves usefulness open.
+**Who did the checking?** Start from the verdict and the case it concerns. What property was at issue? Who chose the property, devised the test, supplied the expected answers and ran it? [Trace the criterion and the checks actually made](https://fpf.tools/A.6.RCD:4.5a) on that version. Who diagnosed a discrepancy, reached a conclusion or authorized action on it? Seek evidence of the particular comparison, inference or decision you want to attribute. The same agent may have made all these choices. Recover any [choices built into the means](https://fpf.tools/A.15:4) and what the user still had to decide. For independent checking see A.15.9 §4.1, step 5.
 
-**What can the recipient still decide?** If a service returns a verdict, who set the test? What did the recipient do with the verdict? If the recipient must be able to change the test, look for two cases with the same delivered result but different answers under the proposed change (§5.7). What else could the recipient learn in time? Use A.15 §4 to recover choices built into the means. For a specialist's independent check, see A.15.9 §4.1, step 5.
+Several uses can draw on the same description without producing it again. A.6.1 can establish an application binding. For consultation, use in actual Work or benefit, apply the receiving subject's rule (§5.7). Obtain a missing fact or develop a missing definition (§4.3).
+
+**Can I change the test?** [Interpret the earlier finding under the revised rule](https://fpf.tools/A.6.0:4.10.1). If I might choose any test on a known finite list later, what should I keep now? For each possible case work out the answer I will need to each test. Include an inconclusive result wherever it could matter. If two cases agree on every answer, the same report can serve for this purpose. If one answer differs, I must be able to tell the cases apart by the time I use that test.
+
+A source that knows the answers can report the distinct row of answers or an agreed name for it. Check that the report can be made, kept and interpreted in time. With limited observations at the source or other information available later, [compare the cases that could still look alike](https://fpf.tools/C.29.1:4.4). When replacing several sources [try the permitted changes together](https://fpf.tools/A.6:4.7.1). Preserve any separate need to examine the evidence or establish participation.
+
+For yes or no tests of the same known quantity against upper limits, keep the tightest limit met or record that none was met. Every limit looser than the reported one was met, every tighter one missed. When an answer can be inconclusive, the tightest confirmed limit alone may leave you unable to distinguish failure from uncertainty at a tighter limit ([§5.7](https://fpf.tools/A.6.P.WMR:5.7)).
 
 **Joint work and project results use the same subject meanings.** For jointly necessary work parts, A.15.PROD:4.5 uses their independently established A.15.1 composite Work as identity-closing Work. A.15.6:4.1 adds the qualifications for an actual project. A plan, a shared document or several contributors does not establish either whole. Once the whole and its effects satisfy the production claim, its produced entity has the same result meaning as for another Work occurrence.
 
-For example, “Within P, W1 obtained x under this rule” reports a part result and Work parthood. Whether P obtained x, completed production, fulfilled a promise or caused a later effect needs grounds at P's extent. Retain the part result. Composition alone licenses neither inheritance nor addition of unlike measures.
+Keep a part's result and its relation to the whole. Test any claim of achievement, completion, fulfilment or later effect at the extent of the whole. Composition alone licenses neither inheritance nor addition of unlike measures (§5.7).
 
 These words can suggest a relation. Check it under the corresponding rule. One entity can appear in several claims.
 
@@ -239,7 +247,7 @@ If no direct rule fits, try the other exits in §4.3. Can you establish the loca
 
 #### A.6.P.WMR:4.8 - Work-name grounding by morphology and occurrence
 
-An action nominal such as `testing`, `assembly`, `maintenance`, `evaluation` or `inspection` does not identify an occurrence by its morphology. Recover what it names under the applicable subject rule: for example, an admitted Method, a MethodDescription about that Method, a plan item, a required effect or a performed Work. Use A.6.F when function-like wording still hides its object or relation; that pattern distinguishes the transformation, structure, view, capability and other functional claims. A WBS element or Work Package ordinarily describes intended work; an actual occurrence needs its own basis.
+What does the action name denote here? Recover the Method, MethodDescription, plan item, required effect, performed Work or other referent under its own rule. A WBS element or Work Package ordinarily describes intended work, even when named for the expected deliverable. Its name can stay the same after performance. If functional wording still hides the object or relation, [recover the functional claim](https://fpf.tools/A.6.F) before attributing an occurrence.
 
 A use that needs only the recovered method, method description, plan, structure, or other already governed value closes under that direct pattern. Only reliance on the label as one performed occurrence handles the candidate designation and required granularity under `A.15.1`.
 
@@ -247,14 +255,5 @@ For a deliberately asserted particular Work occurrence, recover its A.13 basis a
 
 Any output, result, outcome, production, delivery, or acceptance wording is a separate WMR claim only while its direct relation or claim dimensions remain hidden. Once readable, apply the rule for that relation or claim; it does not become part of work identity.
 
-The preceding action-nominal classification is an FPF-scoped synthesis from recurring morphology-and-subject ambiguity, not a rule imported from PMI, PRINCE2, IDEF0, or IDEF3. A domain may conventionally use an action nominal as the durable name of an already grounded method, plan item, functional-view record, or dated work occurrence; that direct identity and predicate win over morphology. The synthesis reopens if repeated practice shows that the cue classifies a directly grounded value under the wrong predicate family, or if a trigger case cannot close through `A.6.F`, the subject predicate, or `A.15.1` without new ontology.
-
-| Planning or description lineage | Bounded use here | Prohibited inference |
-| --- | --- | --- |
-| PMBOK WBS practice | Its deliverable-oriented naming pressure is used only to recognize that WBS elements and Work Packages are often named from expected deliverables. | The named plan element proves no dated occurrence, enacted method, actual participant, produced entity, result, or outcome. |
-| PRINCE2 7 public Foundation page | Its description of seven broad project-management practices supplies a vocabulary comparison. Detailed product, product-description, activity and Work Package distinctions need their own official source. | The page alone supplies neither those detailed distinctions nor FPF occurrence identity, production, delivery or acceptance facts. |
-| IDEF0 historical recognition lineage (non-authoritative here) | A box label remains source-side function-model wording. A still-hidden FPF claim requires `A.6.F`; otherwise the label names the already recovered required-transformation or required-effect claim, actual `U.Transformation`, functional-view record, method description, `TransformationFlowStructure` locus, or other exact governed value under its direct pattern. | This lineage supplies no positive FPF kind inference: neither box form nor function wording identifies `U.Function` or supplies identity evidence for a performed Work occurrence admitted under `U.Work`. |
-| IDEF3 Units-of-Behavior historical recognition lineage (non-authoritative here) | The terminology remains only as wording that may occur in inherited process descriptions. | This lineage supplies no positive FPF kind or relation inference; a Unit-of-Behavior description or label is never identity evidence for a dated Work occurrence admitted under `U.Work`. |
-
-**Inspection contrast.** `inspection method` names the way of doing. `planned Pump-14 inspection work` is intended-work content. `Pump-14 inspection on 2026-07-15 09:10-09:34` becomes a performed occurrence only when applying A.15.1 establishes it at the required granularity; otherwise retain the lowered object or blocker. If the current question is whether the work first constituted an inspection-report episteme, apply A.15.PROD and use its local entity-identity-inception claim or branch blocker. A measured or diagnostic result uses its direct result rule, and a pass/fail verdict remains a separately governed evaluation-result episteme rather than the inspected entity or a downstream effect.
+A practice may already use the name for an identified Method, plan item, view or occurrence. Keep that identification. For a label on an IDEF0 box, recover the claim in the function model. Is it about a required transformation or effect, an actual transformation, a view, a method description or a position in a flow structure? Box shape alone establishes no `U.Function`. Neither an IDEF3 Unit of Behavior label nor the grammar of an action name identifies a performed occurrence (§5.4).
 

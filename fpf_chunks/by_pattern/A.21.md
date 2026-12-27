@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.21.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
-line_start: 42719
-line_end: 43024
+line_start: 44254
+line_end: 44564
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -207,11 +207,14 @@ Compose check sets only through the profile applications that cover the decision
 `lane`, `locus`, `subflow`, and `profile` may be used as scope values only when the selected structure or policy defines the corresponding boundary for this application. A scope label alone neither selects a profile nor merges check applications.
 When an input in §4.1 changes, establish the consequence under the effective profile. A refresh, new edition, expired evidence window or changed crossing or path slice matters when it changes such an input under its own rule. Preserve deferred checks. Apply the gate anew when the profile or commission requires it.
 
-**Which findings will we need after a change?** Before access ends, distinguish the gate value we want to predict from the action we need to choose. Which checks could cease to apply? What else would change with them?
+**Which findings will we need after a change?** Before access ends, take each revision the responsible party could authorize. Predict the gate value and the restrictions separately. The same gate value can leave a different choice of actions. First consider revisions that only withdraw checks, leaving at least one in force.
 
-For example, a team wants to try a proposed method. A supplier ran three checks. Under the profile the result of check A bars the trial (`block`) and that of B limits it to a simulator (`degrade`). The team knows that C either requires supervision (`degrade`) or adds no restriction (`pass`). Only the supplier has that report. Predict the decision value with all findings available. Suppose any one check may be withdrawn and the other findings, mappings and restrictions stand. With A, predict `block`. Without A, B ensures `degrade`. To tell whether the profile would allow an **unsupervised** simulator trial then, get C’s finding while you can. If C could itself block the trial, even the value after withdrawal of A could depend on C.
+* **Which value?** Take the worst surviving grade. With bounds, find the worst value already assured by the lower bounds. Only checks that could exceed it can raise it ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)).
+* **Which action?** When all restrictions must be met, take a form of the proposed action and mark every check that would rule it out. That form clears these restrictions exactly when the revision removes every mark. Try each acceptable form. If one will do and the choice comes after the revision is known, a feasible form whose marks are a subset of another’s will clear these restrictions whenever the other does. If the recipient must keep the choice, keep the answers for each promised form ([C.40 §4.12.2](https://fpf.tools/C.40:4.12.2)). Both shortcuts assume unchanged findings, mappings and effects for the surviving checks. Recompute what depends on any other change.
 
-For your own proposal, find the checks that can still change the worst value (C.29.1 §4.4.2). Take the action you want. Which surviving checks could exclude it? At decision time apply §§4.3–4.5, including the rule for any report still missing. Who used the result in time to stop the proposal? If a check was deferred, find who can still run it. If a rule suppressed the proposal at generation, who can change the rule and generate it (C.40 §4.2.1)?
+**Which reports should I obtain now?** To predict the answer with all findings in hand, take two possible accounts that give different answers under a proposed revision. Could they still look alike given everything else the recipient will know? If so, which reports could you secure now that would differ between them? If none, this access cannot settle the question. With a finite list of fixed reports, choose one of these and set aside every pair it separates. Repeat across all requested revisions. Try another choice if the reports cannot be secured together. Cover every conflicting pair and the surviving accounts agree on the answer. Any uncovered pair defeats the guarantee. When only one acceptable action is needed, [look for a common action](https://fpf.tools/C.43:4.2) across all remaining accounts.
+
+**At decision time** apply §§4.3–4.5 with the findings actually available. A prediction cannot replace a required check. Where the report itself is required, even a correct inference about its content leaves it missing. If a check was deferred, find who can still run it. Who received the finding in time? Who used it, and did it stop the proposal? If the rule kept a proposal from being generated, [recover the earlier decision](https://fpf.tools/A.22.CGUS:4.5). Who can change the rule and generate the missing proposal? See [§5.2](https://fpf.tools/A.21:5.2) for the difference between predicting the grade and establishing what may proceed.
 
 #### A.21:4.7 - Optional LaunchGate use
 
@@ -258,6 +261,8 @@ At the workshop in §0, `CalibrationCertificate-44` for `TorqueWrench-12` is cur
 If the state of `WorkshopEnclosure-2` cannot be established, that application is `unknown`; it does not disappear as `abstain`. The profile maps it to `block`, so the action is “hold the cycle and inspect the enclosure”. If `CalibrationCertificate-44` is expired while the enclosure check passes, the certificate application maps to `block`; the passing enclosure result remains available for repair and need not be rerun unless its own recheck condition is met.
 
 If inspection was not performed after the block was already known, record that check as `notRun`. It remains in the required set and cannot support `pass`.
+
+**Which finding could change the trial?** Apply [§4.6](https://fpf.tools/A.21:4.6). A team wants to try a proposed method. A supplier ran three checks. Under the profile the result of check A bars the trial (`block`) and that of B limits it to a simulator (`degrade`). The team knows that C either requires supervision (`degrade`) or adds no restriction (`pass`). Only the supplier has that report. Predict the decision value with all findings available. Suppose any one check may be withdrawn and the other findings, mappings and restrictions stand. While A remains, predict `block`. Without A, B ensures `degrade`. To tell whether the profile would allow an **unsupervised** simulator trial then, get C’s finding while you can. If it never reaches the team, apply the profile’s rule for missing evidence before acting. If C could itself block the trial, even the value after withdrawal of A could depend on C.
 
 #### A.21:5.3 - Conditional high-consequence extension
 

@@ -6,12 +6,12 @@ section_id: "C.30:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__002_problem-frame.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:1 — Problem frame"
-line_start: 76571
-line_end: 76626
+line_start: 80455
+line_end: 80510
 dependencies:
   - "A.1"
   - "A.10"
@@ -82,7 +82,7 @@ Begin with the work the architecture account must support. Which property, relat
 
 Select the structures the question turns on. Follow the constituent relation for each relevant kind of holon far enough to account for the property at issue. Where the result depends on several structures, trace the connections through which they contribute to the result under the same admissible conditions. Some connect constituents of one holon. Others connect independent holons through an exchange, a shared rule or an interaction. Establish composition where the explanation relies on it. Choose the detail of each model by asking what it would treat alike that the requested explanation or design needs to distinguish. A request to identify the next architecture action can end when that action and its grounds are clear.
 
-For example, a team wants to know what to investigate before replacing a module. Its diagram proposes a payment-system interface. Establishing whether the running payment service actually depends on that interface is a useful next inquiry. A commission to explain the existing system requires the answer to that inquiry and what the dependency means for service behavior. Use the card below when its fields help the recipient keep these facts together.
+A choice of what to investigate can settle the first move. An explanation of the existing organization also needs the result of that inquiry and what it establishes about the behavior of the whole ([§5.1](https://fpf.tools/C.30:5.1)). Use the card below when its fields help the recipient keep these facts together.
 
 ```text
 ArchitectureQuestionCard@Project:

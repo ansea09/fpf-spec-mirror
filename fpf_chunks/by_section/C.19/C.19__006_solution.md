@@ -6,12 +6,12 @@ section_id: "C.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:4 — Solution"
-line_start: 65570
-line_end: 65841
+line_start: 68309
+line_end: 68526
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -48,6 +48,8 @@ keywords:
 
 ### C.19:4 - Solution
 
+**Which lines could change what we can do or learn? → What would have to start now? → What could we keep available without a new trial? → Which commitments can we meet together? → What else would they displace? → What would make us change course, and who could still notice it?**
+
 Decide which lines remain worth exploring, which remain worth retaining without new probing, and which no longer warrant a place in the live pool. Use the pool's intended contribution and horizon, the resources and opportunity window still available, and what keeping each line displaces. State the resulting treatment and the change that would make it worth reconsidering.
 
 Judge readiness for exploitation separately. A line may warrant further research or cheap retention before it supports deployment or transfer. Conversely, neither missing readiness nor past expenditure justifies keeping it indefinitely. Retaining an archive record under C.18 need not keep the line active or fund another experiment.
@@ -57,10 +59,30 @@ Judge readiness for exploitation separately. A line may warrant further research
 Use an adequate policy, analysis or professional subject Method directly. When the prospective contribution or feasible continuation is not yet clear, begin with the candidate artifact, source account, failed attempt or possible receiving use that is available. B.5:4.1.2 supplies the constructive examination; the connection below returns its result to the pool-treatment question.
 
 1. **Follow what the candidate could enable.** Trace how the artifact or the method described by the source turns an input into a result. What could someone do with the result? For a failed attempt, find where the observed trace first departs from the expected operation. Use the subject Method, the argument in a worked application or a competent contributor to explain what that difference could change. A research line may instead aim to explain an obstruction, develop a model or make a new question answerable; name that attainable kind of contribution at its research horizon.
-2. **Derive a condition or question from that relation.** Follow the proposed effect forward and work back to the inputs and contributions it requires. Inspect the corresponding interface, assumption, observation or arrangement in the available material. Where the relation suggests a revealing contrast, examine a case with and without that premise, or make a small trial that can distinguish them. Keep the established consequence separate from an untested interpretation. If the relation itself cannot yet be explained, use B.5:4.1.2 to construct a smaller case or obtain the specific subject assistance needed; the useful first result may be a better question.
+2. **Derive a condition or question from that relation.** Follow the proposed effect forward and work back to the inputs and contributions it requires. Inspect the corresponding interface, assumption, observation or arrangement in the available material. Derive what changes when that premise fails. If the live explanations still imply the same observation, vary an input on which their predictions depend differently before paying for a trial. Keep the established consequence separate from an untested interpretation. If the relation itself cannot yet be explained, use B.5:4.1.2 to construct a smaller case or obtain the specific subject assistance needed; the useful first result may be a better question.
 3. **Make the proposed continuation attainable.** Walk the remaining performance from available input to needed output. For an operation that can change feasibility, use its Method to determine the preparation, material, competence and duration it requires. Place those demands in the available time windows and compare overlapping demands on the same performers, setup or access with ongoing work and other live lines. Read the allocations or agreements supporting those commitments, or obtain the responsible participant's answer. This identifies displaced work and unresolved dependencies. An earlier account can supply these facts.
 4. **Compare the commitment with the contribution.** Apply C.11.DUA:4.2 and 4.2.1 to active inquiry, continuing on the present basis, lower-burden retention and other available continuations. Include the work of obtaining and adapting the Method, the execution and retention demands recovered above, and consequential waiting or checking. Use qualitative or ordinal comparison when it suffices. An exploratory attempt can earn a bounded allocation through the understanding or possibility it could develop, before a particular discovery is known.
 5. **Return to the treatment decision.** Bring the supported contribution, its conditions, the feasible commitment and the comparison back to the pool policy. Use them to justify a treatment or to preserve the dependent judgement still open. When an unknown condition matters, identify the observation, source, agreement or construction that could settle it and whether obtaining it is worthwhile. When no useful continuation can yet be described, identify the missing relation or subject contribution and compare a bounded attempt to obtain it with retention, deferral or ending the live commitment.
+
+**How much can go to exploration?** Work back from the choice the result could change. Allow for interpreting it and carrying out the response. When could the probe still finish usefully? What would have to start before the next review to meet that condition? If waiting would lose the opportunity, consider the commitment now, including setup or access needed merely to keep the choice open. Apply the same reasoning to what it would displace.
+
+For one freely divisible budget `B > 0` over one window, reserve `R` for other obligations. Suppose a proposed investigation needs at least `P` from this budget to produce a usable result. An allocation covering both must have `P/B ≤ explore_share ≤ (B − R)/B` since the shares must supply at least `P` and `R` respectively. If these are sufficient amounts and this is the only constraint, every allocation in that range works. An empty range rules out this combination. Compare another investigation or a different way to meet the obligations. With separate time windows, indivisible trials, shared setup or responses contingent on the findings, build a feasible schedule first (§4.0 step 3, C.18 §4.4.3). A spending share and a probability of sampling an exploratory line imply different commitments.
+
+**What if the next question could call for several different lines?** Establish what freedom the policy is meant to preserve. To support any one of several later requests, work back from each to alternative ways of meeting it. Which lines must be in use already, which need only be recoverable and when? Include the work of keeping access and the ability to use it. A line can be worth retaining solely because it would let a successor [construct a rival](https://fpf.tools/B.5.2.1:4) or compare a proposed change with what it replaces.
+
+For a finite choice, try one way per request. Combine the commitments that must be made before the request is known. Charge shared preparation once if it serves all the uses. Keep the work conditional on different requests separate. Check that **the same preparation** still lets you meet each request when it becomes known. Any workable policy supplies such a way for each, so failure of one combination calls for trying the alternatives. If some choices must precede a clear request, work back through [what the decision maker could tell at each choice](https://fpf.tools/C.18:4.4.3). When several requests can arrive together, include their joint demand.
+
+Before retiring a line, ask what would justify bringing it back. [When could you still recover it](https://fpf.tools/C.18:4.4.6)? If the only useful occasion would have passed by then, compare the value and cost of keeping it ready with the consequences of losing that use. A feasible portfolio can still cost more than its prospective contribution warrants.
+
+**How many places should we guarantee in each group?** Suppose a finite pool is divided into disjoint groups. We can set how many distinct candidates to keep in each. The selectors must fill those places and may choose **any** members of their group, independently across groups. A capacity alone leaves open how many places they will fill.
+
+Work back from each loss to a set of candidates. Would keeping only members of that set cause the loss? To describe the loss of a [required prediction on a trial](https://fpf.tools/B.5.2.1:4), list all candidates that predict something else. For loss of disagreement on that trial, make a separate list for each possible unanimous answer. List every candidate giving that answer. These tests assume one definite prediction per candidate on each trial. The same calculation works for any finite list of requirements where failure occurs exactly when some listed set contains the entire selection.
+
+1. **Which group could prevent this loss?** Count the members of the set in each group. If every group can fill its quota from that set, the selectors can realise the loss together. Otherwise at least one group has to retain a candidate outside the set. To ensure this, require at least one more place in that group than its count. Discard that option if the group cannot fill so many places.
+2. **Which quotas protect all the requirements?** Choose one such group per set. In each group take the largest number of places required of it, including any existing minimum. The same places can prevent several losses. Compare assignments because a different choice of group can change the total needed. If any set has no possible group, these freedoms of selection defeat the promise.
+3. **Can we afford the protection?** Every allocation that works meets the lower bounds from at least one assignment. For each set, choose a group that cannot fill its quota from the set. Conversely any fillable quotas meeting those bounds prevent every listed loss. If the only other limits are upper bounds on places and on costs, and increasing quotas cannot lower those costs, compare the minimum allocations directly. For an exact total or other restrictions on allocations, check the minima and their feasible extensions.
+
+What would we save by coordinating the choices of **who** stays ([§5.4](https://fpf.tools/C.19:5.4))? If the policy restricts combinations, check whether the selections that would cause a loss are still allowed. If the pool changes before selection, revisit the counts.
 
 #### C.19:4.1a - Causal data and causal-policy exploration hook
 
@@ -110,18 +132,18 @@ Use the ordinary default tokens defined in `G.Core` and `G.5`. The rules below e
   - Illumination remains telemetry over `Diversity_P` unless the named policy explicitly promotes it. A promoted use still cites the report and its measurement basis.
   The words *Novelty*, *Surprise*, and *diversity* alone are not executable policy inputs.
 - **Archive:** `K=1`, `ε=0`, deduplication in `CharacteristicSpace`.
-- **Policy family:** one uncertainty-aware explore policy family with one declared regime key and explicit change triggers; `UCB`-class with moderate temperature and `explore_share ≈ 0.3–0.5` is one didactic starter profile, not the semantic default family.
+- **Policy family:** one uncertainty-aware exploration policy family with a declared regime key and change triggers. When choosing `explore_share`, specify what is shared and over which period. Use §4.0 to derive feasible allocations and compare their contributions.
 - **Provenance (minimum for the current use):** record `DescriptorMapRef.edition` and `DistanceDefRef.edition` when their definitions are used. A consumed DHC coordinate carries the active fields of C.21's `DHCReplayBasis`, including `DHCMethodRef.edition`. Cite `emitterPolicyRef` and `insertionPolicyRef` for the policies used. An applied deduplication threshold keeps scalar `dedupThreshold`, `deduplicationBasisRef`, and `deduplicationUnit`, whether supplied by a cited policy or stated here. Retain `timeWindow` and `seeds` when they affect replay.
 
 **Use-value and declared-Q boundary.** `C.16.Q` is the pattern for the selector-context meaning of use-value and its `Objective` form. When use-value participates in the current `Q`, declare `QS.UseValue` as an objective head in that exact `Q` and cite the current Q/comparator basis. When it does not participate in the current `Q`, keep the use-value criterion explicitly outside `Q` as a declared side condition or tie-breaker. A pool-policy record may use either declared position but cannot silently promote use-value into `Q` or construct the Q model.
 
-**Scalarization lenses (policy‑level).** A lens `J_ℓ` declares: (a) hard eligibility conditions (e.g., ConstraintFit=pass), (b) soft aggregation (weights or curves), (c) trust policy (how any applicable assurance result and any declared CL discount enter).
+**Scalarization lenses (policy‑level).** A lens `J_ℓ` declares the hard conditions for eligibility, how to aggregate the remaining characteristics and how to apply the trust policy, including any assurance result and declared CL discount.
 **Conformance.** A pool-policy record MUST name the lens used to pick from a frontier; scalarized rankings MUST NOT be presented as “the frontier”; the **lens id MUST be recorded in the provenance of each selection**.
 
 **Promotion rules (policy).**
 - **Tie-breaks.** Use only the constituted and compatible results named by the current policy. Promotion of Surprise or Illumination into the dominance set MUST be declared by lens or policy id and captured in provenance.
 - **Graduation.** A candidate line or pool member moves from Explore to Exploit only when eligibility holds and the direct condition cited by `graduationConditionRef` is satisfied. When that condition relies on assurance, `assuranceResultRef` cites the exact B.3 result whose named use and bounded scope support the judgement. An optional profile may supply evidence; neither the profile nor a label graduates the line.
-- **Continue, retain, narrow or sunset.** At `rebalance_period`, judge the line's prospective exploration or stepping-stone contribution against the remaining opportunity, obtainable resources, retention burden and displaced lines. Keep active exploration only while that commitment is warranted; cheaper retention may remain worthwhile without new probing. Narrow, pivot or sunset when the applicable continuation basis no longer warrants the current treatment. An unsatisfied graduation condition blocks the use it governs, not continuation by itself. A defeated continuation basis can justify retirement even if much has already been spent. The optional profile remains evidence, not the treated object.
+- **Continue, retain, narrow or sunset.** At `rebalance_period`, or earlier if a choice would close before then, judge the line's prospective exploration or stepping-stone contribution against the remaining opportunity, obtainable resources, retention burden and displaced lines. Keep active exploration only while that commitment is warranted; cheaper retention may remain worthwhile without new probing. Narrow, pivot or sunset when the applicable continuation basis no longer warrants the current treatment. An unsatisfied graduation condition blocks the use it governs, not continuation by itself. A defeated continuation basis can justify retirement even if much has already been spent. The optional profile remains evidence, not the treated object.
 **Pool-policy operation.** Determine the treatment of the identified live pool. Obtain a needed generation, archive, front or implementation result through the corresponding operation in §4.4.
 
 **Pool-policy pass (per `rebalance_period`).**
@@ -132,15 +154,7 @@ Use the ordinary default tokens defined in `G.Core` and `G.5`. The rules below e
 5) If carrying out the treatment requires dated implementation, planning, staffing, or budget use, pass the policy record to the A.15 family; the policy record itself grants none of them.
 6) State how membership and commitments change. Replacing a line can retire one and admit another. Confirm that the decisions can hold together under the policy and shared limits. For reuse record each supported treatment on the affected part separately, with its grounds and condition for reconsideration. Keep unresolved choices open.
 
-**Named lenses (policy‑level)**
-The following **lens profiles** are **illustrative heuristics, not norms**. Practitioners MAY reuse or modify them.
-- **Frontier‑sweeper** — maintain attention on the full front; promote only when the direct graduation condition holds.
-- **Barbell** — enforce `explore_share ≥ θ` with a `wild_bet_quota`; otherwise exploit top‑trust region.
-- **Spike‑first** — pick highest **Use‑Value** subject to `ConstraintFit=pass` and a small **Cost‑to‑Probe** cap.
-- **Safety‑first** — minimize **SafetyRisk** subject to `Use‑Value ≥ θ` and `ConstraintFit=pass`.
-- **Platform‑option** — maximize **Option‑Value** under probe cost bounds.
-- **Pilot-then-scale** — optimize **Use-Value** in the pilot. Widen use only with the assurance required by this lens. Cite the B.3 result covering the wider use and state what would call it back into question. If assurance falls short, judge the continuation of the pilot separately.
-- **Heterogeneity-first (illustrative profile).** Use only when the applicable policy already admits a heterogeneity constraint or sampler policy. The applicable policy may declare a `FamilyCoverage` or `MinInterFamilyDistance` gate, a family or subfamily quota, or a diversity-promoting sampler. Use that policy's thresholds, quotas and sampler rules, and record only the policy values and IDs used.
+**How should the lens guide the allocation?** Start with what must survive the next selection. Identify the losses the policy forbids, then compare the remaining allocations on the gains the policy values. Where a quota protects a line of inquiry, can the allocation still support a useful attempt? Where its purpose is coverage, which differences must survive the sampling and retention rules together? [How many places would guarantee that coverage](https://fpf.tools/C.19:4.0)? Raising a sampling probability can leave a permitted run with no representative. [Compare the policy choices in §5.4](https://fpf.tools/C.19:5.4).
 
 **Conformance (lens recording).** A pool-policy record that uses a lens **MUST** record its **lens id**. Include `emitterPolicyRef` when the current treatment uses that profile.
 
@@ -157,7 +171,7 @@ That result should state:
 - `currentTreatment`, chosen from `widen | keep_frontier | narrow_to_subset | sunset_line`;
 - `changeTrigger`, identifying what would prompt reconsideration. For an assurance-dependent extension identify the condition met and the supported scope, then what could change them.
 
-For `keep_frontier`, an exploratory line might next qualify under `graduation_condition_v3`. For `narrow_to_subset`, ask what could bring an excluded member back. A change in quota together with a C.17 result meeting `novelty_floor_policy_v2` could do so under a policy requiring both. Check the particular grounds for each commitment (§4.3a).
+To derive a `changeTrigger`, take a reason that would reverse a treatment and identify who could first detect the change. Trace whether that evidence would still reach them under the proposed policy. If retiring a line ends the observations that would warrant its return, arrange another source or a timely recheck while reconsideration is still worthwhile (C.43 §4.2, C.44 §4.2). If several conditions must hold together, check which could change while you are waiting for the others. What evidence will still apply at the next decision (§4.3a)?
 
 #### C.19:4.2 - Closure rule over the live pool
 
@@ -185,7 +199,7 @@ The smallest useful `C.19` record usually states:
 - `currentTreatment = widen | keep_frontier | narrow_to_subset | sunset_line`
 - `changeTrigger = ...`
 - `nextQuestionPatternLocator? = ...` only when the question is no longer pool policy
-- one or more native direct-owner reference fields only when an already constituted result or claim supports the treatment; retain the field name, kind, identity, claim episteme when applicable, and subject-pattern locator supplied by that owner—for example the A.2.2 `capabilityHolderRef` and `capabilityStatementRef`; an information-gain or articulated-endpoint use keeps the ref name and kind defined by its own direct owner—rather than replacing them with one C.19 signal or cue
+- when relying on a result or claim, its own reference fields, kinds and identities, the claim episteme when applicable and the subject-pattern locator. Preserve distinct references to a capability holder and a statement about its capability. For an information gain or articulated endpoint, retain the reference name and kind defined by the supplying pattern
 - `a10RelianceRef? = ...` when the needed evidence or source basis requires a replayable A.10 account; retain its relied-on claim, bounded pool-treatment use, evidence-provenance path, applicable window and `RelianceDisposition`
 - `competenceModelRef? = ...` only when it cites one exact model episteme used by the pool policy; that model is neither the capability, the owner-defined result, nor proof that the treatment may rely on either
 - `goalSpaceExpansionPolicyRef? = ...` only when one independently declared archive or curriculum expansion policy governs goal- or task-space growth
@@ -204,81 +218,13 @@ These inputs may support `widen`, `keep_frontier`, `narrow_to_subset`, or `sunse
 
 When the available evidence leaves the treatment open, report the pool, applicable policy, remaining treatments and the premise that would decide among them. Reserve `PoolPolicyResult` and its `currentTreatment` field for a treatment that can already be justified.
 
-#### C.19:4.3a - Worked closure slice
+#### C.19:4.3a - Which grounds could change the treatment?
 
-Four short contrasts keep the closure law practical.
+**Hold the evidence for use fixed.** What would change the prospects of learning more, the cost of keeping the possibility open or the work one would have to displace? A change in any of these can justify moving between active investigation, retention and retirement while the same limits on use still apply. To recommend a wider use, return to the evidence and authority for that use (§4.1a).
 
-**Several family regions remain live.**
-When the point is to keep several lines active under one declared lens, the pool-policy result must not imply that one local choice has already been made:
+**Hold the opportunity to investigate fixed.** Which finding would now make a use possible? If it comes, must the investigation continue for another reason? Which other lines would that decision free or deprive of a needed contribution? Follow the change through the commitments that depended on the previous treatment. Before counting a saving, find out which commitments you can cancel, when the means will be available again and who can reassign them. Which other work could actually use them by then? [Section 5.5](https://fpf.tools/C.19:5.5) follows both questions from a capability claim to a decision about the work that can continue.
 
-```text
-livePool = frontier_F
-governingLens = frontier_sweeper_v3
-currentTreatment = keep_frontier
-changeTrigger = one retained line satisfies graduation_condition_v3
-whyNotLocalChoice = three family regions remain live
-```
-
-**A capability claim supports pool treatment.**
-An A.2.2 statement about holder `diagnostic_agent_v4` supports its qualified ability in task region `alpha`; it does not establish transfer into region `beta`. In this constructed case, a declared curriculum-expansion policy warrants keeping both regions live while beta's prospective contribution and retention burden remain acceptable. That policy does not establish transfer. In this case, the curriculum review needs a replayable account of the capability statement's support and bounded use, so the record cites its A.10 reliance account:
-
-```text
-livePool = diagnosis_task_regions_{alpha,beta}
-governingLens = curriculum_expansion_policy_v3
-currentTreatment = keep_frontier
-changeTrigger = beta obtains qualified transfer support, its opportunity window closes, or its continuation burden changes
-capabilityHolderRef = diagnostic_agent_v4
-capabilityStatementRef = capability_statement_CS-44
-a10RelianceRef = A10_CS-44_keep-frontier_W8
-goalSpaceExpansionPolicyRef = curriculum_expansion_policy_v3
-whyNotLocalChoice = both regions remain live; no individual task or probe is selected
-```
-
-`capabilityHolderRef` identifies the holder System; `capabilityStatementRef` identifies the C.2.1 episteme asserting that System's bounded ability; and `a10RelianceRef` qualifies only the stated bounded reliance. None is renamed as a signal or cue, entered into the declared dominance set, or emitted as a `ChoiceResult`.
-
-**The same missing beta qualification permits different continuation decisions.**
-
-Hold the alpha-only capability evidence fixed in these three hypothetical policy conditions. None supports deployment in beta.
-
-| Continuation basis | Pool-policy result | What that result supports |
-| --- | --- | --- |
-| An informative beta simulation fits the available qualified setup and this month's allocation; its prospective contribution warrants the work it displaces. | `keep_frontier`, with active exploration of beta. | Keep both regions live. Use C.11 for the particular probe choice and the relevant planning and authority rules for actual work. The simulation has not yet been performed. |
-| No new beta probe now warrants its cost, but keeping the existing result and lineage costs little and preserves a named later reuse. | `keep_frontier`, with beta retained for reconsideration and no new beta probe. | Preserve the stepping stone under the existing retention basis. Reconsider when the reuse opportunity or maintenance burden changes; the retention decision creates no study assignment. |
-| Further beta work would displace a better-supported line's use of the only available setup; its prospective contribution does not warrant that displacement, and no useful lower-burden live commitment remains. | `sunset_line` for beta. | End beta's live-pool commitment. Keep an archived result only if its separate C.18 retention remains useful. Reopen if a feasible route or changed contribution warrants the cost. |
-
-A compatible Novelty floor or quota may affect these judgements when the policy justifies it for this continuation use. Its failure is not a universal retirement rule, and the unsatisfied transfer condition is unchanged across all three cases.
-
-For the third condition, the record can state:
-
-```text
-livePool = family_region_beta
-governingLens = curriculum_expansion_policy_v3
-currentTreatment = sunset_line
-changeTrigger = a feasible beta route or changed prospective contribution warrants its continuation cost
-whyNotLocalChoice = other regions still remain live under the same pool policy
-```
-
-**Obtaining an initially missing beta basis.** Start with the alpha and beta configuration artifacts, their code and input definitions, a beta trial log, a saved input capture and one shared test window. Read the beta output and the receiving analysis: the output has elapsed time and scores, while the receiving analysis joins scores to equipment events by event identifier. The failed trial reports unmatched rows.
-
-Following the producer code shows that its projection after sorting omits the identifier. This yields a question: can the identifier be preserved through that operation so the receiving analysis can use the scores? The capture still contains the identifiers, and the replay Method works on that saved capture. A small replay can examine the mapping before using the shared setup.
-
-Ask the receiving team which comparison would consume the joined data and read the corresponding protocol. That use supplies the reason to investigate the mapping; the diagnostic value of beta's scores remains to be established by the comparison.
-
-Recover the remaining replay work from its Method and compare its demands with the actual allocations. If replay fits available analysis time while the shared setup is committed to alpha, compare the limited beta inquiry with cheap retention; a full beta trial remains conditional on obtaining a suitable window. If no receiving comparison is yet established, retain that specific question and use the bounded examination in §4.0 when it is worth its burden.
-
-The result may be a supported use for further comparison or a reason to end that attempt. These obtained facts and remaining conditions supply the pool-treatment comparison above; a changed allocation or receiving operation reopens the affected judgement.
-
-**The pool has already been narrowed and the next question is selector-facing result declaration.**
-When one internal retained subset is already explicit and the next question is to declare it for downstream use, close the pool-policy question by naming the applicable pattern instead of presenting that subset as though it were already one selector result:
-
-```text
-livePool = retained_subset_{option_B, option_C}
-governingLens = selection_preparation_policy_v2
-currentTreatment = narrow_to_subset
-changeTrigger = a change in eligibility, comparisons or retention burden could alter the subset, including by restoring an excluded option
-nextQuestionPatternLocator = G.5 because selector-facing result declaration is now current
-whyNotLocalChoice = the next use needs declaration of the retained set, not a choice among its members
-```
+**If the grounds are missing**, follow the proposed result into the operation that would use it. What did the last attempt supply? Where did it first lose a necessary contribution? Compare a limited attempt to recover that contribution with paying for a new trial, keeping the line available or letting it go (§4.0). Return to the whole pool before committing the means.
 
 #### C.19:4.3b - Cultural and style live pools
 
@@ -302,9 +248,9 @@ If the question becomes the cultural-evolution case, use C.36. Result declaratio
 
 #### C.19:4.4 - Exit from pool treatment
 
-**For fresh candidates or a change of emitter mix or temperature**, give the reason and requested settings to those running and examining the generator, even before another run (step 4, [C.18 §4.3](https://fpf.tools/C.18:4.3)). Identify the generation method. Can its performer obtain the inputs, apply the settings and produce the required variation? For instance, a program that only resizes panels cannot generate assemblies with joints, however many trials you reserve. [Distinguish generating such assemblies from testing them](https://fpf.tools/C.40:4.2). [What would enable the missing variation?](https://fpf.tools/C.40:4.11) Develop a missing operation through C.39.
+**For fresh candidates or a change of emitter mix or temperature**, give the reason and requested settings to those running and examining the generator, even before another run (step 4, [C.18 §4.3](https://fpf.tools/C.18:4.3)). Identify the generation method. Can its performer obtain the inputs, apply the settings and produce the required variation? Which property would have to change? If all available starting points share it and each permitted operation preserves it, no sampling schedule using these operations can supply the change (C.18 §4.3a). [Distinguish generating such assemblies from testing them](https://fpf.tools/C.40:4.2). [What would enable the missing variation?](https://fpf.tools/C.40:4.11) For a missing operation, work back from the effect and forward from the effects of available means ([C.39.INV §§4.1–4.3](https://fpf.tools/C.39.INV:4.1)).
 
-**Before changing selection pressure in an evolutionary algorithm**, [trace what develops and passes on](https://fpf.tools/C.40:4.2.5). If learned weights reset, compare the starting behaviour of the retained lines, then what they learn with the same training. A line that starts no better may learn faster. If that matters at the available budget, reconsider which lines to keep.
+**Before changing selection pressure in an evolutionary algorithm**, [trace what develops and passes on](https://fpf.tools/C.40.EV:4.3). If learned weights reset, compare the starting behaviour of the retained lines, then what they learn with the same training. A line that starts no better may learn faster. If that matters at the available budget, reconsider which lines to keep.
 
 **After a generation request**, establish whether the generator ran, which settings it used and what it produced (C.18 §4.3). State which of these facts the evidence leaves open. Cite the applicable policy in the generation account. Use C.18 for archive insertion, front recomputation and claims about changes to the space of possibilities.
 

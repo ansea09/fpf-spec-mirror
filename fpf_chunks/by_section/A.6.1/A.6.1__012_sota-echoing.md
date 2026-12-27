@@ -6,12 +6,12 @@ section_id: "A.6.1:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__012_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:11 — SoTA-Echoing"
-line_start: 19152
-line_end: 19160
+line_start: 20038
+line_end: 20046
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -54,8 +54,8 @@ keywords:
 
 | Source line | Source refs | Contribution and boundary | Effect in this pattern |
 |---|---|---|---|
-| Semantics for effect handlers | Satoshi Kura, ["On Complete Categorical Semantics for Effect Handlers"](https://arxiv.org/abs/2602.03275), 2026. | Distinguishes operation signatures, equational theories, handlers and semantic models; one familiar realization model is not uniquely forced by the declaration. This is a software-derived comparison, not a universal physical or social ontology. | The mechanism declaration, laws, realizing entity and realization relation remain separate. One implementation does not define declaration identity. |
-| Dependent effect semantics | Kura, Gaboardi, Sekiyama, and Unno, ["A Category-Theoretic Framework for Dependent Effect Systems"](https://arxiv.org/abs/2601.14846), 2026. | Indexed predicates and graded structure help examine typed positions and condition-dependent operations. The categorical formalism does not determine the FPF ontology. | Argument/result declarations, application rules, admission, scope and mathematical-lens boundaries remain explicit. |
-| Multi-domain modeling and acausal lineage | JuliaHub Dyad 3.2 component and analysis documentation, 2026; Modelica Language Specification 3.7 as historical lineage. | Separates reusable components from selected analyses and their results; Modelica supplies the acausal-equation versus calculation-order lineage. | The physical case keeps declaration laws, component relations, analysis, solver Work, result and diagram distinct. Equation order alone supplies no continuation structure. |
-| Scoped operations, resources and handlers | Bosman, van den Berg, Tang, and Schrijvers, ["A Calculus for Scoped Effects and Handlers"](https://arxiv.org/abs/2304.09697), LMCS 20(4), 2024; Matache, Lindley, Moss, Staton, Wu, and Yang, ["Scoped Effects as Parameterized Algebraic Theories"](https://arxiv.org/abs/2402.03103), 2024. | Separates operations, equations, scopes, resources and handlers in a software setting. | OperationAlgebra, LawSet, Applicability and realization retain distinct jobs; other domains retain their own operation and realization semantics. |
+| What must a replacement preserve? | Satoshi Kura, ["On Complete Categorical Semantics for Effect Handlers"](https://arxiv.org/abs/2602.03275), 2026, Theorems 6.14 and 6.15. | **Adapt** the separation of equations and models. Both free models and continuation-passing semantics are available in the study. | In §§4.2 and 4.6 test the declared laws and admissions. Requiring the first implementation would exclude other realizations. The paper's completeness result concerns its calculus. |
+| Does one allowance cover all arguments? | Kura, Gaboardi, Sekiyama, and Unno, ["A Category-Theoretic Framework for Dependent Effect Systems"](https://arxiv.org/abs/2601.14846), 2026, §6.1, Corollary 31. | **Adapt** the bound conditional on the argument values. A bound uniform over all values can overstate what a particular request needs. | In §4.2 keep dependencies through composition. Recheck after a change to the inputs or the set of possible calls. The program analysis supplies no measured times for §5.3. |
+| What does the connector fix? | [Modelica 3.7, connection equations](https://specification.modelica.org/master/MLS.pdf#page=137) and JuliaHub, [Connectors and Networks](https://help.juliahub.com/dyad/stable/manual/language/connectors.html), “Every flow field needs a component equation”, and [One Model, Two Analyses](https://juliahub.com/blog/one-model-two-analyses-steady-state-sizing-transient-simulation). | **Adopt** signed balance with consistent port orientation and distinguish it from the component equations needed in §5.1. **Adapt** the comparison of equilibrium and transient analyses. | §4.2 tests which values the laws determine together. Recheck when the requested result changes. Flow balance does not supply a calculation order or a prediction of the assembled system’s performance. |
+| Which effects end on exit? | Bosman, van den Berg, Tang, and Schrijvers, ["A Calculus for Scoped Effects and Handlers"](https://arxiv.org/abs/2304.09697), LMCS 20(4), 2024, §7.1, and Matache, Lindley, Moss, Staton, Wu, and Yang, ["Scoped Effects as Parameterized Algebraic Theories"](https://arxiv.org/abs/2402.03103), 2024, equations 32–34. | **Adapt** the distinction between work inside a scope and the continuation outside. Bosman et al. show a choice escaping its intended scope when work is deferred. | §§4.4 and 4.6 check what remains possible on exit. The extra check matters when forwarding, cancellation or delayed execution could change the effect. Use [A.6 §4.7](https://fpf.tools/A.6:4.7) for changing an interaction protocol. The work in §5.3 has its own timing rule. |
 

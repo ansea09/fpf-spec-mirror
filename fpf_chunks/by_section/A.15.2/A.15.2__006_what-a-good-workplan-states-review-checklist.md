@@ -6,16 +6,17 @@ section_id: "A.15.2:5"
 section_title: "What a good WorkPlan states (review checklist)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__006_what-a-good-workplan-states-review-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:5 — What a good WorkPlan states (review checklist)"
-line_start: 32589
-line_end: 32603
+line_start: 33923
+line_end: 33937
 dependencies:
   - "A.10"
   - "A.15"
   - "A.15.1"
+  - "A.15.2"
   - "A.15.3"
   - "A.15.4"
   - "A.15.5"
@@ -61,7 +62,7 @@ keywords:
 
 Apply the items needed by the coordination or comparison claim; this is a recognition palette, not a required full schema:
 
-1. **Present EntityOfConcern, horizon, and cadence** (for example, the current service system and “W36 surgeries” or “daily ETL”), with possible future performances kept as plan-content designators.
+1. **Present EntityOfConcern, horizon, and cadence**, with possible future performances kept as plan-content designators.
 2. **`PlanItem` content components** with intended-performance designator, target Method or family, the selected method-description episteme when one plan claim relies on it, planned windows or entry conditions, and dependencies.
 3. **Intended performer System or local system-role-kind conditions**, any reference to an existing assignment occurrence and its declared species, and the A.2.2 capability threshold or fit condition; a proposed holder-and-kind pair or threshold is not an assignment or fit result.
 4. **Safety envelopes**, constraints, and other admissibility conditions for planned work.

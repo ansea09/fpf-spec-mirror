@@ -6,12 +6,12 @@ section_id: "C.41.TF:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:7 — Conformance Checklist"
-line_start: 99498
-line_end: 99507
+line_start: 107508
+line_end: 107517
 dependencies:
   - "C.37"
   - "C.41"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.41.TF:7 - Conformance Checklist
 
-For a particular handover, inspect what the recipient can recover from that record. For a reusable form, follow how its fields and transfers carry the necessary distinctions over the allowed inputs. A filled case can resolve an uncertainty about the mapping or about how a recipient reads it.
+For one handover, inspect what the recipient can recover from that record. For a reusable form, establish how the transfer preserves the necessary associations over the allowed inputs (§4.3). A misreading can expose a defect. A correct reading of one entry establishes only that use.
 
 - Can the intended recipient recover the subject, question, comparison basis, answer and sufficient grounds?
 - Can the form distinguish the answers its question admits? When a negative answer or an unresolved value is meaningful, can the recipient tell it from the other possible answers?

@@ -6,12 +6,12 @@ section_id: "C.35:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:4 — Solution"
-line_start: 87668
-line_end: 87708
+line_start: 92817
+line_end: 92862
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -51,9 +51,13 @@ keywords:
 
 ### C.35:4 - Solution
 
-Ask what decision the result can settle. One candidate checked against every applicable constraint can establish feasibility within the model. It may complete a commission to find any suitable design. A claim that no design qualifies requires grounds that cover every admissible alternative, such as an exhaustive search or a proof of incompatible constraints. A search that stops without a candidate can still tell the next designer which alternatives were examined. When one design uses less energy and another takes less time, both can be nondominated. To call a design nondominated, exclude alternatives that do at least as well on every stated criterion and better on one. State the set over which this was established. A claim that a design is best needs a ranking or trade-off rule for the commission and grounds that the design ranks at least as high as every admissible alternative. A verified bound may settle that comparison. If the leading alternatives remain incomparable, the requirement for a greatest design can have the answer that none exists. A commission to select one can leave the choice to the authorized recipient or require a further preference. For the entire nondominated set also show that each feasible design left out is dominated by some feasible alternative. Two designs with identical values can both qualify. Say if you keep one representative per value vector. A unique optimum also excludes ties for the best value. A unique feasible design excludes every other feasible design regardless of preference.
+**Does any design qualify?** One design meeting every applicable constraint can settle feasibility within the model. An unfinished search can still tell the next designer which alternatives were examined. A claim that none qualifies needs grounds covering every admissible alternative, such as an exhaustive search or a proof of incompatible constraints. When searching a simplified model, map the allowed starts, changes and finishes into it. If every qualifying sequence would still qualify in the model, proving that the model has none excludes them in the original task. The converse can fail even if each change is possible in isolation. To carry out a proposed sequence, [recover the corresponding changes in the original task](https://fpf.tools/C.34:4).
 
-Judge the result and its production separately. A verified design can serve the commission whoever suggested it. To credit an agent with designing the organization, identify the decisions left open by the input, the method or generator, and the evidence that the agent made them. A fixed input that already specifies the organization can support an assessment of how the agent checked it. Claims about the installed organization depend on evidence about the installation. State any material limit or next check in the existing account when possible.
+**Which designs qualify by comparison?** To call a feasible design nondominated, exclude feasible alternatives that do at least as well on every stated criterion and better on one. For the entire nondominated set also show that every feasible design left out is dominated by some feasible alternative. State the set searched and the set covered by the argument. Two designs with identical values can both qualify. Say if you keep one representative per value vector. To keep developing them, [which changes can the retained design support](https://fpf.tools/C.40:4.12.1)?
+
+To call a design best, establish that under the applicable preferences it ranks at least as high as every admissible alternative. A verified bound may suffice. With incomparable alternatives there may be no greatest design. Selecting one may require a further preference or a choice by the authorized recipient. A unique optimum excludes ties for best. A unique feasible design excludes every other feasible design regardless of preference.
+
+**Who contributed what?** Where the commission accepts any verified solution, the design can qualify whoever proposed it. To credit a participant with designing the organization, identify the choices left open by the inputs and generation method and what shows who made them. A participant given the organization can still have designed the check. Distinguish what a run returned, what the recipient adopted and what was installed. Look for the decision and installation evidence when those facts matter.
 
 Use the smallest sufficient path:
 
@@ -64,7 +68,7 @@ Use the smallest sufficient path:
    - A transformation adds source and result objects, trace, preservation, and loss.
    - A discovery adds observation or extraction basis, what is observed, what is inferred, what remains unknown, the covered and unexplored region, uncertainty, and validation.
    - A generative proposal adds constraints, proposed organization content, known omissions, and validation needs; state the origin of any input on which the commissioning decision depends. For preservation, also identify the baseline and the relation to what is proposed.
-4. When reliance depends on how the result arose, establish the operation and the history facts material to that use. Add the Method, independently admitted dated `U.Work`, and production, discovery-use or Work-to-change relation only when those claims are being made; retain the premises and evidence each requires.
+4. When reliance depends on how the result arose, establish the operation and the history facts material to that use. Add the Method, independently admitted dated `U.Work`, and production, discovery-use or Work-to-change relation only when those claims are being made; retain the premises and evidence each requires. A rule can allow several results. To identify what a run returned, recover its output or establish the inputs and all conditions that determined it, including tie resolution and any random draws that mattered. If different outputs remain possible, a successful rerun can establish admissibility while leaving the original result open.
 5. Add bearer feasibility, realized structure, publication, archive or front policy, evaluation, measurement, decision, reusable-generator, or next-claim references only when the intended use relies on that claim. Use the pattern for that claim rather than copying its dossier into C.35.
 6. Stop when the receiver knows the supported next move and any unresolved condition, material limit or return. Materialize the optional full note only when those facts or their relied-on branch details need an independently reidentifiable result.
 
@@ -78,6 +82,7 @@ Use these patterns when their questions arise:
 | `C.29` | An unresolved mathematical-representation choice, transfer, or reliance question. |
 | `C.30.AD` or `C.30.ASV` | Descriptions and views. |
 | `G.5`, `C.18`, and `C.19` | Selected-set, archive, front, and pool claims. |
+| [C.40 §4.2.10](https://fpf.tools/C.40:4.2.10) and [§4.2.1](https://fpf.tools/C.40:4.2.1) | Did generation or selection exclude a proposal? What can the next designer change? |
 | `E.24.PUB` | Publication occurrence, form, and carrier. |
 | `E.17` | A publication that is an episteme projection. |
 | `C.32.PAD` and `C.32.ADR` | Project architecture decisions and their ADR-like publication, respectively. |

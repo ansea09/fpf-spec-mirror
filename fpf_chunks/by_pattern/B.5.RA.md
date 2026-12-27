@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RA.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
-line_start: 51131
-line_end: 51515
+line_start: 53265
+line_end: 53653
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -70,7 +70,7 @@ Locate the source's definitions when a word or symbol admits different readings 
 
 #### B.5.RA:4.2 - Recover the main reason
 
-What difficulty does the construction, lemma or comparison overcome? Explain what the author establishes first, what this makes possible and how it leads to the conclusion. Look for the method actually used, such as reduction to an easier problem, an invariant or an exhaustive division into cases. Reconsider your reading if it cannot account for a decisive step.
+What does the last inference need that the starting premises do not yet supply? Follow that need back until you reach the construction, lemma or comparison that meets it. Now follow the result forward. Which choices did it settle? An invariant can exclude a result from all permitted operations. A reduction can let a solution to another problem supply the missing one. Recover why the restriction survives each operation or how to convert the other solution back. Reconsider your reading if it cannot explain a decisive step.
 
 #### B.5.RA:4.3 - Recover the dependencies of the conclusion
 
@@ -82,7 +82,11 @@ Read a claim about a whole back onto its subject. Which parts have to work toget
 
 Distinguish a supplied premise, an earlier result and a temporary assumption. Recover where the argument discharges the assumption and what follows then. If this reasoning is unfamiliar, obtain an explanation before using the assumption as a fact.
 
-**Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Hold the requirements fixed and try a different construction. To show a choice is forced, start from what **every** successful construction must achieve. For example, when the required result just attains a bound, find exactly when equality can hold. Which changes would make the bound unattainable? Can you use the remaining freedom to generate alternatives (§5.1)?
+**Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Keep the requirements fixed. A successful construction without the step settles that it was optional. To prove necessity, derive a condition every successful construction must meet and show why omitting the step would violate it. Make sure the argument excludes replacements as well.
+
+**When the requirement just attains a bound**, recover where each inequality could become strict. If the result must equal both ends of a chain of inequalities, every link must be an equality. Read those equalities back as restrictions on the choices. Where a condition applies only at certain stages, derive what must hold at each of them. What can still vary in between? To describe all solutions, show both that every permitted variation works and that no solution escapes the description (§5.1). An enforced property may still leave several ways to obtain it.
+
+**What did the performer actually do?** Keep the surviving observations fixed. Could another allowed construction have produced them? If so, find where the alternatives first differ and what could still carry evidence of that difference. An argument from the required result alone needs grounds that the performer met the requirement.
 
 A lemma's statement and conditions may suffice to apply it. To change a proof, recover the reasoning affected by the change.
 
@@ -92,7 +96,7 @@ For a transition you cannot follow, recover the relevant definition, rule, earli
 
 A useful self-explanation supplies this relation. “I understand this line” reports confidence; a paraphrase repeats the claim. Neither supplies the omitted inference when that is the difficulty.
 
-Work a small instance when it helps reveal an operation or dependence. Identify what carries the inference through the stated domain. In :5.1 the step for an arbitrary integer holds throughout the range, including when shown in a drawing. Substituting 3 checks one value. One admissible failure would suffice to refute an assertion made for every value.
+**How far does the step reach?** For a claim about every allowed input, take an arbitrary one and follow the inference using only conditions available throughout that range. If the reasoning splits, show why the branches cover the range. For repeated steps establish the starting case and why the required property survives each permitted step. Include a reason for termination when completion is promised. A single admissible failure refutes a universal claim. A worked instance may help locate the operation to justify. Use its particular features in the general argument only where the premises supply them.
 
 If the source's resources do not close the gap, ask for the missing step with its premises and desired result. Justify your repair and keep it distinct from the author’s reasoning. Keep the consequence conditional when a premise remains unresolved and conditional use is sufficient.
 
@@ -120,7 +124,7 @@ If the conclusion is unstated, propose the claim the offered reasons appear inte
 
 Where the wording admits readings that change the support, make the alternatives explicit. Compare them with the assertions, the question under discussion, surrounding replies and any shared premise that can be established. Prefer the reading that accounts for those contributions with the fewest unsupported additions. Interpret the source fairly. If you strengthen its argument, identify the improvement as your own. Agreement with the conclusion is no reason to prefer a reading.
 
-Ask a discriminating question when a reply is available: “By free, do you mean unbooked at that time or without a hire charge?” If the source cannot be consulted, preserve both live readings or limit the use to what they share. Choosing a provisional reading can be sufficient for examining its consequences; it does not resolve the remaining ambiguity.
+Where the source is available, ask about a consequence on which the readings differ. Could one property hold while the other fails? Which would count for the decision under discussion? If the source cannot be consulted, preserve both live readings or limit the use to what they share. Choosing a provisional reading can suffice for examining its consequences. The ambiguity remains.
 
 An **argumentation scheme** describes a recurring arrangement of premises and conclusion. Try one as a hypothesis about the inference. Fill its places from the recovered claims and identify every place missing. For expert opinion, find the relevant expertise, the assertion and the proposition it is offered to support. Someone who handles a booking calendar can instead know its entries through ordinary access. A professional title by itself does not establish either expertise about this question or knowledge of this occasion.
 
@@ -389,7 +393,7 @@ Treat their term-matching and layout rules as search aids, not universal inferen
 
 **Limits of a question catalogue.** Hernández's [*Disentangling Critical Questions from Argument Schemes* (2023), §§2–5](https://doi.org/10.1007/s10503-023-09613-w), contests the idea that scheme questions supply a complete evaluation. Adapt its attention to the question–answer exchange and the counterargument it can produce. The article proposes, but does not solve, a comparison of argument strength. The present synthesis keeps schemes useful for recovery while requiring contextual grounds for an evaluative conclusion; it adopts no score based on counting failed questions.
 
-**Bounded method choice.** Compare line-by-line paraphrase, full proof validation and use-directed recovery on the same short argument. Paraphrase can retain the odd-sum formula while missing the equal-increment reason. Full validation answers correctness, but may spend effort inside usable lemmas. Recovering the main reason together with the needed transitions gives the explanation or changed-use basis sought here.
+**Bounded method choice.** If a reader can restate the conclusion but cannot use it under a changed condition, recover the inference that consumes that condition and what relies on it. Open a supporting lemma when its meaning, conditions or justification matter to this use. A separate request to validate the proof can require checking the lemma even when its application is clear.
 
 Select it when that is the unresolved task; retain full validation when correctness of the complete argument is the required conclusion. The drawing-recovery case extends the dependency method to a practical inference without treating mathematical proof as the sole form of reasoning. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
 

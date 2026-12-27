@@ -6,12 +6,12 @@ section_id: "C.40.PC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__003_problem.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:2 — Problem"
-line_start: 97271
-line_end: 97278
+line_start: 104886
+line_end: 104889
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -26,9 +26,5 @@ keywords:
 
 ### C.40.PC:2 - Problem
 
-A niche, a worthwhile problem, and a proposed contribution answer different questions. A niche is a possible fit between a contribution and a use. The problem explains why an inadequate or foregone result matters there. The contribution says what could be supplied and how the receiver would recognize it.
-
-If these are collapsed, a supplier's enthusiasm is treated as demand, a proposed offer as a commitment, and a useful intermediate result as a promise of benefit. “Recover missing evidence” is read as “approve faster,” although neither the time saving nor the approval is established. Alternatively, a practitioner rejects a useful problem merely because no feasible way to address it is known yet.
-
-The needed move is to make the value and contribution claims separately inspectable, preserving uncertainty without losing a worthwhile next question.
+A niche is a possible fit between a contribution and a use. The problem explains why a missing result matters there. An offer identifies what someone could supply. We can mistake enthusiasm for a product for evidence of demand. We can also dismiss a genuine problem because we see no way to solve it yet.
 

@@ -6,12 +6,12 @@ section_id: "C.36:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:5 — Archetypal Grounding"
-line_start: 88122
-line_end: 88192
+line_start: 93302
+line_end: 93404
 dependencies:
   - "A.1"
   - "A.10"
@@ -81,6 +81,8 @@ An engineering lead must keep several lines of cooling modules current. The arch
 
 Pick a later design. Which earlier module, design rule or test did the team obtain? Follow the decision to find what they reused, changed and passed on. If two teams chose the same module, check for a common supplier before crediting transmission between them. If they chose different modules, did they pass on a rule for generating or comparing variants? Trace that rule into the next review. A change to that rule could affect several lines at once.
 
+Suppose two teams independently propose cooling a second component through the mounting plate. Both learnt which alloys conduct heat well. Before crediting a transfer of the design itself, look for what each team knew about the plate and which properties it used to propose the change. Give the next team access to material properties. Can it identify another usable path before seeing the earlier proposals (§4)?
+
 Use E.18.1 to follow the engineering problem into Work. For an architecture candidate, state the supported use of the result and any outstanding condition (C.35) before combining it with other contributions (C.32).
 
 #### C.36:5.2 - Music And Dance Style Engineering
@@ -89,7 +91,17 @@ A festival uses “contemporary” for performances, a way of teaching and a bod
 
 Identify the variant in the festival archive. Agree with teachers which features students must practise for the class to count. If the point is to coordinate a duet lift, a class practising only the floorwork in the same clip does not qualify. Recover from lesson records which classes taught the lift. Check the correspondence again if the choreography or syllabus changes (§4.1).
 
+The programme also uses labels such as “prog”, “post-prog”, “hip-hop”, “battle” and “TikTok dance”. Does “school” identify the institution or what it teaches? What counts as “technique” or enters the “canon”? For a poster series, the jury asks for a new scene in the earlier visual style. A designer depicts the same scene in a different style. The designer has preserved the subject while changing what the jury asked to retain. Ask which features the jury will judge (§4.1). A trend in timing need not track a trend in pitch intervals.
+
 Suppose the festival needs six of its eight partner classes to teach the variant before it commissions a shared rehearsal. The timetable lists all eight classes, the archive records 90 plays of the clip, and judges scored the festival performance highly. These records can support scheduling, a report on recorded plays and an account of jury recognition. To make the rehearsal decision, count distinct partner classes in which the variant was taught during the agreed period. If six distinct partner classes document teaching it, the festival can commission the rehearsal on that criterion. Two confirmations and six outstanding reports justify saying that at least two classes taught it. After the period closes, suppose three classes confirmed teaching and three established that they taught no session using the variant. Even if both remaining classes taught it, the total could reach only five. The target was missed. If the period is still open, check which classes have time to teach and which share an instructor or a session before committing the festival. To credit the clip with a change, trace which part teachers used and how it changed their teaching. They might already have taught that way.
+
+Five ensembles each season from the same seven give at least three in common across two seasons. If all five returned, both counts would still hold. To invite a particular returning ensemble, recover the names (§4).
+
+**Can singers find the starting pitch?** A class records pitch changes in semitones. Who supplied the starting pitch? Vary it within range while keeping the steps. Then vary the tune while keeping the start. One version per sequence of steps precludes the first contrast in that collection (C.40 §4.2). A teacher can create it by transposing. If the teacher sounds the start, a singer can follow. Without it, habit may supply the customary pitch. For a different intended start, can the singer recover it from the preceding chord and the score? Before giving the class a transposed pair, let learners choose the versions to compare. Supplying that pair can reveal which difference to investigate (§4).
+
+**What will the ensemble admit?** Suppose only rotations of the rhythm in C.36.RP §5.2 reach the ensemble. Every rotation also fits “any three onsets in eight pulses”. No number of accepted rotations separates the rules. Allow one onset to move independently. In the rotation `0,2,5` move 5 to 4 to obtain `0,2,4`. Clap both. The cyclic gaps change from `2,3,3` to `2,2,4`. Rotation preserves the gaps up to cyclic shift (§4).
+
+With the onsets marked, ask players whether to admit the change and why. Acceptance fits the broader rule. It also fits a third rule requiring three onsets with no adjacent pair. Try `0,2,3` to separate those two. To test whether players can hear the change, compare performances without the marks. To teach the distinction, let learners invent another test.
 
 The project's next move may concern the archive (`C.18`), the pool of variants (`C.19`), a declared selection (`G.5`), teaching, recognition or platform mediation. Use `E.24.PUB` for a publication occurrence or audience availability and `E.17` for a source-backed projection.
 
@@ -102,6 +114,8 @@ For example, use B.2 or B.2.P for MHT and whole reidentification; A.1 or the app
 A team sees the same agent patterns rising in its benchmark rankings and appearing in more community projects. The team can report the observed co-occurrence within the rankings and projects actually examined. The rankings could have influenced the projects. A change in the work teams undertake, a common template, or a change in which projects become visible could also produce this record.
 
 Suppose the benchmark rewards passing fixed examples and the team's own commission requires agents to adapt to changed inputs. The team can change its evaluation to test that commission directly. To claim that the changed dashboard altered other teams' choices, establish which teams could see it, what choices they made, and what comparison or other causal evidence distinguishes dashboard influence from the alternatives. A repository history can already establish one team's use of a particular template. It can leave open why the template became more frequent across the community. Record the project decision with `C.11`, and examine transmission, selection or retention across the practice here when that wider conclusion matters.
+
+Teams have coordinated two agents trained by separate runs of their own software. A new collaborator implements the published training rule independently. Insert the collaborator’s agents in the same tasks, holding the information available during play fixed. Does cooperation survive? If it fails, compare the choices each team made where the rule allowed several implementations. If it succeeds, which implementation differences have actually been tested (§4)?
 
 #### C.36:5.4 - Neighbor boundaries
 
@@ -128,5 +142,23 @@ Continue the arrangement for that class. The teachers' remaining time is needed 
 
 Now suppose the school is considering archive-only study for the next class. The current observations do not support that receiving condition. The school has an authorized preparation session in which the learners can try a representative task with only the access and support allowed for independent use, and its result will determine whether the archive-only arrangement can be used or teaching support must remain.
 
-Select the trial if its expected benefit warrants the effort and the teacher can arrange it without giving away the step under test. This completes the recommendation to test, not the trial or a transmission claim for the new condition. A later tested-change claim must use the actual receiving Work and observations; causal explanation remains a separate question.
+Select the trial if its expected benefit warrants the effort and the teacher can arrange it without giving away the step under test. This completes the recommendation to test, not the trial or a transmission claim for the new condition. A later tested-change claim must use the actual receiving Work and observations. Causal explanation remains a separate question.
+
+#### C.36:5.6 - Recommend a demonstration or introduce a partner?
+
+Two groups use the same two marks for ‘ready’ and ‘waiting’, with the meanings reversed. Half the senders follow each convention and so do half the recipients. Everyone sends or reads one message and uses their own convention. Pair people who share a convention and every message is read as intended. Pair them across groups and every message is misread. The frequencies of the two conventions in each role are identical in the two arrangements.
+
+Now a service suggests a demonstration to each new sender and proposes a recipient. Suppose everyone follows both suggestions and each sender uses the demonstrated convention. The service can distribute each convention to half the senders and keep the membership of both groups of recipients fixed. How many introductions have to change?
+
+Count first-convention demonstrations as row one and first-convention recipients as column one. Keep the demonstrations fixed. Give each person one turn. The success chances are 1 on the diagonal and 0 elsewhere. For 20 messages with ten in each row and each column, four first-to-first contacts imply four second-to-second. Eight messages are read correctly. To reach sixteen, we need four more first-to-first contacts (§4.2). Swap the recipients of two mismatched senders of opposite conventions. Each swap repairs two messages, so four such swaps suffice if all are allowed. Each sender who keeps a mismatched recipient would still fail. At least eight senders must change recipients. If participants decline introductions or adapt their marks, recover the actual contacts and responses before using that calculation again.
+
+To teach the choice of partner, let a successor see the demonstrations and the available recipients and choose the introductions before the service suggests them (§4.2). Success with the service might leave the successor unable to notice a mismatch.
+
+#### C.36:5.7 - Does an explanation help the next author decide?
+
+A reviewer explains when to seek new sources (C.39.SMS §5.1). Each new author sees one review and writes another. Half see such an explanation and half include one themselves. All could be repeating what they saw or all could be doing the reverse. Neither increasing nor decreasing exposure promises an improvement on those figures alone (§4.2). If those responses hold, raising exposure to three quarters would produce explanations in three quarters or one quarter of the reviews respectively.
+
+Can we expect explanations in at least three fifths of the new reviews? For the earlier overlap `t` in §4.2, the response rates were `2t` and `1−2t`. At the proposed exposure the expected share is `1/4 + t`. With the rates fixed, it suffices to establish whether at least 35% of all authors both saw and supplied an explanation. If each new review instead becomes equally likely to serve as the next model, repetition carries the difference in starting shares forward. Reversal preserves its size but reverses its sign at every step.
+
+An author may learn to explain the choice while a specialist does the searching. To study independent action, vary whether a new source is needed and keep access comparable. Observe who decides to seek new sources and who does the searching before offering a prompt (E.23.CDI §4.2.2).
 

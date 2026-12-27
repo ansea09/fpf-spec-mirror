@@ -6,12 +6,12 @@ section_id: "C.16.Q:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__006_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:4 — Solution"
-line_start: 63647
-line_end: 64011
+line_start: 66300
+line_end: 66666
 dependencies:
   - "A.10"
   - "A.16"
@@ -51,11 +51,13 @@ Inspect quality wording when its sense, bearer, comparison or consequence is unc
 
 1. **Read the whole assertion.** Recover what the sentence claims or asks. Retain its wording when an inspectable before/after comparison is needed.
 2. **Recover the subject being described or evaluated.** Distinguish the EntityOfConcern being described from its description, publication face or carrier when that distinction changes the claim. If the question could concern a component, the operation of several components together or the encompassing whole, identify the kind of whole and the relation the judgement depends on. A Method can prescribe what its parts must do together. A record of Work can establish which parts were performed together on this occasion. Keep the component result fixed and vary the others or their arrangement. If the requested conclusion can change, restore the relation between the assessed subject and the subject of the original question. An applicable common rule or a direct assessment of the required whole can settle the question. Keep ordinary non-governed wording ordinary.
-3. **Distinguish the plausible interpretations.** Use the stated purpose and interpretation scheme, together with any relevant evaluation conditions or comparison, to resolve plausible alternatives. If an existing endpoint already conveys the intended claim, use it and stop this repair. Keep a short Candidate-Set Note only when unresolved alternatives need to remain inspectable for the receiving decision or publication; use an existing explanation when it already does that job.
+3. **Distinguish the plausible interpretations.** For each one, state what could change the judgement. Could the same subject receive a different appraisal if only its description, the assessor’s purpose or the comparison rule changed? Would a change in the subject show up under that rule? Recover which differences the assessment actually used and which matter to the recipient. Use a sufficient existing explanation directly. Keep a short Candidate-Set Note only when unresolved alternatives have to remain inspectable.
 4. **Follow the recovered question.** For action-oriented wording, a relation, evidence, a gate or another non-quality question, apply its subject rule. Use A.6.A, A.6.P, C.16.P or another recovery pattern only while the corresponding meaning is still unclear. An adequately expressed question can finish without a `QualitySense`.
 5. **Choose a sense when a transitional ascription is needed.** Select the applicable `QualitySense` and retain consequential rival interpretations while they remain unresolved. Explain a rejected alternative only when that distinction helps recover the intended claim.
 6. **State the supported interpretation.** Use ordinary language when it suffices. For a known endpoint use its form. To keep rival readings inspectable in the transitional form use one ascription per represented reading (§4.1). Add result, evidence, grounding or cross-local references only for independently established relations used by that reading.
-7. **Apply conditions for a further use.** A clarified quality statement can contribute to a decision, evidence claim or other result. Establish that further use under its own rule; the word “quality” and completion of the repair do not establish it.
+7. **Apply conditions for a further use.** A clarified quality statement can contribute to a decision, evidence claim or other result. Establish the connection to that result under its own rule.
+
+**What if both the work and the requirements changed?** To compare two versions for the present task, apply today’s requirements to both where possible. For coverage, take each required question. Could the recipient answer it with the earlier version and the same available help? With the later one? Retain newly answerable questions and losses separately. A higher count can conceal the loss of a required answer. If requirements changed between assessments, check which earlier findings still answer today’s questions. Where results are missing, compare only the part the evidence covers or establish bounds on what the missing answers could change.
 
 #### C.16.Q:4.1 - Transitional repair frame: quality-sense interpretation anchored by `qualityTermAscription(...)`
 
@@ -199,7 +201,7 @@ A declared local use under one effective ReferenceScheme MAY operationalize one 
 * In NQD, QD or selector use, the evaluative Q head defaults to `QS.UseValue` unless another sense is explicitly declared.
 * Resolve an engineering quality claim to an explicit `U.Characteristic` with its CSLC Scale or a `Bundle` (§4.5).
 * Description of experienced phenomenal character uses `QS.PhenomenalCharacter`; preconceptual fit or felt rightness uses `QS.PreconceptualFit`.
-* A claim about distributed fit in a learned representation uses `QS.LatentFit`; a claim about closed-loop adequacy uses `QS.ControlAdequacy`. A model can also receive a different evaluation under its corresponding sense; the phrase “model quality” alone selects none of them.
+* A claim about distributed fit in a learned representation uses `QS.LatentFit`. For `QS.ControlAdequacy`, identify what the model helps the controller distinguish and what the policy can do with that distinction. Does it change a choice, including revision of a plan, in time to affect the controlled result ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? Two representations can lead to identical actions despite different assessments of fit. To compare control, establish the consequences for the closed loop over the required horizon. The phrase “model quality” alone selects neither claim.
 * Evaluation of an explanation's epistemic merit uses `QS.ExplanatoryMerit`. A different claim, such as readability of its presentation, retains its own subject and criteria.
 * For architecture wording, distinguish the bearer first. Engineering quality of the system and fitness of its architecture description use different subjects and criteria; the latter uses `QS.ArchitecturalDescriptionFitness`.
 

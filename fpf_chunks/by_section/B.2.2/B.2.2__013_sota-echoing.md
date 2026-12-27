@@ -6,12 +6,12 @@ section_id: "B.2.2:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__013_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:10 — SoTA-Echoing"
-line_start: 47223
-line_end: 47230
+line_start: 48919
+line_end: 48926
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,5 +46,5 @@ A historical comparison clarifies the coordination question. [Maier (1998), *Arc
 
 FPF adapts this distinction in B.2.2:4.3 by recovering the controller or distributed-coordination facts and naming any protocol or governance claim separately. Maier's taxonomy does not supply the A.1 or `U.System` recognition tests.
 
-In :5.2, access to a provider's check and authority to change it can come apart. Verify each commitment and its effect on the assembly before relying on either.
+Section 4.5 separates access to a service from authority to change it. Section 5.2 illustrates how to locate the restriction that would survive replacing one service.
 

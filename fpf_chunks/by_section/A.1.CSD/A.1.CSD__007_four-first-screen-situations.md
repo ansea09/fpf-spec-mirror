@@ -6,12 +6,12 @@ section_id: "A.1.CSD:5"
 section_title: "Four First-Screen Situations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__007_four-first-screen-situations.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:5 — Four First-Screen Situations"
-line_start: 4474
-line_end: 4515
+line_start: 4651
+line_end: 4698
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -33,6 +33,7 @@ dependencies:
   - "C.29"
   - "C.30.ILC"
   - "D.1"
+  - "D.6"
 keywords:
 ---
 
@@ -46,6 +47,12 @@ keywords:
 | A nutrient pulse in a bioreactor may change living and engineered Systems. | Trace supported feed and effluent relations separately from modal biological and operating paths, and recover actual whole/part facts. | Return the separate consequence claims and current limit; choose spatial sampling, pressure observation or effluent measurement by what they contribute together to a feasible, worthwhile programme (§4.1 step 10). |
 
 The same discovery action changes all four situations. Their domain Methods, quantities, evidence rules, and decisions remain different.
+
+**What could the on-call team miss?** In the second case the platform records failures and sends the night calls. A loss of power can silence both. Even with an empty log, the platform could be down. The coordinator arranges a check from a different site. The site can see the interruption on its own power, but its message still has to pass through the affected platform. The team adds a radio link on independent power. Try the outage during the on-site job and follow the call all the way to someone who can act (§4.1, steps 4, 7 and 8).
+
+**Who could be missing when the office reports no waiting?** In the third case the office measures waiting from the moment an applicant takes a ticket. After a change of hours it stops issuing tickets before the first bus arrives. Interviews at the desk can miss everyone who depends on that bus, including people who stopped applying. Residents ask whether everyone entitled to the service can still get confirmation. Try the trip with those who stopped applying. Compare both windows with the same bus timetable and allow for the walk to the desk. Check for other ways to confirm. Anyone entitled to confirm who cannot do so now counts against a promise of access for all. To show a loss for that person, also establish that the old arrangement would have allowed confirmation under the same travel conditions. Who can still change the hours? See §4.1, steps 4, 7 and 9.
+
+**Who could lose a choice?** The location review service still recommends the same office. Its replacement drops the reason for excluding a second office. Can the planner tell whether a change in bus times calls for reconsidering that office? Exactly one obstacle ruled it out, either a late bus or lack of space. A new early bus removes only the former. The planner can no longer tell which reason applied unless another source still supplies the distinction. See §4.1, step 4.
 
 For example, a district coordinator must notify every reading room whose official opening hours will change next week. The signed decision changes the hours of North and West and explicitly preserves the hours of every other room in the district. Comparing the new hours with the previous ones confirms that both changes qualify. North and West complete the list. If a staffing decision preserves every room's official hours, the complete list for that question is empty. To answer whether any visitor actually faced a closed door, use evidence of operation. The signed decision alone leaves that question open.
 

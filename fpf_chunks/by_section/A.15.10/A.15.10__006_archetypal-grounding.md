@@ -6,12 +6,12 @@ section_id: "A.15.10:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:5 — Archetypal Grounding"
-line_start: 35538
-line_end: 35565
+line_start: 37021
+line_end: 37052
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -35,7 +35,7 @@ An AI assistant resumes a wording review at paragraph six. Its summary says “f
 
 It opens the method's operative section and the last substantive result. The records cover paragraphs one through five under that rule. The sixth was only located. It reads the sixth paragraph as a connected argument and tries removing “approved” from a procedure name. The word identifies which procedure may be used, so deletion would change the instruction. It retains the word and explains that contribution through the review's existing result.
 
-The return recovered both the position and the method. It did not require reviewing the first five paragraphs again.
+The assistant could have retained “approved” simply by leaving the procedure name alone. Its explanation shows how removing the word would extend permission to other procedures. That establishes the contribution the review was meant to find (§4.5). The record of the earlier reviews let it resume without repeating them (§4.3).
 
 #### A.15.10:5.2 - The recipient receives a conclusion with an obsolete condition
 
@@ -45,13 +45,17 @@ The recipient recovers the price comparison method and the condition for the cre
 
 With the other selection conditions unchanged, B is now the cheaper option. If another criterion would change the selection, price alone would not settle it.
 
-Here one changed condition settles which part to recalculate. What if the outgoing colleague had written “check the reuse credit”? A recipient following that instruction could produce the same calculation. To establish who first identified the credit as decisive, recover the comparison made before the hint.
+Here one changed condition settles which part to recalculate. What if the outgoing colleague had written “check the reuse credit”? A recipient following that instruction could produce the same calculation. To establish who first identified the credit as decisive, recover the comparison made before the hint (§4.6).
+
+**What if the service discards rejected offers during the pause (§4.1)?** Its shortlist gives the correct answer to the original query. Suppose it keeps only A. Learning that A has lost the credit now leaves the recipient unable to compare it with B. If instead B had quoted 720, A would still have won. Both quotes for B fit what remains. A colleague who can supply B’s firm quote in time lets the recipient decide with the shorter record. To place the order, the recipient also needs a way to take up the winning offer.
+
+Suppose the colleague is to improve the selection method. Before seeing any advice about credits, she asks which terms could change with a revision. On finding the condition on A’s quote, she proposes comparing the two offers both with and without the credit. This reveals a reason to keep B until the specification is settled. Had the service retained B in a list headed “alternatives if the credit lapses”, she could have used the same calculation without devising that test (§4.6).
 
 #### A.15.10:5.3 - An ordinary pause needs no checkpoint
 
 A designer stops to answer a short question. The drawing remains open at the unresolved joint, the two alternatives and their load condition are visible, and the designer can explain the pending comparison. They continue the comparison.
 
-If the drawing is later transferred to a colleague, the same visible marks may be insufficient: the colleague may not know which load condition governs the comparison. A short annotation at that point can supply the missing contribution. The useful support depends on the receiver and the work, not on a universal note format.
+A colleague taking over the drawing can see both alternatives but cannot tell which load condition governs the comparison. The designer adds a comment beside the calculation pointing to the relevant load case. Can the colleague open it and apply its conditions to the joint? If so, this annotation supplies the missing contribution (§4.2).
 
 These are constructed illustrations. They demonstrate the operations and their different branches; they are not evidence of general productivity gains.
 

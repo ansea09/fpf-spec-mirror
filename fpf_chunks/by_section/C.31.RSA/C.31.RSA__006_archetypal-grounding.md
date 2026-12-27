@@ -6,12 +6,12 @@ section_id: "C.31.RSA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:5 — Archetypal Grounding"
-line_start: 81250
-line_end: 81358
+line_start: 85295
+line_end: 85405
 dependencies:
   - "A.10"
   - "A.19"
@@ -67,9 +67,11 @@ Comparing those cases with their requirements separates three contributions:
 
 Where the record does not explain a difference, recover that condition from the provider or governing requirement before deciding whether to remove it.
 
-The next account can therefore retain the common test and approval preparation, preserve the contractual witness, and propose an interface or adapter change for the recurring format exception. Replaying that proposed change through input, integration and test shows whether it preserves the required result and whether it merely relocates work.
+Apply §4.0 to the adapter. Suppose the first site can take versions A or B, the second B or C, the third A or C. Each pair could use one version. None serves all three. If the supplier may vary the version and can distinguish the third site in time, it can issue B to the first two and A to the third. Count the common interface design separately from the versions built. If engineering and delivery both record the same hour of adaptation, the work took one hour. After an interface change, check again where the work is actually done.
 
-For the next delivery, the contract requires an on-site witness. A prior test may cover the unchanged component, while the witness clause still calls for work at this site. If the new adapter changes a signal used in the component test, inspect the qualification boundary. Evidence covering that adapter and signal can be used directly. Otherwise qualify the affected path or choose an already covered configuration. The purchase or acceptance decision can use these findings under its own rule.
+Who designed the adapter? A workshop might cut it to a drawing from a bureau, from a design service or from its own engineer. The cutting record alone leaves all three origins possible. Completion before the bureau’s drawing arrived rules out its use but leaves the other sources open. If the workshop chose and justified the flange geometry alone, that supports a comparable flange assignment. Establish the remaining choices before entrusting the entire design to it.
+
+The next contract calls for the on-site witness. Keep the common test preparation and arrange the visit. Suppose the adapter changes an input signal. The old component test can still settle the response to the old signal. Compare the new signal with the range actually covered. If it falls outside, qualify the changed path or choose a covered configuration. If acceptance still calls for a trial at the site, run the service with the adapter in place. Return to §4.5 to compare changing the shared interface with retaining the local work.
 
 `ReusableStructureTriage`:
 
@@ -108,7 +110,7 @@ stopCondition:
   report-only accounting; establish comparison, evidence-validity or assurance grounds when that further use is made
 ```
 
-The interface change is available for design and testing. Once it is implemented, use the affected deliveries to establish where the adapter work now occurs and what its cost is.
+The interface change is available for design and testing. Once it is implemented, use the affected deliveries to establish where the adapter work now occurs and what its cost is. Count one design per interface if the order concerns designs. To find the work that remains local, count the corresponding work items or hours. Neither the number of interface variants nor the length of their description determines that effort.
 
 #### C.31.RSA:5.2 - Anti-case: high share hides a bad architecture move
 

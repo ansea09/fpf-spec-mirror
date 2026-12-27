@@ -6,12 +6,12 @@ section_id: "C.33:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:4 — Solution"
-line_start: 87186
-line_end: 87210
+line_start: 92327
+line_end: 92353
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -55,6 +55,8 @@ keywords:
 Start with the question the reader must answer or the decision this work must support. Which relation would settle it, and what does this view record about that relation? A confirmed entry can establish that one connection exists within the stated scope. To infer from an empty result that there is no such connection, establish that the source covered the relevant entities, relation and period and that its selection and display would have exposed a match. A filtered view can be complete for that particular inquiry.
 
 First establish that the entries you rely on can hold together. Resolve a conflict affecting the choice or justify the action on independent grounds. Compare the result the recipient needs across the arrangements still consistent with the record. If one action is justified in every case, a request to choose that action can finish. To describe the actual arrangement, list all permitted alternatives or explain why an outcome occurs, preserve the distinctions that change that answer or its grounds. Look for the assignment, rule or observation that can resolve a consequential difference. It may already be in the record.
+
+**Who could change the way the result is obtained?** Trace the result back through its use, its production and the choice of rule. Could the same links appear if a different participant had chosen the rule or put it into effect? Compare what the instructions had already fixed with the choices recorded during execution. Follow the rule back to its adoption if the instructions fixed it. For a handover, follow a proposed revision from the person or service allowed to make it to the operation that would first use it. Which intervening update or agreement would the successor need to secure?
 
 Work in this order:
 

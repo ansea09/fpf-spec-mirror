@@ -6,12 +6,12 @@ section_id: "C.40.CU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:4 — Solution"
-line_start: 95959
-line_end: 96064
+line_start: 103579
+line_end: 103689
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -30,7 +30,7 @@ keywords:
 
 ### C.40.CU:4 - Solution
 
-Connect an examined response to a useful application, construct an arrangement that can supply its result, and preserve or develop what a later enactment needs. Return from use to inquiry only when the unresolved distinction changes the application. Return from reproduction to the affected constituent or support condition instead of restarting every inquiry.
+*What happened? → What made it possible? → Who could use that effect? → Which contribution must we obtain again? → Could another arrangement dispense with it? → What will the next performer actually have?*
 
 #### C.40.CU:4.1 - Recover the response and the configuration that produced it
 
@@ -43,7 +43,9 @@ Distinguish these questions:
 - What did it make possible or change?
 - What result might someone obtain from that response?
 
-A new readout can expose an existing response. Training can create a new capability. A fixture can make an action unnecessary. Another participant can supply the decisive action. A changed metric can improve a reported score while the trajectory is unchanged.
+Compare the work before and during the probe. Did the means of observation expose a response that was already possible? Did practice during the probe change what the performer could do? Which operations did the surroundings make unnecessary, and which did another participant perform? Check for a change in the criterion too. The very same behaviour can earn a different assessment.
+
+**What could be gone by the time we look?** Keep the original measure of success. What other relation might change while the result is taking shape? Follow it through the attempt, including setbacks and recovery. Compare with a course on which the same endpoint could be reached without that change. A property of several participants together may escape separate inspections. Work out when and where it would be visible and whether looking could itself bring it about (§4.3).
 
 Keep the tested configuration recoverable without attributing everything it did to one constituent. A capability claim under A.2.2 names its holder and conditions. The surroundings need not be one System or one Agent. A model or recorded trace describes something; its availability does not make it a performer.
 
@@ -51,56 +53,57 @@ If the present material and known conditions already support the receiving use, 
 
 #### C.40.CU:4.2 - Construct a worthwhile receiving use
 
-Start from what the construct can do. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). Who could obtain what result with it, on what terms? A weight can supply resistance, a surface can support alignment, and a response to a task can reveal something about the environment.
+Start from the change the construct can produce or reveal. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). Where is somebody already working to obtain it, to prevent its opposite or to find out whether it has occurred? What would the next operation need in order to use the response there?
 
-Try the connection between the available response and the needed intermediate result. If a gap appears, ask whether to change the problem, the construct, the method, the performer or the supporting conditions. C.40.CD develops that reciprocal change; C.39.RO makes a successful construction reusable.
+Compare the range, precision, timing and duration required there with those the construct can supply. If the effect cannot produce the intended change, could observing it still settle another decision? Work back from that decision to the distinction required ([§5.2](https://fpf.tools/C.40.CU:5.2)). C.40.CD develops the changed problem and C.39.RO makes the construction reusable.
+
+**Can we use a passing opportunity?** Suppose a single effect can begin at any time from zero through `W`. It is present from its onset for at least `d` units of time and can vanish exactly then. We can check instantly at times fixed in advance without changing the effect. We have to see it before acting. The action takes `a` units from detection and must finish while the effect is present. We can schedule checks freely and start the action as soon as the effect appears in a reading. A check at `t` can secure an onset at `s` just when `s ≤ t` and `t + a < s + d`. Include any delay in getting the reading and using it in `a`.
+
+If `d ≤ a`, even immediate detection gives no guarantee. Otherwise set `h = d − a`. Work back from the last possible onset. Check at `W`, `W − h` and so on while the time is nonnegative. For every onset, including zero, the next check is either immediate or less than `h` later. We need all `1 + floor(W/h)` checks or as many at other times. An onset at each of the listed times must be covered and no check can cover two of them. To guarantee detection alone, put `a = 0` ([§5.2](https://fpf.tools/C.40.CU:5.2)).
 
 Keep an exploratory question separate from an accepted application. A promising operation can justify a bounded further inquiry before anyone presently needs its result. Explain what the next attempt could make possible and what effort it displaces. C.11.DUA helps when the value of further inquiry is unsettled.
 
-Use the receiving conditions to decide how much to establish. A fixed-route delivery use may need reliable delivery from a known configuration, not proof that the controller invented its route. A claim of adaptation to unfamiliar routes asks more. Preserve the narrower use while the stronger claim remains unresolved.
+To use a prepared configuration, establish that the preparation remains available and the configuration suffices. To dispense with the preparation, account for what it supplied. To credit someone with inventing the response, recover the choices open to them before they received help.
 
 #### C.40.CU:4.3 - Build the contrast that can change the next move
 
-When an uncertainty matters, identify the few materially different accounts or values still compatible with the response. Accounts can coexist: retained state and a live helper can both contribute. Seek a comparison that separates the distinction needed by the use, rather than an exhaustive taxonomy of mechanisms.
+When an uncertainty matters, identify the explanations or values still compatible with the response that lead to different decisions. Allow several contributions to act together. Which comparison would settle the decision? If you can investigate only some explanations, say which others could still change the choice.
 
 For a consequential causal question, C.28.CM constructs the candidate mechanisms and derives a differing implication. B.5.2 supplies hypothesis generation when a useful account is missing. Change the identified intervention while preserving, measuring or otherwise accounting for the other conditions on which the inference relies. State what each possible outcome would permit.
 
 For a question about what an indication reveals, C.16.MR constructs the response relation, including preparation, interaction and registration. C.16.IR retains the different cases that fit it. C.16.RM chooses a change to the model, computation, subject conditions or measuring arrangement by what it would make distinguishable. Repeating a test on which the consequential alternatives agree adds no resolving power merely by being another run.
 
-Keep two environmental questions separate. Changing the demand on a fixed arrangement can help infer what its environment supplies. Keeping the task fixed while changing the environment can compare two whole arrangements. The latter does not isolate one environmental property if other contributions also change.
+**Was the help necessary?** Locate the first contribution in question. Hold the starting conditions and prior history fixed as far as the comparison requires. Remove the contribution there and let later events follow from each course of action. Forcing the same later observations can put the missing help back. If work still succeeds, that starting arrangement can suffice without the later help under the conditions established ([§5.1](https://fpf.tools/C.40.CU:5.1)). To test independence from earlier preparation, move the comparison back before it. Failure without help here leaves open other ways of obtaining the result. When support can substitute for other support, removing each contribution separately can leave a different substitute in place each time. Check what will actually remain together ([C.32.MWA.TR §4.4](https://fpf.tools/C.32.MWA.TR:4.4)).
 
-The domain must supply any valid reset, intervention, calibration or observation used by the comparison. For an unavailable operation, obtain or develop it, use a sufficient existing bound, or retain the explicit limitation.
+**What does the environment supply?** Vary the demand on a fixed arrangement. Which part of the response should stay fixed? Which change could reveal a property of the support? If a response is the sum of a common contribution and one proportional to demand, subtract the responses at two distinct demands. The common contribution cancels. Divide by the difference in demand, taken in the same order, to recover the contribution per unit. Multiply by either demand and subtract the product from the corresponding response to recover the constant part. The two observations identify both quantities under this law. Establish separately that the law applies over the range we intend to use.
+
+Apply this calculation to all jointly possible pairs consistent with the readings and the model ([C.16.IR §4.2](https://fpf.tools/C.16.IR:4.2)). Do they give the same decision? If the supposedly common part can change, its difference survives subtraction. Comparing environments at one demand may still settle which gives the preferred total at that demand ([§5.2](https://fpf.tools/C.40.CU:5.2)). To attribute that difference to one property, account for every other contribution that could alter the comparison.
+
+The domain must supply any valid reset, intervention, calibration or observation. If a comparison cannot be made, check whether the available bounds already settle the decision. Otherwise [derive what a new operation must supply](https://fpf.tools/C.39.INV:4.4.1) or leave the distinction open.
 
 Return the outcome as a supported response, contradicted account, conditional relation or unresolved distinction, together with the material conditions. A negative result can reject the tested arrangement without establishing an intrinsic incapacity. Stop when the supported conclusion is sufficient for the receiving action.
 
 #### C.40.CU:4.4 - Construct alternative ways of obtaining the useful result
 
-Translate the qualified response into a candidate arrangement. State which contribution the construct supplies, what action obtains it, and which other participants and conditions make the whole possible. A function–bearer hypothesis and a claim that an action is available concern different relations; keep the one that the decision uses explicit.
+Work back from the result the next operation requires. What must the construct supply? What will elicit the response? Who can supply each remaining condition in time? The proposed function may be clear while the means of eliciting it remain unknown.
 
-Consider materially different ways, where they are feasible:
+**Can we remove a choice from execution?** Identify situations in which the required actions differ. Can preparation exclude some situations, or can we change the operation to work across those left ([C.43 §4.2](https://fpf.tools/C.43:4.2))? Check that the preparation still admits every job owed. If it merely turns away the hard jobs, find out who must now handle them. If the distinction remains necessary, follow it to the participant or device that makes it. To move that choice, supply the observation, capability and authority there. To keep it with the performer, compare changing the information, training or tools. [§5.1](https://fpf.tools/C.40.CU:5.1) follows the choice through a change of use.
 
-- Keep the construct and improve the performer's operation or acquisition.
-- Change the construct, tooling or environment so the response becomes usable.
-- Obtain a missing contribution from another performer or service.
-- Change the arrangement so the previously required operation disappears.
+Choose a way of influencing the construct from evidence about how it responds. Direct physical constraint, specified commands, feedback, training and cooperation impose different requirements. What would the construct need to detect or retain for each way to work? Try an admissible change for which the proposed ways predict different responses (§4.3). An unfamiliar response is a reason to investigate an influence method, not evidence that the construct can understand a goal or consent. Actions affecting people, animals or controlled resources retain their applicable authorization and domain safeguards.
 
-For example, an orientation guide may remove the need to select a part's orientation during insertion. That is different from a robot performing the same selection. Guide design, setup, compatibility and wear remain contributions to the whole.
+Use C.32 and C.32.P2S for architecture and realisation. Compare ways for the same result, use, horizon and protected conditions (C.38, C.11). If moving work to preparation costs an extra `F` once and saves `s` per use over `n` comparable uses, the net saving in the same units is `ns − F`. For positive `s`, the change saves work when `n > F/s`. Count only uses before preparation must be renewed, or include the renewals. If uses vary, add their individual savings over the same period and compare with the full cost of preparation and renewal. Check who bears the burden and when. Maintenance, displaced work, recovery or loss of capability can reverse the choice ([C.42 §4.5](https://fpf.tools/C.42:4.5)).
 
-Choose a way of influencing the construct from evidence about how it responds. Direct physical constraint, specified commands, feedback, training and cooperation impose different requirements. An unfamiliar response is a reason to investigate an influence method, not evidence that the construct can understand a goal or consent. Actions affecting people, animals or controlled resources retain their applicable authorization and domain safeguards.
-
-Use C.32 and C.32.P2S when architecture alternatives and their realization are the live question. Use C.38 to make the candidate ways comparable for the same result, use, horizon and protected conditions, then C.11 for choice. Include displaced work, setup, maintenance, recovery and capability consequences where they can reverse that choice. A low cost inside the performer can coexist with a high cost of preparing its surroundings.
-
-Follow consequential reciprocal changes. Support can alter later task selection, learning, stored traces and other participants' behavior. A trace left for a later performer has an interpretation and a lifetime; a cue that is correct now can become misleading after the situation changes. Compare or refresh these conditions at the times that the intended use consumes them.
+Follow consequential reciprocal changes. Support can alter later task selection, learning, stored traces and other participants' behavior. A trace left for a later performer has an interpretation and a lifetime; a cue that is correct now can become misleading after the situation changes. Compare or refresh these conditions at the times that the intended use consumes them. When the performer changes the surroundings, check who will encounter the change next. Who could tell that it no longer applies, and who could put it right before anyone relies on it?
 
 Select a candidate only within its evidence and authority. A proposed environment, trained performer or fallback is not already available merely because the comparison requires it.
 
 #### C.40.CU:4.5 - Realize and examine the whole under the receiving conditions
 
-Start at the first unsupported contribution of the chosen way. The relevant engineering, research, learning or organizational Method supplies that contribution. Carry its result into the next operation with its meaning and conditions intact.
+Start at the first unsupported contribution. For an additive limit, subtract the unavoidable demands of the other steps in the same units. The remainder limits what this step may consume. If the step needs a nonnegative amount, a negative remainder rules out changing this step alone unless that change releases resources elsewhere. To establish a fit, show that the steps can attain the required contributions together. In parallel work account for shared means and the latest required completion ([C.32.MWA.PP §4.7](https://fpf.tools/C.32.MWA.PP:4.7)).
 
 Make the critical joins explicit. What does the receiver of a probe result treat as established? What does the designer change because of it? What must the operator recognize before using the resulting arrangement? Which result satisfies the original receiving need? B.1.5 governs composition; B.1.5.EW recovers how the constituent actions perform the encompassing work.
 
-Examine a representative use against the same result conditions used to choose the arrangement. A derivation can establish a model-conditional result; a performed trial supplies observations within its conditions. Keep these forms of support distinct. If the result is partial, retain the qualified part and name the unmet condition.
+Establish which required conditions follow from the construction and its premises. For performance that remains uncertain, choose an observation that can decide the next use (§4.3). An observed success supports the conditions observed. Carry any narrower result and the unmet requirement forward separately.
 
 When the whole fails, locate the first consequential mismatch: response qualification, architecture, realization, joining, performer capability, access or changed support. Repair that contribution and reuse the rest where its conditions still hold. A changed deadline can require a different operation; it need not reopen the origin of an already qualified response.
 
@@ -110,13 +113,15 @@ If reliance includes a transition between realizations, examine the transition a
 
 Recover what made the successful enactment possible: preparation, inputs, operative steps, supporting artifacts or contributors, recognition conditions, acceptance basis and stops. Preserve the needed intermediate meanings, not just the final output.
 
-Decide which contributions the receiver must perform and which can remain obtainable from elsewhere. Restore access or activation when that is sufficient; develop capability when the receiver cannot perform a necessary operation. E.23.CAE distinguishes those gaps under grounded capability claims, E.23.CDI develops the named capability, and C.36.RP arranges acquisition, provision and continuing access.
+Decide which contributions the receiver must perform and which can remain obtainable from elsewhere. Could the receiver do the work now if we restored access or enabled an existing capability? Where a required skill is missing, find a way to acquire it. E.23.CAE distinguishes those gaps under grounded capability claims, E.23.CDI develops the named capability, and C.36.RP arranges acquisition, provision and continuing access. When the work and the way to learn it affect one another, [develop them together](https://fpf.tools/C.40.JD:4.1).
 
-Check the operation the receiver is expected to perform with the help that will be available. An earlier performance by that receiver under comparable conditions may already answer the question. If adaptation to a changed condition is still in doubt, choose a task in which that change affects what the receiver must do. Establish who noticed the change, who selected the adjustment and who carried it out. A helper may do all three. A successful joint performance can qualify the arrangement when that help will be available for the job. Credit the receiver with carrying out a supplied adjustment when there is evidence of that action. To credit the receiver with adapting the method, establish what they knew about the change, which adjustment they chose and why. A dispatcher can choose a new route after a colleague reports a road closure. To credit the dispatcher with discovering the closure as well, establish how they detected it.
+What help will be available when the work changes? A comparable earlier performance by the intended performer with that help may suffice. Otherwise identify a change that calls for a different action. Observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
+
+**Why did the performer change course?** What evidence reached them before they chose? Which of it did they use? Look for a difference between acting on the change and following a suggestion that happened to fit. Recover what the performer considered, ruled out or tried at the time. If both explanations still fit, leave the reason open. A fresh attempt in which the explanations predict different choices can test present ability. A claim about the earlier choice still needs grounds about that occasion ([§5.1](https://fpf.tools/C.40.CU:5.1)). Credit execution, recognition and adaptation separately. Joint success can qualify the arrangement when the same help will be available.
 
 When a shared term matters, start with the decision the participants need to make together. For one handoff, check what the sender's classification tells the receiver to do with this item. People can understand the same term and take different actions because their jobs differ. Completing the handoff on the agreed terms can settle that joint task. If the item must also meet an acceptance criterion, check it against that criterion.
 
-If later work depends on several participants using the same criterion, compare their classifications under the same facts and for the same question. If their answers diverge, locate the fact, instruction or criterion that led them to act differently. First apply any agreed rule to the known facts. A verified width of 58 cm settles whether this crate meets a limit of 60 cm. If a decision remains open, establish who has authority to make it. Obtain any signatures the acceptance terms require. Check what this changes for the disputed item. An already accepted delivery can stand when it meets the agreed terms. Repair and repeat a handoff when the discrepancy has left the delivery incomplete or incorrect. Repeat it also when another handoff is directly commissioned or needed to establish the receiving use. To distinguish criteria still consistent with their answers, seek a case on which those criteria would give different answers. If both participants give the answer that one criterion predicts, that observation counts against a rival that predicted a different answer. Other criteria may still fit. To rely on agreement across a class of inputs, establish why the criteria used give the same decision throughout that class, or state the range and limits of the evidence for agreement. An agreed instruction can settle which criterion participants should use. Evidence of their work is needed when the question is which criterion they actually use.
+For a **shared criterion**, apply the agreed rule to the same facts. If classifications still differ, recover which facts and instructions each used, who can decide and what approval the work requires. Repair a delivery if the discrepancy affected it. Otherwise repeat only when performance is owed or needed as evidence. To distinguish possible criteria, derive an input that one accepts and the other rejects. An observed decision can rule out a conflicting prediction while leaving other criteria possible. For agreement over a class, show that neither criterion admits any input there that the other rejects. Distinguish the rule participants should use from the rule their actions support.
 
 Retain an obtainable explanation, executable material or demonstration suited to that receiver. A complete account does not require every participant to internalize every constituent operation. It does require the arrangement to supply them when they are needed.
 

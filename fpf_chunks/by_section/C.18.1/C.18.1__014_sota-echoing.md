@@ -6,12 +6,12 @@ section_id: "C.18.1:12.1"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__014_sota-echoing.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:12.1 — SoTA-Echoing"
-line_start: 65473
-line_end: 65478
+line_start: 68212
+line_end: 68217
 dependencies:
   - "C.16"
   - "C.17"
@@ -42,7 +42,7 @@ keywords:
 
 ### C.18.1:12.1 - SoTA-Echoing
 
-**Which evidence is sufficient for a scale claim?** Retain the distinction in `C.29` between a consequence inside a declared mathematical model and a claim about the modelled phenomenon. The conditional cost equations in `C.19.2:5` establish their break-even horizon from the supplied assumptions; empirical probes would answer whether those assumptions describe actual handoffs. Requiring a probe for the derivation adds work without strengthening that conditional result, while using the derivation as observed performance omits the needed evidence. This pattern therefore limits its probe requirements to empirical scale claims and adapts `C.19.1`'s claim-matched evidence rule: keep parity and uncertainty conditions, and reuse an adequate account. Reopen when the assertion extends beyond the model conditions, the empirical window or the supported uncertainty.
+**Which evidence is sufficient for a scale claim?** Retain the distinction in `C.29` between a consequence inside a declared mathematical model and a claim about the modelled phenomenon. C.19.2 §4.3 derives the break-even horizon under stated conditions. Its §5 applies the result to maintenance handoffs. Observations can test whether those conditions describe actual handoffs. Requiring a probe for the derivation adds work without strengthening that conditional result, while using the derivation as observed performance omits the needed evidence. This pattern therefore limits its probe requirements to empirical scale claims and adapts `C.19.1`'s claim-matched evidence rule: keep parity and uncertainty conditions, and reuse an adequate account. Reopen when the assertion extends beyond the model conditions, the empirical window or the supported uncertainty.
 
 Scaling-law fits, knee detectors, segmented regressions and experimental-design methods support the scale claim under their own conditions. Keep the measurement, parity and selector-policy grounds required by the use. Apply `C.29` only when a mathematical representation choice, transfer or reliance question remains unresolved.
 

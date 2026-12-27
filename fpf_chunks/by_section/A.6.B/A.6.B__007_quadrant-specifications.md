@@ -6,12 +6,12 @@ section_id: "A.6.B:5"
 section_title: "Quadrant specifications"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__007_quadrant-specifications.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:5 — Quadrant specifications"
-line_start: 16329
-line_end: 16454
+line_start: 16853
+line_end: 16975
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -100,13 +100,13 @@ EntityOfConcern need not itself be a description and may be Work.
 
 #### A.6.B:5.2 — Quadrant A: Admissibility & Gates
 
-**Intent.** Specify when a named action or application is admissible under its governing rule: for example, runtime entry predicates, validity gates, and applicability checks that require context or execution environment. An `A-*` predicate may consume a separately established result as one input, but it does not create or settle that result. If the sentence uses permission wording, choose its job with the branch in §4.5.
+**Intent.** Specify when a named action or application is admissible under its governing rule. State the context or execution environment when it affects entry. An `A-*` predicate may consume a separately established result as one input. It neither creates nor settles that result. If the sentence uses permission wording, choose its job with the branch in §4.5.
 
-**Applicability and admissibility.** Signature `Applicability` scopes intended use and bounded context; a mechanism's runtime entry predicates belong in `U.Mechanism.AdmissibilityConditions` as `A-*`. If prose says “clients must satisfy the applicability”, first recover whether it means the declared scope or an entry condition. State the generic `D-*` prescription, or the independently instituted individual duty, separately and reference the condition it requires. Classify that condition as `A-*` only when it is an entry predicate.
+**Applicability and admissibility.** Signature `Applicability` scopes intended use and bounded context. A mechanism's runtime entry predicates belong in `U.Mechanism.AdmissibilityConditions` as `A-*`. If the wording admits both readings, recover which one governs the use ([§8.2](https://fpf.tools/A.6.B:8.2)). State the generic `D-*` prescription, or the independently instituted individual duty, separately and reference the condition it requires. Classify that condition as `A-*` only when it is an entry predicate.
 
 **Adjudication.** Inspect the declared entry rule and its inputs to establish the A claim. Evaluating that predicate establishes whether the condition holds for the named action or application. To report an entry decision in E, establish the result of the applicable decision rule for that action and window. The predicate evaluation can suffice when the rule makes it the decision.
 
-**Canonical form.** Predicate style, e.g.:
+**Canonical form.** State the predicate in words or symbols.
 
 * “A request is admissible iff …”
 * `admissible(x) iff P(x)` (conceptual form; no particular syntax is required)
@@ -135,10 +135,7 @@ An individual-duty D claim names the actual bearer and `U.Commitment`; a system-
 
 A responsibility claim uses an admitted domain responsibility predicate and its actual participants, or returns its missing governor. A permissive-looking word does not by itself select D; use §4.5 for the grounds of a permission.
 
-Examples:
-
-* Generic: “`APIEntryPolicy-v4` requires covered clients to include `X` in every request (`A-…`).” No individual commitment is asserted.
-* Individual: “Actual bearer `ClientIntegrator-A` has commitment `COM-17` to include `X` in every request (`A-…`).”
+[§8.2](https://fpf.tools/A.6.B:8.2) follows the two routes through the same entry rule.
 
 **Canonical assertion (recommended; lintable).** Use a `CommitmentAssertion` only when an individual-duty claim must be reused or audited. It concerns one separately obtaining `U.Commitment` and makes explicit:
 

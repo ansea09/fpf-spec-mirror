@@ -6,12 +6,12 @@ section_id: "A.6.4:4"
 section_title: "Solution — separate the arrow, use claim, current-case judgement, and any application"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__005_solution-separate-the-arrow-use-claim-current-case-judgement-and-any-application.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:4 — Solution — separate the arrow, use claim, current-case judgement, and any application"
-line_start: 22141
-line_end: 22247
+line_start: 23278
+line_end: 23398
 dependencies:
   - "A.10"
   - "A.15"
@@ -63,6 +63,10 @@ Keep four things distinct:
 | claim that someone made the choice | the same output with the choice supplied by someone else |
 
 A counterexample can settle a claim about a whole range. If you find none, what rules one out throughout that range? One proof may cover them all (§5). For attribution, a second way to get the same output defeats the inference from the output alone. Check what happened (ER-6). One paragraph may suffice for an ordinary case (§12). Add other commitments only where they affect the claim, judgement or action (ER-1, CC-A.6.4-5).
+
+**What can I keep if the old check rejects good work here?** Decide what the two checks can observe in common and establish the meaning on each side. Do you need one preliminary check that retains every old pass and lets every valid new case through? Collect the reports possible on either of those grounds. Rejecting one loses a required pass. If you can decide separately for each report and know the full set, you can reject all the rest. Before approving the work, ask which retained reports a violation could also produce. They require further evidence.
+
+If the check can express only certain restrictions, derive what each set of rules implies about the shared terms **before** dropping local detail. Identify the restrictions that every required pass satisfies. If the check can enforce them together, use their conjunction to exclude as many violations as these restrictions allow. Otherwise compare the combinations it can enforce. Which violations can each rule out and which will need a further check? [Forced orders](https://fpf.tools/C.29.PO:4.2.2) can survive through different intermediate steps. For [several checks or required improvements](https://fpf.tools/E.13:4.5.1), follow what each required pass forces at the others.
 
 A failed affirmative q rules out relying on it here. A negative q needs its own grounds. For `cannot decide`, withhold any use that depends on the missing fact. Keep the sources and ask who could settle the question in time. If the same action is justified in every remaining case, you can take it on those grounds while leaving the judgement open.
 
@@ -125,6 +129,16 @@ A named mapping or relation without a governing definition supplies no additiona
 **ER-6 - Separate application, Work, and resulting episteme.**
 
 For claims about actual work, trace what each participant received and did. Who chose the correspondence, applied it or used the comparison? Recover the request and inputs available at each choice. Follow the result to its use (A.15). For an operation actually applied, check its bindings (§4.1). For dated Work, establish the performer under A.13 and the occurrence under A.15.1. Use F.6 for precise assignment-bound attribution and C.2.1 for any resulting episteme.
+
+**Can I rely on a method’s guarantee for this work?** Recover the conditions of the guarantee. What can the performer choose? One sufficient argument goes from the proposed work to the method. Show that every performance in scope corresponds to one the guarantee covers.
+
+* Match each possible start to a start the method admits. State how to read the method’s situation from the work, preserving the observations, obligations and effects that matter to the claim.
+* Suppose the match holds. For each possible next step of the work, show how the match continues from the situation already reached. Does the method allow that change? If the step has no counterpart, does the same method situation still describe the work? Include time and resource use wherever they matter. Choosing a different earlier history to explain each step can break the argument.
+* This covers every finite beginning by extending the match one step at a time. Check also what the method requires of the whole performance. Rule out premature stops and show why required responses must come. Establish any assumptions about how others act. One way to rule out endless steps without progress is to find a nonnegative integer that must decrease at each such step until progress resumes. To establish a deadline, [bound the work left](https://fpf.tools/C.39:4.3.4.17) and the delays, including any wait for other participants.
+
+If you need to **implement a particular choice** the method leaves open, go the other way. Which [available action](https://fpf.tools/C.43:4.3) could the performer choose in time to secure it? The work could conform to the method while always taking another permitted branch.
+
+**What did this record establish?** A record compatible with one permitted performance can still fit a violation. Recover at least one history consistent with all the evidence. [Look for another](https://fpf.tools/A.15:4) that would overturn the claim. Where did they first differ, and what evidence of that difference can you still obtain?
 
 #### A.6.4:4.4 - Boundary with representation, explanation, transformation-flow structure, and neighboring claims
 

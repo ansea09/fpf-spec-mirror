@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.43"
-pattern_title: "Connect Observation, Choice and Action in Control"
+pattern_title: "Control a Process: Coordinate Planning and Correction"
 section_id: "C.43:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__008_conformance-checklist.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
-  - "C.43 — Connect Observation, Choice and Action in Control"
+  - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:7 — Conformance Checklist"
-line_start: 101096
-line_end: 101112
+line_start: 109488
+line_end: 109507
 dependencies:
   - "A.12"
   - "C.11"
@@ -20,23 +20,29 @@ dependencies:
   - "C.30.LCA"
   - "C.32.LCA"
   - "C.40.OD"
+  - "C.43"
+  - "C.43.CT"
+  - "C.43.EX"
 keywords:
 ---
 
 ### C.43:7 - Conformance Checklist
 
-A practitioner or researcher can use the account when the questions relevant to its explanatory or practical purpose have content-bearing answers at the needed depth:
+For the process you have to control, can you answer these questions where they affect your next choice?
 
 - What system and consequential change are being considered, for whom and over what span?
-- For explanation, what information-to-action relations are supported, what consequences follow under stated conditions, and which alternatives remain?
-- What information can reach the rule or chooser in time, and which remaining uncertainty can change the explanation or action?
-- For a promised result, what action works across all the situations the decision maker still has to allow for? How does acting now affect what the participants can learn and do in time to keep the promise? Can each participant act on the information available to them even where earlier actions by others are hidden?
+- If you rely on an explanation, which signals and actions support it? Which alternatives would call for a different response?
+- What information can reach each decision in time? Which uncertainty matters? In planning, who can revise the proposal in light of its predicted consequences? What did proposing or accepting it already change?
+- What must the regulator correct between plan updates? Which tracking error, demand on the actuator and recovery time does that leave for the planner? Can this plan and this response rule meet those conditions together?
+- Which internal feedback changes the next estimate, reference or action? What would still be unknown before an observation of the process returns?
+- Which situations still look alike to each participant when action falls due? Can their responses together secure the result, including after later observations? If a correction or controller goes, who could still notice and act?
 - For a practical choice, what continuations are available, including conditional future responses and retained adequate practice?
 - For that choice, how do the consequences, interactions, costs and remaining possibilities compare?
 - How does the observed response take effect, or how could a proposed response do so, through the means and any applicable authority?
-- Which later difference changes which relied-on conclusion?
+- For a change of control, which move available now can secure the next intervention? What has to continue through the change and what will tell the participants when to take over or let go?
+- Which plan did we carry out? What did we observe, which earlier estimate does it correct and which choice does that reopen?
 - Where a specialized formalism is used, what assumptions give it its result, and what question remains outside it?
 - When development is intended, which intervention changes a capability or Method, how is that change established in receiving use, and which further worthwhile problem becomes attainable?
 
-These answers establish a connected proposal or working account. Effective implementation, empirical performance and formal guarantees require the evidence appropriate to those further claims.
+A proposal is complete when the choices fit together under the stated conditions. If your job is to control the process, establish what took effect and use the response to make the next decision until the assignment ends. Claims about performance or a formal guarantee need evidence appropriate to each.
 

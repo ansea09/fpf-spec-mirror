@@ -6,12 +6,12 @@ section_id: "A.19.CPM:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__007_archetypal-grounding-informative.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:5 — Archetypal Grounding — informative"
-line_start: 41971
-line_end: 42004
+line_start: 43498
+line_end: 43533
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -34,6 +34,8 @@ Two methods take (2, 2) and (4, 1) minutes on two workloads. Shorter is better. 
 Return to the rule the recipient needs. If evidence is missing, ask whether the policy admits a narrower comparison (§5.2). A trade-off needs grounds of its own.
 
 The `Compare` result is a set of relation tokens. It can express a tie, an ordering, incomparability or the partial result allowed by the rule under uncertainty. Preserve its connection to the application so another team can repeat the comparison. To decide which options to retain, use the selection rule. To act on that choice, establish the applicable authority.
+
+**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** In an admitted Pareto comparison, supplier A costs 10 with quality 0.8 and B costs 12 with quality 0.9. Lower cost and higher quality are better. Each supplier wins on one criterion. Two runs for the same procurement interval can therefore return the same incomparability tokens. Each run has its own result binding. To count two runs we need evidence of two invocations. For what a return can tell us about the rule used on the workloads above, see [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
 
 #### A.19.CPM:5.2 - Show (U.System) — comparing two supplier options without faking a total order
 

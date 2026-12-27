@@ -6,12 +6,12 @@ section_id: "C.30.TFS-REL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.TFS-REL/C.30.TFS-REL__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.30.TFS-REL — Use Transformation-Flow Structures and Networks in Architecture"
   - "C.30.TFS-REL:4 — Solution"
-line_start: 80226
-line_end: 80467
+line_start: 84226
+line_end: 84469
 dependencies:
   - "A.10"
   - "A.15"
@@ -57,7 +57,9 @@ C.30.TFS-REL is the C.30 entry record to E.18 and E.18.NET when an actual archit
 
 **Which part of a flow matters to this design?** Work back from the effect to the recipient who needs it. Which results must reach that recipient? Which conditions must hold together? Identify the participants in each joint condition and where it applies. For a transfer, trace the production, passage and use of the result. Which alternative sources and paths remain available under the proposed change? Follow the surviving connections forward to check the combined effect. A feasible path can establish possibility. For a required outcome, account for the choices or failures the design must tolerate.
 
-It supplies only the architecture-to-transformation-flow use boundary. The field set in section 1 names the contributions that a use may need. An existing account can carry these contributions if it is sufficient and qualified and has accessible exact returns. No separate form or entries for unused optional fields are required, and no populated field makes a direct relation obtain.
+**Could the result have arrived another way?** To [identify an actual transfer](https://fpf.tools/E.18.NET:4.7), start with the result the recipient used. Work back through the transformations that produced it to the inputs they used on that occasion. Contact with another source can occur without any use of its answer. Does delivery require a fresh contribution from that source? Allow earlier results that remain usable and see whether delivery can proceed without a new contribution. Does it depend on that source at all? Exclude its earlier contributions and anything that relies on them as well. In each test keep the other conditions fixed. Include permitted routes outside the diagram and independent ways to obtain the same result. A surviving route defeats necessity even if nobody used it. To establish necessity, first establish that delivery is possible, then show why all the alternatives fail.
+
+C.30.TFS-REL supplies only the architecture-to-transformation-flow use boundary. The field set in section 1 names the contributions that a use may need. An existing account can carry these contributions if it is sufficient and qualified and has accessible exact returns. No separate form or entries for unused optional fields are required, and no populated field makes a direct relation obtain.
 
 ```text
 ArchitectureTransformationFlowStructureRelation minimum:
@@ -162,7 +164,7 @@ When several transformation-flow variants are kept or compared as candidate arch
 
 | Claim kind being made | Governing pattern to apply |
 | --- | --- |
-| Work occurrence or work result | `A.15.1` for the occurrence; `A.15` for Method/Work alignment; the governing work-result or P2W relation for those claims |
+| Work occurrence or work result | Use `A.15.1` for the occurrence, `A.15` for Method/Work alignment and the applicable result relation for what the work produced. Use `E.18.1` to show how an accepted problem claim affects the question. |
 | Gate decision | `A.21` |
 | Evidence claim | `A.10` for source recovery and bounded reliance; `G.6` for an addressable provenance path; the applicable subject rule to judge whether the evidence supports the named claim or meets the named requirement |
 | Assurance claim | `B.3` |

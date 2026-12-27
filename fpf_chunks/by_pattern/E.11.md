@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
-line_start: 115907
-line_end: 116727
+line_start: 125697
+line_end: 126524
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -135,7 +135,7 @@ FirstEntryScenario:
 
 The semantic keys in `E.11:4.5` identify situations, not steps. A reader may inspect any finite plausible set and stop as soon as one direct pattern is worth opening or no remaining entry can change that starting choice.
 
-When an entry describes a reusable composite Method, make its complete problem–move–result explanation obtainable in a normal public pattern or other appropriate developed owner. E.4.CM develops a missing composition and chooses that owner. The card can then be a short presentation of the Method; its status as a publication unit does not reduce the described Method to navigation. An entry that only helps select among Methods can remain navigation.
+If an entry describes a Method practitioners choose as a whole for a recurring problem, lead to its full pattern. A Practical-Use Card can give a short version of the Method. Keep a card that only helps select among Methods as navigation. For a card that connects several Methods, show how to reach the reasoning behind their use together. Use [E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5) to decide which work the entry presents and where its full explanation belongs.
 
 Keep three reader-facing jobs distinct. A compact locator points to a direct pattern when retrieval is enough and carries no mandatory mantra.
 
@@ -147,7 +147,7 @@ The card is the publication unit. Its practical-use guidance is what it tells th
 
 When a Card or mantra is useful because it keeps material dependencies among several independently reusable recurring problem–move–result contributions in attention, return to the candidate-recognition move in `E.4.DPF:4` before treating the Card as only an access front. Its form is a cue for that comparison, not proof of framework scale or product membership. When no live framework question remains, continue choosing or maintaining the entry form under the tests below.
 
-Start with the reader’s question about their own work. The displayed entries illustrate how the pattern language can help. An entry about a familiar activity can still answer a different question. Compare the result its method would supply with what this reader needs to decide, explain or do. Establish whose work the question concerns. Where the answer depends on composition, which parts and which whole does it concern? Where it depends on the model, which differences could change the answer or its grounds? Use C.39.QR:4.1 when a change in the question is hard to see. If the entry supplies just one needed contribution, take that result back to the original question. A general argument within one example can already settle it. Give a direct locator when the reader needs a known section. During open exploration, an example may help the reader form a question for the first time. Where readers need both direct help and a way to connect contributions, show how to find each. Use a card only where repeating its mantra helps recover that connection. Return unmatched questions to the index, a guide, search, or a small plausible set of direct patterns. Apply F.19:4.4 when a catalogue or coverage-boundary reading needs an explicit correction. Do not turn every useful topic, pattern, or reader-entry set into a public example merely to prove breadth.
+Start with the reader’s question about their own work. The displayed entries illustrate how the pattern language can help. An entry about a familiar activity can still answer a different question. Compare the result its method would supply with what this reader needs to decide, explain or do. Establish whose work the question concerns. Where the answer depends on composition, which parts and which whole does it concern? Where it depends on the model, which differences could change the answer or its grounds? Use C.39.QR:4.1 when a change in the question is hard to see. If the entry supplies just one needed contribution, take that result back to the original question. For a recurring question, lead to the general argument even if an illustration made the connection clear. Give a direct locator when the reader needs a known section. During open exploration, an example may help the reader form a question for the first time. Where readers need both direct help and a way to connect contributions, show how to find each. Use a card only where repeating its mantra helps recover that connection. Return unmatched questions to the index, a guide, search, or a small plausible set of direct patterns. Apply F.19:4.4 when a catalogue or coverage-boundary reading needs an explicit correction. Do not turn every useful topic, pattern, or reader-entry set into a public example merely to prove breadth.
 
 The following comparison selects a Practical-Use Card for an entry; it does not select which subject reasoning the language preserves. A long mantra and its developed account can explain the language's architecture even when an ordinary entry is sufficient. Use E.11.PFP:4.7.2 to publish that connected explanation and its overview without forcing it into a card.
 
@@ -442,13 +442,20 @@ Cover transdisciplinary use with local meanings, local closure in an open world,
 
 Use a pattern’s `Problem frame` for precise recognition of its subject (`EntityOfConcern`), problem, cost of missing it, first admissible action, result and ordinary non-use. Compare candidates there only for a real ambiguity. Otherwise use the README, ToC, `Relations` or a worked comparison.
 
+**Should we change the entry or the pattern?** Set the proposed answer aside. What do readers know at the start? What must they still decide or understand, and what depends on it? A request, an observation or a consequence of the work itself can establish the difficulty independently of the entry.
+
+* **The work requires an answer.** Open the full account directly. With the stated preparation and means, could readers obtain the result? At the first gap, [compare the job with the problem the pattern actually solves](https://fpf.tools/E.8:4.1.5). [Supply a missing step](https://fpf.tools/E.8:4.2.1.1) in the pattern that promises it. If the job calls for a [method in its own right](https://fpf.tools/E.4.CM:4.5), give the whole method a pattern even when its parts are easy to find.
+* **The only evidence is a question written from the answer.** As a search cue it should express the situation in the `Problem frame` and the difficulty in the `Problem`. Reword or remove an extra promise. Investigate any wider need on its own grounds.
+
+If direct reading suffices, [start again from the work](https://fpf.tools/E.11:4.6.3), without the pattern name. Where would the reader recognise the choice in time? Repair a missing cue or connection there. In the other direction, follow each revised entry to the result it offers. Can someone starting there reach the decisive argument and its premises without having read the book in order?
+
 **How will a local question lead to a synthesis?** Use the words and objects of the practice. Give practitioners two ways in, through a difficulty they can describe before choosing a method and through a method they already use. Put the connection in the passage the practitioner or agent actually retrieves.
 
 * What can the local method settle? Find a change it leaves open that could alter the answer. Name the sign of that difficulty while a choice is still possible.
 * Link that question directly to the shared reasoning in the pattern or the connected account. Identify which local objects, relations and operations play which roles there. Show how to obtain the inputs locally. A familiar word can refer to a different thing.
 * Bring the result back. What choice does it change here? What evidence or capability must this practice still supply? If the local result suffices, let the inquiry end there.
 
-A link can carry the whole connection when the correspondence is plain. When a field needs a special inference, teach it in its pattern or worked application (§5.10, [C.39.SMS §4.5](https://fpf.tools/C.39.SMS:4.5)). Keep the shared deduction in one place.
+A link can carry the whole connection when the correspondence is plain. When a field needs a special inference, give the derivation in the field explanation and illustrate a difficult step (§5.10, [C.39.SMS §4.5](https://fpf.tools/C.39.SMS:4.5)). Keep the shared deduction in one place.
 
 Keep these terms stable:
 
@@ -690,7 +697,7 @@ If comparison or aggregation is not yet admissible, inspect `G.0`, `A.19.CN` and
 
 Use [C.40 to generate variants](https://fpf.tools/C.40:4.1). Use C.18 to [record what ran](https://fpf.tools/C.18:4.3) and [keep an archive or update a front](https://fpf.tools/C.18:4.4). To [continue, retain or drop a line](https://fpf.tools/C.19:4) use C.19. If the grounds for that choice are missing, [develop them](https://fpf.tools/C.19:4.0).
 
-**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40:4.2.5) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. To assess learning speed, compare progress from comparable starts. For the cost of reaching a target, keep the actual starting advantage and record the training used, including failures to reach the target within budget.
+**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40.EV:4.3) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. To assess learning speed, compare progress from comparable starts. For the cost of reaching a target, keep the actual starting advantage and record the training used, including failures to reach the target within budget.
 
 Use `G.5-6 DeclareSetResult` when already identified members and a current choice, pool treatment or other inclusion basis need a selector-facing set declaration. `G.5-3 Select` applies when selection among its admitted Method or generator candidates is itself needed. `E.24.PUB` separately makes a declared result available.
 

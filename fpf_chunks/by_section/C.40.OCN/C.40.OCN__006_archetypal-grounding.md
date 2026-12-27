@@ -6,12 +6,12 @@ section_id: "C.40.OCN:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__006_archetypal-grounding.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:5 — Archetypal Grounding"
-line_start: 96386
-line_end: 96443
+line_start: 104001
+line_end: 104056
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -48,31 +48,29 @@ Suppose an acceptance engineer needs to know which claims an evidence package su
 | Reachability now | Conditional only. No representative model-assisted evaluation or provision claim follows until the permitted source/access basis and other necessary transitions are qualified. | Conditional only. A model demonstration or a classroom success cannot establish capability, support or transfer into this shift configuration. |
 | First useful question | Can the data owner supply a permitted, representative source set and a purpose/tool-specific access disposition for a bounded qualification inquiry? | What capability, workload and support result would establish whether the receiving holder can use this exception account during representative shift Work? |
 
-The two directions address different result premises. They are not forced into one same-result comparison. If the unit later stabilizes Opportunity A's result, use and acceptance basis, an applicable organizational Method can compare complete manual, provider or mixed obtaining arrangements for that same result. That later comparison cannot supply the earlier choice of useful problem.
+The two offers solve different problems. Once the first is chosen for further inquiry, compare manual and model-assisted ways of recovering the same information. Both offers remain conditional, for different reasons.
 
-The return is **two conditional opportunities with different missing premises**. It is not “adopt the new model.” The original trend-only lead is not retained as a third opportunity because it identifies no useful receiving result.
+What could the unit offer if the analyst may inspect the files but the model may never receive them (§4.4)? Consider a different supply arrangement. The acceptance engineer has to decide whether the test covered the configuration named in the claim. Suppose that for some tests only the laboratory can check that configuration against its own log. Can it supply a signed confirmation tied to the claim, test and configuration for the analyst’s manual index? A reply saying only that the test passed could be the same for two configurations, only one of which supports the claim. Check whether the laboratory can make and disclose the distinction in time and whether the engineer can verify the link. Independent acceptance stays with the engineer. This direction remains open even if no model can process the records.
 
-Suppose the data owner can answer both access questions from existing permissions before the next commitment. The answers could rule out both routes, leave only one open or allow a representative comparison. If that difference warrants the time and effort of asking and interpreting the reply, ask now. No protected records need to be processed for that inquiry.
+Suppose the data owner can answer both access questions from existing permissions before the next commitment. For the original comparison, the answers could rule out both routes, leave only one open or allow a representative comparison. If that difference warrants the time and effort of asking and interpreting the reply, ask now. No protected records need to be processed for that inquiry. The access inquiry could open a representative evaluation (§4.6). Asking neither grants access nor demonstrates capability.
 
 Permission for public samples alone limits the demonstration to those samples. Even after permission for a representative evaluation, the team still has to establish the model’s usefulness, who may accept the result and who can perform the work. Consider any further access probe separately, including what would authorise it.
 
-Both opportunities might later compete for the same review capacity. Their individual plausibility does not establish that they can be pursued together. The joint time/support question remains with its qualified owner before any combined reachability or plan claim.
+Suppose the unit must keep A and B open until one is chosen. Which reviews must it finish before then? If it must seek permission for A and arrange a rehearsal for B now, it needs both preparations. If the same qualified reviewer can do either remaining job in a single available window and learns which is wanted before allocating that time, reserve the larger of the two remaining demands (§4.5). If both are promised together, allow for their combined demand after accounting for shared reviews. If A and B require different reviewers who must be booked by name before the choice, check both bookings.
 
-A small archive is optional. If the unit retains these candidates for later inquiry, its record names this Method and the search operations used, the two candidate accounts and their source lineage, the missing premises, and the retention reason: preserving distinct useful questions until their dependencies can be resolved. It claims no non-dominated front, expanded possibility space, performed trial or effectiveness.
+The unit keeps both leads with the search that produced them, their sources and their distinct unanswered questions. If the permitted records cease to cover the relevant claims, revisit the reason to keep A (§4.7).
 
 #### C.40.OCN:5.2 - A person exploring future engineering work
 
 This is another prospective, constructed use. An engineer wants to explore a useful next contribution within four months without asking an external adviser for a recommendation. The holder is the person. The example distinguishes two prospective Work families: technical evidence review and coordination of cross-discipline interface questions. No future assignment, promotion or learning effect is assumed.
 
-The person searches neighboring applications of their technical experience, different characteristics of contribution and possible supports. Evidence review could emphasize identifying mismatches between claims and tests; interface coordination could emphasize recovering incompatible assumptions between specialists. The first is not renamed as the second merely because both involve reading documents.
+The engineer initially lists courses in reviewing technical reports. Why would anyone want the review? To keep an unsupported claim out of a decision, the engineer could trace claims to tests. What else matters? To avoid an expensive redesign, two specialists want to discover incompatible assumptions while they can still change their designs. The engineer might help them compare the assumptions before either report exists. An offer to review finished reports could miss that opportunity entirely (§4.2). Suppose both contributions are wanted within four months. Permitted examples are available for the first. Can the engineer also recognise a mismatch on representative work with the support available there? For the second, can the engineer reach both specialists and get a response? Until those questions are answered, both directions remain conditional.
 
-A qualified demand statement in the case explains why each contribution could matter. For the evidence-review direction, access to a permitted example set is available, but the person's capability and the transfer from supported practice to representative Work remain unknown. For the coordination direction, access to the relevant participants and competent feedback support are not established. A job title and a course listing supply neither missing premise.
+The engineer asks what work the two specialists could begin before a joint meeting. Could each specify the range of loads their design assumes? The engineer could check whether every load the first design can impose lies within the range the second can bear. The result might focus a shorter consultation on the uncovered loads. It depends on both specialists supplying comparable ranges for the same interface and conditions. If one cannot disclose a range, could that specialist instead check a proposed limit and return enough evidence for the receiving decision (§4.4)?
 
-The first account retains two conditional opportunities. It names the evidence-review or coordination contribution, its prospective use, the four-month horizon, the relevant support and uncertainty, and the next question. For evidence review, that question is what bounded representative assessment can distinguish an absent capability from difficulty caused by the current support configuration. For coordination, the first question is whether an appropriate practice/feedback opportunity can be made available.
+An advertisement for a course lists jobs that call for interface reviews. Does it describe current duties in the engineer’s region? Which employers and unsuccessful applicants are missing? Compare the advertisement with recent duties and entry conditions reported independently by the people doing and assigning the work ([NCDG 2024, CD2/CD3](https://www.ncda.org/aws/NCDA/pt/sp/ncdg_home_page)). If the local work starts only after both designs are fixed, the opportunity to intervene early needs a different sponsor or occasion. If the next step for both routes is to obtain permission to examine the same drawings, the engineer can pursue that permission before resolving the choice between them (§4.6). The inquiry leaves open what this engineer can learn and use independently (§4.5).
 
-Current career information about these directions is qualified for accuracy, context and currency, following the human-only contribution of [NCDG 2024, CD2/CD3](https://www.ncda.org/aws/NCDA/pt/sp/ncdg_home_page). Results from the applicable human-capability and target-domain Methods determine capability, intervention and transfer claims. The framework of career information does not make a course effective.
-
-The person may stop here. This inquiry produces no final advice episteme and needs neither a separate adviser nor an institutional conflict. If a separate adviser is later engaged, the professional decision-support engagement conditions open then. If the person instead already has adequate alternatives and is ready to choose, domain or C.11 guidance is enough.
+The engineer can take these questions to the holders of the evidence or stop here. An adviser would need a separate engagement.
 
 #### C.40.OCN:5.3 - A defeated or insufficient opportunity
 
@@ -80,7 +78,7 @@ A supplier proposes “AI transformation” to a small unit whose current receiv
 
 A qualified dependency result may also defeat an otherwise worthwhile direction. If the only proposed processing route violates the protected data condition, reject that route for this use. If access has merely not been assessed, retain the conditional question. Forbidden, unknown and available are different results. If the protection requirement itself is being questioned, use C.11.DUA §4.3 with the competent domain result; the competent subject practice supplies the value-account return when needed. A supported revision recommendation may finish that question while the current requirement continues to constrain the opportunity's feasible use.
 
-A course sequence described as “from beginner to leader” has no bounded reachability here until representative later Work, the actual holder, required transitions, support and transfer evidence are recoverable. Likewise, evidence that one AI version improved on one benchmark does not establish which development changes are feasible for a person or organization.
+A course sequence described as “from beginner to leader” has no bounded reachability here until representative later Work, the actual holder, required transitions, support and transfer evidence are recoverable. Likewise, evidence that one AI version improved on one benchmark does not establish which development changes are feasible for a person or organization. A “zone of proximal development” label can suggest what to try with support. A course outline or an archive entry can suggest a route. Check which steps the person can take under the proposed conditions (§4.5). A promise to supply a tutor and an allocation of staff time still leave the person’s performance open.
 
-An opportunity is not a recommendation, and a recommendation is not a choice. An authorized commitment, WorkPlan, intervention, provider agreement or observed effect must be established separately even when the opportunity account is persuasive.
+Even a well-supported opportunity leaves the choice and undertaking to those responsible.
 

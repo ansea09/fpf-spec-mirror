@@ -6,12 +6,12 @@ section_id: "E.4.DPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__005_solution.md"
-commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
+commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:4 — Solution"
-line_start: 106611
-line_end: 107204
+line_start: 116323
+line_end: 116916
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -66,7 +66,7 @@ Use the first-hour route to help a reader new to the framework decide whether au
 3. Inspect what FPF Core, existing domain or local frameworks, and current sources provide.
    - Treat a role or competence account, several independently reusable contributions, a Card or mantra spanning material relations, a plausible field and refresh boundary, a representative use across contributions, or visible action or result loss under one broad owner as a cue to compare, not as proof of a DPF.
    - In one recognizable situation, compare each contribution with the exact current FPF or admitted-DPF action, first useful result, stop or wrong-turn return, and source or refresh obligation. Include a non-use boundary only when `F.19`'s grounded-contribution test admits it. Preserve whether it is carried by an exact current owner, supplied by an exact external result, an action-bearing remainder, or unresolved. A shared topic, role label, carrier form, missing product name, or missing PatternIDs cannot close the question.
-   - When the receiving use depends on connected Methods, establish what the intended reader receives as a whole under E.4.CM:4.4 before treating the constituent suppliers as a complete answer. A remainder can be a connection, a Method, a whole field or several fields. Keep the framework question open when exact ownership is unresolved or closure would erase a material relation, field or refresh responsibility.
+   - When the receiving use depends on connected Methods, establish what the intended reader receives as a whole under E.4.CM:4.4 before treating the constituent suppliers as a complete answer. Even with a complete answer, check which recurring Methods practitioners choose in their own right and where each has its full pattern ([E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5)). A remainder can be a connection, a Method, a whole field or several fields. Keep the framework question open when exact ownership is unresolved or closure would erase a material relation, field or refresh responsibility.
 4. Distinguish content reuse from the architecture answer. Existing coverage establishes what can be retained; it does not freeze the boundaries of the frameworks carrying it. When the recovered families or changed uses put those boundaries in question, compare their current organization with a revised distribution of existing and new contributions under E.4.PFAD:4.2. A new or revised DPF can inherit or receive existing Methods. Several fields can warrant a Suite; one large pattern, an application or an umbrella title does not settle their organization.
 5. Test a cheaper search, curated reading route, access-only result or stop against the same receiving use. Take it when the comparison closes every contribution and no later-used field, edition, relation, direct-subject, publication or access decision remains. A sufficient narrow result needs no survey of unrelated fields.
 6. If a reusable problem-solution language still looks useful, state its field promise, connected problem families, material relations and representative first use. Compare new and revised frameworks with contribution to an existing one; use the field-scale test in :4.0. Retain a narrow useful result as a seed, contribution, guide, direct source use or another result whose kind fits its use when that test does not support a framework.
@@ -436,7 +436,7 @@ A DPF Suite is a larger DPF describing a composite discipline. Use the accepted 
 
 Change a condition on the whole and work out which contributions to select, reinterpret or combine differently. Change a constituent finding and work back to the whole. Preserve each constituent’s own problem families, grounds, sources, cases, limits and assurance. Show where one suffices. Where it falls short, show how to obtain the joint result and what each discipline must supply or change.
 
-Supply separately selectable missing Methods as complete E.8 patterns in their appropriate framework. The Suite account makes the composition understandable; its publication or a list of dependencies does not create that composition.
+What would a practitioner choose as a whole? Use [E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5) for the whole as well as for the constituents. Give each separately selectable Method for a recurring problem a complete E.8 pattern in the appropriate framework. Reuse a pattern that already teaches that Method. If only the Suite account teaches it, use that construction in the pattern. Keep the reasons for the connections and useful applications in the account. It can carry the pattern itself (E.11.DSG §4.1.2). Explain how the Methods work together. Listing the dependencies or publishing the account cannot establish the composition.
 
 Return a proposed change of field boundary, part relation or architecture to E.4.PFAD. Reuse, a common audience and a guide entry do not by themselves justify moving a whole DPF into the Suite. General transdisciplinary Methods may belong in Core; an independent supplier remains a direct dependency or use. A specialized contribution keeps the conditions that distinguish its field. Reconsider existing allocations when new synthesis changes these distinctions.
 
