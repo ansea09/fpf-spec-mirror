@@ -6,12 +6,12 @@ section_id: "C.2.2:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:12 — Relations"
-line_start: 58808
-line_end: 58832
+line_start: 59754
+line_end: 59778
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -68,7 +68,7 @@ F.9 is used only for an actual semantic correspondence between distinct local me
 
 **Coordinates with:** C.16 for measurement claims, E.14 for working-model assertions, F.17 for optional local-meaning addresses, and E.18/E.17/A.21 when the work involves their transfer, publication, or gate objects. G.2 supplies relevant source-pack entries; G.7 remains the conditional calibration path for its declared cross-Tradition/F.9 Bridge use, not a universal calibration owner.
 
-**Used by:** C.3.3 for cross-kind reuse discipline, guard macro bundles in C.3.A and C.21, and acceptance or gating logic that consumes `R_eff` while preserving `F` and `G`.
+**Used by:** C.3.3 for cross-kind reuse discipline, guard macros in C.3.A, C.21 §4.1 for the number of teams meeting a replication requirement (§4.3.1 here), and acceptance or gating logic that consumes `R_eff` while preserving `F` and `G`.
 
 **Clarifies:** the KD-CAL meaning of reliability implicit in C.2:4.1 and the relation-specific reuse claims referenced across B.3 and C.3; it does not create a universal transport relation.
 

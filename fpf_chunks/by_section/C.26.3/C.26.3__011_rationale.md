@@ -6,17 +6,18 @@ section_id: "C.26.3:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__011_rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:10 — Rationale"
-line_start: 74388
-line_end: 74395
+line_start: 75334
+line_end: 75341
 dependencies:
   - "A.10"
   - "A.15"
   - "A.19"
   - "A.3"
+  - "A.3.3"
   - "A.6"
   - "B.3"
   - "C.16"

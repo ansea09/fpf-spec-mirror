@@ -6,12 +6,12 @@ section_id: "C.2.3:16"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__017_worked-examples.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:16 — Worked examples"
-line_start: 59314
-line_end: 59347
+line_start: 60260
+line_end: 60293
 dependencies:
   - "A.16"
   - "A.18"

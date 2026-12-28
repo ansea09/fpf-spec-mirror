@@ -6,12 +6,12 @@ section_id: "A.22:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:4 — Solution"
-line_start: 44637
-line_end: 44978
+line_start: 45581
+line_end: 45922
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -73,7 +73,7 @@ Select `U.Structure` as the A.22 ontic head: a dependent, non-agentive organizat
 
 The constituents keep their identities and kinds. Every selected relation occurrence must already satisfy its defining predicate and retain identity under that predicate's occurrence rule. A system or practitioner selects their organization; A.22 supplies the identity and boundary rule for that selected organization.
 
-The applied constraints are the constraint claims used in the selection judgment, not the identity of the document, table, rule card, or constraint episteme that carries them. A usable frame states the question, admissible action, and stop or return condition. A generic phrase such as “current use” or “appropriate structure” is not a use frame. Any optional explanatory overread follows F.19:4's plausible-reader test and remains outside structure identity.
+The applied constraints are the constraint claims used in the selection judgment, not the identity of the document, table, rule card, or constraint episteme that carries them. A usable frame states the question, admissible conclusion or action, and stop or return condition. A generic phrase such as “current use” or “appropriate structure” is not a use frame. Any optional explanatory overread follows F.19:4's plausible-reader test and remains outside structure identity.
 
 For identity, use the four discriminators below. For the work of selecting, establish its own grounds (§4.1). A durable result episteme, operation binding, direct participation relation or decision keeps its own identity.
 
@@ -96,7 +96,7 @@ StructureIdentity(S) = <
 
 Base `U.Structure` identity has no ambient context field. A bounded-context label, `U.ContextSlice`, `U.ClaimScope`, project record, description, view, graph, table, or publication is not automatically an additional discriminator. If a scope is referenced by an applied constraint, that constraint contributes through the third discriminator. If a model-use structure is independently selected as a constituent of another structure, it contributes through the first discriminator.
 
-The first discriminator is a plurality, not a graph node set created by notation. A separately useful C.13 collection may designate the same constituents, but collection membership neither proves parthood nor replaces their identities. The second discriminator contains the relation occurrences chosen for this organization; a relation name, edge label, tuple position, or adjacency row is insufficient. The third contains the semantic constraints applied; changing only the rationale, formatting, or publication of an unchanged constraint claim does not change this discriminator. The fourth names the use question, admissible action, and stop or return condition.
+The first discriminator is a plurality, not a graph node set created by notation. A separately useful C.13 collection may designate the same constituents, but collection membership neither proves parthood nor replaces their identities. The second discriminator contains the relation occurrences chosen for this organization; a relation name, edge label, tuple position, or adjacency row is insufficient. The third contains the semantic constraints applied; changing only the rationale, formatting, or publication of an unchanged constraint claim does not change this discriminator. The fourth names the use question, admissible conclusion or action, and stop or return condition.
 
 Two references resolve to the same `U.Structure` when all four discriminators resolve to the same values. A changed designator, selecting system, method, work occurrence, result episteme, description, graph, representation language, view, or publication leaves the structure unchanged when the four discriminators remain unchanged. Replacing a constituent, a selected relation occurrence, an applied constraint, or the named use frame can identify another structure.
 
@@ -108,7 +108,7 @@ State a negative only when an applicable non-obtaining criterion or complete clo
 
 For asserted dated selection Work, first establish the A.13 core: the performing System, local agential-role kind and membership criterion, and an obtaining assignment of its declared direct species for the relevant scope and time. A.15.1 independently admits the performance with its enacted Method and extent; F.6 applies afterward only for assignment-bound attribution. Establish any direct participation or A.6.1 operation binding needed by the receiving claim separately.
 
-The following two records are recovery aids, not new ontic kinds. In `SelectedStructureBasis`, the selected structure, constituents, selected obtaining relations, applied constraints, and use frame state identity; the preserved/lost and action/stop rows state the use-return boundary rather than adding identity fields.
+The following two records are recovery aids, not new ontic kinds. In `SelectedStructureBasis`, the selected structure, constituents, selected obtaining relations, applied constraints, and use frame state identity; the preserved/lost and action/stop rows state the use-return boundary rather than adding identity fields. Where a form asks for the admissible action, state what the recipient can conclude if that is the entire use. When action is also at issue, specify what that conclusion permits the recipient to do.
 
 ```text
 SelectedStructureBasis:
@@ -169,7 +169,7 @@ C.2.1 identifies the resulting Context Map episteme independently. While crossin
 
 #### A.22:4.1d - Transformation-flow structure network profile
 
-Use `E.18.NET` when one engineering use selects two or more independently identified transformation-flow structures, or nested networks of them, together with obtaining relations across their boundaries. Apply the four A.22 discriminators: the TFS or nested-network members are the constituents; the cross-member relation occurrences satisfy their defining predicates and identity rules; the applied endpoint, boundary-exposure, and acyclic direct-member constraints are selected under E.18.NET; and the named network-use frame states the practical question, admissible action, and stop or return condition.
+Use `E.18.NET` when one engineering use selects two or more independently identified transformation-flow structures, or nested networks of them, together with obtaining relations across their boundaries. Apply the four A.22 discriminators: the TFS or nested-network members are the constituents; the cross-member relation occurrences satisfy their defining predicates and identity rules; the applied endpoint, boundary-exposure, and acyclic direct-member constraints are selected under E.18.NET; and the named network-use frame states the practical question, admissible conclusion or action, and stop or return condition.
 
 Any optional explanatory overread follows F.19:4 and remains outside structure identity. The return condition reopens selection when a member, relation, constraint, or use-frame value changes and is not a fifth identity discriminator. The result is one dependent, non-agentive `U.Structure` specialization. E.18.NET defines the network's detailed identity, reference, recursion, local-state, and conformance rules; A.22 does not copy those fields.
 
@@ -185,7 +185,7 @@ The reference value remains the same when both components remain the same under 
 
 The membership criterion requires R to resolve d to exactly one independently identified structure S with all four :4.1 discriminators. The receiving use fixes the declaration edition and C.3.2 judgment slice with explicit versions and a temporal selector. It evaluates resolution using the target-selecting pins already fixed in d under R; a time-independent resolution states that condition. A new assessment can leave the same reference unresolved when its fixed resolution grounds are unavailable, without selecting another target.
 
-For an admissible reference candidate, established unique resolution to S satisfies the criterion; a completed resolution to no target, several targets, or an object outside the target range fails it. An unavailable resolution dependency or unsettled target identity leaves the judgment unknown. An uninterpretable candidate or an inapplicable slice is not-applicable under C.3.2.
+For an admissible reference candidate, established unique resolution to S satisfies the criterion; a completed resolution to no target, several targets, or an object outside the target range fails it. If missing resolution data or an uncertain target still leave the criterion unsettled, the judgement is unknown. An uninterpretable candidate or an inapplicable slice is not-applicable under C.3.2.
 
 In every case without established unique resolution, the structure-dependent use remains unresolved; no negative claim about a purported structure follows. The kind continues while this candidate interpretation and membership distinction remain unchanged.
 
@@ -344,7 +344,7 @@ StructuralCoarseningDescription@Context ::= {
 
 #### A.22:4.5 - Structure-use return
 
-What would you do differently in two arrangements that the shorter account shows alike? A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices.
+What would you conclude or do differently in two arrangements that the shorter account shows alike? A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices.
 
 **Who can change the way the work is judged?** Follow the requirement to the rule and the rule to the test. Follow the work to the observation used in that test. Where the two paths share a source, could one mistake change the expected and observed answers together and leave them in agreement? Return to the [requirement and the actual result](https://fpf.tools/A.20:4.3). If the difference is in the original material, who could read it without relying on that source? If it never reached the material, who could still observe the effect in use? A shared influence can also be exposed by [changing how it affects one of the observations](https://fpf.tools/RMP.12:4.2).
 

@@ -6,12 +6,12 @@ section_id: "A.18:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.18/A.18__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
   - "A.18:3 — Forces"
-line_start: 39138
-line_end: 39149
+line_start: 39999
+line_end: 40010
 dependencies:
   - "A.17"
   - "A.19"
@@ -45,5 +45,5 @@ keywords:
 
 - **F4 — Optional named Levels.** A Scale can provide named tiers, such as Technology Readiness Levels or bond credit ratings. A continuous measurement needs no Level labels unless a categorization is introduced.
 
-- **F5 — Method agnosticism.** CSLC defines the Characteristic, Scale and value structure. The applicable domain patterns (e.g. Sys-CAL or KD-CAL) govern how values are obtained through sensing, simulation or expert judgement. C.16 and the receiving use supply the further measurement and comparability conditions.
+- **F5 — Method agnosticism.** CSLC defines the Characteristic, Scale and value structure. Use the method for the subject to obtain values through sensing, simulation or expert judgement. C.16 and the receiving use supply the further measurement and comparability conditions.
 

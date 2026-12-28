@@ -6,12 +6,12 @@ section_id: "B.5.RA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:11 — SoTA-Echoing"
-line_start: 53614
-line_end: 53641
+line_start: 54560
+line_end: 54587
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -47,7 +47,7 @@ Treat their term-matching and layout rules as search aids, not universal inferen
 
 **Bounded method choice.** If a reader can restate the conclusion but cannot use it under a changed condition, recover the inference that consumes that condition and what relies on it. Open a supporting lemma when its meaning, conditions or justification matter to this use. A separate request to validate the proof can require checking the lemma even when its application is clear.
 
-Select it when that is the unresolved task; retain full validation when correctness of the complete argument is the required conclusion. The drawing-recovery case extends the dependency method to a practical inference without treating mathematical proof as the sole form of reasoning. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
+Check the entire argument when its correctness is the question. The drawing-recovery case extends the dependency method to a practical inference without treating mathematical proof as the sole form of reasoning. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
 
 [Baumtrog's *Designing Critical Questions for Argumentation Schemes* (2021)](https://doi.org/10.1007/s10503-021-09549-z) contributes paired inquiry into support and possible failure. This pattern adopts that practical move without requiring his complete scheme design.
 

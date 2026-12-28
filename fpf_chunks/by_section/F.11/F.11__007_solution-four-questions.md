@@ -6,12 +6,12 @@ section_id: "F.11:6"
 section_title: "Solution — four questions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__007_solution-four-questions.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:6 — Solution — four questions"
-line_start: 147812
-line_end: 147839
+line_start: 148762
+line_end: 148789
 dependencies:
   - "A.13"
   - "A.15"
@@ -69,5 +69,5 @@ Name the signal, command, setpoint, transformation output, or resulting value th
 
 #### F.11:6.5 - Which evidence and status claim?
 
-Keep approval or validity claims about a MethodDescription distinct from observations of Work and verdicts about Work outcomes in a window. Keep actual use, following, deviation, and conformance claims separate and cite the pattern that defines or tests each one; return A.6.RCD `missing-governor` when such a pattern is absent. Use C.16 for observations and measurements, A.10 and B.3 for evidence use and reliance, and F.10 and F.12 for status or promise evaluation.
+Keep approval or validity claims about a MethodDescription distinct from observations of Work and verdicts about Work outcomes in a window. For conformance, recover the requirements in force at the time, including alternatives and exceptions. Compare what they required in the circumstances with what the performer did. For actual use of a particular edition, trace what reached the performer in time and how it informed the work (B.1.5.EW §§4.2, 4.4). Several editions can prescribe the same action. State which findings the evidence supports. For each claim use the rule that tests it. If no such rule exists after the claim has been made explicit, return A.6.RCD `missing-governor`. Use C.16 for observations and measurements, A.10 for evidence use and B.3 for a named assurance claim, and F.10 and F.12 for status or promise evaluation.
 

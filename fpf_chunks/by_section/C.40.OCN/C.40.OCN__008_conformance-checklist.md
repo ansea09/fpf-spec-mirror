@@ -6,12 +6,12 @@ section_id: "C.40.OCN:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:7 — Conformance Checklist"
-line_start: 104061
-line_end: 104069
+line_start: 105011
+line_end: 105019
 dependencies:
   - "A.15.9"
   - "C.11"

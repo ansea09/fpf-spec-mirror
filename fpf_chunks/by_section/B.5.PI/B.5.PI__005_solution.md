@@ -6,12 +6,12 @@ section_id: "B.5.PI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:4 — Solution"
-line_start: 56417
-line_end: 56500
+line_start: 57363
+line_end: 57446
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -27,7 +27,7 @@ keywords:
 
 ### B.5.PI:4 - Solution
 
-**Where will the result be used? → What had to happen for that to work? → What might we never see? → What could success hide? → Which difference could still matter next time? → Which question would change what we do? → Who can supply the next contribution? → How will we use it?** Start where the difficulty arises. Keep a cue when the question eludes you. Stop when the intended use is settled.
+**Where will the result be used? → What had to happen for that to work? → What might we never see? → What could success hide? → Which difference could still matter next time? → Which question could change what we understand or do? → Who can supply the next contribution? → How will we use it?** Start with an ordinary use of the result or a difficulty someone noticed. Keep a cue when the question eludes you. Stop when the intended use is settled.
 
 #### B.5.PI:4.1 - Give the work an occasion to become a question
 
@@ -39,7 +39,7 @@ keywords:
 
 **Where does choosing also decide what we can see?** Start with the outcome that would count against our choice. Who could observe it after each decision? If we follow only the proposals we accept, the same record can accompany two very different sets of missed opportunities. Look for evidence before selection or from another use of a rejected proposal under comparable conditions. An agreed sample drawn before selection can reveal an exclusion. To [identify all the newly eligible proposals](https://fpf.tools/C.40:4.2.10), ask what could have failed the old test while meeting the new one. Who could see that difference before it disappears? If no evidence survives, [work back to where the two outcomes first differ](https://fpf.tools/C.39.INV:4.3.1) to design the next observation. Learning how the excluded proposals would have performed requires further grounds. [Give the work an occasion](https://fpf.tools/A.15.11:4.3) suited to the cost and consequence.
 
-**What made the handover work?** Recover what each participant received, added and used. Was each participant free to act differently under those conditions? What did someone have to supply from experience? Set aside that contribution. Which inputs would then look alike to the recipient yet require different actions? Ask where the missing distinction came from and who could still obtain it next time. A standing constraint can explain a recurring need. Start with the work coming in, including handovers with no recorded correction. When did the constraint apply? Who intervened, and how often? Which handovers would have failed without that help? Include other ways the recipient could have obtained the same distinction. If several sources can substitute for one another, try removing them together as well. [Follow the handover](https://fpf.tools/B.5.PI:5.1).
+**What made the handover work?** Recover what each participant received, added and used. Was each participant free to act differently under those conditions? What did someone have to supply from experience? Set aside that contribution. Which inputs would then look alike to the recipient yet call for different conclusions or actions? Ask where the missing distinction came from and who could still obtain it next time. A standing constraint can explain a recurring need. Start with the work coming in, including handovers with no recorded correction. When did the constraint apply? Who intervened, and how often? Which handovers would have failed without that help? Include other ways the recipient could have obtained the same distinction. If several sources can substitute for one another, try removing them together as well. [Follow the handover](https://fpf.tools/B.5.PI:5.1).
 
 **Where might a success hide a new question?** Recover the difficulty that a successful adjustment made disappear. Could you have got the same result without that adjustment? Change a condition the adjustment relied on. What could you now do in one situation that you could no longer do in the other? If it matters, work back to what would reveal that difference before the next choice. Where the adjustment itself was the only sign, could you still see [what it took to succeed](https://fpf.tools/C.39.INV:4.3.1) after you made it automatic?
 
@@ -61,7 +61,7 @@ Choose the mantra by the result being examined. Which connection will the recipi
 
 Recover the supplying Method's purpose, applicability, dependencies and order of justification. From the proposed system boundary, A.1.STM examines the larger whole and the joint functioning of its parts to derive the system's contribution before turning to construction and creation. Another Method can connect different subjects and require a different order. If the working question is answered by a sufficient contribution, use that answer instead of adding a traversal.
 
-Apply the questions to an episode of the work or a possible case relevant to it. An existing explanation, drawing, calculation or demonstration may supply enough material. Follow the connections that the decision consumes: what must each answer mean, what does the next operation need from it, and under which conditions can they be used together? Use the mantra's logical direction while admitting supported answers at their appropriate places and returning when a later condition changes an earlier premise. When a short phrase cannot explain the connection, obtain the developed Method or the missing subject knowledge.
+Apply the questions to an episode of the work or a possible case relevant to it. An existing explanation, drawing, calculation or demonstration may supply enough material. Follow the connections the recipient relies on. What must each answer mean? What does the next operation need from it? Under which conditions can the answers be used together? Use the mantra's logical direction while admitting supported answers at their appropriate places and returning when a later condition changes an earlier premise. When a short phrase cannot explain the connection, obtain the developed Method or the missing subject knowledge.
 
 Keep a missing answer, an incompatible pair of answers and an adequately supported answer distinguishable. A blank can mean that the condition is unknown, irrelevant here, or absent in the situation; determine which consequence matters before calling it a defect. Work one discriminating consequence where useful: would the result still answer its use if this assumed connection failed or this ordinary condition changed? A constructed possible case can expose an unsupported general promise; it does not show that the failure has occurred.
 

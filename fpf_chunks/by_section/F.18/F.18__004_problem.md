@@ -6,12 +6,12 @@ section_id: "F.18:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__004_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:2 — Problem"
-line_start: 151057
-line_end: 151069
+line_start: 152007
+line_end: 152019
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -47,12 +47,12 @@ keywords:
 
 FPF texts fail when names are treated as if they carried ontology by themselves.
 
-1. A short label appears in another context and gets treated as the same value although no obtaining Bridge establishes the exact sense relation, no separate claim says that Bridge suits this reuse, and no current reliance supports that claim.
+1. Two teams use the same label and infer that it names the same value. What establishes identity under the subject rule? Even a justified correspondence between the two meanings can leave that question open.
 2. A role-looking name bundles a system-role kind, assignment occurrence, capability, method fit, work evidence, or authorization.
 3. A status-like or evidence-like phrase becomes a fake role or fake type because the row says "evidence role", "status role", or similar wording.
 4. A relation, declaration-local slot, interface, port, or signature name hides the exact governed object, relation-participant meaning, or rules that define or constrain the claim.
 5. A term chosen for convenience becomes a permanent Core-facing name without candidate comparison, rejected alternatives, or lineage.
 6. Local names proliferate until the corpus has several almost-synonyms and no recoverable reason for choosing one.
 
-Recover the governed value, then record a naming settlement whose kind, effective reference scheme, exact local sense, intended use, and selected designations remain visible. Publication is a separate later relation.
+Recover the governed value, then record a naming settlement whose kind, effective reference scheme, exact local sense, intended use, and selected designations remain visible. Establish publication separately. One authorized entry may also make the result available (F.17 §12.4g).
 

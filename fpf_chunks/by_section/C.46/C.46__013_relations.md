@@ -6,12 +6,12 @@ section_id: "C.46:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:12 — Relations"
-line_start: 111120
-line_end: 111125
+line_start: 112070
+line_end: 112075
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"

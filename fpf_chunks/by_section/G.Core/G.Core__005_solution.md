@@ -6,12 +6,12 @@ section_id: "G.Core:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:4 — Solution"
-line_start: 152676
-line_end: 152943
+line_start: 153626
+line_end: 153893
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -53,7 +53,7 @@ For each Part G invariant already defined elsewhere, `G.Core`:
 | `independent_correspondence_conditions` | A.6.7 + C.3.3 | When a use actually relies on correspondence between distinct kinds, cite the obtaining KindBridge for that direction. To classify a candidate, separately check admissibility and, if admissible, apply the receiving criterion. A changed entity alone establishes no kind or semantic Bridge. |
 | `guard_decision_tristate(pass`\|`degrade`\|`abstain)` + `unknown_never_coerces_to_pass` | A.6.7 + C.23 | `GuardDecision := {pass`\|`degrade`\|`abstain}` only; `unknown` maps to `degrade`/`abstain` via explicit SoS‑LOG branch/policy pins. |
 | `penalties_route_to_r_eff_only` | A.6.7:4.2(2) | Model-bound penalty condition: apply the named model's result meaning and applicability; loss assessment and numerical assurance penalties follow that governing clause. |
-| `no_silent_scalarisation_of_partial_orders` + `no_silent_totalisation` | A.6.7 | Preserve the declared result of the operation. A completed A.19.CPM comparison returns relation or poset tokens. A completed G.5-3 `Select` returns a set of candidates. G.5-6 `DeclareSetResult` identifies members already fixed for a use, including framework editions. A scalar ranking or total order needs an admitted comparator or policy for this use (CC‑GCORE‑SET‑1). |
+| `no_silent_scalarisation_of_partial_orders` + `no_silent_totalisation` | A.6.7 | Preserve the declared result of the operation. A completed A.19.CPM comparison returns relation or poset tokens. A completed G.5-3 `Select` returns a set of candidates. G.5-6 `DeclareSetResult` identifies members already fixed for a use, including framework editions. Make any totalization explicit under the applicable policy. A scalar summary can guide this comparison only if admitted as a comparator for this use (CC‑GCORE‑SET‑1). |
 | `planned_filling_in_workplan` + `actual_launch_facts_and_witness` + `gate_decision_separation` | A.15.2 + A.15.3 + A.19.CHR + A.6.7 + E.18:5.6 | A baseline adopted as planned work is A.15.2 WorkPlan content; A.15.3 applies only to typed planned filling of an independently declared argument or relation position. Preserve the planned values. An actual launch claim requires independently admitted Work and obtaining direct relations or exact application bindings; any FinalizeLaunchValues witness is a separate episteme. GateDecision/DecisionLog semantics remain with their gate governor. |
 | `DefaultGoverningDefinitionIndex.single_governing_definition_per_DefaultId` | this pattern | Any default names exactly one governing definition; `G.Core.DefaultGoverningDefinitionIndex` is an index, not a second spec. |
 
@@ -160,7 +160,7 @@ When more than one channel is used, retain every channel's independently require
   ⟩
   ```
 
-  Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
+  For each established cause and affected scope, identify the result that relied on what changed. Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
 
 ##### G.Core:4.3.2 - Governing-definition model
 
@@ -245,13 +245,13 @@ EvidenceGraph `H3` example causes → canonical kinds:
 * `G.6:H3:freshness/decay change → { RSCRTriggerKindId.FreshnessOrDecayEvent }`
 * `G.6:H3:Bridge CL/CL^k or loss update → { RSCRTriggerKindId.CrossingBundleEdit }`
 * `G.6:H3:Φ/Ψ policy change → { RSCRTriggerKindId.PenaltyPolicyEdit }`
-* `G.6:H3:lane tag correction → { RSCRTriggerKindId.EvidenceSurfaceEdit }`
+* For `G.6:H3:lane tag correction` (also written `G.6:H3:lane-tag correction`), use `RSCRTriggerKindId.EvidenceSurfaceEdit` where the correction can affect admission, acceptance or comparison. Keep the label as received.
 * `G.6:H3:ReferencePlane correction → { RSCRTriggerKindId.ReferencePlaneEdit }`
 * For `G.6:H3:QD/OEE artefact updates (U.DescriptorMapRef.edition/DistanceDef, EmitterPolicyRef, InsertionPolicyRef, archive K-capacity)` map a changed descriptor or distance edition pin to `RSCRTriggerKindId.EditionPinChange`. Use `RSCRTriggerKindId.PolicyPinChange` for changed emitter, insertion or other configuration pins. Check how archive capacity was bound. Record both kinds when applicable.
 
 #### G.Core:4.4 - Default Governing Definition Index
 
-The index below identifies **one governing definition** per `DefaultId`: a CC item, policy-id or TaskSignature rule. It also states the default's applicability conditions.
+The index below identifies **one governing definition** per `DefaultId`: a CC item, policy-id or TaskSignature rule. Follow that reference for the conditions of use and any permitted override.
 
 ##### G.Core:4.4.1 - Definitions
 
@@ -259,7 +259,7 @@ The index below identifies **one governing definition** per `DefaultId`: a CC it
   Stable identifier of a default (a default constant or default rule).
 
 * **DefaultGoverningDefinitionRef**
-  A reference to the governing definition of the default (e.g., a CC item id like `CC‑G5.23`, or a policy id, or a TaskSignature rule definition).
+  A reference to the governing definition of the default (e.g., a CC item id like `CC-G5.23`, or a policy id, or a TaskSignature rule definition).
 
 ##### G.Core:4.4.2 - Rules
 
@@ -272,8 +272,8 @@ The index below identifies **one governing definition** per `DefaultId`: a CC it
 
 | DefaultId                       | DefaultGoverningDefinitionRef                                           | Notes |
 | ------------------------------ | --------------------------------------------------------- | ----- |
-| `DefaultId.PortfolioMode`       | `CC‑G5.23`                                                | Existing governing definition; other mentions delegate to it. |
-| `DefaultId.DominanceRegime`     | `CC‑G5.28`                                                | Existing governing definition; other mentions delegate to it. |
+| `DefaultId.PortfolioMode`       | `CC-G5.23`                                                | Retention during selection. A declaration of members already fixed needs no new retention mode. |
+| `DefaultId.DominanceRegime`     | `CC‑G5.28`                                                | For a dominance comparison check which dimensions count under the applicable rule and any pinned override. |
 | `DefaultId.GammaFoldForR_eff` | `CC‑G5.4` | Model-qualified support composition under B.3/C.2.2; no universal numeric fold. Keep separate support when no common model is justified. |
 
 To add a default, name its governing definition. Use `G.Core` as that definition only for a Part G default not governed elsewhere. Any change in a row (addition, deprecation, removal or a change of governing definition) SHALL be treated as a refresh‑sensitive edit and recorded as `RSCRTriggerKindId.DefaultGoverningDefinitionChange` (payload: the affected `DefaultId.*` and the previous and new governing definition references where each exists).
@@ -286,7 +286,7 @@ When moving universal norms out of `G.x` into `G.Core`:
 * such CC items SHALL become **delegation** items that point to the relevant `CC‑GCORE‑…` item(s);
 * each affected `G.x` SHALL put exactly one `CC‑Gx‑CoreRef` first in its CC list, delegating the applicable `CC‑GCORE‑…` conditions.
 
-Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
+Cite each checklist item exactly as written in its governing edition. For an earlier citation with a different spelling, identify the item and verify its meaning before relying on it. Preserve the original citation. Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
 
 The same Δ-discipline applies to every non-CC public identifier, including `UTSRowId` and `RSCRTriggerAliasId`. Publications MUST preserve earlier ids. Use aliases, deprecation notices and edition changes to express drift (see `F.17 (UTS)`). When downstream use may be affected, emit the applicable canonical trigger kinds (`RSCRTriggerKindId.TokenizationOrNameChange`, `RSCRTriggerKindId.EditionPinChange`).
 

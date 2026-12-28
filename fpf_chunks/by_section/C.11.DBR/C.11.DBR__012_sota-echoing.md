@@ -6,12 +6,12 @@ section_id: "C.11.DBR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:11 — SoTA-Echoing"
-line_start: 63885
-line_end: 63894
+line_start: 64831
+line_end: 64840
 dependencies:
   - "A.10"
   - "A.10.1"

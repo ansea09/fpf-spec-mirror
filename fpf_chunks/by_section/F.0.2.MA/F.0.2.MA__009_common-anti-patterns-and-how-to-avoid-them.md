@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 143607
-line_end: 143616
+line_start: 144557
+line_end: 144566
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -29,7 +29,7 @@ keywords:
 | --- | --- |
 | One source chapter becomes one Method or pattern. | Recover the contributions and decide their subjects before allocation. |
 | Similar wording is treated as the same action. | Compare participants, result, conditions and stops; retain a contrast when they differ. |
-| “Already covered by FPF” removes the specialized useful move. | Show the current answer and the remaining domain filling at the same receiving use. |
+| “Already covered by FPF” removes the specialized useful move. | Show what the existing guidance supplies for this work and what the practitioner still needs from the discipline. |
 | A source gap is treated as a false claim. | Preserve the unresolved inquiry and state the source action that could settle it. |
 | A source-reference list stands in for an allocation. | State what changes in the receiving description or pattern and why. |
 

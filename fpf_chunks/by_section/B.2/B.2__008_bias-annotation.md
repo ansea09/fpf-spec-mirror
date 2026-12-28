@@ -6,12 +6,12 @@ section_id: "B.2:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__008_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:6 — Bias-Annotation"
-line_start: 48392
-line_end: 48401
+line_start: 49336
+line_end: 49345
 dependencies:
   - "A.1"
   - "A.10"
@@ -51,8 +51,8 @@ keywords:
 | Bias risk | Failure | Mitigation |
 | --- | --- | --- |
 | Emergence rhetoric | A gain, surprise, or synergy label declares a new whole. | Perform B.2's existing-whole comparison before declaring a new whole. |
-| Record as ontology | Trigger profiles, result fields, or checklist labels become U-kinds. | Keep the trigger profile, optional explanation result, and reidentification record as `U.Episteme` values; keep the ordinary comparison as an action. Let `E.24.UK` handle public-kind admission and A.1 recognize the candidate new whole. |
-| Math as MHT | Graph, RG-like, MSPD, benchmark, scaling, or morphism expression declares whole reidentification. | Recover the holon identity claim and its grounds; use `C.29` for a remaining representation-choice, transfer or reliance question. Begin B.2 with the existing-whole comparison. |
-| Binary agency | Agency threshold crossing is treated as a root kind or binary status. | Use the characteristic-space and threshold patterns; use B.2 when the threshold claim raises a consequential whole-reidentification question. |
-| Transformation as containment | A system changes another holon and is treated as its part or containing whole without a separately obtaining part-whole relation. | Use A.12, A.3.4, A.15.1, and the crossing relation pattern; apply B.2 only when separately grounded facts make whole reidentification current. |
+| Record as ontology | A familiar form offers a field for a new whole before anyone has identified it. | If the field were blank, what would establish the change of whole? For the record itself see §§4.3 and 8. |
+| Math as MHT | An impressive change in a measure directs attention away from the histories that the model groups together. | Could two histories give the same measure yet differ in continuity (§4.7)? |
+| Binary agency | A decision threshold makes degrees of agency look like a division into kinds. | What changed in the system, and what would moving the threshold alone change (§4.5)? |
+| Transformation as containment | Seeing who caused a change suggests where to draw the boundary. | Could a system outside that boundary have made the same change? Recover the grounds for inclusion separately (§4.6). |
 

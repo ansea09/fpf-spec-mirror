@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.8.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
-line_start: 60465
-line_end: 60759
+line_start: 61411
+line_end: 61705
 dependencies:
   - "A.17"
   - "A.18"
@@ -79,7 +79,7 @@ If readers must decide what to model, include what guides that choice. Even with
 
 Identify the account and expression. What concepts, notation, operations, sources and help can this reader use? How much effort or computation is available? A qualification may point to evidence of preparation. Establish what knowledge the reader can use.
 
-Compare the recovered structure or estimate with the source or criterion. What did each expression contribute? What was missing or supplied by prior knowledge or a return to source? Reuse sufficient current evidence. Seek a new reading where it could change the explanation or decision.
+Compare the recovered structure or estimate with the source or criterion. What did each expression contribute? What was missing or supplied by prior knowledge or a return to source? Reuse sufficient current evidence. Obtain any further reading required (§4.5). For an optional one, weigh what it could add to the finding or decision against its cost (C.11.DUA §4.2).
 
 Stop when this answers the question. Resolve the selected structure and grounds for correctness before assigning an amount. For a decision on improvement use C.11.CRC and C.11, distinguishing extraction effort and task value.
 
@@ -137,7 +137,7 @@ Distinguish a design walkthrough, an observed reading and a formal estimate. Wha
 
 **What does the response show?** Could a different relation or a supplied result explain it? Name the part established, what the reader missed and what remains unresolved. If the difference matters, locate the first choice where interpretations diverge. Look in the work itself. If necessary vary a premise and let the reader revise. This shows a new choice. To establish an earlier choice use evidence from that occasion. If either way serves, allow both.
 
-For unaided recognition keep the first response before helping. For a cold reading use the publication, its prerequisites and the intended reader's background. You may supply case facts. Naming a relation can test application. Leave the choice open to test selection. Credit instruction added by the prompt to that help. Repair the publication (F.19) before crediting it with the instruction.
+For unaided recognition keep the first response before helping. For a cold reading use the publication, its prerequisites and the intended reader's background. You may supply case facts. Check whether their selection or arrangement already suggests the relation (§4.3). Naming a relation can test application. Leave the choice open to test selection. Credit instruction added by the prompt to that help. Repair the publication (F.19) before crediting it with the instruction.
 
 For each reader and expression record which distinctions they recovered. Compare expressions for equally prepared readers doing the same work with comparable access. To compare preparation, hold expression, work and access steady. If one reading teaches the next, compare first readings in similar groups or study the sequence as a lesson.
 
@@ -230,7 +230,7 @@ Account E gives four edges. Form F lists each directed edge once, one per line, 
 
 Changing the order can also give O just the other path. Which one will a successor need? If the writer knows and can choose the order, two lines suffice. If either path may be requested after reading stops and access ends, **even raising the budget to three lines cannot suffice**. Each path needs both its lines and they share none. With four lines, both expressions work.
 
-Apply §4.4. The two paths require four distinct statements. An observer able to infer omitted facts needs a new assessment of which readings suffice (C.2.7 §4.1.2).
+Apply §4.4. The two paths require four distinct statements. If the observer can infer missing facts, try two admissible accounts that agree on what the observer saw but differ on the required answer (C.2.7 §4.1). For fixed binary positions with a known number active and a family of count thresholds see C.2.7 §4.1.2.
 
 Now change the task and the list of edges (§4.4). Can the observer establish reachability from A to each of three destinations, one request at a time? It can follow any complete path in the lines read. The graph has nine distinct vertices. Each destination has a two-edge path from A through its own intermediate vertex. Two further vertices B and D give another route to each destination via A→B→D. From D one edge leads to each destination. There are no other edges.
 
@@ -312,7 +312,7 @@ For human explanation, current preparation-sensitive research supplies a differe
 
 **Can the answer identify the strategy?** We adapt [de Schipper and colleagues](https://doi.org/10.1186/s40536-025-00259-6) on interpreting records from a mathematics task. Some groups of responses were difficult to interpret. In §4.5 compare the traces different strategies could have left. A shared trace can leave the choice unresolved even when the answer is right (§5.1).
 
-At comparable effort, ordinary source-based reconstruction often answers which needed relation became available. Use it for that question. Select a coding estimate, repeated reading or transfer observation only when its distinct possible results can change the claim or next action. Reopen a model correspondence or empirical generalization when new evidence contradicts the qualified use.
+At comparable effort, ordinary source-based reconstruction often answers which needed relation became available. Use it for that question. Honour any requirement for a coding estimate, repeated reading or transfer observation. For an optional check, compare what it could add to the finding, its grounds or the next action with its cost (§4.1). Reopen a model correspondence or empirical generalization when new evidence contradicts the qualified use.
 
 ### C.2.8:12 - Relations
 

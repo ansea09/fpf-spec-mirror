@@ -6,12 +6,12 @@ section_id: "C.2.3:4"
 section_title: "Solution - Assess the required properties of expression"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__005_solution-assess-the-required-properties-of-expression.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:4 — Solution - Assess the required properties of expression"
-line_start: 59081
-line_end: 59142
+line_start: 60027
+line_end: 60088
 dependencies:
   - "A.16"
   - "A.18"
@@ -43,7 +43,7 @@ Formality is assessed on a named expression of an episteme's content. Establish 
 
 **F** in an account with G and R assesses the expression of a claim, declaration, model or argument. Identify the parts and connecting inferences in scope. There is no global atomic `U.Formality` or universal `F0...F9` scale.
 
-For example, “The budget condition has units, a typed variable and an explicit predicate. Its adequacy for this project remains to be argued.” For repeated comparison or automation give a profile. This assessment is itself an episteme. A `formalityRef` points to it and its basis.
+For example, “The budget condition has units, a typed variable and an explicit predicate. Its adequacy for this project remains to be argued.” For repeated comparisons or automated checks, give a profile if the recipient needs one (§14). This assessment is itself an episteme. A `formalityRef` points to it and its basis.
 
 In a CharacteristicSpace each Characteristic has its own Scale and slot (A.18, A.19). Keep the interpretation, calculus and assumptions available. Distinguish a low reading from one missing or unknown.
 
@@ -59,9 +59,9 @@ A named assurance argument may consume F alongside G or R under B.3. The notatio
 
 #### C.2.3:4.3 - Comparison and local ordered summaries
 
-For an ordered comparison declare the domain and rule. Align the assessed properties, meanings and conditions first. **Which requirements does each expression meet?** For that question, order the satisfied sets by inclusion, keeping uncertain readings open (A.19 §5.1.3). A specification can give the required invariant but no simulation procedure. A simulator can supply that procedure but omit the invariant. The profiles are incomparable in this order. A particular use may need one property or both. The comparison does not rank the languages.
+For an ordered comparison declare the domain and rule. Align the assessed properties, meanings and conditions first. **Which requirements does each expression meet?** For that question, order the satisfied sets by inclusion, keeping uncertain readings open (A.19 §§5.1.3, 5.1.8). A specification can give the required invariant but no simulation procedure. A simulator can supply that procedure but omit the invariant. The profiles are incomparable in this order. A particular use may need one property or both. The comparison does not rank the languages.
 
-Can one grade support several checks by “at least” thresholds? Each higher threshold must accept a subset of the expressions accepted at every lower threshold. Two expressions that pass opposite checks and fail each other’s check therefore rule out such a grade. [C.29.PO §4.2.3](https://fpf.tools/C.29.PO:4.2.3) gives the construction for nested checks and shows how to group the others.
+Can one grade on a totally ordered scale support several checks by “at least” thresholds? Each higher threshold must accept a subset of the expressions accepted at every lower threshold. Two expressions that pass opposite checks and fail each other’s check therefore rule out such a grade. [C.29.PO §4.2.3](https://fpf.tools/C.29.PO:4.2.3) gives the construction for nested checks and shows how to group the others.
 
 A local ordinal summary is possible when its levels have nested criteria. For example, one team's specification-expression scale can require:
 
@@ -91,7 +91,7 @@ Make the required expression conditions recoverable in normative content. Ordina
 
 * Hold the description fixed. Do two interpretations leave no change that serves both? Find who can settle which applies. Supply the distinguishing condition (A.3.2.DE §4.1.1). When translating, try recovering that choice as well as the old answer.
 * If the rule is clear, derive the changed procedure. What can the recipient calculate from the inputs actually available? If the procedure exists, who can alter it, obtain what it consumes, run it and check the effect (A.3.1.QM §4.1.1)? Where selection changes, try recovering an excluded variant. If it never arose, can the same procedure produce it under other allowed inputs? Change the generator where its own rules exclude the variant. Follow the variant through the revised test (C.40 §4.2).
-* Keep the same access and permission. If a service supplies the change, ask who will notice a change after handover. Watch what that developer can do on a fresh change with the help that will remain. Would a different expression let the developer construct it with familiar operations? If a new way of reasoning is needed, compare learning it with continued service before access ends (E.23.CDI §4.2.2). Attribute the revision to whoever made it.
+* Would another expression let the developer construct the revision with familiar operations? To compare expressions, keep access and permission the same. For handover, see who notices the need and can make a fresh change with the access, permission and help that will remain (E.23.CDI §4.2.2). If a new way of reasoning is needed, compare learning it with continued service before access ends (E.23.CDI §4.2.1). Attribute the revision to whoever made it.
 
 **Which distinctions must a supplier preserve for later decisions?** The recipient will decide `x ≤ c` from the report alone, for any limit chosen later from a known set. Two values `x < y` require different reports exactly when some allowed limit lies in `[x, y)`. That limit accepts one and rejects the other. Without such a limit every allowed comparison agrees. For a finite list of limits report the least limit that accepts the value, or that none does. Every limit at least that high accepts it. This gives [one answer for each distinct set of verdicts](https://fpf.tools/C.29.1:4.4).
 

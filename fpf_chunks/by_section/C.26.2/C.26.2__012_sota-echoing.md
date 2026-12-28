@@ -6,12 +6,12 @@ section_id: "C.26.2:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:11 — SoTA-Echoing"
-line_start: 73990
-line_end: 74009
+line_start: 74936
+line_end: 74955
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,6 +43,6 @@ Apply these source contributions:
 - ground the claim in coordinated work before QL vocabulary appears;
 - state the evidence carriers and time window before stating the state reading;
 - examine alternatives where they change the state claim or receiving use;
-- treat survey/report/dashboard outputs as carriers or as instruments of a stated probe, not as the state;
+- distinguish the survey, report or dashboard output from the probe, the record carrying the output and the state it concerns;
 - escalate to measurement, evidence, assurance, or authority patterns when the use requires measurement, evidence, assurance, or authority support.
 

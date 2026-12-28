@@ -6,12 +6,12 @@ section_id: "C.2.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:5 — Archetypal Grounding"
-line_start: 58689
-line_end: 58731
+line_start: 59635
+line_end: 59677
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -84,7 +84,7 @@ Apply §4.3 at threshold *t* in [0,1]. Start with `s = 2x₀ − t(a+b₀)`. Eac
 
 `s − tv ≤ 2x − t(a+b) ≤ s + (2 − t)u`.
 
-Pass if the lower bound reaches zero. Fail if the upper bound falls short. If neither settles the verdict, check which changes the shared normalization allows or obtain new predictions.
+Pass if the lower bound reaches zero. Fail if the upper bound falls short. Otherwise the verdict remains open. To resolve it, check which changes the shared normalization allows or obtain new predictions (§4.3).
 
 Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where the earlier search stopped. Can the recipient vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
 

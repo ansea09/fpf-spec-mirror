@@ -6,12 +6,12 @@ section_id: "C.16:11"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__014_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:11 — Common Anti-Patterns and How to Avoid Them"
-line_start: 65136
-line_end: 65145
+line_start: 66082
+line_end: 66091
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -60,6 +60,6 @@ keywords:
 - **Evidence algebra.** Evidence locators are unioned as though idempotence or count determined uncertainty or warrant. Use measurement-model uncertainty propagation and A.10/B.3 reliance separately.
 - **Scale drift.** A template id is reused as though changed Scale, model, unit, or calibration requirements preserved the same specification. Publish a successor and state the relation; do not mutate historical readings.
 - **Arithmetic on ordinal.** Encoded levels are averaged or ratio-compared. Stay with order-preserving operations or introduce a separately governed scoring method and Scale.
-- **Multi-Characteristic stuffing.** One reading carries a vector while pretending to be one measurement. Create separate results and declare any later aggregation.
+- **Multi-Characteristic stuffing.** A vector combines independent attributions as one reading. Keep a profile of the readings (§5.5.1) and declare any later aggregation.
 - **From a reading to acceptance.** Compare the result and its uncertainty with the applicable criterion. If satisfying that criterion gives the result binding effect under the operative rule, establish those conditions. If an authorized party must also accept the item, establish that party’s decision before reporting acceptance.
 

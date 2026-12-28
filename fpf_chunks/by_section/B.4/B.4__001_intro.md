@@ -6,12 +6,12 @@ section_id: "B.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:intro — Intro"
-line_start: 50619
-line_end: 50630
+line_start: 51563
+line_end: 51574
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -28,11 +28,11 @@ keywords:
 > **Status:** Stable
 > **Type:** Pattern
 
-**Use this when.** You need to design or assess a response to repeated use or changing conditions, or establish what actually changed. What may the recipient keep, change or rely on, for whom and over what period? Use B.4:4.2 for claims about particular dated Work.
+**Use this when.** How should repeated use or changing conditions guide the next choice? Did they actually change the way the work was done? What may the recipient keep, change or rely on, for whom and over what period? Use B.4:4.2 for claims about particular dated Work.
 
 **What goes wrong if missed.** Teams treat drift, learning, release, and improvement as unrelated events. Specifications become stale, findings lose the evidence needed for their use, and changes appear without a clear basis or treatment of the subject's continuity. When particular Work is asserted, its performer and admission grounds can also be missing. At the opposite extreme, one generic loop is imposed on every subject: a description edit is called a Method change, completed Work is said to be revised, or an internal adaptation is rejected because its acting System is not external.
 
 **What this buys.** The recipient can tell whether to keep the current arrangement, what would warrant a different response, or what changed in use. A proposed way to make those decisions can be assessed before anyone operates it. Subject-specific identity, evidence, authority and publication have their own grounds.
 
-**Not this pattern when.** Use the subject pattern directly when one subject-pattern claim answers the change question without a repeated adaptation cycle. Use the relation pattern for relation grounding, adding `B.3.5` when its working-model assurance profile is required. Use `B.4.1` to publish candidate routes from a stabilized cue, `B.5.2` for abductive hypothesis work, `C.27` for temporal status, or `A.15` for method/work alignment without an adaptation-loop claim.
+**Not this pattern when.** Use the subject pattern directly when one subject-pattern claim answers the change question without a repeated adaptation cycle. Use the relation pattern for relation grounding, adding `B.3.5` when its working-model assurance profile is required. Use `B.4.1` to publish candidate routes from a stabilized cue, `B.5.2` for abductive hypothesis work, `C.27.TA` for temporal status and `C.27` for the adequacy of the temporal claim, or `A.15` for method/work alignment without an adaptation-loop claim.
 

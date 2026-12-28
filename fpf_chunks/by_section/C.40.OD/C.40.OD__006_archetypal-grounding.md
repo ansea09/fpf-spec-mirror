@@ -6,12 +6,12 @@ section_id: "C.40.OD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:5 — Archetypal Grounding"
-line_start: 106287
-line_end: 106328
+line_start: 107237
+line_end: 107278
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -62,5 +62,5 @@ In an education provider, research may yield a result of its own and a change to
 
 **Method.** An editor restores an uncertainty condition lost when an instruction was shortened. To help with later edits, the editor adds a reusable operation. For each operative condition stated in the source, compare what the reader may do before and after shortening. On a second instruction this detects a lost restriction on who may approve an action. C.40.NP:5.2 follows the different problem that arises when the source itself leaves that restriction implicit. The repaired instruction, transfer of the existing operation and extension of the Method each have their own test.
 
-**Discipline.** Consider an established practice of event scheduling. Several planning groups share conflict models, scheduling Methods and a review practice. Their previous standard accepted a feasible schedule as evidence for a published claim of minimality. When two groups submit different feasible counts for the same event, that standard admits incompatible minima. The groups develop the knowledge and practice together. They distinguish feasibility from minimality in their published accounts and require a feasible schedule attaining the claimed count and a lower-bound argument at that same count under the same model. Independent reviewers apply the distinction to later schedules and return counterexamples to the model builders. With room capacities added, for instance, a conflict coloring alone cannot show that everyone will fit. The new case requires a capacity-feasible construction. Following what the groups now publish, check and correct shows a change in the same organized practice-and-knowledge whole (C.20). It also makes a previously unsupported class of minimum claims open to investigation. A committee vote alone could establish the decision to adopt the standard.
+**Discipline.** Consider an established practice of event scheduling. Several planning groups share conflict models, scheduling Methods and a review practice. Their previous standard accepted a feasible schedule as evidence for a published claim of minimality. When two groups submit different feasible counts for the same event, that standard admits incompatible minima. The groups develop the knowledge and practice together. They distinguish feasibility from minimality in their published accounts and require a feasible schedule attaining the claimed count and a lower-bound argument at that same count under the same model. Independent reviewers apply the distinction to later schedules and return counterexamples to the model builders. With room capacities added, for instance, a conflict coloring alone cannot show that everyone will fit. The new case requires a capacity-feasible construction. Suppose this discipline admits changes to its tests while the groups continue to construct, challenge and revise scheduling claims for the same field of work. What they now publish, check and correct shows that continuity (C.20 §4.4). The revised test shows what further argument a claim of minimality needs. A committee vote alone could establish the decision to adopt the standard.
 

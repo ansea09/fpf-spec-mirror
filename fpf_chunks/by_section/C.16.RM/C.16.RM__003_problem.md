@@ -6,12 +6,12 @@ section_id: "C.16.RM:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__003_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:2 — Problem"
-line_start: 65742
-line_end: 65749
+line_start: 66688
+line_end: 66695
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"

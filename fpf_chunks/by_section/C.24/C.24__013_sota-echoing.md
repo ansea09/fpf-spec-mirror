@@ -6,12 +6,12 @@ section_id: "C.24:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__013_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:11 — SoTA-Echoing"
-line_start: 72328
-line_end: 72344
+line_start: 73274
+line_end: 73290
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,7 +54,7 @@ keywords:
 | [Zheng et al., PlanningArena](https://aclanthology.org/2025.acl-long.1499/), ACL 2025 | Adapt the separation of instruction interpretation, tool selection and reasoning to locate the first failed connection (§4.2). | Simulated applications expose different failures. They supply no priorities for this user. |
 | [IBM Research, From Grounding to Planning](https://research.ibm.com/publications/from-grounding-to-planning-benchmarking-bottlenecks-in-web-agents), ECAI 2025 | In Mind2Web experiments planning was the larger obstacle. Adopt the separate test of what the plan would achieve (§4.2). | Do not assume the same ordering of difficulties on a live service. |
 | [Aghzal et al., Why Do LLM-based Web Agents Fail?](https://arxiv.org/abs/2603.14248), 2026 preprint, §§2–3 | Low-level execution limited their agents on Mind2Web-Live. Check the actual operation and scope for recovery separately (§§4.2–4.3). | Different tasks and interventions leave the cause of a local failure open. |
-| [DeepPlanning](https://aclanthology.org/2026.acl-long.335/), ACL 2026 | Adapt the joint treatment of acquiring information, local constraints and the budget for the whole task. Test what remains possible after a probe (§§4.1–4.2). | The extra investigation earns its cost when the decision still depends on it. |
+| [DeepPlanning](https://aclanthology.org/2026.acl-long.335/), ACL 2026 | Adapt the joint treatment of acquiring information, local constraints and the budget for the whole task. Test what remains possible after a probe (§§4.1–4.2). | Weigh an optional probe’s contribution to the plan or its justification against cost, delay and risk. Keep required checks. |
 | `C.19.1` current scale-comparison sources and method | **Adopt conditionally:** use Bitter-Lesson pressure only with the probe and a named bearer, scale window, evidence, cost, safety, and uncertainty. | Generality is not a winner by label; local policy and waiver stay separate from empirical comparison. |
 
 Reopen the route when a changed instruction, interface, price, outcome or ability to recover can change the next choice. Keep only information that affects planning, stopping, reliance or replay.

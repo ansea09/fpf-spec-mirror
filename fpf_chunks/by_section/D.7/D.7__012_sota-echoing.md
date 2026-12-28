@@ -6,12 +6,12 @@ section_id: "D.7:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:11 — SoTA-Echoing"
-line_start: 113750
-line_end: 113759
+line_start: 114700
+line_end: 114709
 dependencies:
   - "C.32.LCA"
   - "C.43"

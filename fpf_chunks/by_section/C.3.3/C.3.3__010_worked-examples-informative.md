@@ -6,12 +6,12 @@ section_id: "C.3.3:9"
 section_title: "Worked Examples (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__010_worked-examples-informative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:9 — Worked Examples (informative)"
-line_start: 61891
-line_end: 61914
+line_start: 62837
+line_end: 62860
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -31,7 +31,7 @@ A catalogue editor imports a factory's vehicle classifications. Can a query over
 
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
-The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`. Under the declared correspondence, the separate source subkinds of battery-electric and combustion-only passenger cars both map to `PassengerTransportUnit`. The assertion records this collapse and the loss of battery-health data and limits the mapping to `registryAPI v1.4` in the selected time window.
+Suppose the target definition requires every passenger transport unit to qualify as a transport unit (§6.3). The bridge assertion records that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`. Under the declared correspondence, the separate source subkinds of battery-electric and combustion-only passenger cars both map to `PassengerTransportUnit`. The assertion records this collapse and the loss of battery-health data and limits the mapping to `registryAPI v1.4` in the selected time window.
 
 The editor checks receiving admissibility and classification under KB-04. The preserved order allows inclusion of passenger transport units. Any scope translation has its own grounds. The kind correspondence leaves F and G unchanged.
 

@@ -6,12 +6,12 @@ section_id: "A.1.RI:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__011_architectural-rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:10 — Architectural Rationale"
-line_start: 3636
-line_end: 3643
+line_start: 3645
+line_end: 3652
 dependencies:
   - "A.1"
   - "A.3.3.PI"

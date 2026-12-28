@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:4 — Solution"
-line_start: 89668
-line_end: 89722
+line_start: 90618
+line_end: 90672
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"

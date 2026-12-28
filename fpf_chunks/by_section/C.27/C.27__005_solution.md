@@ -6,12 +6,12 @@ section_id: "C.27:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:3 — Solution"
-line_start: 74702
-line_end: 74811
+line_start: 75652
+line_end: 75761
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -65,7 +65,7 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 
 A compact account states the input, proposed temporal change, relevant window, resistance or cost and grounds. Its length follows the explanation needed by the receiving use.
 
-**Would a higher rate here suffice?** Start from the condition due at the end of the interval. For a backlog, add new entries and returns to the starting count. Subtract items leaving by other routes and the permitted remainder. The positive part is the number of completions required for those flows (C.29.BB). Use one counting rule and flows possible together. Counting every permitted withdrawal gives only a lower bound if some may never occur. Recalculate for the proposed intervention if it changes who enters, which work returns or what qualifies as complete.
+**Would a higher rate here suffice?** Start from the condition due at the end of the interval. For a backlog, add new entries and returns to the starting count. Subtract items leaving by other routes and the permitted remainder. The positive part is the number of completions required for those flows (C.29.BB). Use one counting rule and flows possible together. If work returns, distinguish completions from distinct items. Can a second visit start only after the first finishes? Counting every permitted withdrawal gives only a lower bound if some may never occur. Recalculate for the proposed intervention if it changes who enters, which work returns or what qualifies as complete.
 
 **When must the work be ready?** Take a shared stage with a finite schedule of free slots that can all be used together. Each slot can finish one item by the deadline. Any item ready by its start can take it. Ready items can wait. To finish at least `n` distinct items, take the last `n` slots in order of start. Fewer than `n` rules out the target. By the start of the `i`th of those slots, at least `i` items must have become ready, including those already taken. At a tie test the last position with that start. Only `n − i` slots start later, so fewer ready items would leave too few completions. These conditions suffice too. Assign the first `n` items in order of readiness to the chosen slots.
 
@@ -95,7 +95,7 @@ When this card identifies a separate assessment, `sourceTemporalClaimRef` design
 
 Name the proposed change (the move) and the input expected to bring it about. Keep actual Work, authority, capability and effect separate. Reuse one window where it suffices. Split sampling, baseline, intervention, rhythm, follow-up and validity when they differ consequentially. Give the intervention window if it differs from the temporal claim's window.
 
-Identify resistance such as lag, stored work, queue pressure, coordination cost or residue. “Unknown” can support a local diagnosis. Forecasting sustained acceleration or making a stronger claim (§5) needs its own grounds. Give the actual basis in `reasonForReading` — an evidence relation, measurement result, model or planning assumption, diagnostic judgement or result from another method. State the supported use. Rule out a plausible misuse if it would change a decision now. Give a reason to reopen when later reliance depends on it.
+Identify resistance such as lag, stored work, queue pressure, coordination cost or residue. “Unknown” can support a local diagnosis. Forecasting sustained acceleration or making a stronger claim (§5) needs its own grounds. Give the actual basis in `reasonForReading` — an evidence relation, measurement result, model or planning assumption, diagnostic judgement or result from another method. State the supported use. Rule out a plausible misuse if it could affect the conclusion, its grounds or the decision. Give a reason to reopen when later reliance depends on it.
 
 #### C.27:3.2 - Readable Actor and Intervention Boundary
 
@@ -111,7 +111,7 @@ For a non-system input, name its actual direct relation to the temporal behavior
 
 Observed cadence can remain Dyn1. Explaining how effort, coordination or recovery changes the rhythm is Dyn2, even when nobody proposes to intervene.
 
-For coasting, find what can keep the work going after the input changes and for how long. Separate what the work could already draw on at the change from what would still arrive afterwards. If each completion consumes one prepared unit, then by any date completions cannot exceed the initial stock plus replenishment less other withdrawals. At the first date the proposed output exceeds that bound, sustaining it requires another supply or a different method. To test whether output could have continued without replenishment, set replenishment to zero and check the bound again at every date, including intermediate withdrawals. Failure at any one date rules out coasting on that stock alone. If the bound holds, check what else could have limited the work. When practice or skill sustains the rhythm, establish what preserves or erodes it and what would distinguish its contribution from remaining prompts or commitments.
+For coasting, find what can keep the work going after the input changes and for how long. Separate what the work could already draw on at the change from what would still arrive afterwards. If each completion consumes one prepared unit, then by any date completions cannot exceed the initial stock plus replenishment less other withdrawals. At the first date the proposed output exceeds that bound, sustaining it requires another supply or a different method. To test whether output could have continued without replenishment, set replenishment to zero and establish which other withdrawals would still occur. Check the bound throughout, in the actual order of use. A shortfall rules out that course. To rule out coasting on the initial stock, exclude every permitted course. If the bound holds, check what else could have limited the work. When practice or skill sustains the rhythm, establish what preserves or erodes it and what would distinguish its contribution from remaining prompts or commitments.
 
 Keep coasting and debt distinct. Coasting describes continued movement or stability. Debt or hysteresis describes what remains and how costly reversal or recovery is. A claim may need both. Rework, service demand, quality loss, burnout, hidden queues, risk, or coordination cost can appear after acceleration. Reversibility may be unknown; that bounds use.
 

@@ -6,14 +6,15 @@ section_id: "C.11.DUA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:1 — Problem frame"
-line_start: 63918
-line_end: 63931
+line_start: 64864
+line_end: 64877
 dependencies:
   - "A.10"
+  - "B.5.2"
   - "C.11"
   - "C.11.CRC"
   - "C.18"
@@ -21,6 +22,8 @@ dependencies:
   - "C.28"
   - "C.28.CM"
   - "C.28.IE"
+  - "C.38"
+  - "C.40"
   - "C.43"
   - "C.46"
   - "D.4"

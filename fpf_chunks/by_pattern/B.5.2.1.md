@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.1.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
-line_start: 55915
-line_end: 56160
+line_start: 56861
+line_end: 57106
 dependencies:
   - "A.17"
   - "A.18"
@@ -33,10 +33,10 @@ keywords:
 
 **Method and records.** Use A.17/A.18 for Characteristics and A.3.1/A.3.2 for the Method and its description. Distinguish its input and seed conditions, conditions for any actual generation Work, and the generated candidate’s later admission to comparison. C.18 records the identified generator and its results; filling that record performs no generation.
 
-**Terminology discipline.** Use **NQD** consistently (Novelty–Quality–Diversity). Use Surprise and the IlluminationSummary report in comparison only under the declared policy (see §3, §5).
+
 
 ### B.5.2.1:1 - **Problem Frame**
-* **Conceptual binding:** **B.5.2 Abductive Loop** (this pattern specifies the *how* for Steps 2–3).
+* **Use this when** you need to design, run or assess a search for varied explanations. Use **B.5.2** directly when ordinary generation and plausibility comparison suffice.
 * **Characteristics and records:** use **Creativity‑CHR** under **C.17** for the Characteristics in §3, **C.18** for generation/archive/front records and **C.19 E/E-LOG** for EmitterPolicy.
 * **Reading the result (informative).** For an existing front, recover the characteristics actually measured, how they were measured and which ones governed admission and dominance. When designing an exploration, choose the measures of quality, novelty and diversity needed for its intended use. Give the search executor the distinctions, operators and conditions needed to generate and assess candidates. For a commissioned run, identify the generated candidates that were assessed and eligible. Return their **front under the declared DominanceSet**, together with any exploration archive required by the policy or commission.
 * **Further work:** generated hypotheses may contribute to **B.4 Canonical Evolution Loop** when adaptation is needed. **B.5 Canonical Reasoning Cycle** selects the reasoning contribution needed by the question.
@@ -44,7 +44,7 @@ keywords:
 
 ### B.5.2.1:2 - Intent & Problem
 
-**Intent.** Use this pattern when an explanatory question needs instrumented exploration of candidate quality and variety, or an appraisal of its results. For an appraisal, use an available candidate package when its population, criteria and evidence cover the question. When new generation is needed or a fresh run is commissioned, use NQD-Generate or a declared equivalent under the applicable exploration policy. Use B.5.2 directly when ordinary generation and plausibility comparison suffice.
+**Intent.** For Steps 2–3 of B.5.2, use an available comparison when its candidates, criteria and evidence cover the question. When new explanations are needed or a fresh run is commissioned, use NQD-Generate or a declared equivalent under the applicable exploration policy.
 
 **Problem.** Candidate generation can produce too little variety to expose meaningful rivals, or candidates without interpretable implications. **B.5.2** addresses these failures; this method makes candidate construction and comparison explicit through declared operations and Characteristics.
 
@@ -110,7 +110,7 @@ When a proposed change is still out of reach, [use the missing condition to desi
    **Before dropping a candidate**, start from a variation the successor might need. Which earlier candidates can supply it? Work back through each available constructor to the inputs it needs together. Charge the work to recover them as well as the variation itself. Losing one candidate costs that opportunity if a feasible route used it and no remaining route fits the means and deadline ([C.40 §4.2](https://fpf.tools/C.40:4.2)). Test planned removals together. [Which inputs must you secure before you know which comparison will be needed?](https://fpf.tools/C.18:4.4.3) If recovery takes time, [which arrivals must you notice](https://fpf.tools/C.18:4.4.6)? An unchanged front can hide this loss.
 
    **When reopening a rejection**, recover what happened. A prediction may have failed, the comparison or archive may have excluded the candidate, or the test may have cost too much. Trace the changed observation or assumption to every explanation that relied on it. A cheaper test changes what can now be learned. Derive its discriminatory power separately (§10).
-3. **Budget‑bounded loop.** Iterate until the budget or declared coverage-convergence condition is reached, or the applicable C.19 policy ends active exploration; report the front over the eligible comparison population under the declared `DominanceSet` and any applicable ε policy. To extend the front beyond that population, account for the remaining eligible possibilities under C.18:4.4. When the Context consumes the ordinary default, that means the declared `Q` components under `DefaultId.DominanceRegime`. Keep `N`, `D=ΔDiversity_P`, `Surprise`, and `IlluminationSummary` as archive/tie-break/telemetry signals unless one Context policy explicitly promotes one of them into dominance and records the policy id. `Use-Value` enters dominance only when the Context declares it inside the active `Q` tuple; otherwise it may appear as one decision-side/supporting side note.
+3. **Budget‑bounded loop.** Iterate until the budget or declared coverage-convergence condition is reached, or the applicable C.19 policy ends active exploration; report the front over the eligible comparison population under the declared `DominanceSet` and any applicable ε policy. To extend the front beyond that population, account for the remaining eligible possibilities under C.18:4.4. By default use the declared `Q` components. For policy exceptions and the treatment of `Use-Value`, see §5.
 4. **Traceability.** Keep the generator settings, grids/metrics versions, seeds, policy, `TimeWindow`, filled cells and each exclusion’s reason recoverable in the generation and comparison account. Use C.18 for the archive and front returns. State how the final set was produced, including `ε`, `K` and deduplication. Keep any decision rationale required by the use in that account; reuse an adequate account.
 5. **Algorithmic freedom (informative).** Implementations MAY use MAP‑Elites/illumination, novelty search with local competition, Bayesian/surrogate‑assisted search, or deterministic enumerations; a tolerance that defines dominance belongs to the stated comparator. When ε or a knee-point rule is used only to thin an already computed front, preserve that front and identify the thinned return separately. For a promised approximation, establish the stated error guarantee over its domain. A coverage guarantee needs an attainable representative within the promised tolerance for every outcome it covers.
 
@@ -128,19 +128,19 @@ For a generation task, use NQD-Generate or justify an equivalent. Can the propos
 
 Apply B.5.2 to return a qualified prime conjecture when its comparison warrants one, or an explicit abort, defer or split result. Deduction, evidence acquisition and action choice remain separate questions.
 
-For the primary dominance test, identify the eligible assessed candidates and compute their front under the declared `DominanceSet` and applicable tolerance. When the Context consumes the ordinary default, that means the declared `Q` components. For tie-breaking, use only the constituted Novelty, ΔDiversity_P, Surprise or IlluminationSummary results named by the active C.19 policy. Optional archive or telemetry readings retain their declared use; promotion into dominance requires an explicit policy. `Use-Value` remains non-dominant unless the active `Q` tuple includes it.
+For the primary dominance test, identify the eligible assessed candidates and compute their front under the declared `DominanceSet` and applicable tolerance. When the Context consumes the ordinary default, that means the declared `Q` components. For a tie, apply the declared rule to the constituted results it requires. For example, a policy may distinguish candidates by `Use-Value` outside `Q` without changing the front (C.19 §4.1a). Optional archive or telemetry readings retain their declared use; promotion into dominance requires an explicit policy. `Use-Value` remains non-dominant unless the active `Q` tuple includes it.
 
 **Fallback when no narrower local policy is specified**
 > Use the ordinary default `DefaultId.DominanceRegime` from `G.Core/G.5` together with the active `C.19` policy-side defaults; in ordinary Q-front use this means the declared `Q` components, with `ConstraintFit=pass` as the **candidate admission condition for that front**, assessed after generation.
-> **Tie-breakers:** use only the constituted `Novelty@context`, `ΔDiversity_P` or `Surprise` results named by the active C.19 policy. `IlluminationSummary` remains report-only unless that policy names a tie-break or promoted use. Unused optional readings need not be produced.
+> **Tie-breakers:** use only the constituted `Novelty@context`, `ΔDiversity_P`, `Surprise` or `IlluminationSummary` results named by the active C.19 policy. `IlluminationSummary` remains report-only unless that policy names a tie-break or promoted use. Unused optional readings need not be produced.
 > **Archive:** `K=1`, `ε=0`, deduplication in `CharacteristicSpace`.
 > **Policy family.** Use an uncertainty-aware exploration policy with a declared regime key. To set a share for seeking rival explanations, work back from the observations that could distinguish them and the opportunity to act on the result. Include what their pursuit would displace ([C.19 §4.0](https://fpf.tools/C.19:4.0)).
-> **Provenance (minimum):** record `DescriptorMapRef.edition`, `EmitterPolicyRef`, `TimeWindow`, and the seeds used; include `DistanceDefRef.edition` when the run uses a distance definition.
+> **Provenance (minimum):** record `DescriptorMapRef.edition`, `EmitterPolicyRef`, `TimeWindow`, and the seeds used; include `DistanceDefRef.edition` when the run uses a distance definition. If a threshold is used for deduplication, recover its value, basis and unit from the applicable policy or supply them with the run (C.19).
 
 **Scope of the coordinate claims.** Record the **BoundedContext** and **TimeWindow** that qualify each coordinate result.
 
 **`Surprise`: scope and default role.**
-Use `Surprise` as a secondary tie-break only when the active C.19 policy names that use, among candidates otherwise Pareto-equivalent on the declared primary characteristics. A policy may explicitly promote `Surprise` into dominance with its constituted basis. If the policy does not use `Surprise`, omit that reading.
+Use `Surprise` as a secondary tie-break only when the active C.19 policy names that use, among candidates otherwise Pareto-equivalent on the declared primary characteristics. A policy may explicitly promote `Surprise` into dominance with its constituted basis. If the policy does not use `Surprise`, omit it from the comparison. Supply any separately requested reading under C.17 §4.3.
 
 #### B.5.2.1:5.1 - Distinguish the returned results
 
@@ -159,7 +159,7 @@ Identify the population used for the front, the coordinates in the `DominanceSet
 
 **CC‑B.5.2.1‑4 (Non‑dominated candidate front).** The *CandidateSet* **MUST** include the front for the identified eligible comparison population under the declared `DominanceSet`. A claim of completeness for a wider domain SHALL account for that domain at the requested distinction between candidate identities and objective values (C.18:4.4). If the Context consumes the ordinary default, cite that consumed `DefaultId.DominanceRegime` rather than restating one local default doctrine. Every exclusion SHALL retain its reason.
 
-For a dominance exclusion, identify the eligible rival and decisive coordinates when known. Under uncertainty establish that at least one joint account fits. It suffices that whenever the candidate is eligible, some eligible rival dominates it in that joint account. The rival can change. Cite the rule for deduplication, archive retention or thinning when used. Preserve the complete computed front for its stated population before thinning and label the thinned result separately.
+For a dominance exclusion, identify the eligible rival and decisive coordinates when known. Under uncertainty establish that at least one joint account fits. For exclusion, show that whenever the candidate is eligible, some eligible rival dominates it in that account. The rival can change. To guarantee membership show eligibility and absence of any dominating eligible rival in every account. If the verdict varies, report the uncertainty (C.18 §4.4). Cite the rule for deduplication, archive retention or thinning when used. Preserve the complete computed front for its stated population before thinning and label the thinned result separately.
 
 `N`, `D=ΔDiversity_P`, `Surprise`, `IlluminationSummary`, and similar signals enter dominance only under an explicit recorded promotion policy; otherwise they remain archive, tie-break, or telemetry signals.
 
@@ -249,7 +249,7 @@ In a second service, earlier warning has always come with priority access. Work 
 * Priority is necessary and sufficient.
 * We need both advantages.
 
-All four predict success with both advantages. Try early warning alone. The first two predict success, the other two failure. Suppose the archive groups candidates by whether early warning alone suffices and keeps any one from each group. The next investigator can still see the disagreement over early warning alone. Could they also find a disagreement over priority alone?
+Suppose all four predict success with both advantages. Try early warning alone. The first two predict success, the other two failure. Suppose the archive groups candidates by whether early warning alone suffices and keeps any one from each group. The next investigator can still see the disagreement over early warning alone. Could they also find a disagreement over priority alone?
 
 [Check the possible unanimous answers](https://fpf.tools/B.5.2.1:4). The first and third accounts would both predict success with priority alone. The second and fourth would both predict failure. Either unanimous pair can survive. To keep both disputes, one possibility is to reserve the second and third accounts together. Their predictions differ on each trial. That choice still loses the first and fourth explanations. To recover **each account’s predictions** for both trials from its cell alone, use all four pairs of predictions as separate cells. [How many places would still protect both disagreements if selectors could choose freely within each of the original two groups?](https://fpf.tools/C.19:5.4)
 

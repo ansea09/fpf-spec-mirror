@@ -6,12 +6,12 @@ section_id: "C.2.6:17"
 section_title: "Changed Sources, Access and Use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__018_changed-sources-access-and-use.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:17 — Changed Sources, Access and Use"
-line_start: 60246
-line_end: 60256
+line_start: 61192
+line_end: 61202
 dependencies:
   - "A.10"
   - "A.16"
@@ -48,7 +48,7 @@ keywords:
 When a source, access condition or interaction changes, state the consequences for the intended comparison or action. A report derived from an operator's cue may omit timing or bodily load; identify the actual omission and its effect. A change of publication form alone does not establish such an omission.
 
 #### C.2.6:17.2 - Bridge-loss rule
-If that change raises a semantic-correspondence question between local senses from different contexts, use F.9 to state and test the Bridge and its bounded-use claim, with the loss account; add an F.9.1 stance note only when it helps explain that claim. C.2.6 requires the relevant change to be noticed and represented accurately.
+If that change raises a question about correspondence between local senses in different contexts, apply §4.4. Distinguish the loss a use permits from a difference actually observed. Add a stance note under F.9.1 only if it helps explain the claim.
 
 #### C.2.6:17.3 - Same-content substitution test
 Two cues may be paraphrased into the same sentence while being produced by different observations or available under different conditions. Establish the relations required by the receiving use before substituting one for the other.

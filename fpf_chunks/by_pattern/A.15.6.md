@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.6.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
-line_start: 35174
-line_end: 35647
+line_start: 36035
+line_end: 36508
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -66,10 +66,10 @@ In the process branch, identify whether the question concerns `U.Method`, a `U.S
 
 In the system branch, distinguish the project's system-of-interest from the current subject of inquiry or local work, and an actual holder from a future description. Keep designation, the participants' working agreement, technical classification and assignment as separate claims.
 
-**Is this a project, a process or a case?** Choose the question that affects your decision. The same undertaking can raise all three.
+**Is this a project, a process or a case?** Which claim must you establish or decision must you make? The same undertaking can raise all three.
 
 - **Project:** for an intended upgrade to `PumpUnit-3` the WorkPlan may suffice (A.15.2). For an actual project, first establish composite Work (A.15.1). Check its temporary boundary, connection to an accepted intention, continuity, actual work parts and grounds for the other project claims (§4.1). Work alone establishes no change to the pump.
-- **Process:** several inspections use `BearingInspectionMethod-4`. Use A.3.1 for that reusable `U.Method` and stop when the way-of-doing question is answered. Open A.22 only when the organization of identified method-side objects and obtaining relations changes the next action, and E.18 only when transformation flow is the question. One inspection Work enacts the Method.
+- **Process:** several inspections use `BearingInspectionMethod-4`. Use A.3.1 for that reusable `U.Method` and stop when the way-of-doing question is answered. To explain how that Method fits with a repair Method and what the arrangement allows, use A.22. Use E.18 for a question about transformation flow. One inspection Work enacts the Method.
 - **Case:** a failed pressure test opens a closure question about `PumpUnit-3` or about one readiness or acceptance claim. Use A.15.5 when the question is whether an intended performance in a `U.WorkPlan` or PlanItem can enter under its work-entry conditions. For equipment condition, product readiness or acceptance, use the predicate that defines that claim. Stop when the closure answer and its basis are known. Separate any later release or pumping use from evidence required for closure.
 
 **What goes wrong if missed.** A plan is counted as performed work, a temporary organization is identified with its project, one work occurrence is mistaken for a repeatable process, or a case record replaces the named subject or claim whose bounded closure is being managed. Parallel `@Project`, `@Process`, and `@Case` names then create apparent kinds without identity rules.
@@ -262,7 +262,7 @@ When the question is about repeatability, ordering, throughput, variation, contr
 
 Keep a measure, evaluation result, relation occurrence, event collection, or dated Work as its own subject when that is what the claim asserts.
 
-For a method-side `U.Structure`, identify the constituents, the selected obtaining relations, the applied constraints, and the use frame: selection question, admissible action and stop or return condition. These are A.22's four identity discriminators. Only then may `MethodRelationStructure` serve as a local designator. If any discriminator is absent, keep the direct relations unbundled. An explanatory warning may help a reader but is outside that identity unless it changes a constraint or the use frame.
+For a method-side `U.Structure`, identify the constituents, the selected obtaining relations, the applied constraints, and the use frame: selection question, admissible conclusion or action and stop or return condition. These are A.22's four identity discriminators. Only then may `MethodRelationStructure` serve as a local designator. If any discriminator is absent, keep the direct relations unbundled. An explanatory warning may help a reader but is outside that identity unless it changes a constraint or the use frame.
 
 A Work occurrence supports only facts grounded in its history and relations. For Method enactment, establish A.15.1 `enactsMethod` for that Work and Method. For an operation application, identify its A.6.1 declaration, application and argument/result bindings. A trace or record may supply evidence; a shared label, compatible result or record presence alone establishes neither predicate and does not retype Work as a Method or structure.
 
@@ -345,7 +345,7 @@ The coordinating or performing organization is a `U.System`. The same organizati
 
 Section 4.0 is the first pass. Sections 4.1–4.6 add only the branch detail needed by the current question. The worked cases below point back to those tests instead of restating them as new admission rules.
 
-Stop when the subject, the required relation or claim, and its basis are clear. Continue to `A.15.7` only when ongoing Work now needs a next-action choice. When observations or evidence about several performances support competing candidate ways, use `A.3.1.MR`. For a proposed way in documentary guidance, use `A.3.1.DR` when its source meaning or status needs recovery. Apply `A.3.1` directly when a candidate way is ready for the Method identity test. A later decision, publication, evidence, or assurance question opens its own pattern rather than extending this recovery indefinitely.
+Stop when the subject, the required relation or claim, and its basis are clear. Continue to `A.15.7` only when ongoing Work now needs a next-action choice. When you need to recover a possible reusable way from evidence of one or more performances, use `A.3.1.MR`. For a proposed way in documentary guidance, use `A.3.1.DR` when its source meaning or status needs recovery. Apply `A.3.1` directly when a candidate way is ready for the Method identity test. A later decision, publication, evidence, or assurance question opens its own pattern rather than extending this recovery indefinitely.
 
 ### A.15.6:5 - Archetypal Grounding
 
@@ -462,7 +462,7 @@ One plan can fit no attempt, a failed attempt or two separate attempts. Start wi
 
 Ground enactment, containment and Work parts separately. Then use F.6 for attribution under a specific assignment. Include assignment identifiers, further boundaries, episodes, continuity or aggregation as the claim requires. Resource use, changes, production, evaluation, delivery, acceptance, later use and other Work-to-referent claims each need their own grounds.
 
-Repeatability belongs to `U.Method`; direct method-side relations remain unbundled until the structure's constituents are identified independently, its selected relations obtain, its constraints are applied, and one use frame names the selection question, admissible action and stop or return condition. Only then select one `U.Structure` under `A.22` and, if useful for that question, call it `MethodRelationStructure`. Transformation-flow organization belongs to `TransformationFlowStructure`. None is the unique dated Work occurrence.
+Repeatability belongs to `U.Method`; direct method-side relations remain unbundled until the structure's constituents are identified independently, its selected relations obtain, its constraints are applied, and one use frame names the selection question, admissible conclusion or action and stop or return condition. Only then select one `U.Structure` under `A.22` and, if useful for that question, call it `MethodRelationStructure`. Transformation-flow organization belongs to `TransformationFlowStructure`. None is the unique dated Work occurrence.
 
 A case remains centered on the subject or claim named by its closure question, even when several Methods, structures, Work occurrences, Systems, results, measures, and decisions are relevant. Recovery therefore preserves more information than a three-label hierarchy.
 
@@ -491,7 +491,7 @@ FPF uses these contributions to distinguish temporary organization, intended and
 ### A.15.6:12 - Relations
 
 - `A.1` supplies the common construction of the candidate occurrence and defines the identities of participating Systems, affected holons and description-grounding holons.
-- `A.3.1` defines reusable `U.Method` identity and composition. Apply `A.22` to select a method-side `U.Structure`: identify its constituents, selected obtaining relations, applied constraints, and a use frame with the selection question, admissible action and stop or return condition. Use `MethodRelationStructure` only as a local designator after that selection.
+- `A.3.1` defines reusable `U.Method` identity and composition. Apply `A.22` to select a method-side `U.Structure`: identify its constituents, selected obtaining relations, applied constraints, and a use frame with the selection question, admissible conclusion or action and stop or return condition. Use `MethodRelationStructure` only as a local designator after that selection.
 - Use `A.3.4` for one actual bounded change of one continuing referent. State actor-side participants only when the applicable dynamics, interaction, participation, or causal-use predicate obtains; Work-facing performer, assignment, Work, and work-to-change claims remain separate.
 - Apply `A.13` to recover each actual performer's local agential kind and criterion, classification, obtaining assignment, scope, working situation and window, with evidence adequate for those core claims; add a characteristic profile only when a Grade, autonomy or profile result, criterion-dependent characteristic, or assurance use consumes it.
 

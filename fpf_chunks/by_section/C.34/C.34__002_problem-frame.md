@@ -6,12 +6,12 @@ section_id: "C.34:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.34/C.34__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
   - "C.34:1 — Problem frame"
-line_start: 92456
-line_end: 92508
+line_start: 93406
+line_end: 93458
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -46,7 +46,7 @@ keywords:
 
 ### C.34:1 - Problem frame
 
-Use this pattern when two descriptions, views, models, generated outputs, or realized observations that carry or describe selected structure are being treated as same enough for architecture work and the practitioner must say what selected structure is preserved, what is lost, and which use the correspondence licenses.
+Use this pattern when you need to establish for architecture work which conclusions about one structure hold for another. Two diagrams can show the same links even though only one shows who can authorize a change. What does the match preserve, what does it lose and which uses does it support?
 
 Use this comparison when relating views, descriptions, source models, generated graphs, candidate architectures, realized structures, abstraction levels, coarsened models, or transformed models.
 

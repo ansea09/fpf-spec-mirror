@@ -6,12 +6,12 @@ section_id: "A.6.M:End"
 section_title: "A.6.M:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__014_a-6-m-end.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:End — A.6.M:End"
-line_start: 26880
-line_end: 26881
+line_start: 27630
+line_end: 27631
 dependencies:
   - "A.10"
   - "A.20"

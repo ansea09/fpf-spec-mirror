@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:3 — Forces"
-line_start: 89662
-line_end: 89667
+line_start: 90612
+line_end: 90617
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"

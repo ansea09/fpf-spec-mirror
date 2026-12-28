@@ -6,12 +6,12 @@ section_id: "B.1.3:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:5 — Archetypal grounding"
-line_start: 46311
-line_end: 46372
+line_start: 47255
+line_end: 47316
 dependencies:
   - "A.1"
   - "A.10"
@@ -30,6 +30,7 @@ dependencies:
   - "B.2"
   - "B.3"
   - "C.11"
+  - "C.11.DUA"
   - "C.19.2"
   - "C.2"
   - "C.2.1"
@@ -51,7 +52,7 @@ This is an evidence-composition case, not a clinical recommendation. The receivi
 * **Complementary case:** a limited `E₂` may help assess a confounding explanation left open by `E₁`; `E₃` may constrain a mechanism without establishing the clinical effect size. Explain those contributions and their limits. The minimum of three unexplained scores neither captures them nor defeats the existing trial conclusion.
 * **Dependence case:** if two reports reuse a cohort or share an outcome-measurement bias, do not count them as two independent confirmations. Different designs alone are insufficient to establish different biases.
 * **Contrary-result case:** a credible `E₂` result conflicts with `E₁` in an overlapping subgroup. Keep the disagreement. Different baseline severity is a possible explanation only to the extent supported by the sources. Narrow or qualify the guidance claim; do not average the conflict away or call it an uninformative study.
-* **Completion:** return the bounded guidance statement with its distinct supporting contributions, contrary result, scope, and unresolved interpretation. No common quantitative model has been supplied, so no aggregate R is returned. Whether another study is feasible and worth its total burden is a separate C.11/C.19.2 decision, not a condition for completing this synthesis.
+* **Completion:** return the bounded guidance statement with its distinct supporting contributions, contrary result, scope, and unresolved interpretation. No common quantitative model has been supplied, so no aggregate R is returned. Whether another study is feasible and worth its total burden is a separate question (C.11.DUA §4.2). Use C.19.2 for the effort of applying a method and C.11 for a choice among options. This synthesis can finish without choosing a study.
 
 **Completion of the case.** Use the following invented findings only to illustrate the synthesis. `P` is the trial's enrolled acute low-back-pain cohort; `S` is its identified high-baseline-severity subgroup. `E₁` reports lower pain at six weeks with intervention X than with its comparator, both in P and in S. Suppose the authors of `E₂` use a separate observational cohort to estimate that six-week contrast for S. The comparison assumes their transfer to S is warranted. In this constructed case, its reported uncertainty interval excludes the range of benefit supported for S by `E₁`. The estimates disagree on the size of the effect in S. Both could still indicate benefit. The designs and enrolled people differ, and the sources have not resolved confounding or another explanation of the difference. `E₃` supplies a mechanism compatible with benefit but no clinical effect estimate. No common quantitative support model is available.
 
@@ -71,7 +72,7 @@ For **Γ_epist^compile**, map the retained claims into the journal's scheme, car
 * **How far does the proof reach?** Establish that the installed controller implements the model under the conditions of use. If the logs reveal a case outside A, the theorem A ⇒ P still holds. Use other evidence to check protection in that case. A successful read in one trial establishes that result for the trial. To rely on it across interruptions, establish what covers the other writes and interruption times.
 * **Threshold case:** a receiving acceptance clause requires a justified probability of at least 0.95 for the real protective function. Substituting a high F or its rescaled value cannot meet it. A declared ordinal checkability comparison remains usable as an ordinal comparison. Acceptance can follow from a justified lower bound at or above the threshold. An upper bound strictly below it establishes failure to meet the clause. Where neither conclusion follows, return the narrower formal result and identify the unresolved system assurance.
 * **What is already ruled out?** Suppose the real protective function requires two conditions, each with probability 0.9. Under independence the probability of both is 0.81. The function can succeed only when both hold, so its probability is at most 0.81. This rules out even a proposed threshold of 0.85. The probability of success equals that of the conjunction exactly when the probability of failure with both conditions present is zero. Without independence the probability of both lies between 0.8 and 0.9. Even one necessary condition with probability 0.9 rules out the 0.95 threshold. The formal proof remains available under its own assumptions.
-* **What would suffice?** Consider the proposed threshold of 0.85 separately, with the same marginal probabilities but without assuming independence. Suppose joint observations and an applicable argument establish an overlap of at least 0.88. Then a conditional failure bound of `1 − 0.85/0.88 = 3/88` within that overlap would suffice. A bound of 0.03 there gives at least `0.88 × 0.97 = 0.8536`. This would still fall short of the original threshold. A failure rate measured on a different mix of writes would need grounds for transfer (§4.3).
+* **What would suffice?** Consider the proposed threshold of 0.85 separately, with the same marginal probabilities but without assuming independence. Suppose joint observations and an applicable argument establish an overlap of at least 0.88. Then a conditional failure bound of `1 − 0.85/0.88 = 3/88` within that overlap would suffice. A bound of 0.03 there gives at least `0.88 × 0.97 = 0.8536`. This lower bound alone would leave 0.95 open. The upper bound of 0.9 from either necessary condition rules it out. A failure rate measured on a different mix of writes would need grounds for transfer (§4.3).
 
 For **Γ_epist^compile**, map the retained claims to the certification scheme. Where local meanings differ, identify source and receiving `SchemeSenseCell` values, test the F.9 Bridge, state the bounded certification use and permitted loss, and establish relied-on use separately. C.2.1 identifies the resulting episteme. Certification, authorization, a publication occurrence, and system protection remain separate claims.
 

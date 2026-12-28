@@ -6,12 +6,12 @@ section_id: "G.4:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 155313
-line_end: 155338
+line_start: 156263
+line_end: 156288
 dependencies:
   - "A.10"
   - "A.13"
@@ -23,6 +23,7 @@ dependencies:
   - "A.21"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.11"
   - "C.18"
   - "C.19"
@@ -68,7 +69,7 @@ keywords:
 
 * **Silent cross-sense or cross-plane reuse.**
   Avoid: importing expressions with distinct source-local meanings, or values across ReferencePlanes or editions, without the obtaining relation and required crossing records.
-  Prefer: cite the exact F.17 cells and F.9 relation when meanings differ, cite the applicable plane or edition crossing records, and keep each clause bounded by its stated `ClaimScope` and window.
+  Prefer: cite the exact F.17 cells, F.9 relation and grounds for any inference across meanings, cite the applicable plane or edition crossing records, and keep each clause bounded by its stated `ClaimScope` and window.
 
 * **Acceptance as implementation detail.**
   Avoid: acceptance embedded in tool logic.

@@ -6,12 +6,12 @@ section_id: "C.40.PC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:4 — Solution"
-line_start: 104901
-line_end: 104969
+line_start: 105851
+line_end: 105919
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -69,7 +69,7 @@ A binding protection can rule out the offer. Keep any independently supported pr
 
 **Work back from delivery to evidence.** Could two deliveries look alike to the recipient while only one meets the proposed terms? Take a requirement on which they differ. Identify what the recipient could inspect, obtain from another party or try in time to tell them apart. If that is impossible, narrow the proposed assurance or leave the gap visible. If the recipient inspects only a sample, which failures could remain outside it? A guaranteed verdict needs grounds for ruling those out too. Check all the requirements together. If one observation can prevent another, design [one feasible way to obtain the evidence](https://fpf.tools/C.28.IE:4.3) (§5.1). Actual acceptance remains a separate decision.
 
-Use [A.2.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when relying on a promise. Read [what the provider offers](https://fpf.tools/A.2.3:4.1) from its source and label a proposal of your own accordingly. Establish separately who has committed, who can do the work and obtain access, [what was delivered and how it was evaluated](https://fpf.tools/A.2.3:4.3). Even fulfilment leaves the benefit to be established.
+Use [A.2.3](https://fpf.tools/A.2.3) when relying on a promise. Read [what the provider offers](https://fpf.tools/A.2.3:4.1) from its source and label a proposal of your own accordingly. Establish separately who has committed, who can do the work and obtain access, [what was delivered and how it was evaluated](https://fpf.tools/A.2.3:4.3). Even fulfilment leaves the benefit to be established.
 
 A research contribution can be a criticism, a discriminating experiment, a reproducible comparison or a clarification. Specify the claim the inquiry should settle and what would count as evidence for it. A single admissible occurrence can establish possibility or disprove a claim with no exceptions. For frequency, recover the population and how cases entered the observations. For a general claim, derive it from what holds throughout the class or show why any exception would appear in the material examined. The research result can be useful in its own right (§5.3).
 
@@ -83,7 +83,7 @@ Where the explanations predict different events, ask about the first such event 
 
 **What did trying the offer make visible?** Trace a newly possible action or a remaining obstruction to the work it would change. Ask who would value that change even if someone achieved it by other means. Set the offer aside and [form the new question](https://fpf.tools/C.40.CD:4.2). Would answering it change what counts as a satisfactory delivery? If so, try the earlier proposals against the revised requirement, including ways you set aside (§§4.2–4.4). A promising use can justify asking the recipient. It gives you no authority to change the order (§5.1).
 
-Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
+Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](https://fpf.tools/A.15.9) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
 
 #### C.40.PC:4.6 - Return the account at the strength it supports
 

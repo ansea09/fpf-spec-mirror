@@ -6,12 +6,12 @@ section_id: "G.7:4"
 section_title: "Solution — Bridge calibration kit (BCT + BridgeCards + RegressionSet/Sentinels)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__005_solution-bridge-calibration-kit-bct-bridgecards-regressionset-sentinels.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:4 — Solution — Bridge calibration kit (BCT + BridgeCards + RegressionSet/Sentinels)"
-line_start: 156584
-line_end: 156825
+line_start: 157534
+line_end: 157775
 dependencies:
   - "A.21"
   - "B.3"
@@ -89,8 +89,8 @@ keywords:
 * **Conditional pins.**
   * Relation, calibration and policy pins follow the channel/use conditions in G.Core:4.2.3. Source/target planes are required for an actual plane claim or another rule that consumes them; UTS and Path pins follow actual public-name and path uses.
   * `BridgeCardRef.edition` is required iff an F.9 BridgeCard is published as an editioned artefact.
-  * Sentinel scopes MAY be recorded as `PatternScopeId[]` when path surfaces are not available (and SHALL then be present in sentinel records and emitted trigger payload pins).
-* **CN/CG note.** `CC‑GCORE‑CN‑CG‑1` is included via `GCoreConformanceProfileId.PartG.AuthoringBase` and is exercised only when the governance card and legality gate (e.g., `CNSpecRef.edition` / `CGSpecRef.edition`) are explicitly pinned; penalty/guard policy ids (`Φ(CL)`, `Ψ(CL^k)`, `Φ_plane`) are policy pins, not governance cards or legality gates.
+  * When no path references are available, list the watched pattern scopes (`PatternScopeId[]`) in the sentinel. Emit a trigger for each established cause and affected pattern scope, with its `PatternScopeId` (G.Core §4.3).
+* **CN/CG note.** `CC‑GCORE‑CN‑CG‑1` is included via `GCoreConformanceProfileId.PartG.AuthoringBase` and applies when a specification governs the use. Cite each applicable edition (`CNSpecRef.edition`, `CGSpecRef.edition`). The penalty/guard policy ids (`Φ(CL)`, `Ψ(CL^k)`, `Φ_plane`) are policy pins, not governance cards or legality gates.
 
 *(payload pins, minimum: affected members of the effective `CorePinsRequired` (after expansion) plus any pins introduced by active extensions (e.g., QD parity pins), scoped to the watched `PathSliceId[]`/`PathId[]`/`PatternScopeId[]`.)*
 
@@ -146,7 +146,7 @@ Minimal fields:
 
 For a stated F.9 correspondence, optional CL shorthand means: `0` contradicted, `1` weakly comparable, `2` bounded support with explicit counterexamples, and `3` matched stated invariants with no current material counterexample. Cite the actual calibration basis. A kind-channel value follows C.3.3; a plane-channel value requires its own declared calibration rule. One channel cannot raise or replace another.
 
-**Summary meaning.** Use `RowCL_min` only when a non-empty set of cells shares the declared ordinal scale and calibration question and the receiving report needs its weakest calibrated level. Cite that cell set and keep each loss recoverable. Apply the same condition independently to kind or plane summaries. An empty, mixed or unresolved basis has no such minimum; publish the separate results or the precise gap. A minimum is a calibration summary, not an admissibility result, and ordinal values are not averaged.
+**Summary meaning.** Use `RowCL_min` only when a non-empty set of cells shares the declared ordinal scale and calibration question and the receiving report needs its weakest calibrated level. Cite that cell set and keep each loss recoverable. Apply the same condition independently to kind or plane summaries. An empty set has no minimum. Report mixed bases separately. If some levels on the same basis remain open, distinguish a missing rating from an unresolved minimum. For example, an established level 0 settles the weakest level of a fixed set on the 0–3 scale. Retain the gaps for the other cells. A minimum is a calibration summary, not an admissibility result, and ordinal values are not averaged.
 
 **Counterexamples and search evidence.** Preserve actual counterexamples and losses. If a counterexample defeats a condition defining the correspondence, record that failure. Do not rely on the failed correspondence. If it defeats only the proposed use, preserve the correspondence and reject that use. Level 2 needs a cited counterexample to extending the supported comparison; level 0 identifies the contradiction. When evidence is weak or incomplete, disclose that limitation instead of reporting it as a discovered counterexample. At level 3, when none is cited, supply a citable search/absence account stating what was examined and that none was found or is currently known. This reports the search basis, not universal absence. A loss-noted row cannot be presented as free substitution.
 
@@ -183,7 +183,7 @@ For each selected correspondence, grouped by Tradition pair and comparable const
 3. **Resolve any plane claim.** If the row or receiving use consumes a plane relation, record its exact reference, source and target planes, governing rule and any plane policy applied. A kind-only or sense-only row creates no plane claim.
 4. **Identify the policies used.** Record policy and model references for a named threshold, exception, numerical loss or assurance calculation. Calibration without such a receiving use needs no invented Φ/Ψ/Φ_plane policy. Apply the loss and model-qualified assurance conditions of `CC‑GCORE‑PEN‑1` to the actual use.
 5. **Summarize only a common calibration basis.** Use the minimum only under §4.2.1's conditions for a non-empty cell set, shared scale, shared calibration question and a report that needs the weakest level. If those conditions do not hold, report the separate cell results or the unresolved basis. In either case retain each loss and counterexample.
-6. **Regression and sentinel wiring.** For the `RegressionSet`, take a conclusion the correspondence must preserve. What difference could matter to a recipient yet disappear in the mapping? Where possible, pair a use that can proceed without that difference with one that needs it. Derive the expected answer for each from the source and the receiving rule (§4.2.1). For the `SentinelSet`, vary one basis of the calibration or one condition of use at a time, and consider changes that can matter only together. Which receiving decisions could change? Link those uses to the changes that warrant reassessment. Any calibration change that can affect downstream audit (CL/CL^k/plane pins, relevant policy ids, edition pins for involved telemetry surfaces, freshness window) emits typed RSCR triggers (canonical ids; scope + payload pins).
+6. **Regression and sentinel wiring.** For the `RegressionSet`, take a conclusion the correspondence must preserve. What difference could matter to a recipient yet disappear in the mapping? Where possible, pair a use that can proceed without that difference with one that needs it. Derive the expected answer for each from the source and the receiving rule (§4.2.1). For the `SentinelSet`, vary one basis of the calibration or one condition of use at a time, and consider changes that can matter only together. Which conclusions, grounds for reliance, required checks or decisions could change? Link those uses to the changes that warrant reassessment. Any calibration change that can affect downstream audit (CL/CL^k/plane pins, relevant policy ids, edition pins for involved telemetry surfaces, freshness window) emits typed RSCR triggers (canonical ids; scope + payload pins).
    If the regression harness is run, record a citable `RegressionRunRef` (or equivalent run/delta reference) and attach it to the relevant ledger entries (pin‑first; no narrative-only deltas).
 
 #### G.7:4.4 - Publication surfaces (UTS + GateCrossing harness)
@@ -293,5 +293,5 @@ Where two receiving questions depend on different distinctions, keep the calibra
 * **GoverningPatternId:** `G.7` (calibration-result interface)
 * **RequiredPins/EditionPins/PolicyPins:** the selected domain calibration method and edition, its required inputs, and any policy used in the returned calibration.
 * **RSCRTriggerKindIds:** `{RSCRTriggerKindId.CrossingBundleEdit, RSCRTriggerKindId.PenaltyPolicyEdit, RSCRTriggerKindId.ReferencePlaneEdit}`
-* **Use.** When the minimal procedure cannot establish the calibration needed by the receiving question, select a domain procedure that supplies that inference, such as an uncertainty estimate under its stated model. Apply its prerequisites and retain the returned limitations. If no such procedure or required input is available, the needed calibration remains unestablished.
+* **Use.** When the minimal procedure cannot establish the calibration needed by the receiving question, select a domain procedure that supplies that inference, such as an uncertainty estimate under its stated model. Apply its prerequisites and retain the returned limitations. Where the procedure or a required input is unavailable, identify what remains open and retain any conclusions the existing basis still supports.
 

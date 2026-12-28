@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.6.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
-line_start: 27243
-line_end: 27683
+line_start: 27993
+line_end: 28433
 dependencies:
   - "A.10"
   - "A.14"
@@ -34,7 +34,6 @@ dependencies:
   - "F.17"
   - "F.18"
   - "F.9"
-  - "U.KindBridge"
 keywords:
 ---
 
@@ -297,7 +296,7 @@ If the sentence is not basedness, use the matching ontology:
 | --- | --- |
 | an episteme bears on a claim | the A.2.4 evidence-use relation; use A.10 when provenance, currentness, rival explanations, or bounded reliance must be replayed |
 | a claim is acceptable for material reliance | A.10 for the bounded-reliance basis; B.3 only for a separately identified assurance claim, with the evidence-use relations kept separate |
-| a causal, intervention, counterfactual, or simulation-only use is admissible | C.28 |
+| a causal or counterfactual conclusion is warranted, including one drawn from a simulation | C.28. For the output of a simulation alone, establish what the run produced. |
 | a mathematical lens exposes preserved or lost structure | C.29 for that lens; C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
 | a condition enables work | identify the condition and the action it makes possible |
 | a participant offers or provides help | say whose intended result the offer or contribution serves, what the participant proposes or provides, and what remains with the recipient if they have a choice or work to do. Ordinary wording can convey the whole relation. |
@@ -471,7 +470,7 @@ When that history is needed, explicit change classes distinguish rebase, retime,
 
 **Coordinates with A.2.6, A.7, and E.24.UK:** A.2.6 governs scope and Γ_time when the assertion or receiving use depends on them. A.7 distinguishes EntityOfConcern, description, specification and publication uses. E.24.UK supplies the U-kind admission boundary; an optional local record form admits no new kind.
 
-**Coordinates with C.3.3 and E.18.** C.3.3 supplies `U.KindBridge` only for an independently established cross-local kind correspondence, with its kinds, direction, declared `CL^k`, and use/loss conditions; different participant kinds alone establish no KindBridge or silent re-typing. E.18 retains the meanings and subject resolution of its assurance operations on connection(q), including `CalibrateTo`, `CiteEvidence`, `AttributeTo`, and `ConstrainTo`; A.6.6's declaration-change labels do not replace them.
+**Coordinates with C.3.3 and E.18.** C.3.3 supplies `KindBridge` for an established correspondence between distinct kinds. Identify both kinds, the direction, the conditions of use and any loss. Include `CL^k` where required. Different participant kinds alone establish no KindBridge or silent re-typing. E.18 retains the meanings and subject resolution of its assurance operations on connection(q), including `CalibrateTo`, `CiteEvidence`, `AttributeTo`, and `ConstrainTo`; A.6.6's declaration-change labels do not replace them.
 
 **Coordinates with E.8, F.0.1, F.15, and F.17:** E.8 governs pattern-authoring order and SoTA discipline. F.0.1 recovers source-local meaning; F.17 supplies an optional durable sense address or basis relation. F.15 supplies the carrier/source-currentness, provenance, and refresh validation harness when that validation is current.
 

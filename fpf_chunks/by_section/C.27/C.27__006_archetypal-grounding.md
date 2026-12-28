@@ -6,12 +6,12 @@ section_id: "C.27:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:4 — Archetypal Grounding"
-line_start: 74812
-line_end: 74898
+line_start: 75762
+line_end: 75848
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -103,7 +103,7 @@ Source claim: “Daily twenty-minute drills stabilize the learner's task rhythm.
 
 The plan for LearnerSystem-1 prescribes one twenty-minute drill daily for four weeks. The instructor wants to know whether the learner starts comparable work sessions at more regular intervals. The drill schedule and the observed starts of those work sessions concern different activities. Choose the events whose spacing matters, an observation period and a measure of regularity suitable for the work. The same weekly count can describe evenly spaced starts or a cluster. Look for dated starts of comparable sessions and, if unaided initiation matters, what triggered them. A timetable can answer a separate question about the practice the instructor prescribed.
 
-Here `positiveTemporalAspectClaimRef` identifies the claim about prescribed daily drills. For a claim about their effect, consider which conditions could change it, such as fatigue, attention drift, novelty or habit formation. Reopen if retention falls, tasks change or the proxy ceases to track performance.
+Here `positiveTemporalAspectClaimRef` can identify the prescribed cadence when the question concerns the plan. To assess the claimed stabilisation, also establish which intervals between work sessions are meant and what would count as more regular spacing. For a claim about their effect, consider which conditions could change it, such as fatigue, attention drift, novelty or habit formation. Reopen if retention falls, tasks change or the proxy ceases to track performance.
 
 Comparable records before and during the scheduled period can establish a change in the observed spacing even if every drill was cancelled. To assess the effect of doing the drills, establish which drills took place and for how long. Compare the observed rhythm with what the learner’s work schedule and other conditions support in the absence of those drills. A new duty roster could itself fix session starts. The draft schedule alone gives 560 minutes of proposed practice over 28 days. To repeat the practice, establish what the learner did, which cues or feedback an instructor or device supplied and whether that help will be available. If a reminder prompted each work session, the observations show the rhythm under that condition. To judge whether the learner starts sessions unaided, use evidence that distinguishes the learner’s own initiation from a prompted start.
 
@@ -113,7 +113,7 @@ Comparable records before and during the scheduled period can establish a change
 | --- | --- | --- |
 | “120 items today.” “Down 20 a week.” | Dyn0 state or Dyn1 rate. Stop if sufficient. | C.16 for measurement |
 | Two reviews take at most two days each. Will the applicant hear back within two days? | Successive reviews can take four days plus handover. For overlap check starts and when both results can be used. | C.27.TA §5.4 |
-| Will more calls speed debugging? | Who uses which answer, with what resistance? What improves, when do we replan and what would show better reasoning? | C.24, A.15.1, F.6 and evaluation |
+| Will more calls speed debugging? | Who uses which answer, with what resistance? What improves, when do we replan and what would show better reasoning? | C.24 for planning calls after a choice, A.13 and A.15.1 for performed Work, F.6 for attribution to an assignment, C.28 for causal effects and the applicable evaluation for reasoning quality |
 | Does A improve faster than B? | Separate trend and intervention, match baselines, effort and windows. Check hidden costs before generalizing. | G.9, C.16, C.28 for cause |
 | Equal final scores | How long to adapt, at what cost in effort, rework, recovery and validity? | G.9 |
 | Velocity rose after becoming the target | Separate changed work, gaming, selection and proxy divergence. | C.16, E.13, C.28 for cause |

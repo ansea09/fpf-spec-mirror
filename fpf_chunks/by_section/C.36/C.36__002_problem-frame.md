@@ -6,12 +6,12 @@ section_id: "C.36:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:1 — Problem frame"
-line_start: 92997
-line_end: 93038
+line_start: 93947
+line_end: 93988
 dependencies:
   - "A.1"
   - "A.10"
@@ -91,7 +91,7 @@ CulturalEvolutionCaseCard@Context:
   NextActionOrStop:
 ```
 
-`@Context` helps retrieve the card. `CaseScopeOrModelUseBoundary` bounds the claim about the practice. Keep a local trend local. Variants can be generated, inherited, retained or observed. For an archive or front use C.18 or C.19.
+`@Context` helps retrieve the card. `CaseScopeOrModelUseBoundary` bounds the claim about the practice. Keep a local trend local. Variants can be generated, inherited, retained or observed. Use C.18 for an archive or front and C.19 for the policy over a live pool.
 
 `PublicationRefs` may name the E.17 source-backed face or E.24.PUB publication occurrence, publication form, presentation carrier, audience-declaration episteme, bounded-use-declaration episteme, or availability claim needed by this case. Establish actual access, reliance, use and Work separately.
 

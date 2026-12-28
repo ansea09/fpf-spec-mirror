@@ -6,12 +6,12 @@ section_id: "C.23:End"
 section_title: "C.23:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__012_c-23-end.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:End — C.23:End"
-line_start: 71879
-line_end: 71880
+line_start: 72825
+line_end: 72826
 dependencies:
   - "A.10"
   - "B.3"

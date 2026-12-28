@@ -6,12 +6,12 @@ section_id: "E.17.0:8"
 section_title: "Relations and contribution boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__009_relations-and-contribution-boundaries.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:8 — Relations and contribution boundaries"
-line_start: 130593
-line_end: 130608
+line_start: 131543
+line_end: 131558
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -33,9 +33,9 @@ keywords:
 ### E.17.0:8 - Relations and contribution boundaries
 
 - **C.2.1** identifies episteme, claim-content, EntityOfConcern, scheme, and edition identity for P, E, D, and any optional assertion, description, result, basis, or target-claim episteme. E.17.0 adds dependent `U.Viewpoint` and `U.View` membership to those same individuals.
-- Use **C.13** to construct `C_viewpoint` only in the action-changing structured-viewpoint branch, and any separately needed collection of selected viewpoints or views.
+- Use **C.13** to construct `C_viewpoint` only for the structured viewpoint in §4.6.2, and any separately needed collection of selected viewpoints or views.
 - **A.6.6** defines the reusable `viewpointConventionDependsOn` vocabulary entry; **A.6.5** declares the four SlotSpecs inside the two RelationSignature declarations. E.17.0 defines direct dependency and conformance obtaining tests and positive occurrence identity.
-- **C.3.2** admits the two optional local explicit-result ValueKinds and any exact local target or stakeholder KindSignature; their values do not determine direct judgments.
+- **C.3.2** governs the declarations of the two optional local result kinds defined here and of local target or stakeholder kinds; their values do not determine direct judgments.
 - Use **A.22** to select `S_viewpoint` for a new P under §4.6.2, and to select any separately current multi-view structure. E.17.0 supplies Q and candidate relation occurrences for that branch.
 - **A.6.3** defines optional source-to-receiving viewing construction, including identity viewing; it does not define view membership.
 - **E.10.D2** defines description epistemes and specification use. A describing use is always named; it selects a viewpoint only when that choice changes reading, checking, or a permitted conclusion. Selection does not establish conformance.

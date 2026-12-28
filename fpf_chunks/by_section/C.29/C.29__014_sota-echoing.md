@@ -6,12 +6,12 @@ section_id: "C.29:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__014_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:13 — SoTA-Echoing"
-line_start: 78160
-line_end: 78212
+line_start: 79110
+line_end: 79162
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -43,6 +43,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.29.BB"
+  - "C.29.PO"
   - "C.31.ASAP"
   - "C.39"
   - "E.10"

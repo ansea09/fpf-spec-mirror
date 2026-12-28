@@ -6,12 +6,12 @@ section_id: "C.32.LCA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:intro — Intro"
-line_start: 86623
-line_end: 86628
+line_start: 87573
+line_end: 87578
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

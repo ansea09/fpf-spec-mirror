@@ -6,12 +6,12 @@ section_id: "C.41.SR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:4 — Solution"
-line_start: 107929
-line_end: 107992
+line_start: 108879
+line_end: 108942
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -32,7 +32,7 @@ Use B.1.5 for Method composition and A.15.10 for recovery after change. Here the
 
 Identify the result or next action that consumes answers from the contributing work, whether performed by different participants or by one participant. Recover for each relevant claim its subject, description or criterion, observation conditions and grounds. Recover the meaning of each local label. Could two people give the same answer about different properties, or different answers because they used different criteria? State the condition each answer establishes (§5).
 
-Keep the operating subject, its condition, an observation and a record of it distinct. Recover the small shared account needed for this reliance: which result and occasion the claims concern, their sources and conditions, what changed, what remains unknown and who needs the answer in time. Retain a record only when later use needs it, with enough meaning and currentness to recover the relied-on claim. Keep people or technical systems performing work distinct from descriptions, materials and observations used in it.
+Keep the operating subject, its condition, an observation and a record of it distinct. Recover the small shared account needed for this reliance: which result and occasion the claims concern, their sources and conditions, what changed, what remains unknown and who needs the answer in time. Follow the requirements for keeping and disposing of records. Where a later use needs a record, arrange for permitted access to the claim, its meaning and the conditions and time it covers. Keep people or technical systems performing work distinct from descriptions, materials and observations used in it.
 
 **Reconcile while plans can still change.** Bring together what each participant proposes to use, supply or reserve. Could each promise rely on the same uncommitted capacity? [Test their joint demands](https://fpf.tools/C.40.JF:4.3). Return the earliest conflict to those who can change the plans. Reassess their revised commitments together, including any work already triggered by the first announcement.
 
@@ -66,9 +66,9 @@ What might the fixed questions have missed? Ask the people whose work meets at e
 
 **What did the change disturb?** Follow the changed premise to each local claim and from there to each use of the shared conclusion. Did a change in the subject undo an earlier achievement, did a new criterion change the answer or have we only now learned what was true earlier? What must now be established for the first time? Add those questions even when every earlier answer stands. [FPF A.15.10](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a1510---resume-work) supplies changed-premise recovery. [C.41.UA](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41ua---use-a-checklist-to-answer-questions-and-act-on-the-results) supplies the affected answers.
 
-Retain the historical account. Reuse unaffected observations where their basis remains sufficient. A continuation after interruption consumes this account of current questions and grounds, not only a remembered set of colours.
+Keep the historical account as required and permitted (§4.1). Reuse unaffected observations where their basis remains sufficient. A continuation after interruption consumes this account of current questions and grounds, not only a remembered set of colours.
 
-Record or communicate the resulting shared conclusion, any unresolved contribution and any needed next move. Stop at enough detail for the current dependence. If maintaining the connections costs more than the shared reliance warrants, simplify to a conversation or an existing coordination arrangement.
+Record or communicate the resulting shared conclusion, any unresolved contribution and any needed next move. Stop at enough detail for the current dependence. If maintaining the connections costs more than the shared reliance warrants, simplify to a conversation or an existing coordination arrangement if it still meets those needs and obligations.
 
 #### C.41.SR:4.4 - Change, simultaneous work and the whole result
 

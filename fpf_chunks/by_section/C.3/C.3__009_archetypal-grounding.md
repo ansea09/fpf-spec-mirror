@@ -6,12 +6,12 @@ section_id: "C.3:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__009_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:7 — Archetypal Grounding"
-line_start: 61215
-line_end: 61231
+line_start: 62161
+line_end: 62177
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,7 +46,7 @@ keywords:
 
 ### C.3:7 - Archetypal Grounding
 
-**What does a furniture catalogue count?** Under a definition of a stool as a seat designed for one person, with neither back nor arms, each stool is a seat. Ten stools recorded under that single category add ten seats to stock and one category to the count of represented kinds. The same ten stools might belong to several models. To repair the stool by the door we must identify that item ([§5](https://fpf.tools/C.3:5)).
+**What does a furniture catalogue count?** Under a definition of a stool as a seat designed for one person, with neither back nor arms, each stool is a seat. Ten distinct stools in stock, all listed under one heading, count as ten seats and represent one catalogue category. The same ten stools might belong to several models. To repair the stool by the door we must identify that item ([§5](https://fpf.tools/C.3:5)).
 
 A buyer may need different fittings for two catalogue stools and the same fitting for a stool and a chair. What can the buyer learn about the mount before ordering?
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.NAR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
-line_start: 22752
-line_end: 23227
+line_start: 23502
+line_end: 23977
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -406,7 +406,7 @@ Suppose instead that the custodian can already check the terms of the survey agr
 
 Now change the data for one estimate. Which calculations used the changed values? Which approvals cover the corrected release? The first question concerns dependence, the second the scope of an approval. Trace each calculation to the version of its inputs and each approval to the combination of report and data it covers. If each reviewer knows only their own decision, how can the publisher get both in time and match them to that combination?
 
-Have each send the publisher a decision bearing the identifiers of both the report revision and the data it covers. If one approval still concerns an earlier combination, check whether the grant extends to the revision. Otherwise obtain the missing approval before publishing. This can work when both decisions can be delivered and checked in time (§4.3.1).
+Have each send the publisher a decision bearing the identifiers of both the report revision and the data it covers. For each approval of an earlier combination, check whether it also covers the revised report and data. Obtain any missing approval before publishing. This can work when both decisions can be delivered and checked in time (§4.3.1).
 
 **Can we change the order after a clause is withdrawn?** Set aside the original publication agreement. Compare two new agreements governing three distinct milestones. Both require the analyst’s approval before the custodian’s and the custodian’s before publication. Only the second has an additional clause requiring the analyst’s approval before publication. Treat the listed clauses as the only restrictions on order. The sole order under either is analyst, custodian, publication. Now withdraw just the rule that the analyst must approve before the custodian. Would the agreement now permit publication to follow the custodian’s approval while the analyst is still working? Under the first, yes. Under the second, the separate clause still applies. The first diagram loses the only path from the analyst’s approval to publication. The second retains a direct arrow. Keep both reasons for an order even when they give the same schedule today (§4.3.1).
 

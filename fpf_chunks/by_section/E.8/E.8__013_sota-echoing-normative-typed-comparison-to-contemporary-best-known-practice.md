@@ -6,12 +6,12 @@ section_id: "E.8:11"
 section_title: "SoTA-Echoing (normative; typed comparison to contemporary best-known practice)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__013_sota-echoing-normative-typed-comparison-to-contemporary-best-known-practice.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:11 — SoTA-Echoing (normative; typed comparison to contemporary best-known practice)"
-line_start: 120216
-line_end: 120275
+line_start: 121166
+line_end: 121225
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -88,7 +88,7 @@ Lineage-only and identity/currentness-only material stays in source records, not
 1. `practiceQuestion` — the exact working question;
 2. `bestKnownLine` — the selected answer, not merely its newest source;
 3. `seriousAlternativeOrDefault` — the rival or default that could have changed the answer;
-4. `defectOvercome` — the action-changing defect, limit, or trade-off that selection repairs;
+4. `defectOvercome` — the defect, limit or trade-off the selection addresses and how it affects the practitioner’s judgement or action;
 5. `patternMutation` — the exact Solution, boundary, case, check, relation, evidence, stop, or reopen locus changed;
 6. `sourceRolesAndLimits` — the exact source edition or stable locator, why it has this comparison role, and what it does not establish; source identity supports replay, not rank; and
 7. `reopenCondition` — the smallest new evidence, rival, failure, or use change that would require comparison again.

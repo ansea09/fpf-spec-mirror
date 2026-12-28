@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.DPF.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
-line_start: 116290
-line_end: 117138
+line_start: 117240
+line_end: 118088
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -68,7 +68,7 @@ Use this pattern when you need to create a domain principle framework or local p
 
 This pattern explains how to author or revise an FPF-grounded framework. Start by writing one paragraph that names the intended reader, the domain or local situation, the first useful action, and the ordinary stop or wrong-turn return. Add a non-use boundary only when an independently grounded competing use is plausible for that reader and changes action. That paragraph is enough to enter the first-hour route before the framework architecture, durable names, or publication package are settled.
 
-Use this pattern when the work creates or revises the framework. Use `E.11` or `E.17` when an existing framework remains unchanged and the work only changes how readers or agents find or access it.
+If only the route changes, can readers or agents find the needed passage (`E.11`), recover its claims from the presentation (`E.17`) and obtain the right edition (`E.24.PUB`)?
 
 ### E.4.DPF:2 - Problem
 
@@ -383,7 +383,7 @@ Do not present generated text as authoritative. Before relying on it, name the u
 
 Localize each repair before returning to wider framework architecture. A changed source payload first reopens the direct source use, F.1 source cut, F.0.2 comparison or G.2 pack used for that payload. Then reopen only the dependent assertions, examples or relations. A change to a relied-on FPF or domain-framework edition, or a material change to the Core claims used, first reopens the affected `E.4.PFR` dependency, compatibility, and migration relations.
 
-Repeated misuse of one pattern first reopens that pattern's `E.21` result and its `E.23` improvement loop; a repeated domain wording failure may also reopen its local `E.10.ARCH` entry. A failed publication or access route first requires `E.11`, `E.17`, or the carrier relation that exposed it. A local mantra that no longer preserves its pattern Solution requires comparison with the exact Solution in that pattern body; `A.22.CGUS` becomes current only if the repaired aid must present a wider conditional unfolding.
+Repeated misuse of one pattern first reopens that pattern's `E.21` result and its `E.23` improvement loop; a repeated domain wording failure may also reopen its local `E.10.ARCH` entry. On a failed route check where access broke. Was the passage hard to find (`E.11`), was something lost in the presentation (`E.17`) or was the required expression unavailable on that carrier (`E.24.PUB`)? A local mantra that no longer preserves its pattern Solution requires comparison with the exact Solution in that pattern body; `A.22.CGUS` becomes current only if the repaired aid must present a wider conditional unfolding.
 
 Use `E.4.PFAD` only when the evidence changes selected framework-family, pattern-split, relation-structure, publication-form, presentation-carrier or access-route architecture, or dependency-boundary decisions. Use `G.11` when edition currentness, source decay, telemetry, deprecation, or supersession must be orchestrated across those local repairs.
 
@@ -415,7 +415,7 @@ The return can go beyond summarizing one text in another. Its source may be actu
 
 If entry begins at an access route, name the first expression-bearing carrier or response reached and follow the same chain. Each step states selected structure, captured structure, coarsening, abstraction, omission, loss, and return conditions. An architecture description is often already a coarsened representation of selected real, expected, candidate, or actual structures, so the DPF carrier keeps that second-step loss visible. This does not make every DPF a literary narrative or every carrier a narrative.
 
-When a sequential narrative rendering is load-bearing, use `A.6.3.NAR`; when the publication expression deliberately keeps only a narrower-use coarsened rendering, use `A.6.3.CSC`; for structure capture and loss, use `C.33`; for same-enough or preservation claims, use `C.34`; for practical-use publication and access, use `E.11`, `E.17`, and the direct publication or access pattern; for package adequacy, use `E.4.DPF.DA`.
+When a sequential narrative rendering is load-bearing, use `A.6.3.NAR`; when the publication expression deliberately keeps only a narrower-use coarsened rendering, use `A.6.3.CSC`; for structure capture and loss, use `C.33`; for same-enough or preservation claims, use `C.34`; for practical-use publication and access, use `E.11`, `E.17`, `E.24.PUB` and any further pattern for that access route; for package adequacy, use `E.4.DPF.DA`.
 
 Keep process and build state out of the carrier. DRR text about the current version's development, handoff notes, ledger rows, review status, helper state, admission blockers, landing evidence, generated-source comments, source paths, source-set digests, and build instructions may shape or identify the package, but the publication carrier should contain only durable user-facing package content, source-use boundaries, relation records, quality routes, and refresh conditions.
 
@@ -900,7 +900,7 @@ Source identity and currentness support replay and targeted refresh only. A late
 - **Coordinates with:** `C.2.1` and `A.2.6` for framework/result episteme identity, effective ReferenceScheme, empirical-grounding relations, and ClaimScope; `A.1.1`/`A.22` only for an independently selected model-use structure; `A.22.CGUS` only for an admitted conditional unfolding; `E.4.PFR` for separately identified relation records and for dependency, edition, compatibility, deprecation, and supersession effects; `C.30.AD` for post-existence architecture-description use and its retrieval-only project card name; and `E.24.PUB` for publication occurrence, form, and carrier.
 - **Coordinates with:** `C.33` for recovery of selected architecture-relevant structure, `C.34` for use-bounded structure preservation, and `C.35` to identify the generated or discovered result, establish its kind and status, and determine admission for its intended architecture use.
 - **Coordinates with:** `E.22` for quality-evaluation framing when needed, `E.4.DPF.DA` for DPF package adequacy, `E.21` for pattern-quality evaluation, `E.23` for repeated improvement, `E.19` for selected admission or refresh questions and material-edition affected-use replay, and `G.11` for currentness.
-- **Use next when current:** `E.11.PFP` for the common framework publication form, `E.11` for practical-use discoverability, `E.11.DSG` for the full architectural reference of the framework and its relations to Suite or Library accounts, and `E.17` for publication discoverability rather than framework authoring.
+- **Use next when current:** `E.11.PFP` for the common framework publication form, `E.11` for practical-use discoverability, `E.11.DSG` for the full architectural reference of the framework and its relations to Suite or Library accounts, `E.17` for a source-backed presentation and `E.24.PUB` for actual availability.
 
 
 ### E.4.DPF:End

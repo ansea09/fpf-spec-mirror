@@ -6,12 +6,12 @@ section_id: "C.26.2:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:7 — Conformance Checklist"
-line_start: 73951
-line_end: 73969
+line_start: 74897
+line_end: 74915
 dependencies:
   - "A.10"
   - "A.15"
@@ -39,7 +39,7 @@ keywords:
 | CC-C26.2.7 | Serious alternative readings are considered when they change the claim or its use; no rival is invented merely to fill a field. |
 | CC-C26.2.8 | A load-bearing collective reading states the local observations and relations supporting the pattern. Its causal explanation is separately qualified and need not leave an unexplained residue. |
 | CC-C26.2.9 | Any survey, dashboard, report, API response, or policy sentence is typed as representation, carrier, or export, not as the distributed state itself. |
-| CC-C26.2.10 | For a measurement or export state the fidelity needed, what is preserved and any consequential loss. Establish a cause or remedy where the decision needs one, or state what remains open. |
+| CC-C26.2.10 | For a measurement or export state the fidelity needed, what is preserved and any consequential loss. Establish a cause or remedy where the question or decision calls for one, or state what remains open. |
 | CC-C26.2.11 | Export loss is stated when the claim depends on export that is not faithful enough for the declared use. |
 | CC-C26.2.12 | The evidence and uncertainty qualifications needed by the receiving claim remain recoverable. |
 | CC-C26.2.13 | Formal measurement uses `C.16`; a needed replayable source-to-use account uses `A.10`; a named assurance claim uses `B.3`. `QLP-3` retains the B.3 result for that target claim and use. A cross-context sense Bridge uses `F.9`. |

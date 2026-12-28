@@ -6,12 +6,12 @@ section_id: "A.17:1"
 section_title: "Context"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.17/A.17__002_context.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.17 — Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured"
   - "A.17:1 — Context"
-line_start: 38970
-line_end: 38973
+line_start: 39831
+line_end: 39834
 dependencies:
   - "A.17"
   - "A.18"
@@ -41,5 +41,5 @@ keywords:
 
 ### A.17:1 - Context
 
-A measurement needs a recognizable aspect, its bearer or participants, and a way to express the result. C.16 supplies the CSLC discipline: define a **Characteristic**, choose a **Scale** and any applicable **Unit**, and report a **Level/Value** as a **Coordinate** on that Scale. A **ScoringMethod** may then map Coordinates to a **Score** for a declared evaluation. A.17 fixes the vocabulary and arity of the measured aspect so that terms such as axis, dimension, feature or metric do not hide these different meanings.
+A measurement needs a recognizable aspect, its bearer or participants, and a way to express the result. Under A.18, identify the **Characteristic**, choose a **Scale** and any applicable **Unit**, and report the supported **Coordinate** or set of values, with a named **Level** where applicable. C.16 explains what the measurement supports. A **ScoringMethod** may then map Coordinates to a **Score** for a declared evaluation. A.17 fixes the vocabulary and arity of the measured aspect so that terms such as axis, dimension, feature or metric do not hide these different meanings.
 

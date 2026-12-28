@@ -6,12 +6,12 @@ section_id: "F.11:11"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__012_worked-examples.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:11 — Worked examples"
-line_start: 147888
-line_end: 147918
+line_start: 148838
+line_end: 148868
 dependencies:
   - "A.13"
   - "A.15"
@@ -54,7 +54,7 @@ keywords:
 * **Agency:** the deploying System and its A.13 core, including the exact local agential kind, classification and obtaining assignment, are part of the independent Work-admission premise. Add F.6 only for a precise attribution through that same assignment. Any responsibility claim keeps its own governor.
 * **Evidence:** latency and error-rate observations about the Work; the plan’s approval is separate.
 
-For Tuesday's release the engineer uses CanaryGuide-v3 as the description of the prescribed method because the plan selects that edition. If the guide prescribes restoring the prior traffic share when a declared threshold is crossed, the engineer can settle what Tuesday's procedure required. To establish whether rollback occurred, check that rollout's observations and traffic allocation. A second rollout may reuse its traffic decision if that decision actually determines the later allocation. Both deployments can also use the same guide independently. F.12 evaluates the service promise from outcomes in its stated window.
+Tuesday's effective plan selects CanaryGuide-v3. The guide requires restoring the prior traffic share when a declared threshold is crossed. To check conformance in that event, establish the crossing and compare the actual allocation afterwards with the required share and timing. If the previous guide gives the same instruction here, restoration alone leaves open which edition the engineer used. A second rollout may reuse its traffic decision if that decision actually determines the later allocation. Both deployments can also use the same guide independently. F.12 evaluates the service promise from outcomes in its stated window.
 
 #### F.11:11.2 - Industrial furnace control
 

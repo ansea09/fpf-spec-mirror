@@ -6,12 +6,12 @@ section_id: "F.13:12"
 section_title: "Reasoning primitives (judgement schemas, notation‑free)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__013_reasoning-primitives-judgement-schemas-notation-free.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:12 — Reasoning primitives (judgement schemas, notation‑free)"
-line_start: 148571
-line_end: 148623
+line_start: 149521
+line_end: 149573
 dependencies:
   - "F.1"
   - "F.17"
@@ -53,7 +53,7 @@ Under the same conditions, a legacy expression may remain a read-path to `pref(t
 
 #### F.13:12.3 - Split detection
 
-When the naming decision now separates senses or rows previously covered by one label, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. When those grounds leave two meanings open, report both. The reader may still act if the same action is warranted under either reading.
+When the naming decision now separates senses or rows previously covered by one label, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. Report any readings still possible and what follows under all of them. Check whether the reader can justify the proposed action and give any further explanation required.
 
 #### F.13:12.4 - Merge admission
 

@@ -6,12 +6,12 @@ section_id: "F.14:10"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__011_worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:10 — Worked cases"
-line_start: 148882
-line_end: 148951
+line_start: 149832
+line_end: 149901
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -84,7 +84,7 @@ A service display proposes the labels `Compliant`, `AtRisk`, `Grace`, `Breached`
 Result:
 
 * On those meanings the labels concern the service, its evaluation or a policy decision. To interpret one, identify the target and the rule under which that value applies.
-* F.10 recovers status family, status value, status window, confidence, or deontic or policy use.
+* Use F.10 for the status family, value and window. For a waiver check who could grant it, what they actually waived and how the policy treats the measured shortfall (F.10 §4.5).
 * Presentation labels may stay local or be named by the direct status pattern. They do not become a system-role kind, `SystemRoleKindDescription`, or relation structure among system-role kinds.
 
 #### F.14:10.4 - Evidence and clauses in proposed role names
@@ -101,7 +101,7 @@ Result:
 
 A plant team uses `Operator` for one local system-role kind. An access-control team uses `Operator` for one permission grouping. Recover both independently under their direct patterns; neither spelling nor organizational proximity makes them one value.
 
-If each expression serves its local readers at no greater total cost than the alternatives, keep both and stop. Otherwise apply F.8 to the local choice. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
+If each expression serves its local readers at no greater total cost than the alternatives, keep both for those uses. Otherwise apply F.8 to the local choice. For readers who encounter both meanings, check whether they can distinguish them where it matters. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
 
 A Bridge, NameCard, cell, or row imports no access permission as `U.SystemRoleAssignment`, capability, authority, or performed Work. Publish an F.17 row only when the public or durable reuse threshold independently holds.
 
@@ -111,7 +111,7 @@ A project says: "Vasya is an engineer, he works on musical robots, and he is als
 
 Result:
 
-* Ordinary prose may remain `robotics engineer and musician` or `engineer-musician` when the sentence is clear and no FPF claim relies on either noun as an exact classification. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
+* Ordinary prose may remain `robotics engineer and musician` or `engineer-musician` when the reader needs only an informal identification by occupation. If the reader needs to know who teaches the robots, retain that action and its performer. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
 * If the sentence supports a load-bearing FPF claim, apply E.10.ROLE and recover only the supported branch: for example, a local system-role kind and classification, an assignment occurrence, a capability, a participation or contribution relation, a Method or Work claim, or a finding that no pattern yet defines the needed claim. Do not infer two kinds from the two nouns.
 * Any claim about an engineering or music-teaching Method, robot-training Work, or performed music Work stays under its direct pattern and remains separate from the ordinary phrase. Such a claim does not by itself justify a system-role-kind name.
 * A durable qualified system-role-kind name becomes a candidate only after A.2 with C.3 independently admits that exact local kind through its candidate domain, operative work-facing membership condition, member/non-member boundary, and continuity rule.

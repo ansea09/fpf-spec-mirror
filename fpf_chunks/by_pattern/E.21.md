@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.21.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.21 — FPF Pattern-Quality Evaluation CharacteristicSpace"
-line_start: 138416
-line_end: 139102
+line_start: 139366
+line_end: 140052
 dependencies:
   - "A.17-A.19"
   - "A.19.ECS"
@@ -448,7 +448,7 @@ E.8:11 SoTA comparison:
   practiceQuestion: <exact practice question>
   bestKnownLine: <selected best-known current answer>
   seriousAlternativeOrDefault: <rival or default compared>
-  defectOvercome: <action-changing defect or trade-off>
+  defectOvercome: <defect, limit or trade-off and its effect on judgement or action>
   patternMutation: <exact Solution, boundary, case, check, relation, evidence, stop, or reopen locus>
   sourceRolesAndLimits: <best-known candidate, rival, failure evidence, explicit comparator, and what each does not establish>
   reopenCondition: <smallest evidence, rival, failure, or use change that reopens the judgement>

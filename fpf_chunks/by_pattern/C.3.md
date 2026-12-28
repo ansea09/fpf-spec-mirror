@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
-line_start: 61115
-line_end: 61293
+line_start: 62061
+line_end: 62239
 dependencies:
   - "A.1"
   - "A.11"
@@ -55,11 +55,11 @@ Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A l
 
 **What goes wrong if missed.** Two catalogues both say “customer”. Their criteria may differ. Even if the criteria agree, one catalogue may omit a qualifying customer.
 
-**What this buys.** Establish membership, then decide whether a list can support the receiving use.
+**What this buys.** Establish who or what qualifies, or what a list or a count settles without identifying every member.
 
 **Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
-**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If a record reports an effect, check which candidates could have produced it before attributing it to one of them. For instance, an operating report counts a pump if it circulated coolant through the exchanger during the interval. The meter established flow and only pump #14 could have driven it. This qualifies #14. Use a separate declaration or list when the recipient needs one.
+**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If a record reports an effect, check which candidates could have produced it before attributing it to one of them. For instance, an operating report counts a pump if it circulated coolant through the exchanger during the interval. The meter established that flow during the interval. It required a pump, and only pump #14 could have driven it. This qualifies #14. Use a separate declaration or list when the recipient needs one.
 
 **Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 
@@ -111,9 +111,9 @@ Use the lightest object that answers the current typed-reasoning question.
 
 **Does the claim concern a kind or each of its members?** To resolve an unfamiliar claim, ask what the speaker or the form classifies. If it classifies the kind itself, apply the receiving criterion to that kind. If it classifies the members, look for the rule that covers them, or check all the relevant members when the question concerns a closed inventory. One member that fits can make the reading intelligible. A member of the narrower kind that fails the broader criterion can rule out inclusion within the claimed scope. The recipient’s question tells you which claim needs support. To establish what the speaker meant, consult the source’s rule, an example that distinguishes the readings, or the speaker. If the reading stays open, carry forward only the conclusions the supported readings share.
 
-**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Hold that information and the proposed classification result fixed. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, no finer distinction is needed for that guarantee.
+**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Hold that information and the proposed classification result fixed. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, the information suffices for that choice. Check that the recipient can find and carry it out in time (C.43 §4.2).
 
-If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Which condition makes it fail here? Trace that condition to a feature the recipient can learn before acting. Try the resulting distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
+If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Which condition makes it fail here? What would let the recipient recognise that difference in time? If no timely distinction is possible, state what has to change in the information supplied, the possible actions or the requirement. Try the resulting distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
 
 **Can I work from the old list?** Start with the new requirement at the time of use. Could something qualify without appearing on the list? Look for a case outside the old criterion, an omission despite meeting it or a change since the list was made. If every qualifying item had to appear, restrict the search to the list. Now ask whether every listed item still qualifies. If so, each of those entries is usable even if the list is incomplete. For one suitable candidate you may be able to stop at the first confirmed match. For all of them you still need coverage. With both directions established, the list gives exactly the membership needed. To count by rows also check for repetitions and grouped entries.
 
@@ -121,7 +121,7 @@ If none works and the group is finite, remove cases one at a time whenever the r
 2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
 3. **Use the right declaration (C.3.2).** For repeated use consider a `KindSignature`. Check candidate `ValueKind` and applicability first.
 4. **Check the condition itself.** A quality, relation, construction, episteme, registration, certification, publication occurrence or legal status can decide membership. Apply its own pattern. Serving as evidence alone does not make it a condition.
-5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. If applicability is unresolved, withhold classification. Within applicability report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
+5. **Separate applicability from the three membership judgements.** Outside applicability, report `not-applicable`. If applicability is unresolved, withhold classification. Within applicability report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
 6. **Materialize an extension only for use.** A query, quantification, comparison or review may need the confirmed set (§4). Its rows create neither a collection nor a classification relation.
 7. **Keep the subjects distinct.** Formality characterizes the declaration. Scope belongs to claims or capabilities. `U.Work` is a kind. Establish each dated `W : U.Work` independently of the plan, log, card, fields or carrier describing it.
 
@@ -133,7 +133,7 @@ Typed reasoning composes with F-G-R and USM in this order: recover kind compatib
 | --- | --- |
 | Same kind after a change of source? | Compare the definitions (C.3.1 §6). For distinct kinds consider C.3.3. |
 | Does one criterion imply another? | C.3.1 §§4–5, including the alternative of a deliberately closed domain. |
-| Can we judge this candidate here? What is the answer? | C.3.2 §6. Separate `not-applicable` from `true`, `false` and `unknown`. |
+| Can we judge this candidate here? What is the answer? | C.3.2 §6. Withhold judgement if applicability is unresolved. Distinguish `not-applicable` from `true`, `false` and `unknown`. |
 | Must we name every member? | C.3.2 §7 for lists and counts. C.29 for a further mathematical transfer. |
 | Does the assertion apply to this slice? | A.2.6 for its `U.ClaimScope`. |
 | Only the scheme changed? | §1 for the new episteme, its qualification and continuity. C.3.1 for renewed inclusion. |
@@ -145,7 +145,7 @@ To compare a constructive trace or working model with its typed or logical repre
 
 ### C.3:7 - Archetypal Grounding
 
-**What does a furniture catalogue count?** Under a definition of a stool as a seat designed for one person, with neither back nor arms, each stool is a seat. Ten stools recorded under that single category add ten seats to stock and one category to the count of represented kinds. The same ten stools might belong to several models. To repair the stool by the door we must identify that item ([§5](https://fpf.tools/C.3:5)).
+**What does a furniture catalogue count?** Under a definition of a stool as a seat designed for one person, with neither back nor arms, each stool is a seat. Ten distinct stools in stock, all listed under one heading, count as ten seats and represent one catalogue category. The same ten stools might belong to several models. To repair the stool by the door we must identify that item ([§5](https://fpf.tools/C.3:5)).
 
 A buyer may need different fittings for two catalogue stools and the same fitting for a stool and a chair. What can the buyer learn about the mount before ordering?
 
@@ -202,7 +202,7 @@ A revised declaration can preserve a kind. A change of state can move a candidat
 
 ### C.3:13 - SoTA-Echoing
 
-For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In §5 a register of every compatible mount on every seat can settle the fitting order even if it omits desks, when compatibility and quantity exhaust the requirements.
+For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In the fitting example (§7), a register of every compatible mount on every seat can settle the fitting order even if it omits desks, when compatibility and quantity exhaust the requirements.
 
 ### C.3:14 - Detail Map
 | I need to… | Use | Recover |

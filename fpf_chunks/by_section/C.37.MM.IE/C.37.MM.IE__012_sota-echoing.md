@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:11 — SoTA-Echoing"
-line_start: 94651
-line_end: 94658
+line_start: 95601
+line_end: 95608
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

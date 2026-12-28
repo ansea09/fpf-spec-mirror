@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__007_worked-slices.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:5 — Worked slices"
-line_start: 60960
-line_end: 61060
+line_start: 61906
+line_end: 62006
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -63,7 +63,7 @@ DeclarativeRepresentationRepair:
   RecoveredGoverningPattern: E.18 for the path. Use E.18.1 to examine how an accepted claim about the problem affects the use of a linked record. Use A.15.2 for planned work and A.15.1 for dated work.
   RetainedUse: inspect the selected graph path and what each link connects
   ConclusionAndGrounds: no work route or prescribed workflow by path shape alone
-  StopOrReopenCondition: stop at inspection of the selected path and its links. Use A.15.2 for a prescribed work sequence. If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
+  StopOrReopenCondition: stop there for a question about the links alone. For an order of work, check the instruction or plan that would prescribe it (A.15.2 for the plan). If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
 ```
 
 #### C.2.P.DR:5.2 - Evidence path near release

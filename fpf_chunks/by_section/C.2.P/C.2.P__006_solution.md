@@ -6,12 +6,12 @@ section_id: "C.2.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:4 — Solution"
-line_start: 58050
-line_end: 58298
+line_start: 58996
+line_end: 59244
 dependencies:
   - "A.10"
   - "A.15"
@@ -103,7 +103,7 @@ When the wording exposes a field defined elsewhere, name the `contributingPatter
 Check the distinctions still blocking use. Resolve dependent ones together.
 
 1. **Name the sentence function.** State what the sentence would let a reader claim or do.
-2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. A missing convention matters if two readings would classify the item differently or change the action. Obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
+2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. Would different readings change the answer, its required grounds, the classification or the action? If so, obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
 3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P for that distinction (§4.6).
 
 Withhold the affected claim when you cannot recover its kind, relation or use. A technically exact rewrite that loses the reader’s way into the work remains incomplete (§4.6).
@@ -236,7 +236,7 @@ Use `PublicationUnit` when the reader inspects a bounded unit inside a publicati
 Do not use it for UI behavior, carrier behavior, front-end behavior, file identity, dashboard behavior, or export behavior; use `A.7`, specific carrier or front-end wording, or the applicable named FPF pattern instead.
 
 Use the current cluster names directly: `PublicationUnit Stability Discipline`, `Local Head Restoration`, and `PublicationUnit Primary-Subject Discipline`.
-When the current entity is a bounded unit inside a publication, use `PublicationUnit`; when the current entity is authoring or editing work, name that work directly.
+For authoring or editing, name the work directly.
 
 Use `EntityOfConcern` and the applicable `EntityOfConcernRef` for the participant in C.2.1. For the subject of a publication unit apply §4.2.1. If earlier wording uses `publicationUnitPrimaryEntityOfConcern` for a topic, preserve the topic in ordinary words. Recover the claim and subject before treating it as a technical identification.
 

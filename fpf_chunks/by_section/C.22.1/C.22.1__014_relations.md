@@ -6,12 +6,12 @@ section_id: "C.22.1:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__014_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:13 — Relations"
-line_start: 70503
-line_end: 70514
+line_start: 71449
+line_end: 71460
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -39,7 +39,7 @@ keywords:
 
 ### C.22.1:13 - Relations
 
-**C.27.** For a trend alone use Dyn1. For a claim that a holder, dyad, team, bounded specialist portfolio or agent learns faster, specify the family and compare threshold histories (§7). Durability, transfer, downside and corridor entry need their own evidence (§8). Use C.24 for planning calls once the action or option is fixed.
+**C.27.** For a trend alone use Dyn1. For a claim that a holder, dyad, team, bounded specialist portfolio or agent learns faster, specify the family and compare threshold histories, including what each could already do and with what help (§7). Durability, transfer, downside and corridor entry need their own evidence (§8). Use C.24 for planning calls once the action or option is fixed.
 
 **Builds on:** `C.22` TaskSignature anchoring, `C.19.1` `BLP` compatibility, `A.15` system-role-kind and assignment, Method, WorkPlan, and Work-occurrence separation, `C.24` call planning and `CheckpointReturn` semantics after the action or option is fixed, `E.16` budget enforcement.
 

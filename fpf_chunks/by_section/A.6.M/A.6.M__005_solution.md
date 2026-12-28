@@ -6,12 +6,12 @@ section_id: "A.6.M:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:4 — Solution"
-line_start: 26560
-line_end: 26768
+line_start: 27310
+line_end: 27518
 dependencies:
   - "A.10"
   - "A.20"
@@ -110,7 +110,7 @@ This form is claim content in one C.2.1 episteme. Its identity uses that content
 
 The interface-specification and direct-relation fields obey the same exclusive branches as `ModuleRelationRepairNote`. If `entityOfConcernRef` names an admitted direct module-relation occurrence, the disposition is `admittedRelationAndOccurrence` and `obtainingRelationOccurrenceRef` resolves that same occurrence. Under the other dispositions, `entityOfConcernRef` stays with the module holon or selected dependency structure.
 
-A record, package path, file boundary, graph edge, list position, name or publication does not make a world-side module relation obtain. Its content may supply a claim or grounds; assess those under the applicable rule. A.6.M admits no general direct module relation kind. If the receiving use needs a predicate that no subject rule supplies, use A.6.RCD to settle participant meanings, obtaining conditions, applicability and any needed recurrence or identity rule. Use A.6.REL when explicit identity is needed to distinguish, reidentify or refer to an obtaining occurrence, or to use it as a participant. A separately constituted RelationSignature may declare reusable SlotSpecs; neither declaration nor claim creates the occurrence.
+A record, package path, file boundary, graph edge, list position, name or publication does not make a world-side module relation obtain. Its content may supply a claim or grounds; assess those under the applicable rule. A.6.M admits no general direct module relation kind. If the receiving use needs a predicate that no subject rule supplies, use A.6.RCD to settle participant meanings, obtaining conditions, applicability and any needed recurrence or identity rule. Use A.6.REL §4.2 for a count or bound. Establish which occurrence it is before referring to it or using it as a participant. A separately constituted RelationSignature may declare reusable SlotSpecs; neither declaration nor claim creates the occurrence.
 
 For the domain predicate `p(M, W, B)` over module M, whole W and boundary B, `admittedPredicateClaim` can state that protocol facts are missing or that established facts defeat the predicate. Neither posits an obtaining occurrence. A supported affirmative claim can omit explicit occurrence identity. Use `admittedRelationAndOccurrence` when the occurrence obtains and that identity matters.
 
@@ -172,7 +172,7 @@ For a proposed replacement, work from the states in which the change is allowed.
 4. State the boundary and the declared interface specification or explicit interface-specification gap.
 5. State the admissibility conditions needed by the claim. Recover substitution policy when replacement is claimed and change policy when separate change is claimed. Omit an inapplicable policy; keep a required but unestablished policy as an explicit gap.
 6. Apply the subject pattern for any remaining non-module claim; §12 identifies the relevant boundaries.
-7. Stop when the claim, direct-relation disposition and next use are clear. Use A.6.RCD only for a needed missing rule, and A.6.REL only when the receiving use needs explicit identity for an independently obtaining relation.
+7. Stop when the claim, direct-relation disposition and next use are clear. Use A.6.RCD for a needed missing rule. If the question is how often a relation held or which occurrence the evidence identifies, apply A.6.REL §4.2.
 
 #### A.6.M:4.5 - Worked slices
 

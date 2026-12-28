@@ -6,12 +6,12 @@ section_id: "C.31.IA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:7 — Conformance Checklist"
-line_start: 85670
-line_end: 85676
+line_start: 86620
+line_end: 86626
 dependencies:
   - "C.31"
   - "C.32"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.PROD.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
-line_start: 37408
-line_end: 38017
+line_start: 38269
+line_end: 38878
 dependencies:
   - "A.1"
   - "A.10"
@@ -50,7 +50,7 @@ Call one specification or criterion an edition of another only when their C.2.1 
 
 ### A.15.PROD:1 - Problem Frame
 
-**Use this when.** You **SHOULD** separate the claims behind “made”, “assembled”, “grew”, “generated” or “finished” when the distinction affects a decision. Look especially for concurrent or nested work, a product identifiable before work ends, or a report of acceptance being used to date completion.
+**Use this when.** You **SHOULD** separate the claims behind “made”, “assembled”, “grew”, “generated” or “finished” when the distinction could change the answer, its grounds or a decision. Look especially for concurrent or nested work, a product identifiable before work ends, or a report of acceptance being used to date completion.
 
 **EntityOfConcern by selected branch.** Production wording is the umbrella. A production-work-participation claim concerns `currentWork`; an entity-inception claim concerns `producedEntity` after inception. Completion needs two claims when Work closure is asserted: the state-satisfaction claim concerns `completionSubject`, while the production-work-completion claim concerns `productionWork` and cites the separate closure governor.
 
@@ -60,7 +60,7 @@ Keep each in its own C.2.1 episteme when persisted; never manufacture a union co
 
 **Viewpoint.** You **SHOULD** identify the `EntityOfConcern` for each answer you need and stop once you can give that answer or explain what prevents it.
 
-**First useful move.** You **SHOULD** ask what the next decision depends on.
+**First useful move.** You **SHOULD** ask what needs establishing and what any further decision depends on.
 
 1. Is this dated Work the whole production Work for this use, or a declared proper part of it?
 2. Under the applicable identity rule, when did this entity first exist? If the recipient also asks which Work brought it into existence, establish how that Work changed the conditions in the rule.
@@ -119,7 +119,7 @@ The practitioner **MUST** separate the production questions the recipient needs 
 
 When the receiving use needs the separately referable claim, identify its C.2.1 episteme. When the receiving use also depends on availability to an audience through a form or carrier, establish the separate E.24.PUB publication occurrence.
 
-**Core and branch cut.** Start from the decision. For each answer identify the participants and connect the facts through declared predicates or a local compound claim under A.6.RCD disposition 2.
+**Core and branch cut.** Start from the production question. For each answer identify the participants and connect the facts through declared predicates or a local compound claim under A.6.RCD disposition 2.
 
 Recover Work, transformations, identity, evidence and later uses under their own rules. Carry over a fact only where it supports the selected claim.
 
@@ -160,7 +160,7 @@ Missing or failed F.6 alone preserves independently admitted Work. If the same f
 
 Name an additional enactment, binding, resource-use, or affected-referent relation only when the production claim uses that independently obtaining fact; none is a field stored in the occurrence.
 
-A neighboring object enters only when a named predicate or filled local claim connects it to the selected Work, entity, or claim and omitting that connection would change the named action or decision. Otherwise keep method descriptions, work plans, objectives, commitments, product specifications, evaluation results, and E.24.PUB publication occurrences, forms, and carriers separate. None is constitutive of every production occurrence.
+A neighboring object enters only when a named predicate or filled local claim connects it to the selected Work, entity, or claim and omitting that connection could change the required finding, its grounds or the action. Otherwise keep method descriptions, work plans, objectives, commitments, product specifications, evaluation results, and E.24.PUB publication occurrences, forms, and carriers separate. None is constitutive of every production occurrence.
 
 #### A.15.PROD:4.3 - Select one production-work branch
 
@@ -316,7 +316,7 @@ Use §4.7 for each question. Go to §4.3 for the whole or part, §4.5 for incept
 
 If later reuse needs a durable claim, identify its C.2.1 episteme; if the receiving use also needs availability through a form or carrier, establish the separate E.24.PUB occurrence.
 
-Open delivery, acceptance, release, publication, availability, result, evidence, assurance, or relation-kind questions only when the named action or decision asks one of them; none follows from the production answer.
+Open delivery, acceptance, release, publication, availability, result, evidence, assurance, or relation-kind questions only where the requested finding, action or decision requires them. Establish each on its own grounds.
 
 
 

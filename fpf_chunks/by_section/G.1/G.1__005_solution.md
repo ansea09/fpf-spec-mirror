@@ -6,12 +6,12 @@ section_id: "G.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:4 — Solution"
-line_start: 153504
-line_end: 153830
+line_start: 154454
+line_end: 154780
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -89,7 +89,7 @@ GCoreLinkageManifest := ⟨
     // (May cite `G.0:CG‑Spec.ReferenceMap`; do not duplicate semantics.)
     ReferenceMap,
 
-    // RSCR regression tests used by the chassis (if any).
+    // M6 identifies the regression tests (§4.2.6, CC‑G1‑07). Repeat the ids here only if needed.
     RSCRTestId[]?,
 
     // For a planned baseline, identify the A.15.2 WorkPlan and local locator; add declaration ref, member designator and plan-local filling-row locator when A.15.3 applies.
@@ -98,9 +98,9 @@ GCoreLinkageManifest := ⟨
 
   // Consumed defaults (each default cites the governing definition listed in `G.Core.DefaultGoverningDefinitionIndex`).
   DefaultsConsumed := {
-    DefaultId.GammaFoldForR_eff,   // governing definition: CC-G5.4
+    DefaultId.GammaFoldForR_eff,   // governing definition: CC‑G5.4
     DefaultId.PortfolioMode,       // governing definition: CC-G5.23
-    DefaultId.DominanceRegime      // governing definition: CC-G5.28
+    DefaultId.DominanceRegime      // governing definition: CC‑G5.28
   }
 ⟩
 ```
@@ -112,13 +112,13 @@ GCoreLinkageManifest := ⟨
 **Core artefact:** `CGFrameReadyGeneratorKit := ⟨M1, M2, M3, M4, M5, M6⟩`, where each `Mi` is a **card** with an explicit I/O surface and stable identifiers.
 `CGKitId` identifies the versioned **kit manifest** (`CG‑Kit@CG‑Frame`) that lists the six card ids and the minimal wiring pins needed to treat the chassis as a reusable unit (this is **not** a shipping pack; shipping remains governed by `G.10`).
 
-Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, which source, transformation or generator can supply each needed alternative, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. Decide which facts the kit can fix for its whole scope and which must be supplied afresh, including any choice left to the local user. Could two allowed jobs supply the same inputs to the kit yet require different outcomes? Find the difference in the jobs, carry it through the relevant card and show where the selector uses it. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
+Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, which source, transformation or generator can supply each needed alternative, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. Decide which facts the kit can fix for its whole scope and which must be supplied afresh, including any choice left to the local user. Which jobs can the user still confuse when they must commit? If one alternative suffices, look for one they may use in all those jobs. If the kit must give the exact set, check for a difference in membership. Where a distinction is needed, show who can obtain it in time, which card carries it and how it affects selection. If it cannot be made, state what the kit can still deliver. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
 
 The chassis inventories the cards and their connections so readers can view them together. The specifications it cites define CN, CG, CHR, CAL and selection semantics.
 
-**What M4 records.** A kit can describe this card before anyone selects candidates. M4 carries the outcome of `G.5` under its own kind. A selection can yield a shortlist, an abstention or a handoff. When the recipient needs a declaration of members already agreed for joint use, retain the `JointUseSet` designation and its inclusion basis.
+**What M4 records.** A kit can describe this card before anyone selects candidates. M4 carries the outcome of `G.5` under its own kind. For G.5-3 selection, identify the grounded method or generator rows behind the candidates. Other proposals can enter a pool without qualifying for that operation. Distinguish a returned set, a handoff, abstention and a justified escalation (G.5 §4.4b). When the recipient needs a declaration of members already agreed for joint use, retain the `JointUseSet` designation and its inclusion basis.
 
-Give the M4 card a stable identity in the kit. Add `ShortlistId` when a delivered shortlist needs its own identity. Preserve the rationale and the audit references required for the receiving use (`SCRId` for a G.5 audit, `DRRId` or `PathId/PathSliceId` when applicable). Add assurance records for a named assurance claim. When reproducibility depends on a front or an archive, retain the applicable ε-front parameters or archive snapshot under `G.5`, `C.18` or `C.19`. Section G.1:4.2.4 describes the shortlist branch.
+Give the M4 card a stable identity in the kit. Add `ShortlistId` when a delivered shortlist needs its own identity. Preserve the rationale and the audit references required for the receiving use (`SCRId` for a G.5 audit, `DRRId` or `PathId/PathSliceId` when applicable). Add assurance records for a named assurance claim. When reproducibility depends on a front or an archive, retain the applicable ε-front parameters or archive snapshot (C.18) with the G.5 result. Cite any C.19 policy it relies on. Section G.1:4.2.4 describes the shortlist branch.
 
 
 
@@ -176,7 +176,7 @@ The M3 core MUST remain a method‑agnostic inventory.
 
 ##### G.1:4.2.4 - M4 — Shortlist (selector output)
 
-Use this branch of M4 when the recipient needs a shortlist. A completed selection may return an empty shortlist under its criteria. If the entry gates exclude all candidates or a condition for running selection fails or remains unknown, return the reason for abstention with no selection result (G.5). One or several candidates may also qualify. Pin `ShortlistId` when the delivered shortlist is independently identified. For another selector outcome or a declaration for joint use, use the M4 conditions in G.1:4.2.
+Use this branch of M4 when the recipient needs a shortlist. A completed selection may return an empty shortlist under its criteria. If an entry gate or another required condition blocks selection itself, report the grounds for abstention with no selection result. If authorized to narrow the task, check all grounds still needed for that use and retain the restriction (G.5 §4.2, S3). One or several candidates may also qualify. Pin `ShortlistId` when the delivered shortlist is independently identified. For another selector outcome or a declaration for joint use, use the M4 conditions in G.1:4.2.
 
 
 
@@ -217,9 +217,9 @@ M6 prepares *refresh‑readiness metadata* and wiring stubs; it does not define 
 | M1     | CG‑Frame brief + `entityOfConcern` + `CNSpecRef/CGSpecRef` (edition‑pinned) | `CG‑FrameContext` + context pins                                                       |
 | M2     | discovery inputs + inclusion criteria *(via G.2)*                           | `SoTA_SetId` (+ provenance anchors; optional UTS stubs/rows)                           |
 | M3 | `SoTA_SetId`, local constraints, sources of imported candidates and generating methods, inputs and policy pins for generated candidates *(via Extensions)* | `VariantPoolId` with candidate provenance and, where applicable, method payload via Extensions |
-| M4 | The applicable pool and eligibility rules for selection, or established members and their inclusion basis for a declaration | G.5 outcome in its own kind with the applicable references. Include `ShortlistId` for an identified shortlist. |
-| M5 | References to the result actually obtained and to the applicable CHR/CAL/LOG bundles and UTS names | `CGFrameLibraryId` for the published bindings. |
-| M6     | telemetry inputs + applicable freshness/decay policy pins + RSCR tests                 | `CGKitId` + `RefreshReadinessCardId` (wiring to `G.11`; no orchestration governance)    |
+| M4 | For selection, the grounded pool and other S3 inputs (§4.4.2). For a declaration, the established members and their inclusion basis | G.5 outcome in its own kind with the applicable references. Include `ShortlistId` for an identified shortlist. |
+| M5 | References to reusable cards, applicable CHR/CAL/LOG bundles and UTS names. For a reported run, link the actual result | `CGFrameLibraryId` for the published bindings. |
+| M6     | M1–M5 references, including the library id, telemetry hooks, applicable freshness and decay policies, and RSCR tests                 | `CGKitId` + `RefreshReadinessCardId` (wiring to `G.11`; no orchestration governance)    |
 
 #### G.1:4.4 - Extensions (pattern‑scoped; non‑core)
 
@@ -244,7 +244,7 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 * `SoTA_SetId`
 * `CoverageJudgementRef` and its `HarvestPolicyRef` when coverage is consumed
 * `ClaimSheetId[]` / `BridgeMatrixId` *(as referenced by the chosen G.2 pack form)*
-* `CNSpecRef.edition`, `CGSpecRef.edition` *(already required via `GCorePinSetId.PartG.AuthoringMinimal`)*
+* `CNSpecRef.edition`, `CGSpecRef.edition` *(required here by M1 under `GCorePinSetId.PartG.AuthoringMinimal`)*
 
 **RSCRTriggerSetIds:** `{GCoreTriggerSetId.SoTAHarvestSynthesis}`
 **Notes (wiring‑only).** `G.2` defines harvesting semantics, including living-review funnels, inclusion policy families and SoS indicator families.
@@ -312,7 +312,7 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent}`
 
-**Notes (wiring only).** Use `C.18` and `C.19` for QD methods. Recover the actual candidates and grounds for the shortlist. Repeating generation itself requires the operative inputs and choices, including any dependence on order.
+**Notes (wiring only).** For quality-diversity search, use `C.18` for the generation account, archive and front and `C.19` for the live pool policy. Use the generator’s own method to produce variants. Recover the actual candidates and grounds for the shortlist. Repeating generation itself requires the operative inputs and choices, including any dependence on order.
 
 
 
@@ -352,7 +352,7 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 
 * `RefreshReadinessCardId`
 * `RSCRTestId[]`
-* canonical `RSCRTriggerKindId[]` emitted/recorded (aliases only as labels, if any)
+* canonical `RSCRTriggerKindId[]` to watch. For an actual event record the established causes and their scope and pins (G.Core §§4.2–4.3). Keep aliases as labels.
 
 **RSCRTriggerSetIds:** `{GCoreTriggerSetId.RefreshOrchestration}`
 **Notes (wiring‑only):** M6 declares readiness and wiring; orchestration semantics (queueing, prioritisation, cadence) are governed by `G.11`.

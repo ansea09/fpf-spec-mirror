@@ -6,12 +6,12 @@ section_id: "G.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:intro — Intro"
-line_start: 154922
-line_end: 154935
+line_start: 155872
+line_end: 155885
 dependencies:
   - "A.10"
   - "A.13"
@@ -23,6 +23,7 @@ dependencies:
   - "A.21"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.11"
   - "C.18"
   - "C.19"
@@ -60,7 +61,7 @@ keywords:
 
 > **Status:** Stable
 
-**Use this when.** Typed characteristics are available, and you need to publish reusable operators, acceptance clauses, and legal compositions before any candidate is evaluated. The working object is one design-time `CAL Pack@CG-Frame`, not an evaluation run, verdict, selector outcome, assurance case, or decision.
+**Use this when.** Typed characteristics are available, and you need to publish reusable operators, acceptance clauses, and legal compositions before applying them to candidates. The working object is one design-time `CAL Pack@CG-Frame`, not an evaluation run, verdict, selector outcome, assurance case, or decision.
 
 **First move.** Ask which requirements apply to a single result, which to each of several results and which to what they deliver together. For each, declare the applicable subjects, scope, timing, operator and admissible inputs. Does the rule call for a measured property or a class assigned by a particular authority (§4.2)? Bind the actual results at use. The clause gives `pass | fail | unknown` under the stated rule and currentness conditions.
 
@@ -68,5 +69,5 @@ keywords:
 
 **What changes in practice.** Thresholds and failure behavior become inspectable, illegal arithmetic becomes an authoring defect, and runtime workers can cite stable declarations when applying an operator or clause.
 
-**Not this pattern.** Use C.16 for the measurement result, A.19 for comparison or selection, A.13 to identify each performer, A.15.1 for independent admission of dated evaluation Work, and F.6 when the receiving claim needs to establish that this Work was performed under the same assignment, A.6.1 for actual bindings, C.2.1 for the verdict episteme, A.10/G.6 for provenance, G.11 for currentness, B.3 for assurance, and C.11 for a decision. If the immediate question is whether the clause was applied and what verdict that application returned, use §4.4a to distinguish the declaration from its execution.
+**Not this pattern.** Use C.16 for the measurement result, A.19 for comparison or selection, A.13 to identify each performer, A.15.1 for independent admission of dated evaluation Work, and F.6 when the receiving claim needs to establish that this Work was performed under the same assignment, A.6.1 for actual bindings, C.2.1 for the verdict episteme, A.10 for provenance and G.6 for shared or required evidence paths, B.3.4 for currentness and G.11 for refresh, B.3 for assurance, and C.11 for a decision. If the immediate question is whether the clause was applied and what verdict that application returned, use §4.4a to distinguish the declaration from its execution.
 

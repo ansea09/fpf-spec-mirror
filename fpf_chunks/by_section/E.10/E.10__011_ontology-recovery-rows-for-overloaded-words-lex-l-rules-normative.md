@@ -6,12 +6,12 @@ section_id: "E.10:9"
 section_title: "Ontology recovery rows for overloaded words (LEX L-rules; normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__011_ontology-recovery-rows-for-overloaded-words-lex-l-rules-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:9 — Ontology recovery rows for overloaded words (LEX L-rules; normative)"
-line_start: 123034
-line_end: 123191
+line_start: 123984
+line_end: 124141
 dependencies:
   - "A.10"
   - "A.15"
@@ -148,7 +148,7 @@ A text **passes** LEX if all answers are **Green**:
 5. **LEX‑CC‑5 (MG-DA).** New tokens pass **MG-DA** tests, including **full‑text collision** and **Reserved‑Names** checks.
 6. **LEX‑CC‑6 (Service, acceptance, and evidence).** Service or access wording establishes neither **Work** nor acceptance. An acceptance claim names the selected criterion episteme, any evaluation or acceptance Work that applied it, the returned value or result episteme, and the acceptance predicate with its participants under the applicable acceptance pattern; delivery Work, evidence, or a positive display proves none by itself. Evidence use is a relation over an **Episteme**, target claim or use, the scope, polarity, temporal conditions and provenance required by the evidence use.
 7. **LEX‑CC‑7 (USM compatibility).** Apply the token-class policy to the individual use or proposed range of uses (§7.5).
-8. **LEX-CC-8 (Naming discipline).** If overload cleanup yields one local replacement phrase, the text records the repaired phrase and applicable local repair pattern. If cleanup yields one durable reusable name, the text first records the applicable **F.8** decision for the already identified value, then completes an **F.18** NameCard; public, Core-facing, durable, or cross-local publication also supplies the **F.17** term row. Intuition-first labels, partial NameCards, and naming acts that substitute for value or kind admission are non-conformant.
+8. **LEX-CC-8 (Naming discipline).** If overload cleanup yields one local replacement phrase, the text records the repaired phrase and applicable local repair pattern. If cleanup yields one durable reusable name, the text first records the applicable **F.8** decision for the already identified value, then cites a current **F.18** NameCard covering this use or completes one. For public, Core-facing or cross-context reuse, apply **F.17 §6**. Where the publication or the reader requires a term row, reuse a suitable one or supply it. Intuition-first labels, partial NameCards, and naming acts that substitute for value or kind admission are non-conformant.
 
 #### E.10:9.6 - Worked micro‑examples (short, cross‑domain)
 
@@ -172,7 +172,7 @@ procedure wording first recovers one exact `U.Method`; a separately identified c
 
 **Semioarchitecture.**
 ✗ “`projection` has one meaning in routing and bridge prose.”
-✓ `A.16` keeps `projection` as a move name for route-bounded partialization; `F.9.1` keeps `projection` as a bridge stance label. If one durable reusable replacement name is needed, recover the value and use that need a name, record the applicable **F.8** decision, and then use **F.18** plus **F.17** when public publication is current; otherwise retain the source expression or local phrase rather than flattening both interpretations into one umbrella rewrite.
+✓ `A.16` keeps `projection` as a move name for route-bounded partialization; `F.9.1` keeps `projection` as a bridge stance label. If one durable reusable replacement name is needed, recover the value and use that need a name, record the applicable **F.8** decision, and use **F.18**. For public, Core-facing or cross-context reuse, check under **F.17 §6** whether the publication or the reader requires a term row. Where a local phrase suffices, keep each meaning clear in its own use.
 
 **Related lexical rules.**
 Apply section 7 **MG-DA** (anchored head nouns; enumeration rule gate; `U.Characteristic` and `CharacteristicSpace` only when one named Characteristic has that enumeration as its declared CSLC scale; collision checks) and section 8 **LEX.Morph** (suffix, prefix, and casing). For the CHR distinction use **CHR:ReferencePlane** and its derived operators **CL^plane** and **Phi_plane**. Identify a policy flag by the policy condition it records. A geometric plane in a domain example takes its meaning from the geometry used there. To distinguish pre-operational and operational states within **ReferencePlane=world**, use **WorldRegime in {prep | live}**.
@@ -180,7 +180,7 @@ Apply section 7 **MG-DA** (anchored head nouns; enumeration rule gate; `U.Charac
 #### E.10:9.7 - Guarded-head cross-reference *(normative lexical caution)*
 When one wording head already carries several FPF-governed local interpretations, lexical cleanup should prefer a **guarded-head note** over silent flattening. The note may record that the head remains risky, name the cited texts or patterns that define or constrain the local interpretations, and point readers to the local canonical interpretation in each cited text.
 
-If cleanup reveals that no admissible existing token can carry the needed meaning, use the local repair pattern for one-off wording. If the change needs one durable reusable name, first recover the value and its kind and record the applicable **F.8** decision, then use **F.18** for the NameCard and **F.17** when public, Core-facing, durable, or cross-local publication is current. Do not invent an ad hoc synonym or let naming settle an unresolved object.
+If cleanup reveals that no admissible existing token can carry the needed meaning, use the local repair pattern for one-off wording. If the change needs one durable reusable name, first recover the value and its kind and record the applicable **F.8** decision, then use **F.18** for the NameCard. For public, Core-facing or cross-context reuse, check any requirement to publish a term row (**F.17 §6**). Otherwise, can readers recover the value, its kind, the governing rule and any naming grounds they need from the designation and reference alone? Do not invent an ad hoc synonym or let naming settle an unresolved object.
 
 This cross-reference is lexical only. It does **not** create a new repair-side definition site, does **not** establish global or cross-local equivalence, and does **not** overrule cited local definitions. It keeps overloaded heads from being normalized into one false global interpretation.
 

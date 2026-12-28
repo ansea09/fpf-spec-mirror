@@ -6,12 +6,12 @@ section_id: "A.1.RI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:11 — SoTA-Echoing"
-line_start: 3644
-line_end: 3657
+line_start: 3653
+line_end: 3666
 dependencies:
   - "A.1"
   - "A.3.3.PI"
@@ -36,7 +36,7 @@ keywords:
 
 **Adapt** the explicit association operation in Bewley et al., [*Simple Online and Realtime Tracking*](https://arxiv.org/abs/1602.00763), §3.3, as a historical computational comparator. It combines predicted states, an association cost and a globally solved assignment for online tracking. The present synthesis keeps subject constraints, ranked selection and the strength of an identifying conclusion separate. SORT's benchmark results do not establish the performance of this general Method, and the finite displacement comparison above is an authored case rather than its image-overlap algorithm.
 
-**Adopt** the relevant lifecycle meanings from the current Linux manuals for [process start time](https://man7.org/linux/man-pages/man5/proc_pid_stat.5.html) and [PID file descriptors](https://man7.org/linux/man-pages/man2/pidfd_open.2.html) in :5.3. They supply a nonspatial continuation case and a direct-use alternative to reconstructing identity from repeated numbers.
+**Adopt** the relevant lifecycle meanings from the current Linux manuals for [process start time](https://man7.org/linux/man-pages/man5/proc_pid_stat.5.html) and [PID file descriptors](https://man7.org/linux/man-pages/man2/pidfd_open.2.html) in §5.3. They supply a nonspatial continuation case and a direct-use alternative to reconstructing identity from repeated numbers. For the effect of the observer’s clock see [Linux 6.12, reporting the start time](https://github.com/torvalds/linux/blob/v6.12/fs/proc/array.c#L554-L556) and [applying the reader’s offset](https://github.com/torvalds/linux/blob/v6.12/include/linux/time_namespace.h#L74-L79).
 
 Reopen the chosen construction when a changed subject or observation model admits a consequential omitted association, an available reference makes reconstruction unnecessary, or a cheaper procedure supplies the distinction needed for use. A new tracking algorithm's practical gains belong to its stated object, data and decision conditions.
 

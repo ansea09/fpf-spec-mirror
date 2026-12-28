@@ -6,12 +6,12 @@ section_id: "F.13:9"
 section_title: "Micro‑examples (illustrative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__010_micro-examples-illustrative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:9 — Micro‑examples (illustrative)"
-line_start: 148482
-line_end: 148516
+line_start: 149432
+line_end: 149466
 dependencies:
   - "F.1"
   - "F.17"
@@ -45,7 +45,7 @@ keywords:
 
 *Illustrative premise:* A local state-space control vocabulary has independently established the same scheme, sense and use for **“control output”** and **“actuation”**. This premise requires source-local recovery in a real application; the words alone are insufficient.
 **Relation:** `aliases("control output" ↔ "actuation")`.
-**Effect:** Keep the distinct expression-bearing cells and one historical read-path. New text uses the locally selected preferred expression **“actuation”**.
+**Effect:** Keep the distinct expression-bearing cells and the link readers need from either expression to the other. New text uses the locally selected preferred expression **“actuation”**.
 
 #### F.13:9.3 - Split of a muddled local sense (Enactment)
 
@@ -57,7 +57,7 @@ Legacy label **“process”** was used to mean both **“collaboration”** and
 #### F.13:9.4 - Merge duplicate comparison rows
 
 Suppose the two Concept-Set rows labelled **“DBaaS”** and **“Database-Service”** display the same named comparison or use, exact entries, independently established relations, losses, basis and receiving-use conclusion. They are duplicate displays; combining them asserts no new sameness among their entries.
-**Relation:** `merges({"DBaaS","Database‑Service"} ⇒ "Database‑Service")`.
+**Relation:** `merges({"DBaaS","Database-Service"} ⇒ "Database-Service")`.
 **Effect.** A reader following an earlier reference to the comparison row under “DBaaS” can find it under “Database-Service” using the retained alias and its effective date. Any proposal to use the two names interchangeably for services themselves requires the meanings and grounds for that separate use.
 
 #### F.13:9.5 - Not a rename: Cross‑context temptation (forbidden)

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
-line_start: 100751
-line_end: 101068
+line_start: 101701
+line_end: 102018
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -65,7 +65,7 @@ When one condition changes, two errors follow. The practitioner may carry a stal
 
 ### C.39.MC:4 - Solution
 
-**What are we still trying to make possible?** Which result do we already have? What would we do next on its strength? What has changed, who can tell, and when could it change the choice? What can we keep, which earlier choice must we reopen, and what can we still find out before the evidence disappears?
+**What are we still trying to make possible?** Which result do we already have? What would we do next on its strength? What has changed, who can tell, and when could it change the answer, the choice or its grounds? What can we keep, which earlier choice must we reopen, and what can we still find out before the evidence disappears?
 
 A Method may be sound, its description too thin to use and the means to carry it out about to change. Ask which of these matters to the next result. The work itself can change the conditions for later steps. Trace those changes back to the choices that produced the Method and forward to the people who will use it. Use [C.39](https://fpf.tools/C.39:4.1) when you need to devise a missing way to get the result. Stop when an existing answer supplies all the recipient needs.
 
@@ -101,11 +101,11 @@ Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and bou
 5. **Observe a result before updating its consequences.** An expectation remains an expectation until the result is obtained or independently supported. Use the patterns governing result and Work/evidence claims when those claims matter. Choosing an action, changing a plan, performing Work, and learning a fact remain separate.
 6. **Reconsider the choice.** After obtaining a result, or before using one that may have gone stale, follow §4.3. Reopen the smallest affected question. Retain results whose grounds still hold. Stop when the receiving use has its result or you have established what prevents it and what would let you resume.
 
-**Did the order itself change what we can now find out?** Work back from the next decision to the first step that could close access to its evidence. Can you move the observation forward, or decide the next step after the observation? Compare the new demands on the participants, including the time for the answer to reach the next chooser (§4.4.1 and [§5.4](https://fpf.tools/C.39.MC:5.4)). If the existing result still serves within its stated conditions, use it. Record that conclusion only if another use needs it.
+**Did the order itself change what we can now find out?** Work back from each required finding or decision to the first step that could close access to its evidence. Can you move the observation forward, or decide the next step after the observation? Compare the new demands on the participants, including the time for the answer to reach the next chooser (§4.4.1 and [§5.4](https://fpf.tools/C.39.MC:5.4)). If the existing result still serves within its stated conditions, use it. Record that conclusion when required or when a later use depends on it.
 
 #### C.39.MC:4.3 - Localize a Situation Change
 
-Compare the new fact with the claims and uses currently being relied on. Check applicability or preconditions; alternatives; constraints or interfaces; resources or capability; assignment, access, permission, or authority; evidence/currentness; expected result, stop, or risk; and the decision-relevant situation boundary. Inspect only positions whose possible change could alter the next result or action.
+Compare the new fact with the claims and uses currently being relied on. Check applicability or preconditions; alternatives; constraints or interfaces; resources or capability; assignment, access, permission, or authority; evidence/currentness; expected result, stop, or risk; and the decision-relevant situation boundary. For the affected work, inspect what could change a required result, its grounds or the action. Carry out any further checks required.
 
 | What changed | What to reopen | What is not changed merely by this observation |
 | --- | --- | --- |
@@ -257,7 +257,7 @@ Suppose checking the restricted evidence consumes a one-time authorisation. A pu
 
 **What can a later change rescue?** A team is selecting measurement methods. Each candidate must fit the allotted time, run on the available equipment and meet the accuracy requirement. The team can inspect candidates today. Tomorrow it may replace any one of these three tests. It will have a fresh result for the replacement alone ([§4.4.1](https://fpf.tools/C.39.MC:4.4.1)).
 
-Two methods take too long. One might still qualify if the team gets more time. For that method, find out whether it passes the other two tests. Suppose the second method also needs equipment the team lacks. You can stop checking it after the second failure. Replacing just one test leaves the other failure.
+Two methods take too long. One might still qualify if the team gets more time. For that method, find out whether it passes the other two tests. Suppose the second method also needs equipment the team lacks. For the eligibility question alone you can stop checking it after the second failure. Replacing just one test leaves the other failure.
 
 **What must we tell the developer?** Here k = 1. Five messages suffice. Report that all three checks passed, name the sole failure or report multiple failures. Suppose any combination of results is possible, the developer has no other evidence of today's results and each check has an easier replacement that all candidates can pass. Today’s verdict separates a pass from any failure. Replacing the sole failed check separates that message from any other failure message. We need all five. If the developer already knows which tests failed, the need to transmit those findings disappears.
 

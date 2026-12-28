@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 74621
-line_end: 74630
+line_start: 75571
+line_end: 75580
 dependencies:
   - "C.26.3"
   - "C.27.RTA"

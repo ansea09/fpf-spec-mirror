@@ -6,12 +6,12 @@ section_id: "E.11:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:3 — Forces"
-line_start: 125727
-line_end: 125740
+line_start: 126677
+line_end: 126690
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -39,7 +39,7 @@ keywords:
 | --- | --- |
 | Project recognizability | Public entry starts from situations engineers recognize, not internal pattern topology. |
 | First value before apparatus | The first useful result or blocker appears before schemas, PatternIDs, quality vocabulary, or exact reliance fields. |
-| Technical precision | The direct pattern, result kind, identity or obtaining basis, and neighboring boundary remain recoverable when they change the choice; ordinary wording need not expose every exact field. |
+| Technical precision | The direct pattern, result kind, identity or obtaining basis, and neighboring boundary remain recoverable when they affect the reader’s choice or the conclusion they need to justify. Ordinary wording need not expose every field. |
 | Low burden | A newcomer should not fill forms or fabricate project values before seeing what the direct pattern can do. |
 | Bounded search | Several entries may remain plausible, so comparison needs a stop and a recoverable wrong-turn return rather than one perfect first guess. |
 | Durable reliance | Only a named later review, replay, audit, automation, or costly decision justifies addressable comparison history. |

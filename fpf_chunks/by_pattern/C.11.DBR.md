@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.DBR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
-line_start: 63713
-line_end: 63907
+line_start: 64659
+line_end: 64853
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -54,7 +54,7 @@ Neither recency nor surprise identifies the affected choice. The missing connect
 | Responsiveness and continuity | Act on a defeated premise while keeping independently supported results usable. |
 | Later evidence and prior reliance | Qualify the new result and recover what the old choice relied on; neither substitutes for the other. |
 | Comparable observations and changing conditions | A changed population, configuration or horizon can alter applicability without contradicting an earlier bounded claim. |
-| Useful uncertainty and inquiry cost | An unresolved cause can coexist with a justified current choice; further inquiry must earn its receiving value. |
+| Useful uncertainty and inquiry cost | An unresolved cause can coexist with a justified current choice; weigh an optional inquiry against what it could add. A required investigation remains due. |
 | Shared reasoning and subject judgement | The common comparison prepares reconsideration; the subject practice supplies materiality, consequences, feasible alternatives and authority. |
 
 ### C.11.DBR:4 - Solution
@@ -79,7 +79,7 @@ Apply the condition that matters to this decision. One established violation wit
 
 For a continuing choice, recompute feasibility or preference with the supported changes carried through **all** the alternatives that depend on them. Compare with the prior requirement or agreed condition for return. If none applies, obtain what the current use requires. Keep a new criterion distinct from the one the original chooser used.
 
-**Before discarding evidence**, consider the revisions the recipient will have to make. Consider the possible courses up to the new decision. Group together those that would leave the recipient with the same information, even if different changes had occurred. Which responses would be acceptable throughout a group? Where the recipient can freely choose one such response for each group, this information suffices. Where none exists for a group, every choice for it can fail. To see what to preserve now or recover in time, compare the conditions that rule out each response. Seek observations that separate the courses into groups with a common response ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)).
+**Before discarding evidence**, consider the revisions the recipient will have to make. Consider the possible courses up to the new decision. Group together those that would leave the recipient with the same information, even if different changes had occurred. Which responses would be acceptable throughout a group? Where the recipient can freely choose one such response for each group, this information suffices. Where none exists for a group, every choice for it can fail. To see what to preserve now or recover in time, compare the conditions that rule out each response. For a guarantee in every case, seek observations that leave each group a common response. When a promise links several responses, test a whole rule against that promise ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)). Preserve any evidence needed for the grounds the recipient must give, even if the same action suffices.
 
 The comparison has three useful outcomes:
 

@@ -6,12 +6,12 @@ section_id: "F.7:9"
 section_title: "Micro-illustrations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__010_micro-illustrations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:9 — Micro-illustrations"
-line_start: 145928
-line_end: 145960
+line_start: 146878
+line_end: 146910
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -39,7 +39,7 @@ keywords:
 
 ### F.7:9 - Micro-illustrations
 
-> The examples show table shapes. To use a row for a particular comparison, supply evidence for each positive relation.
+> The examples show table shapes. To use a row for a particular comparison, recover the source entries and give grounds for each relation you claim holds or fails.
 
 
 
@@ -68,5 +68,5 @@ Can the service owner use the monitoring report to accept this hour of service? 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Prevent homonym collapse | BPMN workflow graph; PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Design structure, occurrence, and trajectory are different subjects | F.0.1, F.3, and direct source passages | Keep distinct unless a later question establishes a specific relation. |
+| Prevent homonym collapse | BPMN workflow graph; PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Design structure, occurrence, and trajectory are different subjects | F.0.1, F.3, and direct source passages | Keep distinct. A later claim about their relation needs its own grounds. |
 

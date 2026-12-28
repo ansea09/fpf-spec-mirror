@@ -6,12 +6,12 @@ section_id: "C.40.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:4 — Solution"
-line_start: 105868
-line_end: 105953
+line_start: 106818
+line_end: 106903
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -48,7 +48,7 @@ If a credible change indicates a possible protection breach, follow the existing
 
 #### C.40.RQ:4.2 - Establish the affected use, not just a connection
 
-Work in both directions. From the changed condition, follow what it made possible. From the recipient’s action, recover what it needs. Include previous exclusions. Removing a restriction can bring back an alternative that never appeared in the final comparison. Could it now change the choice or the reason given for it?
+Work in both directions. From the changed condition, follow what it made possible. From the recipient’s conclusion or action, recover what it requires. Include previous exclusions. Removing a restriction can bring back an alternative that never appeared in the final comparison. Could it now change a finding, the choice or the grounds for either?
 
 At which step did the earlier search stop? Recover what prevented the next step. Apply all the changes together. If a sufficient reason for rejection remains, you can still exclude that option for this use. Otherwise return to the first unsettled question, including checks the earlier rejection spared you ([STR.2 §4.2](https://fpf.tools/STR.2:4.2)). If the restriction prevented the construction of alternatives, repeat the affected part of the search with the newly available means ([C.40.OCN §4.4](https://fpf.tools/C.40.OCN:4.4)). Reconsider what the earlier choice depended on, including which comparisons it left open (§5.1).
 
@@ -104,7 +104,7 @@ Close each bounded question once the inspected use has an answer or a specific o
 
 **Could we notice the next change?** Start from the last decision that could still be revised. Allow time to respond, interpret the indication and obtain it. Find who has access early enough. What would that person observe if the premise failed? Could the failure itself silence the indication? If so, look for an independent source, arrange a check when the indication is overdue or limit reliance to what remains justified without it ([C.44 §4.3](https://fpf.tools/C.44:4.3)). Check who can act, who has agreed to watch and what that costs. A missed observation matters now if continued reliance required it. See §5.3.
 
-Use [G.11](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for source currentness, decay, scoped refresh planning, or reporting. It does not decide the new domain result or replace the opportunity judgement. If the guidance itself fails across applications, return the bounded failure to its maintainer; a changed fact about one subject normally changes only that application.
+Use [G.11](https://fpf.tools/G.11) for source currentness, decay, scoped refresh planning, or reporting. It does not decide the new domain result or replace the opportunity judgement. If the guidance itself fails across applications, return the bounded failure to its maintainer; a changed fact about one subject normally changes only that application.
 
 **Recognition and assurance.** A usable update shows the changed premise, the inspected dependence, the current scope, and the next use or gap. Assurance requires support for the observation and subject result relied on, and for the authority needed by the receiving use. A recent date or a complete-looking trace does not establish any of them.
 

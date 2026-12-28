@@ -6,12 +6,12 @@ section_id: "F.0.1:4"
 section_title: "Solution — recover locally, strengthen only for use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__005_solution-recover-locally-strengthen-only-for-use.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:4 — Solution — recover locally, strengthen only for use"
-line_start: 143007
-line_end: 143070
+line_start: 143957
+line_end: 144020
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -37,7 +37,7 @@ keywords:
 2. **Identify the source.** Give the exact source and edition. A discipline or shelf label is not enough.
 3. **Locate the passage.** Point to the claim, definition, example, rule, or other passage used.
 4. **Find and test the readings.** If the meaning is uncertain, [find the action or relation in the source](https://fpf.tools/F.2:6.1). What could occupy the expression’s place in it? Recover [who or what can play that part](https://fpf.tools/F.3:6.2), when and under what conditions. Does the passage describe what happens, what can happen or what someone must do? Substitute each plausible reading in the passages that rely on it, including any exceptions. For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For an independent reading, establish what the reader inferred and what help they received.
-5. **Return the meaning to the question.** If the reader asked what the expression means here, give the supported reading. Where several survive, carry them to the decision or name what would distinguish them. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
+5. **Return the meaning to the question.** If the reader asked what the expression means here, give the supported reading. Where several survive, give any conclusion they all support. State what still depends on the reading and what would distinguish the alternatives. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
 
 The source, edition, expression, passage, and plain meaning are the ordinary minimum. A brief scoped heading may keep an already established source in view; repeated source tags are unnecessary when the reading remains unambiguous.
 
@@ -51,9 +51,9 @@ When a source fixes a designed-versus-performed distinction or another time stan
 
 #### F.0.1:4.3 - Relate different local meanings only when the relation is current
 
-A shared label, close paraphrase, common superclass, table row, embedding score, or family membership does not establish identity or another relation. First recover each source-local meaning separately. A change of wording alone can concern designation. Compare the interpreted claims even within one source. Use F.9 for a proposed correspondence between two F.17 cells.
+A shared label, close paraphrase, common superclass, table row, embedding score, or family membership does not establish identity or another relation. First recover each source-local meaning separately. A change of wording alone can concern designation. Compare the interpreted claims even within one source. If the question requires an exact correspondence and the cells differ in their ReferenceScheme or LocalSenseClaim, test it with F.9. Two designations under the same scheme and sense claim need no such relation.
 
-The F.9 result states which two cells are related, what kind of relation obtains, how its endpoints are oriented, and what relation profile makes it true. When a receiving use is current, state a separate C.2.1 claim: what action is proposed, in which direction, under which correspondence rule, how much loss it tolerates, and whether the Bridge is suitable for that use. Changing this use claim does not change the Bridge. Neither the relation nor the claim by itself permits translation, substitution, or row membership, establishes reliance or authorization, or shows that the action occurred. A chain alone does not establish a direct relation between its endpoints.
+F.9 can leave the relation open or rule it out. For an established relation, identify the two cells, the kind of relation, the orientation of its endpoints and the profile under which it holds. When a receiving use is current, state a separate C.2.1 claim: what action is proposed, in which direction, under which correspondence rule, how much loss it tolerates, and whether the Bridge is suitable for that use. Changing this use claim does not change the Bridge. Neither the relation nor the claim by itself permits translation, substitution, or row membership, establishes reliance or authorization, or shows that the action occurred. A chain alone does not establish a direct relation between its endpoints.
 
 #### F.0.1:4.4 - Recover old Context-shaped artifacts only for a current reliance
 
@@ -85,7 +85,7 @@ When a current claim or action relies on it, recover only the values that use ne
 #### F.0.1:4.7 - Readable reasoning moves
 
 - **Local reading.** “This source passage uses *t* to mean *m*.”
-- **Durable address.** “This receiver will reuse that reading, so record it as an F.17 cell under the effective source scheme.”
+- **Durable address.** “This receiver needs to cite that exact reading independently of the text around it. Give it an F.17 cell under the effective source scheme.”
 - **Basis.** “This exact source episteme supports the cell through a current `LocalSenseBasisRelation`.”
 - **Cross-source relation.** “The two recovered cells stand in this stated F.9 relation under this relation profile.” When a receiving use is current: “A separate C.2.1 claim says whether that Bridge is suitable for this action, direction, correspondence rule, and tolerated loss.”
 - **No transitive shortcut.** Two established relations through an intermediate meaning do not establish a direct third relation.

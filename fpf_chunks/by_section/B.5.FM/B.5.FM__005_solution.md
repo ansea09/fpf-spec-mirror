@@ -6,12 +6,12 @@ section_id: "B.5.FM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:4 — Solution"
-line_start: 53930
-line_end: 54015
+line_start: 54876
+line_end: 54961
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -54,7 +54,7 @@ If the configurations are given implicitly, even writing that table may be prohi
 
 ##### B.5.FM:4.2.1 - Let a conceptual scheme expose a useful question
 
-Start from what the account is meant to enable, even when the question is provisional: prepare a workshop, interpret an effect or improve a construction. Choose a small, understood conceptual scheme whose relations could reveal a consequential distinction. Here a scheme means related concepts and the inferences their relations permit. For example, connecting a learner's attempt, what an instructor can observe and the feedback required can expose a question that a seating plan leaves unanswered.
+Start from what the account is meant to enable, even when the question is provisional: prepare a workshop, interpret an effect or improve a construction. Pick one result you want to obtain or explain. What familiar relation could account for it or rule it out? Start with a small conceptual scheme that supplies such a relation, the concepts it connects and an inference it permits. For example, connecting a learner's attempt, what an instructor can observe and the feedback required can expose a question that a seating plan leaves unanswered.
 
 State the possible contribution before expanding the account. Recover the selected relation's participants, conditions and a consequence; B.5.TU helps if that theoretical contribution is unfamiliar. Use B.5.4 to construct its tentative correspondence to the case. Keep what the source account says distinguishable from what the scheme suggests adding. A sketch or ordinary question can carry the correspondence.
 
@@ -106,7 +106,7 @@ When a discrepancy has several possible explanations, retain those possibilities
 
 #### B.5.FM:4.6 - Apply the result and choose the continuation
 
-Return to the choice while it is still open. Which assumption in the calculation could the proposal itself invalidate? Follow its consequences back to the planner (C.43 §4.1.1). When availability matters throughout the work, compare cumulative use by each time with initial stock and usable arrivals by then. A final balance can hide an earlier shortfall.
+Return to the choice while it is still open. Which assumption in the calculation could the proposal itself invalidate? Follow its consequences back to the planner (C.43 §4.1.1). For a stock, compare cumulative withdrawals and losses by each time with initial stock and usable arrivals by then, including returns that can be used again. Check the order when events share a recorded time. A final balance can hide an earlier shortfall.
 
-If an inference remains open, ask for the missing contribution by the decision it could change (A.15.9). Keep the assumptions and reasons for the model choice when others will revise it (C.39, C.36.RP).
+If an inference remains open, tell the specialist which conclusion, explanation or decision needs the missing contribution (A.15.9). Keep the assumptions and reasons for the model choice when others will revise it (C.39, C.36.RP).
 

@@ -6,12 +6,12 @@ section_id: "C.40.OI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:5 — Archetypal Grounding"
-line_start: 104250
-line_end: 104287
+line_start: 105200
+line_end: 105237
 dependencies:
   - "A.15.9"
   - "B.5.PI"

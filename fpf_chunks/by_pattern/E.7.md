@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.7.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
-line_start: 119051
-line_end: 119185
+line_start: 120001
+line_end: 120135
 dependencies:
   - "E.6"
 keywords:
@@ -77,7 +77,7 @@ When a working noun has several senses, ask which property the decision depends 
 
 **When the claim concerns a different unit, show what carries over.** What did the observer count? What does the reader want to know about the objects those observations concern? Keep the observations fixed. Try grouping them in different ways that the evidence permits. Can you change the quantity? Can you also change the answer to the reader’s question? Different counts can support the same conclusion.
 
-**Show how to choose the next observation.** If the claim is still open, try to make it false. What would have to be true in **every** case that defeats it? Look for an observation that could rule out that common feature. If you cannot find one, take two cases that give opposite answers. What trace would distinguish them? Try each result the observation might give. Could the claim still be true in one case and false in another? If so, that result would leave the decision open ([C.2.6:4.1.1](https://fpf.tools/C.2.6:4.1.1)).
+**Show how to choose the next observation.** If the claim is still open, try to make it false. What would have to be true in **every** case that defeats it? Look for an observation that could rule out that common feature. If you cannot find one, take two cases that give opposite answers. What trace would distinguish them? Try each result the observation might give. Could the claim still be true in one case and false in another? If so, that result would leave the claim open. An agreed rule for acting under uncertainty may still settle the action (E.5.4 §4). To see what another observation could settle, compare the remaining cases ([C.2.6:4.1.1](https://fpf.tools/C.2.6:4.1.1)).
 
 A bound can settle a decision while leaving the exact value open. Ask which bounds would suffice. Show which observations would establish it and what their other outcomes would leave open. See the comparison in §5.
 

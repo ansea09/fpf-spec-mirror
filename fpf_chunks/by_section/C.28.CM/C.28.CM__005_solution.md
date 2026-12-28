@@ -6,12 +6,12 @@ section_id: "C.28.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:4 — Solution"
-line_start: 76493
-line_end: 76661
+line_start: 77443
+line_end: 77611
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -46,13 +46,13 @@ What difference in outcome, action or evidence could change the answer? Choose v
 
 Distinguish an event or quantity from its record when that could affect the inference. Trace how the event could produce the record, how the record could change without the event changing, and how the case came to be included. Which records depend on the same occurrence or the same observation of it? Recover the [measurement process](https://fpf.tools/C.16) where needed (§§5.1–2).
 
-When the question concerns a whole, work back from its outcome to the activities, handoffs or physical interactions that produce it. Hold the proposed change to the whole fixed and vary how its parts realize it. Does it matter which arrangement we use? If the consequences straddle a threshold we must meet, specify an arrangement that meets it or leave the guarantee open. For a question about the average, establish how often each arrangement will apply or bound the answer across possible mixtures. If all permissible arrangements lie on the same side of the threshold, the coarser description can settle that question. Explaining what actually happened can still require identifying the arrangement in use (C.28 §4.6). See §5.1 for the effect of assigning the same additional capacity to different parts of the work.
+When the question concerns a whole, work back from its outcome to the activities, handoffs or physical interactions that produce it. Hold the proposed change to the whole fixed and vary how its parts realize it. Does it matter which arrangement we use? One permissible arrangement that misses the threshold defeats a guarantee across all arrangements. If you can choose, which arrangement can you secure in time that meets it? Where the bounds alone straddle the threshold, check which outcomes are possible. For a question about the average, establish how often each arrangement will apply or bound the answer across possible mixtures. If all permissible arrangements lie on the same side of the threshold, the coarser description can settle that question. Explaining what actually happened can still require identifying the arrangement in use (C.28 §4.6). See §5.1 for the effect of assigning the same additional capacity to different parts of the work.
 
 #### C.28.CM:4.3 - Propose mechanisms and serious alternatives
 
 For each consequential relation, explain how changing a proposed cause could change its effect under the relevant conditions. Use the process arrangement, physical law, subject theory, observations or qualified source that supports that proposal. Mark a conjecture as such. A chronological sequence can suggest a mechanism while leaving common causes unresolved.
 
-**Where can a rival explanation come from?** Work back along the path from the recorded outcome to the proposed cause. At each step try to keep the observation while removing the dependence. What else could supply the same input? What could change the record while leaving the event unchanged? Follow the reason for selecting the action. Could it affect the outcome even without that action? Keep the alternatives the subject permits, including combinations. Compare their consequences for the same intervention, population and time. If the same observation still fits both accounts, [design a test of the disputed link](https://fpf.tools/C.28.CM:4.6).
+**Where can a rival explanation come from?** Work back along the path from the recorded outcome to the proposed cause. At each step try to keep the observation while removing the dependence. What else could supply the same input? What could change the record while leaving the event unchanged? Follow the reason for selecting the action. Could it affect the outcome even without that action? Keep the alternatives the subject permits, including combinations. Compare their consequences for the same intervention, population and time. If both accounts still fit and the distinction matters, look for evidence that separates them or [design a test of the disputed link](https://fpf.tools/C.28.CM:4.6).
 
 A directed arrow X → Y represents a proposed direct causal influence in the chosen model. “Direct” is relative to the variables retained. Explain a consequential omitted influence as carefully as an included one: excluding it may be what makes the answer follow.
 
@@ -139,7 +139,7 @@ Revise only as far as the finding warrants. Preserve a valid observation when it
 
 Start with a change to one fact about the past. What else would that change? Include records that will arrive later. If a total would give the change away, try varying the contributions together while keeping that total fixed. Check whether each account is possible under the mechanisms and evidence. To establish a definite answer, check that it holds across the whole range of accounts that fit. First establish that at least one does.
 
-**Can a later investigation recover the difference?** Compare all the histories that fit what survives. If the question has changed, reopen distinctions you could ignore before. If the histories agree on the answer, you need no new observation. Otherwise take two that disagree and trace the difference forward. Where else could it have left a trace? Look outside the changed system too. Who might still have a specimen, a record or an independent observation? Check what each would establish about this occasion (§5.2).
+**Can a later investigation recover the difference?** Compare all the histories that fit what survives. If the question has changed, reopen distinctions you could ignore before. If none fit, revisit the premises. If the surviving histories agree, that settles the question. Carry out any separately required observation. If the histories still disagree, take two that give different answers and trace the difference forward. Where else could it have left a trace? Look outside the changed system too. Who might still have a specimen, a record or an independent observation? Check what each would establish about this occasion (§5.2).
 
 **When can we show that waiting would lose the answer?** Check what each later investigation can reach. Suppose the two histories leave identical records and everything you can still examine in the same state. What tests can you perform? What can each test show, and in what state can it leave the system? Suppose you can establish from the mechanisms that the available tests depend only on the current state. Suppose also that this state and the test determine which readings are possible and, for each reading, which states can follow.
 

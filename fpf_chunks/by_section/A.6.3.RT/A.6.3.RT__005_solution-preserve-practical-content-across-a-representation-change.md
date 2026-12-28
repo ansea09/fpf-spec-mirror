@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:4"
 section_title: "Solution — preserve practical content across a representation change"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__005_solution-preserve-practical-content-across-a-representation-change.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:4 — Solution — preserve practical content across a representation change"
-line_start: 21622
-line_end: 21822
+line_start: 22372
+line_end: 22572
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -244,7 +244,7 @@ Reopen the affected account when source content, endpoint identity, recovery ass
 | Problem formulation or abductive prompt, candidate, or selection | Use B.5.2.0 for the prompt and B.5.2 for the abductive loop. |
 | Performed Work, a work plan, or authority to act | Use the applicable A.15 pattern for performed Work or a work plan. For an authority-looking claim, select the matching `A6-AW-*` row in A.6.B §4.5 and its direct subject pattern. An RT note or construction supplies neither the Work nor the plan and grants no authority to act. |
 | Evidence or assurance force | Keep RT for preservation/loss and use A.10 or B.3 for that claim. |
-| Temporal or dynamics claim | Use C.27 or A.3.3 for the claim made. |
+| Temporal or dynamics claim | Use C.27.TA for the temporal property, C.27 for what it warrants and A.3.3 for a model of change. |
 | Transformation-flow graph/path, step-validity, or gate-decision claim | Use E.18, A.20, or A.21 respectively. |
 | A contested mathematical lens | Keep RT for the representation transition and use C.29 only for adequacy of that lens. |
 

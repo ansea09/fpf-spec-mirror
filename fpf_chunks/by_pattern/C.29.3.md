@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.3 — Computational Realization"
-line_start: 79601
-line_end: 79965
+line_start: 80551
+line_end: 80915
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -32,7 +32,7 @@ keywords:
 
 Start with the result the arrangement must deliver. For an input or history covered by the order, explain how the system is prepared, which actions perform the computation and how its result is read. Compare that result with what the recipient needs. An operating law can establish the comparison over its whole range. A particular input can expose a failure, such as a command outside the interface's range.
 
-The first result is a realization design under stated conditions, an interpreted result from an execution, or a failed connection with a proposed correction. The method helps construct and use that connection. The engineering of a circuit, controller, physical apparatus or administrative arrangement supplies the mechanisms that perform the computation.
+The first result is a realization design under stated conditions, an interpreted result from an execution, or a connection that failed or remains open, with what would repair or establish it if needed. The method helps construct and use that connection. The engineering of a circuit, controller, physical apparatus or administrative arrangement supplies the mechanisms that perform the computation.
 
 The reader should understand the intended computation and be able to obtain explanations of the system's operations. The examples supply their arithmetic, elementary electrical account and card rules. More demanding uses need the corresponding knowledge of hardware, numerical methods, physical models or concurrent operation.
 
@@ -83,7 +83,7 @@ Which inputs are admitted? What must the receiver obtain from them?
 * For continued interaction, which property must hold across histories? Check whether the requirement applies at completion or at every intermediate state (§5.3).
 * For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. In learning or control, what accuracy does the next decision need?
 
-Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Choose additional tests by what they could change (C.11.DUA).
+Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Carry out any required checks. For an optional test, compare what it could add to the finding, its grounds or the decision with its cost and delay (C.11.DUA §4.2).
 
 #### C.29.3:4.2 - Construct input preparation
 
@@ -106,19 +106,19 @@ Which circuit, interaction or procedure leaves the state needed next (A.3.3, A.6
 
 Issue increment `x` from A, learn the exact sum `r` required from the two increments (one of the targets in R), then add an increment from B. Suppose the sets are finite, R nonempty and each target possible after any first command and every pair of commands executable (C.29.2 §4.3.1 for optional increments). The last step turns “can I hit r?” into “is `r − x` in B?” Keep x only if the answer is yes throughout R. A refusal gives a missed target. A survivor works by commanding the remainder. No survivor means no guarantee. If the first action affects B, use the B that x actually leaves.
 
-Allow one indexed lookup per pair. With integers and fixed B the full interval L through U, intersect A with `[max(R) − U, min(R) − L]`. The bounds come from the largest and smallest targets (§5.1).
+With a membership index for B, allow one lookup per first command and target tested together. Include the cost of building the index if needed. With integers and fixed B the full interval L through U, intersect A with `[max(R) − U, min(R) − L]`. The bounds come from the largest and smallest targets (§5.1).
 
 **What must reach the participant issuing the second command?** Suppose the final sum must be exact. The effect of the first command may still be uncertain. In each case find what it will have contributed by the required finish, even if some of it comes after the second command. Assume that contribution is independent of the second choice, the effects add and the second increment is applied exactly once. Subtract the contribution from the required sum **in that case**. Cases requiring different remainders need to be distinguishable in time. If the remainder is the same, and the performer can issue and complete it in every case, that one increment gives the required sum. We can therefore sometimes leave **both** the total requested and the first contribution uncertain. For a tolerance, [look for a common increment](https://fpf.tools/B.5.MPC.IC:4.4) in the ranges of remainders. If one command sets a value, check which earlier effects it replaces. If the device can do either, [who selects the command, and what must the signal carry](https://fpf.tools/B.5.MPC.IC:4.3)?
 
 **Does the order matter?** If you can change the order, repeat the test with the commands available at each decision in the new order. Even when completed additions commute, an early commitment must leave every required remainder attainable. If the report identifies the required remainder, issue that one. Otherwise check for a single feasible command that works in every case still possible on that report. If no first command leaves every required remainder attainable, could you learn the target earlier or change the operations available at either step (§5.1)?
 
-**Who can issue the command?** Does an instruction name an amount or commit specific units? For indivisible lots, find who can identify and reserve the actual lots in time. If someone else could act on a request for the amount, check what they can tell apart then and their authority to choose. Delegating the same choice leaves an impossibility intact if it changes neither the available information nor what can be done in time. To credit execution, trace what actually moved (§5.4).
+**Who can issue the command?** Does an instruction name an amount or commit specific units? For indivisible lots, find who can identify and reserve the actual lots in time. If someone else could act on a request for the amount, check what they can tell apart then and their authority to choose (§5.4). Delegating the same choice leaves an impossibility intact if it changes neither the available information nor what can be done in time. To credit execution, trace what actually moved (§4.7).
 
 #### C.29.3:4.4 - Construct result interpretation
 
 **Construct the readout.** Express the available indication in terms of the prepared inputs, the system’s operation and the time of observation. Now express the requested answer through that indication. If the indication equals a known nonzero multiple of the answer plus a known offset, subtract the offset and divide by the multiplier. Divide the indication’s absolute error bound by the multiplier’s magnitude too. An uncertain multiplier or offset requires the range of answers compatible with them together ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)).
 
-If several outcomes still look alike, keep what follows across them all. With one claim per unit in use, subtract the number of claims reserved or awaiting release from all outstanding claims to obtain current usage. Without that adjustment, the total gives an upper bound. Receipt of a command leaves completion open unless the mechanism connects the two. Account for loading, resolution, disturbance and dependence among readings (C.16).
+If several outcomes still look alike, keep what follows across them all. Suppose each unit in use has one distinct claim and every other outstanding claim is reserved or awaiting release. Subtract those other claims from all outstanding claims at the same instant to obtain current usage. Without that adjustment, the total gives an upper bound. Receipt of a command leaves completion open unless the mechanism connects the two. Account for loading, resolution, disturbance and dependence among readings (C.16).
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 
@@ -294,7 +294,7 @@ Apply the checks to the realization and use. Their answers can remain in the wor
 | CC-C29.3.4 - Interpretation | The obtainable state or indication and the relation that turns it into the result used. |
 | CC-C29.3.5 - Scope of comparison | The comparison of preparation, operation and readout has grounds for the claimed inputs or histories. A case can expose an uncertain connection. A claim about completed operation has evidence for the particular work. |
 | CC-C29.3.6 - Changed conditions | Which preparation, execution or interpretation must be reconsidered when range, timing, ordering or uncertainty changes. |
-| CC-C29.3.7 - Usable outcome | A sufficient realization or interpreted consequence, or a named incompatibility with the next repair. The strength of the claim matches its grounds. |
+| CC-C29.3.7 - Usable outcome | A sufficient realization or interpreted consequence, a demonstrated incompatibility or an open connection. State what would repair or establish the connection if needed. The strength of the claim matches its grounds. |
 
 ### C.29.3:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -305,7 +305,7 @@ Apply the checks to the realization and use. Their answers can remain in the wor
 | Read the carrier by its familiar scale | The circuit's physical average uses a different decoding from its inputs. | Derive and use the receiving scale. |
 | Infer exact occupancy from unavailable cards | Some assigned cards are outside during reservation or return. | Use the four-state account or retain the upper bound. |
 | Treat one successful run as every required run | An untested endpoint or interleaving can change the result. | Supply the argument or evidence that covers the declared use. |
-| Require a new trial for an adequate conditional design | The trial may leave the design decision unchanged. | Finish with the sufficient conditional consequence; obtain further information when its use warrants it. |
+| Require a trial just to justify an already adequate conditional design | Its stated conditions already support that conclusion. | Return the conditional result. Complete any separately required trial. Weigh optional testing against its contribution and cost (C.11.DUA §4.2). |
 
 ### C.29.3:9 - Consequences
 
@@ -377,7 +377,7 @@ Reconsider the realization when a required input, observation relation, executio
 | A.6.1 - U.Mechanism | Supplies operation-declaration and realization semantics when those relations are asserted. |
 | A.6.3.RT - Representation Transition | Helps change the representation of preparation, operations and readout under the conventions chosen for that use while preserving the content needed for use. |
 | C.16 - Measurement and Metrics Characterization | Supplies the measurement relation and the interpretation limits of a physical indication. |
-| C.11.DUA - Make Advice and Evidence Demands Worth Their Burden | Selects further assurance or information by the receiving decision and its cost. |
+| C.11.DUA - Make Advice and Evidence Demands Worth Their Burden | Distinguishes required checks from optional inquiry and weighs what further work adds to the finding or decision against its burden. |
 
 ### C.29.3:End
 

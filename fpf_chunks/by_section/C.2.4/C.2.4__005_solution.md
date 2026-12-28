@@ -6,12 +6,12 @@ section_id: "C.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:4 — Solution"
-line_start: 59660
-line_end: 59714
+line_start: 60606
+line_end: 60660
 dependencies:
   - "A.13"
   - "A.15"
@@ -64,7 +64,7 @@ Use an adequate direct condition as it stands. For a comparison, chart or thresh
 
 Writing can help obtain the meaning that will later be assessed. Put the cue or earlier wording beside a proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
 
-Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; use a separate history account only when that history changes the next use.
+Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; give a separate history when asked for it or when the next use depends on it.
 
 When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. A changed receiving requirement can make the earlier reading inapplicable even when the assessed episteme is unchanged. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
 

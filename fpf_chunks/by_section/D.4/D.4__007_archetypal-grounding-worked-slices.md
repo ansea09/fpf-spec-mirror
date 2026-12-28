@@ -6,12 +6,12 @@ section_id: "D.4:4"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__007_archetypal-grounding-worked-slices.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:4 — Archetypal Grounding (Worked Slices)"
-line_start: 112898
-line_end: 112958
+line_start: 113848
+line_end: 113908
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -83,9 +83,9 @@ To reuse a recommendation (§2.1), check whether its grounds still hold. To act 
 
 #### D.4:4.2 - Keep a useful decision when a stronger claim is unavailable
 
-**When is more precision worth obtaining?** Under §2.1, step 4, ask whether a more precise answer could change the decision under the value judgements the parties accept. For example, suppose the parties agree on how to value the consequences of a reversible change relative to continuing as before. Both options are feasible and meet the applicable constraints. The parties put the net gain from the change between 2 and 4 units in every scenario under consideration. All affected interests have been taken into account on those agreed terms.
+**When is more precision worth obtaining?** Under §2.1, step 4, establish what must be checked. What could more precision add to the choice under the accepted value judgements, its justification or another required finding? For example, suppose the parties agree on how to value the consequences of a reversible change relative to continuing as before. Both options are feasible and meet the applicable constraints. The parties put the net gain from the change between 2 and 4 units in every scenario under consideration. All affected interests have been taken into account on those agreed terms.
 
-Even the lowest gain favours the change. A proposed study would narrow that interval at a cost of 5 of the same units. Every answer the study could give would leave the choice unchanged. The parties can decide now and save the 5 units. Use C.11.DUA to consider what else the study could contribute if another decision depends on it.
+Even the lowest gain favours the change. A proposed study would narrow that interval at a cost of 5 of the same units. Every answer the study could give would leave the choice unchanged. If the study is optional and serves only this choice, the parties can decide now and save the 5 units. For another use, compare the attainable contribution with the full cost under C.11.DUA.
 
 A newly identified consequence might reverse the preference. Another use might call for a precise estimate of the effect. In either case, identify what the earlier comparison leaves open, whose interests are affected and which inquiry could settle the new question.
 
@@ -93,5 +93,5 @@ A newly identified consequence might reverse the preference. Another use might c
 
 On a shift with immediate support, the team would reply straight away. It must still give the clerk the subject for the log. On the other shifts, the team would answer the following morning as before, but only the team and the requester would know the subject. Suppose these are the only possibilities. The direct line to the right team improves service in both. The reason to prefer it changes from speed to privacy (§2.1.1).
 
-Either of two teams could be on duty for the shift. A call sent to the wrong team loses a day. The office can prepare both lines and use a duty roster to connect the right one before the first request. Assume this preparation affects neither the response time nor who learns the subject. The roster need not say whether immediate support is available. If it could arrive too late and either team might then be on duty, neither connection would guarantee an improvement. Keeping the old service on those days can prevent a loss but gives no improvement then. To promise an improvement for every request, secure the duty information earlier or find a way for the team on duty to take calls without the office having to identify it. **Would we still recommend the direct line?** Take two equally urgent requests, one on a shift with immediate support, the other on a shift without it. Suppose the batch gives them equal waits. With the roster in hand the office connects both to the right team. One now gets an immediate reply and the other still waits overnight. If the parties also value equality of waiting times, the new rule loses on that ground even if no rule forbids the difference. The two improvements considered separately no longer settle the recommendation (§2.1.1).
+Either of two teams could be on duty for the shift. A call sent to the wrong team loses a day. The office can prepare both lines and use a duty roster to connect the right one before the first request. Assume this preparation affects neither the response time nor who learns the subject. The roster need not say whether immediate support is available. If the roster could arrive too late and the office could not otherwise tell which team is on duty by the time it must connect the line, neither connection would guarantee an improvement. Keeping the old service on those days can prevent a loss but gives no improvement then. To promise an improvement for every request, secure the duty information earlier or find a way for the team on duty to take calls without the office having to identify it. **Would we still recommend the direct line?** Take two equally urgent requests, one on a shift with immediate support, the other on a shift without it. Suppose the batch gives them equal waits. With the roster in hand the office connects both to the right team. One now gets an immediate reply and the other still waits overnight. If the parties also value equality of waiting times, the new rule loses on that ground even if no rule forbids the difference. The two improvements considered separately no longer settle the recommendation (§2.1.1).
 

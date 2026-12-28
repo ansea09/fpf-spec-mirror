@@ -6,12 +6,12 @@ section_id: "C.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:4 — Solution"
-line_start: 64616
-line_end: 64695
+line_start: 65562
+line_end: 65641
 dependencies:
   - "A.1"
   - "A.14"
@@ -57,7 +57,7 @@ Use the portion profile of `slice` when the receiving work needs to inspect a `P
 
 `Γ_m.slice(y, portionBoundary)` is optional shorthand for that account. Its second argument identifies the delimiting rule; it is not the aspect profile's facet argument. The result describes x and its already established PortionOf relation. For `ProperPortionOf`, also check `0 < μ(x) < μ(y)` under A.14:5.1; additivity alone does not establish it. For a joined portion, apply A.14's disjointness and admitted-join conditions before adding measures. A boundary, unit or measure change reopens the affected account; the direct identity rule decides whether the portion or whole continues.
 
-**What can measurements of the parts establish about the whole?** First recover how the characteristic of the whole depends on its construction (C.16).
+**What can measurements of the parts establish about the whole?** First recover how the characteristic of the whole depends on its construction (C.16). Measurements can constrain it even when no PortionOf claim is needed.
 
 * For an additive total, put measurements on a common basis and match the portion boundaries. Each contribution must enter once. For two overlapping portions their sum counts the intersection twice. Where the portions and their intersection and union admit the same additive measure, subtract the intersection once to obtain the measure of the union. Account for any remainder before claiming the total.
 * For a limit that must hold everywhere throughout an interval, one established violation in scope rules out compliance. To establish compliance, bound the characteristic throughout the uncovered region and times as well. Include measurement uncertainty in both inferences.

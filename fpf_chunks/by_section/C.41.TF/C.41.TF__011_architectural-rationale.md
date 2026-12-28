@@ -6,12 +6,12 @@ section_id: "C.41.TF:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__011_architectural-rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:10 — Architectural Rationale"
-line_start: 107531
-line_end: 107536
+line_start: 108481
+line_end: 108486
 dependencies:
   - "C.37"
   - "C.41"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.PFR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
-line_start: 70531
-line_end: 70935
+line_start: 71477
+line_end: 71881
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -53,7 +53,7 @@ Once such a governor exists, the applicability relation can connect its selected
 
 **Use another pattern when.** Use `C.22.2` when the current object is a problem-side card, signal, hypothesis, forecast, scenario, anticipated-condition claim, or reviewable formulation rather than an actual PFR.
 
-Use `C.27` when a rate, rhythm, recovery, or regime claim is being used to change action, `C.28` when causal support is at issue, or the direct forecast, scenario, counterfactual, or anticipated-condition governor when that claim is current.
+Use `C.27` when a rate, rhythm, recovery, or regime claim matters to an explanation or a choice, `C.28` when causal support is at issue, or the direct forecast, scenario, counterfactual, or anticipated-condition governor when that claim is current.
 
 Use the selected A.19 comparison, `G.4` acceptance, state, gate, or measurement pattern when the current question is how to evaluate or support the adverse predicate.
 
@@ -130,7 +130,7 @@ It ceases when the criterion is withdrawn or replaced for that use, the entity o
 
 A new description or medium leaves the occurrence intact if the same predicate still applies. Two predicates may agree on all current assignments and differ on a permitted reassignment. Assessment windows, evidence-relevance intervals, description editions, claim-currentness windows, and adverse-truth intervals remain with their own claims and relations.
 
-A semantic predicate change selects a different predicate participant; it is not an edition-only repair. If the new predicate replaces the old predicate for the same use and the old applicability therefore ceases, the old applicability occurrence ends and a new occurrence begins only if the new predicate applies. The PFR dependent on the old occurrence can then end, and another PFR can begin under the new occurrence when adverse truth obtains.
+A semantic predicate change selects a different predicate participant; it is not an edition-only repair. If the new predicate replaces the old predicate for the same use and the old applicability therefore ceases, the old applicability occurrence ends and a new occurrence begins only if the new predicate applies. Any PFR still obtaining under the old criterion ends when its applicability ceases, and another PFR can begin under the new occurrence when adverse truth obtains.
 
 If both predicates remain applicable, two applicability occurrences may coexist; a new criterion description alone does not prove replacement or cessation.
 
@@ -194,7 +194,7 @@ This is a derivation from one participant, not a consistency check between copie
 
 The selected direct consumer identifies the input through the declared assignment or projection and supplies the comparator and admissibility rules. The actual value determines which side of the criterion obtains. An evaluation supplies grounds for a claim about that value or about the comparison.
 
-To establish the side of the criterion from incomplete evidence, first establish the condition, the applicability of the criterion to this entity and use at the time in question, and at least one input value compatible with the evidence. If all compatible values fall on the adverse side, the evidence establishes adversity at that time. If all fall outside it, the evidence rules it out there. One feasible value on each side leaves the comparison open. A bound wholly on one side can settle the question. A bound extending to both sides may include unattainable values. When no value fits the evidence, revisit the observations and their interpretation (C.16.IR:4.3). The time at which adversity is established can lie inside an episode whose start or end is still unknown. The two obtaining relations in §4.2 remain the PFR participants. Measurements and evaluation outcomes can support assertions about them and about adversity.
+To establish the side of the criterion from incomplete evidence, first establish the condition, the applicability of the criterion to this entity and use at the time in question, and at least one input value compatible with the evidence. If all compatible values fall on the adverse side, the evidence establishes adversity at that time. If all fall outside it, the evidence rules it out there. One feasible value on each side leaves the comparison open. A bound wholly on one side can settle the question. A bound extending to both sides may include unattainable values. When no value fits the evidence, revisit the observations and their interpretation (C.16.IR:4.4). The time at which adversity is established can lie inside an episode whose start or end is still unknown. The two obtaining relations in §4.2 remain the PFR participants. Measurements and evaluation outcomes can support assertions about them and about adversity.
 
 A Problem can therefore obtain unnoticed. Later detection can involve work, evidence, and claims about the already obtaining relation; it does not create retroactive actuality.
 
@@ -239,7 +239,7 @@ A report can settle current adversity and still leave continuity open. Distingui
 
 Later evidence may revise the assertion, including its claimed start, end, or continuity, without creating or changing the world-side episode. If it supports an earlier actual cessation, complete the extent of the earlier occurrence at that boundary. If it also supports later renewed adverse truth, identify the later occurrence from its own actual inception. Until that distinction is supported, do not attach the later adverse segment to either the old or a new occurrence by default.
 
-With the same two occurrences throughout, an adverse interval A, an intervening non-adverse interval B and a further adverse interval C give two Problems. The first starts at `A.start` and ends at `A.end`. The second starts at `C.start` with its own reference. Establish B or rule it out. A missing or stale assessment, or adjacent or overlapping assessment windows, settle neither alternative by themselves. Return `continuity unresolved` if both remain possible.
+With the same two participants throughout, a non-adverse interval B between adverse intervals A and C separates their Problems. If these three intervals cover the history in question and A and C are complete episodes, there are exactly two. The first starts at `A.start` and ends at `A.end`. The second starts at `C.start` with its own reference. Establish B or rule it out. A missing or stale assessment, or adjacent or overlapping assessment windows, settle neither alternative by themselves. Return `continuity unresolved` if both remain possible.
 
 ##### C.22.PFR:4.5.1 - Could the problem have ended between checks?
 
@@ -266,7 +266,7 @@ An assertion about the PFR obtaining predicate has affirmative or negative claim
 
 Use A.2.4 for a question about an episteme's evidence-use or status-use relation, and A.10 when evidence, provenance or bounded reliance needs a replayable account; B.3 applies only when a named assurance claim is current. Assertion polarity, support, and reliance therefore answer different questions.
 
-A possible or anticipated problem remains a forecast, scenario, counterfactual, or anticipated-condition claim in `ProblemCard` or another episteme until an actual-condition relation, an applicability relation, and adverse predicate truth all obtain. `C.2.1` governs its assertion identity and polarity. Use `C.27` when a rate, rhythm, recovery, or regime claim is being used to change action and `C.28` when causal support is at issue. The direct claim pattern defines or constrains assumptions, horizon, and non-actual semantics. None of those claim-side facts establishes a current PFR.
+A possible or anticipated problem remains a forecast, scenario, counterfactual, or anticipated-condition claim in `ProblemCard` or another episteme until an actual-condition relation, an applicability relation, and adverse predicate truth all obtain. `C.2.1` governs its assertion identity and polarity. Use `C.27` when a rate, rhythm, recovery, or regime claim matters to an explanation or a choice and `C.28` when causal support is at issue. The direct claim pattern defines or constrains assumptions, horizon, and non-actual semantics. None of those claim-side facts establishes a current PFR.
 
 A `ProblemCard` is one C.2.1 episteme with one exact ClaimGraph, one independently identified `EntityOfConcern`, and one effective reference scheme. It may carry claims designating several PFR occurrences only when those claims are jointly about that one EntityOfConcern under the direct pattern that identifies it. When two PFR references lack such a joint concern, split the ClaimGraph and card.
 
@@ -359,7 +359,7 @@ It also has a continuous-time bias for occurrence identity. Discrete-state and e
 7. Evaluation work, outcomes, measurements, evidence, assessment claims, descriptions, and cards do not create or identify PFR by default.
 8. Repeated PFR occurrences use the two participant references plus actual adverse inception. Add a stable occurrence identifier only for co-inceptions or a receiving history that must survive revision of the claimed inception boundary; the currently asserted start, derived end, and completed extent are not mutable key fields.
 9. `[adverseEpisodeStart, open]` is used only by a claim that supports current continuous obtaining; a later supported end completes the claimed extent on the same stable occurrence reference.
-10. Actual non-adverse B between actual adverse A and C yields two world-side PFR occurrences. Evidence can support, refute, or leave that boundary unresolved; a gap alone proves neither one occurrence nor two.
+10. Actual non-adverse B between actual adverse A and C proves that A and C belong to distinct PFR occurrences. To count exactly two, rule out further episodes in the period being counted. Evidence can support, refute, or leave that boundary unresolved; a gap alone proves neither one occurrence nor two.
 11. Method availability and solvability claims remain separate from PFR actuality and identity.
 12. Possible conditions remain forecast, scenario, counterfactual, or anticipated-condition claims under their direct governors until both participant relations and adverse predicate truth obtain; assertion polarity and reliance posture do not substitute for those obtaining conditions.
 13. Ordinary readable use can stop before explicit PFR materialization when no receiving claim needs Problem identity.

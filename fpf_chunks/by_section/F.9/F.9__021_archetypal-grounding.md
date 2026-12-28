@@ -6,12 +6,12 @@ section_id: "F.9:19"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__021_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:19 — Archetypal Grounding"
-line_start: 147069
-line_end: 147086
+line_start: 148019
+line_end: 148036
 dependencies:
   - "A.10"
   - "A.13"
@@ -59,7 +59,7 @@ keywords:
 
 #### F.9:19.1 - Tell
 
-When two practices use different terms, establish which meanings correspond and which differences remain. FPF calls the established semantic relation a Bridge. Its profile says what the correspondence preserves. Use it for synonymy only when the meanings justify that particular relation. A separate claim says whether that relation suits one proposed use. Evidence, authorization, packaging, and actual performance remain separate.
+When a comparison depends on two local meanings, even of one word, establish what corresponds and which differences remain. FPF calls the established semantic relation a Bridge. Its profile says what the correspondence preserves. Use it for synonymy only when the meanings justify that particular relation. A separate claim says whether that relation suits one proposed use. Evidence, authorization, packaging, and actual performance remain separate.
 
 #### F.9:19.2 - Show: service lane
 
@@ -67,7 +67,7 @@ The service team in §12.1 wants to compare an availability observation with its
 
 #### F.9:19.3 - Show: access-control lane
 
-A process team and an access-control team both use `operator`. An obtaining overlap Bridge plus an affirmative, warranted label-use claim can support one glossary row. It establishes no access, permission, authority, local system-role kind, assignment, performer, or Work. Recover whichever fact is claimed under its direct pattern; preserve the source term *access-control role* only when referring to the external scheme.
+A process team and an access-control team both use `operator`. An established `Partial-overlap` Bridge (§6.1) plus an affirmative, warranted label-use claim can support one glossary row. It establishes no access, permission, authority, local system-role kind, assignment, performer, or Work. Recover whichever fact is claimed under its direct pattern; preserve the source term *access-control role* only when referring to the external scheme.
 
 #### F.9:19.4 - Show: episteme lane
 

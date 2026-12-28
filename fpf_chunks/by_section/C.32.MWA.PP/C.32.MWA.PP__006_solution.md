@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:4 — Solution"
-line_start: 89879
-line_end: 90362
+line_start: 90829
+line_end: 91312
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -27,7 +27,7 @@ keywords:
 
 C.32.MWA recovers the several structures and their actual or prospective status. The construction here uses that account to design and compare realizable performance and provision: connect each needed result to a Method, make the receiving joins work, and obtain a feasible allocation of capability, time, means and authority. An already adequate architecture account is reused; the detailed comparison below is needed only for the arrangement question it leaves open.
 
-Connect the supplied practice to possible or actual performance and show how the contributions would produce the required result together. For a comparison, start with the alternatives already proposed or construct them yourself where the choice is open (§4.5). Establish missing interactions that matter to the comparison, compare the arrangements on a common basis and explain the choice and its conditions. C.32.MWA supplies the synthesis across structures, C.30.ASV:4.5a the choice of questions and relations, C.11.CRC the finite comparison, and C.11 or a sufficient domain decision Method the choice.
+Connect the supplied practice to possible or actual performance and show how the contributions would produce the required result together. For a comparison, start with the alternatives already proposed or construct them yourself where the choice is open (§4.5). Establish missing interactions that matter to the comparison, compare the arrangements on a common basis and explain the differences that matter. When asked to recommend or choose, give the grounds and conditions for doing so (§4.11). C.32.MWA supplies the synthesis across structures, C.30.ASV:4.5a the choice of questions and relations, C.11.CRC the finite comparison, and C.11 or a sufficient domain decision Method the choice.
 
 Use these questions where the arrangement leaves something to establish. An adequate existing result can settle a question. A changed premise can reopen an earlier one, and independent contributions can proceed separately. The supplied practice determines their dependencies. In a familiar case, follow the result to the interaction that matters and show how the proposed arrangement handles it. Continue through a comparison or into realization when the recipient's work requires it.
 
@@ -173,7 +173,7 @@ For a decision on an assignment, distinguish the options the brief provided from
 
 Treat central, local, specialized, federated and external descriptions as properties of the resulting candidates. They are not a catalogue from which the Method starts. One candidate can centralize common tools, distribute performance and retain an external specialist at the same time.
 
-Keep the adequate incumbent and its smallest useful repair in the comparison. Generate further alternatives only while a new mechanism or failure mode can change the choice. Do not manufacture token rivals to a sufficient answer.
+Keep the adequate incumbent and its smallest useful repair in the comparison. Develop the alternatives the comparison requires. Consider further ones when a different mechanism or failure mode could change the assessment or the choice. Do not manufacture token rivals to a sufficient answer.
 
 ##### C.32.MWA.PP:4.5.1 - What can we hand over and still change our minds?
 

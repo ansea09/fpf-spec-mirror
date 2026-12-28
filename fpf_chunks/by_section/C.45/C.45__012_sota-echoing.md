@@ -6,12 +6,12 @@ section_id: "C.45:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:11 — SoTA-Echoing"
-line_start: 110875
-line_end: 110908
+line_start: 111825
+line_end: 111858
 dependencies:
   - "A.15.11"
   - "A.16.1"

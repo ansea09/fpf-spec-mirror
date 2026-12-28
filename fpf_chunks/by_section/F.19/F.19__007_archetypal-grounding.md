@@ -6,12 +6,12 @@ section_id: "F.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__007_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:5 — Archetypal Grounding"
-line_start: 152394
-line_end: 152498
+line_start: 153344
+line_end: 153448
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -43,7 +43,7 @@ These cases show repairs and situations in which ordinary wording should remain.
 | Pattern use, ordinary | "`A.15` handles the work-planning claim." | Retain ordinary pattern-use wording when its meaning is clear. If the claim specifically concerns a WorkPlan, cite `A.15.2`; no dated Work trace is needed merely to state which pattern governs that claim. |
 | Pattern use, identity-bearing | "The pattern performed the planning." | If the passage prescribes how to plan, recover the instruction. For a report of actual planning, identify the System and Work the evidence supports at the claimed scale, using A.13 and A.15.1. For a planning service, identify the team or system that provides it. Leave the performer open when only the plan is known. Use F.6 for precise attribution under an assignment and A.3.2 for a claimed description of the enacted Method. |
 | Pattern and relation, ordinary | "The governing relation is `C.29`." | Recover what the reader has to establish. For a question about mathematical admissibility, “Use `C.29` to test whether the mathematical lens is admissible for this task.” |
-| Pattern and relation, identity-bearing | "`C.29` says so." | "If a comparison depends on the rule edition, cite the claim-bearing episteme and `ClaimGraph` that contain the admissibility rule." |
+| Pattern and relation, identity-bearing | "`C.29` says so." | "Identify the edition and the admissibility rule the comparison uses. If it depends on the identity of a particular claim, resolve that claim in the edition’s `ClaimGraph` (C.2.1 §4.2.5)." |
 | Pattern-text purpose | "Pattern text must not contain corpus projection evidence." | "Keep projection evidence about a pattern edition outside its practitioner explanation unless that projection is itself the subject of the pattern." |
 | Evaluation scope | "The evaluation has pre-landing host-set use." | “The evaluation informs the decision on these hosts before integration.” Check its actual scope before relying on it for the corpus as published. |
 | Unsupported negative classification | “This guide is not a seminar, not a transcript, but a learning route.” No seminar-or-transcript confusion has been established. | “This guide sets out a learning sequence.” If the commission or the guide establishes what readers will learn or do, name that result. |
@@ -131,7 +131,7 @@ For a lesson on assigning a type, the author can say “the engine as a subsyste
 
 **Keep ordinary wording when it works.** A diagram may show, a framework may help, a reminder may cue and a constraint may limit. “Use `E.9` to record the decision” and “the framework maintainer compares the editions” need no invented Method, MethodDescription, performer, assignment or Work identity. In contrast, adding `comparative`, `safe`, `interactive` or `reliable` to an ambiguous noun can still leave the reader unsure what has the property.
 
-**What did the test supply?** Suppose an instruction says “Perform B2” and only the test scenario explains what B2 means. A reader succeeds with that help. Give the action in the instruction or a reference the practitioner can use. To check the repair, leave the job inputs in the trial and withdraw the explanation supplied only by the test.
+**What did the test supply?** Suppose an instruction says “Perform B2” and only the test scenario explains what B2 means. A reader succeeds with that help. Give the action in the instruction or a reference the practitioner can use. Keep the job inputs in the trial. For an actual first reading of the repaired instruction, use a reader with the intended preparation who has not already been told what B2 means. The earlier reader can show what they can do now.
 
 **How much of a warning should stay?** For the evidence row above, suppose the instruction already reads “When new evidence arrives, check the first distinction and revise it if necessary.” A search for suspect verbs can miss both verbs in the added denial if neither is on the list. Read the paragraph once more. What difference does the denial make to the reader’s choice? With no reason to expect the mistake, I delete the denial and keep the instruction. If the instruction is missing, I need grounds for the intended response before writing it. For the seminar row, suppose the record confirms the date and the reader needs a rule for use today. Write “This guide covers the seminar held on 1 February 2026. For current practice, consult the current FPF edition.”
 

@@ -6,12 +6,12 @@ section_id: "G.Core:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:9 — Consequences"
-line_start: 153016
-line_end: 153023
+line_start: 153966
+line_end: 153973
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -35,7 +35,7 @@ keywords:
 ### G.Core:9 - Consequences
 
 * **Positive:** Part‑G patterns cite `G.Core` to find the governing definitions of shared invariants; refactors become safer and easier to audit.
-* **Positive:** RSCR becomes reason-code driven (typed triggers), improving traceability and preventing semantic drift.
+* **Positive:** A shared reason code lets reviewers trace where a change matters. They still need the scope and facts behind each recorded cause.
 * **Positive:** Default conflicts become detectable and resolvable because each `DefaultId` names one governing definition.
 * **Negative:** Authors must identify the core conditions their `G.x` uses. A dedicated linkage section adds work when that form is chosen. Moving shared norms into `G.Core` entails the checklist changes in §4.5.
 * **Negative:** Requires careful governance of the trigger catalogue to avoid excessive fragmentation.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.3.3 — Assurance Subtypes & Levels"
-line_start: 49956
-line_end: 50071
+line_start: 50900
+line_end: 51015
 dependencies:
   - "A.10"
   - "B.3"
@@ -48,7 +48,7 @@ Use B.3 to identify the target claim and receiving use. Ask what could make the 
 
 | Subtype | Code | Question answered | Contribution and boundary |
 | --- | --- | --- | --- |
-| Concept-Bridge Assurance | CBA | Do the load-bearing terms and participants correspond across the descriptions being used? | Compare the relevant meanings, referents and conditions through B.5.3 when movement across vocabularies can change the argument. A discovered or repaired mismatch can change the assurance conclusion. Performing a comparison does not itself improve a relation's congruence. |
+| Concept-Bridge Assurance | CBA | Do the load-bearing terms and participants correspond across the descriptions being used? | Compare the meanings, referents and conditions that can change the argument. Use B.5.3 to interpret domain terms in an FPF claim and F.9 to test a bridge between distinct local meanings for the proposed use. A discovered or repaired mismatch can change the assurance conclusion. Performing a comparison does not itself improve a relation's congruence. |
 | Verification Assurance | VA | Does the claimed consequence follow under the stated specification and assumptions? | Inspect the proof, logical argument or applicable construction. The result supports that consequence under those premises; it does not establish that a running system satisfies its environmental assumptions. |
 | Validation Assurance | LA | Does the empirical basis support the claimed performance in the receiving conditions? | Examine relevance, coverage, measurement quality, limitations and contrary results. A simulation supports a claim about its modelled conditions; transfer to a system needs the applicable model-to-world warrant. |
 
@@ -58,7 +58,7 @@ A mathematical consequence may need a proof alone, a performance claim empirical
 
 Define a profile or levels for a recurring decision when comparison helps. Specify the claims, uses, conditions, meaning of levels, evidence rules, grounds for thresholds, measures, scales and grounds for reconsideration.
 
-Work back from the actions recipients must distinguish. Hold the level fixed and change the subject, part tested or operating conditions. If a different action is warranted, preserve the distinction in the criteria or limit their scope. Include alternative sufficient arguments where allowed. Which missing condition could the rule overlook? Which supported cases would it exclude? A general argument may settle either question. Adjust the rule, retaining required exclusions.
+Work back from the conclusions or actions recipients must distinguish. Hold the level fixed and change the subject, part tested or operating conditions. If that changes the warranted conclusion, its scope or the action, preserve the distinction in the criteria or limit their scope. Include alternative sufficient arguments where allowed. Which missing condition could the rule overlook? Which supported cases would it exclude? A general argument may settle either question. Adjust the rule, retaining required exclusions.
 
 Does one level support every use another allows? Establish the promised order across the applicable conditions. Better accuracy over a narrower range need not do so. State which uses each qualifies.
 
@@ -74,13 +74,13 @@ Weigh the protection a requirement buys against cost, delay and displaced work. 
 * **From several groups to their union.** Under one criterion and one outcome per member, count distinct passes and distinct members. For each count, adding two group totals counts the overlap twice. Subtract the corresponding overlap once. If membership is uncertain, vary the shared passes and failures together within the possible memberships. Does the conclusion hold throughout? A weighted average by group size counts repeated appearances.
 * **From components to a measured result.** Follow each contribution through the [measurement relation](https://fpf.tools/C.16:5.3.1) to the quantity used in the decision. For additive errors on the same scale, the absolute error of the sum cannot exceed the sum of the absolute bounds valid together. For a difference, subtract the two error terms before bounding. An identical additive error cancels. A common error proportional to the input remains proportional to the input difference. A positive estimated advantage greater than the absolute bound on its error stays positive. For an upper limit, compare it with the highest value the evidence permits, or use a justified upper bound. With measurement error defined as measured value minus reference value ([VIM §2.16](https://jcgm.bipm.org/vim/en/2.16.html)), subtract the error from the measured value to recover the reference value. If the measured value is `m` and the error lies in `[l,u]`, the reference value lies in `[m − u, m − l]`. A bound above the limit can leave compliance open.
 
-**What evidence would decide the question?** Keep explanations that fit the available evidence but warrant different answers. To construct a test, vary a controllable input where the competing predictions diverge. Can their difference exceed the uncertainty in distinguishing them? For each feasible test derive the reports each explanation permits, including uncertainty and what the recipient will actually get. Account for changes caused by testing when deriving the remaining explanations, choices and time. A report shared by opposing explanations leaves that test inconclusive on that branch. To secure a yes or no, choose one test whose every possible report settles the question or permits a further such choice in time. With a finite test budget, start where no further test is possible. A final report history suffices exactly when all explanations still possible there give the same answer. Work back, retaining a test only if all its branches suffice. The next test may depend on the report already obtained. Even if every opposing pair can be separated, check whether any one start works for all ([C.43 §4.3](https://fpf.tools/C.43:4.3)).
+**What evidence would decide the question?** Which explanations fit the evidence? If none do, check the model and evidence. If they all give the same answer, that can settle the question. For an unresolved choice, retain every explanation still possible. To construct a test, vary a controllable input where the competing predictions diverge. Can their difference exceed the uncertainty in distinguishing them? For each feasible test derive the reports each explanation permits, including uncertainty and what the recipient will actually get. Account for changes caused by testing when deriving the remaining explanations, choices and time. A report shared by opposing explanations leaves that test inconclusive on that branch. To secure a yes or no, choose one test whose every possible report settles the question or permits a further such choice in time. With a finite test budget, start where no further test is possible. A final report history suffices exactly when all explanations still possible there give the same answer. Work back, retaining a test only if all its branches suffice. The next test may depend on the report already obtained. Even if every opposing pair can be separated, check whether any one start works for all ([C.43 §4.3](https://fpf.tools/C.43:4.3)).
 
 State structural claims as readable Working-Model relations. When a publication choice or current requirement elects B.3.5's CT2R-LOG profile, follow its relation-specific grounding: structural parthood uses the applicable C.13 `sum` or `slice` construction trace. Collection belonging uses the collection's `set` trace. These elected branches declare `validationMode=axiomatic`. Other permitted relation claims retain their applicable logical or empirical support. A level label alone does not elect this profile. A grounding account and the author's `validationMode` are inputs to inspect. Neither creates the relation, makes an empirical premise true, nor decides its currentness. Assurance publications remain downstream of the Working-Model surface under E.14.
 
 #### B.3.3:3.4 - Worked case: a useful empirical result and an irrelevant fresh test
 
-[Which reading could settle the new accuracy question when another pass against the old tolerance would not?](#b339---archetypal-grounding)
+Can the available instrument distinguish two explanations that both pass the old test (§3.3)? [In §9 the two explanations predict different readings at 60. Which reading would justify using the converter to measure the increase from 40 to 80?](#b339---archetypal-grounding)
 
 ### B.3.3:9 - Archetypal Grounding
 
@@ -131,7 +131,7 @@ B.3 supplies this claim-and-use structure and its source account. [ISO/IEC/IEEE 
 - **B.5.3 and B.3.5/C.13:** supply needed concept correspondence and the elected, relation-specific construction account.
 - **C.2.1 and E.14:** keep the identified Working-Model claim distinct from its assurance publication. A.4 supplies a System design/operation comparison only when that is the claim being assured.
 - **B.3.4 and C.27.TA:** qualify currentness by the relied-on use, conditions and temporal reference.
-- **C.11 and C.19.2:** support the choice of worthwhile additional evidence when that decision is live.
+- **C.11.DUA, C.19.2 and C.11:** appraise a proposed check, determine how much work the method warrants or choose among available options, respectively.
 - **B.4 and Part D:** may consume a qualified assurance result in their transition or decision rules; this pattern supplies neither an automatic evolution gate nor risk-acceptance authority.
 
 ### B.3.3:End

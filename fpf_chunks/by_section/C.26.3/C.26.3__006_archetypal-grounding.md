@@ -6,17 +6,18 @@ section_id: "C.26.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:5 — Archetypal Grounding"
-line_start: 74269
-line_end: 74325
+line_start: 75215
+line_end: 75271
 dependencies:
   - "A.10"
   - "A.15"
   - "A.19"
   - "A.3"
+  - "A.3.3"
   - "A.6"
   - "B.3"
   - "C.16"
@@ -54,7 +55,7 @@ Compare two matched one-hour windows under the stipulated spike condition, befor
 | CheckoutSystem-1 stale payment-failure statuses over the incident hour | <=1% | 0.2% | 3% |
 | Incident support demand: customer contacts requiring handling during that hour | <=20 | 10 | 45 |
 
-In this constructed case the highest five-minute p95 falls from 350 to 180 ms. In the second hour the status and support bounds are both exceeded. That hour therefore fails the joint requirement. The hourly stale count together with the eligible volume settles a limit on the hour as a whole. To check the latency condition we need each required five-minute interval. A fast final interval cannot undo a breach in an earlier one (§4.5).
+In this constructed case the highest five-minute p95 falls from 350 to 180 ms. In the second hour the status and support bounds are both exceeded. That hour therefore fails the joint requirement. The hourly stale count together with the eligible volume settles a limit on the hour as a whole. A single five-minute p95 above 250 ms establishes a breach of the latency limit. To confirm compliance with that limit, cover every required interval by readings or justified bounds. A fast final interval cannot undo a breach in an earlier one (§4.5).
 
 The decision combines properties of CheckoutSystem-1 with demand on the incident-support team. The support figure counts contacts requiring handling; a count of completed handling would concern actual support Work. Operator attention, if added, would concern the people handling those contacts. Fulfillment of CheckoutPromiseContent-1 still needs its own evaluation.
 
@@ -93,7 +94,7 @@ Suppose decisions are made on minute boundaries. Ten minutes remain in the hour.
 
 **Can the team wait for confirmation?** Suppose the warning could also be a false alarm. Once switching starts on a false alarm, even cancelling it would overload support. Preparing alone is allowed and leaves the other work intact in either case. Until a reliable report arrives, neither the operator nor the team can tell a false alarm from a course with two stale replies per minute. The report arrives two minutes after the warning, in time to decide at that boundary. Start preparing on the warning. On confirmation switch immediately. Otherwise release the provision, provided the normal route meets all three conditions. Check latency and support capacity on the dangerous course too, from the warning through the switch. If the report takes a third minute, the dangerous course can already require the switch while the false alarm still rules it out. Under these choices and bounds we need earlier evidence or a different response. If the check itself occupies the only worker who can prepare, this schedule fails even with the two-minute report. [Check the actual overlap](https://fpf.tools/C.26.3.OR:4.1).
 
-**Can we stand down?** Suppose the bypass has to be released at the end of the hour. Refreshing the cache and checking it before reuse takes two minutes of work and the bypass must stay available until the check passes. Start by minute 58 if both steps can finish successfully in that time, the result can be used before release and the work can proceed while the bypass is still running. If the check can fail, provide for continued service on that branch too (§4.8). A command to resume normal operation at minute 60 does not establish readiness. Before approving the plan verify the latency and support limits during the change, during the overlap and once the cache is back in use.
+**Can we stand down?** Suppose the bypass has to be released at the end of the hour. Refreshing the cache and checking it before reuse takes two minutes of work and the bypass must stay available until the check passes. If the work can proceed while the bypass runs, a start at minute 58 suffices only if a result available at minute 60 can still be used before release. Start earlier if interpreting or acting on it takes time or an earlier result is required. If the check can fail, provide for continued service on that branch too (§4.8). A command to resume normal operation at minute 60 does not establish readiness. Before approving the plan verify the latency and support limits during the change, during the overlap and once the cache is back in use.
 
 
 

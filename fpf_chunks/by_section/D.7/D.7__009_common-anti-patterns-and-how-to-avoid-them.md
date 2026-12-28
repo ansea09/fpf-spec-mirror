@@ -6,12 +6,12 @@ section_id: "D.7:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 113731
-line_end: 113739
+line_start: 114681
+line_end: 114689
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -27,10 +27,10 @@ keywords:
 
 ### D.7:8 - Common Anti-Patterns and How to Avoid Them
 
-| Temptation | What it misses | What to try |
+| Proposed protection | What it can miss | What to try |
 |---|---|---|
-| Give everyone on the list the right to appeal. | Some losses occur before entry. | Keep evidence from before selection and compare it with the resulting list (§4.2). |
-| Ask only the people who need help. | The invitation itself may identify them. | Work out whom else to invite or change the channel (§4.3). |
-| Have a trusted colleague take the decision. | The roster can still reveal it. | Compare what others will see after each permissible act (§4.4). |
-| Find a way to protect each person. | The ways may demand incompatible actions by the same worker. | Try to deliver the protections together (§4.5). |
+| Would a right of appeal for everyone on the list suffice? | Someone may have been missed before entry. | Where permitted, compare independent evidence from before selection with the resulting list. Who could be missing from both? Could you protect them before selection (§4.2)? |
+| Should we ask only the people who need help? | The invitation itself may identify them. | Check what the invitation would reveal. If necessary, consider other permitted recipients or a different channel (§4.3). |
+| If a trusted colleague decides, could the outcome still reveal a protected fact? | Even a change to the roster can give it away. | Compare what others will see after each permissible act (§4.4). |
+| Is it enough to find a way to protect each person separately? | The ways may demand incompatible actions by the same worker. | Try to deliver the protections together (§4.5). |
 

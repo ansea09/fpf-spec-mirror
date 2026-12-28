@@ -6,12 +6,12 @@ section_id: "B.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:0 — Use This When"
-line_start: 45448
-line_end: 45472
+line_start: 46392
+line_end: 46416
 dependencies:
   - "A.1"
   - "A.14"
@@ -41,7 +41,7 @@ Typical moments:
 - a collection needs characteristics of the whole without becoming an acting collective system;
 - an aggregation claim is being used for architecture, assurance, evidence, or MHT reasoning.
 
-**First useful move.** Start with the decision and the evidence already available. An accepted measurement of the identified whole can settle a question about its value. If the answer depends on constituents or their arrangement, distinguish part-whole construction, collection membership and grounding the collection as a whole. For other meanings of composition use §4.2.
+**First useful move.** Start with the question about the whole or its parts and the evidence already available. An accepted measurement of the identified whole can settle a question about its value. If the answer depends on constituents or their arrangement, distinguish part-whole construction, collection membership and grounding the collection as a whole. For other meanings of composition use §4.2.
 
 **What this buys.** You can explain which change to a part or connection would change what the whole can do. For instance, a list of available performers can hide a missing interaction. A successful joint performance can hide a contribution you will lose at handover.
 

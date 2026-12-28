@@ -6,12 +6,12 @@ section_id: "F.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:4 — Solution"
-line_start: 145501
-line_end: 145642
+line_start: 146451
+line_end: 146592
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -112,7 +112,7 @@ PerformedUnderAssignmentOccurrenceKey =
 
 This key identifies an already obtaining relation; it does not make one obtain. The attribution extent follows `W`. Extending an open Work interval or later recording its end does not create another attribution occurrence while both participants and the direct relation remain the same. Another Work occurrence, separately identified Work part, or assignment episode yields another possible pair whose relation must be checked independently.
 
-An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. Missing evidence leaves reliance unresolved; missing pair grounding leaves the positive attribution unasserted. If another performer is established, rule this one out only where their contributions are incompatible. Failure of coverage or of the direct link rules the pair out.
+An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. If a record is missing, ask whether the work under this assignment would necessarily have left an entry still visible here (A.10 §4.6b). If not, the absence alone cannot rule out this link. Where the facts leave the link open, withhold attribution and state the limit on reliance. If another performer is established, rule this one out only where their contributions are incompatible. Failure of coverage or of the direct link rules the pair out.
 
 #### F.6:4.3 - Preserve the Exact Assignment Species
 
@@ -187,5 +187,5 @@ Another pattern may require a **complete A.13/A.15.1/F.6 basis** when its receiv
 
 For a combined claim, first establish under A.13 the actual System to which each relevant contribution is attributed at the scale claimed. Identify its agential kind and criterion, classification, obtaining assignment, applicable scope, situation, window and core evidence. A.15.1 independently admits the dated Work from its performance history, at least one obtaining `enactsMethod` relation, its extent and at least one obtaining locally declared Work-to-System containment relation. F.6 then tests each required Work–assignment pair against the obtaining assignment of the performer whose contribution is at issue. An established team performance can answer for the team while authorship of an individual finding remains open.
 
-The combined basis is not an A.15.1 membership test. A missing F.6 relation alone preserves independently admitted `W : U.Work` and leaves the precise attribution unresolved; section 4.2 governs a finding that also invalidates an admission premise. A characteristic profile remains conditional, and another enactment or containing-system relation is named only when the receiving use relies on it.
+The combined basis is not an A.15.1 membership test. If the evidence leaves the link open, withhold attribution. If it rules out the link, reject that pairing. In either case retain independently admitted `W : U.Work` while its grounds hold (§4.2). A characteristic profile remains conditional, and another enactment or containing-system relation is named only when the receiving use relies on it.
 

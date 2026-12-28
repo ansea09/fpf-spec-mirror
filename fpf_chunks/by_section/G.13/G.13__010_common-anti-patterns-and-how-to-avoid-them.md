@@ -6,12 +6,12 @@ section_id: "G.13:9"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:9 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 159581
-line_end: 159597
+line_start: 160531
+line_end: 160547
 dependencies:
   - "A.18"
   - "A.19"
@@ -57,7 +57,7 @@ keywords:
   **Remedy:** Establish the actual sense, kind or plane relation under its governing rule and retain the receiving-use grounds. Publish the bundle or gate anchors required by any actual E.18/A.21 use.
 
 * **Anti‑pattern: Edition‑free dashboards.** Feeding externally derived rows into dashboards without pinned editions/policies.
-  **Remedy:** Pin `ExternalIndexRef.edition` and `ClaimMapperRef.edition`; emit the required RSCR triggers under CC‑G13‑TelemetryEmitsCanonicalTriggerKinds.
+  **Remedy:** Pin `ExternalIndexRef.edition`. For a mapping include `MappingPolicyRef` and `ClaimMapperRef.edition`. For a feature transformation add `SoSFeatureTransformRef.edition`. Keep the active C.21 basis for DHC measurements. Emit the required RSCR triggers under CC‑G13‑TelemetryEmitsCanonicalTriggerKinds.
 
 * **Anti‑pattern: Interop asserts defaults.** “Interop decides dominance regime / `PortfolioMode`.”
   **Remedy:** Treat defaults as citations only (the relevant governing definition is cited through `G.Core.DefaultGoverningDefinitionIndex`).

@@ -6,12 +6,12 @@ section_id: "C.40.OD:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__003_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:2 — Problem"
-line_start: 106090
-line_end: 106095
+line_start: 107040
+line_end: 107045
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

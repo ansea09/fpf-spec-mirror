@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:5 — Archetypal Grounding"
-line_start: 89723
-line_end: 89757
+line_start: 90673
+line_end: 90707
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"

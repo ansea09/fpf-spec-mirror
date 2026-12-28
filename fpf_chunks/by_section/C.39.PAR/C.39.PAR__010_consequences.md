@@ -6,12 +6,12 @@ section_id: "C.39.PAR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:9 — Consequences"
-line_start: 96911
-line_end: 96914
+line_start: 97861
+line_end: 97864
 dependencies:
   - "B.5.QD"
   - "C.39"

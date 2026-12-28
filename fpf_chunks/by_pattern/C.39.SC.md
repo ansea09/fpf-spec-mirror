@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
-line_start: 96938
-line_end: 97088
+line_start: 97888
+line_end: 98038
 dependencies:
   - "A.17"
   - "A.18"
@@ -166,7 +166,7 @@ What belongs together in the work constrains which grounds can be used together 
 
 ### C.39.SC:12 - Relations
 
-* [Library.Reference §7.3.2](https://fpf.tools/Library.Reference:7.3.2) names the positions, shifts and markers. For the distinction between incomparability and uncertainty see [C.29.PO §4.3.1](https://fpf.tools/C.29.PO:4.3.1).
+* [Library.Reference §7.3.2](https://fpf.tools/Library.Reference:7.3.2) names the positions, shifts and markers. For the distinction between incomparability and uncertainty see [C.29.PO §4.1](https://fpf.tools/C.29.PO:4.1).
 * [C.39 §4.3.5](https://fpf.tools/C.39:4.3.5) applies the method to developing methods, comparing guarantees and changing direction in a search. [C.39 §5.11](https://fpf.tools/C.39:5.11) follows a change in what the reasoner is trying to establish.
 * To recover what a reader could follow or change from an account use [A.6.3.RT.OE.LR §4](https://fpf.tools/A.6.3.RT.OE.LR:4).
 

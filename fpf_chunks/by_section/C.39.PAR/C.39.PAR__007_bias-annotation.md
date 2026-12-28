@@ -6,12 +6,12 @@ section_id: "C.39.PAR:6"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:6 — Bias‑Annotation"
-line_start: 96894
-line_end: 96897
+line_start: 97844
+line_end: 97847
 dependencies:
   - "B.5.QD"
   - "C.39"

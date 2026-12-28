@@ -6,12 +6,12 @@ section_id: "C.32.P2S:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:4 — Solution"
-line_start: 87485
-line_end: 87642
+line_start: 88435
+line_end: 88592
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -59,7 +59,7 @@ Use the analogy with `E.18.1` P2W narrowly. A P2W use carries an accepted proble
 
    If the outside-use or system basis is absent, recover the missing contribution before continuing with P2S: use A.1.STM:4.1–4.3 for an unsettled common SoI and the local subject's connection to its use, and the applicable recognition or problem pattern for its own question. Preserve an adequate shared basis and the independently useful local answers.
 2. Recover the described holon after the outside-use and boundary hypotheses are visible. State the architecture question and intended use, plus ClaimScope or qualification window when either changes the answer. Then recover candidate or selected structure kinds, selected structures when available, and architecture characteristics. Use C.30 for the grounded architecture claim, C.32.HCS for starter characteristic heads, C.32.ACS for project criteria rows, and C.25 when a composite quality family is current.
-3. Represent the structural uncertainty that can change the next action. Identify the unknown structure kinds, internal composition, bearers, interfaces, allocations, variation points or constraints, and distinguish them from expected structures. Explain which information is available or lost at the receiving use. Add a return to stronger inspection when an omitted distinction can change that use.
+3. What remains uncertain about the arrangement? How could it affect the finding, the proposal, their grounds or the next action? Identify the unknown structure kinds, internal composition, bearers, interfaces, allocations, variation points or constraints, and distinguish them from expected structures. Explain which information is available or lost at the receiving use. Add a return to stronger inspection when an omitted distinction can change that use.
 4. Find the connection that limits the intended use. What must reach whom, in what condition? Where could a change of path, capacity, placement or handoff restore it? Use those differences to generate ideas, principles, constraints and candidate structures. A problem account or source contribution can help reveal a missing structure as well as change an identified one. State the affected or still unknown structure, relevant characteristic, intended gain, known loss and receiving claim; resolve remaining uncertainty through candidate construction and comparison.
 
    **Could the way we design be limiting what we consider?** Before comparing proposals, try moving a function across a boundary or changing what passes through it. [Who could develop that proposal and get the interface reconsidered](https://fpf.tools/C.32.CONWAY:4.1.1) while both sides could still change? If the division of work rules out that step, include a way to bring the decisions together. Separate releases can leave this difficulty untouched.

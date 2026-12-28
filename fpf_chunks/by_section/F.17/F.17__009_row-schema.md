@@ -6,12 +6,12 @@ section_id: "F.17:7"
 section_title: "Row schema"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__009_row-schema.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:7 — Row schema"
-line_start: 150026
-line_end: 150057
+line_start: 150976
+line_end: 151007
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 ### F.17:7 - Row schema
 
-Use these positions when they are current. Presence means that the exact referenced object or claim is independently recoverable; it is not a form-completion target.
+Use these positions when they are current. Include the additional information required by the governing rule for this use. For instance, A.0 §4.2 applies to certain generator and selector rows and E.16 S6 to rows carrying an autonomy claim. Presence means that the exact referenced object or claim is independently recoverable; it is not a form-completion target.
 
 | Position | Presence condition | Meaning |
 | --- | --- | --- |

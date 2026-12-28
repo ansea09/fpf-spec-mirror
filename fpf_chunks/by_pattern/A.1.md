@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
-line_start: 3058
-line_end: 3462
+line_start: 3067
+line_end: 3471
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -177,7 +177,7 @@ The agent responsible for the next decision can rely on the judgment, decline to
 
 Return the judgment to the original decision. If the project relies on this entity being a system, the recipient can withhold reliance while membership remains open. [A.1.STM §4.1](https://fpf.tools/A.1.STM:4.1) takes up the project question.
 
-**Historical read path.** Older FPF writing may use `super-holon`. Under `F.13`, read it either as the larger system of which `S` is an admitted part under one part-whole relation, or as the rejected inference that interaction, change, control, teaching, measurement, or repair alone makes such containment obtain. Current FPF does not use that historical expression as a head. `Environment` means the external referents and crossing relations made relevant by a stated system delimitation and use; a medium is named as such only when that medium is the subject. Neither denotes a generic `Context` or identifies a containing whole. A containing-system claim names the larger system and the obtaining part-whole relation.
+**Historical read path.** Older FPF writing may use `super-holon`. Under `F.13`, recover what the writer meant by it, retaining the alternatives the passage leaves open. If they meant a larger system containing `S`, test that part-whole claim separately. Interaction, change, control, teaching, measurement or repair alone does not establish it. Current FPF does not use that historical expression as a head. `Environment` means the external referents and crossing relations made relevant by a stated system delimitation and use; a medium is named as such only when that medium is the subject. Neither denotes a generic `Context` or identifies a containing whole. A containing-system claim names the larger system and the obtaining part-whole relation.
 
 ##### A.1:4.2.1 - How do I find the whole?
 

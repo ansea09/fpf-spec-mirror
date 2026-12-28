@@ -6,12 +6,12 @@ section_id: "C.16.Q:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__007_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:5 — Archetypal Grounding"
-line_start: 66667
-line_end: 66879
+line_start: 67613
+line_end: 67825
 dependencies:
   - "A.10"
   - "A.16"
@@ -55,7 +55,7 @@ The pairs below show which differences to preserve while selecting a reading.
 
 The examples stipulate their named objects and source relations. Each non-`none` `comparisonFrameRef` identifies an A.19.CPM comparison of two admitted profiles under an applicable comparator. Each non-`none` `viewpointRef` resolves one E.17.0 viewpoint episteme.
 
-A named result claim is not assessment work, witness refs do not establish an A.10 evidence-provenance path, and neither witnesses nor a result label establish the grounding relation cited beside them. In the model and architecture improvement examples, the cited result claim asserts the improvement under its named comparison frame; the ascription record refers to that claim.
+A named result claim is not assessment work, witness refs do not establish an A.10 evidence-provenance path, and neither witnesses nor a result label establish the grounding relation cited beside them. Each path name in `evidenceProvenancePathRefs` abbreviates the references to the exact direct relations cited in that path. In the model and architecture improvement examples, the cited result claim asserts the improvement under its named comparison frame; the ascription record refers to that claim.
 
 **Draft:** “The model quality improved.”
 
@@ -133,7 +133,7 @@ qualityTermAscription(
   representationSubstrate = embodied-kinesthetic,
   qualityResultClaimRef = PreconceptualFitClaim_PF3,
   witnessRefs = {EpisodeNotes_3},
-  evidenceProvenancePathRefs = none,
+  evidenceProvenancePathRefs = {},
   empiricalGroundingRelationRef = none,
   endpointPatternLocator = C.16.Q:4.5,
   admissibleUse = inspect the articulated felt-fit account without treating it as a measured Characteristic

@@ -6,12 +6,12 @@ section_id: "C.18.1:7"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__008_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:7 — Bias-Annotation"
-line_start: 68170
-line_end: 68177
+line_start: 69116
+line_end: 69123
 dependencies:
   - "C.16"
   - "C.17"
@@ -44,7 +44,7 @@ keywords:
 
 | Bias | Symptom | Correction |
 | --- | --- | --- |
-| Bigger-is-better bias | More compute, data, capacity, or freedom of action is treated as automatic improvement. | Declare `S`, ScaleWindow, and elasticity class before using the scale claim. |
+| Bigger-is-better bias | More compute, data, capacity, or freedom of action is treated as automatic improvement. | Declare `S`, ScaleWindow, and the supported class or limits of classification before using the scale claim. |
 | Telemetry-as-objective bias | Coverage or illumination is promoted into dominance by default. | Keep telemetry report-only unless the selector policy explicitly admits it. |
-| Knee-by-story bias | A plateau or knee is asserted from one anecdote or one late observation. | Require scale-probe points, replicates or uncertainty, and a cited threshold policy. |
+| Knee-by-story bias | A plateau or knee is asserted from one anecdote or one late observation. | Check distinct settings and uncertainty (§4.4). For a plateau, bound variation at the required resolution. For a knee, apply the slope and threshold test in §4.3. |
 

@@ -6,12 +6,12 @@ section_id: "C.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:4 — Solution"
-line_start: 67520
-line_end: 67864
+line_start: 68466
+line_end: 68810
 dependencies:
   - "A.15"
   - "A.19"
@@ -48,7 +48,7 @@ keywords:
 Follow a candidate from how you obtained it to what someone could do with it next. A proposed explanation can direct a test. A design can supply a part for a different design. In either use, work back from the next operation to the contribution it needs. What else could supply it in time? A better answer to today’s question can replace the candidate for that decision and still lack this contribution.
 
 * To return the **front**, apply the current comparisons among eligible candidates. To keep an **archive**, choose material for the continuations you want to make possible. Test the proposed omissions together (§4.4).
-* To decide what to develop now, compare what the next effort on each line could change and what it would displace ([C.19](https://fpf.tools/C.19:4)). To devise a new comparison, [change the task or the method](https://fpf.tools/C.40:4.6). Would keeping only the winners have left you that opportunity?
+* For a policy over live lines of work, compare what the next effort on each line could change and what it would displace ([C.19](https://fpf.tools/C.19:4)). To devise a new comparison, [change the task or the method](https://fpf.tools/C.40:4.6). Would keeping only the winners have left you that opportunity?
 
 Distinguish what ran, what the run produced and measured, what you retained and what anyone used. For a persistent account use an adequate existing description or the forms below.
 
@@ -160,7 +160,7 @@ When all you can establish is use of an earlier result, cite that use. What woul
 
 Every optional field whose name ends in `Ref?` points to a separately identified object, claim, policy profile, or measurement basis. `dedupThreshold?` is not a reference: it carries one declared scalar threshold value. `deduplicationUnit?` carries its unit literal.
 
-Fill `emitterPolicyRef?` and `insertionPolicyRef?` only when the cited C.19 profile or insertion policy applies to the current pool treatment. When a threshold is inherited, the cited profile supplies `dedupThreshold`, `deduplicationBasisRef`, and `deduplicationUnit`; when it is not inherited, carry the scalar in `dedupThreshold?` and its basis and unit in `deduplicationBasisRef?` and `deduplicationUnit?`. These references and scalars do not give C.19 a generation operation or change the archive and front relations stated through C.18.
+Fill `emitterPolicyRef?` and `insertionPolicyRef?` only when the cited C.19 profile or insertion policy applies to the current pool treatment. If no threshold applies, omit the threshold, basis and unit. When an applied threshold is inherited, the cited profile supplies `dedupThreshold`, `deduplicationBasisRef`, and `deduplicationUnit`; when it is not inherited, carry the scalar in `dedupThreshold?` and its basis and unit in `deduplicationBasisRef?` and `deduplicationUnit?`. These references and scalars do not give C.19 a generation operation or change the archive and front relations stated through C.18.
 
 In particular, `problemCardRef?` may cite a C.22.2 problem-side episteme but creates neither an actual Problem nor a `ProblematicForRelation` under `C.22.PFR`. Naming a generated variant, archive entry, front membership, telemetry value, or retained-exploration claim alone establishes neither an improvement-result nor a work-result identity and creates no relation from generation Work to a result.
 
@@ -170,7 +170,7 @@ Use this record when a generation account needs the retained references and hist
 
 #### C.18:4.3a - Distinguish exploration inside a space from change to the space
 
-Use this distinction between exploring and changing the space when it could change retention, comparison, generation, architecture or the next decision. Describe or cite what determines the effective space here. Include the relevant candidate types or grammar, generator, operators, building blocks, evaluator or comparator, retention or reproduction rule, goals or actions and environment.
+Use this distinction between exploring and changing the space to explain what became possible or when it could change retention, comparison, generation, architecture or the next decision. Describe or cite what determines the effective space here. Include the relevant candidate types or grammar, generator, operators, building blocks, evaluator or comparator, retention or reproduction rule, goals or actions and environment.
 
 What has changed, and for which part of the search? One development may expand the reachable designs and transform how successors qualify. Establish each claim separately. Where the evidence leaves the mode open, report what it does establish.
 
@@ -200,7 +200,7 @@ An established exploratory result can suffice. Revisit the claim when its condit
 - Which candidates did you keep for coverage, diversity, later use or further search? Occupied cells count retained niches under the specified descriptors. Two runs can fill the same cells after testing different regions. Use evidence of visits or tests, including discarded candidates when they count.
 - State tie-breakers explicitly. A popular variant or a diverse collection may rank poorly on the declared objectives.
 - Before using telemetry such as popularity in comparison, dominance or selection, ask which uses or values could suffer or become less reliable as the signal improves. Name affected archive or front uses and values, or where you checked if none suffer. Cite the policy or authority admitting the change and any trade-off. Without those grounds and authority keep the signal as telemetry. A bounded tie-break needs its own permission.
-- For frontier expansion or later curriculum value use `RetentionIntent=steppingStone`.
+- For a variant retained for future use, state what it could help people build or teach. If the aim is to reach a new frontier, qualify its archive membership with `RetentionIntent=steppingStone` (A.0).
 - When reporting both, identify the present front and what the archive preserves for exploration.
 
 ##### C.18:4.4.1 - Which exclusions survive a change of candidates?

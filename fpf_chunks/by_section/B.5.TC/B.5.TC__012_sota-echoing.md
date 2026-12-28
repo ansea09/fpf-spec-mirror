@@ -6,12 +6,12 @@ section_id: "B.5.TC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:11 — SoTA-Echoing"
-line_start: 54747
-line_end: 54760
+line_start: 55693
+line_end: 55706
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -37,5 +37,5 @@ For prediction, an alternative to choosing a single account is combining predict
 
 **Adapt** that question-relative choice into :4.5's permission to retain combinations. **Reject** using such predictive weights as a verdict about causal mechanism or mathematical equivalence; those are different comparison questions. The statistical method remains with its domain, including its scoring and validation conditions. Reopen when prediction under another distribution or a different use is required. [Authors' paper](https://sites.stat.columbia.edu/gelman/research/published/stacking.pdf).
 
-Give rival accounts the corresponding inputs for the disputed inference. For complementary contributions establish which premises hold together and derive the result they make available.
+What could a comparison of final numbers miss? A lower bound can lack a route that attains it. Equal energy can conceal a phase error. Accurate predictions in ordinary use can leave the effect of intervention open (§§4.3–4.5).
 

@@ -6,12 +6,12 @@ section_id: "C.40.LG:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:5 — Archetypal Grounding"
-line_start: 106736
-line_end: 106759
+line_start: 107686
+line_end: 107709
 dependencies:
   - "C.40"
   - "C.40.JD"

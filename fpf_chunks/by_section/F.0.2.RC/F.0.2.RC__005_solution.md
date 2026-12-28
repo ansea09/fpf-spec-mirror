@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:4 — Solution"
-line_start: 143680
-line_end: 143740
+line_start: 144630
+line_end: 144690
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -70,7 +70,7 @@ A positive reconstruction concerns the inspected claim and use. It does not esta
 #### F.0.2.RC:4.4 - Follow a changed premise
 
 1. **Name the changed source or use fact.** Distinguish changed content, changed qualification window, unavailable access, defeated evidence and a different receiving question.
-2. **Recover what relied on it.** Identify the allocation, Method/candidate claim, description, pattern relation or reader use that consumed the changed premise.
+2. **Recover what relied on it.** Trace the premise through allocations, claims about a Method or candidate, descriptions and their connections to the work they guide. Start also at the uses. Does the change defeat a reason for leaving something out? Where there is no effect, show why.
 3. **Classify the resulting change at its owner.** F.0.2.MA handles allocation; A.3.2.DE description content; A.3.1.CC a contradicted maintained claim; A.3.1.MV a reusable Method variant or a non-variant change; E.8.ML the language arrangement. Use the direct source, evidence or access result when the question concerns the source, its evidence or access to it.
 4. **Retain independent results.** State why an unaffected result's relied-on basis still holds. A different file or nearby paragraph alone does not establish independence.
 5. **Repeat the affected reconstruction.** Compare the repaired action, condition, result and source return with the same promised use. If the promise itself changes, identify the narrowed or different use rather than report the original test passed.

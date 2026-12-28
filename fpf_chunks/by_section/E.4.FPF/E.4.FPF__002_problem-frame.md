@@ -6,12 +6,12 @@ section_id: "E.4.FPF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.FPF/E.4.FPF__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
   - "E.4.FPF:1 — Problem frame"
-line_start: 115405
-line_end: 115424
+line_start: 116355
+line_end: 116374
 dependencies:
   - "C.33"
   - "C.34"
@@ -24,6 +24,7 @@ dependencies:
   - "E.21"
   - "E.22"
   - "E.23"
+  - "E.24.PUB"
   - "E.4"
   - "E.4.DPF"
   - "E.4.DPF.DA"
@@ -47,9 +48,9 @@ The rebuildability record names the first-principles scope, selected Core patter
 
 Add a reference identifying the competing reading only when it passes the F.19:4 test: independent local ground, plausibility for the intended reader, a change in truth, understanding, or use, and the smallest clear correction.
 
-Use this pattern when the work changes FPF publication units or forms—such as the public opening, Readme, Architectural Reference, ToC, first-entry view, cards, or split pattern collection—or assembles the exact physical or digital carrier whose actual state or realization yields their particular expression, such as an all-in-one file, site snapshot, volume, or bundle.
+Which unit or form are you assembling or checking (opening, Readme, Architectural Reference, ToC, first-entry view, cards or split pattern collection)? Identify the physical or digital carrier whose actual state or realization gives the reader this expression, such as an all-in-one file, site snapshot, volume or bundle.
 
-Use it also when a skill-pack carrier or an MCP, retrieval, search, or assistant access route exposes the edition. When a public presentation carrier is in scope, use `E.11.PFP` for its common reader-facing form and this pattern for FPF-specific source selection and assembly.
+For a skill pack, MCP, retrieval, search or assistant service, check which edition the intended readers can obtain. When delivery matters, establish what reached them ([E.24.PUB §4.2.1](https://fpf.tools/E.24.PUB:4.2.1)). When a public presentation carrier is in scope, use `E.11.PFP` for its common reader-facing form and this pattern for FPF-specific source selection and assembly.
 
 Use `E.4.DPF` when the framework is a domain or local framework grounded in FPF. Use `E.4` when the live question is only family placement and routing among framework members.
 

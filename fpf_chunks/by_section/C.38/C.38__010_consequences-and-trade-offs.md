@@ -6,12 +6,12 @@ section_id: "C.38:9"
 section_title: "Consequences and trade-offs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__010_consequences-and-trade-offs.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:9 — Consequences and trade-offs"
-line_start: 94860
-line_end: 94871
+line_start: 95810
+line_end: 95821
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -39,5 +39,5 @@ keywords:
 | Better choice input | `C.11` receives a finite complete-enough `OptionSet` and visible gaps instead of being asked to repair its own candidates. |
 | Domain autonomy | Subject Methods keep architecture, provision, contracting, acceptance, realization, and assurance. |
 | Additional preparation cost | The team must resolve familiar labels and ask comparable questions before scoring or choosing. |
-| Bounded completeness | The parity basis is sufficient only for this decision and must reopen when a decision-changing premise changes. |
+| Bounded completeness | Check that the common terms suffice for the requested appraisal or choice. Revisit them if a changed premise could affect the answer or its grounds. |
 

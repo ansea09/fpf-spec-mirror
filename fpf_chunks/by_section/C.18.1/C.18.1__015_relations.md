@@ -6,12 +6,12 @@ section_id: "C.18.1:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__015_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:13 — Relations"
-line_start: 68218
-line_end: 68234
+line_start: 69164
+line_end: 69180
 dependencies:
   - "C.16"
   - "C.17"
@@ -45,7 +45,7 @@ keywords:
 **C.27 temporal-claim relation.**
 
 - C.27 may flag: a claim that more review capacity, tool calls, tokens, data, model capacity, parallelism, freedom of action, sprints, or another declared scale variable changes rate, learning, recovery, throughput, stabilization, or improvement.
-- This pattern keeps: scale variable, scale window, scale probes, and elasticity value.
+- This pattern keeps: scale variable, scale window, probe evidence for empirical claims, and the supported class or limit of classification.
 - Non-admissible use: more scale does not by itself establish linear improvement, and a scale word does not create a C.27 rate-change claim by itself.
 - Neighboring-pattern use: for a comparison or benchmark, cite G.9 for parity; if linear improvement is assumed, name the scale variable and scale window or state the improvement claim as an assumption.
 

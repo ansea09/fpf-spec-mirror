@@ -6,12 +6,12 @@ section_id: "C.26:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 73176
-line_end: 73242
+line_start: 74122
+line_end: 74188
 dependencies:
   - "A.10"
   - "A.15"
@@ -62,7 +62,7 @@ keywords:
 | Faithful-copy export | A survey, report, API response, or context map is treated as the live state itself. | Use bridge/export loss, `C.26.2`, or ordinary publication patterns. |
 | Unsupported property or advantage | A shortcut is called linear, fast, cheaper or compressed without the grounds for the asserted property or comparison. | Establish a linearity claim from the operator, domain and linearity argument. For a comparative advantage, use the baseline, quantity, conditions and support required by :4.5; retain the losses, use limits, alternatives and return conditions relevant to that conclusion. |
 | Hidden search problem | The option menu is frame-bound, but the text tries to solve it by naming QL. | Use the applicable search method to construct alternatives; examine a separate contextual-model obstruction only if it changes that work. |
-| Cell-like service jump | A service or access bearer is called cell-like because it has a boundary or internal state. | Use `A.6.P:4.11a` to recover only the boundary, controlled-exchange, state, viability, behavior, coupling, resource, invariant, repair, or continuity claim the current decision needs, then use that claim's subject pattern. Do not assemble the possibilities as one service bundle. Retain the analogy only for a residual QL issue that changes the decision. |
+| Cell-like service jump | A service or access bearer is called cell-like because it has a boundary or internal state. | Use `A.6.P:4.11a` to recover the service or access claim. Establish each required boundary, exchange, repair or continuity claim under its own rule. Keep the analogy as a cue where helpful. A QL use needs the separate result in §4. |
 
 Near misses remain ordinary uses unless the separate :4 activation test establishes a contextual-model obstruction.
 
@@ -89,7 +89,7 @@ Use these as quick applicability tests. The ordinary result, including a result 
 | Two service health reports use different measurement frames. | `C.16` / `F.9` first; `C.26` only if no admissible shared comparison frame remains. | Averaging the scores as one posterior-looking value. | Name the frame difference and either build an admissible comparison route or stop comparison. |
 | Team survey says "aligned", but incident behavior contradicts it. | Recover the observed work and use `C.26.2` for the collective-state question. | Treating survey output as the team state. | State the bounded reading and any serious alternative that changes it. |
 | Market "expects" a feature because many actors change behavior. | Identify the bearer or trace population and examine the domain, incentive and evidence account. | Inferring expectation or a collective System from parallel traces alone. | Retain the supported behavior or state claim, distinguishing it from the explanation of the movement. |
-| Latency is green while support load and customer promise degrade. | `C.25` / `C.16` first; `C.26.3` for multi-characteristic envelope regulation under disturbance when a candidate intervention, boundary condition, adaptation cost, or failure mode matters. Retain `C.26` / QL only when the residual contextual-model obstruction condition holds. | Calling one green metric viability. | Add envelope variables, actuators, costs, and failure mode. |
+| Latency is green while support load and customer promise degrade. | Use C.25 and C.16 for the quality and measurement questions. Use C.26.3 for viability under disturbance. Only a further obstruction under §4 warrants QL. | Calling one green metric viability. | Establish which limits hold or fail. For a proposed response, check what can change in time and at what cost. |
 | Summary compresses an architecture decision for executives. | Use an adequate coarsening account; retain QL only for a named residual obstruction. | Assuming the summary retains every decision-relevant distinction. | Use the summary where its contents suffice; recover omitted detail when the receiving decision depends on it. |
 | Diagram translates the same system into graph form. | `A.6.3.RT` first; no QL unless incompatible representation, probe, or export cue remains. | Calling any diagram a QL state model. | State how the representation language or the reasoning medium changed and which source content must remain recoverable. |
 | Low-bit model approximates expensive simulation. | Modeling, approximation, compression, or implementation pattern first; QL only if the shortcut claim depends on QL state, probe, or frame admissibility. | Treating low-bit or linear form as QL activation. | State the approximation and its relevant loss or error and use limits. If a performance advantage is claimed, supply its comparison under :4.5. |
@@ -103,7 +103,7 @@ The ordinary accounts and any supported QL finding can inform design options to 
 | Dashboard changes behavior destructively. | Delay publication, split private and public metrics, add independent sampling, or publish confidence and loss boundaries. |
 | Workshop creates alignment but is reported as discovery. | Record pre-workshop hypotheses, post-workshop commitments, and created boundary meaning separately. |
 | API read disturbs state. | Try a non-mutating or separate channel, a shadow read or another sampling time. Idempotence under repetition still allows the first read to change the state. |
-| Metrics in two contexts are not comparable. | Build a bridge or coupling record or stop comparison. |
+| Metrics in two contexts are not comparable. | Establish a basis for the particular comparison or leave it open. Check meaning under F.9 where needed and comparability of measurements under C.16. |
 | Summary is overused as source. | Recover the omitted distinction needed by the receiving use, or retain the summary when its contents suffice. |
 | Viability scalar hides damage. | Build envelope variables and actuators; add a failure-mode sensor. |
 
@@ -114,7 +114,7 @@ LLM-mediated work cycles can involve false passive reads, overused summaries, un
 | AI case | Route |
 | --- | --- |
 | LLM summary of an architecture record | `A.6.3.CSC`, `A.6.3.RT`, and `A.10` as applicable; overuse of a summary alone does not activate QL coarsening. |
-| Prompted model evaluation changes model or prompt behavior | `C.16` / `B.3` first; `C.26.1` only if the eval output is treated as a passive model-state read. |
-| Agent work cycle "discovers" requirements | `A.15` / `A.10` / `A.6` first; `C.26.1` only if the interaction created the requirement framing. |
-| Synthetic personas "represent market state" | A simulation establishes what the model produced. A claim about actual customers needs evidence or a warranted model relation covering that population. An order to hear from particular respondents calls for their own responses. Use `A.10` or `B.3` for the evidential use and `C.26.2` where a bounded, low-recoverability state reading is at issue. |
+| Prompted model evaluation changes model or prompt behavior | Use `C.16` and `A.10` for the measurement and its use, `B.3` for any assurance claim. Use `C.26.1` if the prompt could affect which state the output supports. |
+| Agent work cycle "discovers" requirements | `A.15` / `A.10` / `A.6` first; `C.26.1` if the interaction may have shaped the requirement or what the record reveals about it. |
+| Synthetic personas "represent market state" | A simulation establishes what the model produced. A claim about actual customers needs evidence or a warranted model relation covering that population. An order to hear from particular respondents calls for their own responses. Use `A.10` for evidence use and `B.3` for a named assurance claim. Use `C.26.2` to infer a collective state only where the participants form an identified System. |
 

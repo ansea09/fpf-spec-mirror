@@ -6,12 +6,12 @@ section_id: "C.26.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:5 — Archetypal Grounding"
-line_start: 73533
-line_end: 73582
+line_start: 74479
+line_end: 74528
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ Use the recorded rule for the handoff it governs. If another team will apply it,
 | Question | Workshop evidence and use |
 | --- | --- |
 | Case | A product organization considers splitting payment handling out of a checkout bounded context after repeated payment-failure incidents. |
-| Ordinary DDD finding | Checkout and Payment use different local meanings for `Order.status`, `PaymentFailure` and `Retryable`. An ordinary `F.9` bridge is needed. |
+| Ordinary DDD finding | Checkout and Payment use different local meanings for `Order.status`, `PaymentFailure` and `Retryable`. Test the correspondence needed to carry the rule across these meanings under `F.9`. |
 | Probe / intervention | The event-storming workshop starts from payment-failure dashboards and asks teams to place incidents by owner, customer impact, and recovery path. |
 | Post-probe reading | Product, Support, and Payment start treating payment failure as a customer-risk gate, not only a technical retry condition. |
 | Subsequent observations | After agreement, incident labels are reclassified, escalation changes, backlog priority changes, and the dashboard query is rewritten. |

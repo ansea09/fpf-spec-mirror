@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:4 — Solution"
-line_start: 12634
-line_end: 12694
+line_start: 12720
+line_end: 12780
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -33,7 +33,7 @@ Identify variants only through changed reusable Method semantics, preserve admis
 2. **Recover each subject and status.** Identify every `A.3.1`-admitted Method and every candidate account separately. A parent Method, candidate child, MethodDescription, representation, support configuration, and Work occurrence keep different identities and statuses.
 3. **Recover the semantic baseline.** From the parent or earlier candidate, record the reusable operations, dependencies, entry and stop rules, participant conditions, required relations, and applicability claims that matter to the maintenance use. Include the inclusion and decision rules that make professional judgments operational when those rules affect the reusable way of doing. What did the team intend, what changed during the job and which change, if any, should govern the next job? Find a condition under which repeating the adjustment would help or defeat the next operation.
 4. **Classify the observed change.** Separate changed reusable Method semantics from description wording, representation, publication, tool, prompt, support, capability, organizational System or selected structure, assignment, permission, authority, and local Work deviations. For every non-semantic change, name the changed object, the separately governed maintained result, the claim or edition affected, and the next maintenance, reconsideration, or stop action. For a representation change, locate the affected claim in its direct result, in a C.37 selection result when that selection is needed, or in a C.37.MP profile when several unlike Method-related uses must remain connected. When a profile is involved, use step 8 for its complete maintained basis. Name a direct predicate and its participants only when the disposition relies on that obtaining relation; otherwise assert no path or relation occurrence.
-5. **Construct the proposed child account.** State what to keep and change, why, for which situations, with what capability, support and evidence. If an intermediate result is hard to obtain, use §4.1.1. A traceable candidate entry can complete the maintenance task. Use C.11.DUA to decide whether further evidence could change the decision enough to warrant its cost. With no change in reusable semantics, maintain the edition, support or Work result affected.
+5. **Construct the proposed child account.** State what to keep and change, why, for which situations, with what capability, support and evidence. If an intermediate result is hard to obtain, use §4.1.1. A traceable candidate entry can complete the maintenance task. Establish what evidence or tests the assignment requires. For further inquiry, weigh what you could learn for the finding or decision against the full cost (C.11.DUA §4.2). With no change in reusable semantics, maintain the edition, support or Work result affected.
 
    **When combining Methods**, start from the next decision. What must each borrowed operation supply, to whom and by when? Can the previous operation supply it with that meaning and within the changes its Method permits? Try a case where both operations meet their original purposes and the next decision still lacks its grounds. Change the connection, supply the missing work or narrow the proposed use ([§5](https://fpf.tools/A.3.1.MV:5), [§5.2](https://fpf.tools/A.3.1.MV:5.2)).
 6. **Establish derivation without inheriting admission.** Record the source Method or candidate, change Work or source account, changed positions, chronology when relevant, and evidence supporting the derivation claim. To attribute the change to a developer, establish which part of the revision the developer devised and what was supplied by earlier work (A.3.1.WT:4.1.2). Then admit the proposed child independently under `A.3.1` or keep it as a candidate.

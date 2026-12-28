@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.EFP.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
-line_start: 132095
-line_end: 132690
+line_start: 133045
+line_end: 133640
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,7 +72,7 @@ Omitting other source content neither claims whole-source coverage nor by itself
 
 The note names a source-to-target relation when the text expresses a separately identified target, including a changed concern or effective scheme. MVPK face, pins, provenance, and other source fields are inherited by reference unless ambiguity or a load-bearing use makes them relevant.
 
-**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop expanding the reader’s note. Check [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) separately for any required record of the source and reasoning. If a class distinction still changes what to do, use the compact EFP result.
+**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop expanding the reader’s note. Check [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) separately for any required record of the source and reasoning. If a class distinction still affects what the reader can conclude or do, use the compact EFP result.
 
 **Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect the status of a participant covered by the decision, or be cited as evidence, approval, engineering justification, gate, or release reliance.
 
@@ -262,7 +262,7 @@ A publication-side reviewer starts with five questions:
 1. Which source edition is intended: what ClaimGraph, EntityOfConcern and effective ReferenceScheme identify it?
 2. What explanation did the reader ask for? Can the reader recover the relation and its grounds over the requested range from this expression and the sources they can use in time? Retain the qualifications, source references and omission disclosures that affect this use.
 3. Does the text assert changed content or concern another entity or effective scheme? If so, which exact target and independently obtaining source-to-target relation support its expression?
-4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and which explanation class changes the reader's next action?
+4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and what, if anything, does its class change for the reader’s conclusion or action?
 5. Has the expression begun carrying another unsupported claim, relation, reliance or deliberately coarsened use that must return to its direct pattern?
 
 **How do I find a missing condition?** Start where the source gives a reason for a choice. Hold the other grounds fixed where possible and ask what the source warrants if that reason fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the explanation for this choice fails? Recover what distinguishes those situations and show the reader where to establish it.
@@ -296,7 +296,7 @@ In field form, the local assignment is `explanationClass = SourcePinnedExplanati
 
 Class assignment follows, and never replaces, the ontic first screen.
 
-- `SourcePinnedExplanation` qualifies an expression or representation that expresses enough of the exact source edition for the declared use, with action-changing qualifications, source return and use-relevant omissions recoverable. It claims no whole-source coverage.
+- `SourcePinnedExplanation` qualifies an expression or representation that expresses enough of the exact source edition for the declared use, with qualifications needed for the reader’s conclusion or action, source return and use-relevant omissions recoverable. It claims no whole-source coverage.
 - `SourceLinkedExplanationReconstruction` qualifies a non-obvious connective only when it remains in the same source ClaimGraph. Either a stated derivation from the exact source claims recovers it, or the source ClaimGraph already reports an exact relation occurrence shown independently to obtain under its defining pattern. An independently true relation that the source does not claim belongs to another target ClaimGraph.
 - `DidacticRetelling` qualifies teaching or onboarding use of a sufficient source expression, including a partial expression, or of an exact target connected under `A.6.3.CR`, `A.6.3.CSC` or another applicable pattern when pedagogy changes claims, concern or effective scheme.
 - `SpeculativeRetelling` qualifies only the bounded exploratory use of an expression of a separately constituted hypothesis episteme, normally produced under `B.5.2`. It is not a speculative expression of the original source ClaimGraph.
@@ -312,7 +312,7 @@ A practical order is:
 1. identify the source's ClaimGraph, exact concern and effective scheme;
 2. test sufficiency of the text for the declared use, including qualifications and omissions;
 3. identify any changed target and independently obtaining source-to-target relation;
-4. identify the expression or representation and assign an EFP class only if that explanation-use distinction changes the reader's next action.
+4. identify the expression or representation and assign an EFP class only if that explanation-use distinction changes what the reader can conclude or do.
 
 Use `SourcePinnedExplanation` for a sufficient source expression, `SourceLinkedExplanationReconstruction` for an already justified connective explanation, `DidacticRetelling` for bounded teaching use of the identified source or target, and `SpeculativeRetelling` only for a separately constituted hypothesis episteme. A missing prerequisite returns its exact gap. Any narrower reader-help use must itself satisfy the source-expression test.
 
@@ -369,7 +369,7 @@ When a reader-fit difference changes the bounded or blocked use, state only the 
 
 ##### E.17.EFP:4.5.a. - Preservation rule
 
-Every published explanation expression under this profile expresses enough of one exact episteme edition for the declared use. Source identity rests on ClaimGraph, exact EntityOfConcern and effective ReferenceScheme. Sufficiency rests on retained action-changing qualifications, source return and disclosure of use-relevant omissions. A partial expression may satisfy both.
+Every published explanation expression under this profile expresses enough of one exact episteme edition for the declared use. Source identity rests on ClaimGraph, exact EntityOfConcern and effective ReferenceScheme. Sufficiency rests on keeping the qualifications needed for the reader’s conclusion or action, source return and disclosure of use-relevant omissions. A partial expression may satisfy both.
 
 Insufficiency does not constitute a target. Changed content, concern or effective scheme requires its own identity decision and any claimed source-to-target relation. E.24.PUB publication occurrence remains separate, and the EFP class changes neither identity nor relation.
 
@@ -538,7 +538,7 @@ Scope: **Conditional** where explanation-class ambiguity changes use. External s
 
 ### E.17.EFP:7 - Conformance Checklist
 
-These checks apply only after EFP's use condition survives the simpler-note comparison. Retain a check only if it changes the next bounded use, blocks a concrete overclaim, or preserves the source or reopen condition needed for that action.
+These checks apply only after EFP's use condition survives the simpler-note comparison. Retain a check only if it changes the next bounded use, blocks a concrete overclaim, or preserves the source or reopen condition needed for that use.
 
 Use core ordinary checks first. Conditional rows open only when reader-fit, bundle-local class difference, bounded explanation class, connective reconstruction, derivative rendering, or downstream reliance use is present.
 
@@ -580,7 +580,7 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 
 | Anti-pattern | Why it is wrong | How to avoid it |
 |---|---|---|
-| Treating every explanatory prose block as equally faithful | rendering, reconstruction, didactic work, and speculation have different review loads | first try the simpler source-linked note. When class ambiguity changes the next action, name only the applicable class, bounded/blocked use, and reopen condition |
+| Treating every explanatory prose block as equally faithful | rendering, reconstruction, didactic work, and speculation have different review loads | first try the simpler source-linked note. When class ambiguity affects the reader’s conclusion or action, name only the applicable class, bounded/blocked use, and reopen condition |
 | Letting reader-fit stay implicit when explanation is tailored | a didactic or contrastive rendering can be overinterpreted as general or policy-bearing guidance | state only the audience, interaction, question, use, or overread distinction that changes the present class or boundary. Do not publish a five-field block by default |
 | Using an EFP class as a second claim or relation track | changed claims hide behind reader-friendly prose | apply the full identity-and-bounded-sufficiency screen. If there is a separate target, identify it and the direct source-to-target relation that obtains before classifying its expression |
 | Calling a connective source-linked because `addedLinkPolicy` names it | a policy declaration is mistaken for derivation or an obtaining relation | require exact source premises and effective scheme plus a derivation, or an exact relation claim already in the source plus an independently obtaining occurrence. Otherwise withhold the connection. Establish any new target separately |
@@ -613,13 +613,13 @@ EFP keeps the identity and bounded-use check when it changes the permitted use o
 | Current LLM-explanation work tests faithfulness through model-behaviour intervention rather than surface plausibility alone. | Chuang et al. (2026), *FaithLM: Towards Faithful Explanations for Large Language Models*, EACL DOI `10.18653/v1/2026.eacl-long.177`; current research line. | Use an intervention-shaped evaluation only when the task asks whether an LLM explanation reflects model decision behaviour. | EFP's source ClaimGraph comparison is not a FaithLM score and does not import model-internal faithfulness into ordinary engineering text. |
 | Retrieval quality, answer faithfulness, and answer relevance are distinct RAG evaluation dimensions. | Es et al. (2023), *RAGAS*, arXiv:`2309.15217`; Saad-Falcon et al. (2023), *ARES*, arXiv:`2311.09476`; RAG-evaluation method lineage. | Keep retrieved context, source use, and claim recoverability separate for RAG-generated explanations. | These metrics do not define FPF ontology, do not exhaust current RAG evaluation, and do not apply without a retrieval pipeline. |
 | Repeated queries, evolving models/data, responsiveness, and traceability create system-level demands for interactive XAI. | Labarta et al. (2026), *X-SYS: A Reference Architecture for Interactive Explanation Systems*, arXiv:`2602.12748v3`; current emerging preprint. | Use interaction-sensitive prompts only for an interactive explanation system. | Do not transfer a five-component XAI system architecture or its fields to a static human-authored note, and do not treat an emerging preprint as settled standard. |
-| Decide whether ordinary human-authored engineering explanation needs EFP at all. | No external source in this set establishes EFP's four-class architecture for that population. Local evidence is the two-case task replay in E.17.EFP:5.7. | Prefer a source locator plus one bounded/blocked-use sentence when that performs the task. Use EFP only when class ambiguity changes action. | Present this branch as provisional local design rationale, not current external SoTA. Reopen if exact technical-writing, discourse, or decision-record evidence changes the comparison. |
+| Decide whether ordinary human-authored engineering explanation needs EFP at all. | No external source in this set establishes EFP's four-class architecture for that population. Local evidence is the two-case task replay in E.17.EFP:5.7. | Prefer a source locator plus one bounded/blocked-use sentence when that performs the task. Use EFP only when class ambiguity affects what the reader can conclude or do. | Present this branch as provisional local design rationale, not current external SoTA. Reopen if exact technical-writing, discourse, or decision-record evidence changes the comparison. |
 
 **Source-grounded branch.** The XAI/NLP/RAG sources justify caution about generated or model-facing explanations: fluency, plausibility, retrieved context, or an `AI summary` label does not establish claim preservation, evidence, or reliance. They support the focused identity and use check only when that population is current.
 
 **Local human-authored branch.** Use the source-linked note when its contents and use limit complete the intended job. E.17.EFP:5.7 gives the editorial grounds for that choice. To claim that readers understood it more readily, took less time or made fewer errors, compare the outcomes in the relevant work. The same questions apply to a generated note.
 
-**Retained result.** Keep only the identity-and-bounded-sufficiency screen, an explanation class when it changes the next action, the compact bounded/blocked use, and a reopen condition. Add reader-model, trace, provenance, evidence, RAG, self-consistency, or interactive-system details only when their exact source-scoped situation is present.
+**Retained result.** Keep only the identity-and-bounded-sufficiency screen, an explanation class when it affects the reader’s conclusion or action, the compact bounded/blocked use, and a reopen condition. Add reader-model, trace, provenance, evidence, RAG, self-consistency, or interactive-system details only when their exact source-scoped situation is present.
 
 ### E.17.EFP:12 - Relations
 

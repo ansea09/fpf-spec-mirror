@@ -6,12 +6,12 @@ section_id: "F.17:14"
 section_title: "Closure conditions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__018_closure-conditions.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:14 — Closure conditions"
-line_start: 150937
-line_end: 150953
+line_start: 151887
+line_end: 151903
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -58,7 +58,7 @@ One row is ready for its declared citation use only when:
 - the exact F.18 NameCard, selected Tech designation and any Plain designation are current for this public-row gate;
 - every `SchemeSenseCell` resolves to one by-value ReferenceScheme, local expression, and local-sense claim;
 - every relied-on local-sense basis is an actual two-participant `LocalSenseBasisRelation` and every description/source/publication object remains separate;
-- any row use that relies on semantic correspondence between different local meanings cites an obtaining F.9 Bridge for the exact endpoints, a separate affirmative use claim and current A.10 reliance for that use or, when a named assurance claim is needed, the corresponding B.3 assurance result;
+- any row use that relies on semantic correspondence between different local meanings cites each obtaining F.9 Bridge for its exact endpoints, a separate affirmative claim for the complete use (§4, step 6) and current A.10 reliance for that use or, when a named assurance claim is needed, the corresponding B.3 assurance result;
 - the row has one decision, an admitted citation use, any grounded blocked-use claim, an edition designator, and a reopen condition;
 - any historical continuation is an exact C.2.1 `EpistemeEditionRelation` rather than shared id or title;
 - any claimed availability has E.24.PUB grounds at the granularity asserted; an ordinary availability statement is sufficient when no finer identity or change question is current; and

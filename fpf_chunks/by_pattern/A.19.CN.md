@@ -6,12 +6,13 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CN.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
-line_start: 41007
-line_end: 41415
+line_start: 41868
+line_end: 42276
 dependencies:
+  - "A.10"
   - "A.19"
   - "A.6.1"
   - "C.16"
@@ -47,7 +48,7 @@ keywords:
 > **Reader guide.**
 > - “What does `NormalizationMethodId/…InstanceId/≡_UNM/NormalizationFix` mean?” → **A.19.UNM**.
 > - “What is an Indicator / `IndicatorChoicePolicy` and why NCV ≠ Indicator?” → **A.19.UINDM**.
-> - “Why can we trust a normalization / where does calibration or evidence live?” → **C.16 (MM‑CHR)**.
+> - “Will this normalization preserve the distinctions I need?” → **A.19.UNM §4.4**. For calibration use **C.16**. For the evidence needed to reuse the result see **CC‑A19.D1‑11**.
 > - “What is admissible to compare or aggregate, and what is `MinimalEvidence`?” -> **G.0 (CG-Spec)**.
 
 ### A.19.CN:1 - Context
@@ -128,7 +129,7 @@ CN‑Spec {
 
 **Reading:** the CN-frame is the selected characteristic space and chart for the declared bearer or bearer kind and intended use. When `bearer_ref` identifies a kind to delimit the candidate bearers, the specification applies to readings about members of that kind. Each reading retains the individual subject or participant tuple required by its Characteristic under A.19. Apply the admission and comparison conditions to the actual operand pair.
 
-The normalization block is needed for normalization-based comparison; coordinatewise comparison can omit it. Add maintenance arrangements when the specification is retained for later reuse or maintained as a shared edition. `CN‑Spec` fixes the editions, comparison basis, qualifying scope/window and admission evidence needed by that use, with normalization references and aggregation choices when used. A.19.UNM defines normalization semantics, A.19.UINDM defines indicatorization, C.16 supplies measurement and evidence backing, and G.0 supplies the applicable admission conditions. A `Γ_fold` cites its law and applicability basis. Its property codes express only the claims needed by this use; A.9 supplies an unresolved law choice or property check, while ULSAM retains the CHR fold and admissibility rules.
+The normalization block is needed for normalization-based comparison; coordinatewise comparison can omit it. Add maintenance arrangements when the specification is retained for later reuse or maintained as a shared edition. `CN‑Spec` fixes the editions, comparison basis, qualifying scope/window and admission evidence needed by that use, with normalization references and aggregation choices when used. A.19.UNM defines normalization semantics, A.19.UINDM defines indicatorization, C.16 supplies measurement grounds, and G.0 supplies the applicable admission conditions. A `Γ_fold` cites its law and applicability basis. Its property codes express only the claims needed by this use; A.9 supplies an unresolved law choice or property check, while ULSAM retains the CHR fold and admissibility rules.
 
 The space reference selects the space itself. Add `characteristicSpaceDescriptionRef` when the selected use needs one definition or description edition; UNM and UINDM require this pin for their applications. Resolve the pair under A.19:5.1.1.1 and check that the description supplies the basis of that same space. An unchanged space may have a different description episteme, and a changed basis may require a different space even when the description retains its familiar title.
 
@@ -136,7 +137,7 @@ The space reference selects the space itself. Add `characteristicSpaceDescriptio
 
 **Did the change occur before or after the calculation?** To reuse a difference, substitute the new readings at its two ends. The same [positive affine conversion](https://fpf.tools/A.18:4.2) at both ends of every pair multiplies all differences by the same positive factor. Their order survives. A strictly increasing conversion by itself preserves the order of the endpoints. It can stretch one part of the Scale more than another. If the same old difference can then have different values, recover the endpoints or establish bounds sufficient for the comparison. For a revised calibration, include the uncertainty shared by the readings ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)).
 
-**Mechanism references.** `UNM_id` identifies the admitted normalization mechanism. `NormalizationMethodId` and `NormalizationMethodInstanceId` retain the meanings declared by A.19.UNM, and evidence for a relied-on instance remains with C.16. CN‑Spec neither redefines those terms nor implies transport or a cross-local relation.
+**Mechanism references.** `UNM_id` identifies the admitted normalization mechanism. `NormalizationMethodId` and `NormalizationMethodInstanceId` retain the meanings declared by A.19.UNM. Check the grounds for using that instance under CC‑A19.D1‑11. CN‑Spec neither redefines those terms nor implies transport or a cross-local relation.
 
 **L‑CN‑Spec‑NORM‑IDs (by reference).** Cite the normalization identifiers defined by A.19.UNM.
 
@@ -393,7 +394,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 #### A.19.CN:11.1 - **SCR — Acceptance (first introduction)**
 
 * **SCR‑A19.4‑S01 (Completeness).** CN-Spec has every applicable mandatory value. Each cs_basis position declares its Scale and value meanings, Unit when that Scale has one, and any preference rule used for desirability ranking. Descriptive comparisons need no preference rule. The chart names its reference state and coordinate patch; measured values cite their C.16 measurement method/protocol, while evaluated or otherwise ascribed values cite the rule and basis that establish them, as required by CC-A19.D1-2 and CC-A19.D1-3.
-* **SCR‑A19.4‑S02 (Normalization clarity).** Check CC‑A19.D1‑4. Resolve the configured instance and the description of its space for each application. If instances are referenced in assurance logs, their evidence/backing and validity constraints are handled by C.16, not by A.19.CN.
+* **SCR‑A19.4‑S02 (Normalization clarity).** Check CC‑A19.D1‑4. Resolve the configured instance and the description of its space for each application. For an instance cited in an assurance log, check its validity and evidence under A.19.UNM §4.1 and CC‑A19.D1‑11. Use C.16 for its measurement grounds.
 * **SCR‑A19.4‑S03 (Comparability test).** Establish that the basis supports the intended comparisons. Show one coordinatewise or normalization-based comparison with the grounds for its result. Use an Evidence Graph reference when that is how the required basis is represented.
 * **SCR‑A19.4‑S04 (Γ‑fold audit).** When aggregation is used, establish that the declared law and model support the intended result throughout the required domain. Reconstruct the calculation on its inputs. A replay checks the calculation on those inputs.
 * **SCR‑A19.4‑S05 (Required certification).** Identify the receiving claim/control and relied-on CN-Spec edition or admission basis. If independent certification is required, apply the control to the actual participants, their work, the authority to issue and the disposition for this edition. When testing the separation rule itself, try successive same-holder assignments and overlapping different-holder assignments. When neither an independent-certification claim nor a control applies, keep the sufficiently grounded comparison; add a certification status only when it matters to the receiving use.

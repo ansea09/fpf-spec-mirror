@@ -6,12 +6,12 @@ section_id: "A.19.SPR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:4 — Solution"
-line_start: 40037
-line_end: 40143
+line_start: 40898
+line_end: 41004
 dependencies:
   - "A.10"
   - "A.16"
@@ -74,8 +74,8 @@ The optional fields are triggered separately:
 | Add this field | Only when... |
 | --- | --- |
 | `predicateRef` | the pattern defines or needs a reusable predicate. |
-| `criteriaOrEvidenceRef` | a receiving decision relies on the criterion or evidence identity. |
-| `allowedUse` | the same value could drive materially different actions. |
+| `criteriaOrEvidenceRef` | a required claim or decision relies on the criterion or evidence identity. |
+| `allowedUse` | the same value could lead to materially different conclusions or actions. |
 | `blockedInference` | the independently grounded plausible-reader test above warrants the correction, such as preventing an unsupported inference from readiness to gate passage. |
 | `checkAgainWhen` | expiry or change could alter the claim or action during the intended use. |
 | references and machine fields | the receiving use depends on those identities, including automation, audit, comparison or replay. |
@@ -146,7 +146,7 @@ When `readiness` or `ready` still hides which governed value is meant, use `E.10
 
 A technical field such as `...Status`, `...Readiness`, or `...State` may stay when the text makes three things clear: what item the field describes, which values it can take, and which rule or criterion gives those values meaning.
 
-Add an allowed-use boundary when it changes the receiving action. Apply §4's grounded plausible-reader test before adding a blocked inference. Add a validity window or recheck condition when change could alter the claim or action during use. Add an identifier when that use depends on the identity.
+Add an allowed-use boundary when it changes what the recipient can conclude or do. Apply §4's grounded plausible-reader test before adding a blocked inference. Add a validity window or recheck condition when change could alter the claim or action during use. Add an identifier when that use depends on the identity.
 
 If the three basic facts are missing, complete them or replace the field with the ordinary sentence the reader needs. A narrowing adjective alone does not recover the claim.
 

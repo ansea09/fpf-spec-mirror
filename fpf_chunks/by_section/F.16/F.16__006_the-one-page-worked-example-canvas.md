@@ -6,12 +6,12 @@ section_id: "F.16:5"
 section_title: "The one-page Worked-Example Canvas"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__006_the-one-page-worked-example-canvas.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:5 — The one-page Worked-Example Canvas"
-line_start: 149587
-line_end: 149618
+line_start: 150537
+line_end: 150568
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,9 +54,9 @@ keywords:
 
 1. **Title, working situation, and gain.** Ask what the recipient is to learn to explain, choose or do. Find the inference they may have difficulty following. When a particular case is the subject, its supported answer can complete the work.
 
-   **How can you bring out a difference?** To compare which answers two rules permit, look for an input and an answer that one rule permits and the other excludes under the same conditions. Two different answers could both be allowed by both rules. If the rules instead prescribe different frequencies or orders for the same answers, compare those over the relevant series of choices. If a summary is supposed to determine one exact answer, try to construct two situations that give the same summary and require different answers. When several answers are acceptable, a pair may miss the difficulty. For a finite list of possible answers, fix the summary. For each answer seek a situation with that summary in which the answer fails. Finding one for every answer shows that the summary alone cannot secure a correct choice. If each situation has a solution, can the reader make the necessary distinctions in time? If so, show how. Otherwise explain what would have to change in the task, means or timing. If one situation has none, explain that obstacle. Where an answer works throughout, explain why and illustrate the difficult step in that argument.
+   **How can you bring out a difference?** To compare which answers two rules permit, look for an input and an answer that one rule permits and the other excludes under the same conditions. Two different answers could both be allowed by both rules. If the rules instead prescribe different frequencies or orders for the same answers, compare those over the relevant series of choices. If a summary is supposed to determine one exact answer, try to construct two situations that give the same summary and require different answers. When several answers are acceptable, a pair may miss the difficulty. If you can list every answer open to the practitioner, fix the summary. For each answer seek an admissible situation with that summary in which the answer fails. Finding one for every answer shows that the summary alone cannot secure a correct choice. If each situation has a solution, can the reader make the necessary distinctions in time? If so, show how. Otherwise explain what would have to change in the task, means or timing. If one situation has none, explain that obstacle. Where an answer works throughout, explain why and illustrate the difficult step in that argument.
 
-2. **Worked claim.** State the decision the reader can make in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. Put this reasoning in a passage readers can use without the story, or lead directly to the relevant method. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
+2. **Worked claim.** State what the reader can establish or decide in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. Put this reasoning in a passage readers can use without the story, or lead directly to the relevant method. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
 
 3. **Actual subjects.** Show the practitioner using the general concepts to identify the objects of the case. In the archive, “the second transcription depends on the first as its source for this spelling” names both the documents and the relation that affects the judgement. If readers need an intermediate professional concept, show how they use it. An editor checks the provenance of a transcription by finding out which document the copyist read. Keep the claim about the letter distinct from the claim about a copy.
 
@@ -64,7 +64,7 @@ keywords:
 
 5. **Exact source basis.** Cite the source and edition. Resolve wording that affects the answer under its effective scheme. For an F.9 test identify both F.17 cells by value or by a reference resolving to that value.
 
-6. **Obtaining relations.** Name the participants and state how they are related, including the orientation of a directed relation. Identify the inference the reader can draw in the intended direction of use. Show what supports that inference and which information, if lost in a transfer, could change the receiving action. Use F.9 when the example tests a proposed relation between local meanings with different interpretation bases. Assert a Bridge only if its predicate holds.
+6. **Obtaining relations.** Name the participants and state how they are related, including the orientation of a directed relation. Identify the inference the reader can draw in the intended direction of use. Show what supports that inference and which information, if lost in a transfer, could change the recipient’s conclusion, action or grounds for either. Use F.9 when the example tests a proposed relation between local meanings with different interpretation bases. Assert a Bridge only if its predicate holds.
 
    Use the applicable patterns for membership, enactment, Work, measurement, evidence, fulfilment, kind, assignment, publication and transformation. Test direct measurement before treating a reading as an indicator. Use C.16.P for a distinct indicator. If its rule is missing, return A.6.RCD `missing-governor` for the dependent inference. Preserve direct measurements and established bounds.
 

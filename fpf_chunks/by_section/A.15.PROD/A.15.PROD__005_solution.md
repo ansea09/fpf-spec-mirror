@@ -6,12 +6,12 @@ section_id: "A.15.PROD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:4 — Solution"
-line_start: 37487
-line_end: 37703
+line_start: 38348
+line_end: 38564
 dependencies:
   - "A.1"
   - "A.10"
@@ -41,7 +41,7 @@ The practitioner **MUST** separate the production questions the recipient needs 
 
 When the receiving use needs the separately referable claim, identify its C.2.1 episteme. When the receiving use also depends on availability to an audience through a form or carrier, establish the separate E.24.PUB publication occurrence.
 
-**Core and branch cut.** Start from the decision. For each answer identify the participants and connect the facts through declared predicates or a local compound claim under A.6.RCD disposition 2.
+**Core and branch cut.** Start from the production question. For each answer identify the participants and connect the facts through declared predicates or a local compound claim under A.6.RCD disposition 2.
 
 Recover Work, transformations, identity, evidence and later uses under their own rules. Carry over a fact only where it supports the selected claim.
 
@@ -82,7 +82,7 @@ Missing or failed F.6 alone preserves independently admitted Work. If the same f
 
 Name an additional enactment, binding, resource-use, or affected-referent relation only when the production claim uses that independently obtaining fact; none is a field stored in the occurrence.
 
-A neighboring object enters only when a named predicate or filled local claim connects it to the selected Work, entity, or claim and omitting that connection would change the named action or decision. Otherwise keep method descriptions, work plans, objectives, commitments, product specifications, evaluation results, and E.24.PUB publication occurrences, forms, and carriers separate. None is constitutive of every production occurrence.
+A neighboring object enters only when a named predicate or filled local claim connects it to the selected Work, entity, or claim and omitting that connection could change the required finding, its grounds or the action. Otherwise keep method descriptions, work plans, objectives, commitments, product specifications, evaluation results, and E.24.PUB publication occurrences, forms, and carriers separate. None is constitutive of every production occurrence.
 
 #### A.15.PROD:4.3 - Select one production-work branch
 
@@ -238,7 +238,7 @@ Use §4.7 for each question. Go to §4.3 for the whole or part, §4.5 for incept
 
 If later reuse needs a durable claim, identify its C.2.1 episteme; if the receiving use also needs availability through a form or carrier, establish the separate E.24.PUB occurrence.
 
-Open delivery, acceptance, release, publication, availability, result, evidence, assurance, or relation-kind questions only when the named action or decision asks one of them; none follows from the production answer.
+Open delivery, acceptance, release, publication, availability, result, evidence, assurance, or relation-kind questions only where the requested finding, action or decision requires them. Establish each on its own grounds.
 
 
 

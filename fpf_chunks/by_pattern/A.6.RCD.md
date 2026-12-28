@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RCD.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
-line_start: 24752
-line_end: 25175
+line_start: 25502
+line_end: 25925
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -179,7 +179,7 @@ These are economy dispositions, not maturity stages. Later need can reopen a loc
 
 #### A.6.RCD:4.4 - Keep kinds, predicates, claims, and occurrences distinct
 
-The admitted relation kind classifies occurrences; its direct predicate states their obtaining condition. The subject facts or constituting history determine whether the relation obtains. A claim-bearing episteme asserts affirmative, negative or rule-qualified modal content about that relation. Available evidence supports, refutes or leaves that assertion unresolved; lack of a deciding fact does not itself settle obtaining. Apply §0.1 to the unresolved claim, and use A.6.REL when the receiving use needs explicit occurrence identity.
+The admitted relation kind classifies occurrences; its direct predicate states their obtaining condition. The subject facts or constituting history determine whether the relation obtains. A claim-bearing episteme asserts affirmative, negative or rule-qualified modal content about that relation. Available evidence supports, refutes or leaves that assertion unresolved; lack of a deciding fact does not itself settle obtaining. Apply §0.1 to the unresolved claim, and use A.6.REL §4.2 if you need a count or the identity of an occurrence.
 
 | Object | What it is | What it is not |
 | --- | --- | --- |
@@ -379,7 +379,7 @@ The formal examples can bias authors toward syntax-first reasoning. The method t
 5. **Substrate authority.** Every used constructor has semantics in the selected substrate; nontrivial, interoperable, proof-bearing, or reusable derivation pins the substrate and edition.
 6. **Derivation and use.** The selected constructor and base claims support the result required by the receiving use. Existing proof or verification may suffice; positive or discriminating cases are added where needed to establish or explain a consequential condition.
 7. **Lightest disposition.** Exactly one of the four dispositions closes the current use; later branches are not opened by habit.
-8. **Claim polarity and occurrence boundary.** Direct and compound assertions may be affirmative, negative, or rule-qualified modal claims. The subject predicate defines the test, current case facts or constituting history determine its satisfaction, and the assertion states the result without creating an occurrence. The three blocker phrases in section 0.1 remain distinct and are not predicate values. Use A.6.REL only when a satisfied affirmative case has an occurrence whose identity a named use consumes.
+8. **Claim polarity and occurrence boundary.** Direct and compound assertions may be affirmative, negative, or rule-qualified modal claims. The subject predicate defines the test, current case facts or constituting history determine its satisfaction, and the assertion states the result without creating an occurrence. The three blocker phrases in section 0.1 remain distinct and are not predicate values. For a count or bound, apply the identity rule in each possible history ([A.6.REL §4.2.1](https://fpf.tools/A.6.REL:4.2.1)). Before referring to a particular occurrence, establish that the relation held on that occasion and identify it.
 9. **Definition identity and reuse boundary.** A subject-bounded compound-law episteme names the subject as its `EntityOfConcern` and states that reuse does not travel to another subject. A reusable predicate-definition episteme names the reusable predicate definition as its `EntityOfConcern`. Both state applicability and visible base dependencies.
 10. **Definition/signature boundary.** A reusable predicate-definition episteme may satisfy ordinary A.6.0 `U.Signature` membership before relation-kind admission. It is not a `RelationSignature`, does not classify relation occurrences, and does not make one obtain.
 11. **Derived-kind candidate and admission.** When a named use needs stable occurrence semantics, the A.6.RCD application records a derived-kind candidate plus a proposed direct subject settlement covering derivation and dependencies, obtaining, applicability, recurrence where current, and a direct occurrence-identity rule. Apply the admission predicates defined in `E.24` and `E.24.UK`, and the parsimony predicate in `A.11` when current. Neither the proposal nor a `SubjectPatternLocator` admits the kind. Only an admitted relation kind proceeds to an A.6.0 `RelationSignature`; ordinary `U.Signature` membership of a predicate-definition episteme is independent of that branch.

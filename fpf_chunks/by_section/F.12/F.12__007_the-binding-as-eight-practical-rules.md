@@ -6,15 +6,17 @@ section_id: "F.12:6"
 section_title: "The binding, as eight practical rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__007_the-binding-as-eight-practical-rules.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:6 — The binding, as eight practical rules"
-line_start: 148072
-line_end: 148163
+line_start: 149022
+line_end: 149113
 dependencies:
   - "A.10"
   - "A.15.1"
+  - "A.17"
+  - "A.18"
   - "A.2.3"
   - "A.3.2"
   - "A.6.1"
@@ -50,7 +52,7 @@ keywords:
 ### F.12:6 - The binding, as eight practical rules
 
 **R1 — Match the promise to delivery.**
-Identify the terms in force for the recipient on that occasion. Match the cases they cover to the actions and outcomes you can establish. Investigate unmatched cases. An incomplete work log and an unanswered request can leave the same gap. Was one service due for each recipient, or did the results have to work together? Was the provider bound to supply an existing result or perform the work anew? In the latter case establish that performance too ([§9.4](https://fpf.tools/F.12:9.4)). If the order leaves the method of judgement to the evaluator, select evidence that distinguishes the outcomes permitted by the terms. Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
+Identify the terms in force for the recipient on that occasion. Match the cases they cover to the actions and outcomes you can establish. Check what an unmatched case could change. Resolve it or bound its effect for the judgement at hand (R4). Carry out any investigation the terms require. An incomplete work log and an unanswered request can leave the same gap. Was one service due for each recipient, or did the results have to work together? Was the provider bound to supply an existing result or perform the work anew? In the latter case establish that performance too ([§9.4](https://fpf.tools/F.12:9.4)). If the order leaves the method of judgement to the evaluator, select evidence that distinguishes the outcomes permitted by the terms. Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
 
 **R2 — Establish what the evidence concerns.**
 Ask whether the evidence directly concerns the promised outcome in its window. A receipt naming the recipient and the promised edition may establish delivery. For a measured characteristic, check whether the observation and measurement model directly concern that characteristic. If they do, use C.16 for measurement and A.10 for evidence use. Commands, approvals and MethodDescriptions can establish a separately promised command, approval or document when the evidence supports it. A claim about a subsequent outcome needs grounds for that outcome.
@@ -85,7 +87,7 @@ Read the admissible results from the acceptance specification’s `verdictScaleD
 The calculation shape does not select a verdict scale. Use the exact scale declared by the acceptance specification.
 
 **R6 — State every needed relation directly.**
-Use A.2.3 for promise use, delivery, and fulfilment; C.16 for observation and measurement; the defining or testing pattern for any indicator relation; A.10 for the descriptive evidence-provenance path and bounded reliance on independently established direct relations; B.3 only for an actual named assurance claim; and F.9 only when distinct local meanings themselves require a semantic relation.
+Use A.2.3 for promise use, delivery, and fulfilment; A.15.1 for observing the delivery, C.2 for combining the resulting claims, A.17 and A.18 for the characteristic, scale and unit, C.16 for measurement; the defining or testing pattern for any indicator relation; A.10 for the descriptive evidence-provenance path and bounded reliance on independently established direct relations; B.3 only for an actual named assurance claim; and F.9 only when distinct local meanings themselves require a semantic relation.
 
 One generic Bridge cannot establish clause–Work fit, measurement, indicator validity, evidence, evaluation, status, or fulfilment. A passing reliance disposition requires the evidence demanded by the acceptance claim and its direct rule; a descriptive path alone is insufficient.
 
@@ -93,7 +95,7 @@ One generic Bridge cannot establish clause–Work fit, measurement, indicator va
 Count eligible cases from the event the promise names. Compare that population with the one the records cover. Resolve omissions, exclusions and duplicates before relying on a count, or bound their effect. A monthly verdict, a batch verdict and an incident verdict answer different questions. Keep earlier verdicts with the promise, monitor and window used at the time.
 
 **R8 — Preserve result, status, and assertion boundaries.**
-Keep the result on its declared acceptance scale. When the evidence leaves more than one fulfilment outcome open, state the unresolved decision and its grounds. Assert a ClauseStatus such as `Satisfied`, `Violated` or `Pending`, or an EvidenceStatus such as `Inconclusive`, only under its applicable F.10 rule. Create a verdict episteme when another use needs that durable assertion.
+Keep the result on its declared acceptance scale. When the evidence leaves more than one fulfilment outcome open, report what the evidence settles, what remains open and which fact would distinguish the outcomes. Assert a ClauseStatus such as `Satisfied`, `Violated` or `Pending`, or an EvidenceStatus such as `Inconclusive`, only under its applicable F.10 rule. Create a verdict episteme when another use needs that durable assertion.
 
 #### F.12:6.1 - What can we still establish after changing which cases get through?
 

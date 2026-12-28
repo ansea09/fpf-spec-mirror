@@ -6,12 +6,12 @@ section_id: "G.10:4"
 section_title: "Solution — SoTA‑Pack(Core) as the shipping object and publication kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.10/G.10__005_solution-sota-pack-core-as-the-shipping-object-and-publication-kit.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
   - "G.10:4 — Solution — SoTA‑Pack(Core) as the shipping object and publication kit"
-line_start: 158101
-line_end: 158386
+line_start: 159051
+line_end: 159336
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -67,7 +67,7 @@ Under `Nil‑elision`, compute the effective obligations, pins and triggers as `
 * `CoreConformanceProfileIds` := `{GCoreConformanceProfileId.PartG.AuthoringBase, GCoreConformanceProfileId.PartG.TriStateGuard, GCoreConformanceProfileId.PartG.UTSWhenPublicIdsMinted, GCoreConformanceProfileId.PartG.ShippingBoundary}`
 
 * `RSCRTriggerSetIds` := `{ GCoreTriggerSetId.RefreshOrchestration }`
-  *(payload pins: `PackId(UTS)`, `PackRef.edition`, `publicationScopeId`, `CNSpecRef.edition`, `CGSpecRef.edition`, `PlanItemRefs := ⟨WorkPlanRef, planLocalContentLocator⟩[]`, `AuditPins`, `UTSRowId[]`, `PathId/PathSliceId`, crossing policy pins, `TelemetryPinIds`, relevant upstream artefact ids)*
+  *(payload pins as applicable: `PackId(UTS)`, `PackRef.edition`, `publicationScopeId`, `CNSpecRef.edition`, `CGSpecRef.edition`, `PlanItemRefs := ⟨WorkPlanRef, planLocalContentLocator⟩[]`, `AuditPins`, `UTSRowId[]`, `PathId/PathSliceId`, crossing policy pins, `TelemetryPinIds`, relevant upstream artefact ids)*
 
 * `DefaultsConsumed` := `{ DefaultId.PortfolioMode, DefaultId.DominanceRegime, DefaultId.GammaFoldForR_eff }`
   *Resolve their definitions through `G.Core.DefaultGoverningDefinitionIndex`.*
@@ -103,12 +103,12 @@ SoTA‑Pack(Core) :=
   PackId(UTS), PackRef.edition,
   publicationScopeId,
   contextSliceId?,
-  CG-FrameContext,
+  CG-FrameContext?,           // when a CG frame governs the shipment or cited use
   entityOfConcern, GroundingHolon?, ReferencePlane, // subject of the pack-level claim, empirical ground when used, and plane
 
   // Governing spec refs (refs + edition pins; semantics governed by their patterns)
-  CNSpecRef := ⟨A.19 ref, CNSpecRef.edition⟩,
-  CGSpecRef := ⟨G.0 ref,  CGSpecRef.edition⟩,
+  CNSpecRef? := ⟨A.19 ref, CNSpecRef.edition⟩,
+  CGSpecRef? := ⟨G.0 ref,  CGSpecRef.edition⟩,
 
   // Selector-facing selection/parity roster token (conceptual; no formats mandated)
   PortfolioRosterId?,        // produced by `G.10‑1` as part of composition; may cite ε and the applicable pinned regime/mode refs
@@ -159,7 +159,7 @@ PortfolioRoster@Context :=
 ⟨
   PortfolioRosterId,
   PackId(UTS), PackRef.edition,
-  CG-FrameContext,
+  CG-FrameContext?,          // for a roster under a CG frame
   entityOfConcern,
 
   // Selector operation and default-resolution support
@@ -194,7 +194,7 @@ PortfolioRoster@Context :=
 ⟩
 ```
 
-The roster cites G.5 `MethodFamilyRowRef = <MethodFamilyId, rowEdition>` and `GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>` values. A lineage id alone cannot replay the selected membership or grouping basis; each row ref resolves its immutable source edition.
+For family rows, cite G.5 `MethodFamilyRowRef = <MethodFamilyId, rowEdition>` and `GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>` values. A lineage id alone cannot replay the selected membership or grouping basis; each row ref resolves its immutable source edition.
 
 Shipping these references neither admits the members nor creates their grouping. Preserve the row's G.5 local or public registry-identity contract. A visible project-local row is not automatically a public registry entry; intentional public registration adds S1/S1′ naming and UTS duties. G.10's independently applicable pack-shipping requirements and E.24.PUB availability conditions still apply.
 
@@ -202,7 +202,7 @@ Shipping these references neither admits the members nor creates their grouping.
 
 The `selectorOutcomeKind`, `setResultFamily`, `handoffKind`, `sourceSetFamily`, `sourceSetComposition`, `derivedViewKind`, `basePaletteRef`, `lensId`, and `shortlistId` fields carry payload metadata or references inside the shipped publication form. They do not define publication face kinds, publication form kinds, interop publication form kinds, or carrier kinds, and the rules of `G.5`, `C.18`, `C.19` and `G.2` remain with those patterns.
 
-**Interpretation constraints (normative by delegation).** `G.Core` conformance requires the applicable CN or CG governing specification and its edition to be cited under its own rule. It also enforces the shared invariants for crossing visibility and penalty routing, tri-state guards, set returns, the P2W split, defaults and RSCR trigger types (`CC‑G10‑CoreRef`).
+**Interpretation constraints (normative by delegation).** `G.Core` conformance requires the applicable CN or CG governing specification and its edition to be cited under its own rule. Preserve each specification and frame required by the shipment or any included use. A purely local declaration outside those conditions needs none merely because it is shipped. It also enforces the shared invariants for crossing visibility and penalty routing, tri-state guards, set returns, the P2W split, defaults and RSCR trigger types (`CC‑G10‑CoreRef`).
 
 #### G.10:4.3 - Shipping procedure (normative)
 
@@ -214,7 +214,7 @@ Work backwards from what the recipient has to do with the shipment. To replay a 
 4. **S‑4 — Anchor and publish citations.** Preserve the A.10 source and finding needed for downstream use, including the direct references in a C.23 `AdmissibilityLedger`. Publish or record the `PathId/PathSliceId` when that relied-on finding is addressable under G.6. The same distinction applies when a changed finding reopens a dependent decision.
 5. **S‑5 — Expose CrossingBundle.** For each GateCrossing relevant to the shipped artefacts, expose the required `CrossingBundle` references (fail fast on missing or non‑conformant bundles when required).
 6. **S‑6 — Emit telemetry pins for refresh planning.** Whenever illumination increases or archive/OEE pin state changes, emit PathSlice‑keyed telemetry with policy‑id and the active `…Ref.edition` pins (and QD `EmitterPolicyRef`/`InsertionPolicyRef` when applicable).
-7. **S‑7 — Publish to UTS (twin labels).** Complete S‑8 first where applicable. Mint/refresh UTS Name Cards needed to cite the pack and shipped heads (Tech/Plain twins when required); a claimed cross-context semantic correspondence cites its F.9 relation, separate bounded-use claim and reliance. G.7 calibration and loss notes support that bounded use. A commission to prepare the pack can finish with the prepared edition. To issue it, establish who may release it, perform the applicable E.24.PUB publication and verify that its intended audience can obtain that edition. Receipt or use by a particular partner needs evidence for that further claim.
+7. **S‑7 — Publish to UTS (twin labels).** Complete S‑8 first where applicable. Mint/refresh UTS Name Cards needed to cite the pack and shipped heads (Tech/Plain twins when required); a claimed cross-context semantic correspondence cites its F.9 relation, separate bounded-use claim and reliance. Retain the loss notes and any G.7 calibration used. Apply E.16-S6 to rows carrying an autonomy claim. A commission to prepare the pack can finish with the prepared edition. To issue it, establish who may release it, perform the applicable E.24.PUB publication and verify that its intended audience can obtain that edition. Receipt or use by a particular partner needs evidence for that further claim.
 8. **S‑8 — Optional interop citation.** Include the required `G.13` annotations before issue. Pin the external index editions used and cite `InteropSurface@Context`.
 
 #### G.10:4.4 - Interfaces & hooks (selector‑ and audit‑facing)
@@ -261,8 +261,8 @@ All method‑/generator‑/interop‑specific shipping extension declarations li
 * active fields from C.21's DHC replay basis *(only when shipped archive telemetry consumes a C.21 DHC coordinate; carry exactly the fields used rather than a generic method-spec or metric-edition pin)*
 * `EmitterPolicyRef` *(policy‑id / ref)*
 * `InsertionPolicyRef` *(policy‑id / ref)*
-* `CharacteristicSpaceRef` *(id/ref; iff archive partitioning is declared)*
-* `characteristicSpaceDescriptionRef: U.EpistemeRef` *(iff partitioning depends on an exact space-definition episteme; resolve it with `CharacteristicSpaceRef` under A.19:5.1.1.1)*
+* `CharacteristicSpaceRef` *(for declared partitioning or any other use that depends on the space, including de-duplication or comparison)*
+* `characteristicSpaceDescriptionRef: U.EpistemeRef` *(when the shipped use depends on the exact space definition, resolved with `CharacteristicSpaceRef` under A.19:5.1.1.1)*
 * `PathSliceId[]` *(to bind telemetry/refresh scope when archive behaviour is present)*
 
 **RSCRTriggerSetIds:** `∅` *(covered by `G.10` core linkage via `GCoreTriggerSetId.RefreshOrchestration`)*
@@ -330,10 +330,10 @@ For a derived tradition view, retain `derivedViewKind`, `basePaletteRef` and its
 The planner in §7 needs the eligible alternatives. Cite the G.5 §0.5 declaration. If the pack also cites an archived trial of a third method, keep it separate from the shortlist.
 
 - If the visible surface is one tradition front under the declared `Q`, publish `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, and identify the palette it was derived from with `basePaletteRef=SoTAPaletteDescriptionId`. Publish `selectorOutcomeKind` only when a G.5 selector outcome is also shipped, and `setResultFamily` only for its `SetResultOutcome` branch.
-- If one shortlist is emitted from that derived tradition front, publish `selectorOutcomeKind=SetResultOutcome`, `setResultFamily=Shortlist`, `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, `basePaletteRef=SoTAPaletteDescriptionId`, and the named `lensId` together.
+- If an unordered shortlist is emitted from that derived tradition front, publish `selectorOutcomeKind=SetResultOutcome`, `setResultFamily=Shortlist`, `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, `basePaletteRef=SoTAPaletteDescriptionId`, and the named `lensId` together.
 - If that same shortlisted surface is emitted as one stable public object, also publish `shortlistId=<...>` so a receiver can identify the shortlist by that token.
 - If one retained tradition archive view is shown, publish `sourceSetFamily=Archive`, `derivedViewKind=TraditionArchive`, and keep the same `basePaletteRef` recoverable. A G.5 selector outcome, when also shipped, carries its admitted outcome kind and, only for a `SetResultOutcome`, its set-result kind.
-- Display order alone leaves a shortlist unranked. For an actual preference order publish `setResultFamily=RankedShortlist`, its basis and the source set.
+- Display order alone leaves a shortlist unranked. For an actual preference order on a shortlist publish `setResultFamily=RankedShortlist`, its basis and any source set used.
 - Use `ChoiceSet` only as a mathematical gloss when the shipped object is explicitly one mathematical analysis artifact rather than the public selected set; it is not a `setResultFamily` value.
 - Do not publish `sourceSetFamily=TraditionPalette` alone when the visible object is already one derived tradition view; readers need to know which view is on the surface and which base palette it depends on.
 - Do not publish `TraditionFront` or `TraditionArchive` as if they were the default meaning of `Tradition`.

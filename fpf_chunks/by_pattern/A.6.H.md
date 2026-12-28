@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.H.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
-line_start: 28853
-line_end: 29172
+line_start: 29603
+line_end: 29922
 dependencies:
   - "A.1"
   - "A.10"
@@ -65,7 +65,7 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**At a glance.** Use A.6.H when words such as *whole*, *part*, *integrity*, *complete*, *turnkey*, or *end-to-end* hide the object or relation on which a decision depends.
+**At a glance.** Use A.6.H when words such as *whole*, *part*, *integrity*, *complete*, *turnkey*, or *end-to-end* hide the object or relation needed to answer a question or make a decision.
 
 **Use this when.** Enter after A.6.P:4.11 has recovered the candidate objects and the sentence needed by the receiving use, and that sentence asks about a whole, part, structure, integrity, coverage, or completion. A.6.H helps the practitioner expose the candidate whole or other bearer, its boundary when relevant, the independently identified parts or constituents, and the direct claim together with the rule that defines, constrains, or tests it.
 
@@ -75,7 +75,7 @@ keywords:
 
 **What this buys.** A short identity-first repair from overloaded prose to one or more direct claims with participants and, when needed, PatternID locators for their definitions or tests—or to an explicit blocker when a needed predicate is absent.
 
-**What changes in practice.** The practitioner writes the few direct sentences the next decision consumes: which entity, which relation and participants, and which rule defines or tests the claim. Add a blocked-inference guard only when its rejected reading has an independent local ground, is plausible for the intended reader, and changes truth, understanding or use; use the smallest clear correction under F.19.
+**What changes in practice.** Name the entity, the relation and its participants, and the rule that defines or tests the claim. Include what the reader needs to answer the question or make the decision. Add a blocked-inference guard only when its rejected reading has an independent local ground, is plausible for the intended reader, and changes truth, understanding or use; use the smallest clear correction under F.19.
 
 ### A.6.H:1 - Problem frame
 
@@ -165,7 +165,7 @@ The word `integrity` never chooses mereology by itself.
 | “The assembled pump remains an integral whole.” | pump, direct identity rule, boundary, independently identified parts, direct assembly or parthood relations, any current selected structure, and the whole-recognition or reidentification question | `A.14`, `C.13`, `A.22`, `A.1`, or `B.2` as selected by the claim | The adjective *integral* or presence of a BoM or assembly record does not establish the whole or relations; relevant recorded facts may support the claim under its rule. |
 | “Data integrity” or another defined term of art | bearer, defined Characteristic or constraint, threat/assumption or qualification basis, and receiving use | the characteristic, constraint, security, measurement, or evaluation pattern | Do not reinterpret the term as structural wholeness unless the sentence separately makes that claim. |
 
-If several readings remain possible, compare what each supports for the current decision. Give the warranted answer when it holds across them. Seek a distinguishing fact when the answer, its required explanation or the action depends on the reading.
+If several readings remain possible, compare what each supports for the question or decision at hand. Give the warranted answer when it holds across them. Seek a distinguishing fact when the answer, its required explanation or the action depends on the reading.
 
 #### A.6.H:4.4 - Select the direct relation, not a generic part edge
 
@@ -348,7 +348,7 @@ The practical test: **if “whole” matters, name the thing, the relation, and 
 
 Wholeness language is useful because it compresses boundary, identity, relation, construction, coverage, and assurance into ordinary speech. The same compression becomes dangerous only when downstream work relies on one particular reading.
 
-The minimal repair starts with the working decision, recovers only the objects that decision consumes, and applies another rule only for a still-current question. This preserves conversational economy while preventing a representation, record, label, or adjective from replacing an in-world object or relation.
+Start with what the reader needs to establish or decide. Recover the objects that matter to that use and apply another rule only for a question that remains open. This preserves conversational economy while preventing a representation, record, label, or adjective from replacing an in-world object or relation.
 
 The sequence also preserves two positive uses. `PhaseOf` can state a proper restriction of one unchanged enduring individual, including an unchanged episteme, when A.14 and the subject's direct rule admit it; fixed episteme identity alone does not establish the restriction. Ordinary whole recognition remains useful when a candidate entity, boundary, parts, relations, and direct identity rule are current.
 

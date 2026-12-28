@@ -6,12 +6,12 @@ section_id: "C.39.MC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:5 — Archetypal Grounding"
-line_start: 100945
-line_end: 101002
+line_start: 101895
+line_end: 101952
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -64,7 +64,7 @@ Suppose checking the restricted evidence consumes a one-time authorisation. A pu
 
 **What can a later change rescue?** A team is selecting measurement methods. Each candidate must fit the allotted time, run on the available equipment and meet the accuracy requirement. The team can inspect candidates today. Tomorrow it may replace any one of these three tests. It will have a fresh result for the replacement alone ([§4.4.1](https://fpf.tools/C.39.MC:4.4.1)).
 
-Two methods take too long. One might still qualify if the team gets more time. For that method, find out whether it passes the other two tests. Suppose the second method also needs equipment the team lacks. You can stop checking it after the second failure. Replacing just one test leaves the other failure.
+Two methods take too long. One might still qualify if the team gets more time. For that method, find out whether it passes the other two tests. Suppose the second method also needs equipment the team lacks. For the eligibility question alone you can stop checking it after the second failure. Replacing just one test leaves the other failure.
 
 **What must we tell the developer?** Here k = 1. Five messages suffice. Report that all three checks passed, name the sole failure or report multiple failures. Suppose any combination of results is possible, the developer has no other evidence of today's results and each check has an easier replacement that all candidates can pass. Today’s verdict separates a pass from any failure. Replacing the sole failed check separates that message from any other failure message. We need all five. If the developer already knows which tests failed, the need to transmit those findings disappears.
 

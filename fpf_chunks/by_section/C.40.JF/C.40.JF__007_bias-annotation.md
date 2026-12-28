@@ -6,12 +6,12 @@ section_id: "C.40.JF:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:6 — Bias-Annotation"
-line_start: 105485
-line_end: 105490
+line_start: 106435
+line_end: 106440
 dependencies:
   - "A.10"
   - "A.15.9"

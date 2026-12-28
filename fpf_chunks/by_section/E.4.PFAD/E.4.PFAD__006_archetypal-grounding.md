@@ -6,12 +6,12 @@ section_id: "E.4.PFAD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFAD/E.4.PFAD__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
   - "E.4.PFAD:5 — Archetypal Grounding"
-line_start: 116052
-line_end: 116180
+line_start: 117002
+line_end: 117130
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -105,7 +105,7 @@ A bounded project may end while the managed programme continues and evolves. The
 
 A framework author proposes to assemble geotechnical, structural and construction-engineering DPFs. Their use on the same building project is insufficient. The field account instead explains how ground models constrain foundation design, design consequences determine investigation needs, constructability constrains structural choices, and observations in construction and service revise the models and Methods.
 
-The field account identifies the field's continuing concern with realizable built works and the conditions under which alternative subdisciplinary contributions preserve that whole. These facts support the particular composite-field claim under C.20.
+The field account identifies the field's continuing concern with realizable built works and the conditions under which alternative subdisciplinary contributions preserve that whole. Together these practices can establish whether a design can be built on the actual site. Check that the field could retain this capability in a wider practice of developing settlements, where changes in land use can reopen site investigations and their findings can change where to build. C.20 §4.1 requires that compatibility. Establishing actual inclusion in such a field would take further evidence.
 
 The Suite describes that field assembly and develops any missing Method that reconciles those contributions for the whole. Its edition includes the constituent DPF descriptions with their usable cases and limits. Finance is an external supplier when a project needs investment analysis. Its entire discipline is not made part of the Suite by that use.
 

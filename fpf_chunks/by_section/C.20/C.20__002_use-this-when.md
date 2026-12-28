@@ -6,12 +6,12 @@ section_id: "C.20:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.20/C.20__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
   - "C.20:0 — Use This When"
-line_start: 69123
-line_end: 69158
+line_start: 70069
+line_end: 70104
 dependencies:
   - "A.1"
   - "A.14"
@@ -59,7 +59,7 @@ Typical moments include:
 
 - Use domain or catalogue work for a subject-area label.
 - Use the effective `ReferenceScheme`, `ClaimScope`, and F.17 local-sense row for one local meaning.
-- Use F.9 only when a semantic relation is claimed between two exact F.17 `SchemeSenseCell` values from different semantic contexts and its predicate obtains.
+- Use F.9 to test a proposed semantic relation between two exact F.17 `SchemeSenseCell` values from different semantic contexts.
 - Use C.2.1 and its publication or source-use patterns for one theory, standard, canon item, or their exact episteme edition.
 - Use C.3, C.2.1, and direct historical or provenance relations for a school, variant, lineage, or classification.
 - Use A.3.1 and B.1.5 for a Method or composite Method.
@@ -69,5 +69,5 @@ Typical moments include:
 - Use C.21 for field-health characteristics.
 - Use E.24.PUB for publication.
 
-Use C.20 when determining, explaining, or relying on whether one exact field-level candidate has the required construction and continuity. The result may be `true`, `false` or `unknown`. Missing constructive facts leave the discipline claim unknown; they do not establish that the candidate is only a collection. Continue with the separately supported objects or collection when those suffice.
+Use C.20 when determining, explaining, or relying on whether one exact field-level candidate has the required construction and continuity. The result may be `true`, `false` or `unknown`. Return `unknown` if the available grounds still allow both answers. A missing record alone does not show that the candidate is only a collection. Continue with the separately supported objects or collection when those suffice.
 

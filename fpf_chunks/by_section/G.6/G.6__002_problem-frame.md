@@ -6,12 +6,12 @@ section_id: "G.6:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:1 — Problem Frame"
-line_start: 156213
-line_end: 156228
+line_start: 157163
+line_end: 157178
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -23,10 +23,12 @@ dependencies:
   - "A.6.1"
   - "B.1.6"
   - "B.3"
+  - "B.3.4"
   - "C.16"
   - "C.2.1"
   - "C.28"
   - "C.29"
+  - "C.3.3"
   - "E.17"
   - "E.18"
   - "E.18.2"
@@ -37,6 +39,7 @@ dependencies:
   - "G.11"
   - "G.4"
   - "G.5"
+  - "G.7"
   - "G.9"
 keywords:
   - "EvidenceGraph"
@@ -59,7 +62,7 @@ keywords:
 
 ### G.6:1 - Problem Frame
 
-Use this pattern when a later user must cite, replay, audit or refresh a chain of established facts, such as a measurement, an acceptance judgement and a decision. Give that chain a stable address while preserving the evidence and rules for its members.
+Use this pattern when even one recipient needs a stable reference to a chain of facts, such as a measurement, an acceptance judgement and a decision. Preserve what another user needs to audit or revisit each step.
 
 **Primary `EntityOfConcern`.** G.6 concerns an addressable provenance representation: one `EvidenceGraph`, its `PathId` or `PathSliceId`, and any ledger entry that makes the path replayable. G.6 governs path identity, slicing, citation and refresh of the representation. The represented facts remain governed by their subject patterns.
 
@@ -69,7 +72,7 @@ Use this pattern when a later user must cite, replay, audit or refresh a chain o
 
 **What this buys.** A downstream user can cite one path and recover its supporting facts, their qualifications and the direct relations that connect them. A changed premise can be traced to every dependent path within the established coverage.
 
-**When to use a different pattern.** If the required fact or relation has not been established, use its subject pattern in §4.1 first. Use A.10 alone for a local source-to-use account that needs no addressable chain.
+**When to use a different pattern.** For a missing fact or relation, use the subject pattern in §4.1. A request to show where the evidence stops can end with the supported part and the gap. Use A.10 alone for a local source-to-use account that needs no addressable chain.
 
 Here `path` means a path in a descriptive provenance graph, not an action route.
 

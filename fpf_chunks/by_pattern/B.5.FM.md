@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.FM.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
-line_start: 53898
-line_end: 54157
+line_start: 54844
+line_end: 55103
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -85,7 +85,7 @@ If the configurations are given implicitly, even writing that table may be prohi
 
 ##### B.5.FM:4.2.1 - Let a conceptual scheme expose a useful question
 
-Start from what the account is meant to enable, even when the question is provisional: prepare a workshop, interpret an effect or improve a construction. Choose a small, understood conceptual scheme whose relations could reveal a consequential distinction. Here a scheme means related concepts and the inferences their relations permit. For example, connecting a learner's attempt, what an instructor can observe and the feedback required can expose a question that a seating plan leaves unanswered.
+Start from what the account is meant to enable, even when the question is provisional: prepare a workshop, interpret an effect or improve a construction. Pick one result you want to obtain or explain. What familiar relation could account for it or rule it out? Start with a small conceptual scheme that supplies such a relation, the concepts it connects and an inference it permits. For example, connecting a learner's attempt, what an instructor can observe and the feedback required can expose a question that a seating plan leaves unanswered.
 
 State the possible contribution before expanding the account. Recover the selected relation's participants, conditions and a consequence; B.5.TU helps if that theoretical contribution is unfamiliar. Use B.5.4 to construct its tentative correspondence to the case. Keep what the source account says distinguishable from what the scheme suggests adding. A sketch or ordinary question can carry the correspondence.
 
@@ -137,9 +137,9 @@ When a discrepancy has several possible explanations, retain those possibilities
 
 #### B.5.FM:4.6 - Apply the result and choose the continuation
 
-Return to the choice while it is still open. Which assumption in the calculation could the proposal itself invalidate? Follow its consequences back to the planner (C.43 §4.1.1). When availability matters throughout the work, compare cumulative use by each time with initial stock and usable arrivals by then. A final balance can hide an earlier shortfall.
+Return to the choice while it is still open. Which assumption in the calculation could the proposal itself invalidate? Follow its consequences back to the planner (C.43 §4.1.1). For a stock, compare cumulative withdrawals and losses by each time with initial stock and usable arrivals by then, including returns that can be used again. Check the order when events share a recorded time. A final balance can hide an earlier shortfall.
 
-If an inference remains open, ask for the missing contribution by the decision it could change (A.15.9). Keep the assumptions and reasons for the model choice when others will revise it (C.39, C.36.RP).
+If an inference remains open, tell the specialist which conclusion, explanation or decision needs the missing contribution (A.15.9). Keep the assumptions and reasons for the model choice when others will revise it (C.39, C.36.RP).
 
 ### B.5.FM:5 - Archetypal Grounding
 
@@ -153,7 +153,7 @@ Trace the proposed path from component to case and then to the surrounding air. 
 
 Try a steady account with constant component heating, all generated heat passing through the pad, and an unchanged linear conductance between component and case. Carrying the same heat per second then requires the same temperature difference across that path. Treat outward case-to-air transfer as driven by temperature difference. A steady case receiving positive heat must remain warmer than the air.
 
-Use supplied steady readings of 80 °C at the component, 25 °C at the case attachment and 20 °C in the air. The component-to-case difference is 55 °C. Using the pad as the only heat-transfer path from this component to the case in our model gives a lower bound of 75 °C at the component under the stated conditions, even with the case ideally cooled to the 20 °C air. The fan-only proposal cannot reach 65 °C in this model.
+Use supplied steady readings of 80 °C at the component, 25 °C at the case attachment and 20 °C in the air. The component-to-case difference is 55 °C. Using the pad as the only heat-transfer path from this component to the case in our model gives a lower bound of 75 °C at the component in steady operation with the same heating, conductance and air temperature, even with the case ideally cooled to the 20 °C air. The fan-only proposal cannot reach 65 °C in this model.
 
 The result directs work toward the component-to-case contact, another heat path or reduced heating. Airflow onto the component would change the assumed path; temperature-dependent heating or conductance would change the fixed-difference argument. Measurement uncertainty matters to the real-device conclusion.
 
@@ -201,7 +201,7 @@ For any positive integer run limit m, keep the trailing run length j. A 0 resets
 
 Twelve people have accepted a 60-minute workshop. There are twelve seats and one instructor. The proposed arrangement gives each person a four-minute attempt observed by that instructor, then two minutes of the instructor's feedback before the next attempt begins. The initial plan lists attendance and materials.
 
-Use the relation between attempted action, observation and feedback to ask whether the intended practice can occur in the session. The sequential arrangement requires `12 * (4 + 2) = 72` minutes before any introduction. The next question is which arrangement can supply the intended practice and feedback within the available time. Reducing attendance, increasing duration or changing the learning arrangement have different consequences. Merely pairing learners supplies the required feedback only if they can provide that contribution.
+Use the relation between attempted action, observation and feedback to ask whether the intended practice can occur in the session. The sequential arrangement requires `12 * (4 + 2) = 72` minutes before any introduction. The next question is which arrangement can supply the intended practice and feedback within the available time. Reducing attendance, increasing duration or changing the learning arrangement have different consequences. Can a partner observe the attempt and give the required feedback? Would that meet the order, including who must provide it?
 
 Now suppose twelve independent stations provide the required task-specific feedback and can be used concurrently. The serial calculation no longer describes the work. If the order allows station feedback and each station supplies the four-minute attempt and two-minute feedback in parallel with the others, assign one learner to each station for the same six minutes. Compare the remaining activities with the 54 minutes available. If the order specifies observation by the instructor, feedback from the stations alone leaves that part of the order open. If the intended event is instead a demonstration with no individual practice, the individual-feedback relation does not impose that practice on it. Clarify the event's purpose before treating this scheme as applicable.
 
@@ -231,7 +231,7 @@ Source studies of human scientific work motivate some construction moves. Their 
 | Copy a familiar analogy while its operation has a different meaning in the case. | Construct the needed correspondence and test the transferred consequence. |
 | Pool classes that contribute differently to the required update. | Preserve the distinctions needed for that update and its later uses (§4). |
 | Increase simulation detail while an omitted interaction determines the answer. | Obtain a limiting or contrasting case that exposes that interaction. |
-| Give a specialist a broad modeling request that leaves the needed result unclear. | Supply the provisional account and ask for the contribution that would change the next decision. |
+| Give a specialist a broad modeling request that leaves the needed result unclear. | Supply the provisional account and show which relation is missing and what the recipient could establish or do with it. |
 
 ### B.5.FM:9 - Consequences
 

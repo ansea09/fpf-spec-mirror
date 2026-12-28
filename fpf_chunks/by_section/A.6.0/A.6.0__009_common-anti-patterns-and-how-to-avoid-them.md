@@ -6,12 +6,12 @@ section_id: "A.6.0:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 19358
-line_end: 19370
+line_start: 20108
+line_end: 20120
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -51,6 +51,6 @@ keywords:
 | Citation as declaration dependency | A bibliography entry, shared term, or manifest row is treated as proof that one declaration depends on another. | Remove the candidate provider: if the consumer can still interpret every required term and replay every stated law, keep a citation rather than an import. Otherwise name the provider, exact term or law, direct dependency predicate, and named dependent use. |
 | Mandatory maximum form | Every sentence receives SlotSpecs, dependencies, editions, and occurrence records. | Name the receiving use and include only the declaration or occurrence-identity objects it needs. |
 | Mnemonic as executable sequence | Imperative wording is treated as a runnable continuation structure. | Keep mnemonic wording as Plain recall. Use A.22.CGUS's ordinary branch to clarify continuation conditions; continue to formal qualification only when the receiving use needs structure identity or replayable results. |
-| PrincipleFrame as admission verdict | A postulate, invariant, measurement threshold, or comparator result is treated as permission for an operation, run, or gate to proceed. | Keep the postulate and observable distinction in the PrincipleFrame; cite any measurement or comparison declaration needed for that distinction; use A.6.1 for operation admission and A.21/C.11 for gate passage. |
+| PrincipleFrame as admission verdict | A postulate, invariant, measurement threshold, or comparator result is treated as permission for an operation, run, or gate to proceed. | Keep the postulate and observable distinction in the PrincipleFrame; cite any measurement or comparison declaration needed for that distinction; use A.6.1 for operation admission and A.21 for gate passage. Use C.11 for a separate choice among available options. |
 | Realization inside the declaration | Current mechanism behavior or test outcomes become signature laws. | Keep declared laws here; state the mechanism declaration or realization under A.6.1 and the evaluation claim under its direct evaluation pattern. |
 

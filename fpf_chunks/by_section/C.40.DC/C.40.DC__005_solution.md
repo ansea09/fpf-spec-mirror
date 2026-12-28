@@ -6,12 +6,12 @@ section_id: "C.40.DC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:4 — Solution"
-line_start: 105101
-line_end: 105186
+line_start: 106051
+line_end: 106136
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -33,13 +33,13 @@ Name the subject of the proposed change and configuration, receiving Work or use
 
 Recover the actual starting configuration `S0`: relevant capability, access, support, Work, interfaces, resources, and current readings. Mark unknowns. A job title, organization chart, tool inventory or source publication may supply relevant information, but its presence alone does not establish the needed baseline.
 
-Use `C.40.OC` for the characteristic meanings, scales, current/intended/protected/unknown readings, and evidence window needed by the inquiry. Characterize only what could change the direction or its qualification; do not commission a complete diagnosis by default.
+Use `C.40.OC` for the characteristic meanings, scales, current/intended/protected/unknown readings, and evidence window needed by the inquiry. Include the required findings. Beyond them, characterize what could change a direction or the grounds for proposing it. A complete diagnosis may be unnecessary.
 
 #### C.40.DC:4.2 - Turn a label into a complete contribution
 
 Take the proposed change into the later work. When would the performer start, what would they have to recognise and do, and what could the recipient first use? When could they stop, and when should they choose another way? For a proposal to learn or use a pattern, find the answers in the complete current text. Cite it and retain the conditions that matter to this work, including the grounds for relying on the result.
 
-If the receiving claim depends on a Method or MethodDescription, preserve its established relation under [A.3.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) and [A.3.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). A pattern is a MethodDescription only after A.3.2 establishes an already admitted Method as its EntityOfConcern and at least one substantive claim about that Method as a way of doing. Otherwise use its content as pattern guidance and leave that stronger relation unasserted. In neither case does reading or publishing the description establish the subject's capability.
+If the receiving claim depends on a Method or MethodDescription, preserve its established relation under [A.3.1](https://fpf.tools/A.3.1) and [A.3.2](https://fpf.tools/A.3.2). A pattern is a MethodDescription only after A.3.2 establishes an already admitted Method as its EntityOfConcern and at least one substantive claim about that Method as a way of doing. Otherwise use its content as pattern guidance and leave that stronger relation unasserted. In neither case does reading or publishing the description establish the subject's capability.
 
 **What needs to be learned?** Recover the decisions from the first occasion to act up to the use of the result. Who noticed the occasion? Who decided which difference mattered? Who obtained and judged the evidence? Even the choice of what to put before the performer can settle one of those questions.
 
@@ -89,7 +89,7 @@ Keep the proposal conditional where a premise is unknown. Seek the missing answe
 
 #### C.40.DC:4.5 - Preserve the complete finite-comparison basis
 
-When making a finite contribution comparison, use [C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). Compare actual or relied-on `S0`, finite `Delta`, and realizable candidate `S1` under one system boundary, receiving decision, horizon, scenarios, constraints, interactions, transition basis, uncertainty, and evidence window.
+When making a finite contribution comparison, use [C.11.CRC](https://fpf.tools/C.11.CRC:4). Compare actual or relied-on `S0`, finite `Delta`, and proposed configuration `S1` (conditionally if feasibility is open) under one system boundary, receiving decision, horizon, scenarios, constraints, interactions, transition basis, uncertainty, and evidence window.
 
 Keep four coordinate families visible: useful results; consumed resources; consequences for affected Systems and the distribution of gains and burdens; and protected conditions. Retain each characteristic's scale and polarity. Do not hide one family in another or average incompatible scales.
 

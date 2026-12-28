@@ -6,12 +6,12 @@ section_id: "A.1.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:4 — Solution"
-line_start: 3750
-line_end: 4004
+line_start: 3759
+line_end: 4013
 dependencies:
   - "A.1"
   - "A.14"
@@ -73,7 +73,7 @@ BoundedModelUseStructure : U.Structure
 
 ```
 
-A selection-use frame is the exact plain value formed by the question, admissible action, and stop or return condition; it is not a new kind, card, or record. A phrase such as *current use*, *appropriate structure*, or *bounded-model-use frame* does not fill it. Changing one of those three values changes that identity discriminator.
+A selection-use frame is the exact plain value formed by the question, admissible conclusion or action, and stop or return condition; it is not a new kind, card, or record. A phrase such as *current use*, *appropriate structure*, or *bounded-model-use frame* does not fill it. Changing one of those three values changes that identity discriminator.
 
 The structure depends on its constituents and the selected organization of relations. Its selection leaves the systems, Work, methods and epistemes under their own identity and part rules. A claim that they also compose a holon requires a separate construction. What incorporates them into one whole? What could change while it remains that whole ([A.1 §4.2](https://fpf.tools/A.1:4.2), [C.13 §4.1](https://fpf.tools/C.13:4.1))?
 
@@ -200,7 +200,7 @@ At one observation time, the structure has the four A.22 discriminators:
 1. exact independently identified constituents—the selected model episteme and admitted model-use holons;
 2. exact selected obtaining applicability, use, and coherence occurrences;
 3. exact applied constraint claims used by this selection, each with a recoverable proposition and C.2.1 identity; a claim may refer to one `U.ClaimScope` or its membership predicate, but the bare scope, membership outcome, boundary display, or carrier is not this discriminator; and
-4. one exact named selection-use frame containing its question, admissible action, and stop or return condition.
+4. one exact named selection-use frame containing its question, admissible conclusion or action, and stop or return condition.
 
 No crossing or proposed six-part crossing record enters those discriminators.
 
@@ -224,7 +224,7 @@ When the question is local meaning rather than joint model-use organization, rec
 | Over which slices is this claim made, and which slices belong? | one `U.ClaimScope` and its A.2.6 `member(slice, scope)` facts | A.2.6 | Keep the scope and membership facts as this result; select a structure separately only when its organization changes a receiving decision. |
 | Which system-role kind is assigned to which system, and when? | First recover the assignment occurrence and its declared `U.SystemRoleAssignment` species. The species declares participant meanings and rules; the occurrence supplies the holder System, assigned local system-role-kind value, and any other participant values that distinguish the occurrence. If the question also needs a reportable time, recover a separate assignment assertion or occurrence-description episteme whose content states the currently known `AssignmentInterval`. | A.2 and A.2.1; A.2.7 only for an independently current relation among system-role kinds | Return until the assignment species, all declared participant values, obtaining predicate, and any needed occurrence-description episteme are recovered. The occurrence retains its maximal uninterrupted extent. Context, scheme, and interval are not generic assignment participants; an organizational title supplies no assignment. |
 | Which rule, policy, invariant, or inference is local? | one C.2.1 episteme with the exact ClaimGraph and effective scheme, the A.2.6 claim scope, and the truth or admissibility predicate defined or constrained in the exact subject-pattern description | C.2.1, A.2.6, that exact predicate and its `SubjectPatternLocator` | If no exact predicate states when the rule or inference holds, preserve the claim at its current scope and stop. |
-| Which unit or measurement reading is local? | one C.16 measurement basis naming bearer, characteristic, scale, coordinate or level, the measurement unit when applicable, polarity, and evidence stub | C.16 | Return to the C.16 measurement basis when only a displayed label or value is available. |
+| Which unit or measurement reading is local? | the unit meaning or the reading’s subject, characteristic, scale, attributed values, applicable units and conditions, including the time and uncertainty needed for interpretation. Add any preference and evidence references the use needs. | C.16 | Return to the C.16 measurement basis when only a displayed label or value is available. |
 | How is an episteme used as evidence, or how is a status consumed? | the exact episteme or status bearer, target claim, scope, polarity or status value, relevance window, provenance constraint, and intended use | A.2.4 and A.10 for evidence use; F.10 for status family and status use; B.3 only for assurance | Return to the exact evidence or status relation when only its presentation is known. For a permission, gate, or assurance claim, use its own subject pattern. |
 | Can a field, department, technology, or shared spelling choose the local semantics? | no; restate the live question and recover its exact model-use structure, scheme and sense cells, system-role kind or assignment, rule or status, or Bridge from the corresponding row above | the pattern selected by that question | Restate the live question and use its corresponding row; a broad label alone leaves the selection unresolved. |
 | Which holon grounds each empirical claim in a description? | The C.2.1 `EpistemeEmpiricalGroundingRelation` for each covered set of claims and grounding holon | C.2.1 | Return to the mapping of each claim to the observation, intervention, measurement or test required for it. |
@@ -236,7 +236,7 @@ If a subject pattern still asks for a generic `U.BoundedContext` or `BoundedCont
 
 ##### A.1.1:4.4.1 - Can the same expression serve both uses?
 
-Fix the readings under their respective schemes. For an overlap claim, what counts as one member of the comparison population? Establish a member common to both meanings and one exclusive to each ([F.9 §6.1](https://fpf.tools/F.9:6.1)). If one reading concerns work and the other a claim about it, find what the claim describes. Comparing the work covered by two rules and establishing a correspondence across kinds are different tasks ([F.9 §6.2](https://fpf.tools/F.9:6.2)).
+Fix the readings under their respective schemes. For an overlap claim, what counts as one member of the comparison population? One common member establishes that the sets intersect. For `Partial-overlap`, also establish a member exclusive to each ([F.9 §6.1](https://fpf.tools/F.9:6.1)). If one reading concerns work and the other a claim about it, find what the claim describes. Comparing the work covered by two rules and establishing a correspondence across kinds are different tasks ([F.9 §6.2](https://fpf.tools/F.9:6.2)).
 
 Work back from the receiving decision. Which distinctions and values must survive a substitution, in which direction and relative to what reference? Find where the loss stays within the permitted tolerance. Check the proposed use on that range and repeat the comparison if the quantity, rule or use changes ([F.9 §4.2](https://fpf.tools/F.9:4.2), [§5.2 below](https://fpf.tools/A.1.1:5.2)). A rule that permits an inference may still leave a separate question of authority to act.
 

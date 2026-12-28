@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.1.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
-line_start: 33102
-line_end: 33749
+line_start: 33963
+line_end: 34610
 dependencies:
   - "A.1"
   - "A.10"
@@ -245,11 +245,11 @@ Preparation is classifiable as one Work individual under `U.Work` only after it 
 | Publication-use pressure | Work-local rule |
 |---|---|
 | PlainView, TechCard, InteropCard, or AssuranceLane presents work material | Project the claims and work-occurrence references used by that view. For an occurrence presented as admitted Work, keep its full §4.1 admission basis recoverable: its A.1:4.2 construction, independently grounded performance history, temporal extent, the A.13 basis of the System or Systems credited at the scale of that occurrence, enacted Method, and at least one obtaining local containing-system relation. Keep the assignment and F.6 attribution recoverable when the receiving claim uses their identity, and any separately established binding, resource-use, or Work-to-referent relation on which the view relies. Following E.17, provide an accessible source return or carry the source-attributed content needed for use without that access. A narrower view may expose only its selected claim and supporting references. Project a neighboring result, change, production, delivery, evidence, or judgment through its matching §4.6 row. |
-| a numerical observation, comparison, aggregation, or benchmark result is published | State what the value describes and retain the source basis needed to interpret it. Use C.16 for measurement, A.19.CPM and its CG-Spec for comparison, and B.1.4 or B.1.6 for temporal or resource aggregation. Preserve the selected operation's rule, material editions and any required conversion or reference-plane relation. Make any scalarization explicit. |
+| a numerical observation, comparison, aggregation, or benchmark result is published | State what the value describes and retain the source basis needed to interpret it. Use C.16 for measurement, A.18 for ordering comparable values, A.19.CPM and its CG-Spec for comparing admitted profiles, and B.1.4 or B.1.6 for temporal or resource aggregation. Preserve the selected operation's rule, material editions and any required conversion or reference-plane relation. Make any scalarization explicit. |
 | publication cites method-description, work-plan, or cross-context material | Keep the Work occurrence as the dated performed individual admitted under `U.Work`. Cite the exact selected method-description or work-plan episteme. For a semantic crossing, cite an obtaining F.9 Bridge between two exact `SchemeSenseCell` values and state the proposed action, direction, correspondence rule, and tolerated loss in a separate bounded-use claim. Cite a UTS, reference-plane, or edition relation only when its own predicate obtains. |
 | reconstructed records look like a performed occurrence | Distinguish what the records establish from what remains unresolved. Cite an occurrence as admitted Work only when its complete occurrence basis is grounded; a reconstruction that supports only a narrower claim remains usable for that claim. |
 
-**Publication example.** A report of `12 kWh` consumed by one stated Work occurrence keeps its C.16 measurement basis recoverable. Reporting a total for two occurrences adds the B.1.6 inclusion and shared-use policy. Saying that one run consumed less than another adds the A.19.CPM comparison basis. Each publication carries the source content needed to interpret its own claim, through E.17's accessible source return or source-attributed content.
+**Publication example.** A report of `12 kWh` consumed by one stated Work occurrence keeps its C.16 measurement basis recoverable. Reporting a total for two occurrences adds the B.1.6 inclusion and shared-use policy. To say which run consumed less, establish comparability and check the order over jointly possible values (A.18). For a comparison of admitted profiles include the A.19.CPM basis. Each publication carries the source content needed to interpret its own claim, through E.17's accessible source return or source-attributed content.
 
 #### A.15.1:4.5 - Crossing visibility for work publications
 

@@ -6,12 +6,12 @@ section_id: "G.4:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:6 — Bias-Annotation"
-line_start: 155280
-line_end: 155290
+line_start: 156230
+line_end: 156240
 dependencies:
   - "A.10"
   - "A.13"
@@ -23,6 +23,7 @@ dependencies:
   - "A.21"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.11"
   - "C.18"
   - "C.19"

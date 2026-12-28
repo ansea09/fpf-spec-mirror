@@ -6,12 +6,12 @@ section_id: "G.9:5"
 section_title: "Interfaces (minimal I/O; conceptual)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.9/G.9__007_interfaces-minimal-i-o-conceptual.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
   - "G.9:5 — Interfaces (minimal I/O; conceptual)"
-line_start: 157872
-line_end: 157882
+line_start: 158822
+line_end: 158832
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -52,7 +52,7 @@ keywords:
 | Interface                          | Consumes                                                                                                                                         | Produces                                                                                        |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | **G.9‑1 `Plan_Parity`**            | exactly one subject branch—one `EntityOfConcernRef` or exact `targetRefs[]` under their existing kinds and editions—plus `GroundingHolonRef` when empirical grounding is used, `ReferencePlane`, `ClaimScope`, `EvaluationWindow`, `BaselineSet`, `BaselineBindingRef`, `FreshnessWindows`, `Budgeting?`, `EpsilonDominance?`, `CNSpecRef.edition`, `CGSpecRef.edition`, `ComparatorSpecRef.edition`, mode-specific measurement or normalization editions when used, `SCPRef.edition?`, `MinimalEvidenceRef.edition?`, `UNM_id?`, `NormalizationMethodId[]?`, `NormalizationMethodInstanceId[]?`, for G.5 `TaskSignatureRef` and with G.4 gates `TaskMapRef`, applicable portfolio and dominance settings, `ParityPinSet`, `EvidenceRequirements`, `EvidenceGraphId?`, `PathId[]?`, `PathSliceId?`, `PlannedFillingRows[]?` | one immutable `ParityPlan` WorkPlan edition and its `ParityPlanRef` |
-| **G.9‑2 `Run_Parity`**             | `ParityPlanRef` and comparison inputs. For a selector-facing result use **G.5‑6 DeclareSetResult** on a current inclusion decision or **G.5‑3 Select** for a new selection. For that branch use the plan's `TaskSignatureRef` and conditional matching `TaskMapRef` | parity/comparison result refs and any resulting G.5 outcome refs. DRR and SCR pins with `PathId[]` and, when needed, `PathSliceId` |
+| **G.9‑2 `Run_Parity`**             | `ParityPlanRef` and comparison inputs. For a selector-facing result use **G.5-6 DeclareSetResult** on a current inclusion decision or **G.5-3 Select** for a new selection. For G.5-3 use the plan's `TaskSignatureRef` and conditional matching `TaskMapRef` | parity/comparison result refs and any resulting G.5 outcome refs. DRR and SCR pins with `PathId[]` and, when needed, `PathSliceId` |
 | **G.9‑3 `Publish_ParityReport`**   | `ParityPlanRef`, parity-run trace refs, and active pins                                                                                   | `ParityReport` carrying the same plan ref and baseline binding (UTS publication record; emits canonical RSCR ids) |
 | **G.9‑4 `Expose_ParityTelemetry`** | Telemetry deltas (archive changes, coverage/regret signals, etc.)                                                                                | Telemetry events carrying `PathSliceId?`, policy‑ids, and edition pins for refresh wiring       |
 

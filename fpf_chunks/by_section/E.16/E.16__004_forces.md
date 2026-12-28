@@ -6,12 +6,12 @@ section_id: "E.16:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:3 — Forces"
-line_start: 129782
-line_end: 129798
+line_start: 130732
+line_end: 130748
 dependencies:
   - "A.10"
   - "A.13"
@@ -64,5 +64,5 @@ keywords:
 * **Arch.** Bias toward gate‑and‑ledger structure (Green‑Gate + Work‑anchored `AutonomyLedger`). Mitigation: `telemetrySpecRef` can scope what is emitted when full deltas are unnecessary.
 * **Onto/Epist.** A low-risk use may omit optional fields. Keep enforceable limits on the autonomy actually granted.
 * **Prag.** Bias toward measurable quotas may under‑express “soft” autonomy goals. Mitigation: pair `decision_tokens` with `risk_bands` to capture non‑counting limits.
-* **Did.** Bias toward explicit mechanics increases authoring surface area. Mitigation: provide a default `AutonomyBudgetDecl` template and minimal harness cases in **F.15**.
+* **Did.** Bias toward explicit mechanics increases authoring surface area. Mitigation: use the `AutonomyBudgetDecl` in S1 and test an override and depletion against S4 and S5.
 

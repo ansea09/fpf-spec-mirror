@@ -6,12 +6,12 @@ section_id: "C.2.LS:16"
 section_title: "Profile Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__017_profile-publication-package-discipline.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:16 — Profile Publication Package Discipline"
-line_start: 59584
-line_end: 59601
+line_start: 60530
+line_end: 60547
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -48,7 +48,7 @@ keywords:
 A publishable `LanguageStateFacetProfile` carries what its receiving use needs:
 
 - the selected refs from :4, with the relevant readings or relation claims, stated here or cited;
-- any threshold refs that substantively affect routing, repair, bridge interpretation, or review load;
+- the thresholds required for the assessment or relied on in routing, repair, bridge interpretation or setting the review effort;
 - the relation to `F` when readers might otherwise treat `F` as a surrogate;
 - any missing or unknown reading or unresolved source or use condition that could change the receiving judgement.
 

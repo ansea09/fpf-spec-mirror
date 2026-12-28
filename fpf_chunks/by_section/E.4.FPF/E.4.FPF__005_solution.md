@@ -6,12 +6,12 @@ section_id: "E.4.FPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.FPF/E.4.FPF__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
   - "E.4.FPF:4 — Solution"
-line_start: 115450
-line_end: 115633
+line_start: 116400
+line_end: 116583
 dependencies:
   - "C.33"
   - "C.34"
@@ -24,6 +24,7 @@ dependencies:
   - "E.21"
   - "E.22"
   - "E.23"
+  - "E.24.PUB"
   - "E.4"
   - "E.4.DPF"
   - "E.4.DPF.DA"
@@ -187,7 +188,7 @@ For assembly or republication, use the steps below to produce the edition and it
 10. When the assembled publication claims accepted-source integration or continuity with its predecessor, use `E.4.PFIP` for that comparison.
 
     For whole-FPF adequacy, use `E.2.DA` over the scoped FPF object and declared use. Use `E.21` for individual pattern bodies, `E.9.DA` for a DRR, and `E.4.DPF.DA` only for DPF or local-framework packages.
-11. For first entry and reader-facing exposure, use `E.11` and `E.17`. Keep the Readme and ToC concise enough for entry. Develop the Architectural Reference enough to explain the whole and the connections needed to select, combine and adapt its contributions. Definitions and separately selectable Methods retain their subject-pattern owners.
+11. For first entry use `E.11`, for a source-backed presentation `E.17`. Can the reader actually get the required expression in time (`E.24.PUB`)? Keep the Readme and ToC concise enough for entry. Develop the Architectural Reference enough to explain the whole and the connections needed to select, combine and adapt its contributions. Definitions and separately selectable Methods retain their subject-pattern owners.
 12. In the FPF Readme, Architectural Reference, and ToC, state the reader and use they serve, which first-principles structures they foreground, what they deliberately coarsen, abstract, omit, or defer, and where the reader returns for subject-pattern detail.
 
     Use `E.11.PFP` for the common publication-form structure. Preserve the product-declared compact opening, put the direct Readme/Architectural Reference route before the logical pattern index, and keep source paths, digests, machine identity blocks, candidate records, and build instructions outside reader front matter.
@@ -208,7 +209,7 @@ Choose the pattern for your question:
 | "How do we author a domain or local framework grounded in FPF?" | `E.4.DPF` |
 | "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
 | "Is this individual pattern body good enough?" | `E.21` |
-| "How do new users find and read FPF?" | `E.11` and `E.17` |
+| "How do new users find and read FPF?" | `E.11.FIND` for a reader starting with a task. `E.11` for the design of the entry, `E.17` for the presentation, `E.24.PUB` for availability. |
 | "Which changes to Core and its readers' other sources should reach them together?" | [§4.1](https://fpf.tools/E.4.FPF:4.1) |
 
 #### E.4.FPF:4.1 - Which changes belong in one FPF release?

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.38.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
-line_start: 94665
-line_end: 94895
+line_start: 95615
+line_end: 95845
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -46,7 +46,7 @@ keywords:
 
 **What changes in practice.** Instead of comparing *buy* against *AI* or *internal* as if the labels were peer kinds, the practitioner asks how each whole way could make the same accepted result available. Duplicate labels merge, materially different ways under one label split, and omitted integration, evidence, support, capability, custody, resource, consequence, and exit burdens become visible before commitment.
 
-**When to stop.** If the receiver can already obtain the ordered result on the agreed terms and no further choice or appraisal is due under the applicable commission, show how the existing provision meets those terms and omit the proposed new work. If one authorized way suffices and no comparison is due, use the direct domain Method. A domain comparison that already answers the decision can go straight to the chooser. For a choice, follow the governing decision method. Use `C.11` when it governs selection from the complete `OptionSet`.
+**When to stop.** If the receiver can already obtain the ordered result on the agreed terms and no other way, appraisal or choice is due, show how the existing provision meets those terms and omit the proposed new work. If the job calls only for one authorized way, use the direct domain Method. A domain comparison that already answers the decision can go straight to the chooser. For a choice, follow the governing decision method. Use `C.11` when it governs selection from the complete `OptionSet`.
 
 **Use another pattern for these questions:**
 
@@ -72,8 +72,8 @@ What work would each proposal leave to the receiver? Recover the result people n
 | Force | Tension |
 | --- | --- |
 | Familiar labels versus comparable contents | Short labels help search, but they hide unlike relations and burdens. |
-| Completeness versus proportionality | Every way must be complete enough for this decision without becoming a universal arrangement description. |
-| Shared basis versus material difference | Rows need the same result and parity questions while preserving the differences that can change the choice. |
+| Completeness versus proportionality | Every way must be complete enough for the requested appraisal or decision without becoming a universal arrangement description. |
+| Shared basis versus material difference | Rows need the same result and parity questions while preserving the differences that could change the appraisal, the choice or its grounds. |
 | Possible future versus current fact | A useful candidate describes what could be arranged without asserting that capability, authority, Work, provision, or acceptance already obtains. |
 | Comparability versus forced total order | Some ways remain incomparable, gated, or tied; one scalar can erase protected conditions and decision-reversing uncertainty. |
 | Common Method versus domain ownership | Result-first formation transfers across domains, while specialist criteria, architecture, contracting, realization, and acceptance remain local. |
@@ -105,9 +105,9 @@ Apply the same receiving conditions to each proposed way. Continuing the present
 
 #### C.38:4.2 - Use a proportional parity view
 
-There is no universal arrangement schema. For the current decision, a small table or a few parallel paragraphs are enough if another reader can answer these questions for every way:
+There is no universal arrangement schema. For an appraisal or choice, a small table or a few parallel paragraphs are enough if another reader can answer these questions for every way:
 
-| Current decision question | What to make visible |
+| Question for the comparison | What to make visible |
 | --- | --- |
 | Same result | What result becomes available, to whom, under which acceptance condition? |
 | How it could happen | Which proposed or available Agents, Work, Methods, Systems, values, and direct relations matter? |
@@ -149,8 +149,8 @@ The episteme, table, document, or diagram that carries the claims does not, mere
 
 #### C.38:4.5 - Separate recognition from assurance
 
-- **Recognition.** Start with the receiving use. If the ordered result is already available, establish whether anyone still has a choice to make. When several ways remain and their labels conceal differences that matter to that choice, two parallel descriptions can suffice for a reversible decision.
-- **Assurance.** Consequential use checks that every row seeks the same result on the same basis, every actual premise has direct support, modal premises remain modal, protected conditions remain visible, and no omitted burden can plausibly reverse the choice unnoticed. Domain acceptance, assurance, authority, realization, and release stay with their direct Methods.
+- **Recognition.** Start with the receiving use. If the ordered result is already available, check whether the commission also calls for another way, an appraisal or a choice. When several ways remain and their labels conceal differences that matter to a choice, two parallel descriptions can suffice for a reversible decision.
+- **Assurance.** Consequential use checks that every row seeks the same result on the same basis, every actual premise has direct support, modal premises remain modal, protected conditions remain visible, and no overlooked burden could plausibly change the appraisal, the choice or its grounds. Domain acceptance, assurance, authority, realization, and release stay with their direct Methods.
 
 ### C.38:5 - Worked cases
 
@@ -198,9 +198,9 @@ A use conforms only when the checks needed by its claimed comparison pass:
 
 1. The result, receiver, use, horizon and acceptance conditions are explicit. Existing provision is assessed when it bears on this question. The assessment identifies the committing party when authority affects feasibility or an actual commitment is due. If the commission includes the receiver’s later capability, the comparison identifies the work that would establish it and the assistance allowed.
 2. The alternatives address the same receiving result. Ground their material differences, what rules any out, and any claim that the permitted range is exhausted.
-3. Every decision-bearing premise is visibly supported now, proposed, or unknown; proposed or unknown premises establish no actual capability, authority, Work, provision, delivery, acceptance, availability, or use.
+3. Every premise material to the appraisal or choice is visibly supported now, proposed, or unknown; proposed or unknown premises establish no actual capability, authority, Work, provision, delivery, acceptance, availability, or use.
 4. Apply the same consequential questions to every way. Check joint feasibility and retain common prerequisites. Drop only questions irrelevant to eligibility and the required comparison.
-5. A decision-reversing unknown remains a gap or probe. Protected conditions are not hidden inside one unexplained scalar.
+5. Identify any unknown that could change the appraisal, choice or grounds. State what it leaves open and whether a check is needed. Protected conditions are not hidden inside one unexplained scalar.
 6. `A.19.CPM` or `A.19.SelectorMechanism` is used only when its evidence-gating, incomparability, abstention, or set-return contribution is needed.
 7. Include only complete-enough whole ways in a finite `OptionSet`. The commissioned appraisal can finish when it establishes what the proposed ways would deliver. When a decision is due, follow it to the holder or procedure empowered to make it. An adviser can already deliver the comparison and the disposition supported by `C.11` while adoption is pending.
 8. Reuse an existing account where it suffices. If later choice is part of the order, check what the receiver can still obtain after the proposed commitments and refusals.
@@ -233,7 +233,7 @@ A use conforms only when the checks needed by its claimed comparison pass:
 | Better choice input | `C.11` receives a finite complete-enough `OptionSet` and visible gaps instead of being asked to repair its own candidates. |
 | Domain autonomy | Subject Methods keep architecture, provision, contracting, acceptance, realization, and assurance. |
 | Additional preparation cost | The team must resolve familiar labels and ask comparable questions before scoring or choosing. |
-| Bounded completeness | The parity basis is sufficient only for this decision and must reopen when a decision-changing premise changes. |
+| Bounded completeness | Check that the common terms suffice for the requested appraisal or choice. Revisit them if a changed premise could affect the answer or its grounds. |
 
 ### C.38:10 - Rationale and SoTA use
 
@@ -245,7 +245,7 @@ The common comparison depends on its domain inputs. Systems Engineering supplies
 
 Use the expected result of continuing current arrangements as a baseline even when it falls short. The Green Book also develops alternatives by recombining their components. Section 4.1 uses the contribution that changes hands to find where such a combination could work. In procurement, the buyer can commission knowledge and skills transfer alongside the immediate deliverable and specify how transfer will be assessed. These practices answer different questions in the comparison. [HM Treasury, The Green Book, chapters 4–5](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) · [Cabinet Office, The Consultancy Playbook, Knowledge and skills](https://www.gov.uk/government/publications/the-consultancy-playbook/the-consultancy-playbook-html).
 
-Reopen the affected candidate or parity question when a decision-changing premise changes. Reconsider the comparison approach when an available direct Method supplies the needed result more economically or when evidence shows that the current comparison hides a consequential burden.
+Reopen the affected candidate or parity question if a changed premise could affect the appraisal, the choice or its grounds. Reconsider the comparison approach when an available direct Method supplies the needed result more economically or when evidence shows that the current comparison hides a consequential burden.
 
 ### C.38:11 - Relations
 

@@ -6,12 +6,12 @@ section_id: "C.27.TA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:4 — Solution"
-line_start: 75073
-line_end: 75187
+line_start: 76023
+line_end: 76137
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -47,7 +47,7 @@ keywords:
 
 #### C.27.TA:4.1 - Definition
 
-A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Recover its temporal reference and extent. For relative order, identify the corresponding occurrences. For duration, identify the events that start and end the interval and the basis for comparing their times. For recurrence, specify what recurs, the rule and when it applies. A calendar window is needed only if it affects the claim ([§5.4](https://fpf.tools/C.27.TA:5.4)). Use C.27 for a separate adequacy judgement when its answer could change the receiving use.
+A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Recover its temporal reference and extent. For relative order, say which events correspond. For a rule specify which occurrences count. For a history match the actual occurrences. For duration, identify the events that start and end the interval and the basis for comparing their times. For recurrence, specify what recurs, the rule and when it applies. A calendar window is needed only if it affects the claim ([§5.4](https://fpf.tools/C.27.TA:5.4)). Use C.27 for a separate adequacy judgement when its answer could change the receiving use.
 
 Typical predicates and qualifiers include `timeWindow`, `duration`, `latency`, `freshness`, `currentness`, `validityWindow`, `cadence`, `rhythm`, `synchronization`, `trajectory`, `recoveryTiming`, `stabilizationTiming`, `effortOverTime`, `inertiaOrResidue` and `refreshOrReopenCondition`.
 
@@ -80,7 +80,7 @@ TemporalAspectStatementClaimContent:
 
 When the statement is materialized, its claim content belongs to a `C.2.1` episteme. `entityOfConcernRef` resolves the bearer or claim being qualified; `aspectPredicate` states the property; `temporalReference` supplies the clock, event order or other timing basis. Include `windowOrInterval` when the claim is restricted to that extent or its interpretation requires one. Preserve any interval already asserted by the claim.
 
-Add the remaining fields only when their values change the claim or receiving action. PatternID citations identify applicable rules. A claim about another direct relation needs that relation's declaration; an assertion of an obtaining occurrence also needs its actual participants and conditions. Scheme, scope, Structure, source and use references retain the identity and conditions defined by their respective patterns.
+Add the remaining fields only when their values matter to the claim, its grounds or its use. PatternID citations identify applicable rules. A claim about another direct relation needs that relation's declaration; an assertion of an obtaining occurrence also needs its actual participants and conditions. Scheme, scope, Structure, source and use references retain the identity and conditions defined by their respective patterns.
 
 #### C.27.TA:4.3 - Direct Use and Rule Citation
 
@@ -107,7 +107,7 @@ Choose the timing rule by what the recipient needs. An average rate can leave al
 
 For synchronization, pair the events that belong together and state which times of one allow the other. Equal rates allow different offsets. For a promise from request to receipt, follow the same request through its waits, transfers and processing. Add delays along a sequence. When the parallel results are all required, each remains usable and nothing else is missing, the last arrival determines readiness. Include resource conflicts and count a common delay only once along each path. Separate upper bounds may secure the deadline even if they cannot all occur together. One permitted late outcome refutes a guarantee for that plan. To rule out even a possible timely completion, exclude a timely finish on every feasible course (C.43 §4.5). Compare [two ways of timing the same work](https://fpf.tools/C.27.TA:5.4).
 
-**Was it available before the choice?** Identify the event that made the result usable by this participant. A chain of established dependencies can tell you the order without dates. Connect each sending to the receipt of that very message. Follow the order within each process and the transfers between them. Would a link still hold if the recipient used an earlier copy? Try the other [possible matches](https://fpf.tools/A.6.REL:4.2.1). For order alone, see [B.1.4 §4](https://fpf.tools/B.1.4:4).
+**Was it available before the choice?** Identify the event that made the result usable by this participant. A chain of established dependencies can tell you the order without dates. Connect each sending to the receipt of that very message. Follow the order within each process and the transfers between them. Would a link still hold if the recipient used an earlier copy? Try the other [possible matches](https://fpf.tools/A.6.REL:4.2.1). For what the order alone settles, see [B.1.4 §2.1](https://fpf.tools/B.1.4:2.1).
 
 **Must the clocks agree?** With calibrated rates in one time unit and an unknown fixed origin per clock, add each reading to its clock’s origin to obtain the event time. The origin cancels in a difference on the same clock. Take events A and B with exact readings a and b on different clocks. Subtract the two event times. The delay from A to B is `b − a` plus the second origin minus the first. Subtract `b − a` from both limits on the delay to bound that difference of origins. For a single event observed by both clocks, set the delay to zero. With rounded readings, bound each event time relative to its origin by the interval the reading represents. Give a clock a new origin after a reset.
 

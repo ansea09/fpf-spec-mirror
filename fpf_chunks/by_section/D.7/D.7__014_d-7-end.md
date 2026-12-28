@@ -6,12 +6,12 @@ section_id: "D.7:End"
 section_title: "D.7:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__014_d-7-end.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:End — D.7:End"
-line_start: 113766
-line_end: 113769
+line_start: 114716
+line_end: 114719
 dependencies:
   - "C.32.LCA"
   - "C.43"

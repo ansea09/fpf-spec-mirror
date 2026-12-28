@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ACS.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
-line_start: 88040
-line_end: 88336
+line_start: 88990
+line_end: 89286
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -120,7 +120,7 @@ If precise Work is asserted, establish the A.13 basis for the System or Systems 
 
 What goes wrong if C.32.ACS is missed: the team says that the architecture should be more maintainable, scalable, modular, safe, or evolvable, but no one can say which selected structures carry the characteristic, which few rows are criteria for the next optimization, which rows only guard against loss, which C.25 Q-Bundle is involved, or which eval result can reopen synthesis.
 
-The practitioner can narrow catalogue or starter material to criteria that change the next action, with optimization indicators distinguished from binding constraints and safeguards against proxy loss.
+The practitioner can narrow catalogue or starter material to criteria that matter to the assessment or choice, with optimization indicators distinguished from binding constraints and safeguards against proxy loss.
 
 Adoption test: after using C.32.ACS, the project can name the few rows that drive optimization, the guardrail rows that protect against loss, and the bearer, scale, proxy risk, receiving use, and reopen condition for each live row.
 
@@ -335,7 +335,7 @@ For the role-to-result construction in §4.2, Crawley, Cameron and Selva, *Syste
 - **Q-Bundle boundary:** Use `C.25` when the architecture characteristic is a composite quality family with several measures, scope slots, mechanisms, statuses, qualification windows, or evidence.
 - **Scale-preference boundary:** Use `C.31.ASAP` when a project claims that one architecture alternative is preferable over another under a declared scale window; the ACS row supplies a criterion, not that preference.
 - **Eval boundary:** Use `C.32.ACE` when a project wants eval-program framing over declared rows, Q-Bundle slots, candidates, or selected-structure changes; state each typed result separately under the pattern that defines and tests its kind and exact predicate or constraint.
-- **Measurement boundary:** Use `C.16` when a reading, coordinate, unit, threshold, score, or cross-case comparability claim is made.
+- **Measurement boundary:** Use `C.16` for measurement, units and direct comparability, `C.16` §5.5.1 for interpreting readings and `A.19.USCM` for scoring. A threshold in a criterion need not come from a measurement.
 - **Structural-information boundary:** Use `C.33` or `C.34` when the issue is captured structure, lost structure, or preservation adequacy before a criterion row exists. Use C.32.ACS only when that structural-information or preservation concern becomes a declared architecture-characteristic criterion row. Use `C.35` only for kind restoration and architecture-use adequacy of a generated or discovered result before C.32 or ACS uses a criteria-bearing claim based on that result.
 - **Proxy boundary:** Use `E.13` when an optimization indicator, score, eval result, or dashboard state begins to replace the declared architecture concern.
 - **Synthesis boundary:** Use C.32 when characteristic pressure is recoverable and the next useful work is to synthesize candidate structures. Retain missing criterion bindings as unresolved; do not treat an exploratory candidate as an established improvement.

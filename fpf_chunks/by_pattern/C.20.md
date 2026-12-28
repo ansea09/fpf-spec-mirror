@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.20.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
-line_start: 69116
-line_end: 69551
+line_start: 70062
+line_end: 70497
 dependencies:
   - "A.1"
   - "A.14"
@@ -65,7 +65,7 @@ Typical moments include:
 
 - Use domain or catalogue work for a subject-area label.
 - Use the effective `ReferenceScheme`, `ClaimScope`, and F.17 local-sense row for one local meaning.
-- Use F.9 only when a semantic relation is claimed between two exact F.17 `SchemeSenseCell` values from different semantic contexts and its predicate obtains.
+- Use F.9 to test a proposed semantic relation between two exact F.17 `SchemeSenseCell` values from different semantic contexts.
 - Use C.2.1 and its publication or source-use patterns for one theory, standard, canon item, or their exact episteme edition.
 - Use C.3, C.2.1, and direct historical or provenance relations for a school, variant, lineage, or classification.
 - Use A.3.1 and B.1.5 for a Method or composite Method.
@@ -75,7 +75,7 @@ Typical moments include:
 - Use C.21 for field-health characteristics.
 - Use E.24.PUB for publication.
 
-Use C.20 when determining, explaining, or relying on whether one exact field-level candidate has the required construction and continuity. The result may be `true`, `false` or `unknown`. Missing constructive facts leave the discipline claim unknown; they do not establish that the candidate is only a collection. Continue with the separately supported objects or collection when those suffice.
+Use C.20 when determining, explaining, or relying on whether one exact field-level candidate has the required construction and continuity. The result may be `true`, `false` or `unknown`. Return `unknown` if the available grounds still allow both answers. A missing record alone does not show that the candidate is only a collection. Continue with the separately supported objects or collection when those suffice.
 
 ### C.20:1 - Problem Frame
 
@@ -120,7 +120,7 @@ Recover six constructive components for the same candidate:
 5. **Composition-grounded whole characteristic.** State at least one exact A.17-governed Characteristic whose value or state is produced or sustained by the practice-and-knowledge composition and is not attributable to one constituent alone. Use A.18 for Scale legality. Apply C.16 when the work calls for designing a measurement or interpreting a measured value.
 6. **Larger-assembly compatibility.** State the candidate boundary, exposed practice-and-knowledge interfaces, relevant whole characteristics, and identity-preservation conditions that make it admissible as a possible constituent under at least one governed larger field assembly. This establishes possibility, not an actual larger-discipline part relation.
 
-The candidate is recognized as `U.Discipline` only when all six components and the C.20-specific practice-and-knowledge condition hold. A materialized classification assertion is a separate C.2.1 episteme about the candidate. Evidence can support that assertion and receiving work can rely on it, but neither creates the discipline.
+The candidate is recognized as `U.Discipline` only when all six components and the C.20-specific practice-and-knowledge condition hold. Check the conditions together on each account consistent with the evidence (A.1 §§4.2–4.2.1). Resolve conflicting premises first. If no remaining account meets them all, the answer is negative. For condition 6, each account may admit a different larger assembly. A materialized classification assertion is a separate C.2.1 episteme about the candidate. Evidence can support that assertion and receiving work can rely on it, but neither creates the discipline.
 
 #### C.20:4.2 - Direct `DisciplinePartOfRelation`
 
@@ -169,7 +169,7 @@ To maintain a discipline, start with the work its practitioners must continue to
 
 Use what the receiving practice needs to choose the next work. If the existing explanation cannot distinguish outcomes that matter in that practice, formulate the unanswered question and determine how it could be investigated. If the explanation holds but the practice loses a needed distinction, compare what observation, recording, expression and interpretation each receive and supply. Restore the distinction where the loss occurs or choose an available Method that preserves it. Including an omitted field in an export can suffice when practitioners already interpret that field correctly. If the explanation and the Method already preserve what the practitioners need, the missing contribution may be access to observations, equipment, a capable practitioner or a way for another practitioner to learn. C.40.OD connects these contributions when their results depend on one another. C.32.MWA.PP and C.36.RP help arrange their joint performance and continued availability. Return the result to the work that needed it. What can its practitioners now establish, produce or keep operating, and under what conditions? A trial may support continued use, require a narrower claim or reopen the original question. An error confined to the account of the discipline calls for correcting that account.
 
-A change outside those conditions identifies another candidate or leaves the stronger claim unresolved. When a receiving use asks whether the old whole can still explain the case, run B.2's existing-whole explanation check after the direct C.20 facts are recovered. Loss of evidence, another description edition, a renamed field, or a stale registry entry does not itself end or create a discipline.
+A change the rule excludes defeats continuity. Failing one sufficient test can still leave continuity open (A.1.RI §4). When a receiving use asks whether the old whole can still explain the case, run B.2's existing-whole explanation check after the direct C.20 facts are recovered. Loss of evidence, another description edition, a renamed field, or a stale registry entry does not itself end or create a discipline.
 
 "Discipline edition" can concern different objects. Recover the changed subject:
 
@@ -182,7 +182,7 @@ Identify a reusable publication form and its conformance separately when the cur
 
 When historical continuation is asserted, the assertion about the exact `EpistemeEditionRelation` cites the exact source use, applicable continuity policy or rule, and the preserved and deliberately changed claim, EntityOfConcern, and scheme features that the rule consumes. Revision Work, Method, provenance, change facts, and evidence are case facts; no label establishes continuity.
 
-When availability changes, trace the publication transition through the ending and beginning E.24.PUB occurrences with their selected edition, audience, bounded use, particular expression, carrier, and availability intervals.
+When availability changes, trace the publication transition through the E.24.PUB occurrences that start, continue or end with their selected edition, audience, bounded use, particular expression, carrier, and availability intervals.
 
 The rationale, edition-relation assertion, publication occurrences, and discipline reidentification result remain distinct; none decides another merely by being recorded.
 
@@ -264,7 +264,7 @@ For ordinary evidence reliance, recover the descriptive A.10 evidence-provenance
 
 For lane purity, inspect the current B.3 result by value: every characteristic keeps its bearer and scale, and any aggregation cites its domain model and assumptions; there is no universal F-G-R-CL fold. Apply E.10 lexical checks to the published labels, keep normative prose notation-neutral, and treat every discipline column as didactic only.
 
-**Comparison or aggregation.** Identify the exact Characteristics under A.17 and their Scales, applicable Units and legal operations under A.18; C.16 supplies measurement results when the inputs are measured. A mean over an ordinal Scale and an aggregation that mixes unconverted or incommensurable Units are inadmissible: stop that operation, establish a lawful transformation or comparison scheme, or retain the separate values. When using A.19.CPM, bind its required profile pair, comparator, claim scope and selected slices, predicate when used, reference scheme and plane, evaluation point or interval, and evidence policy; retain its set-valued result. CPM does not aggregate. A numeric or profile aggregation uses its own justified combining rule and recoverable inputs and contributors; a selected A.19.ULSAM or B.1 `Γ-fold` retains that interface's arguments and result binding.
+**Comparison or aggregation.** Identify the exact Characteristics under A.17 and their Scales, applicable Units and legal operations under A.18; C.16 supplies measurement results when the inputs are measured. A mean over an ordinal Scale and an aggregation that mixes unconverted or incommensurable Units are inadmissible: stop that operation, establish a lawful transformation or comparison scheme, or retain the separate values. When using A.19.CPM, bind its required profile pair, comparator, claim scope and selected slices, predicate when used, reference scheme and plane, evaluation point or interval, and evidence policy; check eligibility for that use, narrow the comparison or withhold it when required and retain the set-valued result of an admitted comparison. CPM does not aggregate. A numeric or profile aggregation uses its own justified combining rule and recoverable inputs and contributors; a selected A.19.ULSAM or B.1 `Γ-fold` retains that interface's arguments and result binding.
 
 Ordinary comparison or folding mathematics needs no asserted dated `U.Work`. When the account asserts dated comparison or aggregation Work, or the receiving use consumes it, recover its A.13 core and independent A.15.1 admission; use F.6 only for precise assignment-bound attribution. A calculation application and its qualification window do not by themselves establish a dated Work occurrence.
 
@@ -293,8 +293,8 @@ The examples distinguish the field candidate from a system, episteme and the rel
 | Reader function | System-side safety scene | Episteme-side discipline scene | C.20 boundary |
 | --- | --- | --- | --- |
 | **Exact object** | One production line with hazardous operations is an exact `U.System` under A.1; its work and state remain separate. | One exact canon or discipline-description `U.Episteme` states accident-model and tolerable-risk claims about its declared EntityOfConcern under its effective ReferenceScheme. The `SafetyEngineering-SE` field candidate remains another entity. | Neither the system nor one episteme is the discipline; identify the field candidate and test its construction independently. |
-| **Concept contribution** | Acceptance clauses and evaluation templates bound to exact rigs and windows are epistemes used by the plant system and its Work, not concepts owned by the system. | Canon content can include causality models, design rules, proofs, benchmarks, formal knowledge bases, proof carriers, and concept schemas under their direct episteme, form, or representation patterns. | Ask which exact claim-bearing contribution is constitutive and which whole-forming claim states how it connects to the assembly; conceptual relevance alone creates no part. |
-| **Symbolic representation** | Local SOP and checklist notation can express plant procedures for one bounded use. | CLIF, RDF/TriG, proof scripts, diagrams, and other notation packages can express or represent canon content. | E.17/E.24.PUB and C.29 govern form, carrier, publication, and representation; symbolic appearance identifies none of System, Episteme, or Discipline. |
+| **Concept contribution** | The plant uses acceptance claims about specified rigs and periods. Identify their content under C.2.1. An empty evaluation form need not state any of those claims. | Canon content can include causality models, design rules, proofs, benchmarks, formal knowledge bases, proof carriers, and concept schemas under their direct episteme, form, or representation patterns. | Ask which exact claim-bearing contribution is constitutive and which whole-forming claim states how it connects to the assembly; conceptual relevance alone creates no part. |
+| **Symbolic representation** | Local SOP and checklist notation can express plant procedures for one bounded use. | CLIF, RDF/TriG, proof scripts, diagrams, and other notation packages can express or represent canon content. | Use A.6.3.RT for a change of representation, E.17 and E.24.PUB for form, carrier and publication, and C.29 for a mathematical interpretation; symbolic appearance identifies none of System, Episteme, or Discipline. |
 | **Assembly contrast** | A line-specific standard, plant procedures, and a certifying unit are exact epistemes, Methods, systems, system-role kinds or assignments, or Work inputs around a possible `Safety-Plant-A` field candidate. | Canon papers, formal models, a journal or committee, and system-safety or resilience-engineering tradition claims are likewise separately governed around `SafetyEngineering-SE`. | A list or formula alone establishes neither candidate's construction. For either scene, recover exact parts, obtaining `disciplinePartOf` occurrences, whole-forming couplings, assembly, reidentification, whole characteristic, and larger-assembly compatibility. |
 | **Evidence-lane contrast** | Plant tests can supply validation evidence (LA). A design proof can supply verification evidence (VA). Check that the quantities used by the tests and proof correspond when the argument connects them, and check any tool qualification on which the argument relies. | A proof over kinds can establish a formal consequence. Replications or a meta-analysis can support an empirical claim. If a checker produced a relied-on result, establish its qualification for that check. | A.10 keeps the exact source, currentness, and reliance needed by the use. When an actual named assurance claim is current, B.3 adds only the characteristics and result fields that its argument consumes. Evidence changes no System, Episteme, or Discipline identity and creates no part relation. |
 
@@ -302,7 +302,7 @@ The examples distinguish the field candidate from a system, episteme and the rel
 
 A reader finds a body of safety guidance, a hazard-analysis practice and a practice for learning from incidents. Do they participate in one discipline? To investigate a field, trace a working judgement back to the knowledge it draws on and then trace a finding forward to the practice that can revise that knowledge. Look for a coupling that helps constitute and sustain the field. A list of relevant documents and teams gives places to look.
 
-Suppose `SafetyEngineering-SE` is one exact field candidate. C.2.1 independently identifies `HazardCausalityCanon-v5` as a claim-bearing episteme. A.3.1 independently identifies `HazardAnalysisMethod-v4` and `IncidentLearningMethod-v2` as reusable Methods. None is a C.20 part yet.
+Suppose `SafetyEngineering-SE` is one exact field candidate. C.2.1 independently identifies `HazardCausalityCanon-v5` as a claim-bearing episteme. A.3.1 independently identifies `HazardAnalysisMethod-v4` and `IncidentLearningMethod-v2` as reusable Methods. Their identities alone leave parthood open.
 
 The field assembly makes these exact contributions current:
 
@@ -344,7 +344,7 @@ The directed correspondence relates the two meanings of the term. To rely on tha
 
 #### C.20:5.4 - Canon revision, same field, and another field
 
-`HazardCausalityCanon-v6` changes claim content and is another C.2.1 episteme. Historical continuation from v5 is tested separately. The same `SafetyEngineering-SE` can continue if its C.20 rule permits that replacement and the required contribution meanings, whole-forming couplings, boundary, and whole characteristic persist. The old part occurrence ends and the new one begins; a description or evidence window does not decide those intervals.
+`HazardCausalityCanon-v6` changes claim content and is another C.2.1 episteme. Historical continuation from v5 is tested separately. The same `SafetyEngineering-SE` can continue if its C.20 rule permits that replacement and the required contribution meanings, whole-forming couplings, boundary, and whole characteristic persist. Establish when v6 begins to contribute and when v5 ceases. Their periods as parts can overlap if both are in use as admitted alternatives; a description or evidence window does not decide those intervals.
 
 If the replacement rejects the field's former causal object, changes the practice-knowledge feedback rule, and changes the field boundary beyond permitted continuity, the same-discipline claim fails. The project then tests another candidate and uses B.2 only if a receiving use needs a whole-reidentification conclusion. A new canon edition, renamed department, or republished card alone decides neither branch.
 
@@ -384,7 +384,7 @@ These questions expose different ways a field account can acquire unsupported me
 | `CC-C20-6` | The direct reidentification rule says which part, relation, coupling, boundary, and characteristic changes preserve or end the whole. |
 | `CC-C20-7` | At least one exact A.17 Characteristic is composition-grounded and not reducible to one constituent, count, label, or external health score; A.18 governs its Scale. C.16 governs the design of a measurement and the interpretation of a measured value when either is required. |
 | `CC-C20-8` | Candidate-side interfaces and identity-preservation conditions fit at least one governed possible larger field assembly; an actual larger-discipline part claim still needs its own obtaining occurrence. |
-| `CC-C20-9` | Domain names, epistemes, Methods, systems, Work, structures, Bridges, comparisons, publications, evidence, and decisions remain with subject patterns unless the separate C.20 part predicate obtains. |
+| `CC-C20-9` | Domain names, epistemes, Methods, systems, Work, structures, Bridges, comparisons, publications, evidence, and decisions retain their subject patterns even when the separate C.20 part predicate obtains. |
 | `CC-C20-10` | Any selected bounded-model-use structure is optional, independently identified, tied to one named receiving use, and creates no part, holon, subkind, viewpoint count, breadth, or identity. |
 | `CC-C20-11` | A breadth claim identifies what it classifies and the criterion used. For joint interdisciplinary work, identify the result that combines the disciplines’ contributions. For a transdisciplinary principle, state the relation and the conditions for interpreting it in each eligible discipline. For use in one field, identify which distinction, inference or choice relied on the principle. A claim about a new discipline must also satisfy section 4.1. Applied, tradition, lineage and school classifications retain their declared criteria. A public U-kind and a discipline part each require their own grounds. |
 | `CC-C20-12` | A field, scheme, cell, or plane difference alone creates no F.9 Bridge. A use that relies on an obtaining Bridge separates it from its bounded-use proposition, direction, rule, tolerance, polarity, A.10 reliance or actual named B.3 assurance branch, observed loss when relevant, and actual comparison; a ReferencePlane-only crossing instead cites the applicable plane relation and policy. |
@@ -398,7 +398,7 @@ These questions expose different ways a field account can acquire unsupported me
 | Anti-pattern | Repair |
 | --- | --- |
 | "TDD discipline" or another Method/tradition label already names a discipline. | Treat "Test-Driven" as a tradition, method-family, or other local classification only under its exact criterion and subject. Identify each Method under A.3.1; identify a discipline only by the complete C.20 construction test. |
-| “Safety Discipline Owner” or another owner or steward title proves ownership, parthood, responsibility, or decision authority. | Treat the title as an `E.10.ROLE` trigger. Admit the System that actually performs any Work; recover any local system-role kind, classification, or assignment independently; and cite the exact ownership, responsibility, authority, governance, or other direct relation that obtains. If no pattern establishes the stronger relation, return `missing-governor`. |
+| “Safety Discipline Owner” or another owner or steward title proves ownership, parthood, responsibility, or decision authority. | Establish what the title is claimed to confer. Use `E.10.ROLE` if the word *role* obscures the claim. Admit the System that actually performs any Work; recover any local system-role kind, classification, or assignment independently; and cite the exact ownership, responsibility, authority, governance, or other direct relation that obtains. If no pattern establishes the stronger relation, return `missing-governor`. |
 | "ClinicalSafetyDomain Governance" or another compound domain-governance label supplies a discipline and its comparison policy. | Separate the subject-area or catalogue label, exact governance system-role kind and assignment, direct governance rule, Work, any independently constructed C.20 discipline, and the A.19.CPM/G.0 comparison declaration. The compound label creates none of those objects or facts. |
 | "The five card positions are filled, so the discipline exists." | Recover the exact candidate, direct part occurrences, whole-forming claims, assembly, reidentification, characteristic, and larger-assembly compatibility. |
 | "The department is the discipline." | Keep the organization as an exact system; apply A.15.1 to any claimed Work and establish any discipline part relation independently. |

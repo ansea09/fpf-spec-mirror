@@ -6,12 +6,12 @@ section_id: "E.23:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__003_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:2 — Problem"
-line_start: 139612
-line_end: 139625
+line_start: 140562
+line_end: 140575
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -38,7 +38,7 @@ The loop also fails when an ordinal value becomes a work target. `5` is an assig
 
 Below-floor values return a repair proposal or intended-work claim; they do not establish that Work occurred.
 
-Above-floor improvement becomes a selected proposal when chosen under the applicable selection rule, but the target is a substantive content improvement: stronger positive action guidance, worked slice, case and countercase coverage, source-currentness carry-through, mature-content discharge, relation cleanup, deletion of displaced apparatus, split of overloaded content, or another named content gain. `Stay at 4` or `no proposal` is admissible only after a by-value search finds no non-dominated content improvement worth its cost under protected qualities. Selection does not perform the Work or bring about the Transformation. Each occurrence needs its own grounds.
+Above-floor improvement becomes a selected proposal when chosen under the applicable selection rule, but the target is a substantive content improvement: stronger positive action guidance, worked slice, case and countercase coverage, source-currentness carry-through, mature-content discharge, relation cleanup, deletion of displaced apparatus, split of overloaded content, or another named content gain. When the commission includes improvement beyond the floor, report `stay at 4` or `no proposal` only after searching the content and finding no non-dominated improvement worth its cost under the protected qualities. Reaching a commissioned floor alone makes no such claim (§4.3). Selection does not perform the Work or bring about the Transformation. Each occurrence needs its own grounds.
 
 A below-floor value, finding, improvement aim, or repeated-evaluation need is not by itself an actual Problem. If one improvement use relies on an actual Problem, cite one current C.22.PFR `ProblematicForRelation` occurrence with its actual-condition and criterion-applicability participants and its maximal continuous adverse-episode identity. Evaluation Work, result epistemes, evidence, and loop records may support a claim about that occurrence; they neither create nor split it.
 

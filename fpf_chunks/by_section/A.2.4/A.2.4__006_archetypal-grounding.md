@@ -6,12 +6,12 @@ section_id: "A.2.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.4/A.2.4__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.2.4 — Episteme Evidence-Use and Status-Use Relations"
   - "A.2.4:5 — Archetypal Grounding"
-line_start: 7264
-line_end: 7285
+line_start: 7273
+line_end: 7294
 dependencies:
   - "A.10"
   - "A.2"
@@ -49,7 +49,7 @@ Suppose the measurement bounds the port pressure between 99 and 101 kPa, and the
 
 A release dashboard displays `Ready`. Suppose its current register issues that status for a build only after successful compilation of that build. The release engineer can count compilation as complete for that build and continue with the checks the release rule still requires. The cell displays the register’s claim. The source register, scope, window, status value, G.11 currentness, and provenance must be recoverable.
 
-A.21 governs any gate decision, C.11 any release decision, A.2.8.PER any permission, A.15.1 any performed Work, and B.3 any assurance claim. The cell's presence alone establishes none of them; its content may contribute to the argument under the applicable rule.
+A.21 governs any gate decision, C.11 a choice among available release options, A.2.8.PER any permission, A.15.1 any performed Work, and B.3 any assurance claim. The cell's presence alone establishes none of them; its content may contribute to the argument under the applicable rule.
 
 #### A.2.4:5.4 - Simulation-only output
 

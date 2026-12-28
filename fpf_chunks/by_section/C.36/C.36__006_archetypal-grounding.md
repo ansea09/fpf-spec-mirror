@@ -6,12 +6,12 @@ section_id: "C.36:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:5 — Archetypal Grounding"
-line_start: 93302
-line_end: 93404
+line_start: 94252
+line_end: 94354
 dependencies:
   - "A.1"
   - "A.10"
@@ -122,7 +122,7 @@ Teams have coordinated two agents trained by separate runs of their own software
 | If the current question is... | Use... |
 |---|---|
 | method, technique, algorithm, practice, or developmental-machinery wording as a way of doing work | `A.3.1`, `A.3.2`, `A.15`, and `C.23` as applicable |
-| discipline-level composition and comparison | `C.20` |
+| what forms a discipline, or how two fields compare | `C.20` for each field’s composition. For a comparison, identify what will be compared and on what grounds (`C.20` §4.9, `A.19.CPM`). |
 | term durability, naming restoration, or bridges across contexts | `F.17`, `F.18`, and `F.9` |
 | archive, front, Q-front, descriptor, distance, retained exploration value, or stepping-stone value | `C.18` |
 | current pool treatment, exploration or exploitation policy, graduation, narrowing, or sunset | `C.19` |

@@ -6,12 +6,12 @@ section_id: "C.25:4"
 section_title: "Solution - Q-Bundle normal form"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__005_solution-q-bundle-normal-form.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:4 — Solution - Q-Bundle normal form"
-line_start: 72409
-line_end: 72454
+line_start: 73355
+line_end: 73400
 dependencies:
   - "A.15"
   - "A.18"
@@ -49,7 +49,7 @@ What did the reading leave open? If the uncertainty concerns the value of that o
 
 The full escalation form is:
 
-`Q-Bundle := <Name, QualityBearer, ClaimScope?, WorkScope?, Measures[CHR], QualificationWindow?, Mechanisms?, Status?, Evidence?>`
+`Q-Bundle := <Name, QualityBearer, ClaimScope?, WorkScope?, Measures[CHR]?, QualificationWindow?, Mechanisms?, Status?, Evidence?>`
 
 `Q-Bundle` names a C.25-local record-shaped portion of one episteme's claim content. It is not a new Kernel kind, an independently identified world object, or a second identity beside the enclosing episteme. That episteme supplies the claim content, one independently identified `QualityBearer` as its EntityOfConcern, and the effective reference scheme under which the quality claim is read.
 
@@ -64,7 +64,7 @@ A gate, publication, proxy, comparison, or roll-up cites the exact episteme or o
 - **Name.** The engineering quality family label. It need not identify a particular claim.
 - **QualityBearer.** The one independently identified EntityOfConcern of the enclosing claim episteme. It may be a `U.System`, `U.PromiseContent`, `U.Episteme`, or another entity under its direct identity pattern. When selected organization is the subject, use one `A.22` `U.Structure` with exact constituents, selected obtaining relations, applied constraints, and one selection-use frame. A list of local system-role kinds and assignment occurrences does not by itself identify a bearer.
 - **ClaimScope / WorkScope.** USM sets over `U.ContextSlice` describing where the claim holds or where the capability's deliverability claim may be evaluated. These are **set-valued scope objects**, not characteristics.
-- **Measures[CHR].** One or more admissible CHR characteristics, each bound to one declared scale.
+- **Measures[CHR].** One or more admissible CHR characteristics, each bound to one declared scale. Include them whenever the claim involves measurement. If it depends solely on a mechanism and a status, state how they must hold together.
 - **QualificationWindow.** The temporal policy under which the quality claim is judged.
 - **Mechanisms / Status.** References to realizations of operation families declared in `U.Mechanism` epistemes, control presences, certification states, or other named gating prerequisites. They are not measurements.
 - **Evidence.** Anchors that justify the measures, mechanisms, or scope claims.

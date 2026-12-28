@@ -6,12 +6,12 @@ section_id: "B.4.1:14"
 section_title: "Keeping route plurality useful"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__015_keeping-route-plurality-useful.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:14 — Keeping route plurality useful"
-line_start: 51021
-line_end: 51038
+line_start: 51965
+line_end: 51982
 dependencies:
   - "A.15"
   - "A.16"
@@ -38,7 +38,7 @@ keywords:
 State the grounds for the live route or routes, the selection status, and the basis for any current-use or retirement claim. Preserve the alternatives that still matter to the recipient.
 
 #### B.4.1:14.1 - Minimal route package
-Use the minimal route package in §4 (Solution).
+Can the next recipient recover the cue, the live alternatives, what supports each, any choice already made and what could still change it (§4)?
 
 #### B.4.1:14.2 - Selected route is not endpoint governance
 Publishing the choice can complete the commission. For a further result apply the receiving pattern under its own conditions (§15.4).

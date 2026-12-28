@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.4.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
-line_start: 59633
-line_end: 59861
+line_start: 60579
+line_end: 60807
 dependencies:
   - "A.13"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 **Plain-name.** Articulation explicitness.
 
-**Use this pattern when.** Use C.2.4 when the next move depends on how explicitly an episteme's meaning is articulated for its semantic branch and receiving use.
+**Use this pattern when.** You need to establish what a statement, note, question, plan or other account makes explicit for its intended use. Does the plan call for an action or only set a condition for it (§4.5)?
 
 **What goes wrong if missed.** A formal-looking sentence is treated as semantically ready, a real early cue is discarded as too vague, or a partly explicit note is forced through relation repair even when its receiving question concerns another kind of content, such as a plan or ordinary domain statement.
 
@@ -90,7 +90,7 @@ Use an adequate direct condition as it stands. For a comparison, chart or thresh
 
 Writing can help obtain the meaning that will later be assessed. Put the cue or earlier wording beside a proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
 
-Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; use a separate history account only when that history changes the next use.
+Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; give a separate history when asked for it or when the next use depends on it.
 
 When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. A changed receiving requirement can make the earlier reading inapplicable even when the assessed episteme is unchanged. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
 
@@ -127,7 +127,7 @@ The anchors are a starter set. A local use may refine them, but it shall keep th
 Raising `AE` requires additional recoverable anchors, participants, actions, conditions, bounds, or stable receiving-use structure appropriate to the current branch. Lowering `AE` is admissible under `A.16.2` when a prior articulation proves over-committed, misleading, or routed to the wrong branch.
 
 ### C.2.4:5 - Archetypal Grounding
-“Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
+“Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role”, recover the claim it came from, if any. Use `E.10.ROLE` when the claim leaves that word unclear. The word alone establishes no kind or assignment.
 
 On an operator’s console “P7 low” can draw attention to the pump. “P7 indicates 70 kPa, below the alarm setting of 90 kPa” makes the triggering observation explicit. Did this reading trigger the alarm? Check that the rule was enabled and that applying it to this reading raised the alarm. An earlier alert could still be latched. To choose a repair, distinguish instrument error from a change in the installation.
 
@@ -176,7 +176,7 @@ Suppose the planner needs the team, asset, start time, work sequence and one pre
 A row `Maintenance Team 2 | Pump P-17 | isolate | 14:00` looks slot-shaped. If it records intended action, however, it is a compact plan row rather than proof of a durable relation. Its layout does not raise `AE` until the planning meaning and conditions are recoverable, and it does not select `A.6.P`.
 
 #### C.2.4:13.4 - Threshold edge case
-A cue that names a stable trigger and two candidate interpretations, but leaves which one is intended open, can support `AE2` for that question. If the assessor has only an excerpt and the missing passage could settle the branch, the assessor cannot yet establish whether the complete expression reaches the `AE3` threshold. The excerpt alone supplies no upper bound on the complete expression’s articulation. Recover the missing passage when the difference changes the receiving decision. If an assistant supplied the interpretation, identify what the original expression allowed the reader to recover and what the assistant added. Use the receiving branch’s own conditions for entry.
+A cue that names a stable trigger and two candidate interpretations, but leaves which one is intended open, can support `AE2` for that question. If the assessor has only an excerpt and the missing passage could settle the branch, the assessor cannot yet establish whether the complete expression reaches the `AE3` threshold. The excerpt alone supplies no upper bound on the complete expression’s articulation. Seek the missing passage if the assessment or decision depends on it. If an assistant supplied the interpretation, identify what the original expression allowed the reader to recover and what the assistant added. Use the receiving branch’s own conditions for entry.
 
 #### C.2.4:13.5 - Recovering what a clearer summary lost
 
@@ -219,7 +219,7 @@ An `AE` claim that changes routing or use should be published with more than a l
 - the episteme publication being judged;
 - the cue or observation, including what cannot yet be named at `AE0`,
 - any anchors, participants, actions, fields or meanings already recoverable,
-- the branch-appropriate structure already recoverable and any decision-relevant gap;
+- the branch-appropriate structure already recoverable and any gap that matters to the assessment or decision;
 - the grounds for the level;
 - the named next use and its local threshold when the level is used to change route.
 
@@ -245,7 +245,7 @@ At `AE3+`, use the local threshold of the direct branch rather than one universa
 - for a Characteristic or Scale claim, use `A.17` and `A.18`, with `C.16.P` when its scalar wording hides the construction;
 - for an ordinary domain claim, use the domain pattern that governs its subject; use `C.2.1` when episteme identity is needed.
 
-If the branch or threshold is unresolved, preserve the episteme through `B.4.1` or `A.16.1` and state what is missing. Use an applicable recognition or clarification step to resolve that question before relying on the receiving result. `AE` reports recoverable articulation; it does not itself choose the branch or authorize the receiving use.
+If the branch or threshold is unresolved, keep what is established and state what is missing. Use `A.16.1` to preserve an early cue and `B.4.1` to publish possible continuations from a stabilized cue. Use an applicable recognition or clarification step to resolve that question before relying on the receiving result. `AE` reports recoverable articulation; it does not itself choose the branch or authorize the receiving use.
 
 #### C.2.4:17.2 - High-articulation, low-closure cases
 A note may reach `AE4+` while remaining low or mid in `CD`. In such cases state that articulation is sufficient for precise handling while closure still leaves rival routes or frames live.

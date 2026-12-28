@@ -6,12 +6,12 @@ section_id: "G.8:5"
 section_title: "Extensions (pattern‑scoped; non‑core)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__006_extensions-pattern-scoped-non-core.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:5 — Extensions (pattern‑scoped; non‑core)"
-line_start: 157222
-line_end: 157337
+line_start: 158172
+line_end: 158287
 dependencies:
   - "A.10"
   - "A.21"
@@ -93,8 +93,8 @@ Publish method- or generator-specific requirements in `GPatternExtension` blocks
 **RequiredPins/EditionPins/PolicyPins (minimum; conditional on the stated use):**
 
 * `BridgeId/BridgeCardId` *(the obtaining Bridge used; a `BridgeCardId` is needed only when that Card is relied on)*
-* `CL/CL^k/CL^plane` *(when cited; the applicable values are mandatory when required by the `G.7` calibration or named `B.3` assurance account)*
-* `Φ/Ψ/Φ_plane policy-ids` *(only the policy ids and editions required by the actual `G.7` calibration or named `B.3` assurance account; reference‑only and resolvable per `F.8:8.1`)*
+* `CL/CL^k/CL^plane` *(when cited, including whenever required by the calibration, receiving rule or named `B.3` assurance account)*
+* `Φ/Ψ/Φ_plane policy-ids` *(references to policy ids and editions required by the calibration, receiving rule, loss calculation or named `B.3` assurance account, resolvable per `F.8:8.1`)*
 * `BridgeCalibrationTableId?`, `RegressionSetId?` *(both required when calibration evidence is cited, together with the row locator and active policy pins required by `G.7` `CC‑G7‑SCRLinkage‑1`)*
 
 **RSCRTriggerSetIds:** `{GCoreTriggerSetId.BridgeCalibrationKit}` *(only if the bundle/ledger explicitly binds calibration records by id)*

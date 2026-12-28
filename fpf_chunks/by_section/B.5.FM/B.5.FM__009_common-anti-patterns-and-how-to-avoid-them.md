@@ -6,12 +6,12 @@ section_id: "B.5.FM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 54098
-line_end: 54107
+line_start: 55044
+line_end: 55053
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -32,5 +32,5 @@ keywords:
 | Copy a familiar analogy while its operation has a different meaning in the case. | Construct the needed correspondence and test the transferred consequence. |
 | Pool classes that contribute differently to the required update. | Preserve the distinctions needed for that update and its later uses (§4). |
 | Increase simulation detail while an omitted interaction determines the answer. | Obtain a limiting or contrasting case that exposes that interaction. |
-| Give a specialist a broad modeling request that leaves the needed result unclear. | Supply the provisional account and ask for the contribution that would change the next decision. |
+| Give a specialist a broad modeling request that leaves the needed result unclear. | Supply the provisional account and show which relation is missing and what the recipient could establish or do with it. |
 

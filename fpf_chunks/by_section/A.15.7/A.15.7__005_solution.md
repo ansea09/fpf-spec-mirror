@@ -6,12 +6,12 @@ section_id: "A.15.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:4 — Solution"
-line_start: 35712
-line_end: 35804
+line_start: 36573
+line_end: 36665
 dependencies:
   - "A.10"
   - "A.13"
@@ -79,7 +79,7 @@ To claim that the domain Method includes this steering Method, establish both id
 
    **What if the sender knows less?** Give the same message to situations the sender cannot distinguish. For each message and each set of clues at the recipient, try one action and any required report that work throughout the remaining cases. Try other assignments of messages where this fails ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Check against the actual means of signalling. What will the rule in use choose, and will it work in time?
 
-   When further candidate development is needed to make a supported choice, use a subject-specific generation Method; use `C.18` only when an open-ended candidate archive and front are needed.
+   When further candidate development is needed to make a supported choice, use a subject-specific generation Method; use `C.18` if you need a generation account, an archive or a front.
 
    When the obstacle is a known constraint or missing required ground, resolve that question under its rule or stop; see step 6 and section 4.3. Do not hide invention inside choice.
 5. **Use the lightest choice mode.** State the cue, comparison, quick forecast, value concern, or mandatory criterion that can change the answer. A familiar response fits when the cue reliably identifies conditions for that response and the consequences meet the requirement. A claim that it is better than alternatives additionally needs the comparison rule and basis that establish that claim.
@@ -109,8 +109,8 @@ To claim that the domain Method includes this steering Method, establish both id
 | The domain Method already requires one action | Skip comparison. Check timely allocation and performance under step 6. | Follow the Method or its selected description with its existing stop. |
 | One familiar live cue points to one response and a quick consequence check passes | Use the recognition branch in this pattern. | The decision, its live cue, any performer condition and any stop or feedback condition needed for the continuation. |
 | Several admissible actions remain and comparison can change the choice | Use `C.11`. Add `A.19` kernels only when their comparison or selection result matters. | For an action selected under the applicable constraints, return to §4.2 steps 6–7 to establish who will act or how that choice can be made later, and what feedback is needed. If the task accepts a set, distinguish ties, incomparability and uncertain comparisons and identify who may choose an action. If a single choice is still open, state what would settle it and who can decide. Follow any next question named in the `ChoiceResult`. |
-| Adequate action candidates need to be developed | Use a subject-specific generation Method; use `C.18` only for an open-ended archive/front question. | New candidates or a failure to generate; no premature choice. |
-| The action is fixed but calls to tools or services must be planned | Use `C.24`. | A call plan and checkpoint return; the call plan is not the underlying choice. |
+| Adequate action candidates need to be developed | Use a subject-specific generation Method; use `C.18` for a generation account, an archive or a front. | New candidates or a failure to generate; no premature choice. |
+| The action is fixed but calls to tools or services must be planned | Use `C.24`. | A call plan or, after a route probe, a checkpoint return; the call plan is not the underlying choice. |
 | A changed condition or missing required support defeats an action-guiding claim | Keep the other qualified information; compare feasible, worthwhile refresh with a supported narrower action, the named safe fallback or stopping under §4.2. | Qualified information supports the selected continuation, with the affected limit stated. Age or a missing administrative time field alone does not invalidate an applicable claim. |
 | A required safety, authority, capability, applicability, or current-Work condition is unresolved or fails | Use `A.2.2` for capability, `A.15.1` for performed Work and `A.15.5` only for readiness to start. Use the governing pattern for each condition of safety, authority or applicability. | Retain the supported result. Identify the missing fact or the condition that failed. Obtain a needed basis, make a permitted repair, choose a supported alternative, or stop. An unresolved or failed condition does not establish action, permission, capability, Work, or a Method change. |
 

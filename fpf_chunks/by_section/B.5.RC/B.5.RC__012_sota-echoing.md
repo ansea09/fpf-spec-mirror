@@ -6,12 +6,12 @@ section_id: "B.5.RC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:11 — SoTA-Echoing"
-line_start: 53239
-line_end: 53252
+line_start: 54185
+line_end: 54198
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -32,7 +32,7 @@ keywords:
 
 **What could go wrong on repetition?** In [*Guarded commands, non-determinacy and formal derivation of programs*, §3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html), Edsger W. Dijkstra derives requirements for proper termination with the desired result under any enabled choice. Adapt the bound on repetitions in §3.3. In §4.4.1 the performer may also choose the step before the service chooses an outcome. A successful trial can conceal an endless series of failures. Examining the possible outcomes takes additional work when a guarantee matters.
 
-**Recovering a construction.** For a compressed account, work back from what the recipient must construct to the prerequisites that must hold together. Work forward through the permitted results of the operations (§§4.3–4.4). A supplier may settle a prerequisite yet leave the recipient unable to continue with some replies. Use the later operation to decide how to narrow the request or transform the reply (§4.4.1). If the source already supplies an executable construction the reader understands, use it directly.
+**Recovering a construction.** Suppose we find a way of producing an object and establish that some object of this kind will do. Can the supplier produce one of the suitable ones on request? If we need a guarantee and the supplier can choose, work back from the receiving step to what must hold for **every** reply. Try narrowing the request or converting the reply (§4.4.1). Use a known construction directly when it already meets these conditions.
 
 Reconsider this method when another supplies the missing operation more reliably at comparable effort for the same unfamiliar construction and reader preparation.
 

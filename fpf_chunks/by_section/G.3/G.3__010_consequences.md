@@ -6,12 +6,12 @@ section_id: "G.3:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:9 — Consequences"
-line_start: 154891
-line_end: 154897
+line_start: 155841
+line_end: 155847
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -62,6 +62,6 @@ keywords:
 
 * **Legality becomes checkable.** Downstream patterns can reject illegal operations and rely on explicit legality surfaces rather than implicit conventions.
 * **Comparability without semantic flattening.** Plural traditions remain representable because CHR preserves local meaning while making lawful relations explicit.
-* **Reproducible downstream behavior.** Edition/policy pins make “why did this change?” answerable and RSCR actionable.
+* **Reproducible downstream behavior.** Edition and policy references let a reviewer check which rules changed. To explain a changed result, check the inputs and the work that used those rules as well.
 * **Authoring overhead.** The pattern shifts effort to up‑front authoring: explicit cards, pins, and tests are non‑optional when CHR becomes a public kit surface.
 

@@ -6,14 +6,16 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.12.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
-line_start: 147981
-line_end: 148369
+line_start: 148931
+line_end: 149319
 dependencies:
   - "A.10"
   - "A.15.1"
+  - "A.17"
+  - "A.18"
   - "A.2.3"
   - "A.3.2"
   - "A.6.1"
@@ -56,7 +58,7 @@ keywords:
 
 **Builds on:** F.1 **Question-Relative Source Selection**; F.0.1, F.2, F.3, and F.17 for exact source-local meaning and optional addresses; F.5 for naming; F.9 only for actual relations between local meanings; F.10 for status families and windows; F.11 for the Method, MethodDescription, and Work distinctions; A.2.3 for `U.PromiseContent`; A.15.1 for evaluation Work; and A.6.1 for the applied evaluation operation and its result binding.
 
-**Coordinates with.** C.2 and C.16 for observation, characteristic, scale, unit, and measured-value claims; A.3.2 when a selected evaluation MethodDescription edition changes the result; A.10 for evidence use; B.3 only when an actual named assurance claim is current; C.16.P and A.6.RCD when indicator or proxy wording hides an unsupported relation; E.13 only when a proxy is optimized or used as a target, incentive, gate, release argument, reputation signal, repair target, or decision driver; and direct transformation or control patterns when outputs are material.
+**Coordinates with.** A.15.1 for the act of observing, C.2 for combining claims about observations, A.17 and A.18 for characteristics, scales and units, C.16 for measured values; A.3.2 when a selected evaluation MethodDescription edition changes the result; A.10 for evidence use; B.3 only when an actual named assurance claim is current; C.16.P and A.6.RCD when indicator or proxy wording hides an unsupported relation; E.13 only when a proxy is optimized or used as a target, incentive, gate, release argument, reputation signal, repair target, or decision driver; and direct transformation or control patterns when outputs are material.
 
 **Scope.** F.12 explains the claims needed to justify a promise-fulfilment judgement.
 
@@ -126,7 +128,7 @@ A SchemeSenseCell addresses a local meaning. The evaluation concerns what was pr
 
 * **Promise-content claim** — the exact `U.PromiseContent` under A.2.3, including its subject, scope, target, and conditions.
 * **Delivery Work** — what the provider actually did, as a dated `U.Work` occurrence or a defined population of occurrences. A case can be eligible even when there is no such occurrence.
-* **Observation** — the actual observation occurrence and its result under C.2 and C.16.
+* **Observation** — what the observer did and the result obtained. Identify the work under A.15.1 when its occurrence matters. For a measurement, distinguish the work from the result (C.16 §§5.3–5.5).
 * **Measured value** — a value for a named characteristic on an explicit scale and unit.
 * **Window** — the time, batch, episode, phase, or other bounded evaluation interval under F.10.
 * **Evaluation Work** — the dated Work in which a System enacts the evaluation Method over the selected facts and states; identify it when the evaluation account or receiving use consumes that performance history.
@@ -140,7 +142,7 @@ A SchemeSenseCell addresses a local meaning. The evaluation concerns what was pr
 ### F.12:6 - The binding, as eight practical rules
 
 **R1 — Match the promise to delivery.**
-Identify the terms in force for the recipient on that occasion. Match the cases they cover to the actions and outcomes you can establish. Investigate unmatched cases. An incomplete work log and an unanswered request can leave the same gap. Was one service due for each recipient, or did the results have to work together? Was the provider bound to supply an existing result or perform the work anew? In the latter case establish that performance too ([§9.4](https://fpf.tools/F.12:9.4)). If the order leaves the method of judgement to the evaluator, select evidence that distinguishes the outcomes permitted by the terms. Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
+Identify the terms in force for the recipient on that occasion. Match the cases they cover to the actions and outcomes you can establish. Check what an unmatched case could change. Resolve it or bound its effect for the judgement at hand (R4). Carry out any investigation the terms require. An incomplete work log and an unanswered request can leave the same gap. Was one service due for each recipient, or did the results have to work together? Was the provider bound to supply an existing result or perform the work anew? In the latter case establish that performance too ([§9.4](https://fpf.tools/F.12:9.4)). If the order leaves the method of judgement to the evaluator, select evidence that distinguishes the outcomes permitted by the terms. Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
 
 **R2 — Establish what the evidence concerns.**
 Ask whether the evidence directly concerns the promised outcome in its window. A receipt naming the recipient and the promised edition may establish delivery. For a measured characteristic, check whether the observation and measurement model directly concern that characteristic. If they do, use C.16 for measurement and A.10 for evidence use. Commands, approvals and MethodDescriptions can establish a separately promised command, approval or document when the evidence supports it. A claim about a subsequent outcome needs grounds for that outcome.
@@ -175,7 +177,7 @@ Read the admissible results from the acceptance specification’s `verdictScaleD
 The calculation shape does not select a verdict scale. Use the exact scale declared by the acceptance specification.
 
 **R6 — State every needed relation directly.**
-Use A.2.3 for promise use, delivery, and fulfilment; C.16 for observation and measurement; the defining or testing pattern for any indicator relation; A.10 for the descriptive evidence-provenance path and bounded reliance on independently established direct relations; B.3 only for an actual named assurance claim; and F.9 only when distinct local meanings themselves require a semantic relation.
+Use A.2.3 for promise use, delivery, and fulfilment; A.15.1 for observing the delivery, C.2 for combining the resulting claims, A.17 and A.18 for the characteristic, scale and unit, C.16 for measurement; the defining or testing pattern for any indicator relation; A.10 for the descriptive evidence-provenance path and bounded reliance on independently established direct relations; B.3 only for an actual named assurance claim; and F.9 only when distinct local meanings themselves require a semantic relation.
 
 One generic Bridge cannot establish clause–Work fit, measurement, indicator validity, evidence, evaluation, status, or fulfilment. A passing reliance disposition requires the evidence demanded by the acceptance claim and its direct rule; a descriptive path alone is insufficient.
 
@@ -183,7 +185,7 @@ One generic Bridge cannot establish clause–Work fit, measurement, indicator va
 Count eligible cases from the event the promise names. Compare that population with the one the records cover. Resolve omissions, exclusions and duplicates before relying on a count, or bound their effect. A monthly verdict, a batch verdict and an incident verdict answer different questions. Keep earlier verdicts with the promise, monitor and window used at the time.
 
 **R8 — Preserve result, status, and assertion boundaries.**
-Keep the result on its declared acceptance scale. When the evidence leaves more than one fulfilment outcome open, state the unresolved decision and its grounds. Assert a ClauseStatus such as `Satisfied`, `Violated` or `Pending`, or an EvidenceStatus such as `Inconclusive`, only under its applicable F.10 rule. Create a verdict episteme when another use needs that durable assertion.
+Keep the result on its declared acceptance scale. When the evidence leaves more than one fulfilment outcome open, report what the evidence settles, what remains open and which fact would distinguish the outcomes. Assert a ClauseStatus such as `Satisfied`, `Violated` or `Pending`, or an EvidenceStatus such as `Inconclusive`, only under its applicable F.10 rule. Create a verdict episteme when another use needs that durable assertion.
 
 #### F.12:6.1 - What can we still establish after changing which cases get through?
 
@@ -239,7 +241,7 @@ For a share of elapsed time, take the positive duration in scope as denominator.
 
 Include all covered time even when no delivery Work took place. Match any such Work to the period it served. For an account of evaluation Work identify the evaluator and the observations used. For the exact A.6.1 application bind the inputs in scope to the declared result ([§9.1](https://fpf.tools/F.12:9.1)).
 
-If the observation model already concerns the promised characteristic, there is no proxy relation. If synthetic probes measure a different characteristic, identify the rule relating it to user experience. State which regions or degradations the probes leave uncovered and how that limits use of their evidence. Without a defining or testing rule return `missing-governor`. If the rule exists, apply it and limit the verdict to what the probe evidence supports.
+If the observation model already concerns the promised characteristic, there is no proxy relation. If synthetic probes measure a different characteristic, identify the rule relating it to the promised characteristic, such as access from a user’s location. State which regions or degradations the probes leave uncovered and how that limits use of their evidence. Without a defining or testing rule return `missing-governor`. If the rule exists, apply it and limit the verdict to what the probe evidence supports.
 
 #### F.12:7.2 - Latency percentile
 
@@ -285,7 +287,7 @@ A process design can supply a MethodDescription (A.3.2). Establish separately wh
 * **Promise content:** availability ≥ 99.9% for the named service scope in June.
 * **Coverage:** Account for the agreed service hours in June, including intervals with no requests. Identify the delivery Work during those hours under A.2.3.
 * **Evidence:** synthetic-probe observations, with regions and outage-detection coverage stated. If their measurement model directly concerns the promised availability characteristic, no proxy is added; otherwise the distinct probe-to-user indicator relation needs a defining or testing pattern.
-* **Evaluation:** the evaluating System applies the rule to the June window. Check both bounds in [§7.1](https://fpf.tools/F.12:7.1), using the established coverage and indicator relation. For 30 full days (43,200 minutes), the allowance for unavailability is 43.2 minutes. Suppose 42 minutes are known bad and another two are unclassified. Could more than 1.2 of the two minutes be bad? If so, failure is possible. Could at least 0.8 be good? If so, success is possible. For an exact A.6.1 application bind the in-scope durations to the declared result.
+* **Evaluation:** the evaluating System applies the rule to the June window. Check both bounds in [§7.1](https://fpf.tools/F.12:7.1), using the established coverage and any required indicator relation. For 30 full days (43,200 minutes), the allowance for unavailability is 43.2 minutes. Suppose 42 minutes are known bad, two are unclassified and the rest are known good. Could more than 1.2 of the two minutes be bad? If so, failure is possible. Could at least 0.8 be good? If so, success is possible. For an exact A.6.1 application bind the in-scope durations to the declared result.
 * **Status or summary:** report whether the threshold was met, missed or remains open. Where a formal status is needed, apply the rule for that status and retain its basis.
 
 #### F.12:9.2 - Furnace temperature band
@@ -294,7 +296,7 @@ For a batch soak the promise covers the product throughout the soak phase, withi
 
 **What can happen between readings?** At the start and end of a ten-minute soak the instrument reads 730 °C, with absolute error at most 1 °C. Suppose the temperature at that point can change by at most 2 °C per minute over every part of the soak. A constant 730 °C fits. So does a rise from 731 to 741 °C in five minutes followed by a return to 731. The endpoint readings leave compliance open ([§7.3](https://fpf.tools/F.12:7.3)).
 
-Now recover a reading of 730 °C at minute five with the same error bound. Every instant is within 2.5 minutes of a reading. Allowing 1 °C for measurement and up to 5 °C for change puts the point between 724 and 736 °C throughout. If the temperature anywhere in the product differs from that point by at most 3 °C, the whole product stays between 721 and 739 °C. This establishes compliance for the batch. A bound of 6 °C would leave the verdict open on these grounds. An established excursion anywhere in the covered product would settle it against compliance. Use F.10 for a separate clause or evidence status.
+Now recover a reading of 730 °C at minute five with the same error bound. Every instant is within 2.5 minutes of a reading. Allowing 1 °C for measurement and up to 5 °C for change puts the point between 724 and 736 °C throughout. If the temperature anywhere in the product differs from that point by at most 3 °C, the whole product stays between 721 and 739 °C. This establishes compliance for the batch. A bound of 6 °C would leave the verdict open. A uniform 730 °C fits. The point could also rise from 731 to 736 °C in the first 2.5 minutes, return to 731 at minute five and stay there. Another location 6 °C warmer throughout would then reach 742 °C. An established excursion anywhere in the covered product would settle it against compliance. Use F.10 for a separate clause or evidence status.
 
 #### F.12:9.3 - Incident restoration duration
 
@@ -322,7 +324,7 @@ At two thirds, each timely reply adds one and each late reply subtracts two. The
 
 Now suppose that any subset of the four disputed requests could qualify and that you could check just one of them. Counting only the late one of the three under the extension can turn a pass into a failure. Counting only the two timely ones can offset the late reply on the separate order. The range is now −4 to 2. No one request shifts an endpoint by more than two. Even the most favourable answer leaves a possible failure, so a single eligibility check cannot guarantee a verdict.
 
-Return to the original groups and suppose the separate order counts. With or without the extension, the two-thirds calculation gives −2. The shares are 4 out of 7 with the extension and 2 out of 4 without it. A 55% target separates them. Even the order decision and the original total together leave that verdict open ([§6.2](https://fpf.tools/F.12:6.2)). At a target of 90% for nine eligible requests, all nine would have to succeed (§7).
+Return to the original groups and suppose the separate order counts. With or without the extension, the two-thirds calculation gives −2. The shares are 4 out of 7 with the extension and 2 out of 4 without it. A 55% target separates them. Even the order decision and the score of −2 at the original threshold together leave that verdict open ([§6.2](https://fpf.tools/F.12:6.2)). At a target of 90% for nine eligible requests, all nine would have to succeed (§7).
 
 ### F.12:10 - Anti-patterns & remedies
 
@@ -391,7 +393,7 @@ Promise content: restoration within 60 minutes for each in-scope incident. Deliv
 - Use **F.5** for clear designations, **F.9** only for an actual relation between distinct local meanings, **F.10** for separate EvidenceStatus and ClauseStatus uses and windows, and **F.11** to keep Method, MethodDescription, Work, and output distinct.
 - Use **A.2.3** for exact promise content, PromiseContentUse, delivered outcome and fulfilment; **A.15.1** for admitted delivery Work and any claimed evaluation Work; and **A.6.1** when the exact evaluation-operation application and result binding are current.
 
-**Uses direct subject patterns.** Use C.2 and C.16 for observations, characteristics, scales, units, and measured values. When the measurement does not directly concern the promised characteristic, use C.16.P to recover the distinct indicator relation and cite the pattern that defines or tests it; use A.6.RCD `missing-governor` when no such rule exists.
+**Uses direct subject patterns.** Use A.15.1 for the work of observing, A.17 and A.18 for characteristics, scales and applicable units, C.16 for measurement, and C.2 to combine claims about what was observed. When the measurement does not directly concern the promised characteristic, use C.16.P to recover the distinct indicator relation and cite the pattern that defines or tests it; use A.6.RCD `missing-governor` when no such rule exists.
 
 Use A.10 for descriptive provenance and bounded reliance, B.3 only for an actual named assurance claim, E.13 only for optimized or decision-driving proxies, and the appropriate direct pattern for kind, control, or transformation claims.
 
@@ -401,18 +403,18 @@ Use A.10 for descriptive provenance and bounded reliance, B.3 only for an actual
 
 1. **Promise revision.** Keep the old promise-content identity, evaluation results, and status assertions; evaluate the new claim separately.
 2. **Monitor change.** State whether the new observation model directly measures the promised characteristic or needs a separately defined indicator relation; preserve past evidence identity.
-3. **Scope correction.** Retire a result or status assertion about the wrong Work or population and issue a corrected evaluation rather than redefining the promise.
+3. **Scope correction.** Withdraw the inference about the wrong Work or population. Keep any valid finding within its scope and issue a corrected evaluation for the original promise.
 4. **Scale and unit change.** Apply the direct conversion and measurement relations; use F.9 only when local meanings also differ.
 5. **Population refinement.** Check what the promise distinguishes. A new regional breakdown can refine the evidence for the same joint test. A minimum for each region changes the test if only the joint total mattered.
-6. **Indicator retirement.** Prefer direct measurement when available; keep prior indicator-dependent results, status assertions, and evidence uses with their original limits.
+6. **Indicator retirement.** Use direct measurement when adequate and permitted by the terms. Check any separate duty to report the indicator. Keep prior indicator-dependent results, status assertions, and evidence uses with their original limits.
 
 ### F.12:15 - Acceptance tests
 
 #### F.12:15.1 - Static conformance
 
-* **SCR-F12-S01 (actual subjects).** What made the promise applicable? Could a recipient have been owed a result even if no work was recorded? Identify what was owed, to whom and under which conditions. The evidence establishes the result for the delivery, occurrence or population selected by that promise. Recover observations, measured values or a particular evaluation procedure when the commissioned judgement or the terms require them.
+* **SCR-F12-S01 (actual subjects).** What made the promise applicable? Could a recipient have been owed a result even if no work was recorded? Identify what was owed, to whom and under which conditions. What does the evidence establish for the delivery, occurrence or population selected by that promise? Recover observations, measured values or a particular evaluation procedure when the commissioned judgement or the terms require them.
 * **SCR-F12-S02 (scope match).** Evidence covers the decision claimed. For a result about linked undertakings, establish the connection that the agreement makes material, including any separately outstanding obligation.
-* **SCR-F12-S03 (evidence).** The cited grounds support the promised outcome in the conditions judged. When a measurement supplies those grounds, its observations concern that characteristic or reach it through an established indicator relation.
+* **SCR-F12-S03 (evidence).** The cited grounds support the finding about the promised outcome, including any shortfall or uncertainty, in the conditions judged. When a measurement supplies those grounds, its observations concern that characteristic or reach it through an established indicator relation.
 * **SCR-F12-S04 (evaluation explicit).** The selected inputs, applied rule, supported result, characteristic, scale, unit, aggregation, threshold and exclusions are recoverable as required by the acceptance claim. Any claimed or rule-required performing System, evaluation Work, enacted Method and exact A.6.1 application satisfy their direct admission and binding conditions.
 * **SCR-F12-S05 (indicator boundary).** Direct measurement adds no proxy. For a distinct indicator, identify both participants and apply the defining or testing rule. Return A.6.RCD `missing-governor` if no such rule is available. Limit the acceptance conclusion to the evidence the rule supports.
 * **SCR-F12-S06 (direct relations).** Promise use, delivery, fulfilment, measurement, indicator, evidence use, assurance or material reliance, evaluation, status, and any verdict assertion use their defining or testing patterns.
@@ -423,15 +425,15 @@ Use A.10 for descriptive provenance and bounded reliance, B.3 only for an actual
 
 #### F.12:15.2 - Regression
 
-* **RSCR-F12-E01 (relation update).** A changed indicator, evidence, or semantic relation affects only evaluations that depended on it.
+* **RSCR-F12-E01 (relation update).** Check which evaluations used the changed grounds and which open questions the new evidence can now settle. Keep the original basis visible.
 * **RSCR-F12-E02 (edition change).** Source-local meaning remains tied to the edition used by each evaluation.
 * **RSCR-F12-E03 (population drift).** Add an eligible case with no matching delivery record. Does the evaluation still cover the case and distinguish missing evidence from established non-delivery? Evaluate a changed definition of eligibility separately. Then keep the cases and observations fixed and change only the rule for counting missing records. Which result, if any, changes? Move the point of observation past a filter that can reject an eligible case. Which conclusion can still be justified from the surviving records (§6.1)? Let one eligibility decision affect several cases, then allow separate decisions. Can you still settle the verdict from the same evidence (§6.2)?
 * **RSCR-F12-E04 (window partition).** Weekly and monthly results and statuses remain distinct; any roll-up states its aggregation.
-* **RSCR-F12-E05 (indicator retirement).** Direct measurement changes future evaluations without silently rewriting prior indicator-dependent results or assertions.
+* **RSCR-F12-E05 (indicator retirement).** Can direct measurement now serve under the agreed rule? Retain prior indicator-dependent results and assertions with their original scope.
 
 #### F.12:15.3 - Didactic distillation
 
-> “Find the terms that apply. Who was owed what, and when? Start with the cases those terms cover, including any that might be missing from the work log. Ask what would establish the promised act or outcome. Check an indicator against what it stands for. Apply the agreed rule and see whether the remaining uncertainty could change the verdict. Report the result, its scope and any separate status the rule warrants.”
+> “Find the terms that apply. Who was owed what, and when? Start with the cases those terms cover, including any that might be missing from the work log. Ask what would establish the promised act, outcome or continued ability to choose. Check an indicator against what it stands for. Apply the agreed rule and see whether the remaining uncertainty could change the verdict. Report the result, its scope and any separate status the rule warrants.”
 
 ### F.12:End
 

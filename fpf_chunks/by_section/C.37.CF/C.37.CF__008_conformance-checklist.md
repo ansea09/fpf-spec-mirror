@@ -6,12 +6,12 @@ section_id: "C.37.CF:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:7 — Conformance Checklist"
-line_start: 94262
-line_end: 94271
+line_start: 95212
+line_end: 95221
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -27,5 +27,5 @@ keywords:
 - The account identifies the consequential choices the reader made and those already supplied by the text, task, tools or help. Credit for constructing a rule requires evidence from work in which that choice was open.
 - When testing a revision, retain the initial answer before disclosing the change. Identify any warning or comparison supplied.
 - Observed burden is distinguished from estimated or unmeasured burden.
-- The result returns to the content, selection, trial or worth decision it informs.
+- The result returns to the question about content, trial or worth, or the selection decision it informs.
 

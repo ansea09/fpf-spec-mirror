@@ -6,12 +6,12 @@ section_id: "C.2.8:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:11 — SoTA-Echoing"
-line_start: 60732
-line_end: 60745
+line_start: 61678
+line_end: 61691
 dependencies:
   - "A.17"
   - "A.18"
@@ -46,5 +46,5 @@ For human explanation, current preparation-sensitive research supplies a differe
 
 **Can the answer identify the strategy?** We adapt [de Schipper and colleagues](https://doi.org/10.1186/s40536-025-00259-6) on interpreting records from a mathematics task. Some groups of responses were difficult to interpret. In §4.5 compare the traces different strategies could have left. A shared trace can leave the choice unresolved even when the answer is right (§5.1).
 
-At comparable effort, ordinary source-based reconstruction often answers which needed relation became available. Use it for that question. Select a coding estimate, repeated reading or transfer observation only when its distinct possible results can change the claim or next action. Reopen a model correspondence or empirical generalization when new evidence contradicts the qualified use.
+At comparable effort, ordinary source-based reconstruction often answers which needed relation became available. Use it for that question. Honour any requirement for a coding estimate, repeated reading or transfer observation. For an optional check, compare what it could add to the finding, its grounds or the next action with its cost (§4.1). Reopen a model correspondence or empirical generalization when new evidence contradicts the qualified use.
 

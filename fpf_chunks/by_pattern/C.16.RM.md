@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.RM.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
-line_start: 65726
-line_end: 66024
+line_start: 66672
+line_end: 66970
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -98,7 +98,7 @@ Compare feasible changes on the **same target**. Revise the relation for each ch
 
 **Would repeating the measurement help?** Update the possible answers using all the readings together. A new reading may exclude an answer even at the same tolerance ([C.16.IR §5.2](https://fpf.tools/C.16.IR:5.2)). For a guarantee, can two alternatives that matter still produce the same sequence? If so, no rule using just those readings can always tell them apart. A stable unwanted contribution survives averaging. If every error could have the same extreme value, the average can retain that full error. A tighter error bound can rule out extreme cases. A probability claim about the benefit of averaging needs a justified model of how the errors vary together. Try varying the setting, the timing or what is present when the reading is taken.
 
-**How much improvement is enough?** For an earlier quantity with an inclusive upper limit, bound its later value, then add an upper bound on the amount by which it could have fallen. Hence the gap from the later upper bound to the limit tells you how much fall this argument can allow (§5.2). If the result is inconclusive, check the joint restrictions before requiring a more accurate instrument. To find the largest fall we can allow, temporarily set that restriction aside. Keep all other conditions. In which compatible histories did the earlier value exceed the limit? If none did, this restriction is unnecessary. For each violation subtract the later value from the earlier one. A rise gives a negative difference. If these differences have no finite lower bound, no finite ceiling on the fall excludes every violation. Otherwise find [the greatest lower bound of the differences](https://fpf.tools/Library.Reference:1.4.26). Every smaller ceiling rules out all violations. Every larger one permits some violation, since it cannot be another lower bound. Equality permits a violation exactly when some violating history attains the bound. With the proposed restriction restored, check that some history remains possible.
+**How much improvement is enough?** For an earlier quantity with an inclusive upper limit, bound its later value, then add an upper bound on the amount by which it could have fallen. Hence the gap from the later upper bound to the limit tells you how much fall this argument can allow (§5.2). If the result is inconclusive, check the joint restrictions before requiring a more accurate instrument. To find which ceilings on the fall suffice, temporarily set that restriction aside. Keep all other conditions. In which compatible histories did the earlier value exceed the limit? If none did, this restriction is unnecessary. For each violation subtract the later value from the earlier one. A rise gives a negative difference. If these differences have no finite lower bound, no finite ceiling on the fall excludes every violation. Otherwise find [the greatest lower bound of the differences](https://fpf.tools/Library.Reference:1.4.26). Every smaller ceiling rules out all violations. Every larger one permits some violation, since it cannot be another lower bound. Equality permits a violation exactly when some violating history attains the bound. With the proposed restriction restored, check that some history remains possible.
 
 **Will a new reading settle the question whatever it shows?** Hold fixed what we know now. Take one candidate setting. For each answer still possible, which reports could the recipient get by the deadline? Consider each report together with whatever else the recipient will know then. Allow for what the procedure does to the subject and any evidence it preserves or destroys. Where two answers fit the same body of evidence, this setting cannot guarantee an exact answer. Otherwise the evidence identifies the answer in every case. Check that the recipient can make that inference in time.
 
@@ -106,13 +106,13 @@ If the earlier evidence will remain available unchanged, try one extra numerical
 
 If the ideal indication varies continuously across a sharp limit and cases on opposite sides can approach the same point, the difference can be smaller than any positive `2e`. Even very small errors can then prevent a guaranteed verdict. Check for a known gap between the possible cases, a different observation or a way to act when the verdict remains open. If the subject can change before we measure it, [work out what a later count can tell us](https://fpf.tools/C.16.MR:4.4).
 
-Prefer a reference observation, an existing contrast or a small reversible change when it can settle the repair choice. If two explanations predict the same indication under every condition of the proposed test, a deterministic reading cannot distinguish them. For probabilistic predictions compare likelihoods for the recorded value, or the probabilities assigned to its reported interval or category, as appropriate. A result possible under both explanations can still favor one. For each possible report, including no report in time, what could we still do or investigate? What could we do now? Include any evidence the measurement itself might destroy ([C.28.CM §4.6.1](https://fpf.tools/C.28.CM:4.6.1)). [Compare the gain](https://fpf.tools/C.11.DUA:4.2.3) with the effort and delay.
+Prefer a reference observation, an existing contrast or a small reversible change when it can settle the repair choice. If two explanations predict the same indication under every condition of the proposed test, a deterministic reading cannot distinguish them. For probabilistic predictions compare likelihoods for the recorded value, or the probabilities assigned to its reported interval or category, as appropriate. A result possible under both explanations can still favor one. For each possible report, including no report in time, what could we still do or investigate? What could we do now? Include any evidence the measurement itself might destroy ([C.28.CM §4.6.1](https://fpf.tools/C.28.CM:4.6.1)). For optional tests, [compare the gain](https://fpf.tools/C.11.DUA:4.2) with effort, delay and work displaced.
 
 The needed conclusion sets the reach of diagnosis. Replacing a defective assembly and obtaining the required response may restore the measurement without identifying which internal component failed. Retain the unresolved cause if later reliability, maintenance or causal explanation depends on it. Use C.28 when the required result is a causal attribution.
 
 **What will be lost when we put things right?** Work back from the intended use. Could two different original states leave identical evidence after the change? Include surviving traces elsewhere. [What would even a perfect later observation fail to distinguish](https://fpf.tools/C.28.CM:4.6.1)? Look for an unchanged reference, an earlier reading or a comparison still possible with both arrangements. Check [which changes still permit an answer](https://fpf.tools/C.16.IR:4.2). If you must restore the measurement and someone else has to establish the original reading, [what will reach that person](https://fpf.tools/C.28.IE:4.3)? To explain why an indication changed, include effects on both subject and instrument.
 
-**What should we measure while we still can?** Start with the readings that will remain available. Express each in terms of the original quantities and any intervening changes. Reuse the same unknown wherever its value persists. What could still vary without changing any of these readings? If the surviving evidence suffices even allowing for error, stop.
+**What should we measure while we still can?** Start with the readings that will remain available. Express each in terms of the original quantities and any intervening changes. Reuse the same unknown wherever its value persists. What could still vary without changing any of these readings? If the surviving evidence suffices even allowing for error, no extra reading is needed for that inference. Carry out any required observations.
 
 **Find the missing part of the answer.** Suppose the ideal readings and the quantity sought are linear combinations of finitely many unknowns, with known coefficients and offsets. Solve one reading equation for an unknown with a nonzero coefficient. Substitute throughout, including in the quantity sought. Repeat until no other unknown can be eliminated. Keep any consistency conditions on the readings. The quantity sought now consists of a known offset, a weighted sum of readings and possibly a remainder in the free unknowns. Check [which joint changes are possible](https://fpf.tools/MMP.11:4.2). [Two different values of the remainder at identical readings](https://fpf.tools/MMP.12:4.2) rule out exact recovery. A bound can still settle a threshold.
 
@@ -167,7 +167,7 @@ Recalculate under the revised relation with its consequential uncertainty (C.16.
 
 #### C.16.RM:4.6 - Return the usable result
 
-Give the supported value or comparison, applicable conditions and consequences. Tell anyone who could still rely on the old interpretation why it changed. Stop once this use is covered. Justify further investigation of a wider range or the origin of a fault by what that work could change.
+Give the supported value or comparison, applicable conditions and consequences. Reach those who may still rely on the old interpretation with the correction and the grounds they may receive. This can settle the present use. Check whether a wider investigation or explanation is due. For an optional one, compare what it could establish with the cost.
 
 ### C.16.RM:5 - Archetypal Grounding
 
@@ -317,7 +317,7 @@ Trace the influence through both the arrangement and the calculation. A change o
 - **B.5.MPC.R** coordinates repair across the wider physical, mathematical and computational connection.
 - **B.5.RR** carries a changed premise through affected reasoning.
 - **C.29.2** constructs or repairs a needed computational formulation and its accuracy conditions.
-- **C.28** supplies a causal account when identifying the cause is the required result.
+- **C.28** tests the grounds for a causal attribution. Use **C.28.CM** to construct or challenge the causal model when needed.
 - **C.11.DUA** compares further inquiry and its attainable contribution to the receiving use.
 
 ### C.16.RM:End

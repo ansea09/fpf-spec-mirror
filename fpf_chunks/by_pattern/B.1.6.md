@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.6.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
-line_start: 47839
-line_end: 48067
+line_start: 48783
+line_end: 49011
 dependencies:
   - "A.1"
   - "A.10"
@@ -74,11 +74,11 @@ A convenient total becomes an unsupported resource claim when its input values, 
 
 ### B.1.6:2 - Solution — separate measurement from aggregation
 
-First identify whose resource, which use or availability, and what period the decision concerns. A reading for the entire agreed boundary or a warranted bound can answer directly. If the answer depends on combining contributions, use the following form.
+First identify whose resource, which use or availability, and what period the question concerns. A reading for the entire agreed boundary or a warranted bound can answer directly. If the answer depends on combining contributions, use the following form.
 
 > Under rule `P`, the resource values attributed to the included subjects `S` within accounting boundary `B` and time window `T` yield typed result `R`, with the stated qualifications. The result statement identifies those inputs and grounds.
 
-When the boundary and units are yours to choose, work back from the action. What expenditure, stock, peak demand or right to draw would change it? Follow that quantity through the relevant Work, participants and transfers. Select a smaller unit only where its attribution, timing or interaction with another use can change the answer. Try shifting the same total between two users or two periods. If a limit can be met in one arrangement and missed in the other, retain that distinction and any restriction on which demands can occur together. An existing rule for the whole class of jobs can establish coverage without a separate entry for each job.
+When the boundary and units are yours to choose, work back from the question. Which expenditure, stock, peak demand or right to draw matters to the requested account or action? Follow that quantity through the relevant Work, participants and transfers. Select a smaller unit only where its attribution, timing or interaction with another use can change the answer. Try shifting the same total between two users or two periods. If a limit can be met in one arrangement and missed in the other, retain that distinction and any restriction on which demands can occur together. An existing rule for the whole class of jobs can establish coverage without a separate entry for each job.
 
 **What can we still promise?** Begin when a proposal could first affect someone’s plans (C.43 §4.1.1). For each affected use, find who can draw on the resource, how much and when. Follow the proposed and existing uses together. For which periods would they compete? Bring the predicted shortage, the commitments that cause it and the assumptions about sharing back to the people who can still revise the proposal. If a request itself commits capacity, carry that change into the next comparison even if the proposal is later withdrawn.
 
@@ -167,7 +167,7 @@ Use `PortionOf` only for a resource portion with its A.14 measure and additivity
 
 For capacity that becomes available again after use, compare simultaneous demands with usable capacity in each relevant interval. For fixed demands on freely divisible capacity with no other constraints, the comparison suffices. In each interval allocate each use its demand. The sum fits, and capacity is available again in the next interval. When the uses can move, a conflict in one schedule can disappear in another. If each request needs one eligible slot to itself, look for a group whose requests outnumber the distinct slots open to them (C.39.SA §4.2). Any such shortage survives rescheduling. If assignment must start before demand is known, check what the allocator can still guarantee with the information then available (C.43 §4.3).
 
-**What would we pay for again?** For a decision now, start from what is still usable. Which preparation, execution, assessment, transition and recovery work remains under each option? Count a common setup once if it actually serves the selected trials together. Include any repeat a change of version, state or timing requires. To compare creating the alternatives from a common start, put back their respective preparation costs (C.31.ASAP §4.3, C.42 §4.5, illustrated in §5.1).
+**What would we pay for again?** For a decision now, start from what is still usable. Which preparation, execution, assessment, transition and recovery work remains under each option? Count a common setup once if it actually serves the selected trials together. Include any repeat a change of version, state or timing requires. To compare creating the alternatives from a common start, put back their respective preparation costs (C.31.ASAP §4.3, C.42 §§4.5 and 5.1).
 
 For example, selection and acceptance each use the same trial. The test consumes six machine-hours, including two for setup. The two reviews use no further machine time. Count six machine-hours. A required repeat with the same setup adds four, or six if the rig must be reset. Allocating some of that charge to acceptance leaves the total unchanged.
 

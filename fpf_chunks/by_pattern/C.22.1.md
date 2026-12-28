@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.1.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
-line_start: 70304
-line_end: 70530
+line_start: 71250
+line_end: 71476
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -101,7 +101,7 @@ Compare speed and cost on one task family. G.5 and G.9 can use that comparison a
 
 The supplier still gets the right answer. What could the customer change after preparation that would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
 
-**What choice has to return?** Lifting a restriction alone leaves an earlier satisfactory answer admissible. If any satisfactory answer will do, check whether the old generator can still supply one. To require redesign, vary a demand within the family and show why it defeats every answer the old generator can supply with the means and time available. An unsuccessful search alone leaves that open. [How many different answers](https://fpf.tools/C.22.1:7.2) could one ranking still give?
+**What choice has to return?** Lifting a restriction alone leaves an earlier satisfactory answer admissible. If any satisfactory answer will do, check whether the old generator can still supply one. To show why the old design will fail, find a demand it cannot meet in time or a set of demands it cannot cover from one preparation (§7.1 below). Include any choice or explanation the customer requires. An unsuccessful search alone leaves that open. [How many different answers](https://fpf.tools/C.22.1:7.2) could one ranking still give?
 
 If the successor must be able to choose a previously excluded way, **keep an old answer working** where possible. Can the successor also build the newly permitted alternative? Try to obtain it without having the supplier pick it. When combining two methods under pairwise restrictions, [derive what to ask for](https://fpf.tools/C.40:4.11.1) from what each replacement still forces. Which part could you now leave unchanged? If a choice is missing, find where it disappeared (§9, [C.40:4.2](https://fpf.tools/C.40:4.2)). When testing recognition, keep your diagnosis out of the task.
 
@@ -125,7 +125,7 @@ A team answers different requests. For each it takes the highest available alter
 
 Start with the permitted alternatives for each request. Take a finite family of requests with finite, nonempty offers. Then [build the ranking lowest first](https://fpf.tools/C.40:4.8.4). An answer can win as soon as all its rivals on **one** request rank below it. Add any such answer. When stuck, the next answer cannot win. Try each possible next answer in turn, counting it as unused. With no earlier choices to explain, we could rank all unused answers lowest in any order.
 
-**Must the ranking still explain earlier choices?** Use C.40 §4.8.4 when possible sets of contenders can vary independently among the earlier choices. Before placing any answer, even an unused one, require that it can account for **all** its earlier wins. Place old alternatives absent from the new offers as soon as the earlier wins permit. Leave them out of the count. If nothing can go next, no single ranking explains the earlier choices.
+**Must the ranking still explain earlier choices?** Use C.40 §4.8.4 when possible sets of contenders can vary independently among the earlier choices. If the sets are linked, test each permitted combination as a whole. Within each test, before placing any answer, even an unused one, require that it can account for **all** its earlier wins. Place old alternatives absent from the new offers as soon as the earlier wins permit. Leave them out of the count. If nothing can go next, no single ranking explains those choices under that combination. Rule out a fit only if every permitted combination fails.
 
 **Why does this give the maximum?** Placing a permitted answer can only help the others. The answers we count as unused must lose to someone higher on every request offering them. In any admissible ranking, moving a ready winner down to the next place preserves its win and can only help the rest. So we need to branch only when the next answer must go unused. The maximum is the number of alternatives offered now less the smallest number left unused.
 
@@ -140,11 +140,11 @@ Join each request to each alternative it offers. Look for a loop through at leas
 
 A shortest loop therefore uses the fewest requests that can expose the loss. If it contains at least three, we can even start from three plans that work. Omit a different request from that loop on each trial. The remaining choices on the loop fit a ranking, since fewer requests cannot expose a loss. Apply each ranking to **all** requests. [Keep the choices repeated at least twice on the same request](https://fpf.tools/C.39.SMS:4.3.4). Each choice round the loop survives at least twice, forcing the cycle back in.
 
-**Where should we return discretion?** Allow a specialist to choose independently for one request on a loop. Remove that request and its links. Repeat until no loop remains. Any loop left would still defeat a plan. Without one we can rank for all the remaining requests. Who can learn the required choices, set the ranking and deliver the answers in time?
+**Where should we return discretion?** Allow a specialist to choose independently for one request on a loop. Remove that request and its links. Repeat until no loop remains. There can be several solutions. If discretion is limited, try each allowed choice of requests to remove. It suffices exactly when it meets every loop. Any loop left would still defeat a plan. Without one we can rank for all the remaining requests. Who can learn the required choices, set the ranking and deliver the answers in time?
 
 **When each offer is a pair**, with no prior commitments, join the two alternatives in each pair. The lowest alternative in each connected component cannot win. Start a component with any one alternative and add a neighbour of the growing set at a higher rank until the component is complete. Every addition wins a pair and connectivity permits the next addition. Concatenate these rankings. The maximum number of distinct winners is therefore the number of alternatives less the number of components.
 
-**When must preparation be complete?** If one message has to specify the selected action to someone with no other clue, assign one value per distinct winner. Fewer would prescribe the same action where different ones are required. If the code can be agreed after the ranking is known, the maximum just derived for pairs covers every ranking. To honour any ranking with dedicated equipment for each action, install equipment for the union of possible winners if installation must precede the ranking. With unrestricted rankings that is every offered alternative, since each can rank first. If later preparation is possible, return to §7.1.
+**When must preparation be complete?** If one message has to specify the selected action to someone with no other clue, check that the sender can determine the winner and signal it in time. Assign one message value per distinct winner. Fewer would prescribe the same action where different ones are required. If the code can be agreed after the ranking is known, the maximum just derived for pairs covers every ranking. To honour any ranking with dedicated equipment for each action, install equipment for the union of possible winners if installation must precede the ranking. With unrestricted rankings that is every offered alternative, since each can rank first. If later preparation is possible, return to §7.1.
 
 ### C.22.1:8 - Corridor, transfer, and durability discipline
 
@@ -237,7 +237,7 @@ G.5 and G.9 consume this shared field set. Their users must retain its threshold
 | Transfer / retention evaluation | The applying comparison must name its observations, task family and evaluation conditions. | Transfer target, retention window, downside and reuse evidence remain separate from first threshold attainment. |
 ### C.22.1:13 - Relations
 
-**C.27.** For a trend alone use Dyn1. For a claim that a holder, dyad, team, bounded specialist portfolio or agent learns faster, specify the family and compare threshold histories (§7). Durability, transfer, downside and corridor entry need their own evidence (§8). Use C.24 for planning calls once the action or option is fixed.
+**C.27.** For a trend alone use Dyn1. For a claim that a holder, dyad, team, bounded specialist portfolio or agent learns faster, specify the family and compare threshold histories, including what each could already do and with what help (§7). Durability, transfer, downside and corridor entry need their own evidence (§8). Use C.24 for planning calls once the action or option is fixed.
 
 **Builds on:** `C.22` TaskSignature anchoring, `C.19.1` `BLP` compatibility, `A.15` system-role-kind and assignment, Method, WorkPlan, and Work-occurrence separation, `C.24` call planning and `CheckpointReturn` semantics after the action or option is fixed, `E.16` budget enforcement.
 

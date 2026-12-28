@@ -6,12 +6,12 @@ section_id: "A.6.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:4 — Solution"
-line_start: 18925
-line_end: 19242
+line_start: 19675
+line_end: 19992
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -193,7 +193,7 @@ A signature profile is a constrained use of the same `U.Signature` kind. The pro
 
 **`profile = PrincipleFrame`.** Write the postulates and invariants, then name the observable distinction each one requires: what must be observed or compared to tell whether the frame's claim holds. Cite a separately identified characteristic or measurement declaration when it is needed to state or check that distinction; units, scales, `CHR:ReferencePlane` values, comparators, and normalizations remain under A.17, A.18, C.16, CHR, A.19.CPM, and A.19.UNM.
 
-If the text decides whether a proposed operation application, run, or gate may proceed, move that decision to A.6.1 or the direct evaluation and gate pattern, including A.21/C.11 where applicable. A PrincipleFrame may state what a decision must respect, but it is not that admission decision.
+If the text decides whether a proposed operation application, run, or gate may proceed, move that decision to A.6.1 or the direct evaluation and gate pattern, including A.21 for the gate. Use C.11 for a separate choice among options. A PrincipleFrame may state what a decision must respect, but it is not that admission decision.
 
 For ordinary reuse, apply the frame's Applicability and the direct subject rules for any reference-plane or model-use-structure question.
 
@@ -278,7 +278,7 @@ R8's succession claim names R7, R8, `changeClass = reusable-law-change`, the add
 | Evidence-use or status-use relation | A.2.4 |
 | Evidence-provenance graph or path | A.10 |
 | Named assurance claim and its bounded result | B.3 |
-| Operational gate profile and the decision that uses its result | A.21 and C.11 |
+| Operational gate profile and the decision that uses its result | A.21 for the gate, C.11 for a choice among available options |
 
 The rows name the direct patterns that define or constrain these common adjacent objects and claims.
 

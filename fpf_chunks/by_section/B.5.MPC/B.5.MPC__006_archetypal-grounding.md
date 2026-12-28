@@ -6,12 +6,12 @@ section_id: "B.5.MPC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:5 — Archetypal Grounding"
-line_start: 52228
-line_end: 52396
+line_start: 53172
+line_end: 53340
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -50,7 +50,7 @@ First construct the relation from the participants. One wheel revolution rolls t
 ~~~text
 wheel revolutions = N / (1,000 × 10)
 s = [N / (1,000 × 10)] × 2π × 0.05 m
-distance per motor increment = 0.0000314159265359 m
+distance per motor increment ≈ 0.0000314159265359 m
 ~~~
 
 The factors identify wheel and motor revolutions and the unit of the command. Compare remaining still with rolling through one full turn of the wheel. The final wheel orientations agree modulo one turn, but the travel differs by one circumference. The accumulated count N retains that distinction.
@@ -59,7 +59,7 @@ Invert this relation for the target displacement:
 
 ~~~text
 N_ideal = 1 m / (2π × 0.05 m) × 10 × 1,000
-        = 31,830.9886183791 motor increments
+        ≈ 31,830.9886183791 motor increments
 N_command = nearest integer to N_ideal = 31,831
 ~~~
 
@@ -71,11 +71,11 @@ Read the completed command back through the physical model:
 
 ~~~text
 s_command = 31,831 / 10,000 × 2π × 0.05 m
-          = 1.00000035756417 m
+          ≈ 1.00000035756417 m
 
 maximum error from rounding to the nearest increment
           = 0.5 / 10,000 × 2π × 0.05 m
-          = 0.0000157079632679 m
+          ≈ 0.0000157079632679 m
 ~~~
 
 No whole count gives exactly 1 m in this model. Compare the nearest command’s overshoot of about 0.358 μm with the allowed error. The half-increment bound covers rounding alone. Slip, radius error and incomplete execution can change actual travel. Motor counts alone cannot distinguish rolling from slip. Measuring travel needs a relation to position. The largest single positive command here represents about 1.0294056648 m. If even the smallest acceptable distance exceeds that, justify combining commands or change the realization.
@@ -194,11 +194,11 @@ Work two entries followed by one exit:
 | Visitor A leaves | 1 | 0 | 1 | 1 | 1 |
 | Return card A | 2 | 0 | 1 | 0 | 1 |
 
-Counting free cards gives an upper bound on occupancy during handover and return. It gives the occupancy when R = E = 0. That distinction changes what an observer may infer from the same stock. The admission rule can preserve the bound without an exact instantaneous occupancy readout.
+Subtracting the free count from three bounds occupancy from above during handover and return. It gives the exact occupancy when R = E = 0. That distinction changes what an observer may infer from the same stock. The admission rule can preserve the bound without an exact instantaneous occupancy readout.
 
-Connect the abstract transition rule to the physical means. Exclusive possession realizes consumption of a free token. Carrying it through entry preserves the visitor association. Returning it only after exit prevents its use for a fourth visitor while the first three remain inside. If a visitor passes their card to someone outside while staying inside, the allowed-transition premise fails: the reused card no longer represents one occupied or reserved place. The attendant needs to know that a free card is available and be able to give it to just one visitor. The person counting free cards need not have authority to admit anyone.
+Connect the abstract transition rule to the physical means. Exclusive possession realizes consumption of a free token. Carrying it through entry preserves the visitor association. Once the visitor enters, returning the card only after exit prevents its use for a fourth visitor while the first three remain inside. If a visitor passes their card to someone outside while staying inside, the allowed-transition premise fails: the reused card no longer represents one occupied or reserved place. The attendant needs to know that a free card is available and be able to give it to just one visitor. The person counting free cards need not have authority to admit anyone.
 
-A second entrance needs access to the same total stock. A copied stock of three additional accepted cards permits six simultaneous admissions, even if both attendants follow their local rule correctly. A shared pool of the original three cards preserves the common bound.
+For two entrances keep the total stock of accepted cards at three. A copied stock of three additional accepted cards permits six simultaneous admissions, even if both attendants follow their local rule correctly. A shared pool of the original three cards preserves the common bound.
 
 Partitioning those cards, for example two at one entrance and one at the other, also preserves it. The partition can make a visitor wait at one entrance while a card is free at the other; redistribution then needs a transfer of an existing free card.
 

@@ -6,12 +6,12 @@ section_id: "F.6:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__009_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:7 — Archetypal Grounding"
-line_start: 145669
-line_end: 145725
+line_start: 146619
+line_end: 146675
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,9 +51,9 @@ keywords:
 
 #### F.6:7.1 - Robot Inspection
 
-Use the inspection to distinguish who acted from the assignment under which that particular work was performed. Matching the robot and the shift locates candidate assignments. Here the case specifies which assignment governed the inspection. In another case, the work instruction, a record of the inspection or other evidence may establish that connection.
+Use the inspection to distinguish who acted from the assignment under which that particular work was performed. Matching the robot and the shift locates candidate assignments. Suppose the record establishes a particular occurrence of Work under A.15.1, `InspectionWork-17`, performed from 10:00 to 11:00 on 13 July 2026. Suppose Robot-7 qualifies under the plant’s goal-directed inspector role and holds the assignment below throughout the inspection (A.13). The dispatch for that assignment and the actual run history identify this inspection as the work Robot-7 undertook in response. In another case, the work instruction, a record of the inspection or other evidence may establish that connection.
 
-`MaintenanceInspectionAssignment` is a declared species under `U.SystemRoleAssignment`. Its participants include a `HolderSystemSlot` for the assigned System and a local `AssignedSystemRoleKindSlot` whose value is an `InspectorSystemRole`. Its rule applies within the Plant A maintenance scheme and says that the fixed holder is assigned under that kind to supply the inspection contribution; one occurrence is the maximal uninterrupted interval for which that rule stays true for the same participants.
+`MaintenanceInspectionAssignment` is a declared species under `U.SystemRoleAssignment`. It declares a `HolderSystemSlot` for a `U.System` and an `AssignedSystemRoleKindSlot` for a kind from the plant’s maintenance system-role kinds. The assignment of Robot-7 below names `InspectorSystemRole`. Its rule applies within the Plant A maintenance scheme and says that the fixed holder is assigned under that kind to supply the inspection contribution; one occurrence is the maximal uninterrupted interval for which that rule stays true for the same participants.
 
 ```text
 InspectionAssignment-17 : MaintenanceInspectionAssignment
@@ -74,7 +74,7 @@ Separately, the inspection Work enacts `TurbineInspection@Maintenance-2026` as i
 
 Commission A’s request asks Alice to compare two pump alternatives; Commission B's request asks her to review a budget. The available correspondence identifies Alice's undertaking of A's request, and the execution and return facts show her comparison of those alternatives answering that same request. Following the required contribution through those facts establishes the link from `ReviewWork-A` to assignment A. The budget review has its own history and pairing; the shared holder and interval establish neither crossed pairing.
 
-If the available facts say only that Alice performed review Work while both appointments covered the interval, the attribution remains unresolved. This also holds when both requests ask the same question and the history does not distinguish which appointment or appointments the action fulfilled. Both links may hold if the work meets both commissions under the respective assignments. The readable projection “Alice is reviewer” selects neither assignment.
+If the available facts say only that Alice performed review Work while both appointments covered the interval, the attribution remains unresolved. This also holds when both requests ask the same question and we cannot tell which Alice undertook in this review. Both links can hold if she undertook and performed the review under both appointments. A later decision by B to reuse A’s result can satisfy B’s request without establishing the second link. The readable projection “Alice is reviewer” selects neither assignment.
 
 #### F.6:7.3 - Reviewer and Review Report
 

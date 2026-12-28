@@ -6,12 +6,12 @@ section_id: "E.8.ML:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:4 — Solution"
-line_start: 120326
-line_end: 120420
+line_start: 121276
+line_end: 121370
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -95,7 +95,7 @@ B.1.5.RS supplies the distinct comparison when a constituent is replaced across 
 
 Work back to what the patterns must supply. A prerequisite needs a way to obtain it. Alternatives need grounds for choosing. A specialization needs the conditions under which the inherited step still works. A conflict needs to be visible before the reader combines the methods. A change to a shared justification calls for checking the conclusions that depend on it. Follow each dependence in the direction in which the reader needs help.
 
-**Try all the omissions together.** For each decision the reader must make, set aside every copy you propose to remove. From the remaining entry, can that reader recognise the need, reach the supplier and apply the answer in time? Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
+**Try all the omissions together.** For each finding, explanation or decision the reader must supply, set aside every copy you propose to remove. From each entry that reader may use, can that reader recognise the need, reach the supplier and apply the answer in time? Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
 
 **What freedom do the authors need?** To retain every usable arrangement and let groups [combine their choices freely](https://fpf.tools/C.31:4.1.1), try recombining the choices of different groups. If a reader could lose the explanation, find which choices must stay together. Check whole combinations even when every pair can occur (§5.3).
 

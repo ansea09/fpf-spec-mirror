@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.2.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.2 — Computational Formulation"
-line_start: 79197
-line_end: 79600
+line_start: 80147
+line_end: 80550
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -108,7 +108,7 @@ Recover a known construction, its inputs, steps and assumptions (B.5). Check exe
 
 **Change what I compute with.** What operation could give the output? How would I get its inputs? Can I [move the question through the program](https://fpf.tools/C.39:4.3.4.4)? For a terminating deterministic step `f` and a test `Q` on its result, derive the earlier test by substituting `f(x)` for that result in `Q`. Simplify before evaluating. If nothing cancels, writing `Q(f(x))` may save no work. Can I use the simplified test on many inputs? Or compute one state for many tests?
 
-For a longer computation, ask what the next step could require from each earlier result. Try retaining just those answers. Can you also update them from what you kept (§4.2 and [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4))? If every available operation preserves a restriction the result must break, work back from the required change and forward from the effects you can produce ([C.39.INV §§4.1–4.4](https://fpf.tools/C.39.INV:4)). Try changing what is represented so an available operation has the required effect. Check the return to the original question. Use C.40 to develop competing constructions. Specify a missing contribution by inputs, available operations, required result and constraints. For §5.3, seek a representation, update and readout for the circuit family and observable with justified error and peak memory within budget, including conversions ([two directions](https://fpf.tools/Library.Reference:7.3.3.3)).
+For a longer computation, ask what the next step could require from each earlier result. Try retaining just those answers. Can you also update them from what you kept (§4.2 and [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4))? If every available operation preserves a restriction the result must break, work back from the required change and forward from the effects you can produce ([C.39.INV §§4.1–4.4](https://fpf.tools/C.39.INV:4)). Try changing what is represented so an available operation has the required effect. Check the return to the original question. Specify a missing contribution by inputs, available operations, required result and constraints (C.39). To vary a construction or design a search, use C.40. If §5.3 calls for an alternative to the dense array, seek a representation, update and readout for the circuit family and observable with justified error and peak memory within budget, including conversions ([two directions](https://fpf.tools/Library.Reference:7.3.3.3)).
 
 ##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
 
@@ -122,7 +122,7 @@ Which targets can I reach, and how? Take a finite list of independently optional
 
 `D(t)   and   D(t − w) + v`
 
-among available candidates. The two cases again exhaust the choices. Earlier choices with the same sum can use the same remaining increments, so only the better score matters. If neither exists leave t unavailable. Keep a negative score if it is the best attainable. For a minimum take the smaller. With just group subtotals S and a score c per unit in that group, take the best of `D(t − x) + c·x` over feasible x in S using the table **before** this group. To return an optimizing selection retain the choices by stage or recompute them. A later improvement can overwrite a predecessor. With group tables this recovers group amounts. To identify the increments, keep a witness for each amount you need or arrange access to the lists (C.29.3:4.3.1).
+among available candidates. The two cases again exhaust the choices. Earlier choices with the same sum can use the same remaining increments. For the optimum value, keep just the best score. If all optimal selections are due, preserve or reconstruct all ties. If neither exists leave t unavailable. Keep a negative score if it is the best attainable. For a minimum take the smaller. With just group subtotals S and a score c per unit in that group, take the best of `D(t − x) + c·x` over feasible x in S using the table **before** this group. To return an optimizing selection retain the choices by stage or recompute them. A later improvement can overwrite a predecessor. With group tables this recovers group amounts. To identify the increments, keep a witness for each amount you need or arrange access to the lists (C.29.3:4.3.1).
 
 **Price the alternatives.** The scan takes linear work after sorting. Allow T + 1 entries and at most n(T + 1) updates for n increments. When processing whole groups, allow two such tables and up to T + 1 visits per listed group value. Allow space for the input and any reconstruction. Count the bits for indices and signed scores. The table grows with the amount, which can be enormous even for a short list. An index of possible totals can cost more than the original list. For repeated use compare preparing it once with recomputing from that list. Try the capacity bound first if it can settle the decision (C.29.1:4.5).
 
@@ -362,7 +362,7 @@ Apply these checks to the computational claim being made.
 | A branch chooses an exactly known sign of an arbitrary real value | Explain how that sign is obtainable from the available representation; use a justified enclosure or return the unresolved comparison. |
 | The invariant holds, so the loop finishes | Supply the separate progress argument or state the continuing behavior intended. |
 | A tiny equation residual proves a tiny answer error | Connect residual to output error under the applicable conditioning or other subject argument. |
-| One matrix operation costs one step | Expand the operation count and storage for the matrix dimensions and representation. |
+| One matrix call is taken to cost the same for every size | Check which operations the cost model counts. For time or space, include the work and storage the call needs at the stated dimensions and representation. |
 | The dense array fails, so no simulation is possible | Retain the dense-allocation rejection; examine the needed output and an applicable alternative algorithm. |
 | A smaller numeric type is an exact compression | State the changed precision and establish the error consequence. |
 | A reference simulator defines what the physical system did | Retain the computational result and use C.29.3 for preparation, execution and result-reading correspondence. |
@@ -427,7 +427,7 @@ For positive integer increments (§4.3.1), **adapt** [Brown’s completeness cri
 - **Uses B.5:** recovers an available construction and its argument from an explanation, and revises dependent reasoning when premises change.
 - **Uses A.3.3:** constructs sufficient state and permitted continuations, including control and retained history when required.
 - **Uses A.6.3.RT:** constructs expressions under available notation rules and checks the content of a representation change. Notation- or language-design methods supply missing rules.
-- **Uses C.39 and C.40 by their entry conditions:** obtains a missing way, or develops branching search when a workable change-and-test operation is available.
+- **Uses C.39 and C.40 by their entry conditions:** C.39 helps construct a missing way. C.40 helps develop a variation, design a search or recover what earlier attempts produced (C.40 §1).
 - **Uses subject Methods:** algorithm design, numerical analysis, symbolic computation and other computational disciplines supply their constructions, proofs and cost models. C.16 and physical-modeling methods supply measurement and empirical conditions when the requested result depends on them.
 - **Coordinates with A.3.1, A.6.1, B.1.5 and B.1.6:** Method identity, an explicitly needed operation declaration, composition of identified Methods and resource accounting for performed Work remain under those patterns. A description of a procedure is not a claim that its execution occurred.
 - **Uses C.2.1, A.10 and B.3 for the corresponding claims:** C.2.1 governs episteme identity, A.10 governs evidence use, and B.3 governs assurance of the result and reliance being asserted.

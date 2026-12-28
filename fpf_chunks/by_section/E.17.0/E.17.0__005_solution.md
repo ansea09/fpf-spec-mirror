@@ -6,12 +6,12 @@ section_id: "E.17.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:4 — Solution"
-line_start: 130120
-line_end: 130535
+line_start: 131070
+line_end: 131485
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -159,9 +159,9 @@ When authoring, use one self-contained viewpoint episteme P by default. Use the 
 
 **Two viewpoint-authoring tasks.**
 
-| Smallest useful authoring task | Self-contained P | C/Q/S/A.22 branch | Action-changing result |
+| Smallest useful authoring task | Self-contained P | C/Q/S/A.22 branch | What difference does the structure make? |
 |---|---|---|---|
-| A maintenance lead needs a viewpoint for short pump-status descriptions: the candidate must concern an admitted Pump, state operating state and observation time, cite the source reading, and may omit maintenance history. | One P about the admitted Pump kind carries those fixed concerns, allowed episteme kinds, completeness rule, admitted omission, and use frame. The lead can issue `U.ViewpointRef(P)` and immediately test candidate E. | Splitting the same four rules into constituent epistemes, C, Q, selected relations, and S adds objects and selection work but changes no reuse, comparison, maintenance, or conformance action. | No independently varying fact or receiving action exists; use self-contained P and do not create C, Q, S, or A.22 selection. |
+| A maintenance lead needs a viewpoint for short pump-status descriptions: the candidate must concern an admitted Pump, state operating state and observation time, cite the source reading, and may omit maintenance history. | One P about the admitted Pump kind carries those fixed concerns, allowed episteme kinds, completeness rule, admitted omission, and use frame. The lead can issue `U.ViewpointRef(P)` and immediately test candidate E. | Splitting the same four rules into constituent epistemes, C, Q, selected relations, and S adds objects and selection work but changes no reuse, comparison, maintenance, or conformance action. | The lead can check the description directly. No rule needs separate upkeep here. Use self-contained P without C, Q, S or A.22 selection. |
 | Several viewpoint editions reuse separately versioned measurement, reference-plane, and safety-terminology convention epistemes. A base-edition change must identify every dependent P requiring comparison or maintenance. | Copying those conventions into each P hides shared edition dependence and makes change-impact comparison manual. | Exact constituent editions, obtaining dependency relations, Q, and selected S make the shared organization and affected-P query recoverable. | The independently varying base edition changes the maintenance and comparison action; this is a valid convention-structure trigger. |
 
 The first row sets the ordinary architecture. The second demonstrates the narrower case in which structure pays for itself. Formality, assurance, or the wish to make a diagram does not trigger the second branch.
@@ -180,9 +180,9 @@ Constitute P under C.2.1 as `<ClaimGraph(P), K_target, ReferenceScheme(P)>`; the
 
 The same episteme P is admitted as `U.Viewpoint` when those five claim-content conditions hold under its effective scheme. No parent `U.Signature`, C.13 collection, Q, selected S, A.22 work, organization record, or evaluation result is required. Changed P claim content, target-kind EntityOfConcern, or effective scheme identifies another P edition; packaging, publication, evaluation, representation, or current-use selection does not.
 
-##### E.17.0:4.6.2 - Add a viewpoint-convention structure only when it changes action
+##### E.17.0:4.6.2 - “Add a viewpoint-convention structure only when it changes action”?
 
-Use the structured branch only when at least two convention components remain independently identified or versioned and their obtaining dependencies or organization change a named reuse, comparison, maintenance, or joint-interpretation action. Mere decomposition, citation, co-membership, a graph, or future possibility is insufficient.
+A conclusion can depend on the structure even if the action stays the same. Use the structured branch only when at least two convention components remain independently identified or versioned and their dependencies or organization affect what the reader can establish or must do in a particular reuse, comparison, update or joint interpretation. Check that the claimed dependencies or organization actually hold. Mere decomposition, citation, co-membership, a graph, or future possibility is insufficient.
 
 Construct `C_viewpoint` under C.13 from the exact constituent episteme editions. The collection may be heterogeneous: its invariant is exact constituent identity, not uniform declaration power. Give each constituent the least-powerful independently admitted kind that carries its claims.
 
@@ -223,7 +223,7 @@ The fixed `E17ViewpointSemanticsSlice@FPFEdition` selects the exact FPF and E.17
 | `KS.ViewpointConformanceValue.E17`, carrying `KindSignature(ViewpointConformanceValue@E17)` | the two values designated `conforms` and `doesNotConform` | an actual conformance evaluation, on its own or within other Work, supplies this value and a named A.21 gate or C.11 comparison/selection decision consumes it |
 | `KS.ViewpointOrganizationSatisfactionValue.E17`, carrying `KindSignature(ViewpointOrganizationSatisfactionValue@E17)` | the two values designated `satisfiesOrganization` and `doesNotSatisfyOrganization` | an actual candidate-structure evaluation, on its own or within other Work, supplies this value and a named C.11 comparison or selection decision consumes it |
 
-The four values remain distinct from their designators. Each KindSignature declaration states its admitted value domain and exact-equality predicate with a fixed interpretation under C.2.3. That predicate determines membership. The kinds have no `SubkindOf`, and definedness fails closed. When the available evidence settles neither result, leave the optional evaluation unsupported or undefined. There is no third `unknown` member.
+The four values remain distinct from their designators. Each KindSignature declaration states its admitted value domain and exact-equality predicate with a fixed interpretation under C.2.3. That predicate determines membership. We assert no inclusion between these two kinds, and definedness fails closed. When the available evidence settles neither result, leave the optional evaluation unsupported or undefined. There is no third `unknown` member.
 
 Omit both local values from P, direct relation obtaining, and—when the structured branch is active—Q_org and structure identity unless the named consumer needs one. Without such a consumer, state the direct conformance judgment or the structured branch's Q_org constraint judgment.
 

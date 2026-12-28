@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.6.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
-line_start: 60071
-line_end: 60269
+line_start: 61017
+line_end: 61215
 dependencies:
   - "A.10"
   - "A.16"
@@ -119,7 +119,7 @@ This pattern organizes the source and use questions; the patterns governing thos
 When several relations matter together, name each and explain its contribution. Distinguish their established conjunction from alternatives left unresolved by the available evidence. For example, "the source was either a sensor reading or a simulation" leaves provenance uncertain; it does not establish that both sources contributed. A generic "mixed" label supplies neither the missing facts nor their conjunction.
 
 #### C.2.6:4.4 - Bridge implications
-A receiving use may need a semantic relation between local senses from different semantic contexts. The recipient's access to a report can differ from the source practitioner's bodily observation or access to model state. That difference may affect the evidence or loss account for the proposed semantic correspondence. Use F.9 to state and test the Bridge and the separate bounded-use claim, with the evidence for the correspondence. State which differences the receiving use can tolerate and which differences the comparison actually found. If observed loss has yet to be established, retain that uncertainty. Use F.9.1 for an optional separate stance note when needed.
+A receiving use may need a semantic relation between local senses from different semantic contexts. The recipient's access to a report can differ from the source practitioner's bodily observation or access to model state. That difference may affect the evidence or loss account for the proposed semantic correspondence. Test the proposed correspondence on its evidence (F.9). If the Bridge holds, test its suitability for the proposed use and direction separately. State which differences the receiving use can tolerate and which differences the comparison actually found. If observed loss has yet to be established, retain that uncertainty. Use F.9.1 for an optional separate stance note when needed.
 
 ### C.2.6:5 - Archetypal Grounding
 A felt cue, a controller-side probe score and a textual design note can all help begin an inquiry. Recover the observation, computation or reported assertions that the intended inquiry needs.
@@ -189,7 +189,7 @@ Start from the receiving judgement or action. Identify the particular claim, sou
 Check that each relation attributed to a published account has the needed participants and grounds. Then change one condition in the case and determine which claim or continuation changes. If the wording cannot distinguish the changed relation from the retained ones, recover the objects through C.2.P and the relation through A.6.6 or A.6.P as applicable.
 
 #### C.2.6:14.3 - Bridge note
-If a changed source, access or interaction raises a semantic-correspondence question between local senses from different contexts, use F.9 for the Bridge, bounded-use claim and its evidence and loss account. Use F.9.1 only when a separate stance note helps explain that claim.
+If a changed source, access or interaction raises a semantic-correspondence question between local senses from different contexts, test the proposed Bridge under F.9. For an established Bridge, assess the proposed use separately (§4.4). Use F.9.1 only when a separate stance note helps explain that claim.
 
 ### C.2.6:15 - Local Summaries and Precision Restoration
 
@@ -222,7 +222,7 @@ When several relations jointly enable the use, identify their separate contribut
 When a source, access condition or interaction changes, state the consequences for the intended comparison or action. A report derived from an operator's cue may omit timing or bodily load; identify the actual omission and its effect. A change of publication form alone does not establish such an omission.
 
 #### C.2.6:17.2 - Bridge-loss rule
-If that change raises a semantic-correspondence question between local senses from different contexts, use F.9 to state and test the Bridge and its bounded-use claim, with the loss account; add an F.9.1 stance note only when it helps explain that claim. C.2.6 requires the relevant change to be noticed and represented accurately.
+If that change raises a question about correspondence between local senses in different contexts, apply §4.4. Distinguish the loss a use permits from a difference actually observed. Add a stance note under F.9.1 only if it helps explain the claim.
 
 #### C.2.6:17.3 - Same-content substitution test
 Two cues may be paraphrased into the same sentence while being produced by different observations or available under different conditions. Establish the relations required by the receiving use before substituting one for the other.

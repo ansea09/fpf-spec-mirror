@@ -6,12 +6,12 @@ section_id: "C.11.CRC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.CRC/C.11.CRC__009_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
   - "C.11.CRC:7 — Conformance Checklist"
-line_start: 63654
-line_end: 63667
+line_start: 64600
+line_end: 64613
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -45,7 +45,7 @@ keywords:
 ### C.11.CRC:7 - Conformance Checklist
 
 1. Is the receiving choice or construction question named, including who needs the comparison and what it can change?
-2. Are `S0`, finite `Δ`, and realizable `S1` explicit?
+2. Are `S0`, finite `Δ`, and `S1` explicit? What establishes feasibility, or what condition still limits the claim?
 3. Are system boundary, affected Systems, horizon, scenarios, and evidence window compatible—and, when a missing bearer could change the comparison, was `A.1.CSD` used before freezing this coordinate?
 4. Are result and resource coordinates explicit, with protected coordinates not silently scalarized?
 5. Are implementation capability, planned transition work, reversibility, and excluded variants recoverable?

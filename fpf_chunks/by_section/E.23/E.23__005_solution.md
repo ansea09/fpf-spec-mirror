@@ -6,12 +6,12 @@ section_id: "E.23:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:4 — Solution"
-line_start: 139637
-line_end: 140056
+line_start: 140587
+line_end: 141006
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -330,11 +330,11 @@ For a structured use, the complete result of the selected evaluation belongs to 
 
 **What is complete?** Check the floor and any further commissioned improvement against their own criteria. For an assignment limited to meeting the floor, stop there if the protected qualities hold. For continued improvement, compare the feasible alternatives under the current use, evidence, cost and risk. Stop that search when none offers a worthwhile gain under the protected trade-offs. Give the grounds and scope of the comparison. A change that only makes a score easier to defend can harm use or increase cost. Rejecting it leaves other possibilities open. If the work must end with a requirement unmet, state what remains and decide the fate of the object.
 
-Continue only when at least one predicted evaluation-result change states a scale-qualified change worth its cost and risk. Use `ExpectedEvaluationResultChange@Context` when the conditional account in §4.2a is needed.
+Choose another improvement pass under the same frame only when at least one predicted evaluation-result change states a scale-qualified change worth its cost and risk. Use `ExpectedEvaluationResultChange@Context` when the conditional account in §4.2a is needed.
 
 If the current method stalls, costs too much or no longer fits, compare a feasible alternative with continuing or stopping. Switch when its expected gain warrants the change, including the cost of switching. Use `holdUntilInformationBasisSufficient` only with non-empty unfilled-position descriptions and the sufficiency condition that would make continuation admissible.
 
-A needed observation can prepare that continuation without itself changing the object under improvement. Identify the unresolved question, how the observation could change the next decision, and what information would be enough. For example, §4.4.1 can return to current-process observation before selecting an intervention. Keep that preparatory result distinct from an improvement pass and from evidence that quality improved.
+A needed observation can prepare that continuation without itself changing the object under improvement. Identify the unresolved question, how the observation could change the finding, the next decision or its grounds, and what information would be enough. Complete any required observation even when the decision is settled. For example, §4.4.1 can return to current-process observation before selecting an intervention. Keep that preparatory result distinct from an improvement pass and from evidence that quality improved.
 
 An all-`5`, all-exceptional, current-front-reaching, or current-front-improving result is neither necessary nor sufficient to stop. Use the practical gain, protected trade-offs and attainable cost in the preceding rule. A stopped loop can reopen when a new use, `Q` component, source anchor, `SoTA` front, comparison set, affordability boundary or worthwhile proposal changes that judgement. If the object still fails its required use and no repair is feasible, choose replacement, withdrawal or another admissible continuation; stopping work does not make that object adequate.
 
@@ -348,11 +348,11 @@ Treat the five decision values as current continuation dispositions, not as Work
 | Improvement Kata for work processes (§4.4.1) | A desired direction is meaningful, the next operating condition can be bounded, and the effective way to reach it needs to be learned from the process. Add coached practice through HCD.9:4.10 when developing the people applying this way is also a goal. |
 | `POOGIFamily` | The evaluation problem is throughput-shaped or constraint-shaped. |
 | `OODAFamily` | Orientation quality and feedback under changing conditions affect the evaluation. |
-| `RalphLikeGeneralAdaptiveFamily` | A broadly capable agent can improve the object through repeated specification, feedback, memory, and verification under `C.19.1` cost and risk discipline. |
+| `RalphLikeGeneralAdaptiveFamily` | A broadly capable agent can improve the object through repeated specification, feedback, memory, and verification within the cost and risk limits (§4.6). |
 | `FixedPerformerObjectVersionUnderImprovementOptimizationFamily` | The performer or harness stays fixed while the object version is edited and re-evaluated. |
 | `NQDQualitySideImprovementFamily` | The evaluation supplies the `Q` side for a declared NQD and OEE comparison and loop changes seek a non-dominated change in evaluated `Q` coordinates. |
 | `SoTAReachAndMaintainFamily` | Reaching or maintaining an externally assigned front depends on composing several accepted source or practice anchors. |
-| `SpecializedObjectFamilyCycle` | A specialized method family fits a declared characteristic space and is BLP-compatible. |
+| `SpecializedObjectFamilyCycle` | A specialized method family fits a declared characteristic space and meets the applicable cost, risk and policy conditions (§4.6). |
 
 Justify the family by the characteristic space, predicted changes at the declared scales, cost, risk and protected trade-offs. If an existing cycle suffices, use it. **Which decision does the evidence need to change?** [Work back from the effect still attainable](https://fpf.tools/C.43:4.7).
 

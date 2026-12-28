@@ -6,12 +6,12 @@ section_id: "F.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:4 — Solution"
-line_start: 146604
-line_end: 146687
+line_start: 147554
+line_end: 147637
 dependencies:
   - "A.10"
   - "A.13"
@@ -103,7 +103,7 @@ The profile contains no proposed-use field, use direction, use-specific correspo
 - the current endpoint meanings satisfy its kind-specific correspondence or difference condition and Boolean truth condition; and
 - every required dependency is present.
 
-If an endpoint is unresolved, the projections are the same, a dependency is missing, or the predicate is false or unresolved, assert no positive occurrence and state the exact exit: ordinary designation, `unresolved SenseCell endpoint`, `same semantic context`, `missing Bridge dependency`, `Bridge predicate false`, or `Bridge predicate unresolved`.
+If the profile excludes the case or date, state where its applicability ends and leave the relation for that case to a profile that covers it. If an endpoint is unresolved, the projections are the same, a dependency is missing, or the predicate is false or unresolved, assert no positive occurrence and state the exact exit: ordinary designation, `unresolved SenseCell endpoint`, `same semantic context`, `missing Bridge dependency`, `Bridge predicate false`, or `Bridge predicate unresolved`.
 
 **Admitted-use qualifier.** The Bridge declaration admits this relation only as the semantic-correspondence or semantic-difference premise for a comparison, explanation, translation, naming, or other bounded-use claim. The nearest non-use is substitution on the strength of the Bridge alone. The Bridge creates no scope result, model-use crossing, local system-role kind, assignment occurrence, Work, evidence authority, status transfer, U-kind admission, publication, or other subject relation. This use boundary is a declaration or description qualifier; it is neither a participant nor profile identity and grants no specific use.
 
@@ -115,7 +115,7 @@ A later applicability or as-of basis changes the profile and therefore opens ano
 
 #### F.9:4.2 - Judge a bounded use separately
 
-When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Which differences in the source can the receiving rule merge while still giving a warranted answer? Try source cases that the receiving expression treats alike. If they call for different answers or different grounds that the recipient needs, preserve the distinction, restrict the proposed use to cases where it is immaterial, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
+When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Which differences in the source can the receiving rule merge while still giving a warranted answer? Try source cases that the receiving expression treats alike. Can the same answer with the required grounds serve all the cases still possible, within the permitted loss? If so, check that the proposed rule actually gives such an answer. Otherwise preserve the distinction, restrict the use to a range for which the rule works, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
 
 **Which answer can you infer in each direction?** Suppose every case that passes a narrower test also passes a broader one. A pass on the narrower test entails a pass on the broader one. A definite failure on the broader test therefore rules out a pass on the narrower one. If some cases pass both tests and others pass only the broader one, a pass on the broader test alone leaves the narrower result open. Apply these rules to the same case under the conditions that warrant the inclusion. To rule out the property itself, establish that every case with that property would have passed the broader test. Check also that a reported failure was an actual negative result. A missing report alone tells you neither outcome. Judge each inference as a separate use. The orientation of the Bridge stays the same.
 
@@ -133,7 +133,7 @@ An affirmative claim is one premise for the proposed use. It is not a permission
 
 For ordinary evidence reliance, recover the descriptive A.10 evidence-provenance path, the independently established direct relations it cites, and local `RelianceDisposition` for the same bounded use. Only `pass` supports reliance on the affirmative claim for that use; `degrade` supports only its named narrower use, while `abstain`, `reopen`, `evidence-needed`, `assurance-needed`, or `blocked-current-use` supplies no passing classification.
 
-Use B.3 only when an actual named assurance claim about the proposed use is current. Require its result for the same bounded assurance use; a non-positive disposition stops or narrows that use. A direct domain rule may require the claim, but the Bridge, display, consequence, or A.10 disposition does not create it.
+Use B.3 only when an actual named assurance claim about the proposed use is current. Require its result for the same bounded assurance use; a non-positive disposition stops or narrows that use. If a domain rule requires an assurance claim and none is current, report the need or block the use (§17.2). The Bridge, display, consequence or A.10 disposition creates no assurance claim.
 
 Neither an A.10 passing disposition nor a B.3 `AssuranceResult` with `disposition=supported-for-use` is legal, policy, or deontic authorization. If authorization is needed, recover it under its direct pattern.
 

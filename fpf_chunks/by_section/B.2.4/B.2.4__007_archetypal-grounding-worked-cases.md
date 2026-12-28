@@ -6,12 +6,12 @@ section_id: "B.2.4:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__007_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:5 — Archetypal Grounding (Worked Cases)"
-line_start: 49284
-line_end: 49301
+line_start: 50228
+line_end: 50245
 dependencies:
   - "A.10"
   - "A.15"
@@ -49,7 +49,7 @@ Suppose each of two teams can obtain a whole shift on a shared test bench when t
 
 #### B.2.4:5.3 - Theory Explains New Phenomena
 
-A new theory may explain phenomena that the source portfolio did not explain. Use B.2.4 to bring the explanatory-use facts into B.2's ordinary existing-whole comparison, while evidence separately supports or challenges the claim about that use.
+A new theory may explain phenomena that the source portfolio did not explain. If the portfolio was already an established whole, bring the facts about explanatory use into B.2’s comparison. For first constitution use A.1 and C.2.1. Check the grounds for the explanation separately.
 
 This does not assign an A.2.2 capability to the episteme. B.2.3 tests the candidate under `U.Episteme`; C.2.1 defines its constitution; use C.29 for an unresolved representation-choice, transfer or reliance question.
 

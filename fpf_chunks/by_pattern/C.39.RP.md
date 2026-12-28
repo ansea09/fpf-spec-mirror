@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 100205
-line_end: 100420
+line_start: 101155
+line_end: 101370
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -82,11 +82,11 @@ A repertoire here serves a named Method-development use. G.5 supplies a Method-f
 
 Build the repertoire around one receiving use. What must another practitioner find, understand and be able to vary? Recover subjects and source contributions, qualify each relation by its evidence and keep unresolved positions visible. A collection can name a supplier of every needed result and still offer no way to begin.
 
-Recognition is cheap: a source or repository entry is worth inspecting when it may supply a relevant alternative, contribution, or missing relation. Assurance begins only when a decision relies on the row; then its subject status, source edition, evidence, relation basis, currentness, and limit must support that use.
+A source or repository entry is worth inspecting when it may supply a relevant alternative, contribution, or missing relation. To rely on an entry for a finding or decision, check what it describes, its status, edition, evidence, the grounds for any claimed relation and the conditions under which it still applies. Meet any separate assurance requirement.
 
 #### C.39.RP:4.1 - Pattern-Use Unfolding
 
-1. **Bind the repertoire use.** Name the focus, result, decision, situations and what a comparison or proposal must inspect. Work back to contributions and their suppliers. [Which have to meet? Which could replace one another?](https://fpf.tools/B.5.RR:4.3.1) Where all entries rely on the same means, look for work that succeeds without it. Follow even a discarded proposal to [what it can supply](https://fpf.tools/Library.Reference:7.3.3). Mark gaps.
+1. **Bind the repertoire use.** Name the question, intended result, situations, any decision and what a comparison or proposal must inspect. Work back to contributions and their suppliers. [Which have to meet? Which could replace one another?](https://fpf.tools/B.5.RR:4.3.1) Where all entries rely on the same means, look for work that succeeds without it. Follow even a discarded proposal to [what it can supply](https://fpf.tools/Library.Reference:7.3.3). Mark gaps.
 2. **Search the contributing source lines.** Search the problem-owning practice for Methods, accounts, variants, evidence, and current operating constraints. When constructing, adapting or reusing ways of working is unresolved, include primary Method Engineering sources for the relevant construction and source-organization contribution. A sufficient domain repertoire needs no additional literature pass solely because its subject is a Method.
 
    Record source editions or dates and the claim-bearing passages or artifacts used.

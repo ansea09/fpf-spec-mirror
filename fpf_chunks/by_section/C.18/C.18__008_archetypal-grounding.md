@@ -6,12 +6,12 @@ section_id: "C.18:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__008_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:6 — Archetypal Grounding"
-line_start: 67884
-line_end: 68021
+line_start: 68830
+line_end: 68967
 dependencies:
   - "A.15"
   - "A.19"
@@ -71,18 +71,18 @@ Restore B to 10 kWh and add A’s match. Losing A alone still leaves B off the f
 
 #### C.18:6.1 - Which parts of the search can the next developer recover?
 
-[Fill the archive and front accounts](https://fpf.tools/C.18:4.2a) for two different uses. In the dance lab the question is which material the next teacher can build on. Which variant won the jury vote would leave this open.
+[Fill the archive and front accounts](https://fpf.tools/C.18:4.2a) for two different uses. In the dance lab the question is which material the next teacher can build on. Which variant won the jury vote would leave this open. Suppose a rehearsal recording shows two rare, teachable ways of passing the lead at the same tempo. The teacher can use the pair to practise recognising the handover. Did other groups adopt either way?
 
 ```text
 ExplorationArchiveRecord@Context:
   archiveRef: dance-lab-variant-archive-2026
-  variantSetRef: choreography variants generated during a festival lab
+  variantSetRef: retained festival lab variants, including the two recorded handovers
   descriptorMapRef: timing, body vocabulary, risk, teachability, audience recognizability
   characteristicSpaceRef: festival style-engineering characteristic space
   distanceDefinitionRef: difference in timing and body-vocabulary descriptors
   retentionPolicyRef: keep rare but teachable variants and variants that open later combination work
-  retainedExplorationValue: stepping stones for teaching and later style intervention
-  steppingStoneUse: candidate material for C.36 cultural-evolution case work
+  retainedExplorationValue: contrast the handovers at fixed tempo using the rehearsal recording
+  steppingStoneUse: none claimed for this teaching use
   lineageOrEditionPins: lab session, teacher edit, platform-publication edition
   telemetryRefs: replay counts, class adoption counts, jury notes
   currentnessAsOf: lab records and platform-publication edition reviewed through 2026-07-31
@@ -91,19 +91,19 @@ ExplorationArchiveRecord@Context:
   nextGoverningRelation: C.36
 ```
 
-For this example's current question, the field names `C.36` as the next applicable pattern. If one of the stated changes makes refresh current, `G.11` becomes the next applicable pattern instead.
+Use `C.36` for the question about adoption. The recording can supply the contrast for teaching even if adoption is unknown. If one of the stated changes makes refresh current, `G.11` becomes the next applicable pattern instead.
 
 For the cooling modules, try recovering the trade-off in §6. Obtain the actual readings and the rule from the cited material. An entry recording the existence of the front alone would leave the comparison open.
 
 ```text
 FrontRecord@Context:
   frontRef: cooling-module-maintainability-energy-front
-  candidateSetRef: retained cooling-module architecture candidates
-  comparatorOrDominanceSetRef: energy-use and maintainability comparator
+  candidateSetRef: all three eligible cooling modules A, B and C in §6
+  comparatorOrDominanceSetRef: minimise energy per cycle and service time by Pareto comparison
   admissibilityRef: safety and manufacturing constraints already admitted by project policy
   descriptorMapRef: thermal performance, service access, part count, manufacturing tolerance
   characteristicSpaceRef: product-family architecture characteristic space
-  relationTokenSetRef: comparison relation-token set supporting non-dominated candidates under current comparator
+  relationTokenSetRef: comparisons in §6 (A dominates B, C trades energy for time against each)
   excludedTelemetryRefs: tests outside the current temperature envelope
   currentnessAsOf: comparator, safety constraints, and test evidence reviewed through 2026-07-31
   currentStatus: active non-dominated front for the declared comparator

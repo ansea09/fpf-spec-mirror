@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MP.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
-line_start: 93808
-line_end: 94066
+line_start: 94758
+line_end: 95016
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -129,7 +129,7 @@ Begin with a claim that two uses must interpret together: an input identity, an 
 2. **Establish the common referents and interpretation.** Determine which Method claim, input or result each expression concerns. Use the applicable naming, measurement or domain rule to resolve different labels, units, reference times or levels of detail. State the mapping and the evidence or definition that supports it. When an essential meaning cannot be recovered, name the missing interpretation and return to its source or responsible practitioner. Keep the other supported correspondences.
 3. **Compare what the instructions let their users do.** For a pending job, apply both at the required time to the established facts. If the applicable edition is unknown, try each admissible edition. Agreement on the required answer can settle this job while the historical question of which edition was used stays open.
 
-    For future jobs, take a condition in either instruction. Where can crossing it change a decision? Set the other conditions so that this change can affect the answer, if possible. Compare the two instructions there, including what each requires at the boundary and when information is missing. Repeat for combined conditions and exceptions. One permitted disagreement defeats identical decisions. To establish agreement, show how the conditions divide the whole intended range into classes within which neither decision varies and verify each class, or give another argument covering that range. For equivalent results the actions may differ. Check their consequences. Observing use or testing an implementation answers a further question.
+    For future jobs, take a condition in either instruction. Where can crossing it change a decision or its required grounds? Set the other conditions so that this change can affect the answer, if possible. Compare the two instructions there, including what each requires at the boundary and when information is missing. Repeat for combined conditions and exceptions. A case in which the prescribed decisions differ defeats agreement on decisions. Check any required explanations separately. To establish agreement, show how the conditions divide the whole intended range into classes within which neither decision varies and verify each class, or give another argument covering that range. For equivalent results the actions may differ. Check their consequences. Observing use or testing an implementation answers a further question.
 4. **Separate correspondence from dependence.** Which source supplied the rule or observation in each use? Try changing it while leaving an independently maintained account alone. Agreement today can disappear on the next revision. Trace a result [from the work that produced it to the work that used it](https://fpf.tools/E.18.NET:4.7). Did the builder settle the rule or leave the operator a choice? Which rule did they apply? What did the recipient use?
 5. **Return a usable cross-use result.** Relate the shared claim and its supported interpretation to each affected use row. Preserve useful omissions: a supervisor may need the readiness condition without the operator's detailed steps, provided that omitted detail is not needed for the supervisor's action. Record an unresolved correspondence and name its missing input rather than treating every row as equivalent or unusable.
 6. **Follow a substantive change through the result it changes.** Replace the changed premise in each dependent explanation or calculation. Reconsider the action, result, stop and grounds in each use. A conclusion may still hold for a different reason. Check whether a previously harmless omission now changes another participant’s decision. If decisions must fit together, [check the combinations allowed by what each participant sees](https://fpf.tools/C.32.LCA:4.4). F.0.2.RC:4.4 develops this return when dependency reach is unknown. A.3.1.CC handles a contradicted maintained claim. Revise the affected accounts, repeat the affected comparison and preserve results whose grounds still hold.

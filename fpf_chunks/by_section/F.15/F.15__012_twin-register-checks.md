@@ -6,12 +6,12 @@ section_id: "F.15:10"
 section_title: "Twin-register checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__012_twin-register-checks.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:10 — Twin-register checks"
-line_start: 149247
-line_end: 149265
+line_start: 150197
+line_end: 150215
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -26,6 +26,7 @@ dependencies:
   - "A.6.1"
   - "A.6.5"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "E.10.D2"
   - "E.17"
@@ -66,7 +67,7 @@ Both expressions resolve through the same current NameCard to the same governed 
 The Plain expression does not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence, or permission from the Tech expression's exact governed object.
 
 **SCR-F15-T3 (Ambiguous head guarded).**
-A high-risk Plain head receives a kind head or short recognition gloss at first use without turning the gloss into a second selected designation.
+At first use in a document or screen, check the Plain twin, its Tech designation and local gloss together (E.10 §6.2.2). Require the explicit head wherever that rule calls for it. The gloss explains the selected name.
 
 **SCR-F15-T4 (No normative displacement).**
 Reader-facing Plain wording does not silently replace the selected Tech designation in normative Core claims; both remain expressions, not the governed value.

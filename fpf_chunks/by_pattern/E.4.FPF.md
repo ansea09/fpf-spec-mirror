@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.FPF.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
-line_start: 115399
-line_end: 115752
+line_start: 116349
+line_end: 116702
 dependencies:
   - "C.33"
   - "C.34"
@@ -23,6 +23,7 @@ dependencies:
   - "E.21"
   - "E.22"
   - "E.23"
+  - "E.24.PUB"
   - "E.4"
   - "E.4.DPF"
   - "E.4.DPF.DA"
@@ -52,9 +53,9 @@ The rebuildability record names the first-principles scope, selected Core patter
 
 Add a reference identifying the competing reading only when it passes the F.19:4 test: independent local ground, plausibility for the intended reader, a change in truth, understanding, or use, and the smallest clear correction.
 
-Use this pattern when the work changes FPF publication units or forms—such as the public opening, Readme, Architectural Reference, ToC, first-entry view, cards, or split pattern collection—or assembles the exact physical or digital carrier whose actual state or realization yields their particular expression, such as an all-in-one file, site snapshot, volume, or bundle.
+Which unit or form are you assembling or checking (opening, Readme, Architectural Reference, ToC, first-entry view, cards or split pattern collection)? Identify the physical or digital carrier whose actual state or realization gives the reader this expression, such as an all-in-one file, site snapshot, volume or bundle.
 
-Use it also when a skill-pack carrier or an MCP, retrieval, search, or assistant access route exposes the edition. When a public presentation carrier is in scope, use `E.11.PFP` for its common reader-facing form and this pattern for FPF-specific source selection and assembly.
+For a skill pack, MCP, retrieval, search or assistant service, check which edition the intended readers can obtain. When delivery matters, establish what reached them ([E.24.PUB §4.2.1](https://fpf.tools/E.24.PUB:4.2.1)). When a public presentation carrier is in scope, use `E.11.PFP` for its common reader-facing form and this pattern for FPF-specific source selection and assembly.
 
 Use `E.4.DPF` when the framework is a domain or local framework grounded in FPF. Use `E.4` when the live question is only family placement and routing among framework members.
 
@@ -237,7 +238,7 @@ For assembly or republication, use the steps below to produce the edition and it
 10. When the assembled publication claims accepted-source integration or continuity with its predecessor, use `E.4.PFIP` for that comparison.
 
     For whole-FPF adequacy, use `E.2.DA` over the scoped FPF object and declared use. Use `E.21` for individual pattern bodies, `E.9.DA` for a DRR, and `E.4.DPF.DA` only for DPF or local-framework packages.
-11. For first entry and reader-facing exposure, use `E.11` and `E.17`. Keep the Readme and ToC concise enough for entry. Develop the Architectural Reference enough to explain the whole and the connections needed to select, combine and adapt its contributions. Definitions and separately selectable Methods retain their subject-pattern owners.
+11. For first entry use `E.11`, for a source-backed presentation `E.17`. Can the reader actually get the required expression in time (`E.24.PUB`)? Keep the Readme and ToC concise enough for entry. Develop the Architectural Reference enough to explain the whole and the connections needed to select, combine and adapt its contributions. Definitions and separately selectable Methods retain their subject-pattern owners.
 12. In the FPF Readme, Architectural Reference, and ToC, state the reader and use they serve, which first-principles structures they foreground, what they deliberately coarsen, abstract, omit, or defer, and where the reader returns for subject-pattern detail.
 
     Use `E.11.PFP` for the common publication-form structure. Preserve the product-declared compact opening, put the direct Readme/Architectural Reference route before the logical pattern index, and keep source paths, digests, machine identity blocks, candidate records, and build instructions outside reader front matter.
@@ -258,7 +259,7 @@ Choose the pattern for your question:
 | "How do we author a domain or local framework grounded in FPF?" | `E.4.DPF` |
 | "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
 | "Is this individual pattern body good enough?" | `E.21` |
-| "How do new users find and read FPF?" | `E.11` and `E.17` |
+| "How do new users find and read FPF?" | `E.11.FIND` for a reader starting with a task. `E.11` for the design of the entry, `E.17` for the presentation, `E.24.PUB` for availability. |
 | "Which changes to Core and its readers' other sources should reach them together?" | [§4.1](https://fpf.tools/E.4.FPF:4.1) |
 
 #### E.4.FPF:4.1 - Which changes belong in one FPF release?
@@ -384,7 +385,7 @@ The current practical-entry declaration and the internal FPF quality, dependency
 - **Builds on:** `E.2` Pillars through `E.2.DA` for whole-FPF adequacy.
 - **Coordinates with:** `E.4.PFR` §3.1 to compare two passages that appear to define the same relation. State the relation directly. Only add a reusable relation, edition, dependency, publication, access, deprecation, or supersession record when a named maintenance task needs one.
 - **Coordinates with:** `E.4.DPF` and `E.4.DPF.DA` as sibling patterns for domain and local frameworks, not as FPF-level substitutes.
-- **Coordinates with:** `E.11.PFP` for the common framework publication form and with `E.11`, `E.17` for first entry, projection, and publication or access use.
+- **Coordinates with:** `E.11.PFP` for the common framework publication form and with `E.11` for first entry, `E.17` for projection and `E.24.PUB` for publication and access.
 - **Coordinates with:** `G.2`, `G.11`, `C.33`, `C.34`, and `C.35` for source, currentness, structural preservation, and admission of generated or discovered results for architecture use.
 - **Coordinates with:** `E.21`, `E.22`, `E.23`, and `E.9.DA` when individual pattern quality, evaluation framing, improvement loops, or DRR adequacy provide evidence for FPF-level changes.
 

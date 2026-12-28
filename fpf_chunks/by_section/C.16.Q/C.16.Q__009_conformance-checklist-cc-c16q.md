@@ -6,12 +6,12 @@ section_id: "C.16.Q:7"
 section_title: "Conformance Checklist (CC-C16Q)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__009_conformance-checklist-cc-c16q.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:7 — Conformance Checklist (CC-C16Q)"
-line_start: 66890
-line_end: 66932
+line_start: 67836
+line_end: 67878
 dependencies:
   - "A.10"
   - "A.16"
@@ -64,7 +64,7 @@ Apply the conditions to the branch used. An ordinary explanation can finish the 
 10. **CC-C16Q-10 - QD default.**
     When *quality* denotes the selector's Q head, use `QS.UseValue` unless an explicit interpretation applies. Identify the bearer of a claim about the quality of an input, a search procedure or its record.
 11. **CC-C16Q-11 - Engineering family discipline.**
-    Resolve engineering `-ility` terms to a `U.Characteristic` or `Bundle`. For composite engineering claims check the joint requirements (§4.5).
+    Resolve engineering quality-family claims to a `U.Characteristic` or `Bundle`. For composite engineering claims check the joint requirements (§4.5).
 12. **CC-C16Q-12 - Functional separation.**
     Function or capability claims remain distinct from quality-family claims.
 13. **CC-C16Q-13 - Bridge accountability.**

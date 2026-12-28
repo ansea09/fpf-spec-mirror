@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:7 — Conformance Checklist"
-line_start: 74613
-line_end: 74620
+line_start: 75563
+line_end: 75570
 dependencies:
   - "C.26.3"
   - "C.27.RTA"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.CD.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
-line_start: 103254
-line_end: 103545
+line_start: 104204
+line_end: 104495
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -229,7 +229,7 @@ The reservoir has constant cross-sectional area `A = 10 cm²`, starts at height 
 
 After a correct dose the level is `15 − 40/10 = 11 cm`. Conversely, reaching 11 cm means that 40 cm³ has run out. Use that reading to stop the flow. Both methods work at the original rate. Now ask which can deliver the same dose without knowing the flow rate. With variable outflow, two seconds no longer determine the volume. The level still does. If the flow stops short, however, the level rule alone cannot ensure completion.
 
-The volume balance supplies a control rule under these assumptions. To build the dispenser, check when the level can actually be read (C.16) and how to compute the command (C.29.3). If flow continues while the valve closes, [work back from the dose](https://fpf.tools/B.5.MPC.IC:4.1). If another `d` cm³ will pass after the signal, give it at `11 + d/10` cm, provided that level is reached and the valve can respond as assumed. If two different amounts could pass after the same signal at the same level, that setting cannot guarantee exactly 40 cm³.
+The volume balance supplies a control rule under these assumptions. To build the dispenser, check when the level can actually be read (C.16) and how the controller produces and delivers the intended command (C.29.3). For a missing calculation use C.29.2. If flow continues while the valve closes, [work back from the dose](https://fpf.tools/B.5.MPC.IC:4.1). If another `d` cm³ will pass after the signal, give it at `11 + d/10` cm, provided that level is reached and the valve can respond as assumed. If two different amounts could pass after the same signal at the same level, that setting cannot guarantee exactly 40 cm³.
 
 Suppose the dispenser must also finish within eight seconds. A supplied bound `q(t) ≥ 5 cm³/s` until the target level makes the accumulated outflow at least `5t`, so 40 cm³ is reached within eight seconds under the same ideal model. If no such flow support is available, keep the deadline unresolved or change the physical arrangement. Return to §4.3 if either reaching the level or stopping there comes into doubt.
 

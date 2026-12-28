@@ -6,12 +6,12 @@ section_id: "G.2:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:12 — Relations"
-line_start: 154416
-line_end: 154446
+line_start: 155366
+line_end: 155396
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -78,6 +78,6 @@ keywords:
 
 * **Relates to:**
 
-  * `G.13` (interop surfaces when external indices are used)
+  * `G.13` (to establish or use a mapping from external records)
   * `F.18` (naming-side support wording when the question is label choice rather than synthesis geometry)
 

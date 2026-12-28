@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
-line_start: 84588
-line_end: 85070
+line_start: 85538
+line_end: 86020
 dependencies:
   - "A.10"
   - "A.17"
@@ -51,11 +51,11 @@ keywords:
 
 ### C.31:1 - Problem frame
 
-Use this pattern when modularity or reusable-structure language is doing work in an architecture discussion and the practitioner needs to know which few characteristics matter, what repair follows, and whether any measurement or comparison is admissible.
+Use this pattern when modularity or reusable-structure language is doing work in an architecture discussion and the practitioner needs to know which few characteristics matter, what they explain, which changes might help, and whether any measurement or comparison is admissible.
 
-**Which decisions can I leave to separate designers?** Which design decision is likely to change? Who could propose a new boundary? Start with the freedom each needs and the function they must preserve together. A [combination that defeats that function](https://fpf.tools/C.31:4.1.1) can reveal a missing interface or force a common decision. For a diagnosis, retain the few characteristics that change the repair. Section 4.1 gives the optional `ModularityVectorLite` form.
+**Which decisions can I leave to separate designers?** Which design decision is likely to change? Who could propose a new boundary? Start with the freedom each needs and the function they must preserve together. A [combination that defeats that function](https://fpf.tools/C.31:4.1.1) can reveal a missing interface or force a common decision. Section 4.1 gives the optional `ModularityVectorLite` form.
 
-For the first diagnostic move, select the characteristics needed to explain the observed problem and choose the next warranted repair. Keep this first inquiry small while preserving every distinction that changes that move. A bounded report-only proxy can be a sufficient result.
+Which characteristics could explain the problem? If you also need a repair, which differences would affect the choice? A bounded report-only proxy can be a sufficient result.
 
 Claim-use boundary: before relying on a characteristic for comparison, causal explanation, assurance, selection or another further use, establish the grounds required by that claim. Making a qualified local account available to an audience preserves its limits; publication alone does not turn it into a measurement or a selection result. Add only the information on which the receiving use depends.
 
@@ -109,7 +109,7 @@ C.31 defines and constrains modularity and reusable-structure characteristic ass
 
 #### C.31:4.1 - Ordinary output: `ModularityVectorLite`
 
-Start with the change someone has to make, such as replacing a module, qualifying an interface or servicing a variant. Identify the characteristics that could alter that action. For a substitution, specify what the replacement has to do with the receiving equipment under its operating conditions. Compare the proposed replacements against those conditions. A shared interface name can help find candidates. A check that covers the required fit and behavior can establish technical eligibility directly. If the governing rule makes that result sufficient for admission, apply it. If the installation requires a separate acceptance decision, recover who holds it and whether they accepted. To claim that changing the interface would save work, compare the installation, migration and qualification work under the alternatives over the same planned uses. `ModularityVectorLite` can retain the account.
+What must someone establish or do? They may need to explain a delay, replace a module, qualify an interface or service a variant. Identify the characteristics that could affect the answer or action. For a substitution, specify what the replacement has to do with the receiving equipment under its operating conditions. Compare the proposed replacements against those conditions. A shared interface name can help find candidates. A check that covers the required fit and behavior can establish technical eligibility directly. If the governing rule makes that result sufficient for admission, apply it. If the installation requires a separate acceptance decision, recover who holds it and whether they accepted. To claim that changing the interface would save work, compare the installation, migration and qualification work under the alternatives over the same planned uses. `ModularityVectorLite` can retain the account.
 
 If the proposed change is selection, pruning, distillation, ablation, block substitution, memory or cache placement, gating, routing or architecture search, what will actually change? Identify the block, layer, expert, cache, router or gate in that design. Recover the affected relations and the work they support. An operation can point to a change in the options available or in a flow across an interface. A benchmark on its own need not tell you which one. For ambiguous terms use C.30.STRAT.
 
@@ -437,11 +437,11 @@ Apply [§4.1.1](https://fpf.tools/C.31:4.1.1). Under that proposal repeating the
 
 | ID | Check |
 | --- | --- |
-| `CC-C31-1` | The first diagnostic pass identifies the relevant characteristics, observed problem and next warranted repair. An adequate ordinary account can finish; extend it when another distinction changes the receiving use. |
+| `CC-C31-1` | The first diagnostic pass identifies the problem, the characteristics that could explain it and what the evidence establishes. When a repair is called for, identify what change is warranted or what remains to be established. An adequate ordinary account can finish; extend it when another distinction changes the receiving use. |
 | `CC-C31-2` | Each characteristic head under evaluation is classified as `DirectCharacteristic`, `CompositeCharacteristicDescription`, `LensBackedCharacteristic`, `TemporalOrScaleCharacteristic`, `CausalUseSensitiveCharacteristic`, or `ReportOnlyProxy`. |
 | `CC-C31-3` | A measurement or comparison has the C.16 meaning, operations and supporting basis required by its use. Recover an unresolved measurement head through section 4.3; an adequate existing account needs no new form. Rule-identity dependence requires relationFunctionClaimRef; an ordinary locator does not. Non-pattern authority uses authoritySourceRef under E.10. |
 | `CC-C31-4` | Each selected characteristic contributes to the architecture answer or a warranted repair. Any further claim retains its subject and governing rule. |
-| `CC-C31-5` | Report-only proxies retain their scope and action-changing limits. Stronger reliance requires its own grounds; publishing the bounded report does not enlarge them. |
+| `CC-C31-5` | Report-only proxies retain their scope and the limits on what a reader can infer or do. Stronger reliance requires its own grounds; publishing the bounded report does not enlarge them. |
 | `CC-C31-6` | A decision that relies on a proxy addresses the relevant divergence risk and how it is checked. |
 | `CC-C31-7` | Complexity, residual and growth heads retain their scope and grounds. Use the relevant subject pattern for a further claim; C.29 is needed when mathematical representation choice, transfer or reliance remains unresolved. |
 | `CC-C31-8` | No C.31 text treats modularity as a single quality proof, assurance proof, gate result, causal proof, or architecture decision. |
@@ -478,7 +478,7 @@ Costs:
 
 ### C.31:10 - Rationale
 
-C.31 is a characterization pattern because modularity and reusable-structure talk changes engineering action through characteristics: coupling, cohesion, interface variation, substitutability, reuse, evidence reuse, hidden coupling, source-return cost, and residual growth. Their use depends on recovering the subject and relevant structural relation, then adding scale, measurement or comparison grounds only for the claims that need them. The account should explain the answer or warranted repair and any action-changing limit.
+C.31 is a characterization pattern because modularity and reusable-structure talk changes engineering action through characteristics: coupling, cohesion, interface variation, substitutability, reuse, evidence reuse, hidden coupling, source-return cost, and residual growth. Their use depends on recovering the subject and relevant structural relation, then adding scale, measurement or comparison grounds only for the claims that need them. The account should explain the answer or warranted repair and the limits on that conclusion.
 
 The small first inquiry preserves affordability. A practitioner may need one relation to repair, one interface grammar to tighten or one residue to account for. These distinctions determine whether measurement could improve the next move; a complete diagnostic answer can stop without a full card.
 

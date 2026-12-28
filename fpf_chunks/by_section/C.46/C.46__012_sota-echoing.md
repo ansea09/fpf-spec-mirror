@@ -6,12 +6,12 @@ section_id: "C.46:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:11 — SoTA-Echoing"
-line_start: 111094
-line_end: 111119
+line_start: 112044
+line_end: 112069
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"

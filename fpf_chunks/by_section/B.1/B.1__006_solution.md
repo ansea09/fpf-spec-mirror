@@ -6,12 +6,12 @@ section_id: "B.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:4 — Solution"
-line_start: 45497
-line_end: 45570
+line_start: 46441
+line_end: 46514
 dependencies:
   - "A.1"
   - "A.14"
@@ -74,7 +74,7 @@ A description may suffice for one use and omit what another requires (§5.1). Wh
 
 #### B.1:4.3 - Work Occurrence Holarchy
 
-A dated Work can have temporal or operational parts under A.15.1. Establish each occurrence independently of the Method's composition. C.27 addresses timing, B.1.4 combines order or temporal relations and B.1.6 combines resources. To compose effects, establish their relation and rule of composition. Neither these calculations nor a role assignment establish Work parthood.
+A dated Work can have temporal or operational parts under A.15.1. Establish each occurrence independently of the Method's composition. C.27.TA states timing, C.27 assesses what it supports, B.1.4 combines order or temporal relations and B.1.6 combines resources. To compose effects, establish their relation and rule of composition. Neither these calculations nor a role assignment establish Work parthood.
 
 
 #### B.1:4.4 - Use mathematical and other representations
@@ -85,7 +85,7 @@ Before using Γ notation or another representation, name the object and selected
 
 **From the parts to the whole.** Identify the rule that relates the contributions to the result under the conditions in question. Which inputs refer to the same occurrence, resource or population? In a total of distinct occurrences count a shared performance once. In assessing fulfilment, check every requirement it could serve. When a contribution is consumed, allow for what remains available to the others. Follow interactions that change what a part can deliver. An intermediate assembly needs its own analysis only where the rule for the whole leaves that dependence open.
 
-**What follows from incomplete information?** Find the combinations consistent with the arrangement and evidence. If none fits, resolve the conflict before drawing a conclusion. Otherwise apply the rule to those combinations or bound the results together. A guarantee follows if every possibility meets the requirement. One attainable violation defeats it. An interval that straddles the limit leaves the guarantee open unless you can establish an attainable violation or a tighter bound. When the same contribution can enter several totals, recover the possible overlaps. For two finite sets counted on the same basis, the sum of the counts includes their intersection twice. Subtract the overlap once for the union. The overlap lies between zero and the smaller count, so the union lies between the larger count and the sum. Other constraints can narrow that range. Would learning the overlap change the decision ([§5.2](https://fpf.tools/B.1:5.2))?
+**What follows from incomplete information?** Find the combinations consistent with the arrangement and evidence. If none fits, resolve the conflict before drawing a conclusion. Otherwise apply the rule to those combinations or bound the results together. A guarantee follows if every possibility meets the requirement. One attainable violation defeats it. An interval that straddles the limit leaves the guarantee open unless you can establish an attainable violation or a tighter bound. When the same contribution can enter several totals, recover the possible overlaps. For two finite sets counted on the same basis, the sum of the counts includes their intersection twice. Subtract the overlap once for the union. The overlap lies between zero and the smaller count, so the union lies between the larger count and the sum. Other constraints can narrow that range. Could learning the overlap change the requested finding, the decision or its grounds ([§5.2](https://fpf.tools/B.1:5.2))?
 
 **From the whole back to the parts.** For an observed result, retain combinations that could have produced it. Attribute a necessary contribution only if all of them require it. For a design, keep arrangements that can deliver the required result under the specified conditions. To promise that result, establish how to choose and carry out an arrangement with what will be known in time (C.43 §§4.2–4.3). What does fixing one part or connection then require of the rest? An option for each part taken from a different workable arrangement can give an impossible combination. Before assigning the choices separately, establish that they will still fit together or agree how the participants will coordinate them (C.32.LCA §4.4).
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.8.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
-line_start: 9265
-line_end: 9607
+line_start: 9274
+line_end: 9616
 dependencies:
   - "A.10"
   - "A.15.1"

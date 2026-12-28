@@ -6,12 +6,12 @@ section_id: "F.6:10"
 section_title: "Common Anti-Patterns and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__012_common-anti-patterns-and-repairs.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:10 — Common Anti-Patterns and Repairs"
-line_start: 145759
-line_end: 145775
+line_start: 146709
+line_end: 146725
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -56,7 +56,7 @@ keywords:
 | Overlap attributes to every commission | Attribute the Work to both assignments solely because their holder and interval coincide. | Recover all participants; test each link against the work undertaken and performed. |
 | Lead or team assignment covers everyone | A single assignment is treated as evidence about every contributor. | If the commission asks who carried out the review as a whole, establish the reviewing System under A.13 at that scale and the actual review under A.15.1. To credit a member, identify that member's own contribution. For each contribution the receiving question attributes to a particular assignment, test the F.6 link from the admitted Work to that performer’s covering A.13 assignment. Missing assignment-bound attribution leaves independently admitted Work intact unless it also invalidates an admission premise under section 4.2. |
 | Passive article becomes performer | A test-subject assignment and overlap are read as Work attribution or passive participation. | Attribute Work only to actual performers; use the rule that defines passive participation or return the A.6.RCD `missing-governor` result. |
-| Work attributed by a system-role label | The holder and assignment occurrence are unavailable. | Recover the declared assignment occurrence, all its participants, and its holder. |
+| Work attributed by a system-role label | The holder and assignment occurrence are unavailable. | Recover the assignment and its participants. Test its link to the admitted Work (§4.2). |
 | F.6 creates a generic assignment | A stronger appointment is flattened or duplicated. | Keep RA's declared species and let `SystemRoleAssignmentSlot` consume the family. |
 | Non-covering assignment | Work lies outside RA’s predicate-true episode. | Rule out this pairing. Attribute the Work to another assignment only if the case establishes coverage, a direct link to that assignment and the other required conditions. |
 | `RoleEnactmentFact` retained | A duplicate object competes with Work and attribution. | Use F.6 where exact assignment attribution is claimed. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SOURCE-SET-SPACE-SUBSTRATE.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
-line_start: 40229
-line_end: 40633
+line_start: 41090
+line_end: 41494
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -62,7 +62,7 @@ This is the right pattern for QD, OEE, archive/front, or adjacent synthesis line
 Not this pattern when:
 
 - you only need to declare or compare `CharacteristicSpace` itself, with no source-set or source-to-outcome requirement; use `A.19`;
-- you are publishing selector or shipping metadata such as `SelectorOutcomeKind`, `SetResultFamily`, `HandoffKind`, or public shortlist identity; use `G.5` or `G.10`;
+- you are publishing selector or shipping metadata such as `SelectorOutcomeKind`, `SetResultFamily`, `HandoffKind`, or public shortlist identity; use `G.5` to declare the result, `G.10` to ship it in a Part-G pack and `E.24.PUB` for the publication occurrence and availability;
 - you are building one interpretive view over an already-declared substrate; use `A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW` or a local specialization such as `G.2`;
 - you need live-pool or frontier-retention policy; use `C.19`. Use `A.15.7` to choose a situation-responsive next action and `C.24` to plan tool or service calls after the action is fixed.
 
@@ -280,7 +280,7 @@ Read the boundary this way:
 
 - this pattern defines the substrate that later publication must preserve;
 - `G.5` publishes selector-facing outcome metadata;
-- `G.10` ships publication metadata and pins;
+- `G.10` ships a Part-G pack with its publication metadata and pins;
 - neither one redefines the search-side reference, the outcome-side reference, or the source-to-outcome relation.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:4.11 - Ordinary and heavier use
@@ -354,7 +354,7 @@ One note says only that "the shortlist front is the published result for the cur
 
 This is not a substrate declaration. It is publication metadata over one already-selected set.
 
-Apply `G.5` or `G.10` to that note.
+Check the selector claim against the G.5 declaration. Use G.10 for a Part-G shipment and E.24.PUB to establish what was published and who can obtain it.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.4 - Use-situation spread
 
@@ -365,7 +365,7 @@ Use the pattern this way across different working situations:
 | Archive-side QD line where navigation and evaluation stay in one declared behavior space | Use the shared-space profile. Recover the source basis, both space uses, their same-space relation, the source-to-outcome connection and its limitations; add descriptor/metric qualifiers when used. | The archive as source set, both role-refs, the same declared space and applicable qualifications. | Treating the archive or descriptor map as if it were the space itself. |
 | Derived tradition/front line that is judged against one different outcome space | Use the cross-space profile. Keep the derivation and base palette recoverable where the receiving use depends on them; add `DerivedViewKind` and `BasePaletteRef` when needed or required by its selected publication contract. | The derived view stays derived, the needed base palette remains recoverable, and the cross-space relation stays explicit. | Letting the visible front replace the base palette or hiding the adoption model's limitations. |
 | Learned, adaptive, or uncertainty-bearing line where the space is declared but heavier qualification remains case-bound | Keep the substrate core recoverable and state the uncertainty, adaptation or refresh conditions that affect the receiving use. Add a posture token when the selected interface requires it. | The reader can distinguish the declared substrate from unresolved accuracy, applicability or stability claims. | Pretending every case is either fully transparent or fully described by one metric specification. |
-| Shortlist or publication note that only says what set result or publication form is shown or shipped | Do not use this pattern. Apply `G.5` or `G.10`. | The note stays publication-facing instead of imitating substrate depth. | Padding publication metadata with pseudo-substrate language. |
+| Shortlist or publication note that only says what set result or publication form is shown or shipped | Do not use this pattern. Use `G.5` for the selector declaration, `G.10` for a Part-G shipment and `E.24.PUB` for the publication form and availability. | The note stays publication-facing instead of imitating substrate depth. | Padding publication metadata with pseudo-substrate language. |
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:6 - Bias-Annotation
 

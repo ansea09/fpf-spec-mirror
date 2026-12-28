@@ -6,12 +6,12 @@ section_id: "B.5.EA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:5 — Archetypal Grounding"
-line_start: 51645
-line_end: 51686
+line_start: 52589
+line_end: 52630
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -41,7 +41,7 @@ The designer's request to explain what “no room” meant can end with that dis
 
 #### B.5.EA:5.2 - A teacher's “they do not understand”
 
-A teacher says, “They do not understand.” Asked when this became apparent, the teacher recalls that some learners waited for the name of a method and then followed it correctly. “What would help them choose?” Then the teacher remembers that only those who began immediately had a diagram.
+A teacher says, “They do not understand.” Asked when this became apparent, the teacher recalls that some learners waited for the name of a method and then followed it correctly. The teacher tries again. “They can follow the method. What were they looking at when they had to choose it?” The teacher recalls that only those who began immediately had a diagram. “I still don’t know what the others would have done with it.”
 
 Suppose the class was revising the two-session allocation in C.39.RO:5.2. A and C shared one session, B and D the other. The new conflict AC means that A and C have to be apart. What work did the diagram do? If it supplied conflicts missing from the assignment, make those facts available to everyone. If it also outlined which activities had to move together, someone had already worked that out for the learners.
 

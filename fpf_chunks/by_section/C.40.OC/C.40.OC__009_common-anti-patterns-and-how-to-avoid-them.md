@@ -6,12 +6,12 @@ section_id: "C.40.OC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 104623
-line_end: 104636
+line_start: 105573
+line_end: 105586
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -29,7 +29,7 @@ keywords:
 | One maturity score | Meanings, weights, scales, protections, and uncertainty disappear. | Select the characteristics that can change this inquiry and preserve their distinct scales. |
 | Method or tool inventory as characterization | Possession or use alone does not establish the needed capability or result. | Ask which result or protected condition each item changes and obtain the evidence. |
 | Target without baseline | The proposed delta cannot be interpreted. | State the current reading or an explicit unknown under the same subject, scale, and horizon. |
-| Measurement by dashboard | A display is treated as subject state, result, evidence, and verdict. | Recover the complete C.16 measurement chain and separate later interpretation. |
+| Measurement by dashboard | A display is treated as subject state, result, evidence, and verdict. | Recover the measurement grounds this claim needs (C.16 §5). Check the later interpretation separately. |
 | Higher is always better | Polarity and target regions are assumed. | Declare higher-, lower-, target-, or unordered semantics for each scale. |
 | Person-to-system transfer | Human capability or learning evidence is reused for an AI model or organization. | Identify the bearer and configuration, then obtain the transfer basis from the practice owning the receiving characteristic and its evidence under `C.40.OC:4.5`. |
 | Benefits-only comparison | Resources, affected Systems, distribution, and protections vanish. | Orient the complete coordinate set before finite comparison. |

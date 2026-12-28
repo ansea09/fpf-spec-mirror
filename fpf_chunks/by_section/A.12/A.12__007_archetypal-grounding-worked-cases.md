@@ -6,12 +6,12 @@ section_id: "A.12:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.12/A.12__007_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
   - "A.12:5 — Archetypal Grounding (Worked Cases)"
-line_start: 31909
-line_end: 31996
+line_start: 32659
+line_end: 32746
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -68,7 +68,7 @@ Robot-R17 remains the containing holon. CalibrationWork-R17 and SensorCalibratio
 
 Source wording: "the document updates its cross-references."
 
-What changed in the build? Follow the job to its performer. Here BuildRunner-4 updates the cross-references in PublicationFile-17 by following CrossReferenceUpdateMethod-3. BuildScriptEpisteme-9 describes how to make those changes. Its exact EntityOfConcern is that admitted Method, so it qualifies as a MethodDescription under A.3.2. To explain what happened to the original file, follow the carrier through the update. A question about the revised claims calls for a separate comparison.
+**Did the build change the original file?** Follow the job to its performer. Here BuildRunner-4 updates the cross-references in PublicationFile-17 by following CrossReferenceUpdateMethod-3. BuildScriptEpisteme-9 describes how to make those changes. Its exact EntityOfConcern is that admitted Method, so it qualifies as a MethodDescription under A.3.2. To explain what happened to the original file, follow the carrier through the update. A question about the revised claims calls for a separate comparison.
 
 For this claim count the update as continuing PublicationFile-17 exactly when the file object opened for the build still exists when the build closes, every write asserted to update PublicationFile-17 targets that same open object, and the build neither deletes and recreates that file, atomically replaces it, nor substitutes another carrier. E.24.PUB states which independently identified expression the carrier's actual state yields; it does not supply this case-local identity rule.
 

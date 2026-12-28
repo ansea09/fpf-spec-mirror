@@ -6,12 +6,12 @@ section_id: "E.17.0:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:3 — Forces"
-line_start: 130107
-line_end: 130119
+line_start: 131057
+line_end: 131069
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -37,7 +37,7 @@ keywords:
 | Lightweight use vs inspectable assurance | Most uses need one readable conformance judgment; contested use needs exact participants, predicate, occurrence identity, evaluation, and warrant. |
 | Stable kind membership vs changing use | An episteme can remain a view after a reading, project, publication, or selected-use episode ends. |
 | Direct authoring vs derivation | Some views are authored directly; others are constructed through a query or projection. Construction history must not define view membership. |
-| Self-contained viewpoint vs reusable convention structure | One P can carry the complete fixed test; separate C/Q/S is useful only when convention components and their organization vary independently and change a named reuse, comparison, or maintenance action. |
+| Self-contained viewpoint vs reusable convention structure | One P can carry a fixed test. A separate C/Q/S structure can matter when the answer depends on how independently identified conventions work together (§4.6.2). |
 | Several views vs one invented container | Multi-view work needs organization and correspondence, but a package, graph, or shared heading does not establish either. |
 | Readable domain language vs ontological precision | Practitioners need `functional view` and `safety view`; load-bearing use still needs exact epistemes and direct relations. |
 | Correspondence vs consistency repair | A correspondence can obtain while later evaluation finds an inconsistency or while repair work is still pending. |

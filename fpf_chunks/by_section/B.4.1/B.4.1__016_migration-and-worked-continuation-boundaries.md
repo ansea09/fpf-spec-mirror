@@ -6,12 +6,12 @@ section_id: "B.4.1:15"
 section_title: "Migration and worked continuation boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__016_migration-and-worked-continuation-boundaries.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:15 — Migration and worked continuation boundaries"
-line_start: 51039
-line_end: 51068
+line_start: 51983
+line_end: 52012
 dependencies:
   - "A.15"
   - "A.16"
@@ -46,7 +46,7 @@ An operator-facing disturbance may support both:
 - an immediate intervention-oriented route,
 - and a slower explanatory route.
 
-For both needs publish both continuations with their grounds and selection conditions. An authorized operator can act on sufficient grounds while the explanation remains open.
+When the publication must cover both needs, give both continuations with their grounds and selection conditions. An authorized operator can act on sufficient grounds while the explanation remains open.
 
 #### B.4.1:15.3 - From a request to a question about commitment
 A request for a faster response can prompt several inquiries. What would earlier notice let the recipient do? Investigate that use to establish the need. What causes the delay? Investigate the work. Has anyone promised a faster response? Take `CommitmentInquiryRoute` to check the terms and parties. The inquiry can establish that the parties have yet to agree on a deadline.

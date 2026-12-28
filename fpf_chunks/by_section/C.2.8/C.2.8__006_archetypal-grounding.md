@@ -6,12 +6,12 @@ section_id: "C.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:5 — Archetypal Grounding"
-line_start: 60613
-line_end: 60685
+line_start: 61559
+line_end: 61631
 dependencies:
   - "A.17"
   - "A.18"
@@ -83,7 +83,7 @@ Account E gives four edges. Form F lists each directed edge once, one per line, 
 
 Changing the order can also give O just the other path. Which one will a successor need? If the writer knows and can choose the order, two lines suffice. If either path may be requested after reading stops and access ends, **even raising the budget to three lines cannot suffice**. Each path needs both its lines and they share none. With four lines, both expressions work.
 
-Apply §4.4. The two paths require four distinct statements. An observer able to infer omitted facts needs a new assessment of which readings suffice (C.2.7 §4.1.2).
+Apply §4.4. The two paths require four distinct statements. If the observer can infer missing facts, try two admissible accounts that agree on what the observer saw but differ on the required answer (C.2.7 §4.1). For fixed binary positions with a known number active and a family of count thresholds see C.2.7 §4.1.2.
 
 Now change the task and the list of edges (§4.4). Can the observer establish reachability from A to each of three destinations, one request at a time? It can follow any complete path in the lines read. The graph has nine distinct vertices. Each destination has a two-edge path from A through its own intermediate vertex. Two further vertices B and D give another route to each destination via A→B→D. From D one edge leads to each destination. There are no other edges.
 

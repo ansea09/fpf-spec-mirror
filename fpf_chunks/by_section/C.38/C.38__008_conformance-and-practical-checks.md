@@ -6,12 +6,12 @@ section_id: "C.38:7"
 section_title: "Conformance and practical checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__008_conformance-and-practical-checks.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:7 — Conformance and practical checks"
-line_start: 94829
-line_end: 94847
+line_start: 95779
+line_end: 95797
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -35,9 +35,9 @@ A use conforms only when the checks needed by its claimed comparison pass:
 
 1. The result, receiver, use, horizon and acceptance conditions are explicit. Existing provision is assessed when it bears on this question. The assessment identifies the committing party when authority affects feasibility or an actual commitment is due. If the commission includes the receiver’s later capability, the comparison identifies the work that would establish it and the assistance allowed.
 2. The alternatives address the same receiving result. Ground their material differences, what rules any out, and any claim that the permitted range is exhausted.
-3. Every decision-bearing premise is visibly supported now, proposed, or unknown; proposed or unknown premises establish no actual capability, authority, Work, provision, delivery, acceptance, availability, or use.
+3. Every premise material to the appraisal or choice is visibly supported now, proposed, or unknown; proposed or unknown premises establish no actual capability, authority, Work, provision, delivery, acceptance, availability, or use.
 4. Apply the same consequential questions to every way. Check joint feasibility and retain common prerequisites. Drop only questions irrelevant to eligibility and the required comparison.
-5. A decision-reversing unknown remains a gap or probe. Protected conditions are not hidden inside one unexplained scalar.
+5. Identify any unknown that could change the appraisal, choice or grounds. State what it leaves open and whether a check is needed. Protected conditions are not hidden inside one unexplained scalar.
 6. `A.19.CPM` or `A.19.SelectorMechanism` is used only when its evidence-gating, incomparability, abstention, or set-return contribution is needed.
 7. Include only complete-enough whole ways in a finite `OptionSet`. The commissioned appraisal can finish when it establishes what the proposed ways would deliver. When a decision is due, follow it to the holder or procedure empowered to make it. An adviser can already deliver the comparison and the disposition supported by `C.11` while adoption is pending.
 8. Reuse an existing account where it suffices. If later choice is part of the order, check what the receiver can still obtain after the proposed commitments and refusals.

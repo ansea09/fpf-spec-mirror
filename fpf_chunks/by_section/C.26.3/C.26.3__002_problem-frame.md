@@ -6,17 +6,18 @@ section_id: "C.26.3:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:1 — Problem frame"
-line_start: 74024
-line_end: 74065
+line_start: 74970
+line_end: 75011
 dependencies:
   - "A.10"
   - "A.15"
   - "A.19"
   - "A.3"
+  - "A.3.3"
   - "A.6"
   - "B.3"
   - "C.16"
@@ -58,7 +59,7 @@ QL is an optional coordination branch. Use `C.26` and its QL vocabulary only whe
 | Primary EntityOfConcern | The viability bearer: either one System with its A.1 identity, one A.22 `U.Structure` identified by its four discriminators, or another subject identified under its direct identity rule. The primary result is a `C.2.1` episteme about that bearer, not a plan or the writing card. |
 | Admissible move | Identify the bearer and protected result; obtain the relevant variables and limits from that result's requirements and available support; compare observed or expected effects, including costs and changed conditions. |
 | Outside work | One-metric quality tuning, generic control theory, biological proof, full FEP doctrine, and ordinary feedback without an envelope/boundary claim. |
-| What changes in practice | The team stops treating one dashboard value as viability and designs the envelope-regulation move. |
+| What changes in practice | The team stops treating one dashboard value as viability and checks the conditions together. Where needed, it designs a way to keep them satisfied. |
 
 Plain glosses:
 - `viability bearer`: a local lens position, not a kind or relation.
@@ -66,9 +67,9 @@ Plain glosses:
   - If it is a selected organization of systems, system-role kinds, and assignment occurrences, identify one A.22 `U.Structure` from independently identified constituents, selected obtaining relation occurrences, constraints as applied, and one named selection-use frame. Kind declarations or assignment occurrences listed together do not identify a Structure.
   - A population or market slice instead needs a declared domain and effective reference scheme, membership or scope, and identity basis.
 
-  If no branch supplies one object, stop.
+  For any other subject, use its own identity rule. Stop if you cannot identify one object.
 - `protected promise / function`: the separately governed `U.PromiseContent`, stakeholder-value claim, function claim, operating-regime claim, commitment payload, or delivery promise whose continued satisfaction or realization the regulation decision is meant to protect. It is not a slot or part of the object in the local viability-bearer position.
-- `service` or market wording: the wording does not itself identify the viability bearer. Apply the A.1 System branch, the four-discriminator A.22 Structure branch above, or the population/market-slice branch, as applicable. Keep claims about promise content, access points, assignments, commitments, Work occurrences, evidence, and direct relations separate. If no branch identifies one object, stop; do not turn the phrase or a list of role kinds and assignments into a bearer kind, situation kind, or bundle.
+- `service` or market wording: the wording does not itself identify the viability bearer. Apply the A.1 System branch, the four-discriminator A.22 Structure branch above, the population/market-slice branch or the direct rule for another subject, as applicable. Keep claims about promise content, access points, assignments, commitments, Work occurrences, evidence, and direct relations separate. If no branch identifies one object, stop; do not turn the phrase or a list of role kinds and assignments into a bearer kind, situation kind, or bundle.
 - `viability envelope`: the region of declared characteristic values within which the object remains inside the viability bounds stated for the current protected claim or use.
 - `envelope variable`: one characteristic that must stay within bounds, such as latency, reliability, support load, compliance exposure, safety margin, energy, or operator attention.
 - `actuator` / `candidate intervention`: *actuator* is a control-theory or source label, not an FPF kind and not a synonym for Work. Use *candidate intervention* only as a local prompt until its proposal-side object is recovered:

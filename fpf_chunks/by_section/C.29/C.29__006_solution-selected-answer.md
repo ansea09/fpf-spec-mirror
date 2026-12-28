@@ -6,12 +6,12 @@ section_id: "C.29:4"
 section_title: "Solution - selected answer"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__006_solution-selected-answer.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:4 — Solution - selected answer"
-line_start: 77362
-line_end: 77999
+line_start: 78312
+line_end: 78949
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -43,6 +43,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.29.BB"
+  - "C.29.PO"
   - "C.31.ASAP"
   - "C.39"
   - "E.10"
@@ -81,7 +82,7 @@ Its Solution constructs a transferable consequence, a justified bound or a speci
 
 The needed answer is identified, but the available representation and operations do not yet explain how to obtain it. Use **C.29.2 - Computational Formulation** to select the distinctions retained in computational state, construct a procedure or solver formulation, establish the claimed result and estimate the cost that matters to its use.
 
-**Work back from the required effect.** For each possible situation, find the answers that would serve. An encoding may give the same value to several situations. With no further information, a rule using that value alone must return one answer acceptable in *all* of them. Intersect their sets of acceptable answers ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4)). An empty intersection locates a loss even when every pair has an answer in common. Separate enough cases to restore a choice, or arrange to obtain the missing distinction before it matters. A common answer at each value settles what the information permits. We still need an affordable way to compute it.
+**Work back from the required effect.** For each possible situation, find the answers that would serve. An encoding may give the same value to several situations. With no further information, a rule using that value alone must return one answer acceptable in *all* of them. Intersect their sets of acceptable answers ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4)). If a situation admits no answer even when known, identify the unmet requirement (§4.1.3). Otherwise an empty intersection exposes a loss even when every pair has an answer in common. Separate enough cases to restore a choice or obtain the missing distinction in time. A common answer per value suffices for independent choices. If choices must fit together, check that one rule meets those conditions too. Where participants decide separately, find local rules that work together. Under a deterministic rule, the same information available to a participant at a choice must lead to the same action ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). We still need an affordable way to compute it.
 
 ##### C.29:4.1.3 - Realize the computation and read its result
 
@@ -109,12 +110,12 @@ Choose the row that fits the problem, or use a closer domain construction. The m
 | State change, trajectory, stabilization or control | State space, Markov model, ODE or control model: name state, transition law and constraints; add an observation map when the receiving use needs it. | A.3.3 supplies dynamics semantics; C.27.TA and C.27 apply to the temporal aspect and temporal-use claim being made. |
 | Conditional independence or computational-boundary cue | Probabilistic graph, Markov blanket or active-inference model: state variables, conditional-independence assumptions, observation/action partition and model boundary. | Recover a separately claimed physical interface, component or agency condition through its direct pattern. |
 | Dependency, interface, composition or change of algebra | Select the needed graph, hypergraph, category, operad, optic or semiring. Recover its own operands and laws: for example, vertices and incidence for a graph; objects, morphisms, identities and composition for a category; or the two operations and their laws for a semiring. Test the composition or transform used. | Recover the required interface and preservation conditions. Classical, tropical, Fourier–Laplace or Legendre transforms can change the retained law; F.9 applies when cross-context semantic correspondence is needed. |
-| Local-to-global flow or balance | Boundary operator, exterior derivative, divergence or Stokes-like construction: name domain, boundary, field/form/flow, local operator, boundary conditions and source or conservation balance. | The chosen domain law and regularity assumptions must support the global inference. |
+| Local-to-global flow or balance | For additive accounts start with C.29.BB. For a field consider a boundary operator, exterior derivative, divergence or Stokes-like construction: name domain, boundary, field/form/flow, local operator, boundary conditions and source or conservation balance. | The chosen domain law and regularity assumptions must support the global inference. |
 | Local rule with no global extension | Cohomology, closed/exact distinction or another obstruction: identify the cycle/cocycle, equivalence class, local closure and failed global witness. | Use the obstruction to delimit this transfer; the failure does not select the rival model or identify a cause. |
 | Sameness under transformations | Group action, symmetry, invariant or equivariant representation: identify transformations, action on variables and preserved quantity; derive a conservation link only under its theorem's assumptions. | State coordinate details and distinctions lost; a physical conservation claim needs its domain basis. |
 | Extremum, trade-off, potential or dual view | Variational, Lagrangian/Hamiltonian, action, energy, free-energy, loss, value or entropy functional; constrained optimization or Legendre/convex duality. Name variation space, constraints, boundary conditions and stationarity/extremum or dual transform. | Whether a system follows that extremum is a separate dynamics or causal question. |
 | Similarity, distribution shift, population or shape movement | Metric, topology, order, embedding, coupling or optimal transport: define neighborhood/distance or transport plan, conserved mass and cost; calculate the comparison. | State what is transported and lost. C.16 supplies a used measurement/comparability construction; a policy effect or fairness claim needs its own argument. |
-| Scale transition, coarse behavior, universality or knee | Coarse-graining, RG or fixed-point view: name scale variable/window, coarse-graining rule, fixed point or attractor, basin/regularity assumptions and invariant or exponent. | Return to the microdescription when an omitted distinction matters. C.18.1, C.19.1 and C.31.ASAP supply the separately claimed scale-law, method preference and architecture preference results. |
+| Scale transition, coarse behavior, universality or knee | For an order, establish the relation (C.29.PO §4.1). For a claim across levels, check what must carry over (C.29.PO §4.4). For an RG or fixed-point argument: name scale variable/window, coarse-graining rule, fixed point or attractor, basin/regularity assumptions and invariant or exponent. | Return to the microdescription when an omitted distinction matters. C.18.1, C.19.1 and C.31.ASAP supply the separately claimed scale-law, method preference and architecture preference results. |
 | Self-reference or a universal evaluator | Diagonal, self-application or fixed-point construction: specify encoding, evaluator/self-map, tested universal claim and exact obstruction. | A recursive-looking loop alone does not establish a no-go result. |
 | Uncertainty, missing observation or next sample | Probability/information measure, Bayesian workflow, BED/OED, active learning or Bayesian optimization: state variables, priors/likelihood, utility or information criterion, design/acquisition variable and estimation method. | Check prior-data conflict, predictive mismatch, estimation cost, uncertainty and robustness to model/noise error; use the result within its validation boundary. |
 | Recoverable structure under a resource bound | MDL, epiplexity or another code/measure: name source episteme/trace, observer, admissible model/coding scheme and execution bound; distinguish selected structure from residual description. | Apply the correspondence and observation/postulate boundary in :4.2c; return to source when the discarded structure matters. |
@@ -190,8 +191,8 @@ MLU.Description@RGArchitecture:
   TargetPhenomenon:
   CandidateMathObject:
   LensMappingMode:
-  ScaleWindow?:
-  CoarseGrainingRule?:
+  ScaleWindow?:  // Always state the aggregation scope and the scale variable or range, here or in the mapping.
+  CoarseGrainingRule:
   PreservedStructure:
   LostStructure:
   VisiblePayoff:
@@ -334,7 +335,7 @@ MathLensUse.OneLine := {
 For `MathLensUse.OneLine`:
 
 - `VisiblePayoff` says what the lens makes visible, such as a bottleneck, invariant, obstruction, incompatibility, loss boundary, or diagnostic split.
-- `NextLensUseAction` states the reader's next action within the result's limits, such as computing a local quantity, comparing only inside a declared structure, running a validation slice, applying a neighboring pattern, keeping the phrase as local metaphor, or removing the phrase from claim-affecting use.
+- `NextLensUseAction` states the reader's next action within the result's limits, such as computing a local quantity, comparing only inside a declared structure, running a validation slice, applying a neighboring pattern, keeping the phrase as local metaphor, or removing the phrase from claim-affecting use. If the result already answers the question, say where to stop.
 - `ObservationOrReadoutNeeded?` names the missing observable, readout, assignment, outcome, validation slice, or scale point needed before the repaired line makes the stated action usable.
 - `OrdinaryRivalOrFallback?` records a relevant available alternative when its comparison changes selection or use: ordinary prose, accepted local domain theory, direct measurement, a causal model, a queueing model instead of a quantum-like metaphor, an `A.19` space declaration instead of `C.29`, or an `F.9` bridge instead of category-like wording.
 
@@ -396,9 +397,9 @@ State the declared lens use in `declaredLensUse` and its stopping or return boun
 
 ##### C.29:4.4.2 - From lens to local action
 
-**What must a model of proposed work retain?** Start with the quantity that would settle the choice. A sustained rate depends on how much work each completion requires from each shared resource. For each resource, obtain a lower bound on its average use per completion at the required mix. Over a long run with bounded initial work in progress, multiply the proposed rate by that bound. Compare the product with an upper bound on the supply per unit time. If demand still exceeds supply, the rate is impossible. Meeting each bound leaves open whether the resources can be used together. For a deadline, derive the completion times from what must be ready together at each start, including the availability of the resources left by preceding work. Count the completions by the deadline. A change that brings a completion forward can leave the sustained rate unchanged (§4.4). For an actual count, a complete record of completions may suffice. See §4.4.6 for the additional grounds each use needs.
+**What must a model of proposed work retain?** Start with the quantity that would settle the choice. A sustained rate depends on how much work each completion requires from each shared resource. For each resource, obtain a lower bound on its average use per completion at the required mix. Over a long run with bounded initial work in progress, multiply the proposed rate by that bound. Compare the product with an upper bound on the supply per unit time. If demand still exceeds supply, the rate is impossible. Meeting each bound leaves open whether the resources can be used together. For a deadline, derive the completion times from what must be ready together at each start, including the availability of the resources left by preceding work. Count the completions by the deadline. One feasible schedule shows that the work can finish. For a guarantee, identify who controls each start. Can they choose in time so the deadline holds for every continuation still allowed? A change that brings a completion forward can leave the sustained rate unchanged (§4.4). For an actual count, a complete record of completions may suffice. See §4.4.6 for the additional grounds each use needs.
 
-**Which contributions can I recover, construct or commit?** For an additive result, fix a contribution and ask whether the rest can supply the difference. Given the total, [recover the possible contributions](https://fpf.tools/C.29.1:4.4.1.2). To produce it, [construct a selection that attains it](https://fpf.tools/C.29.2:4.3.1). To start before the required total arrives, [keep first actions that leave every required difference attainable](https://fpf.tools/C.29.3:4.3.1). If the first action changes what can follow, derive the remaining choices from that action.
+**Which contributions can I recover, construct or commit?** For an additive result, fix a contribution and ask whether the rest can supply the difference. Given the total, [recover the possible contributions](https://fpf.tools/C.29.1:4.4.1.2). To produce it, [construct a selection that attains it](https://fpf.tools/C.29.2:4.3.1). To start before the required total arrives, [keep first actions that leave every required difference attainable](https://fpf.tools/C.29.3:4.3.1). If the first action changes what can follow, derive the remaining choices from that action. At each later choice, can one continuation still work for all totals the chooser cannot yet distinguish (§4.1.2)?
 
 **Dense storage.** At 16 bytes each, `2^50` complex amplitudes for 50 qubits require `2^54` bytes, or 16,777,216 GiB. This rules out that dense array in 64 GiB. Ordinary storage arithmetic needs no lens card. What observable is required? [C.29.2:5.3](https://fpf.tools/C.29.2:5.3) derives a smaller representation under restricted operations. For another domain or approximation, obtain the algorithm, cost and accuracy. Check conversion and losses through [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref].
 
@@ -415,17 +416,17 @@ For E.11-style first-entry recognition, distinguish the working entry case befor
 | First entry case | What the working reader met | First `C.29` answer |
 |---|---|---|
 | Pre-articulation cue | Something feels structurally wrong, but the needed claim or question is not yet clear. | Use the appropriate language-state or inquiry operation in :4.4.3. A concrete model sketch or observation can contribute; a formal lens-use conclusion waits for its object, correspondence and consequence. |
-| No lens or under-lensed problem | A problem situation is stable enough for mathematical help, but no `CandidateMathObject` has been named. | Use `MathLensUse.LensCandidateNote`: `ProblemStructureCue` -> `CandidateLensFamily` -> `NextLensUseAction`. |
+| No lens or under-lensed problem | A problem situation is stable enough for mathematical help, but no `CandidateMathObject` has been named. | Try a construction (§4.4.3). If needed, keep a `MathLensUse.LensCandidateNote`: `ProblemStructureCue` -> `CandidateLensFamily` -> `NextLensUseAction`. |
 | Under-specified lens | A phrase such as field-like, graph-like, or quantum-like appears, but no object, mapping, preservation, or loss is stated. | Keep a `LensCandidateNote` while the object is missing. Use `OneLine` only after the object and correspondence can be supplied; otherwise keep ordinary prose. |
 | Useful lens with overread | A useful conditional result is presented for a use its assumptions or correspondence do not support. | Narrow the claim and use the corresponding class in :4.4, or establish the fuller reliance through its required basis and receiving subject pattern. |
 | Ordinary local math | A Markov kernel, ODE, graph data structure, or accepted domain theory appears inside its local domain use. | Stay with the local pattern and finish its result without a C.29 note or card. A separate proposed or disputed transfer retains the explanation, lost-condition examination, and validation required by that use. |
-| Wrong first pattern | The reader reaches for `C.26`, `F.9`, `C.28`, `C.16`, or `A.3.3` before knowing whether mathematical-lens use is being made, or reaches for `C.29` when a neighbor already governs. | Name the first subject pattern and state what `C.29` contributes, if anything. |
+| Wrong first pattern | A mathematical construction is offered for a question about measurement, meaning or cause, or the subject method still lacks the needed representation. | Identify the missing result (§4.4.6). Use the subject method directly if it suffices. Use §4.1 for a missing construction or transfer and take its result back to that question. |
 
 ##### C.29:4.4.5 - False-positive bank and entry stops
 
 An ordinary ODE in physics, a Markov kernel in local stochastic dynamics, a graph data structure, an A.19 distance/topology/order/embedding, a category-theoretic proof internal to its domain, or a one-off teaching metaphor needs no C.29 output merely because mathematics appears. The same applies to Markov-blanket wording used only to recognize a physical interface or boundary already recovered through its subject pattern.
 
-Enter C.29 when a separate representation or transfer issue affects the result: unexplained waiting may need a queue construction; an important comparison may need a distance with explicit losses; transferring the same graph between contexts may need both mathematical correspondence and F.9 semantics. A learned representation used for scientific explanation needs :4.5a's observation and validation conditions. A scale claim needs the applicable scale-law or preference argument in :4.4.6.
+Enter C.29 when a separate representation or transfer issue affects the result: unexplained waiting may need a queue construction; an important comparison may need a distance with explicit losses; transferring the same graph between contexts may need both mathematical correspondence and F.9 semantics. A learned representation used for scientific explanation needs :4.5a's observation and validation conditions. For an inference across levels see C.29.PO §4.4. For a scaling law or scale preference use the corresponding argument in :4.4.6.
 
 If no stable structural question can yet be stated, continue only the useful articulation or inquiry identified in :4.4.3. An inconclusive candidate, a rejected lens, an ordinary local answer and a receiving subject-pattern result are all useful stopping points.
 
@@ -449,10 +450,10 @@ Use `A.6.0`'s FormalSubstrate profile when a separate declaration of vocabulary,
 | dynamics state space and transition law; temporal aspect | `A.3.3`; `C.27.TA` for the temporal aspect | Supply the imported or contested representation and its losses to the stated dynamics/temporal question. |
 | `CharacteristicSpace`, slots, topology, order, and metric-space distance overlays | `A.19` | C.29 applies when a separate correspondence or transfer issue in the overlay affects the intended use. Publication alone does not create that issue. |
 | local choice among available options | `C.11` | Supply the bounded mathematical result or rival-lens note to the option comparison; use `C.11` for the `ChoiceResult` or local choice record. |
-| selected method, method-family selection, `U.WorkPlan`, performed `U.Work`, work-result record, or work-relevant appearance-based reliance repair | `A.15`, `A.15.1`, `A.15.2`, `A.15.4` | Can contribute method-relevant lens use; method, plan, performed Work, and any result record stay with their direct patterns, while A.15.4 only repairs reliance on a misleading appearance. |
+| selected method, method-family selection, `U.WorkPlan`, performed `U.Work`, work-result record, or work-relevant appearance-based reliance repair | `A.15`, `A.15.1`, `A.15.2`, `A.15.4` and `G.5` for method-family dispatch | Can contribute method-relevant lens use; method, plan, performed Work, and any result record stay with their direct patterns, while A.15.4 only repairs reliance on a misleading appearance. |
 | evidence relation, source currentness, provenance, evidence carrier, or model card or datasheet used as evidence | `A.10` | States `LensUseBoundaryValue` only; evidence relations and provenance remain A.10 matters. |
 | assurance, readiness, reliability, release confidence, safety, trust, or engineering justification | `A.15.5` for work-entry readiness; `A.10` for evidence reliance; `B.3` only for a named assurance claim; the direct domain pattern for other readiness, reliability, release, safety, trust, or engineering-justification claims, plus relevant G patterns when their claims are made | Treats declared lens use as possible input only; mathematical elegance does not raise assurance. |
-| measurement construction, scale, unit, or comparability, or evidence-stub adequacy | `C.16` | States measurement-dependent `LensUseBoundaryValue` only; measurement construction, scale, unit, or polarity, direct comparability, and evidence-stub adequacy stay with `C.16`. |
+| measurement conditions, comparability or evidence | `C.16` for measurement and direct comparability, `A.17` and `A.18` for the Scale and any preference, `A.10` and `G.6` for provenance | State the resulting limit on mathematical use in `LensUseBoundaryValue`. Follow any evidence locator to the grounds the use requires. |
 | explanation-facing rendering or generated explanation use | `E.17.EFP` | States mathematical-lens use for the mathematical explanation used inside the rendering; explanation-use discipline stays with `E.17.EFP`. |
 | bounded comparative review unit | `E.17.ID.CR` | States declared lens use for a mathematical comparison construction or rival lens when that construction affects the comparative review use. |
 | same-EntityOfConcern representation transition | `A.6.3.RT` | C.29 applies only if the representation shift imports a contested or use-affecting mathematical lens. |
@@ -582,8 +583,8 @@ Use the following learned-lens stop variants when the declared use reaches the c
 MathLensUse.CausalAbstractionCheck@Context :=
 ⟨
   LensMappingMode,
-  InterventionStructureStatus ∈ {preserved, approximated, notClaimed},
-  CounterfactualUseStatus ∈ {preserved, approximated, notClaimed},
+  InterventionStructureStatus ∈ {preserved, approximated, notPreserved, unresolved, notClaimed},
+  CounterfactualUseStatus ∈ {preserved, approximated, notPreserved, unresolved, notClaimed},
   C28ApplicationRef?
 ⟩
 ```
@@ -601,8 +602,8 @@ For causal explanation through a learned representation, state which variables a
 | no `PreservedStructure` | Recover the structure needed by the inference and establish its preservation. If that cannot be done, narrow or withdraw the dependent mathematical claim. |
 | no `LostStructure` account | Describe the omitted source distinctions. If none are lost for this use, explain why the relevant distinctions and operations are preserved. C.29.1 supplies the comparison. |
 | no invariant, obstruction, distinction, or payoff | Keep the phrase as didactic recognition cue or orientation-only. |
-| no `LensBoundedPredictionOrDistinction` where decision, prediction, or model selection is being claimed | Block decision or assurance use; downgrade to analogy-only if no declared lens-use consequence is named. |
-| evidence is analogy-only | Block decision, publication-as-established-model, assurance, release, and causal use unless evidence relation, validation regime, causal-use relation, or assurance result is supplied by its subject pattern. |
+| no `LensBoundedPredictionOrDistinction` where decision, prediction, or model selection is being claimed | Suspend the dependent prediction, choice, adoption or assurance use; downgrade to analogy-only if no declared lens-use consequence is named. |
+| evidence is analogy-only | Block decision, publication-as-established-model, assurance, release, and causal use until the evidence, validation and any other grounds required for that use have been established (§§4.4.6, 4.5a). |
 | no `LensUseBoundaryValue` | State the supported use and its boundary in ordinary wording or the field. Suspend only reliance whose boundary remains unresolved. |
 | causal, intervention, policy, or counterfactual overread | Apply `C.28` or block causal use. |
 | cross-context meaning, export, or substitution overread | Apply `F.9` when the export or substitution needs semantic correspondence between local senses; otherwise use the direct subject pattern. Block unsupported export or substitution. |
@@ -678,7 +679,7 @@ Local `SourceUseRelation` slot discipline:
 | `InvariantsExposed` | Invariant, obstruction, fixed point, symmetry, conservation law, diagnostic boundary, or other payoff. | If no payoff is visible, downgrade to recognition cue. |
 | `ObservableOrControllableCue?` | Cheap cue naming what can be observed, read out, assigned, varied, or validated before a candidate lens can change action. Examples include arrivals, work in progress, service time, wait time, edge meaning, intervention assignment, outcome readout, observation map, validation slice, scale variable, or scale point. | When making a measurement, evidence, causal or dynamics claim, apply its corresponding pattern in :4.4.6. |
 | `ObservationOrReadoutNeeded?` | Optional one-line note naming the observable, readout, assignment, outcome, validation slice, or scale point still needed before the stated bounded lens-use action is justified. | If the account of this missing item makes a measurement, evidence, causal, dynamics, or validation claim, apply the neighboring pattern that governs that claim. |
-| `LensBoundedPredictionOrDistinction?` | The derived consequence used for a conditional comparison, prediction, choice or model claim. | State whether the consequence holds inside stipulated premises or is relied on for the phenomenon; apply :4.4 and :4.5a accordingly. |
+| `LensBoundedPredictionOrDistinction?` | The derived consequence used for a conditional comparison, prediction, choice or model claim. | Required when the prediction, distinction or result drives the use. State whether the consequence holds inside stipulated premises or is relied on for the phenomenon; apply :4.4 and :4.5a accordingly. |
 | `DynamicsRef?`, `TransitionLawRef?` | References to dynamics defined by `A.3.3` when dynamics semantics are being claimed. | `C.29` does not define dynamics. |
 | `ObservationMapRef?` | Probe, readout, or observation map when observation makes the declared lens use bounded enough for the stated claim. | Required when learned or measurement-dependent lens use is being made. |
 | `ScaleWindow?`, `CoarseGrainingRule?` | Scale range and coarse-graining or compression rule when scale behavior, macro description or effective description, universality, coarse behavior, latent compression, or renormalized description is being claimed. | `C.18.1` and `C.19.1` govern scale-law and BLP evidence; the C.29 output states only how the lens remains adequate inside the declared window. |

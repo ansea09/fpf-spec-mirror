@@ -6,12 +6,12 @@ section_id: "C.28.IE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:11 — SoTA-Echoing"
-line_start: 77270
-line_end: 77283
+line_start: 78220
+line_end: 78233
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"

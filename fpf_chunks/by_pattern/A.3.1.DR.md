@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.DR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
-line_start: 11367
-line_end: 11605
+line_start: 11453
+line_end: 11691
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -28,11 +28,11 @@ keywords:
 
 **Use this when.** You want to use or revise a way of working described in a document. What did the author prescribe, what did the author decide just for a worked case, and what will you have to work out yourself? You may face the same question about a whole package. For example, a standard or a tool suite may describe several Methods alongside the Systems, capabilities, evidence, authority and support they require.
 
-Begin with one decision and the source edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
+Start with the question you must answer or the decision you must support. Identify the edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
 
 The first useful result is a source-traceable Method-recovery dossier. Identified Methods and individually scoped candidate accounts can proceed to A.3.1.QM with their support and evidence limits. A proposed whole proceeds to B.1.5.CM when its identity and relations are the question. Tools, descriptions, capability, authority, and other useful contributions remain available under their kinds.
 
-**Ordinary non-use.** Do not decompose an already precise Method to populate a library or inventory material whose presence cannot change the receiving decision. If records, interviews, traces, or observations are offered as evidence from which a reusable way must be reconstructed, use A.3.1.MR; enter specialist RMP.10 only when its additional evidence programme is needed.
+**Ordinary non-use.** Do not decompose an already precise Method to populate a library or inventory material that cannot affect the answer, its grounds or the decision. If records, interviews, traces, or observations are offered as evidence from which a reusable way must be reconstructed, use A.3.1.MR; enter specialist RMP.10 only when its additional evidence programme is needed.
 
 A document can contain both prescribed guidance and testimony about performance: route the selected contribution by its use, not by its file extension.
 
@@ -45,8 +45,8 @@ A document can contain both prescribed guidance and testimony about performance:
 | recovery profile | How much source-local recovery the use needs. It differs from what the source is evidence for. |
 | dossier entry | One source-traceable contribution retaining its existing kind or ordinary unresolved status. |
 | source meaning | What the selected source says or uses the contribution to do, before local adaptation or cross-source comparison. |
-| bounded use | The receiving decision, scope, conditions, and claim for which the contribution is recovered. |
-| decision-bearing relation | A direct relation whose truth changes whether or how the contribution can be used. |
+| bounded use | The question or decision, scope, conditions and claim for which the contribution is recovered. |
+| decision-bearing relation | A direct relation whose truth can change a required finding, its grounds or whether or how the contribution can be used. |
 | provenance-preserving dependency slice | The part of the source you keep to judge one Method or candidate account, with a way back to the source. Remove material you can spare without losing that judgement or its grounds. The slice can include claims, descriptions, inputs and results, support conditions, references to evidence and relations among them. |
 | navigation section | An open reading aid, such as “Methods and accounts” or “Systems and support”; membership creates no type. |
 
@@ -74,11 +74,11 @@ A later qualification then appears precise but cannot be replayed from the sourc
 
 F.0.1 supplies source-local meaning recovery; A.3.1.MR instead reconstructs a candidate reusable way from Work evidence. The documentary operation below retains what an author proposes, including the source's complete constructive scope where that is the requested result. It does not convert a documentary assertion into an observation of practice.
 
-Build the dossier around the decision you face. In the simplest case a sentence with a reference to the source suffices. Recover each contribution in the sense its author used it and keep its kind when passing it on.
+Build the dossier around what you must establish or decide. In the simplest case a sentence with a reference to the source suffices. Recover each contribution in the sense its author used it and keep its kind when passing it on.
 
 #### A.3.1.DR:4.1 - Pattern-Use Unfolding
 
-1. **Bound the receiving use and sources.** Name the decision, relevant viewpoint, scope, and exclusions. For each documentary source give its exact edition or snapshot, source-return locator, role in this use, selected recovery profile, and currentness or reopening condition. One package normally needs one compact source/use statement, not a separate register.
+1. **Bound the receiving use and sources.** Name the question or decision, relevant viewpoint, scope and exclusions. For each documentary source give its exact edition or snapshot, source-return locator, role in this use, selected recovery profile, and currentness or reopening condition. One package normally needs one compact source/use statement, not a separate register.
 2. **Choose how much to recover.** Use the profiles below. A maintained source's source-local recovery and comparison with current alternatives answer different questions; do not let the comparison erase a source contribution before it has been understood.
 3. **Read source meaning before placement.** For each selected contribution retain the source term and locator, difficulty or opportunity, any asserted reusable action or change, any first useful result or blocker, and receiving use. Keep its original status, limits, purpose, and explicit or implied relations. Use §4.1.2 when an instruction seems to settle a choice. Leave unresolved readings open where the source gives no way to decide between them.
 4. **Preserve the subject and evidence role.** Distinguish identified Methods, individually scoped candidate accounts, MethodDescriptions or other epistemes, Systems and support/access, capabilities and assignments, inputs/results/premises, and direct relations. A source's report of evidence is recovered as that report, not as independently established Work or effectiveness. Send a new question about a reusable way in occurrence evidence to A.3.1.MR; specialist RMP.10 follows only under its entry condition.
@@ -87,20 +87,20 @@ Build the dossier around the decision you face. In the simplest case a sentence 
 7. **Prepare the downstream subjects.** A.3.1.QM receives only identified Methods and individually scoped candidate Method accounts, each with a dependency slice sufficient to judge contribution, inputs/results, applicability, burden, capability, support, authority/access, and evidence.
 
    B.1.5.CM receives a proposed-whole account when whole identity and relations are the question; retain its proposed semantics, participant statuses, relation boundary, and source slices. Other kinds remain in the dossier or accompany those subjects without becoming Methods.
-8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. Stop when the subjects and source basis needed for the receiving decision are recoverable. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue unaffected recovery when it can still serve the receiving decision; do not claim completeness beyond the recovered boundary.
+8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. You have recovered enough when the recipient can identify the subjects and trace the grounds needed for each required finding or decision. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue where the answer remains useful. State the limits of what you recovered.
 
 ##### A.3.1.DR:4.1.1 - Select the Recovery Profile Per Source
 
-For an ordinary package, the default is **decision-bounded recovery**: inspect only source claims and dependency slices that can change the receiving decision. This default needs neither maintained-synthesis status nor a prior supplier comparison. Select a specialized profile below only when its condition holds; naming a profile does not itself add a recovery operation or a record.
+For an ordinary package, inspect the source claims and dependencies that could change the required answer, its grounds or a decision. Even when two instructions prescribe the same action today, you may have to establish what the source requires you to teach and what the author chose just for the example (§4.1.2). This default needs neither maintained-synthesis status nor a prior supplier comparison. Select a specialized profile below only when its condition holds; naming a profile does not itself add a recovery operation or a record.
 
 | Profile | Select when | Recovery and limit |
 | --- | --- | --- |
-| SoTA-first | Current alternatives can change which contributions the receiving decision needs. | Establish the relevant current comparison through C.39.RP or the direct source route, then recover its decision-bearing claims. “Recent” alone is not a qualification. |
+| SoTA-first | Current alternatives can change which contributions the question or decision calls for. | Establish the relevant current comparison through C.39.RP or the direct source route, then recover its decision-bearing claims. “Recent” alone is not a qualification. |
 | Full source-local | An accepted maintained synthesis must remain reconstructable within a named scope. | Recover every decision-bearing contribution in that scope before later filtering. Preserve unsupported or non-selected material through source returns; do not import the source ontology or every chapter as a Method. |
 | Gap-only | An exact earlier source/supplier comparison and its affected gap or delta are recoverable. | Recover that gap and its dependencies. Widen or stop if the baseline, scope, or source meaning has changed. A missing keyword is not a gap definition. |
 | Mixed | The bounded corpus contains sources with different roles or recovery needs. | Apply the appropriate profile separately to each documentary source. Route occurrence evidence separately and retain the limits of any returned candidate account, specialist dossier, or lower result. |
 
-“Full” is not an instruction to extract all possible knowledge from a source. The receiving decision sets the completeness boundary. A change from source-local recovery to cross-source reconciliation is a new question, not the final step of A.3.1.DR.
+“Full” is not an instruction to extract all possible knowledge from a source. What you must establish or decide sets the boundary, including any promise to preserve a synthesis within a stated scope. A change from source-local recovery to cross-source reconciliation is a new question, not the final step of A.3.1.DR.
 
 ##### A.3.1.DR:4.1.2 - What has the author already chosen?
 
@@ -122,14 +122,14 @@ If you must commit before you can tell which change occurred, look for one choic
 
 | Dossier position | Required content |
 | --- | --- |
-| recovery boundary | Receiving decision, source set and exact editions/snapshots, viewpoint, scope, and exclusions. |
+| recovery boundary | Question or decision, source set and exact editions/snapshots, viewpoint, scope, and exclusions. |
 | source/use statement | Per source: locator, role, recovery profile, receiving use, and currentness or reopening condition; combine this with the boundary for one ordinary package. |
 | entries | Local reference, source locator and meaning, difficulty/opportunity, any asserted action/change, any first result/blocker, existing kind or unresolved status, bounded use, and loss. |
 | direct relations | Related subjects, relation, source or evidence basis, truth status, and unresolved condition. |
 | occurrence-evidence return, when needed | The A.3.1.MR or RMP.10 result with its own candidate statuses, rivals, gaps and evidence limits. Include a distinguishing question only when it changes the receiving use, or a held-out result only when obtained. An ordinary account needs no prospective study to fill this row; raw observations are not documentary Method entries. |
 | navigation | Open local sections used only for finding contributions. |
 | downstream subjects | Identified Methods and individually scoped accounts with dependency slices for A.3.1.QM; a proposed-whole account with its identity/relation boundary for B.1.5.CM when needed. |
-| stop and return | Supported result for the receiving decision; any missing source, role, use, comparator, kind, relation, or evidence; any further question the decision requires. |
+| stop and return | What the evidence supports. Any missing source, role, use, comparator, kind, relation or evidence. What else must be established for this use? |
 
 Keep these distinctions in the dossier already being used; they are not a requirement for one file or row per field. A short one-source result can carry the source/use statement in its opening sentence.
 
@@ -202,7 +202,7 @@ Change the example. Now eligibility also requires a valid supplier certificate. 
 
 ### A.3.1.DR:7 - Conformance Checklist
 
-- [ ] The dossier names one receiving decision and an exact documentary source boundary, with each relied-on edition or snapshot recoverable.
+- [ ] The dossier names the question or decision it serves and an exact documentary source boundary, with each relied-on edition or snapshot recoverable.
 - [ ] Each source has a use-changing role, recovery profile, source return, and currentness/reopening condition; the one-source case needs only a compact statement.
 - [ ] Occurrence-evidence recovery remains with A.3.1.MR and conditional RMP.10; returned evidence limits and lower results are preserved.
 - [ ] Source-local recovery stops before cross-source sameness, semantic merging, supplier allocation, or pattern-language design.
@@ -220,7 +220,7 @@ Change the example. Now eligibility also requires a valid supplier certificate. 
 | --- | --- |
 | Six local sections become six ontology kinds. | Call them open navigation and keep each entry's existing kind. |
 | Everything actionable becomes a Method candidate. | Require a reusable way-of-doing account; keep support, capability, evidence, and authority under their direct kinds. |
-| The package is reduced to a procedure. | Recover rationale, framing, intended use, inputs/results, support, evidence, and authority only where they change the receiving decision. |
+| The package is reduced to a procedure. | Recover rationale, framing, intended use, inputs/results, support, evidence, and authority where they could change the answer, its grounds or a decision (§4.1.2). |
 | The whole package is copied for provenance. | Attach a bounded dependency slice to each Method/account and retain a source return to the package edition. |
 | Unknown relation is inferred from adjacency. | Record the relation as unresolved and name any known source or observation that could settle it. |
 
@@ -234,7 +234,7 @@ The cost is explicit kind and relation recovery. Important support, authority, o
 
 A heavyweight package is a publication and practice carrier, not evidence that its visible organization is a Method structure. Preserving unlike kinds lets several useful representations coexist without forcing one-to-one correspondence among Method, Work, subject, description, capability/provider/support, allocation, and cultural structures.
 
-The dossier is open. Its value lies in tracing source contributions to the receiving decision and retaining their dependency slices, not in a fixed number of sections or a universal element taxonomy.
+The dossier is open. Its value lies in tracing a required finding or decision back to the source contributions and retaining their dependency slices, not in a fixed number of sections or a universal element taxonomy.
 
 ### A.3.1.DR:11 - SoTA-Echoing
 

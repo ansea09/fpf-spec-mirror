@@ -6,12 +6,12 @@ section_id: "C.3.A:6"
 section_title: "Conformance checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__007_conformance-checklist-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:6 — Conformance checklist (normative)"
-line_start: 62482
-line_end: 62502
+line_start: 63428
+line_end: 63448
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -36,13 +36,13 @@ keywords:
 | ID | Requirement |
 | --- | --- |
 | **GC-01** | Pin both kind declarations. For a universal claim establish coverage and preservation of the inference (§4.1). For outputs check towards the consumer over the claimed domain (§4.3). Neither declaration check needs an invented candidate. |
-| **GC-02** | For each claim application recover candidate, claim and receiving kinds, signature editions, slice and the §4.2 result. |
-| **GC-03** | Preserve `not-applicable` without judgment, `unknown`, known `false` and the separate disposition. |
-| **GC-04** | Recover RoleMask and any distinct MaskAdapter. For candidate use apply §4.4. |
+| **GC-02** | For each application to a candidate recover candidate, claim and receiving kinds, signature editions, slice and the §4.2 result. |
+| **GC-03** | Keep unresolved applicability distinct from `not-applicable`. Neither yields a judgement. Preserve any admissible judgement, including `unknown` or `false`, and the separate disposition. |
+| **GC-04** | Recover the local use declaration and any required correspondence between declarations. For candidate use apply §4.4. |
 | **GC-05** | For cross-context use apply §4.6, with each required bridge and the target declaration. Route justified effects only to R. |
 | **GC-06** | Keep E-06 distinctions and check `Gamma_time` separately from freshness. |
 | **GC-07** | Preserve one claim, independent lines and per-candidate results in SpanUnion. |
-| **GC-08** | Exclude KindAT from guards. Plans, rows, cards, logs and slices cannot stand in for candidates or Work. |
+| **GC-08** | Exclude KindAT from guards. A plan, row, card, log or slice may itself be a candidate under an appropriate criterion. It cannot stand in for the subject it describes or for actual Work. |
 
 #### C.3.A:6.1 - Proven-equivalent aliases
 

@@ -6,12 +6,12 @@ section_id: "B.5.2.0:13"
 section_title: "Worked Prompt Species"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__015_worked-prompt-species.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:13 — Worked Prompt Species"
-line_start: 55824
-line_end: 55849
+line_start: 56770
+line_end: 56795
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -46,7 +46,7 @@ In a constructed service case, latency rises from 8 ms to 40 ms under the same d
 An opportunity cue may raise an explanatory question about an indicated advantage without a failure. For example, an unexpectedly stable response in one operating range invites rival explanations of that stability. Whether to exploit the opportunity is a separate action choice.
 
 #### B.5.2.0:13.3 - Probe-style prompt
-A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? If the question is instead which available probe is cheapest or most discriminating for the purpose, use C.11. The probe choice does not require an abductive prompt merely to acquire that input form.
+A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? A comparison of costs or discriminating power can stand on its own. For a decision among available probes use C.11. Neither question requires an abductive prompt.
 
 #### B.5.2.0:13.4 - Specialization-sensitive prompt set
 Use a specialization-sensitive species for its explanatory question in §4.1.1. For example, a measured performance contrast can prompt rival explanations tied to a declared task family and budget. Acquiring a specialist Method or competence bundle instead requires the applicable option or alternative-development decision. Retain task family, threshold, budget and cue provenance in whichever receiving use needs them; prompt publication does not select the acquisition.

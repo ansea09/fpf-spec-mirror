@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
-line_start: 94896
-line_end: 96510
+line_start: 95846
+line_end: 97460
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -52,7 +52,7 @@ Reuse a suitable result or method. Where a known way breaks down, try supplying 
 
 The first result can be one sufficiently explained candidate, a recovered applicable Method, or a precise unsolved operation and a worthwhile next question. A connected account can extend that result when several uses need it. This transdisciplinary guidance does not supply missing professional knowledge, instruments, skill or permission, and a conditional construction does not establish empirical effectiveness.
 
-Do not start this development when a qualified existing way already answers the current use. C.38 compares several complete-enough ways for the same result. C.40 develops and examines available material through variations. C.32.MWA supplies an architecture account when the question relates Methods to Work, objects, means, capabilities and development across several structures. If the intended result itself is too unclear to distinguish success from failure, clarify that local question first; a settled ultimate purpose is unnecessary for a sufficiently clear local result.
+Do not start this development when a qualified existing way already answers the current use. Use C.38 when proposals for the same result need a common basis for comparison. They may turn out to describe the same way, or none may qualify. C.40 develops and examines available material through variations. C.32.MWA supplies an architecture account when the question relates Methods to Work, objects, means, capabilities and development across several structures. If the intended result itself is too unclear to distinguish success from failure, clarify that local question first; a settled ultimate purpose is unnecessary for a sufficiently clear local result.
 
 ### C.39:2 - Problem
 
@@ -105,7 +105,7 @@ Search by the change you need. Where is it already a routine result, a useful in
 
 When the source offers a connected proposal, recover what the connection contributes before distributing its ingredients among familiar methods. Start with what someone is trying to make possible, follow the actions and intermediate results, and retain the choices, revisions and conditions that make the whole useful. A remembered term or a known defect can guide a search but should not determine everything extracted. Use B.5.PI when ordinary use has not yet yielded a question, and B.5.RC when the source's construction itself needs recovery. One passage may leave a needed operation unwritten; name that gap without treating the rest of its contribution as absent.
 
-Keep three things distinguishable during this recovery: what the source proposes, what supports the proposal's use under its own conditions, and what the receiving situation additionally needs. A source can supply a useful way to generate or revise a proposal without supplying enough grounds to enact it. Conversely, a limitation in one inference can leave its constructive operations useful. F.0.1 recovers an action-changing source meaning; F.0.2 is needed only when comparing accounts can change the answer. Apply the direct reliance or subject method to a relied-on claim. Do not turn every extraction into a new synthesis, assurance study or framework.
+Keep three things distinguishable during this recovery: what the source proposes, what supports the proposal's use under its own conditions, and what the receiving situation additionally needs. A source can supply a useful way to generate or revise a proposal without supplying enough grounds to enact it. Conversely, a limitation in one inference can leave its constructive operations useful. Use F.0.1 to establish what a source means for the question or action. Use F.0.2 when you need to compare the accounts or derive what follows from them together. Apply the direct reliance or subject method to a relied-on claim. Do not turn every extraction into a new synthesis, assurance study or framework.
 
 Follow the operations on the receiving material, by inspection or a permitted small application. How did the original performer recognise the input, choose a step and interpret the result? At the first missing input, operation, relation or result, ask what the original performer had ready and who supplied it. Could a different input, choice or relationship supply the same contribution here (§5.1)? An inspection can expose a missing step. To establish actual performance, look for evidence from the work itself.
 
@@ -536,13 +536,13 @@ If the sender can only narrow down the task, list each observation under every p
 
 **Can I use a failed attempt to find another list?** Keep prior commitments. Can I meet them alone? Where dropping an option only relaxes the demand, try adding the options I want. Rule out **every** way of supporting them together before concluding one must go.
 
-For a finite proposal remove options while failure persists. When each single removal restores feasibility I have a **minimal conflict**. Any larger proposal containing it fails. Every failure contains such a conflict. Drop at least one member of each known conflict. One omission can serve several. If these are all the minimal conflicts the remainder works. Otherwise try it and look for another conflict on failure. On success try restoring each omission. If an omission costs a choice you need, try another member of that conflict. To keep every option, [change what prevents their combination](https://fpf.tools/B.5.QD.CF:4.3).
+Suppose every feasible offer remains feasible when you remove any option. For a finite proposal remove options while failure persists. When each single removal restores feasibility I have a **minimal conflict**. Any larger proposal containing it fails. Every failure contains such a conflict. Drop at least one member of each known conflict. One omission can serve several. If these are all the minimal conflicts the remainder works. Otherwise try it and look for another conflict on failure. On success try restoring each omission. If an omission costs a choice you need, try another member of that conflict. To keep every option, [change what prevents their combination](https://fpf.tools/B.5.QD.CF:4.3).
 
 **Was each omission necessary?** Restore one omitted option. Does that bring back a conflict? If so, the omission was the only one breaking that conflict. If restoring any one option brings back failure, each must have such a witness among the minimal conflicts. The restored option must occur in every conflict that now fits since the offer worked without it. Conversely, one witness per omission rules out every extension. Try different ways of breaking the conflicts if the parties value the lost choices differently (§5.7).
 
 **Which assumptions could I keep and still [construct a rival explanation](https://fpf.tools/B.5.RR:4.3.2)?** Here each option is to retain one assumption. The demand is to explain the same observations together while giving a different answer to the same question. A conflict tells me which assumptions together prevent that. Which of them came from my way of representing the work?
 
-**Can I replace the arrangement?** For each offer I could make before, find one way to prepare and respond under the replacement that covers the whole offer. This suffices for every part and is necessary when I can promise the whole. Check just the offer required if fixed. If the successor cannot tell which offer was made, find one rule for all the possibilities.
+**Can I replace the arrangement?** For each offer I could make before, find one way to prepare and respond under the replacement that covers the whole offer. Where removing options only relaxes the demand, this also covers each smaller offer. If removing an option changes what people can observe or do, test each affected offer. Covering the whole is necessary when I can promise it. Check just the offer required if fixed. If the successor cannot tell which offer was made, find one rule for all the possibilities.
 
 ###### C.39:4.3.4.15 - What can I no longer change?
 
@@ -922,7 +922,7 @@ At the first step where no path continues, check the assumptions, the evidence a
 
 **When is the transition a step in an order?** Name the elements and the comparison. What exactly would “A precedes B” mean? Under a strict partial order nothing precedes itself and precedence carries through successive comparisons. For a non-strict order such as inclusion, each element relates to itself, comparison carries through, and comparison both ways identifies the same element. If different descriptions pass the comparison both ways, you may have a preorder on descriptions and a partial order on the classes you get by grouping equivalent descriptions.
 
-**Test both directions on the pair in question** (C.29.PO). If neither holds between distinct elements, they are incomparable. Missing information can leave the comparison undecided. To call two elements adjacent, establish that they are distinct and comparable, then rule out any element strictly between them. You can switch to another branch without going up or down. If following the arrows brings you back to your starting point, what do the arrows represent? Are you following the order of occurrences or a relation among the things involved in them? Identify distinct occurrences before ordering them (§5.13).
+**Test both directions on the pair in question** (C.29.PO). If neither holds between distinct elements, they are incomparable. Missing information can leave the comparison undecided. To call two elements adjacent, establish that one strictly precedes the other, then rule out any element strictly between them. You can switch to another branch without going up or down. If following the arrows brings you back to your starting point, what do the arrows represent? Are you following the order of occurrences or a relation among the things involved in them? Identify distinct occurrences before ordering them (§5.13).
 
 **Which guarantees survive a change in how I observe?** Replacing my notes, measurements or way of reading can preserve every fact I could always establish yet cost me a choice.
 
@@ -1123,7 +1123,7 @@ A pair of conflicting readings can expose a gap. For a claim of full coverage, a
 
 **Which constituent operation needs further work?**
 
-Start from the decision about the Method as a whole. What must the organized operations accomplish for that decision? If one supplies an input to another, establish the condition the receiving operation relies on. The whole may instead require independently obtained judgements, a permitted ordering, a choice of alternatives or a shared condition. An established bound can already settle the decision even while the exact value or the way of obtaining it remains unknown.
+What do you need to establish or decide about the Method as a whole? What must the operations accomplish together for that purpose? If one supplies an input to another, establish the condition the receiving operation relies on. The whole may instead require independently obtained judgements, a permitted ordering, a choice of alternatives or a shared condition. An established bound can already settle the decision even while the exact value or the way of obtaining it remains unknown.
 
 **What would be worth developing together?** Work back from the required result. At each step assume you can supply the missing input, permission or operation. Carry the proposal forward. Could you finish if you had all these contributions together, in time and within budget? Supplying any one alone can leave the result out of reach.
 
@@ -1137,7 +1137,7 @@ To explain a composite Method, identify the repeatable action of the whole and t
 
 To compare two models of a Method, name the question both must answer. What ways of carrying out the Method does the proposed model allow? Show that at least one is possible and that each satisfies the earlier model's assertions when read in its terms. A strict refinement also rules out an answer the earlier model allowed. Explaining the parts can leave the allowed answers unchanged. B.5.MR:4.1–4.2 gives the comparison for other modeled entities and inquiries.
 
-Compare further inquiry with acting on the current answer, narrowing the aim or stopping. Include the effort and displaced work. Set a question aside for this decision if none of its answers could change it, even in combination with other findings you could obtain in time.
+Carry out required checks. Before seeking more information, compare the likely gain with using what you already know, narrowing the aim where allowed or stopping. Include delay, effort and displaced work. For a particular decision, set aside an optional question if no answer could affect the choice or its required grounds, even in combination with other findings obtainable in time. Keep what you still need for a separate explanation or later check.
 
 #### C.39:4.5 - Explain the way for the use that must follow
 
@@ -1524,7 +1524,7 @@ The reader obtains a usable next action before qualification or comparison has a
 ### C.39:10 - Architectural Rationale
 Construction, explanation and change can concern the same obtaining way at different moments. The content needed to use or adapt it belongs with that way; a separate publication role is unnecessary. The conditional branches in section 4 preserve a small sufficient answer while supporting connected use when the missing relation requires more development. A complete lifecycle for an organization's method repertoire, or an architecture of its performance and support, remains a different question.
 
-Unknown-way search and same-result comparison can finish at different points. One explained way or a decisive missing contribution can answer this question, while C.38 needs materially different complete-enough ways on a shared basis. Joining them would make sufficient one-way results harder to recognize.
+Unknown-way search and same-result comparison can finish at different points. One explained way or a decisive missing contribution can answer this question, while C.38 establishes what the proposed ways would deliver on a shared basis. They may coincide or all fall short. Joining them would make sufficient one-way results harder to recognize.
 
 Material development also has a different immediate operation. C.40 can begin with a known editing or generation action and return an examined variation. It uses this Method only when an obtaining operation is missing. Neither relation imposes a universal order of search stages.
 

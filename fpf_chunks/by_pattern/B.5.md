@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
-line_start: 51087
-line_end: 51564
+line_start: 52031
+line_end: 52508
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -237,7 +237,7 @@ Use the explanation to test the formulation: does the result answer the intended
 
 Return the result at its supported scope. If a premise fails, [trace it back to the choices it informed](https://fpf.tools/RMP.8:4.3). Would a different reading of the records suffice, or would the investigators have had to observe something else? What could the recipient still conclude or do on either reading? A decision can stand while its explanation is still in doubt.
 
-Carry out any commissioned work still due (§4.1). Finding an adequate explanation can settle the question even when we still owe an independent test. Choose further inquiry only for a question whose possible answers could change understanding or action and whose investigation is worthwhile under the available conditions. Account for the effort of learning, obtaining, explaining, checking and maintaining the result as well as calculation cost.
+Carry out any commissioned work still due (§4.1). Finding an adequate explanation can settle the question even when we still owe an independent test. Choose optional further inquiry only for a question whose possible answers could change understanding or action and whose investigation is worthwhile under the available conditions. Account for the effort of learning, obtaining, explaining, checking and maintaining the result as well as calculation cost.
 
 When the result exposes a limitation, identify what must change:
 
@@ -258,7 +258,7 @@ Allocate question formation, calculation, conjecture, proof, criticism and expla
 
 Use [A.15.9][fpf-a15-9-ref] for a result from another practice. Establish what the result already settles. When requesting more, say what is given, what you need and how you will use it. Ask how a proposed formalization answers the working question.
 
-**Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Check who was assigned each contribution against what they actually did on that occasion (A.15.1). An acceptable result can leave the source of an inference unknown (§5.4).
+**Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Compare the contribution requested of each participant with what they did on that occasion (A.15.1). If you need to establish that the work was performed under a particular assignment, use F.6 after identifying the work. An acceptable result can leave the source of an inference unknown (§5.4).
 
 Whose capability are we assessing? At the scale the commission specifies, derive the capability from the later work. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? If several ways of providing the result would satisfy the commission, determine which could have produced the evidence you have. What would distinguish them? To assess independent judgement, leave the choice open under the permitted assistance. Examine the first attempt before a hint supplies the question or the operation (§§5.1–2, 5.4, [HCD.12 §4.2](https://fpf.tools/HCD.12:4.2)).
 
@@ -390,7 +390,7 @@ The data documentation also describes a stable participant identifier, making a 
 
 For this correction, the identifier must track the participant for the relevant period, and the receiving leader must be permitted to see the resulting information. Those are questions for the data owner and the arrangement. If the owner is unavailable today, the analyst can inspect the transformation and prepare a proposed change; that work supplies neither the missing qualification nor permission.
 
-Suppose the owner might be available. The analyst can request help now. A qualified reply establishing both conditions could let the analyst use the revised report. If the same silence could mean either that the owner is away or that the identifiers fail the check, the analyst cannot rely on the identifiers in either event on that evidence alone (§4.1.2).
+Suppose the owner might be available. The analyst can request help now. A qualified reply establishing both conditions could let the analyst use the revised grouping. What else must the leader know to identify everyone to contact? If the same silence could mean either that the owner is away or that the identifiers fail the check, the analyst cannot rely on the identifiers in either event on that evidence alone (§4.1.2).
 
 A qualified manual source may support today's contact decision, or the dependent decision may have to wait. The total attendance count can remain usable if it is all the recipient needs and its conditions hold.
 
@@ -416,7 +416,7 @@ If the supplied panel does not fit, the next contribution is a compatible panel,
 
 #### B.5:5.11 - What can a successor recover?
 
-A fitter asks which pump to disconnect. Its unique designation “P” can settle that question. At another installation a successor needs the mass of liquid delivered to the user. Here is how the first engineer might explain the discovery (§4.3).
+A fitter asks which pump the instruction to disconnect “P” refers to. A unique, current designation “P” on the pump can settle that question. At another installation a successor needs the mass of liquid delivered to the user. Here is how the first engineer might explain the discovery (§4.3).
 
 “My meter gave the mass discharged by P. Could the unit deliver different amounts with that same reading? Where could liquid go between this meter and the customer’s outlet? I followed the installed pipe and found a branch. With the valves in their operating positions it carried some liquid back to the pump. I checked the rest of the run. There was no other inlet or outlet and the amount in the pipes stayed constant.”
 
@@ -445,7 +445,7 @@ Easy-to-produce outputs can dominate attention. Recover the intended epistemic o
 
 | Recognizable failure | Repair |
 | --- | --- |
-| Repeatedly improve the fit of a model that omits the intended quantity. | Test the representation against a small action-changing counterexample; recover the missing distinction or qualify a sufficient bound. |
+| Repeatedly improve the fit of a model that omits the intended quantity. | Look for cases the model treats alike that require different answers. Recover the missing distinction or qualify a sufficient bound. |
 | Treat exploratory regularities as if they were independently predicted and tested. | Preserve their origin and use a design and inference that account for the selection and dependence. |
 | Produce an argument whose receiver cannot identify what the crucial step establishes. | Work backward from the needed conclusion and recover the decisive transition and its premises. If a premise changes, follow its effect through the argument. |
 | Demand a useful future branch before supplying any way to discover one. | Examine available material, recover a subject relation and derive a consequence or revealing contrast through §4.1.2; appraise further inquiry on the basis obtained. |
@@ -477,7 +477,7 @@ Question formation belongs here because the result of one reasoning contribution
 
 Section 4.1.2 connects exploration, model building and appraisal of inquiry. Use an encounter to identify a distinction missing from a first account. Derive what would change if it mattered. Choose the next inquiry by what the practitioner could establish about that difference.
 
-**What does exploring an intended use contribute?** In NASA's engineering process, working through a concept of operations can expose interactions that the initial expectations missed. Agreement on the resulting expectations is a distinct step. The design study by Parsons and Shukla documents how visualization designers developed new questions while exploring possible solutions. In §4.1, use this freedom where framing the question belongs to the inquiry. For a specified result, take a proposed change to the party authorized under the commission to adopt it. The existing aim governs until the applicable terms change it. Exploring a use can generate a new question. The commission determines who can adopt it. [NASA Systems Engineering Handbook, §§4.1.1.2.4 and 4.1.1.2.8–9](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/). [Parsons and Shukla, §§4–6](https://arxiv.org/html/2508.07058v1).
+**What does exploring an intended use contribute?** In NASA's engineering process, working through a concept of operations can expose interactions that the initial expectations missed. Agreement on the resulting expectations is a distinct step. The design study by Parsons and Shukla documents how visualization designers developed new questions while exploring possible solutions. In §4.1, use this freedom where framing the question belongs to the inquiry. For a specified result, take a proposed change to the party authorized under the commission to adopt it. The existing aim governs until the applicable terms change it. [NASA Systems Engineering Handbook, §§4.1.1.2.4 and 4.1.1.2.8–9](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/). [Parsons and Shukla, §§4–6](https://arxiv.org/html/2508.07058v1).
 
 Reopen these choices when a better method at comparable effort changes the attainable result, a receiving use needs a different explanation or criticism regime, or changed tools alter the useful division of contributions.
 

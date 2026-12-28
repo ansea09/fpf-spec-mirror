@@ -6,18 +6,19 @@ section_id: "F.10:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:5 — Archetypal grounding"
-line_start: 147617
-line_end: 147652
+line_start: 148567
+line_end: 148602
 dependencies:
   - "A.10"
   - "A.15.1"
   - "A.2.4"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "C.28"
   - "C.29"
@@ -55,7 +56,7 @@ For the agreed clause, report `ClauseStatus=Satisfied` for July if the status ru
 
 If the comparison relies on a semantic correspondence between the monitoring and service-management senses, test the F.9 Bridge and the bounded use. If the evaluation draws on the `Measured` status itself, use `StatusInterpretationRelation` to check whether the rule admits that status for the clause question. The measurement, evidence status, bridge, interpretation, evaluation work/result, clause status, dashboard display, gate, assurance, and release decision remain distinct.
 
-For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If those hours coincided the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
+For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If the outages overlapped even for part of the hour, the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
 
 #### F.10:5.2 - Approved method description
 

@@ -6,12 +6,12 @@ section_id: "A.6.A:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:intro — Intro"
-line_start: 25427
-line_end: 25470
+line_start: 26177
+line_end: 26220
 dependencies:
   - "A.15"
   - "A.16"
@@ -77,7 +77,7 @@ This recovery lets ecological psychology, phenomenology, active inference, contr
 **C.16.Q** for evaluative-language repair; **C.2.2a, A.16, A.16.1, A.16.2, and B.4.1** for language-state chart positions, articulation and closure coordination, admissible moves, early cue classification, next-use docking, and admissible retreat when a published recovery result must be reopened; use **A.16.0** only when lineage, branch, loss, or an actual responsibility-handoff history itself must be published as an explicit trajectory account; **B.5.2.0** when the recovered result is an explanatory question or candidate inquiry; **C.2.LS, C.2.4, C.2.5, C.2.6, and C.2.7** for articulation and closure readings, source and use claims, and representation-factor readings referenced but not governed here; **A.10** and **B.3** for evidence and assurance; **B.4** and **B.5** for anomaly-driven cycles; **E.17.0** for viewpoint reference resolution and independent view conformance, and **E.17** for publication; **F.9** for Bridges and bounded-use claims; **F.9.1** for optional stance notes about those claims; **C.3.3** for kind-bridge repair when endpoint kind mismatches appear.
 
 **E.10.ARCH relation.**
-A.6.A supplies the wording-recovery method when an `E.10` or `E.10.ARCH` use leaves an affordance-like or action-first phrase ambiguous. Recover the claim or question and then its direct governor. Evaluative content goes to `C.16.Q`; ability, Method, Work, duty, evidence, assurance, gate and decision claims use their own patterns. Keep a recovery note only when a later reader needs the interpretation or its grounds.
+A.6.A supplies the wording-recovery method when an `E.10` or `E.10.ARCH` use leaves an affordance-like or action-first phrase ambiguous. Recover the claim or question and then its direct governor. Use `C.16.Q` for unresolved evaluative wording; ability, Method, Work, duty, evidence, assurance, gate and decision claims use their own patterns. Keep a recovery note only when a later reader needs the interpretation or its grounds.
 
 **Non-goal.**
 This pattern does **not** assert that physical affordances, interface affordances, social affordances, epistemic probe moves, articulation-closure moves, latent policy cues, and control opportunities are one concept.
@@ -86,7 +86,7 @@ Its job is to publish a treatment of action-first language across those traditio
 
 The recovered meaning selects the next pattern:
 
-* where the repaired statement is primarily **evaluative**, use **C.16.Q**;
+* where the intended **evaluation** is clear, apply its criterion. For any remaining ambiguity about what is being judged or in what sense, use **C.16.Q**;
 * where it is primarily about **general capability**, capability wording, method wording, or method-description wording, use **A.6.F**, A.2.2 qualified holder capability, `U.Method`, or `MethodDescription` according to the claim being made;
 * for duties apply **A.2.8**, for permissions **A.2.8.PER** and for admission the applicable entry rule. Use **A.6.B** to classify boundary claims, taking a generic prescription from its normative source.
 * where it concerns intended work, use A.15.2 for the WorkPlan; where it deliberately asserts a particular dated Work occurrence, use A.13 and independent A.15.1 admission. Keep the Method, its description, plan and Work distinct. Ordinary practitioner action does not require invented formal identities.

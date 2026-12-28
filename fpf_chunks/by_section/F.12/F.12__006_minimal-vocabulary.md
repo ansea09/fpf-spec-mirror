@@ -6,15 +6,17 @@ section_id: "F.12:5"
 section_title: "Minimal vocabulary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__006_minimal-vocabulary.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:5 — Minimal vocabulary"
-line_start: 148057
-line_end: 148071
+line_start: 149007
+line_end: 149021
 dependencies:
   - "A.10"
   - "A.15.1"
+  - "A.17"
+  - "A.18"
   - "A.2.3"
   - "A.3.2"
   - "A.6.1"
@@ -51,7 +53,7 @@ keywords:
 
 * **Promise-content claim** — the exact `U.PromiseContent` under A.2.3, including its subject, scope, target, and conditions.
 * **Delivery Work** — what the provider actually did, as a dated `U.Work` occurrence or a defined population of occurrences. A case can be eligible even when there is no such occurrence.
-* **Observation** — the actual observation occurrence and its result under C.2 and C.16.
+* **Observation** — what the observer did and the result obtained. Identify the work under A.15.1 when its occurrence matters. For a measurement, distinguish the work from the result (C.16 §§5.3–5.5).
 * **Measured value** — a value for a named characteristic on an explicit scale and unit.
 * **Window** — the time, batch, episode, phase, or other bounded evaluation interval under F.10.
 * **Evaluation Work** — the dated Work in which a System enacts the evaluation Method over the selected facts and states; identify it when the evaluation account or receiving use consumes that performance history.

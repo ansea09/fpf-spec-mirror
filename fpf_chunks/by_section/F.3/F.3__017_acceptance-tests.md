@@ -6,12 +6,12 @@ section_id: "F.3:16"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__017_acceptance-tests.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:16 — Acceptance tests"
-line_start: 144761
-line_end: 144779
+line_start: 145711
+line_end: 145729
 dependencies:
   - "A.11"
   - "A.7"
@@ -46,7 +46,7 @@ keywords:
 #### F.3:16.2 - Regression
 
 * **RSCR-F3-E01 (merge soundness).** Every merge has source-grounded support for the same relevant meaning and preserves the receiving conclusions.
-* **RSCR-F3-E02 (split necessity).** Every split cites an argument, entailment, temporal, or counterexample difference.
+* **RSCR-F3-E02 (split necessity).** Every split shows how a difference in meaning affects the required arguments, what follows or the interpretation of time.
 * **RSCR-F3-E03 (edition honesty).** Changed editions are not silently absorbed into an old claim.
 * **RSCR-F3-E04 (label stability).** Label changes do not change the claim unnoticed.
 * **RSCR-F3-E05 (downstream continuity).** After a split or merge, direct citations and any F.17 cells remain unambiguous; no silent aliasing occurs.

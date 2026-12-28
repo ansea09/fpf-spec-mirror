@@ -6,12 +6,12 @@ section_id: "B.5.TC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:12 — Relations"
-line_start: 54761
-line_end: 54768
+line_start: 55707
+line_end: 55714
 dependencies:
   - "B.5.RA"
   - "B.5.RR"

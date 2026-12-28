@@ -6,12 +6,12 @@ section_id: "G.12:11"
 section_title: "Worked Micro-examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__013_worked-micro-examples.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:11 — Worked Micro-examples"
-line_start: 159242
-line_end: 159247
+line_start: 160192
+line_end: 160197
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -51,7 +51,7 @@ keywords:
 
 ### G.12:11 — Worked Micro-examples
 
-**Decision-making dashboard.** Can a dashboard showing 60% adoption among respondents settle whether at least half of all eligible units adopted the practice? The portfolio owner needs a conclusion about the eligible population. Recover how many units replied, how many were eligible and which period the row covers. Use an established C.21 result for that population. Apply §4.2, Stage B. Suppose ten of twenty eligible units reply, six reporting adoption and four reporting non-adoption. Taking these reports as accurate, any total from six to sixteen adopters fits them. Four or more adopters among the ten nonrespondents would bring the total to at least ten. If separate records confirm adoption by four distinct nonrespondents in the same period, the half-population threshold is met even though the exact total remains open.
+**Decision-making dashboard.** Can a dashboard showing 60% adoption among respondents settle whether at least half of all eligible units adopted the practice? The portfolio owner needs a conclusion about the eligible population. Recover how many units replied, how many were eligible and which period the row covers. Use a sufficient C.21 result for the whole population if available. Otherwise check what follows from the respondents’ result (§4.2, Stage B). Suppose ten of twenty eligible units reply, six reporting adoption and four reporting non-adoption. If the reports are accurate and there are no other constraints, any total from six to sixteen adopters fits them. Four or more adopters among the ten nonrespondents would bring the total to at least ten. If separate records confirm adoption by four distinct nonrespondents in the same period, the half-population threshold is met even though the exact total remains open.
 
-**Evolutionary architecture dashboard.** Did a greater share of tested claims replicate this quarter? C.21 counts distinct claims under its stated protocol. Two teams testing one claim can add two attempts but only one claim to the denominator. Six of last quarter’s ten claims were confirmed. Confirmations arrive for two distinct claims among the remaining four. If both qualify within the original window, update that cohort’s result to 8/10. If both fall outside it, retain 6/10 for that window and report 8/10 at the later cutoff. To compare quarters, identify this quarter’s claims and give both cohorts comparable time for confirmation under the same rules. For a question about success per attempt, count attempts under a separate measure. The series orders results by their declared windows. E.24.PUB governs making it available.
+**Evolutionary architecture dashboard.** Did a greater share of tested claims replicate this quarter? C.21 counts distinct claims under its stated protocol. Two teams testing one claim can add two attempts but only one claim to the denominator. Six of last quarter’s ten claims were confirmed. Confirmations arrive for two distinct claims among the remaining four. Which date does the protocol use, the replication or receipt of its report? Count each newly qualifying claim once in the appropriate window. If both qualify within the original window, update that cohort’s result to 8/10. If both first qualify later, retain 6/10 for the original window and report 8/10 at the later cutoff, assuming the other results stand. To compare quarters, identify this quarter’s claims and give both cohorts comparable time for confirmation under the same rules. For a question about success per attempt, count attempts under a separate measure. The series orders results by their declared windows. E.24.PUB governs making it available.
 

@@ -6,12 +6,12 @@ section_id: "A.19.USCM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__012_rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:10 — Rationale"
-line_start: 43000
-line_end: 43005
+line_start: 43861
+line_end: 43866
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

@@ -6,12 +6,12 @@ section_id: "B.5.MPC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 52428
-line_end: 52440
+line_start: 53372
+line_end: 53384
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -45,6 +45,6 @@ keywords:
 | Repair the drawing while leaving the arrangement unchanged | An odd-cycle edge is deleted from the contact graph but the gears remain meshed. | Change the contact or revise the contact rule with its physical basis, then reconstruct the graph consequence. |
 | Count reservations as occupants | Three cards outside the free pool are reported as three visitors inside during handover. | Retain Reserved and Awaiting-return states, or report the resulting occupancy bound. |
 | Preserve local rules while duplicating a shared resource | Each entrance has its own three-card stock and both are used for one room. | Use one total stock or a partition of it; transfer existing free cards when balancing entrances. |
-| Traverse every contribution before using a sufficient result | A proof excludes a design, yet simulation and implementation continue as compulsory stages. | Return the proved physical obstruction under its assumptions and choose a revised design question. |
+| Traverse every contribution before using a sufficient result | A proof excludes a design, yet simulation and implementation continue as compulsory stages. | Return the proved physical obstruction under its assumptions. Revise the design question if the work calls for another option. |
 | Ask a contributor for an unexplained answer | The receiver gets a count, proof or program whose needed meaning cannot be recovered. | Request the interpretation, decisive argument or operating condition required by the next use. |
 

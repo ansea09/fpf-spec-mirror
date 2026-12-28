@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.DC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
-line_start: 105069
-line_end: 105323
+line_start: 106019
+line_end: 106273
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -64,13 +64,13 @@ Name the subject of the proposed change and configuration, receiving Work or use
 
 Recover the actual starting configuration `S0`: relevant capability, access, support, Work, interfaces, resources, and current readings. Mark unknowns. A job title, organization chart, tool inventory or source publication may supply relevant information, but its presence alone does not establish the needed baseline.
 
-Use `C.40.OC` for the characteristic meanings, scales, current/intended/protected/unknown readings, and evidence window needed by the inquiry. Characterize only what could change the direction or its qualification; do not commission a complete diagnosis by default.
+Use `C.40.OC` for the characteristic meanings, scales, current/intended/protected/unknown readings, and evidence window needed by the inquiry. Include the required findings. Beyond them, characterize what could change a direction or the grounds for proposing it. A complete diagnosis may be unnecessary.
 
 #### C.40.DC:4.2 - Turn a label into a complete contribution
 
 Take the proposed change into the later work. When would the performer start, what would they have to recognise and do, and what could the recipient first use? When could they stop, and when should they choose another way? For a proposal to learn or use a pattern, find the answers in the complete current text. Cite it and retain the conditions that matter to this work, including the grounds for relying on the result.
 
-If the receiving claim depends on a Method or MethodDescription, preserve its established relation under [A.3.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) and [A.3.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). A pattern is a MethodDescription only after A.3.2 establishes an already admitted Method as its EntityOfConcern and at least one substantive claim about that Method as a way of doing. Otherwise use its content as pattern guidance and leave that stronger relation unasserted. In neither case does reading or publishing the description establish the subject's capability.
+If the receiving claim depends on a Method or MethodDescription, preserve its established relation under [A.3.1](https://fpf.tools/A.3.1) and [A.3.2](https://fpf.tools/A.3.2). A pattern is a MethodDescription only after A.3.2 establishes an already admitted Method as its EntityOfConcern and at least one substantive claim about that Method as a way of doing. Otherwise use its content as pattern guidance and leave that stronger relation unasserted. In neither case does reading or publishing the description establish the subject's capability.
 
 **What needs to be learned?** Recover the decisions from the first occasion to act up to the use of the result. Who noticed the occasion? Who decided which difference mattered? Who obtained and judged the evidence? Even the choice of what to put before the performer can settle one of those questions.
 
@@ -120,7 +120,7 @@ Keep the proposal conditional where a premise is unknown. Seek the missing answe
 
 #### C.40.DC:4.5 - Preserve the complete finite-comparison basis
 
-When making a finite contribution comparison, use [C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). Compare actual or relied-on `S0`, finite `Delta`, and realizable candidate `S1` under one system boundary, receiving decision, horizon, scenarios, constraints, interactions, transition basis, uncertainty, and evidence window.
+When making a finite contribution comparison, use [C.11.CRC](https://fpf.tools/C.11.CRC:4). Compare actual or relied-on `S0`, finite `Delta`, and proposed configuration `S1` (conditionally if feasibility is open) under one system boundary, receiving decision, horizon, scenarios, constraints, interactions, transition basis, uncertainty, and evidence window.
 
 Keep four coordinate families visible: useful results; consumed resources; consequences for affected Systems and the distribution of gains and burdens; and protected conditions. Retain each characteristic's scale and polarity. Do not hide one family in another or average incompatible scales.
 
@@ -258,7 +258,7 @@ The contribution and its support determine what the proposal changes. Holding on
 
 **Whose choice does the support carry?** We **adopt** the possibility that people arrange external reminders for their own intentions ([Gilbert and colleagues, *Outsourcing Memory to External Tools*](https://link.springer.com/article/10.3758/s13423-022-02139-4)). That evidence concerns remembering to act. In §4.2 we extend the inquiry to who selected the comparison. Trace the source of the selection before deciding whether to teach someone to make it, restore their access to it or keep a specialist involved (§5.1). This can require evidence from a much earlier occasion. When that evidence is missing, a new attempt addresses present capability.
 
-**What does the change cost as a whole?** We **adopt** the distinction between testing an idea and selecting it for development from [ISO 56007:2023, §4.1](https://www.iso.org/standard/75068.html) in §4.6. To compare ways of delivering the same result, we **adapt** [C.32.MWA.PP §4.5](https://fpf.tools/C.32.MWA.PP:4.5) and [C.11.CRC §4.2](https://fpf.tools/C.11.CRC:4.2). Reconstruct the whole arrangement, including the transition, starting each step with what its predecessor has actually left available (§§4.3–4.5). If a user also needs to develop a capability, keep the additional result explicit. Comparing delivery alone can reverse the choice.
+**What does the change cost as a whole?** We **adopt** the distinction between testing an idea and selecting it for development from [ISO 56007:2023, §4.1](https://www.iso.org/standard/75068.html) in §4.6. To compare ways of delivering the same result, we **adapt** [C.32.MWA.PP §4.5](https://fpf.tools/C.32.MWA.PP:4.5) and [C.11.CRC §4, steps 6–8](https://fpf.tools/C.11.CRC:4), with [C.11.CRC §4.2](https://fpf.tools/C.11.CRC:4.2) for bounds on gains. Reconstruct the whole arrangement, including the transition, starting each step with what its predecessor has actually left available (§§4.3–4.5). If a user also needs to develop a capability, keep the additional result explicit. Comparing delivery alone can reverse the choice.
 
 **Trade-off, limits, and reopen.** Recovering the contribution and support takes work; compare that burden with using an adequate existing direction or obtaining the fuller implementation detail needed by the receiving use. The constructed cases demonstrate distinctions, not comparative effectiveness. Reopen the affected move if current holder or configuration practice preserves the contribution, complete consequences, and necessary support with less burden; if a relied-on comparison or source changes; or if a real use reveals a consequential omitted interaction or transition.
 

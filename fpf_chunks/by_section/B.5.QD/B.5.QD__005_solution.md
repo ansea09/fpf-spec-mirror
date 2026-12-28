@@ -6,12 +6,12 @@ section_id: "B.5.QD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:4 — Solution"
-line_start: 54803
-line_end: 54945
+line_start: 55749
+line_end: 55891
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -47,7 +47,7 @@ If an inference lacks a step, ask for it. If an operation succeeds, where else w
 
 **What choice could have escaped every check?** Compare what practitioners can vary in their work with what the method lets them vary. Start where one practice can change a contribution the other takes as given. Who decided to hold it fixed?
 
-* **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, where would the two accounts call for different action? Can you still make an observation there?
+* **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, what would the two accounts explain or predict differently? Would that affect an answer or action? Can you still observe the difference?
 * **Looking for another way to build something?** What does every available alteration preserve? Try changing that feature directly under the actual requirements. If you succeed, find the operation that imposed the restriction. Could you replace it? A feature shared by the examples might vary in the very next proposal. Check the generating rules.
 
 **Can a hidden change reveal a missing operation?** Suppose the reports give totals for specified groups of quantities. For each quantity introduce one unknown change. Set the sum of changes within each reported group to zero. To investigate a particular missing total over unrestricted real quantities, set the sum over its group to one. Solve these simultaneous linear equations. Any change affecting that total could be scaled to give one, so inconsistency rules out all such changes under these assumptions. With restrictions on values, seek a nonzero difference allowed by the restrictions. Two possible arrangements with identical reports and different required totals establish that the reports cannot settle the question.
@@ -77,7 +77,7 @@ Take two methods, each known to serve its own task. The first cannot do the seco
 * **Matching.** If eligibility means that method and task carry the same label, the answer must be no. Each successful pair shares a label. The two pairs must carry different labels since the first method cannot do the second job.
 * **Ranking.** If eligibility means reaching a minimum rating for each task on one common scale, the answer must be yes. The second method reaches a minimum the first misses, so it also clears the minimum for the first task.
 
-Look for the missing answer in the work. A failure to find a method tells us little if the selection rule itself excluded it. A change of deadline can change eligibility. To refute a single ranking, find two tasks that require opposite strict rankings of the same methods. To refute matching, find a shared task and a task on which those methods differ. Either result can leave other rules in contention. To test a proposed ranking, distinguish [three tasks](https://fpf.tools/B.5.QD:5). For the first task, exclude some impossible candidates while retaining every feasible one. A complete decision must classify each candidate correctly. When there are impossible candidates it also supplies the first result if it finishes in time. Tighten the deadline for the preliminary check. Can a faster test now do something the complete procedure cannot? If combining the tests, allow for the time spent on both when the first excludes nothing.
+Look for the missing answer in the work. A failure to find a method tells us little if the selection rule itself excluded it. A change of deadline can change eligibility. To refute a single ranking, find two tasks that require opposite strict rankings of the same methods. To refute matching, find a shared task and a task on which those methods differ. Either result can leave other rules in contention. Compare [three tasks](https://fpf.tools/B.5.QD:5). At review, screen out some impossible candidates while retaining every feasible one, or decide every case correctly. Suppose there are impossible candidates and the complete procedure finishes in time for review. It can do both jobs. Now require the screen earlier. If only the quick test can perform that screen correctly by the earlier deadline and only the complete procedure can decide every case, the two tasks require opposite rankings. If combining the tests, allow for the time spent on both when the first excludes nothing.
 
 ##### B.5.QD:4.2.1 - Which substitution should we investigate?
 
@@ -152,7 +152,7 @@ Use a general argument directly when it settles the issue. One counterexample ca
 
 #### B.5.QD:4.5 - Choose an attainable inquiry
 
-Which answer would change how you proceed? A bound, conditional result, witness or lemma may suffice. Weigh its contribution to the larger question against the cost of obtaining it, including any learning or help (C.11.DUA).
+Which answer would settle an outstanding question or change how you proceed? A bound, conditional result, witness or lemma may suffice. Weigh its contribution to the larger question against the cost of obtaining it, including any learning or help (C.11.DUA).
 
 A question can open other inquiries before its eventual use is known. E.10.INT distinguishes this interest from novelty and local scores. [C.40 §4.6](https://fpf.tools/C.40:4.6) develops tasks and solutions together. Keep promising alternatives.
 

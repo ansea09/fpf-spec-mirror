@@ -6,12 +6,12 @@ section_id: "C.2.LS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:4 — Solution"
-line_start: 59414
-line_end: 59455
+line_start: 60360
+line_end: 60401
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -79,7 +79,7 @@ Can a reviewer find the assessed edition, scope, facet selection, readings, any 
 #### C.2.LS:4.3 - Composite readings
 Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what each explanation requires, then identify which requirements conflict with the observations. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
 
-**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? With the recipient’s other information fixed, could two inputs give the same report but call for different decisions now ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10))? If so, look for the distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))?
+**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? With the recipient’s other information fixed, could two inputs give the same report but call for different findings or decisions now ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10))? If so, look for the distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))?
 
 #### C.2.LS:4.4 - Corridor map note
 For a map of the related language-state patterns, see `C.2.2a:15`.

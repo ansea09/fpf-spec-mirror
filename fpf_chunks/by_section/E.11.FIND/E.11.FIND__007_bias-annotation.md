@@ -6,12 +6,12 @@ section_id: "E.11.FIND:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:6 — Bias-Annotation"
-line_start: 126663
-line_end: 126666
+line_start: 127613
+line_end: 127616
 dependencies:
   - "B.5.PI"
   - "E.11"

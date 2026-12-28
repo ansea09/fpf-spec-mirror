@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.ASV.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
-line_start: 82425
-line_end: 83388
+line_start: 83375
+line_end: 84338
 dependencies:
   - "A.1"
   - "A.10"
@@ -113,7 +113,7 @@ The problem includes these misreadings:
 | View usefulness vs view overread | Views make architecture discussable, but a useful description episteme, diagram, or publication form can be mistaken for architecture, selected structure, view membership, proof, or decision. |
 | Structure kind vs viewpoint | A structure kind classifies selected structure; one viewpoint episteme states the rules under which the same candidate episteme is a view. They often appear together but are not the same object. |
 | TEVB template reuse vs architecture-specific structure | E.17.2 distinguishes four useful authoring positions but supplies no current family or viewpoint references. Only a materialized project-local family declaration supplies that family's reusable `U.ViewpointRef` members; architecture-specific structure kinds are defined beside them and alter neither the resolved P editions nor declaration membership. |
-| Small triage vs full view record | Many cases need only the structure kind under consideration and next architecture use; the full description-plus-conformance record is justified only when it changes action. |
+| Small triage vs full view record | Naming the kind of structure and its intended use can suffice. Give the full description and grounds for conformance when the use requires them (§1). |
 | Multi-view correspondence vs single-view shortcut | Architecture work often needs relations among functional, flow, control, module, information, work, evidence, scale, and placement views; one favored diagram cannot carry all claims. |
 | Hidden structure vs practical compression | A useful view can omit structure; an omission becomes a problem when the intended use needs the omitted distinction. |
 
@@ -501,11 +501,11 @@ The note gives a first architecture move: find the loss-control structure, contr
 
 #### C.30.ASV:4.5a - Select structures for a Method and its uses
 
-Use this profile when “the architecture of the method” is too vague to decide what can change, what must remain compatible, or what a drawing leaves out. Start from one identified Method and the decision at hand. A.3.1 supplies that non-agentive holon's identity; C.30 relates a holon to a selected A.22 structure when its architecture predicate obtains. For several independently usable Methods, retain that plurality until an encompassing Method is established. A useful account of their connections can remain ordinary prose.
+Use this profile when “the architecture of the method” is too vague to decide what can change, what must remain compatible, or what a drawing leaves out. Start from one identified Method and what you need to establish or decide. A.3.1 supplies that non-agentive holon's identity; C.30 relates a holon to a selected A.22 structure when its architecture predicate obtains. For several independently usable Methods, retain that plurality until an encompassing Method is established. A useful account of their connections can remain ordinary prose.
 
-Start with the Method concern and intended effect or preserved condition under A.3.1:4.1 and :4.4. They explain what future enactments are for. A proposed receiving use, an actual use of a result, a statement in a description and a binding in a declaration answer different questions; state the one needed by the architecture decision. E.10:0.2c.7–7a helps when result, purpose or work-product wording hides that choice.
+Start with the Method concern and intended effect or preserved condition under A.3.1:4.1 and :4.4. They explain what future enactments are for. A proposed receiving use, an actual use of a result, a statement in a description and a binding in a declaration answer different questions. State which one matters here. E.10:0.2c.7–7a helps when result, purpose or work-product wording hides that choice.
 
-**Choose questions that change the decision.** The following questions are a first-use repertoire, not a mandatory collection of views or new universal structure kinds. Answer in the language of the work. Select an A.22 structure only when reliance on its organization matters, and apply the rule that defines each relation. A proposed dependency or correspondence remains a claim until its obtaining relation is established; a convenient name or a local graph edge does not admit it.
+**Which questions matter to the explanation or decision?** The following questions are a first-use repertoire, not a mandatory collection of views or new universal structure kinds. Answer in the language of the work. Select an A.22 structure only when reliance on its organization matters, and apply the rule that defines each relation. A proposed dependency or correspondence remains a claim until its obtaining relation is established; a convenient name or a local graph edge does not admit it.
 
 | Working question | Structure or account to inspect | What the answer lets the practitioner do |
 | --- | --- | --- |

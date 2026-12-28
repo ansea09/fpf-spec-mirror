@@ -6,12 +6,12 @@ section_id: "C.2.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:4 — Solution"
-line_start: 60100
-line_end: 60150
+line_start: 61046
+line_end: 61096
 dependencies:
   - "A.10"
   - "A.16"
@@ -91,5 +91,5 @@ This pattern organizes the source and use questions; the patterns governing thos
 When several relations matter together, name each and explain its contribution. Distinguish their established conjunction from alternatives left unresolved by the available evidence. For example, "the source was either a sensor reading or a simulation" leaves provenance uncertain; it does not establish that both sources contributed. A generic "mixed" label supplies neither the missing facts nor their conjunction.
 
 #### C.2.6:4.4 - Bridge implications
-A receiving use may need a semantic relation between local senses from different semantic contexts. The recipient's access to a report can differ from the source practitioner's bodily observation or access to model state. That difference may affect the evidence or loss account for the proposed semantic correspondence. Use F.9 to state and test the Bridge and the separate bounded-use claim, with the evidence for the correspondence. State which differences the receiving use can tolerate and which differences the comparison actually found. If observed loss has yet to be established, retain that uncertainty. Use F.9.1 for an optional separate stance note when needed.
+A receiving use may need a semantic relation between local senses from different semantic contexts. The recipient's access to a report can differ from the source practitioner's bodily observation or access to model state. That difference may affect the evidence or loss account for the proposed semantic correspondence. Test the proposed correspondence on its evidence (F.9). If the Bridge holds, test its suitability for the proposed use and direction separately. State which differences the receiving use can tolerate and which differences the comparison actually found. If observed loss has yet to be established, retain that uncertainty. Use F.9.1 for an optional separate stance note when needed.
 

@@ -6,12 +6,12 @@ section_id: "D.2:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__014_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:10 — SoTA-Echoing"
-line_start: 112454
-line_end: 112461
+line_start: 113404
+line_end: 113411
 dependencies:
   - "A.1"
   - "A.15"
@@ -33,7 +33,7 @@ keywords:
 
 Fung’s account of public participation distinguishes who takes part, how participants receive or exchange information or reach a decision, and how their participation influences or authorizes public action. These distinctions help trace a proposal from the people consulted to those affected by its use. Establish the applicable mandate and protections in the practice at hand. [Varieties of Participation in Complex Governance](https://doi.org/10.1111/j.1540-6210.2006.00667.x)
 
-For recognizing a transferred consequence, **adopt** A.1.CSD's tracing of a proposed change through actual relations and supported possible effects, when the affected account is incomplete. Compared with judging only the proposal's local target or giving the whole priority simply because a part belongs to it, :2 and the service-restriction case retain the access loss alongside the claimed quality benefit. D.1 supplies the value premise; D.3 and D.4 describe and decide the resulting conflict.
+For recognizing a transferred consequence, **adopt** A.1.CSD's tracing of a proposed change through actual relations and supported possible effects, when the affected account is incomplete. Compared with judging only the proposal's local target or giving the whole priority simply because a part belongs to it, :2 and the service-restriction case retain the possible loss of access alongside the claimed quality benefit. Use D.1 to clarify the value premise. If claims conflict, use D.3 to describe the tension and D.4 to compare responses and state what remains unresolved.
 
 This construction makes the traced concern available for the next question without a preset hierarchy or a full impact study. Its conclusion covers the bearers and effect paths recovered. Reuse an adequate existing account; reconsider it when a new relation, consequence or value premise changes the affected concern.
 

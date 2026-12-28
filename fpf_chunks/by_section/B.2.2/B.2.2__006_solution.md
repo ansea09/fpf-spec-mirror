@@ -6,12 +6,12 @@ section_id: "B.2.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:4 — Solution"
-line_start: 48771
-line_end: 48845
+line_start: 49715
+line_end: 49789
 dependencies:
   - "A.1"
   - "A.10"
@@ -74,7 +74,7 @@ When the candidate is recognized as `U.System`, state each additional result-sys
 - functioning claims through their subject patterns; use `A.6.F` for unresolved function-like wording, `E.18` for a selected transformation-flow structure, and `C.30.TFS-REL` for its bounded architecture use;
 - architecture through `C.30` and its selected `A.22` structure; use `C.30.ASV` when a structural description must also be assessed as a `U.View`;
 - evidence under its subject pattern; use `A.10` when a replayable source-to-use account is needed, `B.3` for a named assurance use or binding requirement, and `B.3.5` only when its additional relation-assurance profile is elected;
-- temporal claims under their patterns, with `C.27` for a dynamics question and `A.19` for a characteristic-space claim.
+- temporal claims under their patterns, with `C.27.TA` for temporal properties, `C.27` for what they support, `A.3.3` for a dynamics model and `A.19` for a characteristic-space claim.
 
 For component evidence, follow :4.5. Establish each changed result-system fact under its subject pattern.
 
@@ -89,7 +89,7 @@ B.2’s optional `MHTTriggerProfile` describes the existing whole. Use its cues 
 | Supervision or coordination change | Recover how constituent behavior is regulated for the result whole, including controller or distributed-coordination facts; name any protocol or governance claim separately. | `B.2.5` only for supervisor-subholon feedback; `A.12`, `A.3.4`, `A.15.1` for their separately current claims |
 | Capability or closure claim | Recover the capability envelope and closure relations of the proposed new whole after recognition under `U.System`; keep supporting evidence separate. | `A.2.2`, `C.16`, `B.2.4` when whole reidentification is current; `A.10` for a needed replayable source-to-use account |
 | Agency threshold | Determine whether the proposed system crosses the agency threshold for this concern. | `A.13`, `A.19`, `C.16` |
-| Temporal consolidation | Does commissioning, a new phase or a release affect the identity claim under the rule in force? | `C.27`, `A.15.1`, temporal patterns |
+| Temporal consolidation | Does commissioning, a new phase or a release affect the identity claim under the rule in force? | `C.27.TA`, `C.27`, `A.15.1` |
 | Context reframe | Does the new question or model use concern another whole? A change of focus alone leaves identity intact. | `A.1.1`, `A.22`, `B.2`, and the whole's identity pattern |
 
 Use the cues to locate the facts that decide the question. One such fact can refute recognition if it contradicts a necessary condition. A single adequate engineering account can also supply all the grounds for a positive recognition. In either case, return the consequence for the commission. Whether the prior whole is sufficient is decided by B.2's comparison.
@@ -103,7 +103,7 @@ For system-result MHT, distinguish:
 - an environment or resource that participates in work;
 - a description, dashboard, twin, model, diagram, or publication about the result system.
 
-A lathe making a workpiece, a controller steering a plant, or a teacher changing a learner does not thereby become a part of the changed holon or the larger whole containing it. Use `A.12`, `A.3.4`, and `A.15.1` for acting side, transformation, and work. Use part-whole patterns only when parthood is admitted.
+A lathe making a workpiece, a controller steering a plant, or a teacher changing a learner does not thereby become a part of the changed holon or the larger whole containing it. Use `A.12`, `A.3.4`, and `A.15.1` for acting side, transformation, and work. To decide whether it also belongs to the whole, test that relation separately (B.1.2, A.14).
 
 #### B.2.2:4.5 - Assurance Re-Basing
 

@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:5 — Archetypal Grounding"
-line_start: 143562
-line_end: 143590
+line_start: 144512
+line_end: 144540
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -40,7 +40,7 @@ The engineer's allocation is:
 | Contribution | Allocation and practical reason |
 | --- | --- |
 | Recheck a relied-on claim against its prior basis | Reuse A.3.1.CC. The sources do not require another general coherence Method. |
-| Reuse the earlier review after a change of display | Match the claims, question, grounds and qualification window. If the review covered visibility, check whether the new display still makes the warning visible. Reuse the unaffected findings. |
+| Reuse the earlier review after a change of display | Use H within L’s limits. Even with no change beyond layout, a finding confined to one period cannot by itself establish the same claim for another. Check the claims, question, grounds and qualification window. If the review covered visibility, check whether the new display still makes the warning visible. Reuse the unaffected findings. |
 | Shortening the warning | Retain W's rival accounts and the missing comparison. Do not create an admitted “shortcut Method” from one reported occurrence. |
 | Layout instructions for the handbook's publishing tool | Keep them in H. They do not belong in the reusable Method claim. |
 

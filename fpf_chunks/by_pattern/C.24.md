@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.24.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
-line_start: 71881
-line_end: 72361
+line_start: 72827
+line_end: 73307
 dependencies:
   - "A.10"
   - "A.15"
@@ -106,7 +106,7 @@ Otherwise work backwards to admitted Methods and their inputs, then forwards to 
 
 #### C.24:0.4 - First output
 
-The first useful output is one of these:
+Give the plan or the result of a bounded probe below. If you cannot yet give either, state what is missing or which decision has reopened (§4.1).
 
 ```text
 CallPlan:
@@ -198,7 +198,7 @@ There is no catch-all `ATC.PolicyRef`. When a constraint branch is current, cite
 
 #### C.24:4.1 - Owned planning operations
 
-C.24 owns only planning and replanning:
+C.24 covers planning and replanning. The signatures below describe successful returns. If no route is established, report the obstacle and its reach (step 4).
 
 ```text
 planCalls(
@@ -248,12 +248,12 @@ The first term lets the call run. The second leaves at least `k` after release. 
 
 #### C.24:4.2 - Bounded scout or probe cycle
 
-First try the interface description, provider or existing observations. **Before spending the enactment budget**, compare going ahead with the continuations the probe could open (§4.1, C.11:4.2.2). Include interpretation, adoption and what the probe consumes or changes. Could the operation itself supply the observation? Reserve mandatory checks. For an optional one, what finding could change the route? Would the gain [justify the cost and risk](https://fpf.tools/C.11.DUA:4.2.3)?
+First try the interface description, provider or existing observations. **Before spending the enactment budget**, compare going ahead with the continuations the probe could open (§4.1, C.11:4.2.2). Include interpretation, adoption and what the probe consumes or changes. Could the operation itself supply the observation? Reserve mandatory checks. For an optional check, what finding could change the route, its warranted use or the grounds you can give for it? Would the gain [justify the cost and risk](https://fpf.tools/C.11.DUA:4.2)?
 
 - If another probe could still change which option survives the `OptionSet`, the budget remains a C.11 probe budget and planning returns there.
 - If changed live facts or domain-Method limits could change an A.15.7 action, return there instead.
 - If a commission or prescription ceases to apply, establish whether the action still has a sufficient basis. When it reopens, return to its responsible holder before committing further resources.
-- If the action or option remains fixed and only route shape or rollout order is uncertain, the probe uses enactment budget and its checkpoint belongs here.
+- If the action or option remains fixed and the uncertainty concerns the route, rollout order or grounds for using that route, the probe uses enactment budget and its checkpoint belongs here.
 
 A `commitTrigger` names the condition for using a specified plan. If the holder reserved adoption, return the evidence and recommendation for that decision. If the holder adopted a conditional route earlier, check that the decision remains in force and all conditions hold. State which applies. Establish permission at work entry. Apply E.16-S1.A where autonomy limits govern.
 
@@ -291,7 +291,7 @@ If comparable evidence is absent, stop the empirical preference; do not invent a
 
 #### C.24:4.4 - Policy and comparison branches
 
-Add only the branch that still constrains this plan:
+Include all and only the constraints still in force. Check that the route can meet them together:
 
 ```text
 CallPlan optional branch fields:
@@ -345,7 +345,7 @@ An existing plan in ordinary prose can suffice. Include material dependencies, c
 
 #### C.24:4.7 - Closure and worked cases
 
-Close as a `CallPlan` when route order and budgeted enactment are the current question. After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
+When asked for a plan, return a `CallPlan` with an order and budgeted route that meet the requirements, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
 
 ### C.24:5 - Archetypal Grounding
 
@@ -500,7 +500,7 @@ A cheaper call can leave the chosen route infeasible yet make a different order 
 | [Zheng et al., PlanningArena](https://aclanthology.org/2025.acl-long.1499/), ACL 2025 | Adapt the separation of instruction interpretation, tool selection and reasoning to locate the first failed connection (§4.2). | Simulated applications expose different failures. They supply no priorities for this user. |
 | [IBM Research, From Grounding to Planning](https://research.ibm.com/publications/from-grounding-to-planning-benchmarking-bottlenecks-in-web-agents), ECAI 2025 | In Mind2Web experiments planning was the larger obstacle. Adopt the separate test of what the plan would achieve (§4.2). | Do not assume the same ordering of difficulties on a live service. |
 | [Aghzal et al., Why Do LLM-based Web Agents Fail?](https://arxiv.org/abs/2603.14248), 2026 preprint, §§2–3 | Low-level execution limited their agents on Mind2Web-Live. Check the actual operation and scope for recovery separately (§§4.2–4.3). | Different tasks and interventions leave the cause of a local failure open. |
-| [DeepPlanning](https://aclanthology.org/2026.acl-long.335/), ACL 2026 | Adapt the joint treatment of acquiring information, local constraints and the budget for the whole task. Test what remains possible after a probe (§§4.1–4.2). | The extra investigation earns its cost when the decision still depends on it. |
+| [DeepPlanning](https://aclanthology.org/2026.acl-long.335/), ACL 2026 | Adapt the joint treatment of acquiring information, local constraints and the budget for the whole task. Test what remains possible after a probe (§§4.1–4.2). | Weigh an optional probe’s contribution to the plan or its justification against cost, delay and risk. Keep required checks. |
 | `C.19.1` current scale-comparison sources and method | **Adopt conditionally:** use Bitter-Lesson pressure only with the probe and a named bearer, scale window, evidence, cost, safety, and uncertainty. | Generality is not a winner by label; local policy and waiver stay separate from empirical comparison. |
 
 Reopen the route when a changed instruction, interface, price, outcome or ability to recover can change the next choice. Keep only information that affects planning, stopping, reliance or replay.

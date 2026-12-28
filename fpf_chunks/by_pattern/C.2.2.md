@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.2.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
-line_start: 58488
-line_end: 58834
+line_start: 59434
+line_end: 59780
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -135,11 +135,11 @@ For 90 passes on each test out of 100, at least 85 passed both exactly when at l
 
 **Before access ends**, find who can still make the comparison and what they can return. To apply that one threshold, a warranted verdict suffices. To answer for any threshold chosen later, retain *x* or a way to recover it. Two possible counts separated by a later threshold require different answers. For separate decisions by batch retain that information per batch. To identify a failed unit retain the relevant links. Credit the choice of comparison, the match and the use of the result separately (C.2.P §4.1.3).
 
-**Must we recalculate everything after a revision?** Start with the verdict. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise narrow the range using joint constraints or obtain the missing values. You can settle the verdict while the revised score remains unknown (§5.2).
+**Must we recalculate everything after a revision?** Start with the verdict. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise the bounds leave the verdict open. To settle it, try joint constraints or obtain the additional information needed. You can settle the verdict while the revised score remains unknown (§5.2).
 
 **Other support.** A maximum can select the strongest sufficient argument on a common scale. Corroboration requires checking what the sources add. Different methods may exclude different rivals or share a bias. Neither a universal minimum nor a ceiling at the strongest source follows. Keep the `G_path` slices distinct (A.2.6). Where `p` and `¬p` conflict, separate cases only on established grounds. Preserve contrary evidence. Narrow, qualify or withhold a conclusion where needed. A study that tells us little, insufficient support overall and evidence against the claim have different consequences.
 
-Without a common numerical model, keep the separate support and limitations. A reasoned conclusion within those limits may suffice. Whether further inquiry is feasible and worthwhile is a separate question (C.11, C.19.2).
+Without a common numerical model, keep the separate support and limitations. A reasoned conclusion within those limits may suffice. For further inquiry, distinguish required work from optional checks and compare what can be obtained in time with what it costs (C.11.DUA §4.2). Use C.19.2 to judge how much setup and application work is worthwhile and C.11 to choose among options.
 
 ##### C.2.2:4.3.1 - Who passed enough tests?
 
@@ -184,7 +184,7 @@ The lab accepts tests from rig `Calib-v3` for one year after testing. How can an
 1. **Restrict the scope** `G_lab` under A.2.6. Assume `|T_actual − T_reported| ≤ 2 °C` throughout operation (C.16). With Al6061 and the same exposure limit, readings confined to [122,148] °C keep actual temperatures in range. A reading of 149 °C could mean 151 °C. Two copies of that reading leave the same possibility. To include 149 °C on this ground, establish that the instrument underreads by at most 1 °C there (C.16.IR §4.3). A further safety restriction to [125,145] °C would be a separate ΔG− decision.
 2. **Judge support.** Which tests used that rig? Are they current and applicable to the material, load and measurement conditions at the plant? The temperature argument establishes coverage. Strength still needs evidence. A fit of `CL=2` describes the reuse relation. State its actual limitation. A numerical change to `R_eff` needs a model for that quantity and loss. Otherwise keep the separate grounds and qualified conclusion.
 
-Distinct local senses of a material term also require an F.9 Bridge between the exact F.17 cells. Keep its semantic loss separate from calibration and from the judgement about the tests. In general, revise each assessment only on its own grounds.
+If reuse depends on a correspondence between local senses of a material term in different semantic contexts, establish the F.9 Bridge between the exact F.17 cells and check its suitability for the proposed use. Keep its semantic loss separate from calibration and from the judgement about the tests. In general, revise each assessment only on its own grounds.
 
 #### C.2.2:4.5 - Effective reliability under reuse: a justified loss model
 
@@ -223,7 +223,7 @@ Establish the kinds of the claim subjects before combining their scopes.
 Let `G1` and `G2` be claim scopes for claims about entities of kinds `K1` and `K2`. A scope operation that combines them—such as `G1 ∩ G2` for serial intersection or `SpanUnion({G_i})` for parallel coverage—is defined only if:
 
 * `K1 = K2`; or
-* an exact C.3/C.3.3 kind relation or cast makes the operation well typed for these participants and this direction.
+* an established inclusion (C.3.1), correspondence (C.3.3) or justified conversion makes this operation well typed for these participants and this direction. Show which premises it preserves. A cast alone supplies no such grounds.
 
 A scope translation (A.2.6) cannot repair a type mismatch. Establish any required semantic correspondence separately under F.9, with its bounded use.
 
@@ -284,7 +284,7 @@ Apply §4.3 at threshold *t* in [0,1]. Start with `s = 2x₀ − t(a+b₀)`. Eac
 
 `s − tv ≤ 2x − t(a+b) ≤ s + (2 − t)u`.
 
-Pass if the lower bound reaches zero. Fail if the upper bound falls short. If neither settles the verdict, check which changes the shared normalization allows or obtain new predictions.
+Pass if the lower bound reaches zero. Fail if the upper bound falls short. Otherwise the verdict remains open. To resolve it, check which changes the shared normalization allows or obtain new predictions (§4.3).
 
 Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where the earlier search stopped. Can the recipient vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
 
@@ -307,7 +307,7 @@ Normative.
 | ID                                            | Requirement                                                                                                                                                                                                                 | Purpose                                                                       |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | **CC‑C.2.2‑1 (Triad publication).** | Authors of a KD-CAL location SHALL identify the expression-property assessment F, G, and warrant for one exact claim. A numerical R requires the receiving model; otherwise identify unquantified support and the bounded conclusion. | Keeps warrant attached to its claim without inventing a score. |
-| **CC‑C.2.2‑2 (R-only penalty routing).**      | A conforming implementation of KD‑CAL reuse **SHALL** satisfy **INV‑C2.2‑1**.                                                                                                                                                | Ensures declared relation losses reduce warrant without silently mutating expression or scope. |
+| **CC‑C.2.2‑2 (R-only penalty routing).**      | A conforming implementation of KD‑CAL reuse **SHALL** satisfy **INV‑C2.2‑1**.                                                                                                                                                | A loss alone cannot raise warrant. Assess any change of expression or scope separately. |
 | **CC‑C.2.2‑3 (Support composition).** | A conforming composition SHALL satisfy DEF‑C2.2‑3: identify support roles and dependencies. Numerical aggregation requires compatible scales and the justified receiving model; otherwise retain a bounded synthesis with separate support and limitations. There is no default min or max. | Prevents both overstated assurance and loss of useful complementary support. |
 | **CC‑C.2.2‑4 (Relation visibility for reuse).** | Authors **SHALL** name every scope-translation, kind, plane, notation, source-local, model-use, or evidence-reuse relation traversed by the path and cite the fit or loss rule that affects `R_eff`.                                      | Makes each actual reuse loss auditable without inventing one crossing kind.   |
 | **CC‑C.2.2‑5 (Loss model visibility).** | Any numerical reuse loss SHALL identify its receiving quantity, scale, assumptions, derivation or calibration, and the functions and versions used for that loss, including Π where used. | Makes the calculation reproducible and its meaning inspectable. |
@@ -387,7 +387,7 @@ F.9 is used only for an actual semantic correspondence between distinct local me
 
 **Coordinates with:** C.16 for measurement claims, E.14 for working-model assertions, F.17 for optional local-meaning addresses, and E.18/E.17/A.21 when the work involves their transfer, publication, or gate objects. G.2 supplies relevant source-pack entries; G.7 remains the conditional calibration path for its declared cross-Tradition/F.9 Bridge use, not a universal calibration owner.
 
-**Used by:** C.3.3 for cross-kind reuse discipline, guard macro bundles in C.3.A and C.21, and acceptance or gating logic that consumes `R_eff` while preserving `F` and `G`.
+**Used by:** C.3.3 for cross-kind reuse discipline, guard macros in C.3.A, C.21 §4.1 for the number of teams meeting a replication requirement (§4.3.1 here), and acceptance or gating logic that consumes `R_eff` while preserving `F` and `G`.
 
 **Clarifies:** the KD-CAL meaning of reliability implicit in C.2:4.1 and the relation-specific reuse claims referenced across B.3 and C.3; it does not create a universal transport relation.
 

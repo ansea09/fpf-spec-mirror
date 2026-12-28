@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.P.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
-line_start: 57961
-line_end: 58487
+line_start: 58907
+line_end: 59433
 dependencies:
   - "A.10"
   - "A.15"
@@ -191,7 +191,7 @@ When the wording exposes a field defined elsewhere, name the `contributingPatter
 Check the distinctions still blocking use. Resolve dependent ones together.
 
 1. **Name the sentence function.** State what the sentence would let a reader claim or do.
-2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. A missing convention matters if two readings would classify the item differently or change the action. Obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
+2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. Would different readings change the answer, its required grounds, the classification or the action? If so, obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
 3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P for that distinction (§4.6).
 
 Withhold the affected claim when you cannot recover its kind, relation or use. A technically exact rewrite that loses the reader’s way into the work remains incomplete (§4.6).
@@ -324,7 +324,7 @@ Use `PublicationUnit` when the reader inspects a bounded unit inside a publicati
 Do not use it for UI behavior, carrier behavior, front-end behavior, file identity, dashboard behavior, or export behavior; use `A.7`, specific carrier or front-end wording, or the applicable named FPF pattern instead.
 
 Use the current cluster names directly: `PublicationUnit Stability Discipline`, `Local Head Restoration`, and `PublicationUnit Primary-Subject Discipline`.
-When the current entity is a bounded unit inside a publication, use `PublicationUnit`; when the current entity is authoring or editing work, name that work directly.
+For authoring or editing, name the work directly.
 
 Use `EntityOfConcern` and the applicable `EntityOfConcernRef` for the participant in C.2.1. For the subject of a publication unit apply §4.2.1. If earlier wording uses `publicationUnitPrimaryEntityOfConcern` for a topic, preserve the topic in ordinary words. Recover the claim and subject before treating it as a technical identification.
 
@@ -456,11 +456,11 @@ For a project reader deciding whether a screen authorizes launch, use the displa
 | `CC-C2P-12` | Source expression, source episteme, publication availability, source-to-use relation, any reverse source-return edge, work-side relation, and physical raw material remain separate. `A.6.P.WMR` or `A.15.4` opens only while its relation or reliance question remains unresolved. |
 
 #### C.2.P:7.1 - Current Scan Boundary
-For FPF-governed wording, use `E.10:0.2`, `E.10:0.2a`, `E.10:0.2b`, `E.10:0.2c`, and `E.10:0.2d` for lexical cues within the connected `F.19` reading.
+Within the connected `F.19` reading, follow §4.2.2 for `E.10` wording cues and selection of the applicable pattern.
 
 The entry condition in §0 also covers unpacking a source before possible FPF transfer.
 
-Do not copy the `E.10` trigger list into this pattern as a second registry. Keep any `E.10` cue or routing result as input and recover source-expression unpacking mode, FPF-governed use mode, current episteme-publication relation set, use disposition, and remaining reader use. Use `A.6.P` only while the remaining direct predicate or participant question is unresolved.
+Do not copy the `E.10` trigger list into this pattern as a second registry. Check that the restored distinctions still let the reader proceed or see why the use is blocked (§4.6). Use `A.6.P` only while the remaining direct predicate or participant question is unresolved.
 
 ### C.2.P:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -560,13 +560,13 @@ Use the internal patterns above for the particular claim left unresolved. Under 
 
 Use this section for an E.19 judgment of a pattern edition. Select only the profiles whose triggers hold for that edition and use. For an ordinary sentence repair, :4.6 supplies the completion test.
 
-Run `PCP-TERM` when the repair changes episteme-publication-heavy naming, umbrella words, slash compounds, trigger-word replacements, or relation wording.
+Apply E.19’s `PCP-TERM` trigger to terminology, proposed kinds and governed names or unresolved wording about a kind, claim or use boundary. A slash in an established designation alone need not trigger it (§4.1.1).
 
 Run `PCP-BRIDGE` when the repair imports claims, terms, or norms across contexts, disciplines, or reference planes under E.19.
 
-Run `PCP-ENTRY` only when the repair changes which FPF pattern a working reader should apply in a problem situation. Do not use `PCP-ENTRY` as a substitute for the epistemic precision restoration itself.
+Use E.19’s `PCP-ENTRY` trigger classes to assess changes in how readers recognize a case, compare candidate patterns or find the applicable guidance. Even when the right pattern stays the same, a change in how readers recognize the case can need the core check. A change in punctuation alone with no effect on selection does not. This check does not replace the wording repair.
 
-Run `PCP-PRAG` when the repair changes reader action, practical payoff, or what the working reader can safely do next. A type-correct but inert repair fails this line even when every recovered kind is technically right.
+Use `PCP-PRAG` for normative guidance on practice. Check the effect of the repair on what the reader can do and rely on. A type-correct but inert repair fails this line even when every recovered kind is technically right.
 
 When the repair changes evidence, proof, witness, grounding, explanation, gate, release, or engineering-justification claims, apply the relevant FPF pattern (`A.10`, `E.17.EFP`, `A.20`, `A.21`, `B.3`, or another applicable pattern) and select the current `E.19` profile by the changed claim. Do not mint a local evidence-review profile inside `C.2.P`.
 

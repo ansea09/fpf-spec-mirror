@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:4 — Solution"
-line_start: 47683
-line_end: 47728
+line_start: 48627
+line_end: 48672
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -27,7 +27,7 @@ keywords:
 
 #### B.1.5.CM:4.1 - Pattern-Use Unfolding
 
-1. **Name the receiving use.** State the result or preserved condition, situation family, intended users or performers, and consuming decision. Identify the configuration or edition and time window when they change the claim or its use.
+1. **Name the receiving use.** State the result or preserved condition, situation family, intended users or performers, and any decision the result must inform. Identify the configuration or edition and time window when they change the claim or its use.
 2. **Find contributions.** Start with an action that would complete the job or maintain the required condition. What must already be true for it to work? What must remain true while it runs? Separate what the caller can supply from what the Method must obtain or check (B.1.5 §4.1). For each unmet condition, look for operations whose effects would establish it. Work back through their requirements towards the means at hand. If each proposed start requires another missing result, find an outside supply or a different start (B.1.1 §4.4). Keep alternative ways of supplying one contribution separate from contributions needed together.
 
    **Build the connection.** Take the result one operation can actually supply. Where, when and by whom can it be used? Compare this with what the next operation needs. If the result falls short, can you move its use, preserve it until then or do the dependent work where it is available? If no operation fits, follow an attempted solution to the last effect it still produced. Could that effect supply what a different attempt lacked (C.39.INV §§4.1–4.4)? For simultaneous contributions, intersect the intervals in which each condition can hold, then check whether the required overlap is attainable with the shared means (B.1.4 §2.1, B.1.6).
@@ -42,7 +42,7 @@ keywords:
 5. **Test the positive branch.** Record an obtaining composition only when the whole and parts are identified as Methods and the required `B.1.5` relations are shown to obtain within the bounded claim.
 6. **Return a prospective account where needed.** Show how the chosen contributions fit and which variations still serve the caller. Retain the conditions and open questions in §4.2 that affect that use.
 7. **Settle the question.** A supported fragment can settle a question about one relation. For a failed combination, trace a violated condition back to the decisions that forced it. Restore freedom over one of them. Does the conflict still follow from the others alone? If so, leave that decision open and continue with the smaller set. Any repair under the same requirements must change at least one of the choices that together still force the conflict. Try such a change and rebuild the affected connections. To rule out the task, establish an obstruction common to all permitted constructions or exclude every alternative. Otherwise report what works and where the question remains open.
-8. **Decide what a trial would settle.** If the design depends on a disputed assumption, find where competing accounts first predict observably different results. Can that observation change the decision in time and justify the burden (C.11.DUA)? Perform commissioned work under its agreed conditions or identify the obstacle and who can resolve it. Identify entry, acceptance, failure, authority and immediate stops. Count trials by the event that starts one. Retain each reason for failure even if a later recovery saves the job. Which observations across trials count towards revising the design, and who may decide? Prepare a WorkPlan where coordination needs one. Section 5 follows an entry decision through recovery to the decision about the series.
+8. **Decide what a trial would settle.** If the design depends on a disputed assumption, find where competing accounts first predict observably different results. For an optional trial, would the observation contribute enough to the finding or decision in time to justify the burden (C.11.DUA §4.2)? Perform commissioned work under its agreed conditions or identify the obstacle and who can resolve it. Identify entry, acceptance, failure, authority and immediate stops. Count trials by the event that starts one. Retain each reason for failure even if a later recovery saves the job. Which observations across trials count towards revising the design, and who may decide? Prepare a WorkPlan where coordination needs one. Section 5 follows an entry decision through recovery to the decision about the series.
 
 **Which tests need doing again?** Separate the observed answer, the answer required and the decision. Who builds the test, who runs it, who uses the comparison (B.1.5.EW §4.3)? Can the successor still do each of these or obtain the contribution in time? A change to a requirement can call for a new comparison with the old observation (A.6.0 §4.10.1). When the procedure changes too, what could have changed the observation itself?
 

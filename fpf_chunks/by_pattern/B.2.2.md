@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.2.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
-line_start: 48717
-line_end: 48936
+line_start: 49661
+line_end: 49880
 dependencies:
   - "A.1"
   - "A.10"
@@ -127,7 +127,7 @@ When the candidate is recognized as `U.System`, state each additional result-sys
 - functioning claims through their subject patterns; use `A.6.F` for unresolved function-like wording, `E.18` for a selected transformation-flow structure, and `C.30.TFS-REL` for its bounded architecture use;
 - architecture through `C.30` and its selected `A.22` structure; use `C.30.ASV` when a structural description must also be assessed as a `U.View`;
 - evidence under its subject pattern; use `A.10` when a replayable source-to-use account is needed, `B.3` for a named assurance use or binding requirement, and `B.3.5` only when its additional relation-assurance profile is elected;
-- temporal claims under their patterns, with `C.27` for a dynamics question and `A.19` for a characteristic-space claim.
+- temporal claims under their patterns, with `C.27.TA` for temporal properties, `C.27` for what they support, `A.3.3` for a dynamics model and `A.19` for a characteristic-space claim.
 
 For component evidence, follow :4.5. Establish each changed result-system fact under its subject pattern.
 
@@ -142,7 +142,7 @@ B.2’s optional `MHTTriggerProfile` describes the existing whole. Use its cues 
 | Supervision or coordination change | Recover how constituent behavior is regulated for the result whole, including controller or distributed-coordination facts; name any protocol or governance claim separately. | `B.2.5` only for supervisor-subholon feedback; `A.12`, `A.3.4`, `A.15.1` for their separately current claims |
 | Capability or closure claim | Recover the capability envelope and closure relations of the proposed new whole after recognition under `U.System`; keep supporting evidence separate. | `A.2.2`, `C.16`, `B.2.4` when whole reidentification is current; `A.10` for a needed replayable source-to-use account |
 | Agency threshold | Determine whether the proposed system crosses the agency threshold for this concern. | `A.13`, `A.19`, `C.16` |
-| Temporal consolidation | Does commissioning, a new phase or a release affect the identity claim under the rule in force? | `C.27`, `A.15.1`, temporal patterns |
+| Temporal consolidation | Does commissioning, a new phase or a release affect the identity claim under the rule in force? | `C.27.TA`, `C.27`, `A.15.1` |
 | Context reframe | Does the new question or model use concern another whole? A change of focus alone leaves identity intact. | `A.1.1`, `A.22`, `B.2`, and the whole's identity pattern |
 
 Use the cues to locate the facts that decide the question. One such fact can refute recognition if it contradicts a necessary condition. A single adequate engineering account can also supply all the grounds for a positive recognition. In either case, return the consequence for the commission. Whether the prior whole is sufficient is decided by B.2's comparison.
@@ -156,7 +156,7 @@ For system-result MHT, distinguish:
 - an environment or resource that participates in work;
 - a description, dashboard, twin, model, diagram, or publication about the result system.
 
-A lathe making a workpiece, a controller steering a plant, or a teacher changing a learner does not thereby become a part of the changed holon or the larger whole containing it. Use `A.12`, `A.3.4`, and `A.15.1` for acting side, transformation, and work. Use part-whole patterns only when parthood is admitted.
+A lathe making a workpiece, a controller steering a plant, or a teacher changing a learner does not thereby become a part of the changed holon or the larger whole containing it. Use `A.12`, `A.3.4`, and `A.15.1` for acting side, transformation, and work. To decide whether it also belongs to the whole, test that relation separately (B.1.2, A.14).
 
 #### B.2.2:4.5 - Assurance Re-Basing
 
@@ -190,7 +190,7 @@ For example, a platform generates questions and checks whether the answers disti
 * If the generator can express the question but withholds it, the team needs control of that restriction. Changing only the check cannot help.
 * If the generator submits it and only the service rejects it under the old limit, changing that check suffices.
 
-Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test of the replacement, under matching conditions, settles the check for that input. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, obtain a way to generate it, for instance by extending or replacing the generator (C.40:4.11).
+Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test shows that the replacement accepted that input. If the same conditions determine its response, this settles the check for that input under those conditions. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, obtain a way to generate it, for instance by extending or replacing the generator (C.40:4.11).
 
 #### B.2.2:5.3 - Production Cell
 
@@ -228,7 +228,7 @@ A fixture being manufactured as a workpiece is not part of the machine merely be
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Named aggregate as system | "The platform" or "the fleet" is treated as a system because it has a name. | Identify one candidate and apply the A.1 and `U.System` criteria; if either fails or cannot be determined, withhold system-result recognition and return that failure or `unknown` to B.2 without inferring that the old whole is sufficient. |
-| Component certificate transfer | Individual part certificates are used as result-system assurance. | Re-base assurance through B.2.2:4.5 and evidence-use patterns. |
+| Component certificate transfer | Certificates for all the parts are taken to establish that their combined performance meets the requirement. | Re-base assurance through B.2.2:4.5 and evidence-use patterns. |
 | Controller as containing whole | A controller or external system is treated as the new whole because it changes the parts. | Use A.12 and A.3.4 for the acting-side and transformation claims. Use B.2.5 for a supervisor-subholon feedback question and a part-whole pattern for the claimed parthood. |
 | Dashboard as represented system | A monitoring model is identified with the system it monitors. | Use episteme, publication, source-use, C.30.AD, or digital-twin description patterns for the monitoring account; recover the monitored system independently. |
 | Capability jump as system MHT | A metric improves and the result is called a new system. | Perform B.2's ordinary existing-whole comparison; return to capability, characteristic, Method, Work, or architecture patterns if the existing whole remains sufficient. |

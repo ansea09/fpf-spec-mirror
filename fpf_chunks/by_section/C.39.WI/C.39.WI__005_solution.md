@@ -6,12 +6,12 @@ section_id: "C.39.WI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:4 — Solution"
-line_start: 99799
-line_end: 99988
+line_start: 100749
+line_end: 100938
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -119,7 +119,7 @@ Use this branch when a consequential failure survives a correction, several resu
 
 The failed use identifies what needs restoration. Evidence about how it was produced, checked and previously repaired selects the intervention. Dependence on the changed basis determines which earlier results need reconsideration.
 
-What happens after the intervention can reopen the explanation or the repair's reach. These connections let a repair finish with a usable result while retaining causal uncertainty that does not change the action.
+What happens after the intervention can reopen the explanation or the repair's reach. These connections let a repair finish with a usable result while leaving the cause uncertain. If an explanation is due, say which causes still fit and what could distinguish them. Preserve any evidence the inquiry will need and may retain.
 
 **Recover the episode and the result it had to supply.** Start with what the next participant needed to decide or do, the applicable Method and the condition that was not met. Establish that condition on the receiving practice's grounds. A useful result can be rejected by a mistaken local check; the checking criterion then needs examination.
 
@@ -147,7 +147,7 @@ When repeated authoring and checking share a disputed interpretation, obtain a s
 
 Verification of a proposed repair then uses the diagnosis and its evidence. Select the needed independence and reader preparation for the judgement being made; a second participant using the same unsupported basis supplies no independent ground.
 
-**Distinguish explanations when their difference changes the repair.** Use C.28.CM to construct or challenge an unresolved causal account: state the outcome contrast, proposed relations and serious alternatives, then derive what would differ in available evidence or an obtainable case. A missing operation, an unavailable current edition, a contrary criterion and a resource conflict can produce similar omissions while requiring different interventions. Several causes may contribute.
+**Distinguish explanations when the repair or the requested finding depends on the difference.** Use C.28.CM to construct or challenge an unresolved causal account: state the outcome contrast, proposed relations and serious alternatives, then derive what would differ in available evidence or an obtainable case. A missing operation, an unavailable current edition, a contrary criterion and a resource conflict can produce similar omissions while requiring different interventions. Several causes may contribute.
 
 Select further inquiry through C.11.DUA. Existing evidence may settle the choice. A contradiction between an operative criterion and its governing rule can be corrected on substantive grounds while its contribution to past recurrence remains uncertain.
 

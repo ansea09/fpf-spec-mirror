@@ -6,12 +6,12 @@ section_id: "C.3.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:0 — Use This When"
-line_start: 61471
-line_end: 61484
+line_start: 62417
+line_end: 62430
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -29,7 +29,7 @@ keywords:
 
 ### C.3.2:0 - Use This When
 
-Use this pattern to declare a reusable kind criterion, judge one entity or value in a particular slice, or recover a list or count after the rule changes.
+Use this pattern to declare a reusable kind criterion, judge one entity or value in a particular slice, or find which candidates qualify or how many do, including after the rule changes.
 
 **What goes wrong if missed.** A kind is confused with its declaration, a practice label splits one kind, a measurement or schema label creates membership, an out-of-domain request becomes `unknown`, missing information becomes `false`, a set becomes ontology, or a guard decision rewrites the classification.
 

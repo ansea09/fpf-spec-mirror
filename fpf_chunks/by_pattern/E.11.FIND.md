@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.FIND.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
-line_start: 126525
-line_end: 126718
+line_start: 127475
+line_end: 127668
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -50,7 +50,7 @@ How do you find a method you could use **before** you know its name or which pub
 
 **Where would you or the next person have to guess?** Take the work as far as you can (§4.1). Try the next choice with only what will be available to whoever makes it. Have an answer? Even if it’s right, what’s still open? Stop searching for what it already settles. Do you owe anything else, such as reasons or a source? If the job is done, stop.
 
-Know where to get what’s missing? Start there. Unsure? Hold the answer or observation fixed. What could change in the work that would call for a different action? Who would notice, and where? Follow that difference to the missing fact, decision or method. Check the conditions there and bring the result back. Can the recipient use the parts together in time?
+Know where to get what’s missing? Start there. Unsure? Hold the answer or observation fixed. What could change in the work that would call for a different explanation or action? Who would notice, and where? Follow that difference to the missing fact, decision or method. Check the conditions there and bring the result back. Can the recipient use the parts together in time?
 
 Keep what holds. Say what’s still missing. Look further only when required or worth the cost. Share only what you may disclose.
 
@@ -79,7 +79,7 @@ For an opportunity, try a move you would like to make possible. If you had the a
 
 #### E.11.FIND:4.2 - Whose work could tell me where to look?
 
-**Keep the answer you have. What could change in the work that would make you act differently?** Follow that change to where someone would have to notice it or make it happen. That gives you a place to look even when you have never heard of the source.
+**Keep the answer you have. What could change in the work that would alter what you can justify or how you act?** Follow that change to where someone would have to notice it or make it happen. That gives you a place to look even when you have never heard of the source.
 
 Say the recipient changes. Would anything different have to accompany the result? Look at what the new recipient accepts, returns or supplies. Ask to see the instructions they use, or ask who settled the difference and on what grounds. If acceptance stays the same but your means change, look instead at how someone working under that constraint obtains the result. An alternative may be easiest to find with a group that does without your usual means.
 
@@ -103,7 +103,7 @@ Ask only for what you may share and receive. You may be able to get a ruling for
 
 Search for the **action and the difference it makes**. Try a distinctive part of what you have, what you want it to become or where the change fails. Look across the relevant publications together where you can. Include the terms of the source language. Without good terms, open a promising overview, contents row or example. Borrow an author’s words for an operation you recognise. Follow a link when you can tell what the next passage might supply. F.1:4.4 helps you find and inspect candidate material when terms, sources or access are uncertain.
 
-**What could all my searches have missed in the same way?** If the titles never mention the deciding condition, try the text. If every query names your preferred solution, ask who obtains the result without it. How do they describe what you need (C.39.SMS:4.2.1)? If every route uses the same collection, ask whose practice that collection could omit (§4.2). Changing the words won’t retrieve an unrepresented source from it.
+**What could all my searches have missed in the same way?** If the titles never mention the deciding condition, try the text. If the results name the right method but show the wrong step, open its contents and check the neighbouring sections. If the same words keep leading to another job, try an ordinary question about the work without the method’s name. See [Choose what to read](https://github.com/ailev/FPF/blob/main/USING-FPF.md#choose-what-to-read) for the search options on fpf.tools. If every query names your preferred solution, ask who obtains the result without it. How do they describe what you need (C.39.SMS:4.2.1)? If every route uses the same collection, ask whose practice that collection could omit (§4.2). Changing the words won’t retrieve an unrepresented source from it.
 
 Open the passage in context. A summary may be enough to find it. To rely on it, recover **all the conditions your choice depends on**, including those you deliberately left out of the search. Look in the pattern for the method and in a reference work for the explanation of how several methods work together. Check that the text preserves the distinction you wanted help making. Where its meaning is uncertain, ask what would count as doing it differently.
 

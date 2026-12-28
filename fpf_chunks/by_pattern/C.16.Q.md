@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.Q.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
-line_start: 66233
-line_end: 67052
+line_start: 67179
+line_end: 67998
 dependencies:
   - "A.10"
   - "A.16"
@@ -192,8 +192,8 @@ The checked bearer, any dated assessment work, the resulting claim episteme, wit
 `qualityTermAscription` is bearer-centred.
 Keep the subject of the evaluation in the bearer position. Publish `evaluatorRef` and `viewpointRef` separately, using `none` when the corresponding reference is absent. When an existing account names a policy as evaluator, establish whether the reference identifies a service acting in the case or the policy that supplies the rule. Put the rule in the assessment frame and identify an assessing system only on evidence for that attribution. A known endpoint retains its own form and the same participant distinctions.
 
-* When the evaluating architects are identified as `ArchitectureReviewBoard`, “Architects rate the system highly” rewrites to `qualityTermAscription(bearerTuple={System}, evaluatorRef=ArchitectureReviewBoard, viewpointRef=none, …)`.
-* When `BenchmarkPolicy` gives the scoring rule, “The benchmark says model quality is high” can mean that the model scores highly under that rule. Use `qualityTermAscription(bearerTuple={Model}, probeOrModelFrameRef=BenchmarkFrame, evaluatorRef=none, viewpointRef=none, …)` with `BenchmarkPolicy` identified in `BenchmarkFrame`. If an assessment service actually assigned the score, identify that service in `evaluatorRef` on the grounds for its work.
+* When the evaluating architects are identified as `ArchitectureReviewBoard`, a transitional reading of “Architects rate the system highly” can take the form `qualityTermAscription(bearerTuple={System}, evaluatorRef=ArchitectureReviewBoard, viewpointRef=none, …)`.
+* When `BenchmarkPolicy` gives the scoring rule, “The benchmark says model quality is high” can mean that the model scores highly under that rule. To keep this possible reading for inspection, use `qualityTermAscription(bearerTuple={Model}, probeOrModelFrameRef=BenchmarkFrame, evaluatorRef=none, viewpointRef=none, …)` with `BenchmarkPolicy` identified in `BenchmarkFrame`. If an assessment service actually assigned the score, identify that service in `evaluatorRef` on the grounds for its work.
 
 There is no inverse token that silently makes the evaluator the bearer.
 If inverse wording is used in Plain prose, rewrite it into the bearer-centred form, or use the explicit inverse form supplied by the applicable pattern.
@@ -204,7 +204,7 @@ When the endpoint pattern or explicit endpoint source relation is already known,
 
 Typical direct endpoints are:
 
-* engineering `-ility` heads expressed by a `Characteristic` or `Bundle` under §4.5,
+* engineering quality claims expressed by a `Characteristic` or `Bundle` under §4.5,
 * the selector’s evaluative Q head expressed as an `Objective` under `QS.UseValue` unless explicitly overridden,
 * architecture-description uses published under the description-side evaluative head already selected by the viewpoint bundle,
 * explanatory-merit uses published under the explicit merit bundle when that bundle head is already known.
@@ -366,8 +366,8 @@ C.16.Q SHALL prevent the collapse of **function or capability** claims into **qu
 * A statement about **what a system does** uses `A.6.F` first when function-like wording hides the FPF kind, relation, or claim, then applies the pattern for the recovered capability, Method, Work, system-role kind or assignment, `A.6.M` module-interface, architecture, mathematical, evidence, assurance, gate, decision, or release claim.
 * Choose the sense of **how well** by the bearer and the evaluation. Maintaining the controlled quantity under a stated class of disturbances over a given horizon uses `QS.ControlAdequacy`. Evaluating a system's maintainability under stated service conditions uses `QS.EngineeringQualityFamily`.
 * “Quality characteristic” and “functional characteristic” SHALL NOT be used as interchangeable labels.
-* In engineering contexts, `-ility` names are **quality-family labels**, not automatically Characteristics.
-  Resolve them to one explicit `U.Characteristic` or `Bundle` (§4.5).
+* Does an engineering term such as `availability` name a quality family here? A word ending in `-ility` can also concern what a system can do (`A.2.2`) or when a rule applies (`A.2.6`).
+  Resolve a quality-family claim to one explicit `U.Characteristic` or `Bundle` (§4.5).
 * Cross-references are allowed; category collapse is not.
 
 #### C.16.Q:4.7 - Local repair stances and cross-local Bridge discipline
@@ -444,7 +444,7 @@ Do not let the bare word *quality* carry L/A/D/E claim by itself.
 
 In **Tech and normative prose**:
 
-* a consequentially ambiguous quality claim MUST resolve to its known endpoint or, when needed, an explicit transitional `QualitySense`;
+* before relying on a quality claim you MUST resolve any ambiguity that affects that use. While it remains open, retain an early cue if that is all you have. Use an explicit `QualitySense` for each transitional ascription (§§4.0a–4.1);
 * **high-quality, low-quality, quality metric, quality score, quality requirement, model quality, architecture quality, and solution quality** cue inspection of the intended claim;
 * **quality characteristic** MAY appear only as:
 
@@ -488,7 +488,7 @@ The pairs below show which differences to preserve while selecting a reading.
 
 The examples stipulate their named objects and source relations. Each non-`none` `comparisonFrameRef` identifies an A.19.CPM comparison of two admitted profiles under an applicable comparator. Each non-`none` `viewpointRef` resolves one E.17.0 viewpoint episteme.
 
-A named result claim is not assessment work, witness refs do not establish an A.10 evidence-provenance path, and neither witnesses nor a result label establish the grounding relation cited beside them. In the model and architecture improvement examples, the cited result claim asserts the improvement under its named comparison frame; the ascription record refers to that claim.
+A named result claim is not assessment work, witness refs do not establish an A.10 evidence-provenance path, and neither witnesses nor a result label establish the grounding relation cited beside them. Each path name in `evidenceProvenancePathRefs` abbreviates the references to the exact direct relations cited in that path. In the model and architecture improvement examples, the cited result claim asserts the improvement under its named comparison frame; the ascription record refers to that claim.
 
 **Draft:** “The model quality improved.”
 
@@ -566,7 +566,7 @@ qualityTermAscription(
   representationSubstrate = embodied-kinesthetic,
   qualityResultClaimRef = PreconceptualFitClaim_PF3,
   witnessRefs = {EpisodeNotes_3},
-  evidenceProvenancePathRefs = none,
+  evidenceProvenancePathRefs = {},
   empiricalGroundingRelationRef = none,
   endpointPatternLocator = C.16.Q:4.5,
   admissibleUse = inspect the articulated felt-fit account without treating it as a measured Characteristic
@@ -720,7 +720,7 @@ Apply the conditions to the branch used. An ordinary explanation can finish the 
 10. **CC-C16Q-10 - QD default.**
     When *quality* denotes the selector's Q head, use `QS.UseValue` unless an explicit interpretation applies. Identify the bearer of a claim about the quality of an input, a search procedure or its record.
 11. **CC-C16Q-11 - Engineering family discipline.**
-    Resolve engineering `-ility` terms to a `U.Characteristic` or `Bundle`. For composite engineering claims check the joint requirements (§4.5).
+    Resolve engineering quality-family claims to a `U.Characteristic` or `Bundle`. For composite engineering claims check the joint requirements (§4.5).
 12. **CC-C16Q-12 - Functional separation.**
     Function or capability claims remain distinct from quality-family claims.
 13. **CC-C16Q-13 - Bridge accountability.**
@@ -744,7 +744,7 @@ Apply the conditions to the branch used. An ordinary explanation can finish the 
 | --- | --- | --- | --- |
 | **Magic scalar quality** | one number silently stands for several evaluative families | conflates senses and bearers and ignores scoring legality | publish the known endpoint or an explicit transitional `QualitySense` with an admissible normal form |
 | **Preconceptual-as-metric** | felt fit is presented as if it were already a measured characteristic | erases articulation stage and overstates evidence | report the felt mismatch when that answers the question. If a measured indicator is needed, formulate its criterion, justify the proxy and obtain the observation |
-| **Engineering adjective drift** | *reliable, maintainable, or high-quality* without an explicit Characteristic or Bundle | hides measurement shape and scope | state the `U.Characteristic` or `Bundle` under §4.5 |
+| **Engineering adjective drift** | an engineering quality family such as reliability or maintainability is assessed without an explicit Characteristic or Bundle | hides measurement shape and scope | state the `U.Characteristic` or `Bundle` under §4.5 |
 | **Selector ambiguity** | *quality in QD and NQD* is left undefined | confuses candidate value with claims about the search | default to `QS.UseValue` only for the evaluative Q head unless a different sense is declared |
 | **Model-quality collapse** | latent fit, explanatory merit, and control adequacy are merged under one phrase | destroys bearer and frame distinctions | state the distinct claims under their endpoints; use separate transitional ascriptions only while the meanings remain unresolved |
 | **Architecture-vs-description collapse** | *architecture quality* leaves its bearer unclear | conflates a system with its description, carrier or publication | identify the bearer and apply its own criterion (§4.9). Use §5.3a for system and description readings |
@@ -826,7 +826,7 @@ Earlier touchstones such as Pirsig, Popper and Deutsch remain useful for histori
 
   * **A.6.P** when recovered content is relation construction rather than evaluative characterization;
   * **A.6.A** to recover an ambiguous action-oriented claim or question, then its subject pattern;
-  * **C.2.2a, A.16, A.16.1, A.16.2, B.4.1, and B.5.2.0** for language-state positions, early cues, next-use docking, and retreat or reopen; use **A.16.0** only when lineage, branch, loss, or an actual responsibility-handoff history itself must be published as an explicit trajectory account;
+  * **C.2.2a, A.16, A.16.1, A.16.2, B.4.1, and B.5.2.0** for language-state positions, early cues, next-use docking, and retreat or reopen; use **A.16.0** when the answer depends on a history across editions or publication forms, including lost alternatives and changes in responsibility;
   * **C.2.LS, C.2.4, C.2.5, C.2.6, and C.2.7** for language-state facets;
   * **C.2.1** for effective ReferenceScheme, exact result-episteme identity, and optional `EpistemeEmpiricalGroundingRelation`;
   * **A.2.6** for `U.ClaimScope` and `U.ContextSlice`;
@@ -836,7 +836,7 @@ Earlier touchstones such as Pirsig, Popper and Deutsch remain useful for histori
   * **E.17.0** and **E.17.2** for exact viewpoint epistemes and `U.ViewpointRef`; **C.30.AD** and **C.30.ASV** for architecture-description and structural-view use;
   * **F.9** for exact cross-local Bridge occurrences and bounded-use claims; **F.9.1** only for separate optional stance notes about those claims;
   * **A.6.B** when repaired ascriptions become boundary-bearing.
-* **Further distinctions:** **C.3.3** governs any needed comparison or bridge between distinct endpoint kinds; **A.19.CN** governs questions of comparability; **C.2.P** recovers a hidden source or publication use. These questions arise from the claim, not from the shared quality label.
+* **Further distinctions:** Use **C.3.3** for correspondence between distinct kinds and **A.19.CN** to specify a basis for comparing readings; **C.2.P** recovers a hidden source or publication use. These questions arise from the claim, not from the shared quality label.
 * **Publishes vocabulary through:** **E.10, F.17, and F.18** when the `qualityTermAscription` repair-form skeleton, the `QualitySense` starter set, and the red-flag rewrites become stable shared vocabulary.
 
 #### C.16.Q:12.1 - Endpoint-first use

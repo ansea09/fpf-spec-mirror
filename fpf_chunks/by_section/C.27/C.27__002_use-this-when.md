@@ -6,12 +6,12 @@ section_id: "C.27:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:0 — Use This When"
-line_start: 74663
-line_end: 74686
+line_start: 75613
+line_end: 75636
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -58,7 +58,7 @@ A state or rate reading can settle the question. For a limit that must hold thro
 
 Recover **the claim and its subject** from the plan, report, model or observation. Where its exact identity matters, identify the C.2.1 episteme or use a `ClaimAddress` (edition and intrinsic claim identity in its ClaimGraph). For a separately identified adequacy assertion, the EntityOfConcern is that episteme or addressed claim. The reference designates it. E.24.PUB covers its publication.
 
-**First useful move.** Recover what is claimed to change over time, for which subject and conditions. Use `C.27.TA` when its temporal meaning needs clarification, then classify the claim:
+**First useful move.** Recover what is claimed at a time or over a period, for which subject and conditions. Use `C.27.TA` when its temporal meaning needs clarification, then classify the claim:
 
 | Reading | What the claim treats as sufficient | Normal result |
 | --- | --- | --- |

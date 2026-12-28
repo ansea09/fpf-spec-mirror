@@ -6,12 +6,12 @@ section_id: "G.13:14"
 section_title: "Author’s quick checklist (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__015_author-s-quick-checklist-informative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:14 — Author’s quick checklist (informative)"
-line_start: 159633
-line_end: 159641
+line_start: 160583
+line_end: 160591
 dependencies:
   - "A.18"
   - "A.19"
@@ -50,7 +50,7 @@ keywords:
 1. Establish the needed input and mapping from source definitions and actual records under :4.3; register each source snapshot with its `ExternalEdition`.
 2. Reuse or establish the applicable `ClaimMapperCard@Context` with the `MappingPolicyRef` and required edition pins.
 3. If you derive SoS features, declare a `SoSFeatureTransform@Context` and cite CHR typing refs and provenance hooks.
-4. Publish an `InteropSurface@Context` that cites all active `…Ref.edition` values and UTS rows.
+4. For an `InteropSurface@Context`, publish the summary with all active `…Ref.edition` values and UTS rows. For shipment include the additional references required by `G.10:Ext.InteropCitation`.
 5. For a monitored or notifiable source, mapper, feature transform, policy, plane map or embedding change, emit each canonical RSCR cause with its scope and payload pins.
 6. Keep provider and method conditions with the applicable extension and its cited procedure.
 

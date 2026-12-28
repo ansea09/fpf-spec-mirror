@@ -6,12 +6,12 @@ section_id: "C.29:0"
 section_title: "First mathematical move"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__002_first-mathematical-move.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:0 — First mathematical move"
-line_start: 77311
-line_end: 77318
+line_start: 78261
+line_end: 78268
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -43,6 +43,7 @@ dependencies:
   - "C.29.2"
   - "C.29.3"
   - "C.29.BB"
+  - "C.29.PO"
   - "C.31.ASAP"
   - "C.39"
   - "E.10"

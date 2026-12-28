@@ -6,12 +6,12 @@ section_id: "F.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:7 — Conformance Checklist"
-line_start: 144196
-line_end: 144230
+line_start: 145146
+line_end: 145180
 dependencies:
   - "A.10"
   - "A.7"
@@ -60,7 +60,7 @@ Checks that refer to a cut or `SourceCutNote` apply when the work calls for sour
 
 #### F.1:7.2 - Regression checks
 
-- **RSCR-F1-E01 (Edition change).** Recheck only answer-changing claims that used the changed edition.
+- **RSCR-F1-E01 (Edition change).** Check whether the change could affect the answer, including the reason for a previous exclusion. Revisit the affected choices and claims.
 - **RSCR-F1-E02 (Use change).** Recheck which sources, rivals, counterexamples, and limits matter when the question or use changes.
 - **RSCR-F1-E03 (New false friend).** Add a concise warning when recurrent wording confusion changes the receiving answer.
 - **RSCR-F1-E04 (Bounded cut).** Remove non-changing sources or split genuinely different questions when the active cut can no longer be inspected together.

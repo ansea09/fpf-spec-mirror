@@ -6,12 +6,12 @@ section_id: "F.5:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__011_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:9 — Consequences"
-line_start: 145377
-line_end: 145396
+line_start: 146327
+line_end: 146346
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,7 +66,7 @@ Costs:
 
 - authors recover the object and meaning source before naming;
 - some familiar source labels cannot become FPF Tech designations;
-- durable public names may need F.18 and F.17, while actual cross-local relations may need C.3.3 or F.9 even when a local label looks obvious; and
+- durable names need an F.18 settlement, public uses may need an F.17 row, while actual cross-local relations may need C.3.3 or F.9 even when a local label looks obvious; and
 - source text that uses *role* for status, evidence, access, participation, or relation position needs ontological recovery, not suffix editing.
 
 Reopen F.5 when U-kind neutrality, `SystemRole` or `SystemRoleKindDescription` morphology, the Tech-Plain relation, lineage, or durable cross-local naming boundaries change. Reopen a neighboring pattern when the dispute is about the named object itself.

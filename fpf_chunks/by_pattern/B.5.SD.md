@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.SD.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
-line_start: 56622
-line_end: 56827
+line_start: 57568
+line_end: 57773
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -31,7 +31,7 @@ Use this pattern when a discussion is meant to produce an explanation, model, pr
 
 For example, individual module tests have passed, but a reviewer needs grounds for the assembled configuration. Collecting the test reports or asking each participant for an opinion does not yet explain whether their results compose.
 
-A competent expert's answer, an already adequate model or a short clarification may settle the question. Use it. This method does not require a workshop and does not replace engineering, research, strategy or another practice that supplies the subject reasoning.
+A competent expert's answer, an already adequate model or a short clarification may settle the question. Use it, including in any discussion still owed (§4.1). This method does not require a workshop and does not replace engineering, research, strategy or another practice that supplies the subject reasoning.
 
 ### B.5.SD:2 - Problem
 
@@ -65,7 +65,7 @@ Recover an adequate existing answer before assembling new work. Use the explanat
 
 Ask what operations produce the required answer in this subject. An engineering comparison may need requirements, models of alternatives, consequence estimates and an applicability judgement. A source-supported argument may need interpretation of the original claim, its evidence and the receiving use. A causal question needs an appropriate causal method, not an attractive sequence of events.
 
-Work back from the conclusion to the first inference the group cannot yet make. Give a potential contributor the grounds on hand and the decision that turns on the missing step. Can they establish the connection, find where it fails or say which information would settle it? Separate a missing fact from a missing way to use the facts. If the work calls for an operation nobody can yet supply, use [C.39.INV](https://fpf.tools/C.39.INV:4.3) to relate the effect required at this step to effects the participants already know how to produce. Return a question for development if the connection is still missing.
+Work back from the conclusion to the first inference the group cannot yet make. Give a potential contributor the grounds on hand and the conclusion or decision that turns on the missing step. Can they establish the connection, find where it fails or say which information would settle it? Separate a missing fact from a missing way to use the facts. If the work calls for an operation nobody can yet supply, use [C.39.INV](https://fpf.tools/C.39.INV:4.3) to relate the effect required at this step to effects the participants already know how to produce. Return a question for development if the connection is still missing.
 
 Arrange integration as work. Someone must connect the contributions into the answer the receiver needs. This may be a subject expert, a capable facilitator with the necessary subject knowledge, an AI system qualified for the task, or several participants whose contributions fit. The label “facilitator” neither guarantees nor rules out that competence.
 
@@ -84,7 +84,7 @@ Then connect the claims. Use B.5.RA:4.4a to recover an argument implicit in pros
 
 **Can the participants rely on one another’s results?** Have each identify what they counted on others to supply, when and under what conditions. Take each reliance to the proposed supplier. What can they meet together with the other demands on them? Where the answers depend on one another, work from what is already available to the first contribution that can actually be made. Two promises conditional on each other can leave the group without a way to start. Return any shortfall to the dependent choices while they can still change ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)).
 
-For a joint service, find when the required contributions can coincide for the full duration. To promise it, establish whose undertaking or scheduling authority can secure that coverage. For an assembly, compare the loads and interactions at each interface with the conditions under which the adjoining components were shown to work. In learning design, distinguish what instruction supplies from what the learner will later have to do.
+For a joint service, find when each contribution is needed. Allow for handovers and secure any required overlap for its full duration. To promise it, establish whose undertaking or scheduling authority can secure that coverage. For an assembly, compare the loads and interactions at each interface with the conditions under which the adjoining components were shown to work. In learning design, distinguish what instruction supplies from what the learner will later have to do.
 
 Use the form best suited to the subject: a calculation, diagram, connected prose, prototype, table with explained relations or another working product. Choose a form that exposes the reasoning. A canvas or checklist can also help notice an omitted concern.
 
@@ -102,7 +102,7 @@ Where confidentiality prevents full inspection, obtain a permitted qualified jud
 
 #### B.5.SD:4.5 - Obtain only the further construction needed for an answer
 
-Before commissioning a test, ask each side what it could conclude from the same possible report. Could circumstances requiring different decisions still produce that report? Find what the test would have to distinguish ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)) or a course of action justified throughout the remaining uncertainty. If participants would draw different conclusions even with the disputed fact settled, return to the inference or the terms of the decision. Compare the attainable contribution with its cost, delay, risk and displaced work under C.11.DUA.
+Before commissioning a test, ask each side what it could conclude from the same possible report. Could circumstances requiring different answers still produce that report? Find [what the test would have to distinguish](https://fpf.tools/C.16.IR:4.4). One action justified throughout can settle a choice while an explanation remains due. If participants would still disagree with the disputed fact settled, return to the inference or the terms of the decision. Keep required checks. For an additional test compare the attainable contribution with its cost, delay, risk and displaced work under C.11.DUA.
 
 Consider several continuations. A joint test may answer the interaction question. A narrower claim may be sufficient for current use. A revised design may remove the uncertain interaction. Another available result may apply. Deferral may be warranted if the required basis cannot be obtained. Use present adequate knowledge before demanding new evidence.
 
@@ -116,7 +116,7 @@ Give the receiver the connected result in a usable form, with the decisive groun
 
 When a proposed explanation will be used under varying conditions, try a change that could affect its warrant. If a test window disappears, which claims and proposed decisions lose their basis? If the population, interface or load changes, which earlier findings still apply? Follow that connection. An existing argument that covers the variation can answer directly. For a decision confined to this occasion, return the sufficient grounds for it.
 
-Finish when the receiving question has a warranted answer and feasible continuation, including a justified stop. If participants repeat views while the connection remains missing, change the construction, obtain the absent competence or return the blocker.
+A warranted answer and feasible continuation, including a justified stop, can settle the question. Check separately that any promised discussion or opportunity to object took place. If participants repeat views while the connection remains missing, change the construction, obtain the absent competence or return the blocker.
 
 #### B.5.SD:4.7 - Use AI for substantive construction within its competence
 

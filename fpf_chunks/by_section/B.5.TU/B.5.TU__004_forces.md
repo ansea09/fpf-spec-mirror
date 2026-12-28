@@ -6,12 +6,12 @@ section_id: "B.5.TU:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:3 — Forces"
-line_start: 54373
-line_end: 54382
+line_start: 55319
+line_end: 55328
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -27,7 +27,7 @@ keywords:
 
 | Force | Consequence for the method |
 | --- | --- |
-| A question focuses learning, while an unfamiliar account can change the question. | Begin with one intended use and revise it when a construction reveals a consequential distinction. |
+| A question focuses learning, while an unfamiliar account can change the question. | If a construction suggests a different use, can you adopt it? What does it contribute to the answer still due? |
 | A worked source case saves effort, while a new application changes some of its premises. | Reuse the case and identify the changed contribution before carrying over its answer. |
 | Operational fluency and understanding of derivations serve different work. | Recover the depth needed to apply, criticize or alter the contribution. |
 | A small case exposes connections, while a general claim reaches beyond that case. | Keep the demonstrated use and the argument for greater reach distinguishable. |

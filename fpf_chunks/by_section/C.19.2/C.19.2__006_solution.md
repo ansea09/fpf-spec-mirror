@@ -6,12 +6,12 @@ section_id: "C.19.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:4 — Solution"
-line_start: 68968
-line_end: 69033
+line_start: 69914
+line_end: 69979
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -54,7 +54,7 @@ A person or an AI system can read these instructions and also perform the work. 
 
 **Decide what earlier work can supply.** Identify the result needed now. For a conclusion, trace it back to the quantities, observations or assumptions that support it. Which of them could have changed since the earlier application? Use the method to determine how the change could affect the conclusion. For a decision at a threshold, for example, current bounds may place all the values on the same side of the threshold even when the earlier estimate is out of date. That can settle the decision. A request for a new estimate would still call for a value with the stated precision.
 
-When only part of the result is known, try two possible inputs that agree on the available evidence. Could they call for different answers? If so, changing how that evidence is displayed cannot settle the question. Look for an observation whose possible readings separate the inputs at the available precision (C.16.IR §4). Can it still be made? If the required distinction is already recorded, expose it through the existing apparatus and check that the recipient can use it.
+When only part of the result is known, try two possible inputs that agree on the available evidence. Could they call for different answers? If so, changing how that evidence is displayed cannot settle the question. Look for an observation whose possible readings separate the inputs at the available precision (C.16.IR §4). Can it still be made? To settle the whole question, check that the available observations together separate all cases that require different answers. If the required distinction is already recorded, expose it through the existing apparatus and check that the recipient can use it.
 
 **Check what was commissioned.** An agreement can specify a result, an operation or both. An independent repeat, for example, can supply evidence about reproducibility. Use the earlier result for comparison and perform the repeat as agreed. Where a different procedure would serve the purpose, check whether the terms allow it and who can agree to a change (A.11.OP §4.4).
 
@@ -62,7 +62,7 @@ When only part of the result is known, try two possible inputs that agree on the
 
 **Local choice.** Only when two or more already-available eligible alternatives, or another genuine local-choice question over a live set, are current, use `C.11` for `OptionSet`, `ChoiceRule`, probing, and `ChoiceResult`.
 
-**Post-choice enactment.** For a singular selected direct-kind object, use `A.15.2` to plan its application when a plan is needed and `A.15.1` for the dated application Work. `C.24` is the pattern for sequencing, budgeting, checkpointing, and replanning only when the application involves tool-call work.
+**Post-choice enactment.** For a singular selected direct-kind object, use `A.15.2` to plan its application when a plan is needed and `A.15.1` for the dated application Work. `C.24` is the pattern for sequencing, budgeting, checkpointing, and replanning when the action is fixed and tool or service calls must be planned.
 
 #### C.19.2:4.3 - Admit candidates by one use-bounded predicate
 
@@ -74,7 +74,7 @@ When a participant questions an existing or proposed guarantee or a restriction 
 
 For `F > 0` and constant saving `s > 0` per use, the first number of uses covering the extra effort is the least integer at least `F/s`, since `n` uses save `n × s`. Equality recovers the investment. With no positive saving, repetition cannot recover a positive setup cost. For an expected-effort decision with fixed `F`, fixed `s` and the same uncertain number of uses on either path, the expected saving is `s` times the expected count less `F`. If the change affects demand, learning, maintenance or which work is completed, compare the whole continuations (C.11.CRC). To reconsider after setup, start again with what remains to be done and what the current configuration now makes possible (C.42).
 
-Apply `C.11` to the current comparison. If the evidence or the holder’s priorities leave a requested choice open, return the supported comparison, the outstanding question and who can settle it. A completed `ChoiceResult` has one of four forms:
+Use the comparison directly if that is all the recipient needs. Apply `C.11` for a local choice (§4.2). If the evidence or the holder’s priorities leave a requested choice open, return the supported comparison, the outstanding question and who can settle it. A completed `ChoiceResult` has one of four forms:
 
 - `choose now` names the selected option or a set the task accepts, distinguishing ties from incomparability;
 - `reject current set` returns to a named candidate-generation pattern or closes with no current application;
@@ -89,14 +89,14 @@ These four dispositions cover the current `C.11` results. “Configure the rich 
 2. For an already selected apparatus, check its configuration and conditions of use (§4.2). Under `A.3.1`, determine whether the original Method admits the proposed inputs, parameters, operations, required participants, result and acceptance conditions. If a defining condition changes, identify the revised way of doing the work or state what remains unresolved. Use the subject method to establish what guarantee the revised procedure supports. For a missing candidate use §4.2.
 3. When alternatives are current, identify them by their direct kinds and apply the shared eligibility predicate.
 4. For each way of applying the apparatus under consideration, establish what has already been learned, supplied, integrated or checked and what still has to be done to obtain the stated guarantee. Estimate the remaining effort. An existing configuration that suffices needs no further setup.
-5. Compare only the dimensions that can change the current path for the declared use and horizon. These may include time and budget, prior exposure, post-threshold efficiency, transfer, retention, interoperability, downside and reversibility; use their subject-pattern values when needed. Do not compress them into an undeclared scalar.
+5. Compare the dimensions required for the declared use and horizon, including any that could change the conclusion, the choice or its grounds. These may include time and budget, prior exposure, post-threshold efficiency, transfer, retention, interoperability, downside and reversibility; use their subject-pattern values when needed. Do not compress them into an undeclared scalar.
 6. Use the current comparison at the strength it supports (§4.3). If the choice remains open, give the holder the supported alternatives and the premise or priority needed to decide. A completed `C.11 ChoiceResult` may identify a worthwhile probe or another decision. A rejected set leaves no selected application. When a set is accepted, distinguish ties from incomparability and establish who may choose a member for use.
-7. If the result is already supported, check whether you can deliver it now or have to complete an agreed operation first. Deliver the result on those terms and perform any remaining work, including a separately commissioned application. If you cannot carry it out, identify what is missing and which part remains open. Use A.15.2 when a plan is needed and C.24 for tool-call planning. A precise claim about dated Work uses the performer and admission conditions in §4.1.
+7. If the result is already supported, check whether you can deliver it now or have to complete an agreed operation first. Deliver the result on those terms and perform any remaining work, including a separately commissioned application. If you cannot carry it out, identify what is missing and which part remains open. Use A.15.2 when a plan is needed and C.24 to plan tool or service calls for a fixed action. A precise claim about dated Work uses the performer and admission conditions in §4.1.
 8. Inspect the result against the criterion for this use. For another application, check that the accepted method, inputs and assumptions cover its conditions. To establish that the recipient can apply the method with a stated degree of help, examine that recipient’s own performance under those conditions. Keep an application or configuration note when reuse, dispute, automation or consequence makes it useful.
 
 #### C.19.2:4.5 - Stop and reopen
 
 Stop when the result is good enough for the stated use and guarantee, the agreed work is complete and further setup offers too little benefit to justify its cost. Apply any agreed changes to the work, including a waiver, when they take effect. A different use or period of use may justify a different configuration.
 
-Reopen when a consequential counterexample, failed result, changed use or guarantee, changed recurrence horizon, new candidate path, automation need, or changed adaptation cost alters the lawful path. Reopen only the affected application, candidate, choice, plan, or work question under its subject pattern.
+Reopen when a consequential counterexample, failed result, changed use or guarantee, changed recurrence horizon, new candidate path, automation need, or changed adaptation cost could change what the result supports, the work due or the way to proceed. Reopen only the affected application, candidate, choice, plan, or work question under its subject pattern.
 

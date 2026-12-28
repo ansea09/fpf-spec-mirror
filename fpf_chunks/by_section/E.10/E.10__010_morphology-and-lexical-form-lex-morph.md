@@ -6,12 +6,12 @@ section_id: "E.10:8"
 section_title: "Morphology and Lexical Form (LEX.Morph)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__010_morphology-and-lexical-form-lex-morph.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:8 — Morphology and Lexical Form (LEX.Morph)"
-line_start: 122772
-line_end: 123033
+line_start: 123722
+line_end: 123983
 dependencies:
   - "A.10"
   - "A.15"
@@ -290,7 +290,7 @@ A missing or failed attribution alone leaves independently admitted Work intact;
 
 **Notes.**
 1) Scope-sensitive guards preserve every selector declared for their admission use. Add a **Gamma_time** point, interval or policy when time changes membership; do not invent a temporal selector for an atemporal slice.
-2) Proper names of patterns and components that already include “Agent” or “Agency” (e.g., *Agency‑CHR*, *Agent‑Tools‑CAL*) are permitted as **titled terms**; recover a bare “agent” when its precise agency claim is unresolved.
+2) Proper names of patterns and components that already include “Agent” or “Agency” (e.g., *The Agential Role & Agency Spectrum* in A.13 and *C.Agent-Tools-CAL* in C.24) are permitted as **titled terms**; recover a bare “agent” when its precise agency claim is unresolved.
 
 #### E.10:8.9 - LEX-CHR-STRICT — Reserve *Characteristic* for CSLC-measurable aspects
 
@@ -316,7 +316,7 @@ A missing or failed attribution alone leaves independently admitted Work intact;
 **Authoring choice:**
 - Keep ordinary praise or quoted wording ordinary when it carries no FPF-governed claim; use C.16.Q if the evaluative meaning remains hidden.
 - Use one named `U.Characteristic` and its declared CSLC Scale when that one measure carries the engineering quality claim.
-- Use C.25 Q-Bundle-shaped claim content only when several differently typed contributors jointly determine the claim or receiving action. Include only the load-bearing measures, scopes, windows, mechanisms, statuses and evidence.
+- Use C.25 Q-Bundle-shaped claim content when the claim, its required grounds or its use depend on several contributors together. Preserve their distinct roles even when they use the same scale. Include only the load-bearing measures, scopes, windows, mechanisms, statuses and evidence.
 
 **Rationale.** Scope is **set-valued** (USM) and **not** a CHR measurement. Q-Bundle mechanism and status fields carry mechanism references, control presences, certification states, or other status values admitted by their specific patterns; they are not generic governance records or measurements. Claim scope, work scope, CHR measures, qualification window, mechanisms, status values, and evidence keep their own kinds even when one Q-Bundle authoring structure coordinates them. (A.2.6 § 6.2; A.6.1; C.16, A.18, and C.25).
 

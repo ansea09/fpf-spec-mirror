@@ -6,12 +6,12 @@ section_id: "C.3.4:5"
 section_title: "Solution — Declaration, Correspondence, and Judgment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__007_solution-declaration-correspondence-and-judgment.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:5 — Solution — Declaration, Correspondence, and Judgment"
-line_start: 62007
-line_end: 62049
+line_start: 62953
+line_end: 62995
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -54,7 +54,7 @@ For one proposed revision, first check that at least one combination fits the ev
 
 Each row passes exactly when all its failures are dropped. If every such revision is allowed, the answers themselves identify the saved distinctions. Look for the inclusion-minimal sets of waivers yielding `true` and, separately, those allowing a pass. No `true` means the union exceeds the limit.
 
-For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. When testing a single fixed set of outcomes, stop once `k + 1` distinct failures are established ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition.
+For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. If all you need to know is whether up to `k` waivers could clear a single fixed set of outcomes, stop at `k + 1` distinct failures ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition.
 
 When exactly `r` conditions fail and **any** set of that size is possible, fewer than `r` waivers leave a failure in every case. With at least `r`, a pass is possible. If `r > 0` and even one condition remains, it could fail. Only dropping all the additional conditions guarantees a pass then. With `r = 0` the candidate already passes.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.8.MS.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
-line_start: 36290
-line_end: 36683
+line_start: 37151
+line_end: 37544
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -97,7 +97,7 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
 3. **Identify the participating Systems and required relations.** Identify the participating Systems independently, including the users and providers and any repositories, tools or automation that qualify under A.1. Use A.15.6 when project wording leaves the Work, intended-work content or performing organization unclear. Establish the relations required by the named tasks and configuration, such as access, provision, assignment, permission, authority, capability, publication, or direct System use. Keep these predicates distinct; return a missing required relation rather than inferring it from configuration.
 4. **Assess the available route and compare for a live choice.** For a small reversible task, keep an available configuration when the task evidence supports every mandatory criterion, no stop is violated, and its burden is acceptable for this use. This sufficient result needs neither a second route nor a proof that no smaller route exists.
 
-   Open comparison when a failed criterion, material burden, changed task, or plausible alternative could change the configuration decision enough to justify the comparison's cost.
+   Compare the routes if that is the task. For an optional comparison, ask what a failed criterion, material burden, changed task or plausible alternative could change in the finding or choice and whether the gain would justify the cost.
 
    **Build an alternative from a missing contribution.** Start at the first choice a user could no longer make. What would they have to distinguish, obtain or be allowed to change by then? Follow each missing contribution back to someone who could supply it. Can the user obtain it directly, arrange for an earlier result to remain available, or give a provider enough information and authority to make that choice? In the last arrangement, check whether the user must still be able to make the choice independently. A timely answer can supply the result while leaving that task unsupported.
 
@@ -121,7 +121,7 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
 9. **Select an A.22 structure only when organization changes the action.** Establish its four identity discriminators for the named use: independently identified constituents, the selected obtaining relation occurrences, constraints as applied, and the selection-use frame. Apply A.22's tests to an unresolved required value and return its qualified result or gap; retain the proposal where that basis does not support a selected-structure claim.
 
    Only if dated selection Work is asserted, identify the selecting System through A.13, independently admit that Work through A.15.1 with its Method enactment, and establish any claimed direct participation or operation binding. F.6 applies afterward when assignment-bound attribution is needed.
-10. **Keep editions and reliance accounts separate.** When a curated Method Base is used, maintain its C.2.1 edition account. Add a named-use episteme when a receiving decision needs that separate focus and its claims about the Systems, Work, capabilities or relations relied on. Use C.13 only when a materialized construction account changes the receiving use. Publication and actual access remain separate results.
+10. **Keep editions and reliance accounts separate.** When a curated Method Base is used, maintain its C.2.1 edition account. Add a named-use episteme when a receiving decision needs that separate focus and its claims about the Systems, Work, capabilities or relations relied on. Use C.13 if the recipient needs the construction explained. Keep a trace when that use calls for one. Publication and actual access remain separate results.
 11. **Establish coverage and carry out the task probes the work requires.** Cover the materially different mandatory tasks and the conditions in which they can be needed together. One applicable rule, bound or group of observations may settle several. For an unresolved condition, choose a test whose result could change the decision. Set its criterion and conditions before the trial. If a new performance is part of the order, carry it out even when existing grounds settle the design question.
 
     For a simple case, observing the user performing the task can be enough. Identify a dated task Work only when the receiving claim needs that occurrence; then supply A.13 and independent A.15.1 admission, with F.6 only for needed assignment-bound attribution.

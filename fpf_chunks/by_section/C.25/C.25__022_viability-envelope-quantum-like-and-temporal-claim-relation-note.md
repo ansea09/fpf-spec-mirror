@@ -6,12 +6,12 @@ section_id: "C.25:20a"
 section_title: "Viability-envelope, quantum-like, and temporal-claim relation note"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__022_viability-envelope-quantum-like-and-temporal-claim-relation-note.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:20a — Viability-envelope, quantum-like, and temporal-claim relation note"
-line_start: 72755
-line_end: 72772
+line_start: 73701
+line_end: 73718
 dependencies:
   - "A.15"
   - "A.18"
@@ -37,7 +37,7 @@ keywords:
 
 ### C.25:20a - Viability-envelope, quantum-like, and temporal-claim relation note
 
-Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence affects action. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
+Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence matters to an explanation or a choice. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
 
 For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, derive the relevant conditions from ways that work can fail, and obtain bounds from the receiving requirements and actual provision. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. A supported diagnosis can finish the use: a known violation establishes failure of the conjunction even while another condition is unknown; a positive viability claim needs all required conditions supported.
 
@@ -47,7 +47,7 @@ Useful outputs:
 
 - one `C.2.1` quality-claim episteme with Q-Bundle-shaped content when the issue is quality decomposition;
 - a `C.26.3` supported envelope diagnosis or conditional regulation proposal, with the grounds required by that result;
-- a `C.27` temporal-claim adequacy card when a claim used to change action says that an intervention changes a rate, recovery, or cadence; state its effort, window, and resistance where load-bearing;
+- a `C.27` assessment in prose or on a card when an intervention is said to change a rate, recovery or cadence. State the effort, window and resistance where they matter.
 
 #### C.25:20b - Architecture-decision Q-Bundle boundary
 

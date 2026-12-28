@@ -6,12 +6,12 @@ section_id: "B.5.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:4 — Solution"
-line_start: 54177
-line_end: 54264
+line_start: 55123
+line_end: 55210
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -63,7 +63,7 @@ To support one specified range T, try a method you have. Seek a case in T where 
 
 ##### B.5.MR:4.2.2 - Construct or select an abstraction
 
-Which conclusion, choice and grounds must remain available? Hold the proposed summary fixed and vary everything it leaves open, including how the parts fit together. If two completions require different answers, find what the summary concealed. An exact answer can be recovered from the summary alone only if it is constant throughout each such group. If it is, assign that answer to the group. To choose an action it can suffice that the group admits one action that works throughout. To justify the choice, preserve the premises from which that guarantee follows.
+Which conclusion, choice and grounds must remain available? Hold the proposed summary fixed and vary everything it leaves open, including how the parts fit together. If two completions require different answers, find what the summary concealed. An exact answer can be recovered from the summary alone only if it is constant throughout each such group. If it is, assign that answer to the group. For actual use, how can the recipient obtain it from the summary in time? To choose an action it can suffice that the group admits one action that works throughout. To justify the choice, preserve the premises from which that guarantee follows.
 
 **Could I still make the change?** A design can remain admissible while the only way to reach it has disappeared. Compare the permitted changes from the same starting model. [Trace the updates](https://fpf.tools/C.37.MM:4.4) to see which alternatives you can still reach. If you must be free to revise again in any order, [compare what the editor must leave possible after every further revision](https://fpf.tools/C.37.MM.IE:4.1).
 
@@ -93,7 +93,7 @@ To go back, release the local choices together. Try to derive the same conclusio
 | L1, local | Conditions shared by a particular setting or recurrent local population. |
 | L0, individual | The identity of the particular entity or occurrence being modeled. Its unobserved characteristics can remain open. |
 
-**Use the levels when deciding what a result establishes.** Identifying an occurrence at L0 leaves open which assertions about it have evidence. Separate what was required or intended from what could be expected on the evidence available then. To establish what happened, obtain evidence of the event in relation to the requirement in force. Even a bound can settle compliance. To assess a rule at L2, derive the promised result for every permitted application or exhibit one that defeats that guarantee. A claim about how often the result was achieved calls for evidence about the eligible population and period. An argument about what follows from the rule also leaves its authorship open. C.39.QR:4.2–4.3 connects each claim to its grounds. See [§5.4](https://fpf.tools/B.5.MR:5.4).
+**Use the levels when deciding what a result establishes.** Identifying an occurrence at L0 leaves open which assertions about it have evidence. Separate what was required or intended from what could be expected on the evidence available then. To establish what happened, obtain evidence of the event in relation to the requirement in force. Even a bound can settle compliance. To assess a guarantee for every application of an L2 rule, derive the result throughout its range or exhibit a permitted application that defeats it. For a probability claim test the promised probability (§4.1). A claim about how often the result was achieved calls for evidence about the eligible population and period. An argument about what follows from the rule also leaves its authorship open. C.39.QR:4.2–4.3 connects each claim to its grounds. See [§5.4](https://fpf.tools/B.5.MR:5.4).
 
 Check each pair for one inquiry under §4.2. Establish which earlier assertions every remaining design or permitted performance satisfies. Show that at least one remains. If the step is strict, name an answer that can no longer be obtained. The same test applies to two models of one design or method, including when both are disciplinary models.
 

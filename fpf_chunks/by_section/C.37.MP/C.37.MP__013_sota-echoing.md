@@ -6,12 +6,12 @@ section_id: "C.37.MP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__013_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:11 — SoTA-Echoing"
-line_start: 94043
-line_end: 94054
+line_start: 94993
+line_end: 95004
 dependencies:
   - "A.10"
   - "A.3.1"

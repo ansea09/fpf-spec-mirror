@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
-line_start: 92989
-line_end: 93497
+line_start: 93939
+line_end: 94447
 dependencies:
   - "A.1"
   - "A.10"
@@ -98,7 +98,7 @@ CulturalEvolutionCaseCard@Context:
   NextActionOrStop:
 ```
 
-`@Context` helps retrieve the card. `CaseScopeOrModelUseBoundary` bounds the claim about the practice. Keep a local trend local. Variants can be generated, inherited, retained or observed. For an archive or front use C.18 or C.19.
+`@Context` helps retrieve the card. `CaseScopeOrModelUseBoundary` bounds the claim about the practice. Keep a local trend local. Variants can be generated, inherited, retained or observed. Use C.18 for an archive or front and C.19 for the policy over a live pool.
 
 `PublicationRefs` may name the E.17 source-backed face or E.24.PUB publication occurrence, publication form, presentation carrier, audience-declaration episteme, bounded-use-declaration episteme, or availability claim needed by this case. Establish actual access, reliance, use and Work separately.
 
@@ -204,9 +204,9 @@ If a proposal fails, did anyone get to consider it? Separate a restriction on wh
 
 Confirmed uses can meet a minimum. To rule it out, show that even including unreported and still possible uses we must fall short. Can the uses we promise take place together with one shared teacher or session? Where undecided, report the confirmed count and what could change the answer.
 
-**Should we investigate further?** Those empowered to act locally may have enough grounds to do so. A forecast may suffice while the explanation remains open. Keep plausible alternatives that could change the action, forecast or use, with the uncertainty that matters (B.5, B.5.2). For a state space and transition law use A.3.3. For causal claims distinguish rival causes (C.28). Take evidence to A.10, measurement to C.16 and time to C.27.
+**Should we investigate further?** Those empowered to act locally may have enough grounds to do so. A forecast may suffice while the explanation remains open. Keep plausible alternatives that could change the explanation, forecast, action or grounds for relying on them, with the uncertainty that matters (B.5, B.5.2). For a state space and transition law use A.3.3. For causal claims distinguish rival causes (C.28). Take evidence to A.10, measurement to C.16 and timing to C.27.TA. Use C.27 to judge what the temporal claim supports.
 
-What attainable finding could justify the cost of inquiry, including design, description, delay, burdens and displaced work (C.11.DUA)? For a deciding System with a bounded choice use C.11. For the next action during Work use A.15.7. Design and conduct the inquiry by the relevant field Method or DPF. An unavailable or unhelpful inquiry leaves independently supported claims intact.
+Meet any requirement to investigate. What attainable finding could justify the cost of further inquiry, including design, description, delay, burdens and displaced work (C.11.DUA)? For a deciding System with a bounded choice use C.11. For the next action during Work use A.15.7. Design and conduct the inquiry by the relevant field Method or DPF. An unavailable or unhelpful inquiry leaves independently supported claims intact.
 
 Use the smallest form needed to keep existing FPF meanings together.
 
@@ -363,7 +363,7 @@ An engineering development loop may use C.36, but it does not automatically beco
 
 #### C.36:4.4 - Platform, Regime, And Attractor Wording
 
-Use clear domain meanings. Recover the object or relation when platform, regime or attractor wording leaves an action-changing ambiguity.
+Use clear domain meanings. Recover the object or relation when platform, regime or attractor wording leaves an ambiguity that affects the claim or action.
 
 - Platform, recommendation environment, visibility infrastructure, algorithmic mediator, or platform-regime wording may name a System, a System classified under a local system-role kind, another relation participant, a system or product architecture, recognition or selection relation, measurement or visibility relation, publication relation, model-use boundary, project scope, or source-currentness relation.
 - Measurement regime wording may name a characteristic space, measurement relation, visibility relation, publication relation, dashboard relation, source-currentness relation, or comparison setup.
@@ -434,7 +434,7 @@ Teams have coordinated two agents trained by separate runs of their own software
 | If the current question is... | Use... |
 |---|---|
 | method, technique, algorithm, practice, or developmental-machinery wording as a way of doing work | `A.3.1`, `A.3.2`, `A.15`, and `C.23` as applicable |
-| discipline-level composition and comparison | `C.20` |
+| what forms a discipline, or how two fields compare | `C.20` for each field’s composition. For a comparison, identify what will be compared and on what grounds (`C.20` §4.9, `A.19.CPM`). |
 | term durability, naming restoration, or bridges across contexts | `F.17`, `F.18`, and `F.9` |
 | archive, front, Q-front, descriptor, distance, retained exploration value, or stepping-stone value | `C.18` |
 | current pool treatment, exploration or exploitation policy, graduation, narrowing, or sunset | `C.19` |
@@ -500,7 +500,7 @@ An author may learn to explain the choice while a specialist does the searching.
 | **CC-C36-8 — Separate effect test** | The intervention's expected effect, observed value, measurement relation, and effect claim are recoverable separately; observing a value alone does not prove the effect. |
 | **CC-C36-9 — Neighbor boundary** | Use the patterns for archive/front, pool, selected-set, local-choice, publication, architecture, currentness, transformation, Work, and mathematical-model claims when those claims are at issue. |
 | **CC-C36-10 — Source and refresh** | Every adopted SoTA move retains its stated limit and currentness trigger; a source label or newer date alone does not establish a cultural relation. |
-| **CC-C36-11 — Possible development** | When the question is how the practice may develop, the answer retains credible action-changing hypotheses and relevant uncertainty; it may finish as a bounded forecast or continuation on sufficient available grounds. A selected observation or intervention has a feasible, worthwhile receiving contribution, including study-design effort and displaced work. Use `B.5`/`B.5.2` for needed hypotheses and consequences, `C.11.DUA` for a questionable inquiry demand, `C.11` for an already formed bounded choice, and the DPF or field Method for selected inquiry. There is no fixed hypothesis count or compulsory next probe. Actual tested change, temporal, dynamics, and causal claims keep the evidence conditions set by their own patterns. |
+| **CC-C36-11 — Possible development** | When the question is how the practice may develop, retain credible hypotheses that could change the explanation, forecast, action or their grounds. Report the relevant uncertainty. A bounded forecast or continuation can suffice. Meet any requirement to investigate. For an optional observation or intervention, check feasibility and weigh the attainable gain against the full burden, including study design and displaced work. Use `B.5`/`B.5.2` for needed hypotheses and consequences, `C.11.DUA` for a questionable inquiry demand, `C.11` for an already formed bounded choice, and the DPF or field Method for selected inquiry. The method itself prescribes no hypothesis count or further probe. Actual tested change, temporal, dynamics, and causal claims keep the evidence conditions set by their own patterns. |
 | **CC-C36-12 — Learning to revise a practice** | When it matters, establish who found, made and recognised the comparison, what the selected material concealed and what participants can still vary when support changes. |
 
 ### C.36:8 - Common Anti-Patterns and How to Avoid Them
@@ -520,7 +520,7 @@ An author may learn to explain the choice while a specialist does the searching.
 
 Positive consequences:
 
-- practitioners can identify the cultural-evolution question and finish a qualified current account or warranted continuation, selecting a new inquiry only when it contributes enough to the receiving use;
+- practitioners can identify the cultural-evolution question and finish a qualified current account or warranted continuation, selecting an optional inquiry only when it contributes enough to the receiving use;
 - style, tradition, practice, platform, regime, and technique labels remain usable without becoming root kinds;
 - engineering development loops, cultural-evolution cases, archive and front relations, selected-set result declaration, publication, and refresh stay distinct; practitioners apply the definition and test for each claim they make;
 - music, dance, science, medicine, pedagogy, organization, product-family, and AI-agent cases can share one FPF modeling line.

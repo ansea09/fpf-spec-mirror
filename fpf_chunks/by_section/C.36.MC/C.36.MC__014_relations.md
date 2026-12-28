@@ -6,12 +6,12 @@ section_id: "C.36.MC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__014_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:12 — Relations"
-line_start: 112067
-line_end: 112077
+line_start: 113017
+line_end: 113027
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -25,7 +25,7 @@ keywords:
 ### C.36.MC:12 - Relations
 
 - A.3.1.MV supplies either an admitted Method variant or a status-preserved candidate lineage. A.3.1.MI can supply bounded introduction and later-practice observations. Use A.15.1 to establish enactment when the claim identifies a particular Work that performed the admitted Method. A population claim requires evidence of the performances and units covered at its scale. The candidate branch preserves its source accounts and description epistemes under their own maintained results without asserting Method admission or enactment. Neither input establishes a cultural predicate.
-- `C.20` governs Discipline recognition and `C.36` the bounded cultural-evolution question. `A.6.RCD` derives the needed bounded relation-bearing claim and stops at the lightest disposition. `A.6.REL` supplies occurrence identity only when a later use must distinguish obtaining occurrences.
+- `C.20` governs Discipline recognition and `C.36` the bounded cultural-evolution question. `A.6.RCD` derives the needed bounded relation-bearing claim and stops at the lightest disposition. `A.6.REL` applies the identity rule of that relation to counting and distinguishing occurrences.
 - `A.3.1` governs Method admission, `A.3.2` `U.MethodDescription` membership, `A.13` precise Agent bases, `A.15.1` intervention and receiving Work plus a named `enactsMethod` occurrence, and `A.10` evidence and reliance. Candidate accounts, source labels, carriers, descriptions without that membership basis, and teaching events substitute for none of them.
 - Use `C.39.RQ:4.1` to find what an operation contributes and `C.39.RQ:4.4` to examine a disputed criterion. Use `C.11.DUA` to compare what an inquiry or proposed rule adds with its full cost and to find a feasible way forward. Check permission separately. Use the field’s methods to design any experiment and establish what Work actually took place.
 - `B.5` and `B.5.2` govern durable hypothesis generation and consequences. `C.27` applies only to a temporal adequacy question, `A.3.3` only to a state-space and transition-law claim, `C.28` only to causal reliance, `A.15.7` only to a next action in ongoing Work, and `C.11` only after a chooser and OptionSet exist.

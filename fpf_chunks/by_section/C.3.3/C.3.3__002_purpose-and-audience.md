@@ -6,12 +6,12 @@ section_id: "C.3.3:1"
 section_title: "Purpose and Audience"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__002_purpose-and-audience.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:1 — Purpose and Audience"
-line_start: 61742
-line_end: 61745
+line_start: 62688
+line_end: 62691
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -25,5 +25,5 @@ keywords:
 
 ### C.3.3:1 - Purpose and Audience
 
-A catalogue editor importing `Vehicle` as `TransportUnit` needs to know which distinctions survive (§9.1). A change in claim scope or word sense calls for a separate check (§7.1).
+Can you reuse an earlier classification, or did the import lose a distinction you need? Compare the definitions first (§5). For missing cases available only in batches, see §7.2. A catalogue editor importing `Vehicle` as `TransportUnit` needs to know which distinctions survive (§9.1). A change in claim scope or word sense calls for a separate check (§7.1).
 

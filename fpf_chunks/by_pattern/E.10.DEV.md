@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.DEV.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
-line_start: 123796
-line_end: 124026
+line_start: 124746
+line_end: 124976
 dependencies:
   - "A.15"
   - "A.2.2"
@@ -122,7 +122,7 @@ DevelopmentEvolutionWordingRecoveryLine:
 | An episteme, problem formulation, body of knowledge, or MethodDescription changed | Use `C.2.1` to identify each compared episteme by its claim content, EntityOfConcern, and effective ReferenceScheme; name the editions and changed content needed by the comparison. Stop when this answers the receiving use. Use `C.22.2` when a reviewable problem-side formulation is needed, `A.3.2` for a separate MethodDescription membership question, and `A.6.3.RT` for a needed same-EntityOfConcern representation transition. Add a source return, A.10 descriptive source-to-use account and bounded `RelianceDisposition`, or `G.11` currentness check only when the receiving claim or use needs that contribution. |
 | A cultural population or discipline generated, transmitted, reconstructed, recognized, selected, retained, or lost variants | Use `C.36` for the cultural claim. Use `C.36.P` only when cultural wording remains unclear. Preserve the population or practice boundary, period, variants, relations and evidence needed by that claim, and any separately claimed intervention. |
 | A non-cultural population or lineage evolved | Recover the dimensions on which the claim or use relies, such as population or lineage identity, membership, generation, reproduction or inheritance, variation, selection, retention or loss, environment, distribution, posture and evidence. Apply the relevant domain account and its requirements; a sufficient supported domain claim can finish here. Name an architecture gap only if the receiving FPF use requires a definition or relation that the available account does not supply. Cultural evolution and one-holder change remain separate branches. |
-| An engineering search changed its archive, front, pool, generator policy, or possibility space | Return the particular claim to `C.17`, `C.18`, `C.19` or the applicable search Method. Use `G.5` for a needed generator or selection mechanism and `G.11` for a currentness or refresh question. Establish any separately claimed population relations under their own conditions. |
+| An engineering search changed its archive, front, pool, generator policy, or possibility space | Return the particular claim to `C.17`, `C.18`, `C.19` or the applicable search Method. Use `G.5` for family registration, dispatch or declaration of a selected set, `A.19.SelectorMechanism` for the selection operation and `G.11` for a currentness or refresh question. Establish any separately claimed population relations under their own conditions. |
 | A model predicts or simulates development or evolution | Use `A.3.3` for the dynamics account; name the model edition, state or position space, transition law, validity boundary and posture, plus an observation relation when the use requires it. Use `A.19` for a needed CharacteristicSpace declaration, `C.29` for an unresolved mathematical representation or transfer question, and `C.27` for a separate temporal-claim adequacy question. Model output is not actual change. |
 | A practitioner proposes development opportunities or a programme | Choose the return for the unresolved question. If an opportunity cue still needs a reviewable problem-side formulation, use `C.22.2`. If a decision needs the contribution of a realizable finite change from the current configuration, use `C.11.CRC` under a declared comparison basis; reuse a sufficient current comparison. For a local choice with a current chooser and `OptionSet`, use `C.11`. When intended future Work must be planned, use `A.15.2` to describe it in a WorkPlan about an existing subject. Use the applicable domain Method for the development content. Stop when the needed result is sufficient. |
 | The current expression means learning, teaching, training, model fitting, inference, or information acquisition | Use the direct subject pattern; use `E.10.LRN` only when a learning-related wording question remains. |

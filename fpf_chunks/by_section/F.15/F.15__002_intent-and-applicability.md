@@ -6,12 +6,12 @@ section_id: "F.15:1"
 section_title: "Intent and applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__002_intent-and-applicability.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:1 — Intent and applicability"
-line_start: 149029
-line_end: 149060
+line_start: 149979
+line_end: 150010
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -26,6 +26,7 @@ dependencies:
   - "A.6.1"
   - "A.6.5"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "E.10.D2"
   - "E.17"

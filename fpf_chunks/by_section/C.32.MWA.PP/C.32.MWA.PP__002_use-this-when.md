@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:0 — Use This When"
-line_start: 89805
-line_end: 89840
+line_start: 90755
+line_end: 90790
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -37,7 +37,7 @@ A comparison uses at least two serious arrangements, including the feasible incu
 
 The intended user can interpret the supplied Methods or obtain qualified interpretation, discuss work with participants, and compare commitments. The user need not possess every supported mastery. The setting can be one person's work with AI, an enterprise, an external provider with clients, independent practitioners or a combination. These examples do not limit the Method to development, offices or one organization.
 
-Use an adequate existing arrangement directly. An isolated access repair, routine assignment under sufficient capacity or qualified supplier comparison need not trigger another architecture exercise. Do not repeat A.3.1.QM's individual connection work. If the only question is whether a named relation or Method composite is supported, use C.30 or B.1.5 and stop with that clarification; there is no C.32.MWA.PP comparison to complete until a materially different arrangement could change the decision. Do not invent a rival merely to enter the pattern.
+Use an adequate existing arrangement directly. An isolated access repair, routine assignment under sufficient capacity or qualified supplier comparison need not trigger another architecture exercise. Do not repeat A.3.1.QM's individual connection work. If the only question is whether a named relation or Method composite is supported, use C.30 or B.1.5 and stop with that clarification; there is no C.32.MWA.PP comparison to complete until a materially different arrangement could affect the comparison or decision. Do not invent a rival merely to enter the pattern.
 
 Use the strategic or subject practice first when the unresolved question is only whether the aim is worthwhile or what the Method should do. Return here when performance and support can change that answer. Project, process, case, lifecycle, table and diagram views are not architecture alternatives unless their underlying proposed relations differ. A mathematical graph is one possible representation when its nodes, edges, semantics and use have been selected; otherwise name the structures and relations.
 

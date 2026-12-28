@@ -6,12 +6,12 @@ section_id: "A.16.2:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 38855
-line_end: 38861
+line_start: 39716
+line_end: 39722
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -38,5 +38,5 @@ keywords:
 - **Silent downgrade.** The publication loses closure, a selected route, a passed endpoint test, publication availability, or current use, but no one updates the affected claim.
 - **Retreat as erasure.** Earlier witnesses disappear even though they remain valid.
 - **Respecify as silent repair.** `respecify` is used to hide an epistemic precision restoration that belongs to later repair governing patterns.
-- **Silent branch disappearance.** A branch stops mattering, but no retirement or supersession note is published.
+- **Silent branch disappearance.** Users cannot tell that a branch has been retired or replaced. Make the change visible in the publication or its history. Add a separate note if needed (§21.3).
 

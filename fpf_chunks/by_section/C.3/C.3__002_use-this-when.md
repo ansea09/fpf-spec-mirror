@@ -6,12 +6,12 @@ section_id: "C.3:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:0 — Use This When"
-line_start: 61121
-line_end: 61134
+line_start: 62067
+line_end: 62080
 dependencies:
   - "A.1"
   - "A.11"
@@ -50,11 +50,11 @@ Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A l
 
 **What goes wrong if missed.** Two catalogues both say “customer”. Their criteria may differ. Even if the criteria agree, one catalogue may omit a qualifying customer.
 
-**What this buys.** Establish membership, then decide whether a list can support the receiving use.
+**What this buys.** Establish who or what qualifies, or what a list or a count settles without identifying every member.
 
 **Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
-**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If a record reports an effect, check which candidates could have produced it before attributing it to one of them. For instance, an operating report counts a pump if it circulated coolant through the exchanger during the interval. The meter established flow and only pump #14 could have driven it. This qualifies #14. Use a separate declaration or list when the recipient needs one.
+**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If a record reports an effect, check which candidates could have produced it before attributing it to one of them. For instance, an operating report counts a pump if it circulated coolant through the exchanger during the interval. The meter established that flow during the interval. It required a pump, and only pump #14 could have driven it. This qualifies #14. Use a separate declaration or list when the recipient needs one.
 
 **Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 

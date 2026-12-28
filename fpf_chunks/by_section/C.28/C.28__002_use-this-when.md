@@ -6,12 +6,12 @@ section_id: "C.28:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:0 — Use This When"
-line_start: 75588
-line_end: 75658
+line_start: 76538
+line_end: 76608
 dependencies:
   - "A.10"
   - "A.15"
@@ -95,10 +95,10 @@ CausalUseTriageRecord:
   liveThreats?
   supportedUse?
   unsupportedUse?
-  nextCausalUseAction
+  nextCausalUseAction?
 ```
 
-`supportedUse` states the warranted claim or reliance within its limits. `unsupportedUse` gives the nearby stronger use still open.
+`supportedUse` states the warranted claim or reliance within its limits. `unsupportedUse` gives the nearby stronger use still open. In triage or on the local card (§4.2), omit `nextCausalUseAction` when returning the assessment completes the task.
 
 ```text
 nextCausalUseAction =

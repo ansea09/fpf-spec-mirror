@@ -6,12 +6,12 @@ section_id: "B.1.6:5"
 section_title: "Aggregation Rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__008_aggregation-rules.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:5 — Aggregation Rules"
-line_start: 47954
-line_end: 47989
+line_start: 48898
+line_end: 48933
 dependencies:
   - "A.1"
   - "A.10"
@@ -53,7 +53,7 @@ keywords:
 
 For capacity that becomes available again after use, compare simultaneous demands with usable capacity in each relevant interval. For fixed demands on freely divisible capacity with no other constraints, the comparison suffices. In each interval allocate each use its demand. The sum fits, and capacity is available again in the next interval. When the uses can move, a conflict in one schedule can disappear in another. If each request needs one eligible slot to itself, look for a group whose requests outnumber the distinct slots open to them (C.39.SA §4.2). Any such shortage survives rescheduling. If assignment must start before demand is known, check what the allocator can still guarantee with the information then available (C.43 §4.3).
 
-**What would we pay for again?** For a decision now, start from what is still usable. Which preparation, execution, assessment, transition and recovery work remains under each option? Count a common setup once if it actually serves the selected trials together. Include any repeat a change of version, state or timing requires. To compare creating the alternatives from a common start, put back their respective preparation costs (C.31.ASAP §4.3, C.42 §4.5, illustrated in §5.1).
+**What would we pay for again?** For a decision now, start from what is still usable. Which preparation, execution, assessment, transition and recovery work remains under each option? Count a common setup once if it actually serves the selected trials together. Include any repeat a change of version, state or timing requires. To compare creating the alternatives from a common start, put back their respective preparation costs (C.31.ASAP §4.3, C.42 §§4.5 and 5.1).
 
 For example, selection and acceptance each use the same trial. The test consumes six machine-hours, including two for setup. The two reviews use no further machine time. Count six machine-hours. A required repeat with the same setup adds four, or six if the rig must be reset. Allocating some of that charge to acceptance leaves the total unchanged.
 

@@ -6,12 +6,12 @@ section_id: "C.31.RSA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:7 — Conformance Checklist"
-line_start: 85417
-line_end: 85433
+line_start: 86367
+line_end: 86383
 dependencies:
   - "A.10"
   - "A.19"
@@ -43,7 +43,7 @@ keywords:
 | ID | Check |
 | --- | --- |
 | `CC-C31.RSA-1` | The account identifies reusable and bespoke loci and the intended use. Reuse an adequate account; triage and full-description forms are optional. |
-| `CC-C31.RSA-2` | An accounting description identifies its structures, aspects, accounting rule, reuse, residue and relevant uncertainty. It states the bounded use and any action-changing restriction. Numeric shares retain the counting and scale basis in section 4.3. |
+| `CC-C31.RSA-2` | An accounting description identifies its structures, aspects, accounting rule, reuse, residue and relevant uncertainty. It states the bounded use and what the figures or other evidence leave open. Numeric shares retain the counting and scale basis in section 4.3. |
 | `CC-C31.RSA-3` | Report-only shares are marked report-only unless every outside-RSA use being made and named in the claim-use boundary meets the conditions defined by its applicable pattern. |
 | `CC-C31.RSA-4` | No text treats RSA as proof of modularity, quality, or any outside-RSA use named in the claim-use boundary. |
 | `CC-C31.RSA-5` | Heterogeneous slot labels are not summed unless a declared accounting basis and aggregation rule make the operation admissible. |

@@ -6,12 +6,12 @@ section_id: "C.25:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:12 — Relations"
-line_start: 72534
-line_end: 72559
+line_start: 73480
+line_end: 73505
 dependencies:
   - "A.15"
   - "A.18"
@@ -41,15 +41,15 @@ keywords:
 
 **C.27 temporal-claim relation.**
 
-Consult C.27 when effort, braking, redirection, stabilization, recovery rate or rhythm changes action. Include such a factor here only when it contributes to the quality claim. Temporal adequacy alone can leave other failure modes open.
+Consult C.27 when effort, braking, redirection, stabilization, recovery rate or rhythm matters to an explanation or a choice. Include such a factor here only when it contributes to the quality claim. Temporal adequacy alone can leave other failure modes open.
 
 **Other relations.**
 
 - **Builds on:** `A.2.6` for scope algebra, `A.6.1` for operation-declaration references when current, and `C.16 / A.18` for CHR legality.
 - **Coordinates with:**
-  - `C.2.2a`, `A.16.0`, `A.10` for ordinary reliance on a bounded cross-context use;
+  - `C.2.2a` for a language-state position, `A.16.0` for its history when needed, and `A.10` for ordinary reliance on a bounded cross-context use;
   - `B.3` only when a named assurance claim is current;
-  - `A.15` for gate use;
+  - `A.15` for role, Method and Work alignment, `A.21` for a gate decision;
   - `C.16.P` for unresolved characteristic, scale, score, metric, or proxy wording inside a quality-family statement;
   - `C.16.Q` for overloaded quality or evaluative-characterization wording;
   - `C.33`, `C.34`, and `C.35` when captured structure, lost structure, preservation, or generated-result adequacy becomes part of a composite architecture quality family;
@@ -59,5 +59,5 @@ Consult C.27 when effort, braking, redirection, stabilization, recovery rate or 
 
 #### C.25:12.1 - Endpoint function in evaluative classification
 
-Enter directly when the quality and its contributors are clear (§2). If you used `qualityTermAscription(...)`, follow it to the resulting Characteristic, Q-Bundle or objective under its own pattern.
+When the quality is clear, test which contributors the claim needs (§4.1). If you used `qualityTermAscription(...)`, follow it to the resulting Characteristic, Q-Bundle or objective under its own pattern.
 

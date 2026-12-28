@@ -6,17 +6,18 @@ section_id: "C.26.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:intro — Intro"
-line_start: 74018
-line_end: 74023
+line_start: 74964
+line_end: 74969
 dependencies:
   - "A.10"
   - "A.15"
   - "A.19"
   - "A.3"
+  - "A.3.3"
   - "A.6"
   - "B.3"
   - "C.16"

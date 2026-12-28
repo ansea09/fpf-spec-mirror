@@ -6,12 +6,12 @@ section_id: "D.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:4 — Solution"
-line_start: 113331
-line_end: 113449
+line_start: 114281
+line_end: 114399
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"
@@ -112,7 +112,7 @@ Where the two directions of dependence meet, ask **what makes the loss accompany
 
 **Can we still change course in time?** Work back from each loss that would be too late to repair, allowing time to discover the threat, object, decide and act. To promise protection through a transition, start with the acceptable outcomes at the end. At the last decision keep a choice only if every response covered by the promise leads to an acceptable outcome. Check the whole interval from the decision to that outcome. Each protection must hold when it is due. Restoring it by the next observation can conceal an earlier breach. Where the chooser cannot yet tell situations apart, the same choice must work for all of them. At the preceding decision apply the same test throughout the interval to the next decision and require a workable further choice for each observation the chooser may then receive. Retain together the possibilities that would still look alike. Continue back to now.
 
-Where responsibility changes hands, carry the same constraint across occasions. The next decision must depend only on what that decision maker can learn in time, including any agreed record of earlier choices. If two paths that call for different replies become indistinguishable after handover, a separate workable continuation for each path does not suffice. Select compatible actions for all the paths that can still arise under the same plan.
+Carry the same constraint across occasions, including when information is lost or responsibility changes hands. The next decision must depend only on what that decision maker can learn in time, including any agreed record of earlier choices. If two paths that call for different replies become indistinguishable after handover, a separate workable continuation for each path does not suffice. Select compatible actions for all the paths that can still arise under the same plan.
 
 Why does this work? For the last choice you have checked the outcome itself. At each earlier choice keep a continuation already shown to work, including the choices of all later participants. A choice now qualifies only if the retained continuations agree wherever a later participant must act on identical information. This gives a way through a bounded sequence under the stated information, powers and possible responses. It can fail even though a planner who knew the future could always find a way. Seek earlier information, a reversible choice or a change of authority. For continuing work show how the conditions for repeating the protection are restored and how each outstanding obligation will be met in time. Postponing the same loss at each step can leave someone waiting forever.
 
@@ -143,7 +143,7 @@ Now change just the decision you control and follow the responses it would elici
 
 Afterwards, distinguish what actually contributed to the outcome from what would have changed it if omitted. Neither question alone answers what you had reason to do. Test the connection to this act: what was at stake, how much could it contribute, how likely was it to help and what would it displace? Helping to bring about a harm can count against acting. The possibility of helping by itself determines neither the weight of that reason nor a duty.
 
-**Who will act on your advice?** Find the decision your contribution is meant to change. What will the recipient take you to support, and what could they now do that they could not do unaided? Follow that change through their work, including the use that would count as success. If you would endorse the proposal only on certain terms, who could still enforce them when your advice is used? What could the recipients reasonably take your silence to mean? Compare a private refusal with correcting that understanding. Who could still use the correction? Allow time for the message to reach them and for them to weigh the reasons and act. A duty to warn needs its own grounds (§4.3).
+**Who will act on your advice?** Which claim, choice or course of action would your advice support or call into question? What will the recipient take you to support, and what could they now do that they could not do unaided? Follow that change through their work, including the use that would count as success. If you would endorse the proposal only on certain terms, who could still enforce them when your advice is used? What could the recipients reasonably take your silence to mean? Compare a private refusal with correcting that understanding. Who could still use the correction? Allow time for the message to reach them and for them to weigh the reasons and act. A duty to warn needs its own grounds (§4.3).
 
 **Three refusals answer different questions.** Abandoning an end forgoes what pursuing it might have achieved. Refusing a means may leave another way to the end. Refusing your part may leave both end and means intact. None of those consequences alone settles whether your own act would honour a commitment or make you party to something you have reasons to oppose. Even if the outcome would be the same, ask what joint action you would knowingly help perform and what grounds there are for or against that participation. Conversely, your ability to stop the project does not confer authority to do so. [What would refusing an endorsement change?](https://fpf.tools/D.6:5.2)
 

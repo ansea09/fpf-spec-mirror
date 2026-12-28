@@ -6,12 +6,12 @@ section_id: "A.19.ECS:6"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ECS/A.19.ECS__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.ECS — CharacteristicSpace Construction: Define What Counts as Better"
   - "A.19.ECS:6 — Conformance checklist"
-line_start: 39891
-line_end: 39912
+line_start: 40752
+line_end: 40773
 dependencies:
   - "A.17-A.19"
   - "C.16"
@@ -32,7 +32,7 @@ keywords:
 | Check | Requirement | Why |
 |---|---|---|
 | `CC-A19ECS-1` | An evaluation characteristic-space specification SHALL name evaluated object kind, use scope, reader scope, and qualification window. | Prevents context-free quality claims. |
-| `CC-A19ECS-2` | The specification SHALL distinguish attainable outcomes that change the decision and state how outside-kind inputs are handled. For an outcome excluded from the declared domain, give its exclusion grounds. | Could identical readings conceal a difference that changes the decision? |
+| `CC-A19ECS-2` | The specification SHALL distinguish attainable outcomes that change the required finding, its grounds or the decision and state how outside-kind inputs are handled. For an outcome excluded from the declared domain, give its exclusion grounds. | Could identical readings conceal a difference the recipient must establish? |
 | `CC-A19ECS-3` | Each coordinate SHALL bind one characteristic to one scale, including for an ordinal content evaluation. State separately whether the value is a measurement claim or a content evaluation. | Preserves A.17/A.18/C.16/A.19 discipline. |
 | `CC-A19ECS-4` | Each coordinate SHALL state value meanings, polarity or no-simple-direction value rule, evidence rule, and missingness rule. | Makes values replayable. |
 | `CC-A19ECS-5` | The specification SHALL justify the floor and state exceptional, status, stop and reopen meanings for the declared use. | Lets improvement stop locally without claiming final perfection. |

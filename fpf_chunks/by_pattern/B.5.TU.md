@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TU.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
-line_start: 54349
-line_end: 54556
+line_start: 55295
+line_end: 55502
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -50,7 +50,7 @@ The difficulty has two connected parts. First, discover what the account makes p
 
 | Force | Consequence for the method |
 | --- | --- |
-| A question focuses learning, while an unfamiliar account can change the question. | Begin with one intended use and revise it when a construction reveals a consequential distinction. |
+| A question focuses learning, while an unfamiliar account can change the question. | If a construction suggests a different use, can you adopt it? What does it contribute to the answer still due? |
 | A worked source case saves effort, while a new application changes some of its premises. | Reuse the case and identify the changed contribution before carrying over its answer. |
 | Operational fluency and understanding of derivations serve different work. | Recover the depth needed to apply, criticize or alter the contribution. |
 | A small case exposes connections, while a general claim reaches beyond that case. | Keep the demonstrated use and the argument for greater reach distinguishable. |
@@ -82,7 +82,7 @@ Connect each consequential object and condition to the selected case. Some are s
 
 Work back from what the recipient must do. Which proposals are eligible? Which interactions, permissions and limits determine that? For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish the correspondence.
 
-Follow the operations forward. For every input find what supplies it, when and in what form. Where two operations draw on one input, follow what remains after the first use and what both would require together. A rule for combining operations can require separately supplied inputs (§5.1).
+Follow the operations forward. For every input find what supplies it, when and in what form. Where two operations draw on one input, follow what remains after the first use and what both would require together. A rule for combining operations can require separately supplied inputs. If both operations must be performed, obtaining their answers another way still leaves that work due (§5.1).
 
 **Does the theory rule out the result or just this construction?** Find what the missing operation would change. If the starting materials have a property that each allowed construction rule preserves, every finite construction from them has it. To exclude a result by this argument, show why every acceptable realization would lack that property. Include all permitted ways to combine the materials.
 
@@ -104,7 +104,7 @@ Read the answer back in the terms of the intended use. For a construction, estab
 
 For a maximum, a valid upper bound over a wider range still holds for all eligible choices. If the allowed values are discrete, tighten the bound to the greatest allowed value at or below it when one exists. A feasible choice reaching the bound proves optimality. A target above it is excluded even if the calculation produced no usable choice (§5.3).
 
-Examine the correspondence at the point where it could change the action. Does a feasible mathematical answer violate a receiving condition? Could two cases treated alike by the formulation require different actions? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
+Examine the correspondence where it matters to the required answer or action. Does a feasible mathematical answer violate a receiving condition? Could the formulation merge cases that need different answers or admit no single workable action across the group? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
 
 For a new physical reliance, address the model assumptions whose failure could change that use. Reuse adequate knowledge and observations. Choose further checking or acquisition under C.11.DUA when their benefit and burden are the live decision; an unresolved stronger claim need not displace a sufficient conditional answer.
 
@@ -149,7 +149,7 @@ For `m=1 kg`, `d=2 m` and `T=1 s`, the straight path has action `2 J s`; `a=1 m`
 
 This comparison favors the straight path within the chosen family. The general argument is also short. For any continuously differentiable added displacement `eta(t)` that is zero at both endpoints, the cross term integrates to `(m*d/T)*(eta(T)-eta(0))=0`. Thus the change in action is `(m/2)*integral(eta'(t)^2 dt)`, which is nonnegative. The straight path minimizes this action among those paths.
 
-For a nonzero `eta`, write this positive change as `K`. Along the paths `q_0+c*eta`, the action is `S[q_0]+c*c*K`, whose derivative at `c=1` is `2*K>0`. Thus a nonzero displacement from `q_0` cannot be stationary. The selected motion has constant velocity `d/T`.
+A nonzero `eta` with these endpoints has a nonzero derivative somewhere and, by continuity of the derivative, on a whole interval. Write the resulting positive change as `K`. Along the paths `q_0+c*eta`, the action is `S[q_0]+c*c*K`, whose derivative at `c=1` is `2*K>0`. Thus a nonzero displacement from `q_0` cannot be stationary. The selected motion has constant velocity `d/T`.
 
 The application has an interpreted answer: under the adopted model, passing those endpoint positions in that time entails constant velocity. A computational implementation must evaluate the path derivative in the velocity argument before integrating. It can reproduce the numerical action comparison; the displayed argument supplies the wider conclusion.
 
@@ -186,7 +186,7 @@ Familiar terminology can make a supplied interpretation look independently recov
 
 | Observed difficulty in the method's cases | Repair |
 | --- | --- |
-| Reuse a composition while overlooking how many inputs it consumes. | Recover the permitted operations and supply their inputs; in the cartesian case in §5.1, copying X supplies both inputs. |
+| Reuse a composition while overlooking how many inputs it consumes. | Recover the permitted operations and supply their inputs; in the cartesian case in §5.1, copying the input `x` supplies both arguments. |
 | Evaluate a familiar-looking expression before filling its arguments. | Construct the path, derivative and substitution required by the operation, as in :5.2. |
 | Improve a computation whose formulation omits the receiving condition. | Recover that condition. The undriven model rules out the requested trip from rest to rest. A design for making the trip must account for how the motion changes. |
 | Discard an infeasible optimizer together with its valid bound. | Interpret each result separately; :5.3 retains the exclusion of value 7. |

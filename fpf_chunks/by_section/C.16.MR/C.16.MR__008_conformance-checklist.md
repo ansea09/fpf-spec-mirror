@@ -6,12 +6,12 @@ section_id: "C.16.MR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:7 — Conformance Checklist"
-line_start: 65405
-line_end: 65415
+line_start: 66351
+line_end: 66361
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -31,6 +31,6 @@ keywords:
 - **CC-C16.MR-4 - Influences.** Consequential effects enter where they act; unknown effects retain their relevant uncertainty.
 - **CC-C16.MR-5 - First result.** The relation yields a value, compatible set, conditional result or a specific gap for the requested measurement.
 - **CC-C16.MR-6 - Interpretation.** A statistical expectation, sample estimate and obtained measurement retain the qualifications needed by the use.
-- **CC-C16.MR-7 - Useful return.** Further work addresses a distinction that can change the receiving result.
+- **CC-C16.MR-7 - Useful return.** Respect required checks. Further optional work must contribute enough to the requested finding, its grounds or the decision to justify its cost.
 - **CC-C16.MR-8 - Changed conditions.** The construction identifies which relation must be reconsidered when the procedure, range or target changes.
 

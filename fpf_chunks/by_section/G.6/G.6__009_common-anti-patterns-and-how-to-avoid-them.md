@@ -6,12 +6,12 @@ section_id: "G.6:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 156483
-line_end: 156495
+line_start: 157433
+line_end: 157445
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -23,10 +23,12 @@ dependencies:
   - "A.6.1"
   - "B.1.6"
   - "B.3"
+  - "B.3.4"
   - "C.16"
   - "C.2.1"
   - "C.28"
   - "C.29"
+  - "C.3.3"
   - "E.17"
   - "E.18"
   - "E.18.2"
@@ -37,6 +39,7 @@ dependencies:
   - "G.11"
   - "G.4"
   - "G.5"
+  - "G.7"
   - "G.9"
 keywords:
   - "EvidenceGraph"
@@ -65,7 +68,7 @@ keywords:
 | Universal evidence edge | `verifiedBy`, `validatedBy`, `measuredBy`, `producedByWork`, or `evidences` absorbs several relation families. | Replace the label with the exact formal, measurement, work, production, source, use, or other direct relation. |
 | MethodDescription as run trace | Generic declarations acquire actual participants, time, or results by graph membership. | Cite the independently admitted dated Work needed for the claim. Follow §4.1 for contributions the path attributes to a particular performer. Keep Method enactment, resources, direct participation, and A.6.1 bindings separate; expose an assignment occurrence and F.6 relation only when the path expressly relies on the claim that the Work was performed under a stated assignment. |
 | Generic result node | Measurement, evaluation, aggregation, episteme, outcome, and decision collapse. | Keep each local result under its domain governor and each durable assertion under C.2.1. |
-| Provenance as result or assurance | A path or ledger row is read as truth, currentness, safety, permission, or acceptance. | Use A.10, G.11, and B.3 under their entry conditions, and state the exact local result under its applicable predicate and pattern. |
+| Provenance as result or assurance | A path or ledger row is read as truth, currentness, safety, permission, or acceptance. | Use A.10, B.3.4, G.11 and B.3 under their entry conditions, and state the exact local result under its applicable predicate and pattern. |
 | Citation as actual use | A downstream record cites a path and is assumed to have used it. | Establish the exact premise, reference, argument, or decision-use relation; recover dated Work separately under §4.1 when the claim asserts that occurrence. |
 | Workflow overread | A declarative path becomes a method or action route. | Handle Work under A.15.1 and transformation-flow structure under E.18; limit G.6 to representation and citation. |
 | Global refresh or first-slice stop | A changed premise either reopens every graph or leaves another dependent path unchanged. | Recover all actual dependent uses within the covered scope under §4.5; retain independent paths and expose gaps. |

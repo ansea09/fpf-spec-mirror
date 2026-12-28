@@ -6,12 +6,12 @@ section_id: "C.2.5:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:11 — SoTA-Echoing"
-line_start: 59965
-line_end: 59967
+line_start: 60911
+line_end: 60913
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -34,5 +34,5 @@ keywords:
 ---
 
 ### C.2.5:11 - SoTA-Echoing
-Identify the source of narrowing (§4.5). Expressing a diagnostic question fully can leave every rival live. A new observation can exclude a rival (§13.1). A policy can close a choice without settling the cause (§13.2).
+If you only need to know which routes remain live or which one was chosen, the selection and its status in B.4.1 §4 can suffice. To compare how firmly the same choice stands under different orders, recover what would allow each to change (§4.5). A policy can fix who receives an alert while the cause remains open (§13.2). An explicit diagnostic question can leave every rival live until an observation excludes one (§13.1).
 

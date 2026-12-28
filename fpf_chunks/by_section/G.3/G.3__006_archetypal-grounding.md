@@ -6,12 +6,12 @@ section_id: "G.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:5 — Archetypal Grounding"
-line_start: 154814
-line_end: 154847
+line_start: 155764
+line_end: 155797
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -70,7 +70,7 @@ keywords:
 * separate treatment of small groups (uncertainty), empty cells (rate undefined) and unreliable reference labels (assess misclassification),
 * legality surfaces and guard surfaces that forbid illicit cohort mixing and require explicit proof hooks for aggregation across cohorts.
 
-*Downstream:* CAL acceptance binds thresholds and failure behavior; selector remains set‑returning under partial orders and may treat “defer/abstain” as a first‑class outcome (tri‑state semantics pinned through `G.Core`).
+*Downstream:* CAL acceptance sets thresholds and failure behavior. A classifier can defer a decision in the measured population. Independently, a G.5 selector may return a set or abstain from selecting classifiers when the evidence is inadequate. Keep eligibility and the returned set distinct under `G.Core`.
 
 **AG‑2 — Clinical diagnostics.**
 

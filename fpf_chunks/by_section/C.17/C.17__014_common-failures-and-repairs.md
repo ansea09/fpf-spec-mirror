@@ -6,12 +6,12 @@ section_id: "C.17:12"
 section_title: "Common failures and repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__014_common-failures-and-repairs.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:12 — Common failures and repairs"
-line_start: 67399
-line_end: 67415
+line_start: 68345
+line_end: 68361
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -56,13 +56,13 @@ keywords:
 | “It is creative.” | Name the bearer, comparison basis, practical criterion, supported difference, consequence, and limit. |
 | Novelty without a fixed corpus and Method | Fix the finite corpus, inclusion rule, model or encoder, Method, Scale, and comparison window before using a coordinate. |
 | Randomness treated as creativity | Pair Novelty or Surprise with Use-Value and ConstraintFit. |
-| Gain without a baseline | Name the before-state and the A/B, back-test, causal-inference, or other comparison Method appropriate to the claim; otherwise report supported usefulness rather than gain. |
+| Gain without a baseline | Identify the alternative without the candidate and the comparison Method that supports the claimed gain (§4.2); otherwise report supported usefulness rather than gain. |
 | One magic score | Keep primitive coordinates, gates, partial order, incomparability, and sensitivity visible. |
 | Pretty scatterplot called a frontier | State the eligibility and dominance rule and compute the non-dominated set. |
 | Ordinal arithmetic | Use order-safe summaries or justify the model that supports an interval interpretation. |
 | Profile-plan blur | Keep the profile as coordinate-claim payload; put intended Work in a WorkPlan and actuals on dated Work. |
 | Dashboard as evidence or result | Identify the result and evidence independently; treat the dashboard as a representation. |
 | Global or cross-scale novelty | Name the source and receiving bases, mapping, direction, loss, evidence, and use. |
-| Illumination or diversity silently drives selection | Keep it as telemetry unless a C.19 pool policy declares the use. |
+| Illumination or diversity silently drives selection | Identify the rule that gives the reading a role in this choice. Use C.19 for policy over a live pool, C.11 for a choice among fixed options. |
 | Pattern, model, record, or assignment said to assess | For a claim about performance, identify the actual performer or performers and their contributions. A question about the result can use the assessment already available. |
 

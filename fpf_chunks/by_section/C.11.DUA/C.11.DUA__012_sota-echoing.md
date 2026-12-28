@@ -6,14 +6,15 @@ section_id: "C.11.DUA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:11 — SoTA-Echoing"
-line_start: 64252
-line_end: 64265
+line_start: 65198
+line_end: 65211
 dependencies:
   - "A.10"
+  - "B.5.2"
   - "C.11"
   - "C.11.CRC"
   - "C.18"
@@ -21,6 +22,8 @@ dependencies:
   - "C.28"
   - "C.28.CM"
   - "C.28.IE"
+  - "C.38"
+  - "C.40"
   - "C.43"
   - "C.46"
   - "D.4"

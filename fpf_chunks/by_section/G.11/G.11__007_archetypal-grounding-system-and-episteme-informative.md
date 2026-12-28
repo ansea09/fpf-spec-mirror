@@ -6,12 +6,12 @@ section_id: "G.11:5"
 section_title: "Archetypal Grounding — System and Episteme (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__007_archetypal-grounding-system-and-episteme-informative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:5 — Archetypal Grounding — System and Episteme (informative)"
-line_start: 158837
-line_end: 158866
+line_start: 159787
+line_end: 159816
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -49,7 +49,7 @@ keywords:
 ### G.11:5 - Archetypal Grounding — System and Episteme (informative)
 
 **`U.System` illustration — Safety-critical maintenance loop (pump and calibration).**
-Vibration sensors show drift and a new calibration standard appears. Which inspection decisions need review? Check the drift against sensor tolerances and trace the decisions relying on affected readings. Compare the old and new acceptance clauses under G.4. Where do the changes apply? Plan the reviews and report what was done. The responsible publisher withdraws thresholds only for uses where they have been superseded and issues notices with continuity references.
+Vibration sensors show drift and a new calibration standard appears. Which inspection decisions need review? Check the drift against sensor tolerances and trace the decisions relying on affected readings. Check which acceptance clauses, if any, change under G.4 and where the new standard applies. Which earlier conclusions still hold? Plan any reviews still needed and report what was done when due. The responsible publisher withdraws thresholds only for uses where they have been superseded and issues notices with continuity references.
 
 **`U.Episteme` illustration — Living review and benchmark pack (claims and parity).**
 A claim sheet behind a shipped SoTA pack changes (new evidence, retraction, or revised measurement definition). Calibration evidence changes, potentially affecting a bounded-use claim or a justified loss consequence. The maintainers identify which receiving uses depend on the changed row, retain matching results that remain supported, and use the canonical triggers to plan any needed targeted parity rerun. Re-shipping follows only when the publication needs the resulting change; a CL revision alone grants or withdraws no use.
@@ -70,9 +70,9 @@ Now suppose the maintainers have also agreed to check the source editions each q
 
 The inspection team checks the existing configuration records. The records show that M1 was obtained in the qualified condition, so the applicable measurement and acceptance rules preserve its supported result. M2 was obtained outside that condition; the old uncertainty statement cannot support V2 for the proposed use. Preserve the actual measurement history while returning its changed qualification to C.16 and the acceptance question to G.4.
 
-Reconsider S under G.5 because it used V2. For example, suppose the triage rule keeps all candidates with a supported positive acceptance finding and sets the rest aside. V1 supplies such a finding for the first candidate. Acceptance of the second remains unresolved. Retain the first candidate alone for this use. If the task instead calls for a comparison of both candidates and V2 is indispensable to it, the team cannot return that shortlist. Under G.5 §4.4b, return `AbstainOutcome` for the missing grounds, or `EscalationOutcome` if the case warrants a specified decision or inquiry by another party.
+Reconsider S under G.5 because it used V2. For example, suppose the triage rule keeps all candidates with a supported positive acceptance finding and sets the rest aside. V1 supplies such a finding for the first candidate. Acceptance of the second remains unresolved. Retain the first candidate alone for this use. If the task instead calls for a comparison that requires V2, report what can still be compared and what remains open. If a G.5 selection depends on that missing comparison, the team cannot deliver the triage shortlist in its place. Under G.5 §4.4b, return `AbstainOutcome` for the missing grounds, or `EscalationOutcome` if the case warrants a specified decision or inquiry by another party.
 
 For a later decision that requires V2, the team compares using a qualified independent measurement already available, obtaining a new calibration or measurement, narrowing the planned use and deferring it.
 
-In this case, an available independent measurement covers the required conditions and its assessment fits the decision window; a full repeat campaign would arrive too late and adds no needed coverage. The team selects assessment of that measurement under the subject rules. If the assessment settles acceptance either way, reconsider S with that verdict. If acceptance remains unresolved, keep the shortlist for triage alone and defer or escalate the decision that needs V2. Record a new observation or performed refresh only when it occurs; the plan and the available measurement remain distinct.
+In this case, an available independent measurement covers the required conditions and its assessment fits the decision window; a full repeat campaign would arrive too late and adds no needed coverage. The team selects assessment of that measurement under the subject rules. If the assessment settles acceptance either way, reconsider S with that verdict. If acceptance remains unresolved, keep the shortlist for triage alone. Report what still prevents the decision that requires V2. Defer or escalate only when warranted and permitted. Record a new observation or performed refresh only when it occurs; the plan and the available measurement remain distinct.
 

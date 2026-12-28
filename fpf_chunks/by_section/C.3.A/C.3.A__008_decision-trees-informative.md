@@ -6,12 +6,12 @@ section_id: "C.3.A:7"
 section_title: "Decision trees (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__008_decision-trees-informative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:7 — Decision trees (informative)"
-line_start: 62503
-line_end: 62530
+line_start: 63449
+line_end: 63476
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -47,7 +47,7 @@ Producer to consumer? Use §4.3. For successive stages check the reachable input
 
 **D4 — Publish a union.**
 
-Apply §4.5 to the same claim on independent lines. Publish only the supported union with line-specific judgments and bridge consequences.
+Use §4.5 for independent lines supporting the same claim. Keep the exact supported union, line-specific judgements and bridge consequences. With a shared essential premise, use a case argument and check that premise wherever it is needed (A.2.6 §7.3).
 
 **D5 — Reconsider a refusal after a change.**
 

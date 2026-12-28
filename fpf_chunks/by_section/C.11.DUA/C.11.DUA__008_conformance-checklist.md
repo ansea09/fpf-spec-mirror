@@ -6,14 +6,15 @@ section_id: "C.11.DUA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:7 — Conformance Checklist"
-line_start: 64209
-line_end: 64224
+line_start: 65155
+line_end: 65170
 dependencies:
   - "A.10"
+  - "B.5.2"
   - "C.11"
   - "C.11.CRC"
   - "C.18"
@@ -21,6 +22,8 @@ dependencies:
   - "C.28"
   - "C.28.CM"
   - "C.28.IE"
+  - "C.38"
+  - "C.40"
   - "C.43"
   - "C.46"
   - "D.4"
@@ -40,7 +43,7 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.2 | The answer preserves what present evidence supports and its use boundary. Infeasible acquisition does not strengthen the claim. |
 | CC-C11DUA.3 | Appraise an optional inquiry by its attainable gain, cost, delay, displaced work and downside. For a binding inquiry, preserve what must be done and compare the permissible means when the choice matters. Qualitative comparison can suffice. |
 | CC-C11DUA.4 | For a disputed criterion, what decision would change under an alternative and who would gain or bear the cost? Check whether the observations support that distinction, what rule applies today and who could change it. |
-| CC-C11DUA.5 | The result supports the judgement or action commissioned by this recipient, or identifies what still prevents it. Keep the useful basis with the decision. Inactive inquiry adds no placeholder, waiver or omission account. |
+| CC-C11DUA.5 | The result supports the judgement or action commissioned by this recipient, or identifies what still prevents it. Keep the useful basis with the decision. Omit unused inquiry fields, waivers and reasons for omission unless the applicable procedure requires them. |
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
 | CC-C11DUA.7 | Can the recipient carry out the proposed work from what they can know and do then? Supply the missing operation or identify the impasse. Do not count future authorizations or observations as already obtained. |
 | CC-C11DUA.8 | Domain inference, choice, ethical and assurance claims retain their direct methods. Explanatory and future-option gains are judged at their receiving horizon. |

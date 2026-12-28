@@ -6,12 +6,12 @@ section_id: "F.9:14"
 section_title: "Reasoning primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__016_reasoning-primitives.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:14 — Reasoning primitives"
-line_start: 146904
-line_end: 146995
+line_start: 147854
+line_end: 147945
 dependencies:
   - "A.10"
   - "A.13"
@@ -133,10 +133,10 @@ Relation symmetry or orientation does not select `d`. Each proposed direction re
 ```text
 Bridge(A,B;P1) obtains
 and Bridge(B,C;P2) obtains
-=> no Bridge(A,C;P3) follows.
+=> no Bridge(A,C;P3) follows without showing that P3 applies and holds.
 ```
 
-For a proposed use through both correspondences, follow the result of the first into the rule for the second. Judge the end result against the receiving tolerance over the admissible cases. Local losses may reinforce or offset one another. Where that distinction matters, preserve their dependence or use a justified bound for the combined loss. Cite each Bridge used and establish current reliance on this composite claim. If a direct A-to-C correspondence is needed, test it independently.
+For a proposed use through both correspondences, follow the result of the first into the rule for the second. Judge the end result against the receiving tolerance over the admissible cases. Local losses may reinforce or offset one another. Where that distinction matters, preserve their dependence or use a justified bound for the combined loss. Cite each Bridge used and establish current reliance on this composite claim. If a direct A-to-C correspondence is needed, establish it under its own profile. The first two proofs may suffice. Two proper inclusions in the same direction over one domain with the same middle meaning give a proper inclusion from the first to the last. Two partial overlaps allow even disjoint ends.
 
 #### F.9:14.8 - Candidate-card guard
 

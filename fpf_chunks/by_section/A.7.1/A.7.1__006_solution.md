@@ -6,12 +6,12 @@ section_id: "A.7.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:4 — Solution"
-line_start: 29584
-line_end: 29651
+line_start: 30334
+line_end: 30401
 dependencies:
   - "A.11"
   - "A.7"
@@ -41,7 +41,7 @@ The normal short path uses the already selected A.7.1 analysis method as its one
 
 If the analysis needs a different method, model, formalism or other apparatus for the same declared use, identify what the alternative must let you establish. Use `C.39` to develop a missing way to establish it or `C.40` to change an available apparatus and examine what follows. Use `C.18` when you need to establish which alternatives were produced or kept, or which belong on the current front. Use `C.11` only when two or more already available apparatuses are eligible for that same use and guarantee and a local choice is needed.
 
-Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is asserted, and C.24 when tool-call enactment planning is the remaining question.
+Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is asserted, and C.24 to plan tool or service calls once the action is fixed.
 
 #### A.7.1:4.2 - Start from the defeated consequence
 
@@ -70,7 +70,7 @@ The four loci are a named diagnostic set; they are not a mandatory sequence.
 2. Perform the required domain inquiry, wording repair, typing, evidence assessment or construction analysis.
 3. Cite `A.7.CP` claim IDs when their contents are load-bearing. Use `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs to recover the Work, receiving result, posture, scope, or interval of that reliance. Do not traverse the compact by default.
 4. Preserve direct evidence, currentness, source-use, kind-admission, and subject-construction patterns.
-5. Apply §4.5. If the answer still turns on another difference, repeat from that difference. Return a sufficient result or identify the missing grounds and the decision they block.
+5. Apply §4.5. If the answer still turns on another difference, repeat from that difference. Return a sufficient result or identify the missing grounds and the claim or decision they block.
 
 The method result uses one of these closed local dispositions in its result episteme:
 
@@ -85,7 +85,7 @@ These are method-result dispositions, not new U-kinds. Each names the affected u
 
 #### A.7.1:4.5 - Decide whether the working account is enough
 
-A working account is sufficient when admitted direct kinds and relations determine the next move and plausible constructional alternatives do not change the result or guarantee. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
+A working account is sufficient when admitted direct kinds and relations support the requested conclusion or next move and plausible constructional alternatives do not change the result or guarantee. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
 
 Save the ontology result when reuse, dispute, consequence, automation or cross-pattern change makes persistence valuable.
 
@@ -93,7 +93,7 @@ Admission of a proposed framework pattern or U-kind follows E.24 or E.24.UK resp
 
 #### A.7.1:4.6 - Reopen and teach without premature structure admission
 
-Reopen on a consequential counterexample, changed guarantee, failed use, projection loss, changed occurrence identity, or a newly admitted subject-pattern distinction. Reopen only the affected engineering and ontology decisions.
+Reopen on a consequential counterexample, changed guarantee, failed use, projection loss, changed occurrence identity, or a newly admitted subject-pattern distinction. Reopen only the affected findings and decisions.
 
 A short presentation of the domain inquiry, wording repair, typed account or constructive ground may remain an ordinary explanation. Identify any claim-bearing episteme under C.2.1 when its identity matters; persistence is a separate choice.
 

@@ -6,12 +6,12 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 126280
-line_end: 126421
+line_start: 127230
+line_end: 127371
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -101,7 +101,7 @@ If the material already contains an atomic boundary claim, open `A.6.B` or `A.6.
 
 A reader says, “The API or contract-language description says X.” First distinguish recognizing the encountered description from unpacking what its sentence claims. A description can mix an admissibility gate, duty, evidence claim, action invitation and access note; its familiar label does not settle any of them.
 
-If the unresolved question is “what description is this?”, open `A.6.RSIG`. When recognition is sufficient and the sentence mixes boundary claims, open the `Solution` of `A.6.B` or `A.6.C` to recover atomic L/A/D/E-classified claims under `A.6`. Use `A.6.P` if relation wording hides participants or predicate, `C.16.Q` if quality wording hides its characteristic and scale, and `A.6.A` if an action invitation is the actual subject.
+If the unresolved question is “what description is this?”, open `A.6.RSIG`. When recognition is sufficient and the sentence mixes boundary claims, open the `Solution` of `A.6.B` or `A.6.C` to recover atomic L/A/D/E-classified claims under `A.6`. Use `A.6.P` if relation wording hides participants or predicate, `C.16.P` for a hidden characteristic or scale, `C.16.Q` if the wording leaves unclear what is judged or in what sense, and `A.6.A` if an action invitation is the actual subject.
 
 An already accepted engineering account may instead need reader-facing publication under `E.17`; `E.17.0` answers view recognition, and `E.24.PUB` answers publication occurrence, form or carrier. Stop when the direct boundary-claim body is opened or the Claim Register or atomic claim set is ready for the next governing use. Return to description recognition if its defining episteme is still unclear. One API sentence supplies neither a complete Contract Bundle nor proof of downstream effect, performed action, quality or evidence.
 
@@ -119,7 +119,7 @@ Use [C.40 to generate variants](https://fpf.tools/C.40:4.1). Use C.18 to [record
 
 Use `G.5-6 DeclareSetResult` when already identified members and a current choice, pool treatment or other inclusion basis need a selector-facing set declaration. `G.5-3 Select` applies when selection among its admitted Method or generator candidates is itself needed. `E.24.PUB` separately makes a declared result available.
 
-For one local choice use C.11. For a tool call, call plan or checkpoint return after the action is fixed use C.24. If the first choice is still unclear, apply §4.6.2. Could another plausible entry still change the choice? A short list can leave that question open. For a recommendation or coordination across remaining methods use E.11.PUR.
+For one local choice use C.11. For a plan of tool or service calls or a checkpoint return after the action is fixed use C.24. To use a selected tool and apply its answer, see SYSE.42. If the first choice is still unclear, apply §4.6.2. Could another plausible entry still change the choice? A short list can leave that question open. For a recommendation or coordination across remaining methods use E.11.PUR.
 
 
 
@@ -147,9 +147,9 @@ Stop when the same-entity rewrite body is opened or an explanation-facing render
 
 A team says, “Adding review capacity for two sprints will double backlog reduction rate.” Inspect what the claim will be used to support. Ordinary prose, a snapshot, a measured rate and an intervention-sensitive temporal claim need different first results. Speed or rhythm wording alone does not select `C.27`.
 
-Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` when the temporal claim changes admissible action because effort, window, resistance or cost, basis and reopening conditions matter. Its local `Dyn2TemporalClaimAdequacyCard`, or a boundary-crossing `Dyn2TemporalClaimProfile`, states that temporal-use question; it is not benchmark or causal proof.
+Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
 
-Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle only when differently typed contributors jointly determine the claim; `C.26.3` for viability diagnosis and selected boundary regulation.
+Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle where the claim or its required grounds depend on several contributors together; `C.26.3` for viability diagnosis and selected boundary regulation.
 
 `C.24` addresses call planning for an already fixed action. A relied-on causal effect belongs to `C.28`, not to the fact that the rate changed.
 

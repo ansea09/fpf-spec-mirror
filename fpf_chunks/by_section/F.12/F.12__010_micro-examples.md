@@ -6,15 +6,17 @@ section_id: "F.12:9"
 section_title: "Micro-examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__010_micro-examples.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:9 — Micro-examples"
-line_start: 148213
-line_end: 148258
+line_start: 149163
+line_end: 149208
 dependencies:
   - "A.10"
   - "A.15.1"
+  - "A.17"
+  - "A.18"
   - "A.2.3"
   - "A.3.2"
   - "A.6.1"
@@ -54,7 +56,7 @@ keywords:
 * **Promise content:** availability ≥ 99.9% for the named service scope in June.
 * **Coverage:** Account for the agreed service hours in June, including intervals with no requests. Identify the delivery Work during those hours under A.2.3.
 * **Evidence:** synthetic-probe observations, with regions and outage-detection coverage stated. If their measurement model directly concerns the promised availability characteristic, no proxy is added; otherwise the distinct probe-to-user indicator relation needs a defining or testing pattern.
-* **Evaluation:** the evaluating System applies the rule to the June window. Check both bounds in [§7.1](https://fpf.tools/F.12:7.1), using the established coverage and indicator relation. For 30 full days (43,200 minutes), the allowance for unavailability is 43.2 minutes. Suppose 42 minutes are known bad and another two are unclassified. Could more than 1.2 of the two minutes be bad? If so, failure is possible. Could at least 0.8 be good? If so, success is possible. For an exact A.6.1 application bind the in-scope durations to the declared result.
+* **Evaluation:** the evaluating System applies the rule to the June window. Check both bounds in [§7.1](https://fpf.tools/F.12:7.1), using the established coverage and any required indicator relation. For 30 full days (43,200 minutes), the allowance for unavailability is 43.2 minutes. Suppose 42 minutes are known bad, two are unclassified and the rest are known good. Could more than 1.2 of the two minutes be bad? If so, failure is possible. Could at least 0.8 be good? If so, success is possible. For an exact A.6.1 application bind the in-scope durations to the declared result.
 * **Status or summary:** report whether the threshold was met, missed or remains open. Where a formal status is needed, apply the rule for that status and retain its basis.
 
 #### F.12:9.2 - Furnace temperature band
@@ -63,7 +65,7 @@ For a batch soak the promise covers the product throughout the soak phase, withi
 
 **What can happen between readings?** At the start and end of a ten-minute soak the instrument reads 730 °C, with absolute error at most 1 °C. Suppose the temperature at that point can change by at most 2 °C per minute over every part of the soak. A constant 730 °C fits. So does a rise from 731 to 741 °C in five minutes followed by a return to 731. The endpoint readings leave compliance open ([§7.3](https://fpf.tools/F.12:7.3)).
 
-Now recover a reading of 730 °C at minute five with the same error bound. Every instant is within 2.5 minutes of a reading. Allowing 1 °C for measurement and up to 5 °C for change puts the point between 724 and 736 °C throughout. If the temperature anywhere in the product differs from that point by at most 3 °C, the whole product stays between 721 and 739 °C. This establishes compliance for the batch. A bound of 6 °C would leave the verdict open on these grounds. An established excursion anywhere in the covered product would settle it against compliance. Use F.10 for a separate clause or evidence status.
+Now recover a reading of 730 °C at minute five with the same error bound. Every instant is within 2.5 minutes of a reading. Allowing 1 °C for measurement and up to 5 °C for change puts the point between 724 and 736 °C throughout. If the temperature anywhere in the product differs from that point by at most 3 °C, the whole product stays between 721 and 739 °C. This establishes compliance for the batch. A bound of 6 °C would leave the verdict open. A uniform 730 °C fits. The point could also rise from 731 to 736 °C in the first 2.5 minutes, return to 731 at minute five and stay there. Another location 6 °C warmer throughout would then reach 742 °C. An established excursion anywhere in the covered product would settle it against compliance. Use F.10 for a separate clause or evidence status.
 
 #### F.12:9.3 - Incident restoration duration
 
@@ -91,5 +93,5 @@ At two thirds, each timely reply adds one and each late reply subtracts two. The
 
 Now suppose that any subset of the four disputed requests could qualify and that you could check just one of them. Counting only the late one of the three under the extension can turn a pass into a failure. Counting only the two timely ones can offset the late reply on the separate order. The range is now −4 to 2. No one request shifts an endpoint by more than two. Even the most favourable answer leaves a possible failure, so a single eligibility check cannot guarantee a verdict.
 
-Return to the original groups and suppose the separate order counts. With or without the extension, the two-thirds calculation gives −2. The shares are 4 out of 7 with the extension and 2 out of 4 without it. A 55% target separates them. Even the order decision and the original total together leave that verdict open ([§6.2](https://fpf.tools/F.12:6.2)). At a target of 90% for nine eligible requests, all nine would have to succeed (§7).
+Return to the original groups and suppose the separate order counts. With or without the extension, the two-thirds calculation gives −2. The shares are 4 out of 7 with the extension and 2 out of 4 without it. A 55% target separates them. Even the order decision and the score of −2 at the original threshold together leave that verdict open ([§6.2](https://fpf.tools/F.12:6.2)). At a target of 90% for nine eligible requests, all nine would have to succeed (§7).
 

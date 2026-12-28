@@ -6,12 +6,12 @@ section_id: "E.18:1"
 section_title: "Intent"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__002_intent.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:1 — Intent"
-line_start: 134415
-line_end: 134465
+line_start: 135365
+line_end: 135415
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -43,9 +43,9 @@ E.18 helps a practitioner understand the organization of a situation in which a 
 
 For a method of batch production, say which submethods it includes and when each is called for (B.1.5). For a **creation flow**, name the systems whose work produced or changed the result. When the way of working matters, identify the methods they applied. A toolmaker finished a mandrel and a storekeeper accepted it into stock. The assembly order was cancelled before the mandrel was issued. The stores receipt can settle the question of transfer. To establish actual use, identify an operation that used the mandrel and what it did. A plan for a future job can specify where the mandrel could be used and what must be available then. Section 5.1 follows an actual transfer and use in a filling plant.
 
-**Use E.18 when** a decision needs that selected organization, several valuations of it, a revisitable internal portion, or a path, crossing or refresh scope whose connection to the real participants matters. Begin with the practical question about production, transfer or use and who needs the answer. For a claim of use, identify the actual source of the result and the operation that used it. A readable note can be sufficient: “Both checks used the value calculated from this sensor reading with calibration C. The corrected calibration changes the value. Reconsider each check against its own threshold, then the decision that uses both results.” Use A.6.1 to establish an actual operation binding and A.21 for a gate decision when those are the questions. A note need not first become a TFS or a complete record.
+**Use E.18 when** a question or decision requires that selected organization, several valuations of it, a revisitable internal portion, or a path, crossing or refresh scope whose connection to the real participants matters. Begin with the practical question about production, transfer or use and who needs the answer. For a claim of use, identify the actual source of the result and the operation that used it. A readable note can be sufficient: “Both checks used the value calculated from this sensor reading with calibration C. The corrected calibration changes the value. Reconsider each check against its own threshold, then the decision that uses both results.” Use A.6.1 to establish an actual operation binding and A.21 for a gate decision when those are the questions. A note need not first become a TFS or a complete record.
 
-**First useful structure result.** When the organization itself is needed, identify its constituents and obtaining relation occurrences, the constraints applied in selecting them, and the use question with its action and stop condition. Then locate the participant or connection the current question uses. Section 5.1 shows how to resolve the position. Add a valuation and path under 5.2 only when needed. The result lets the practitioner distinguish another view or valuation of the same organization from a changed selected occurrence or another independently identified structure.
+**First useful structure result.** When the organization itself is needed, identify its constituents and obtaining relation occurrences, the constraints applied in selecting them, and what the user must establish or do. Say when the answer suffices. Then locate the participant or connection the current question uses. Section 5.1 shows how to resolve the position. Add a valuation and path under 5.2 only when needed. The result lets the practitioner distinguish another view or valuation of the same organization from a changed selected occurrence or another independently identified structure.
 
 Several valuations remain in E.18 only while the same A.22 identity is retained. A detailed portion remains a parent-relative SubflowRef while its positions and included relation occurrences resolve inside that parent. Independently identified TFS values connected across their boundaries use E.18.NET.
 

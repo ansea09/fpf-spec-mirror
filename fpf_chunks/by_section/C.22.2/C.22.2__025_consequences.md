@@ -6,12 +6,12 @@ section_id: "C.22.2:24"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__025_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:24 — Consequences"
-line_start: 71541
-line_end: 71559
+line_start: 72487
+line_end: 72505
 dependencies:
   - "A.10"
   - "A.15"
@@ -70,7 +70,7 @@ keywords:
 
 #### C.22.2:24.2 - Costs of Use
 
-- A `ProblemCard` adds a small writing step before P2W. The cost is justified only when the signal is not yet reviewable before downstream use.
+- Reuse an adequate formulation directly. Further writing is worthwhile when the next user still needs grounds, a check or another missing part of the formulation (§2.1).
 - The practitioner keeps the card small: preserve the split between problem, task, method, work, and result; keep `TaskSignature` minimal; and add conditional fields only when their relation is current.
 - For problems emitted from archives, pools, fronts, selected sets, or portfolios, the practitioner preserves `sourceSetRef` or the set-source relation without turning the card into a portfolio, archive, selected-set, or work-planning carrier.
 - Keep source-local or ordinary domain wording when it supplies the needed meaning. Recover its governed object or relation only when that distinction changes the card or its next use.

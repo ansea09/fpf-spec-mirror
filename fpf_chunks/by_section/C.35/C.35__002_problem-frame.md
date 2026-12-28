@@ -6,12 +6,12 @@ section_id: "C.35:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:1 — Problem frame"
-line_start: 92675
-line_end: 92791
+line_start: 93625
+line_end: 93741
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -51,7 +51,7 @@ keywords:
 
 ### C.35:1 - Problem frame
 
-Use this pattern when a generated, searched, clustered, queried, learned, transformed, simulated, or discovered result may seed or inform architecturing, and the practitioner must decide what that result is and whether it can enter architecture work before or around `C.32` candidate admission.
+Use this pattern when deciding what architecture work can rely on in a generated or discovered result. A search, simulation or analysis can suggest a design, rule one out or reveal how a system works. Which conclusion does this result support? Check before relying on it, including when you consider a candidate under `C.32`.
 
 Primary working reader: whoever must assess an architecture result produced by DSM and MDM modularization, MBSE query and view generation, graph grammar, model transformation, NAS, DSE, QD, OEE, and NQD search, LLM-assisted architecture design, code-agent mapping, simulation, benchmark trace, or source discovery.
 
@@ -67,7 +67,7 @@ Typical entry phrases:
 
 **Primary working object.** The generated or discovered result on which the next architecture use would rely.
 
-**First useful move.** Identify the result and the organization it concerns, then state its supported next use and any condition or limitation that affects reliance. Distinguish supported, refuted and unestablished claims about existing organization from proposals for a possible organization. Keep a proposal modal; add C.30 claim identity when the receiving use needs independent reidentification.
+**First useful move.** [Which designs qualify, and what did the generator return on that occasion?](https://fpf.tools/C.35:4) Identify the result and the organization it concerns, then state its supported next use and any condition or limitation that affects reliance. Distinguish supported, refuted and unestablished claims about existing organization from proposals for a possible organization. Keep a proposal modal; add C.30 claim identity when the receiving use needs independent reidentification.
 
 Keep a representation distinct from its represented object when correspondence or representation operations matter. Use `C.30.AD` or `C.30.ASV` for architecture descriptions or views, and `C.29` for a remaining mathematical-representation choice, transfer, or reliance question. Publication detail enters only when availability or form changes the use.
 

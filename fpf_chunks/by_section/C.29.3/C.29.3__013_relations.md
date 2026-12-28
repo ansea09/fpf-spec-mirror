@@ -6,12 +6,12 @@ section_id: "C.29.3:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:12 — Relations"
-line_start: 79946
-line_end: 79959
+line_start: 80896
+line_end: 80909
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -33,5 +33,5 @@ keywords:
 | A.6.1 - U.Mechanism | Supplies operation-declaration and realization semantics when those relations are asserted. |
 | A.6.3.RT - Representation Transition | Helps change the representation of preparation, operations and readout under the conventions chosen for that use while preserving the content needed for use. |
 | C.16 - Measurement and Metrics Characterization | Supplies the measurement relation and the interpretation limits of a physical indication. |
-| C.11.DUA - Make Advice and Evidence Demands Worth Their Burden | Selects further assurance or information by the receiving decision and its cost. |
+| C.11.DUA - Make Advice and Evidence Demands Worth Their Burden | Distinguishes required checks from optional inquiry and weighs what further work adds to the finding or decision against its burden. |
 

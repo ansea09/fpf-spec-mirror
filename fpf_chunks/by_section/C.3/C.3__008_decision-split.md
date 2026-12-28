@@ -6,12 +6,12 @@ section_id: "C.3:6"
 section_title: "Decision Split"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__008_decision-split.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:6 — Decision Split"
-line_start: 61199
-line_end: 61214
+line_start: 62145
+line_end: 62160
 dependencies:
   - "A.1"
   - "A.11"
@@ -50,7 +50,7 @@ keywords:
 | --- | --- |
 | Same kind after a change of source? | Compare the definitions (C.3.1 §6). For distinct kinds consider C.3.3. |
 | Does one criterion imply another? | C.3.1 §§4–5, including the alternative of a deliberately closed domain. |
-| Can we judge this candidate here? What is the answer? | C.3.2 §6. Separate `not-applicable` from `true`, `false` and `unknown`. |
+| Can we judge this candidate here? What is the answer? | C.3.2 §6. Withhold judgement if applicability is unresolved. Distinguish `not-applicable` from `true`, `false` and `unknown`. |
 | Must we name every member? | C.3.2 §7 for lists and counts. C.29 for a further mathematical transfer. |
 | Does the assertion apply to this slice? | A.2.6 for its `U.ClaimScope`. |
 | Only the scheme changed? | §1 for the new episteme, its qualification and continuity. C.3.1 for renewed inclusion. |

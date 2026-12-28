@@ -6,12 +6,12 @@ section_id: "C.17:9"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__011_worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:9 — Worked cases"
-line_start: 67314
-line_end: 67355
+line_start: 68260
+line_end: 68301
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -89,5 +89,5 @@ Its Surprise is `4.1 bits per token` under `PriorModel-2`, using the same versio
 
 The corpus, neighbour report, model calibration and derivation evidence support those bounded coordinates. Independent replication is missing; any later empirical-use claim that requires it remains unsupported. Report the available coordinates now and obtain the required replication before making that dependent reliance claim.
 
-**Policy proposal.** In a municipal permit-triage pilot, `Policy-P8` reduces median processing time by 12% against the prior-procedure baseline and passes the declared legal-form test. Subgroup error evidence required by the equity must-criterion is missing, so the pilot leaves eligibility open. Retain the conditional comparison. Do not treat the time gain as sufficient for approval.
+**Policy proposal.** In a municipal permit-triage pilot, median processing time under `Policy-P8` is 12% below the prior-procedure baseline. Attributing the difference to the policy requires a comparison under §4.2. The policy passes the declared legal-form test. Subgroup error evidence required by the equity must-criterion is missing, so the pilot leaves eligibility open. Retain the conditional comparison. Do not treat the time gain as sufficient for approval.
 

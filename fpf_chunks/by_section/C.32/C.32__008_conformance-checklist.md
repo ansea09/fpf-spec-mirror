@@ -6,12 +6,12 @@ section_id: "C.32:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:7 — Conformance Checklist"
-line_start: 86495
-line_end: 86507
+line_start: 87445
+line_end: 87457
 dependencies:
   - "A.10"
   - "A.15"
@@ -65,7 +65,7 @@ keywords:
 
 | ID | Requirement | Purpose |
 |---|---|---|
-| `CC-C32-1` | The use names one synthesis question and intended palette use. For each configuration it identifies the described holon and the current architecture relations and selected structures that matter to this question. ClaimScope or a bounded model-use structure is added only when action-changing. | Keeps the palette local without a generic context premise. |
+| `CC-C32-1` | The use names one synthesis question and intended palette use. For each configuration it identifies the described holon and the current architecture relations and selected structures that matter to this question. Add ClaimScope or a bounded model-use structure when the synthesis depends on it (§1). | Keeps the palette local without a generic context premise. |
 | `CC-C32-2` | Can the recipient recover what each needed structure contributes to each candidate, under which subject rules and how the contributions fit together? | Prevents one-structure optimization from masquerading as synthesis. |
 | `CC-C32-3` | Architecture characteristics and any quality bundles are named before candidate comparison. | Keeps functional demand distinct from architecture trade-offs. |
 | `CC-C32-4` | Each candidate configuration names selected structure changes, expected gain, known loss, and constraint fit. | Makes the candidate actionable. |

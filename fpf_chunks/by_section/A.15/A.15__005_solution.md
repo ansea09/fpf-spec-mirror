@@ -6,12 +6,12 @@ section_id: "A.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:4 — Solution"
-line_start: 32770
-line_end: 32901
+line_start: 33631
+line_end: 33762
 dependencies:
   - "A.10"
   - "A.13"
@@ -158,9 +158,9 @@ For a precise performed occurrence, first recover the A.13 core for the actual p
 
 For a human-plus-AI pair planning tool calls or probing a route, recover only the Systems, assignments, Methods, plans and Work needed by the alignment claim, with their applicable admission grounds. The pair may use four local system-role kinds for this bounded work: `OutcomeCriterionHolderSystemRole`, `AIScoutSystemRole`, `AISpecialistProbeSystemRole`, and `CommitAuthoritySystemRole`. Claim an assignment only by naming its occurrence and declared species under `U.SystemRoleAssignment`. The `CommitAuthoritySystemRole` name does not supply decision authority; any authority relation must obtain independently.
 
-First distinguish the current question. If another probe could change which option survives the `OptionSet`, return to C.11. If changed live facts or domain-Method limits could change the next action during ongoing Work, return to A.15.7. Use C.24 when an applicable domain prescription or a completed decision has fixed the action or option and tool or service calls must be planned.
+First distinguish the current question. If another probe could change which option survives the `OptionSet`, return to C.11. If changed live facts or domain-Method limits could change the next action during ongoing Work, return to A.15.7. Use C.24 when an operative commission, an applicable domain prescription or a completed decision has fixed the action or option and tool or service calls must be planned.
 
-Use a sufficient existing `CallPlan` directly. Otherwise use C.24 to construct the fixed action's route from available inputs, qualified Method contributions and required intermediate results, then check its feasibility. Select a bounded scout or probe only for a specific unresolved fact that could change the usable route and when the attainable answer justifies the inquiry under the applicable criterion, budget and permission. After actual probing, return what was tested and observed in a `CheckpointReturn`. Use A.15 for the assignment, Method, plan and Work claims this use needs, and C.24 for planning and checkpoint semantics. When an E.16 autonomy budget governs the scouting, retain its scout budget, probe budget, commit checkpoint and guard or override path.
+Use a sufficient existing `CallPlan` directly. Otherwise use C.24 to construct the fixed action's route from available inputs, qualified Method contributions and required intermediate results, then check its feasibility. Include required checks. Choose an optional probe when its attainable answer could change the route or the grounds for using it enough to justify the inquiry within budget and permission. After actual probing, return what was tested and observed in a `CheckpointReturn`. Use A.15 for the assignment, Method, plan and Work claims this use needs, and C.24 for planning and checkpoint semantics. When an E.16 autonomy budget governs the scouting, retain its scout budget, probe budget, commit checkpoint and guard or override path.
 
 After a bounded probe, its `CheckpointReturn` carries the C.24 action basis and:
 
@@ -169,9 +169,9 @@ After a bounded probe, its `CheckpointReturn` carries the C.24 action basis and:
 - the evidence observed for those tests and important failure signals, including progress toward any work-measure threshold used by the decision;
 - burned and residual budget;
 - the recommended next action, such as a further bounded probe, adoption of an identified `CallPlan`, a narrower supported claim, return to the applicable pattern or domain prescription, or stop; and
-- the commit trigger for considering whether to end the probe and adopt an identified `CallPlan`.
+- the conditions for using the identified `CallPlan` and whether adoption is still pending.
 
-The return is evidence about the tested approaches, observed results, budget and proposed continuation. It is not the selected Method, `U.WorkPlan` or actual Work. Use the trigger, probe evidence, residual budget and any required safety or assurance result to decide whether to adopt the identified plan, probe further or stop. Plan adoption, permission to perform calls and actual Work remain separate. Recover the execution-evidence, provenance or rollout-decision claims consumed by that decision or later rollout under their applicable rules.
+The return is evidence about the tested approaches, observed results, budget and proposed continuation. It is not the selected Method, `U.WorkPlan` or actual Work. Check the trigger, probe evidence, residual budget and required safety or assurance results. Does an earlier conditional adoption now apply? If a choice remains, who may adopt the plan, probe further or stop? Retain any required checkpoint decision (E.16). Plan adoption, permission to perform calls and actual Work remain separate. Recover the execution-evidence, provenance or rollout-decision claims consumed by that decision or later rollout under their applicable rules.
 
 #### A.15:4.4 - Boundary to A.15.4 Work-Relevant Appearance-Based Reliance Repair
 

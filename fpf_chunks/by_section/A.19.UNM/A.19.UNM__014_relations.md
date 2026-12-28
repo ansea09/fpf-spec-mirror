@@ -6,12 +6,12 @@ section_id: "A.19.UNM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__014_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:12 — Relations"
-line_start: 42433
-line_end: 42451
+line_start: 43294
+line_end: 43312
 dependencies:
 keywords:
   - "CV→NCV"
@@ -35,7 +35,7 @@ keywords:
 - `A.6.1` (U.Mechanism shape; specialization discipline)
 - `A.19.CHR` (CHR suite boundary; slot lexicon; suite protocols)
 - `A.19.CN` (CN_Spec normalization + comparability routing)
-- `C.16` (MM‑CHR evidence/calibration carriers)
+- `C.16` (measurement and calibration)
 - `G.0` (CG-Spec admissibility and evidence conditions used downstream)
 - `G.2` (SoTA synthesis packs as the method‑family ingress; wiring‑only integration)
 - `E.18` (when UNM is used in transformation-flow structures/graphs; P2W freshness/work routing)

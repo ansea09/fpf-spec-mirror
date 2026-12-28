@@ -6,12 +6,12 @@ section_id: "D.6:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:11 — SoTA-Echoing"
-line_start: 113503
-line_end: 113520
+line_start: 114453
+line_end: 114470
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"
@@ -42,7 +42,7 @@ keywords:
 
 **When is the extra reasoning worth doing?** Critical Systems Heuristics, the Ethical Cycle and Value Sensitive Design together already let a practitioner question the purpose, the parties considered and the means. Use those answers where the comparison already accounts for what each party can still do next. Where a proposal looks better for everyone represented but changes who could take part again, use the same account of roles, affected parties and options to trace one further connection. What will today's gain leave each participant able to supply or refuse next time? A proposal can depend for its success on a contribution that its success will put out of reach.
 
-Here §§4.2–4.4 turn that dependence into a search for another arrangement. Could we change the association and keep the capability? Could we change the contributor and keep the outcome (§4.6)? Work out whether each substitution is attainable. If a participant cannot reach the new provider before the old one stops, a nominal substitute fails. If a real substitute carries the work through the transition, a reason for keeping this organisation may fall away while a personal promise still stands. This is the comparison developed here. It needs no new survey when the terms already settle those questions. Where they do not, compare the likely gain from further inquiry with delay and the risks of asking (§9). Revisit the choice if exit, replacement or a new way to cooperate changes what could be kept. Prefer a simpler method wherever it already derives these possibilities and the limits of the promised protection from the same information.
+Here §§4.2–4.4 turn that dependence into a search for another arrangement. Could we change the association and keep the capability? Could we change the contributor and keep the outcome (§4.6)? Work out whether each substitution is attainable. If a participant would lose a needed service before the replacement could provide it, the proposed substitution leaves a gap. Check when service is due and what could cover the interval. If a real substitute carries the work through the transition, a reason for keeping this organisation may fall away while a personal promise still stands. This is the comparison developed here. It needs no new survey when the terms already settle those questions. Where they do not, compare the likely gain from further inquiry with delay and the risks of asking (§9). Revisit the choice if exit, replacement or a new way to cooperate changes what could be kept. Prefer a simpler method wherever it already derives these possibilities and the limits of the promised protection from the same information.
 
 **Local success and a wider loss.** Adopt the distinction in Otten et al., [*Cooperation, punishment, and group change in multilevel public goods experiments*](https://doi.org/10.1016/j.euroecorev.2024.104682) (2024), between withholding a contribution, providing a local good and contributing to a wider one. In their experiment, peer punishment promoted cooperation in the nested groups only after participants had played in a single group. In §4.2 follow reallocations that total contributions hide. Reconsider a forecast when membership, enforcement or experience changes. Overlapping groups need their own account of benefits. Neither a local contribution nor a wider benefit settles who ought to have priority.
 

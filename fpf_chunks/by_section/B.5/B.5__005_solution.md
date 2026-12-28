@@ -6,12 +6,12 @@ section_id: "B.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:4 — Solution"
-line_start: 51123
-line_end: 51327
+line_start: 52067
+line_end: 52271
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -202,7 +202,7 @@ Use the explanation to test the formulation: does the result answer the intended
 
 Return the result at its supported scope. If a premise fails, [trace it back to the choices it informed](https://fpf.tools/RMP.8:4.3). Would a different reading of the records suffice, or would the investigators have had to observe something else? What could the recipient still conclude or do on either reading? A decision can stand while its explanation is still in doubt.
 
-Carry out any commissioned work still due (§4.1). Finding an adequate explanation can settle the question even when we still owe an independent test. Choose further inquiry only for a question whose possible answers could change understanding or action and whose investigation is worthwhile under the available conditions. Account for the effort of learning, obtaining, explaining, checking and maintaining the result as well as calculation cost.
+Carry out any commissioned work still due (§4.1). Finding an adequate explanation can settle the question even when we still owe an independent test. Choose optional further inquiry only for a question whose possible answers could change understanding or action and whose investigation is worthwhile under the available conditions. Account for the effort of learning, obtaining, explaining, checking and maintaining the result as well as calculation cost.
 
 When the result exposes a limitation, identify what must change:
 
@@ -223,7 +223,7 @@ Allocate question formation, calculation, conjecture, proof, criticism and expla
 
 Use [A.15.9][fpf-a15-9-ref] for a result from another practice. Establish what the result already settles. When requesting more, say what is given, what you need and how you will use it. Ask how a proposed formalization answers the working question.
 
-**Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Check who was assigned each contribution against what they actually did on that occasion (A.15.1). An acceptable result can leave the source of an inference unknown (§5.4).
+**Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Compare the contribution requested of each participant with what they did on that occasion (A.15.1). If you need to establish that the work was performed under a particular assignment, use F.6 after identifying the work. An acceptable result can leave the source of an inference unknown (§5.4).
 
 Whose capability are we assessing? At the scale the commission specifies, derive the capability from the later work. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? If several ways of providing the result would satisfy the commission, determine which could have produced the evidence you have. What would distinguish them? To assess independent judgement, leave the choice open under the permitted assistance. Examine the first attempt before a hint supplies the question or the operation (§§5.1–2, 5.4, [HCD.12 §4.2](https://fpf.tools/HCD.12:4.2)).
 

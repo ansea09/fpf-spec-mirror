@@ -6,12 +6,12 @@ section_id: "A.15.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:4 — Solution"
-line_start: 36726
-line_end: 36802
+line_start: 37587
+line_end: 37663
 dependencies:
   - "A.10"
   - "A.13"
@@ -99,7 +99,7 @@ For each failure set B of size at most k, let n count candidates with that set a
 
 Keeping fewer leaves an omission short of substitutes even if we keep all d. Process groups by increasing set size. If all d were kept, the count suffices. Otherwise a previous omission among them already has f + 1 substitutes. All work here too.
 
-**Which losses can occur together?** If we cannot drop exactly B(x) or cannot lose its substitutes together, the necessity argument can fail (§5.1, [A.16 §5.2](https://fpf.tools/A.16:5.2)). For each permitted combination of changes, list the original candidates that would still qualify and survive. Where the list is nonempty, keep at least one of its members. This suffices if the recipient can identify and use one in time. For finite lists, meeting every inclusion-minimal list meets them all. Try different representatives together. The same candidate can serve several lists (C.18 §4.4.1).
+**Which losses can occur together?** If we cannot drop exactly B(x) or cannot lose its substitutes together, the necessity argument can fail (§5.1, [A.16 §5.2](https://fpf.tools/A.16:5.2)). For each permitted combination of changes, list the original candidates that would still qualify and survive. Where the list is nonempty, keep at least one of its members. This suffices if the recipient can identify and use one in time. For finite lists, meeting every inclusion-minimal list meets them all. Try different representatives together. The same candidate can serve several lists (C.18 §4.4.3). Use C.18 §4.4.1 for changes to the front after withdrawals.
 
 **Who will know what changed?** If the recipient has to name one candidate, group the changes by everything the recipient can tell at that decision. Intersect the lists within each group where a choice is required. A candidate in the intersection serves throughout. Without one, even keeping every candidate fails to guarantee a choice. If a verdict of “none” is also due, distinguish an empty list from a nonempty one. Could the supplier name a qualifying survivor on the information available to them, or pass on the missing distinction (§5.1)? Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
 

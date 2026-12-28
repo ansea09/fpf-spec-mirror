@@ -6,12 +6,12 @@ section_id: "B.1.5:5"
 section_title: "Archetypal Grounding — Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__006_archetypal-grounding-worked-slices.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:5 — Archetypal Grounding — Worked Slices"
-line_start: 46999
-line_end: 47076
+line_start: 47943
+line_end: 48020
 dependencies:
   - "A.1"
   - "A.15"
@@ -39,7 +39,6 @@ dependencies:
   - "E.24.PUB"
   - "E.24.UK"
   - "F.6"
-  - "G.5"
   - "U.Signature"
   - "U.Work"
 keywords:

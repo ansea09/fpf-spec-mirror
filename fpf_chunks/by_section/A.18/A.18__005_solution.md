@@ -6,12 +6,12 @@ section_id: "A.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.18/A.18__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
   - "A.18:4 — Solution"
-line_start: 39150
-line_end: 39197
+line_start: 40011
+line_end: 40058
 dependencies:
   - "A.17"
   - "A.19"
@@ -81,5 +81,5 @@ A measurement unit is an adopted reference for expressing quantities of the appl
 
 For a proposed replacement, establish the required correspondence of Characteristics and Scales, then apply the conversion or evaluation rule used by the receiver. Being a Coordinate on some Scale is insufficient for filling a position on another Scale. Where no classification decision is needed, this declaration and correspondence suffice; recurring typed receivers can use the content and space ranges in C.16:5.5.1 and A.19:5.1.1.1. Membership in those ranges does not establish comparability or authorize arithmetic.
 
-**Which boundaries must stay?** For an ordered report, try merging adjacent bands. Could the merged values require different answers with the same other evidence? If so, retain that distinction. For several uses, [derive the fewest consecutive bands](https://fpf.tools/C.29.1:4.4) from what each recipient must still decide. Check which band the actual measurement can establish. A reading that straddles a boundary can leave the action settled even when the Level is uncertain.
+**Which boundaries must stay?** For an ordered report, try merging adjacent bands. Could the merged values require different answers with the same other evidence? If so, retain that distinction. For several uses, [derive the fewest consecutive bands](https://fpf.tools/C.29.1:4.4) from what each recipient must establish or decide. Check which band the actual measurement can establish. A reading that straddles a boundary can leave the action settled even when the Level is uncertain.
 

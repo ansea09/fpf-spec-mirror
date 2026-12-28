@@ -6,12 +6,12 @@ section_id: "C.29.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:5 — Archetypal Grounding"
-line_start: 78842
-line_end: 79070
+line_start: 79792
+line_end: 80020
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -83,7 +83,7 @@ Repair the state at B by retaining whether the continuation permission remains. 
 
 There is also a useful result from the coarser account. With the permission restriction removed, every allowed source route remains available at the same cost. The relaxed minimum of 3 rules out a source route within a budget of 2. For a budget of 4, the lower bound alone is inconclusive. The permission rule and the stated complete list of routes show that the only permitted complete route costs 6. At a budget of 6, q followed by r is feasible in the model. To offer it for an actual trip, check who can take each leg and whether the handoff at B preserves access to r. A courier authorized only as far as B can hand over to another authorized for r if both can do their part in time and the complete route stays within budget.
 
-**Returned result.** Endpoint reachability, the cost of a selected route and the minimum over compatible routes are different questions. Retain history only insofar as it changes future compatibility or cost. When a coarser account is cheaper to use, its lower bound may still answer the receiving question without constructing the optimal source route.
+**Returned result.** Endpoint reachability, the cost of a selected route and the minimum over compatible routes are different questions. For the minimum cost alone, retain history that can affect compatibility or cost. If you owe a route, all ties or an explanation, also keep what you need to recover them. When a coarser account is cheaper to use, its lower bound may still answer the receiving question without constructing the optimal source route.
 
 What if we could first check whether taking p consumes the permission? In the two networks the minima are 3 and 6. That one check decides which route to take for least cost. To [choose a check](https://fpf.tools/C.29.1:4.4) among several independent permissions, keep the permission state from [§4.3](https://fpf.tools/C.29.1:4.3) and find a shortest path on each assumed network with fixed nonnegative lengths (C.2.1 §4.0.11).
 
@@ -224,7 +224,7 @@ The last column shows the answer sought. The service reports only the three coun
 
 #### C.29.1:5.9 - Recover a contribution or an overlap from the work allowed
 
-**Which site earned the credit?** Three units came from two sites. All units in a lot pass or fail together. Only one unit passed. Site X supplied two units and Y one. If X supplied a single lot, Y passed. If X supplied two singletons, either site could account for the pass. Both packings give the same numbers supplied by each site. Those numbers cannot tell us where the lot boundary fell. Ask X which packing was used. If its units were tested separately, the old result for Y settles which site to credit. The [possible subtotals in §4.4.1.2](https://fpf.tools/C.29.1:4.4.1.2) for X are 0 and 2 in one packing, 0, 1 and 2 in the other.
+**Which site earned the credit?** Three units came from two sites. All units in a lot pass or fail together. Only one unit passed. Site X supplied two units and Y one. If X supplied a single lot, Y passed. If X supplied two singletons, either site could account for the pass. Both packings give the same numbers supplied by each site. Those numbers cannot tell us where the lot boundary fell. The old result for Y settles which site to credit under either packing. If it is unavailable, ask X about the packing. A single lot would settle the question. Two separate tests leave us needing evidence of an outcome. The [possible subtotals in §4.4.1.2](https://fpf.tools/C.29.1:4.4.1.2) for X are 0 and 2 in one packing, 0, 1 and 2 in the other.
 
 **Which request would reveal a shared member?** An editor has four worked examples. Two show A and two show B. The editor needs a different example in each place. Can a request for three places expose an overlap? Two B and one A fit with A, A, B, B and fail with AB, AB and two showing neither. A yes still leaves open how many A are free. Ask for two B and two A. A refusal after that yes means exactly one A is outside B. The editor can recover the overlap without seeing the examples.
 

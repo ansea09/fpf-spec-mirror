@@ -6,12 +6,12 @@ section_id: "C.28.IE:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:7 — Conformance Checklist"
-line_start: 77246
-line_end: 77252
+line_start: 78196
+line_end: 78202
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"
@@ -25,6 +25,6 @@ keywords:
 
 * Which intervention is due, what must the investigator establish, and by when? Which assumptions about the undisturbed course matter?
 * Can the participants recognize when to act and carry out the same plan through every promised contingency?
-* Could courses requiring different answers still give the investigator the same evidence, including all the choices left open? What would observers learn who have different rights of access?
+* With all the choices left open, can the investigator give one adequate answer across every course that leaves the same evidence? What would observers learn who have different rights of access?
 * What evidence supports the assumed effects of intervening, observing and waiting? What did the participants actually obtain, and which conclusion still has grounds?
 

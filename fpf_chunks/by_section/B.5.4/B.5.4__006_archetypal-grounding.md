@@ -6,12 +6,12 @@ section_id: "B.5.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:5 — Archetypal Grounding"
-line_start: 56299
-line_end: 56322
+line_start: 57245
+line_end: 57268
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -28,7 +28,7 @@ You want to reduce the reflected glare in a photograph of water using a polarizi
 
 For unpolarized illumination of a smooth dielectric interface at Brewster incidence, reflected light is polarized perpendicular to that plane. To minimize the reflection from that patch, turn the camera filter’s pass axis perpendicular to the reflected polarization. This is the domain relation supplied by [Feynman, I.33, §33-4](https://www.feynmanlectures.caltech.edu/I_33.html#Ch33-S4).
 
-The interpretation tells you what to adjust. Moving the viewpoint changes incidence; ripples change local normals, so a single planar sketch may need several patches. Inspect a changed view and determine whether the proposed adjustment follows.
+The interpretation tells you what to adjust. A changed viewing direction can change the angle of incidence. Ripples change local normals, so a single planar sketch may need several patches. Inspect a changed view and determine whether the proposed adjustment follows.
 
 #### B.5.4:5.2 - Recognize a conflict relation before colouring a graph
 

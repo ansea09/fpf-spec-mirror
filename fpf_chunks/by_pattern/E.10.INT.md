@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.INT.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
-line_start: 123618
-line_end: 123795
+line_start: 124568
+line_end: 124745
 dependencies:
   - "C.11"
   - "C.16"
@@ -91,7 +91,7 @@ In **active inference**, distinguish updating beliefs from selecting actions. Pr
 
 For a **Goldilocks region**, recover what varies, for which agent and use, and over which range. It might concern an attainable learning challenge, a listener's response to syncopation or a combination of rhythmic properties. Use the applicable account of the relation between those characteristics and the desired result. The useful region can move as the agent learns or as the task changes. In a search algorithm, a difficulty screen can select candidates for learning while novelty and transfer still govern which possibilities are retained.
 
-When a quantitative answer is needed, C.16 supplies measurement and C.17 separates novelty, usefulness and sample surprise. Keep an adequate qualitative comparison when it already settles the action.
+C.17 distinguishes novelty, usefulness and sample surprise. Keep a qualitative comparison when it answers the question. For a value, identify the measurement (C.16) or rule and inputs that establish it (C.17 §6.1).
 
 #### E.10.INT:4.3 - Combine contributions in a development project
 
@@ -148,7 +148,7 @@ Rhythm examples also depend on musical experience. A result for Western listener
 ### E.10.INT:7 - Conformance Checklist
 
 - The repaired sentence identifies the participant and the contribution that matters to the work.
-- Combined meanings remain recoverable when both affect the action.
+- Combined meanings remain recoverable when both matter to the explanation or action.
 - A proposed score retains its model, comparison and receiving use.
 - An exploratory continuation can proceed from its present basis while its eventual destination remains unknown.
 - The reader can resume the relevant activity, or identify the particular unresolved meaning that prevents it.
@@ -167,7 +167,7 @@ Rhythm examples also depend on musical experience. A result for Western listener
 
 A clarified interest claim can guide an experiment, an exploration policy, a practice choice or a discussion of stakes. A project can combine these contributions while preserving what each one explains.
 
-Recovery sometimes reveals that the needed information is absent. Keep that uncertainty attached to the claim. Obtain more information only when its possible contribution warrants the work, using C.11.DUA when the advice or demand itself needs examination.
+Recovery sometimes reveals that the needed information is absent. Keep that uncertainty attached to the claim. Make any required checks. For further inquiry, weigh what an obtainable answer would add to the finding or decision against the work it would take. Use C.11.DUA §4.2 when the advice or demand itself needs examination.
 
 ### E.10.INT:10 - Architectural Rationale
 

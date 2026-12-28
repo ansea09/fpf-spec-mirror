@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 12537
-line_end: 12546
+line_start: 12623
+line_end: 12632
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

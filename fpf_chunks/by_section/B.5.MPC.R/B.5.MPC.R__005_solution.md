@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:4 — Solution"
-line_start: 52593
-line_end: 52672
+line_start: 53537
+line_end: 53616
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -70,9 +70,9 @@ Derive a consequence that distinguishes the accounts. A value outside the admitt
 
 **Use the reason for ambiguity to design a measurement.** Suppose we need the exact answer about the earlier state. Take settings we can apply in every remaining case. Count silence at the decision deadline as a possible report when it can occur. Write down how two conditions requiring different answers could give the same report. Leave the setting free. For which settings could the reports still coincide, allowing for timing, error and what the recipient will actually receive? Exclude those settings for that pair. For an exact determination in one observation, use a setting left after all conflicting pairs. Any excluded setting admits a misleading coincidence. At any remaining setting, a possible report determines one answer. If every setting fails, [look for an earlier response to the difference](https://fpf.tools/C.39.INV:4.3.1) or ask what several observations could establish together. See §5.2 for the choice of a further observation.
 
-**For uniform sampling**, check what reaches the converter after input conditioning. On a grid of `f_s` samples per second, changing a sinusoid’s frequency by an integer multiple of `f_s` adds whole cycles at each step. Reflection about half the sampling rate can also reproduce the samples with a suitable phase. For an entire band from zero to `B`, take `f_s > 2B` to exclude these aliases within the band. At equality a sine at the upper edge can vanish at every sample. Check what the analogue input admits from outside the band. Suppress interference before sampling or change the rate while preserving what we need to measure. A finite record with noise can still leave the decision open. If only a few alternatives remain, derive which additional sample would separate the **required answers** (§5.2).
+**For uniform sampling**, check what reaches the converter after input conditioning. Taking a sample as the time origin on a grid of `f_s` samples per second, changing a sinusoid’s frequency by an integer multiple of `f_s` adds whole cycles at each step. Reflection about half the sampling rate can also reproduce the samples with a suitable phase. For an entire band from zero to `B`, take `f_s > 2B` to exclude these aliases within the band. At equality a sine at the upper edge can vanish at every sample. Check what the analogue input admits from outside the band. Suppress interference before sampling or change the rate while preserving what we need to measure. A finite record with noise can still leave the decision open. If only a few alternatives remain, derive which additional sample would separate the **required answers** (§5.2).
 
-**Must we settle what happened before we can act?** Several actions may be acceptable. For each possible report look for one that works across all remaining conditions ([B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3)). Work back from each acceptable effect to the settings the device would accept in that condition. The same setting can produce different effects. If we have to send one command before we can tell the conditions apart, which settings work throughout? Try another way of specifying the action. What change of reference would alter the effect of an absolute target? What earlier action would alter the total after an increment? For either form what might still move after the command? [Derive how much uncertainty can remain](https://fpf.tools/B.5.MPC.IC:4.4). A sufficient bound can end the inquiry. Otherwise compare the cost of another observation with what it could change (C.11.DUA).
+**Must we settle what happened before we can act?** Several actions may be acceptable. For each possible report look for one that works across all remaining conditions ([B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3)). Work back from each acceptable effect to the settings the device would accept in that condition. The same setting can produce different effects. If we have to send one command before we can tell the conditions apart, which settings work throughout? Try another way of specifying the action. What change of reference would alter the effect of an absolute target? What earlier action would alter the total after an increment? For either form what might still move after the command? [Derive how much uncertainty can remain](https://fpf.tools/B.5.MPC.IC:4.4). A sufficient bound can settle the command. Preserve any evidence needed for a separate finding, and make any required observations. Compare the full cost of a further optional observation with what it could change (C.11.DUA).
 
 **Whose state did we measure, and when?** To infer a condition before a probe, take each possible earlier state through the actual interaction, including elapsed time and any command that stayed in force. Keep the histories that could have produced the report. Read the earlier quantity from the beginnings of those histories. To choose what to do now, use the states and options they leave. A probe can remove a difference before recording it, or leave evidence of a condition it has already changed ([C.26.1 §4.4](https://fpf.tools/C.26.1:4.4)). Section 5.3 works back through such an interaction.
 
@@ -80,7 +80,7 @@ For a further observation, work out what could still differ at the next opportun
 
 #### B.5.MPC.R:4.4 - Construct the repair that the receiving use needs
 
-To explain a past failure, recover what distinguishes its possible causes on that occasion. To restore a required behaviour, derive which changes would work for each remaining cause and look for one available under all of them. Where one change works throughout, the cause can remain open. For future operations derive the required range from the permitted inputs, timings and uses. Establish the conditions the repair restores throughout that range and why they suffice (§4.5).
+To explain a past failure, recover what distinguishes its possible causes on that occasion. To restore a required behaviour, derive which changes would work for each remaining cause and look for one available under all of them. One change that works throughout can restore behaviour while the cause remains open. Check whether an explanation is also due. For future operations derive the required range from the permitted inputs, timings and uses. Establish the conditions the repair restores throughout that range and why they suffice (§4.5).
 
 - If the requested unknown changed, retain the interpreted relations, release the former fixed value where appropriate and derive the new computational direction.
 - If a representation merged cases that the question must distinguish, retain the missing information, obtain a different observation or use a result that the merged representation supports.
@@ -102,7 +102,7 @@ If the comparison fails, follow the remaining disagreement. Return the supported
 
 #### B.5.MPC.R:4.6 - Return the physical consequence and the next useful action
 
-State what can be understood, constructed or changed. Return a usable command, corrected interpretation, realizability bound or a remaining ambiguity with its effect on the receiving decision.
+State what can be understood, constructed or changed. Return a usable command, corrected interpretation, realizability bound or a remaining ambiguity with what it leaves open about the effect, cause or choice.
 
 When dividing work, identify the quantity, conditions and contribution needed at the failed connection (A.15.9). Who chose the observation, who could change the apparatus and what did the recipient use? If the answer came from a supplier, recover the operation needed to design the **next** observation. Can the developer perform it, arrange the measurement and obtain the result in time? A missing operation can become the subject of the next inquiry (B.5).
 

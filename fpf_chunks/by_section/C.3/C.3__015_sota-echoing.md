@@ -6,12 +6,12 @@ section_id: "C.3:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__015_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:13 — SoTA-Echoing"
-line_start: 61272
-line_end: 61275
+line_start: 62218
+line_end: 62221
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,5 +46,5 @@ keywords:
 
 ### C.3:13 - SoTA-Echoing
 
-For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In §5 a register of every compatible mount on every seat can settle the fitting order even if it omits desks, when compatibility and quantity exhaust the requirements.
+For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In the fitting example (§7), a register of every compatible mount on every seat can settle the fitting order even if it omits desks, when compatibility and quantity exhaust the requirements.
 

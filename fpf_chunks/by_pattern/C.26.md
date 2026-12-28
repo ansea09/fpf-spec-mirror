@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
-line_start: 72775
-line_end: 73319
+line_start: 73721
+line_end: 74265
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,7 +58,7 @@ keywords:
 
 ### C.26:1 - Problem frame
 
-**What did reversing the questions change?** Perhaps different cases reached the second question, an earlier answer changed a later one, or the report lost the link between them. Start with the ordinary account of the work. For two checks with early stopping use C.26.1 §4.4.1. If an explanation already settles the choice of order, use it.
+**What did reversing the questions change?** Perhaps different cases reached the second question, an earlier answer changed a later one, or the report lost the link between them. Start with the ordinary account of the work. For two checks with early stopping use C.26.1 §4.4.1. If the ordinary account already gives the explanation or choice of order you need, use it.
 
 Use this pattern to examine a possible **contextual-model obstruction**. Which inference requires a shared value, state or probability law across the different conditions of observation? Does the proposed construction permit it? For example, matching all individual distributions may still leave no joint law (§5.1). A different representation may impose a testable restriction on the next observation (§4.6).
 
@@ -80,7 +80,7 @@ An architect, method author, steward or manager can use this test to admit, narr
 - `quantum-like`: a detached mathematical or representational lens, not a claim about what the target is made of.
 - `probe`: an operation that both produces an output and may change the represented state or admissible use of the output.
 - `frame`: the exact probe frame, measurement frame, comparison frame, or model frame selected by its subject pattern; the effective reference scheme remains a separate part of the claim-use account.
-- `state`: the represented condition relevant to the current decision.
+- `state`: the represented condition relevant to the inference or action in question.
 - `state update`: a typed update claim. When load-bearing, name the kind of update: system change, work change, epistemic reading update, carrier update, emitted-output update, formal model update, or update-law change.
 - `context`: when locality may matter, recover the exact claim scope, reference scheme, local-sense endpoint, selected model-use structure, qualification window, viewpoint relation, or direct subject relation that the sentence needs.
 - `export`: a carried representation whose use may lose timing, coordination, system-role or participation relations, use conditions, confidence, or relation structure.
@@ -194,7 +194,7 @@ What changes in practice: apply the relevant causality-ladder rung declaration, 
 
 Use this as a diagnostic sequence before retaining QL wording. DDD, microservice domain analysis, and direct boundary, model-use, local-sense, and Bridge subject patterns stay first for service cuts, integration points, and exported meaning. Retain QL only when one named contextual-model obstruction survives those subject patterns and changes what can admissibly be inferred.
 
-1. Measurement, metric, scale, method, evidence, or assurance load goes first to measurement and evidence patterns: `C.16`, `A.10`, or `B.3`.
+1. Use `A.15` for a Method or its use in Work, `C.16` for measurement, `A.10` for evidence use and `B.3` for a named assurance claim.
 2. Bridge, translation, publication availability, rendering, or exported-loss question goes first to its applicable subject pattern: `F.9` for an exact SenseCell Bridge; `E.24.PUB` for publication occurrence, form, and carrier; `E.17` only for a current multi-view publication form or face; and `E.17.EFP` only for a current explanation-faithfulness claim.
 3. A causal intervention, command, or routine question goes first to its pattern.
 
@@ -208,7 +208,7 @@ Use this as a diagnostic sequence before retaining QL wording. DDD, microservice
    - `A.6.C` only when recovered contract, SLA, protocol, or agreement-like wording bundles promise, utterance or publication, governance, Work or consequence, or evidence claims;
    - `A.6.B` only for L, A, D, or E statement classification inside a boundary package;
    - `A.7`, `E.10`, or `F.18` for wording-use repair.
-5. Quality, viability, feedback, or control-tuning question goes first to quality, dynamics, and measurement patterns: `C.25`, `U.Dynamics`, and `C.16`.
+5. Use `C.25` for a quality claim, `C.26.3` for viability under disturbance, `A.3.3` for state and change, and `C.16` for the measurements they need.
 6. If an option seems to be missing, ask whether anyone could construct it, whether the search produced it and what excluded it. Use `B.5.2` for competing explanations and `C.40` to change available material and test a variant. Use `C.18` for evidence of which options were produced or retained and `C.19` for how to divide effort among live options. For a plateau or a change of basin, check the coordinates and state predicates under `A.19`.
 7. Retain QL only when the remaining cue identifies a contextual-model obstruction under :4 and changes the admissible inference or action.
 
@@ -218,12 +218,12 @@ The last column locates a possible remaining modeling question. Apply the :4 act
 
 | If the question under repair is mainly... | First FPF pattern | Remaining question to examine |
 | --- | --- | --- |
-| Choice, comparison, or question order | `C.11` | incompatible probes, order effects, non-shared comparison frames, or no declared admissible joint comparison route change the choice-state reading. |
+| Choice, comparison, or question order | `C.26.1` §4.4.1 to interpret observations in different orders, `C.11` to choose among available options | incompatible probes, order effects, non-shared comparison frames, or no declared admissible joint comparison route change the choice-state reading. |
 | Boundary interaction or interface reading | Use the subject pattern selected by step 4 above. In particular, use `A.6.C` only when recovered contract, SLA, protocol, or agreement-like wording bundles several contract-side claims, and use `A.6.B` only for L/A/D/E boundary-package classification. | the probe or interaction changes the represented state, export validity, or viability decision. |
 | Bridge between exact local senses or publication/export | `F.9`; `E.24.PUB`; `E.17` or `E.17.EFP` only for the separately current multi-view or explanation-faithfulness question | one named probe/export obstruction survives the exact Bridge, publication, representation, and loss account and changes the admitted receiving use. |
-| Work enactment or coordinated behavior | `A.15`, with `A.10` / `B.3` for evidence | coordinated work evidences a low-recoverability distributed-state reading not faithfully exportable as one representation. |
+| Work enactment or coordinated behavior | `A.15` for Work and `C.26.2` for a claim about how an identified collective system acted, with `A.10` for evidence use and `B.3` for a named assurance claim | coordinated work evidences a low-recoverability distributed-state reading not faithfully exportable as one representation. |
 | Measurement, metric, score, or dashboard | `C.16`, `A.10`, `B.3` | the measurement regime, publication act, or operational use functions as a probe interaction that updates the represented state. |
-| Viability or quality bundle | `C.25`, `U.Dynamics`, `A.6`, `A.15` | envelope regulation depends on probe, boundary condition, actuator, export, or coarsened state representation. |
+| Viability or quality bundle | `C.25` for quality, `C.26.3` for viability, `A.3.3`, `A.6` or `A.15` for the underlying dynamics, boundary or Work | envelope regulation depends on probe, boundary condition, actuator, export, or coarsened state representation. |
 | Candidate generation or option-menu suspicion | `B.5.2` for explanations, `C.40` for varying candidates, `C.18` for what was generated or kept, `C.19` for search policy, `A.19` for the space of possibilities | the frame still affects which options can be distinguished or compared, and the contextual obstruction in §4 changes the inference or action. |
 | Representation shortcut | CSC, RT, ordinary abstraction, representation learning, POMDP, search-space pruning | the shortcut depends on contextual probability, incompatible probes, instrument-like update, open-information-system update rule, probe-frame, or export-admissibility cue, or lossy state export. |
 
@@ -280,18 +280,18 @@ Evidence-use class scales by use:
 | Negotiating a proposed boundary | Direct boundary/Work patterns, then `F.9` for exact cross-local-sense interpretation and `C.26.1` only for a surviving probe obstruction | Did the workshop change the recommendation, alignment or local sense it was meant to reveal? | Do not replace DDD or direct relation law with QL; keep exact claim scope, reference scheme, local-sense endpoint, and bridge/export loss visible. |
 | Same label in different semantic localities | `F.9`, designation, and direct scope or model-use patterns | An admitted probe or export changes operational state, or the carried expression loses load-bearing local sense. | Same spelling is not same sense and does not establish a Bridge, grounding relation, joint algebra, or subject crossing. |
 | Organization acts from a latent decision | `A.15`, `A.10`, `B.3`, `C.26.2` | Which assignments and traces connect the participants’ actions? Did their accounts lose that connection? | Do not infer a group mind or timeless culture. |
-| Survey, dashboard, policy, or API read of culture | `C.16`, `A.10`, `F.9`, `C.26.1`, `C.26.2` | The probe may change the state it evidences, and the export may lose load-bearing structure. | Treat the output as carrier/probe, not as the state itself. |
+| Survey, dashboard, policy, or API read of culture | `C.16`, `A.10`, `F.9`, `C.26.1`, `C.26.2` | The probe may change the state it evidences, and the export may lose load-bearing structure. | Identify the probe, its output and what carried the output. Which state does it support (C.26.1 §4.6)? |
 | Service boundary under load | `C.25`, `A.6`, `A.15`, `C.26.3` | Viability depends on changing caching, throttling, routing, staffing, protocol, Bridge, or selected model-use boundary. | Do not reduce viability to one green metric. |
-| Choosing an action to obtain an observation | active or embodied inference accounts, `C.26:4.5` state-representation coarsening card | Which observations would the action make possible? What resources would it consume and what could it change before the reading? | Do not call ordinary sensing or active inference quantum-like without a QL cue. |
+| Choosing an action to obtain an observation | active or embodied inference accounts, C.11.DUA §4.2 for the value of an inquiry and C.26 §4.5 for any loss from a coarser representation | Which observations would the action make possible? What resources would it consume and what could it change before the reading? | Do not call ordinary sensing or active inference quantum-like without a QL cue. |
 | Glass memory / hysteresis | `C.26.1`, `C.26.3`, `U.Dynamics` | Prior state constrains current response; state history or retained trace changes admissible reading. | Include dynamics variables only when the claim depends on them. |
-| Cell-like service or access analogy | `A.6.P:4.11a`, then only the exact boundary, interaction, Work, viability, repair, or other subject pattern needed by the claim | Cell-like criteria may suggest questions about boundary, controlled exchange, protected invariants, repair, state-continuity, or a resource analogue; they do not make those claims obtain together. | Retain the analogy only when one recovered direct claim changes the decision and an ordinary subject pattern does not already carry the residual QL issue. |
+| Cell-like service or access analogy | `A.6.P:4.11a`, then only the exact boundary, interaction, Work, viability, repair, or other subject pattern needed by the claim | Cell-like criteria may suggest questions about boundary, controlled exchange, protected invariants, repair, state-continuity, or a resource analogue; they do not make those claims obtain together. | An analogy can suggest what to check. Use QL only if §4 establishes a further obstruction that changes the inference or action. |
 | Suspect option menu | `B.5.2`, `C.40`, `C.18`, `C.19`, `A.19` | Current options may be products of the current measurement frame. | Recover what the measurement frame excludes. If needed, vary it and test which options become distinguishable. A QL use also requires the result in §4. |
 
 #### C.26:4.5 - State-representation coarsening card
 
 Use this section when a fuller state representation is too costly or detailed for the work and you need to establish what a coarser representation can still explain or support. Begin with the ordinary account of the reduction. Use the QL lens if the remaining obstruction meets the conditions in section 4.
 
-Use A.6.3.CR for ordinary rewording. For an account of the same subject intended for a narrower use, with controlled loss and a way back to the source, use A.6.3.CSC. For a change of representation language or reasoning medium with the same selected entity, use A.6.3.RT. When comparing a more abstract model with a more concrete one, use B.5.MR §§4.2–4.3 to establish what the concrete model preserves and which alternatives it excludes. A.19 and U.Dynamics govern state and change. Use C.26 when the decision also encounters the contextual-model obstruction tested in §4.
+Use A.6.3.CR for ordinary rewording. For an account of the same subject intended for a narrower use, with controlled loss and a way back to the source, use A.6.3.CSC. For a change of representation language or reasoning medium with the same selected entity, use A.6.3.RT. When comparing a more abstract model with a more concrete one, use B.5.MR §§4.2–4.3 to establish what the concrete model preserves and which alternatives it excludes. Use A.19 for the characteristic space and A.3.3 for dynamics. Add QL only when the obstruction tested in §4 changes an inference or action.
 
 Recover the measured quantity under C.16, its evidence and time window under A.10 and any assurance under B.3. For a transfer between exact local senses use F.9, with F.9.1 only for an optional stance note. For other exports use the applicable subject method. For pruning and missing options use §4.2, step 6. Keep the preserved and lost state distinctions here.
 
@@ -442,7 +442,7 @@ The pattern may under-admit some mathematically valid QL models when the author 
 | CC-C26.5 | The text states a local stop or neighboring-pattern handoff. |
 | CC-C26.Order | For a claimed prediction across orders, identify what is held fixed, what the update implies for an observable outcome and whether selection or missing answers could account for the comparison. |
 | CC-C26.6 | The text inherits `QL-NQ` and does not repeat global physical-quantum exclusions as local guidance. |
-| CC-C26.7 | A representation shortcut identifies its source, retained and lost distinctions, and the use they support. Add a specific excluded use or return condition where it changes the receiving action; a separate card is optional. |
+| CC-C26.7 | A representation shortcut identifies its source, retained and lost distinctions, and the use they support. Add a specific excluded use or return condition where it affects the receiving conclusion, its grounds or the action; a separate card is optional. |
 | CC-C26.8 | A comparative speed, cost, compression or tractability claim states a comparable baseline, operation/resource basis, claimed gain, relevant loss/error conditions and support. A linearity claim states the operator or law that is linear; it does not by itself establish a performance advantage. |
 | CC-C26.9 | The support matches the receiving claim and reliance described in :12b. A prediction, model-adoption, assurance or comparative-performance conclusion receives its needed account; a conditional explanation reused under the same assumptions retains its sufficient account. |
 | CC-C26.12 | The claim's subject and necessary scheme, scope, probe/model and comparison conditions are recoverable. A claimed empirical-grounding relation uses C.2.1's coverage predicate; known nonobtaining and unresolved support are distinguished. Exact identity fields are included when the receiving use consumes them. |
@@ -462,7 +462,7 @@ The pattern may under-admit some mathematically valid QL models when the author 
 | Faithful-copy export | A survey, report, API response, or context map is treated as the live state itself. | Use bridge/export loss, `C.26.2`, or ordinary publication patterns. |
 | Unsupported property or advantage | A shortcut is called linear, fast, cheaper or compressed without the grounds for the asserted property or comparison. | Establish a linearity claim from the operator, domain and linearity argument. For a comparative advantage, use the baseline, quantity, conditions and support required by :4.5; retain the losses, use limits, alternatives and return conditions relevant to that conclusion. |
 | Hidden search problem | The option menu is frame-bound, but the text tries to solve it by naming QL. | Use the applicable search method to construct alternatives; examine a separate contextual-model obstruction only if it changes that work. |
-| Cell-like service jump | A service or access bearer is called cell-like because it has a boundary or internal state. | Use `A.6.P:4.11a` to recover only the boundary, controlled-exchange, state, viability, behavior, coupling, resource, invariant, repair, or continuity claim the current decision needs, then use that claim's subject pattern. Do not assemble the possibilities as one service bundle. Retain the analogy only for a residual QL issue that changes the decision. |
+| Cell-like service jump | A service or access bearer is called cell-like because it has a boundary or internal state. | Use `A.6.P:4.11a` to recover the service or access claim. Establish each required boundary, exchange, repair or continuity claim under its own rule. Keep the analogy as a cue where helpful. A QL use needs the separate result in §4. |
 
 Near misses remain ordinary uses unless the separate :4 activation test establishes a contextual-model obstruction.
 
@@ -489,7 +489,7 @@ Use these as quick applicability tests. The ordinary result, including a result 
 | Two service health reports use different measurement frames. | `C.16` / `F.9` first; `C.26` only if no admissible shared comparison frame remains. | Averaging the scores as one posterior-looking value. | Name the frame difference and either build an admissible comparison route or stop comparison. |
 | Team survey says "aligned", but incident behavior contradicts it. | Recover the observed work and use `C.26.2` for the collective-state question. | Treating survey output as the team state. | State the bounded reading and any serious alternative that changes it. |
 | Market "expects" a feature because many actors change behavior. | Identify the bearer or trace population and examine the domain, incentive and evidence account. | Inferring expectation or a collective System from parallel traces alone. | Retain the supported behavior or state claim, distinguishing it from the explanation of the movement. |
-| Latency is green while support load and customer promise degrade. | `C.25` / `C.16` first; `C.26.3` for multi-characteristic envelope regulation under disturbance when a candidate intervention, boundary condition, adaptation cost, or failure mode matters. Retain `C.26` / QL only when the residual contextual-model obstruction condition holds. | Calling one green metric viability. | Add envelope variables, actuators, costs, and failure mode. |
+| Latency is green while support load and customer promise degrade. | Use C.25 and C.16 for the quality and measurement questions. Use C.26.3 for viability under disturbance. Only a further obstruction under §4 warrants QL. | Calling one green metric viability. | Establish which limits hold or fail. For a proposed response, check what can change in time and at what cost. |
 | Summary compresses an architecture decision for executives. | Use an adequate coarsening account; retain QL only for a named residual obstruction. | Assuming the summary retains every decision-relevant distinction. | Use the summary where its contents suffice; recover omitted detail when the receiving decision depends on it. |
 | Diagram translates the same system into graph form. | `A.6.3.RT` first; no QL unless incompatible representation, probe, or export cue remains. | Calling any diagram a QL state model. | State how the representation language or the reasoning medium changed and which source content must remain recoverable. |
 | Low-bit model approximates expensive simulation. | Modeling, approximation, compression, or implementation pattern first; QL only if the shortcut claim depends on QL state, probe, or frame admissibility. | Treating low-bit or linear form as QL activation. | State the approximation and its relevant loss or error and use limits. If a performance advantage is claimed, supply its comparison under :4.5. |
@@ -503,7 +503,7 @@ The ordinary accounts and any supported QL finding can inform design options to 
 | Dashboard changes behavior destructively. | Delay publication, split private and public metrics, add independent sampling, or publish confidence and loss boundaries. |
 | Workshop creates alignment but is reported as discovery. | Record pre-workshop hypotheses, post-workshop commitments, and created boundary meaning separately. |
 | API read disturbs state. | Try a non-mutating or separate channel, a shadow read or another sampling time. Idempotence under repetition still allows the first read to change the state. |
-| Metrics in two contexts are not comparable. | Build a bridge or coupling record or stop comparison. |
+| Metrics in two contexts are not comparable. | Establish a basis for the particular comparison or leave it open. Check meaning under F.9 where needed and comparability of measurements under C.16. |
 | Summary is overused as source. | Recover the omitted distinction needed by the receiving use, or retain the summary when its contents suffice. |
 | Viability scalar hides damage. | Build envelope variables and actuators; add a failure-mode sensor. |
 
@@ -514,9 +514,9 @@ LLM-mediated work cycles can involve false passive reads, overused summaries, un
 | AI case | Route |
 | --- | --- |
 | LLM summary of an architecture record | `A.6.3.CSC`, `A.6.3.RT`, and `A.10` as applicable; overuse of a summary alone does not activate QL coarsening. |
-| Prompted model evaluation changes model or prompt behavior | `C.16` / `B.3` first; `C.26.1` only if the eval output is treated as a passive model-state read. |
-| Agent work cycle "discovers" requirements | `A.15` / `A.10` / `A.6` first; `C.26.1` only if the interaction created the requirement framing. |
-| Synthetic personas "represent market state" | A simulation establishes what the model produced. A claim about actual customers needs evidence or a warranted model relation covering that population. An order to hear from particular respondents calls for their own responses. Use `A.10` or `B.3` for the evidential use and `C.26.2` where a bounded, low-recoverability state reading is at issue. |
+| Prompted model evaluation changes model or prompt behavior | Use `C.16` and `A.10` for the measurement and its use, `B.3` for any assurance claim. Use `C.26.1` if the prompt could affect which state the output supports. |
+| Agent work cycle "discovers" requirements | `A.15` / `A.10` / `A.6` first; `C.26.1` if the interaction may have shaped the requirement or what the record reveals about it. |
+| Synthetic personas "represent market state" | A simulation establishes what the model produced. A claim about actual customers needs evidence or a warranted model relation covering that population. An order to hear from particular respondents calls for their own responses. Use `A.10` for evidence use and `B.3` for a named assurance claim. Use `C.26.2` to infer a collective state only where the participants form an identified System. |
 
 ### C.26:9 - Consequences
 
@@ -575,7 +575,7 @@ The following anchors support the pattern's operational modeling moves.
 - C.27 may flag: ordinary state/rate/rate-change, effort-window, rhythm, braking, coasting, or intervention-timing claims before any quantum-like cue is considered.
 - This pattern keeps: residual quantum-like probe, frame, order, export, or coarsening discipline.
 - Non-admissible use: discreteness, finite differences, typed states, state-space reduction, tokenization, dashboards, probes, measurement plans, speed words, rhythm words, or Dyn2 words do not activate quantum-like modeling by themselves.
-- Boundary: use C.27 and ordinary FPF patterns first; use C.26 only where residual probe, frame, order, export, or coarsening cue remains after those relations are named.
+- Boundary: use C.27 and ordinary FPF patterns first; use §4 to test any remaining probe, frame, order, export or coarsening question. Retain QL only for an obstruction that changes an inference or action.
 
 **Other relations.**
 

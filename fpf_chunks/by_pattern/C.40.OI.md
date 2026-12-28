@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OI.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
-line_start: 104103
-line_end: 104363
+line_start: 105053
+line_end: 105313
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -76,7 +76,7 @@ The reader then cannot tell whether to characterize the subject, search neighbor
 
 Work back from what the recipient needs to explain or change. Which subject could have that property? Would the same part have a different consequence in another permitted whole? Would the same readings for the parts conceal a different relation between them? Follow the connections on which the answer depends. The subject might be a person, organization, community arrangement, AI model-and-scaffold configuration, facility, platform, research programme, episteme, or another subject. If identification is provisional, state the candidate boundary and what would settle it.
 
-Mark the claim posture. A proposed future contribution is not actual change. A plan is not performed Work. A model prediction is not an observed result. If *development* or *evolution* still hides the subject, continuity rule, or value claim, use [`E.10.DEV`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) and return with the subject owner.
+Mark the claim posture. A proposed future contribution is not actual change. A plan is not performed Work. A model prediction is not an observed result. If *development* or *evolution* still hides the subject, continuity rule, or value claim, use [`E.10.DEV`](https://fpf.tools/E.10.DEV) and return with the subject owner.
 
 #### C.40.OI:4.2 - Identify a receiving use or an exploratory question
 
@@ -84,7 +84,7 @@ Who could use the result, where and to do what? Work forward from the proposed c
 
 Keep the receiver's useful difference separate from the subject's desired learning, prestige, procurement, technology adoption, or internal activity. If no receiver or receiving situation can yet be named, keep that question open rather than inventing demand.
 
-If the use is still open, start with material you can inspect or change. Which operation is available? What difference could you examine within the resources and permissions you have? [C.40](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) develops the change and examines its result. You may then be able to [look for someone who could use the effect](https://fpf.tools/C.40.NU:4.2) or [ask whether it reveals a worthwhile problem](https://fpf.tools/C.40.PC:4.5). A useful local result can also finish the inquiry.
+If the use is still open, start with material you can inspect or change. Which operation is available? What difference could you examine within the resources and permissions you have? [C.40](https://fpf.tools/C.40) develops the change and examines its result. You may then be able to [look for someone who could use the effect](https://fpf.tools/C.40.NU:4.2) or [ask whether it reveals a worthwhile problem](https://fpf.tools/C.40.PC:4.5). A useful local result can also finish the inquiry.
 
 #### C.40.OI:4.3 - Separate the return time from the development horizon
 
@@ -262,7 +262,7 @@ The next useful move sets the scope. Evidence of one difficulty can direct inqui
 
 **What can we leave unsettled?** We **adopt** the revisable models in [Phillips, *Decision Analysis for Practitioners* (2025), p. 268](https://pubsonline.informs.org/doi/full/10.1287/deca.2025.0356). In his product decision, several changes to judgements taken together could reverse a comparison that survived smaller combinations. The participants could agree on a choice without accepting identical inputs. In §§4.4 and 4.6 bring differences back to those with grounds to judge them. A group’s reluctance to accept a combination gives no guarantee that it cannot occur.
 
-**How early can that help?** We **adapt** that sensitivity question to a choice of inquiry. Even where the future use remains open, ask which combinations could defeat the next useful action and whether one affordable finding could settle that issue (§5.1). [E.10.DEV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) helps identify the subject of development. [C.11.DUA §4.2](https://fpf.tools/C.11.DUA:4.2) and A.15.9 separate the work owed from a useful addition that must earn its cost. This can be enough for an individual investigating a question alone.
+**How early can that help?** We **adapt** that sensitivity question to a choice of inquiry. Even where the future use remains open, ask which combinations could defeat the next useful action and whether one affordable finding could settle that issue (§5.1). [E.10.DEV](https://fpf.tools/E.10.DEV) helps identify the subject of development. [C.11.DUA §4.2](https://fpf.tools/C.11.DUA:4.2) and A.15.9 separate the work owed from a useful addition that must earn its cost. This can be enough for an individual investigating a question alone.
 
 **Alternative and price.** Requisite modelling is a strong choice when participants need to develop shared understanding, examine consequential trade-offs or test sensitivity to disputed judgements. Use the corresponding decision-support practice when it supplies the whole needed result. C.40.OI's smaller return can be useful before that need is established, but it supplies neither the model nor the facilitated shared understanding. Its explicit boundary costs attention too: repeating it around an adequate modelling brief adds work without a useful contribution.
 

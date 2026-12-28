@@ -6,12 +6,12 @@ section_id: "C.30:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:4 — Solution"
-line_start: 80545
-line_end: 81005
+line_start: 81495
+line_end: 81955
 dependencies:
   - "A.1"
   - "A.10"
@@ -95,7 +95,7 @@ C.30 keeps one subject-side relation and one claim-bearing episteme distinct.
 
 The relation is applicable only when the structure's constituents and selected subject-relation occurrences are recoverable for that holon or its admitted constituents and the structure is being used as architecture-relevant organization of that holon. Within that scope the relation obtains exactly when the selected structure is constituted under A.22, every selected subject relation required by that structure passes the obtaining test defined for it, and those constituents and relations organize that holon in the declared way. A design, requirement or diagram can identify the structure to examine. An affirmative claim about the holon needs grounds that this structure actually organizes it.
 
-Occurrence identity is the participant pair over one maximal continuous interval during which that predicate remains satisfied. A different holon, a differently identified A.22 structure, or cessation followed by later renewed obtaining yields another occurrence. A changed concern, claim scope, effective reference scheme, description, viewpoint, view, representation, publication, or carrier does not by itself reidentify or create the relation. Ordinary prose may state the readable relation and stop; use A.6.REL only when a later receiver must distinguish this occurrence from another one.
+Occurrence identity is the participant pair over one maximal continuous interval during which that predicate remains satisfied. A different holon, a differently identified A.22 structure, or cessation followed by later renewed obtaining yields another occurrence. A changed concern, claim scope, effective reference scheme, description, viewpoint, view, representation, publication, or carrier does not by itself reidentify or create the relation. For a statement that the structure organized this holon, the relation and its grounds can suffice. For a count or a reference to a particular occurrence use [A.6.REL §4.2](https://fpf.tools/A.6.REL:4.2). A gap in the observations alone leaves continuity open.
 
 **Architecture claim episteme.** `ArchitectureClaim` is an ordinary C.2.1 `U.Episteme`, not the direct relation and not a new architecture kind:
 
@@ -415,7 +415,7 @@ Reusable product-quality vocabularies may supply candidate characteristic names.
 
 #### C.30:4.6 - Relation to structural views
 
-Use `C.30.ASV` to test structural-view adequacy for an architecture-description episteme about one selected structure. E.17.0 separately admits that same episteme as `U.View` through independently obtaining conformance to a viewpoint. C.30 defines `ArchitectureRelation` occurrences, bounded `ArchitectureClaim` content, and, only for durable description use, how its `ArchitectureDescription` bridge cites structural views. Hidden or lost structure, correspondence, source or reliance relations, and source-return boundaries stay explicit when they affect action. `C.30.AD` defines the full description mechanism.
+Use `C.30.ASV` to test structural-view adequacy for an architecture-description episteme about one selected structure. E.17.0 separately admits that same episteme as `U.View` through independently obtaining conformance to a viewpoint. C.30 defines `ArchitectureRelation` occurrences, bounded `ArchitectureClaim` content, and, only for durable description use, how its `ArchitectureDescription` bridge cites structural views. Hidden or lost structure, correspondence, source or reliance relations, and source-return boundaries stay explicit when a conclusion, its grounds or an action depends on them. `C.30.AD` defines the full description mechanism.
 
 A diagram, model, table, selected transformation-flow diagram, mathematical graph description, LCA diagram, C.29 lens output, ADR, dashboard, generated explanation, or other publication face may carry an architecture description or an architecture structural view. It does not become the architecture, and it does not become a conforming view only because it looks like a view.
 

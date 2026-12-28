@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OP.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
-line_start: 105547
-line_end: 105836
+line_start: 106497
+line_end: 106786
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -70,7 +70,7 @@ Work back from the intended use. When could you still recover a missing contribu
 
 **What would this step enable?** Start with a later option and work back to what you must have or know to exercise it. Compare the continuations with and without the proposed preliminary step, including alternatives still open if you skip it. Does the step supply something missing, make the later choice less costly, or provide evidence that changes what you could choose? Follow any burden it introduces through the same comparison. If an equally good route remains without the step, what else justifies its upkeep? Could we drop each of several steps only because the others would remain? Repeat the comparison for the proposed withdrawals together.
 
-**What if the next task is unknown?** Keep the means for an affordable inquiry whose answer could change a choice ([C.40](https://fpf.tools/C.40)). To retire one construction in favour of another, [try continuing from each change](https://fpf.tools/C.40:4.12.1). Can you still choose the next inquiry when you know what the change revealed? This can justify retention without predicting a distant payoff.
+**What if the next task is unknown?** Consider preserving the means for an affordable inquiry that could change what you can establish or choose ([C.40](https://fpf.tools/C.40)). To retire one construction in favour of another, [try continuing from each change](https://fpf.tools/C.40:4.12.1). Can you still choose the next inquiry when you know what the change revealed? This can justify retention without predicting a distant payoff.
 
 What would let the intended performer take the next step? Establish whether they can use the means that would remain and who else would have to act (§5.3). Novelty, variety or a judgement that a task lies in a learner’s zone of proximal development leaves that question open. Learning, coverage, reach or reversibility can outweigh current performance. Weigh value, delay, burden, uncertainty and conditions to protect. You may have grounds only to investigate.
 

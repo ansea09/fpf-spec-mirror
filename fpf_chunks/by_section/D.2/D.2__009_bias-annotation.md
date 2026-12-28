@@ -6,12 +6,12 @@ section_id: "D.2:5.1"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__009_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:5.1 — Bias-Annotation"
-line_start: 112419
-line_end: 112427
+line_start: 113369
+line_end: 113377
 dependencies:
   - "A.1"
   - "A.15"
@@ -36,5 +36,5 @@ keywords:
 | Local improvement treated as sufficient | A proposal benefits one party while imposing costs elsewhere. | Trace where the work, risk or loss goes and why it matters to those affected. |
 | Fixed ladder bias | A hierarchy such as individual, team and society is imposed on an affected population. | Identify actual composition, membership, use or exposure. Establish responsibility where the judgement relies on it. |
 | System-only bias | Ethical inquiry is limited to material systems and misses epistemes, standards, publications, or descriptions. | For a standard that excludes a device, trace whose access or work depends on that device and why the loss matters under the applicable value premise. If the judgement also depends on the standard’s composition, establish how the clause belongs to its claim-bearing content. |
-| Architecture absorbs ethics | A cross-scope residual is treated only as architecture because it has a structural shape. | Use `C.30.ILC` for architecture residual and `D.3` and `D.4` when value, harm, responsibility, or admissible sacrifice is live. |
+| Architecture absorbs ethics | A cross-scope residual is treated only as architecture because it has a structural shape. | Use `C.30.ILC` for the architectural residual. Trace who might bear the loss and why it matters. If ethical claims conflict, use `D.3` to describe the tension and `D.4` to compare responses. |
 

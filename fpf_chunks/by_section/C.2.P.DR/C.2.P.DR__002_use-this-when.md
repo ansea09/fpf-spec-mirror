@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:0 — Use this when"
-line_start: 60766
-line_end: 60795
+line_start: 61712
+line_end: 61741
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -67,7 +67,7 @@ Use this pattern especially when:
 
 **Not this pattern when.**
 
-- If the graph path, `PathSlice`, or flow valuation is already current as graph structure, use `E.18` directly.
+- For a path, `PathSlice` or valuation in a transformation-flow structure, use `E.18` directly. For a question about the graph alone, use the applicable graph rules.
 - If the evidence-use or status-use classification of an episteme is already the question, use `A.2.4`. Use `A.10` when source recovery, provenance, currentness or bounded reliance must remain replayable.
 - If the publication face or source-use relation is already current, use `E.17`, `E.17.EFP`, `C.2.P`, or the direct publication pattern.
 - If the current claim concerns a semantic way of doing, use `A.3.1`; if it concerns the description of that way, use `A.3.2`.

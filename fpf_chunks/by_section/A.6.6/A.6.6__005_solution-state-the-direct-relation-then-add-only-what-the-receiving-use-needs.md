@@ -6,12 +6,12 @@ section_id: "A.6.6:4"
 section_title: "Solution - State the direct relation, then add only what the receiving use needs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__005_solution-state-the-direct-relation-then-add-only-what-the-receiving-use-needs.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:4 — Solution - State the direct relation, then add only what the receiving use needs"
-line_start: 27337
-line_end: 27510
+line_start: 28087
+line_end: 28260
 dependencies:
   - "A.10"
   - "A.14"
@@ -35,7 +35,6 @@ dependencies:
   - "F.17"
   - "F.18"
   - "F.9"
-  - "U.KindBridge"
 keywords:
 ---
 
@@ -204,7 +203,7 @@ If the sentence is not basedness, use the matching ontology:
 | --- | --- |
 | an episteme bears on a claim | the A.2.4 evidence-use relation; use A.10 when provenance, currentness, rival explanations, or bounded reliance must be replayed |
 | a claim is acceptable for material reliance | A.10 for the bounded-reliance basis; B.3 only for a separately identified assurance claim, with the evidence-use relations kept separate |
-| a causal, intervention, counterfactual, or simulation-only use is admissible | C.28 |
+| a causal or counterfactual conclusion is warranted, including one drawn from a simulation | C.28. For the output of a simulation alone, establish what the run produced. |
 | a mathematical lens exposes preserved or lost structure | C.29 for that lens; C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
 | a condition enables work | identify the condition and the action it makes possible |
 | a participant offers or provides help | say whose intended result the offer or contribution serves, what the participant proposes or provides, and what remains with the recipient if they have a choice or work to do. Ordinary wording can convey the whole relation. |

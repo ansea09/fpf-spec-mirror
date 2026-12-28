@@ -6,12 +6,12 @@ section_id: "C.17:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:0 — Use this when"
-line_start: 67059
-line_end: 67072
+line_start: 68005
+line_end: 68018
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,7 +55,7 @@ Use C.17 to judge the novelty, usefulness or eligibility of a design, code chang
 
 For *learning progress*, *learned novelty*, or information gain described as *learning*, first resolve any hidden bearer or result through `E.10.LRN` and the direct result owner. Continue here if a question of novelty, use, surprise, creativity or other characterization remains.
 
-**What changes in practice.** Replace a creativity label with a supported judgement. What does this bearer differ from? What does it help achieve? Which conditions must it meet? Give the difference or consequence, the evidence, uncertainty and limits. Stop if the recipient can act on that qualitative answer. Another team can reuse it where those grounds still hold.
+**What changes in practice.** Replace a creativity label with a supported judgement. What does this bearer differ from? What does it help achieve? Which conditions must it meet? Give the difference or consequence, the evidence, uncertainty and limits. Stop if that qualitative answer meets the request and no further check is due. Another team can reuse it where those grounds still hold.
 
 If a value matters, develop its coordinate. To compare profiles, for example by dominance, use a declared comparator. For later inspection preserve the grounds for each claim. Can the next team still reconstruct the comparison if a source withdraws (§4.1)?
 

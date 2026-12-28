@@ -6,12 +6,12 @@ section_id: "B.5.2.1:2"
 section_title: "Intent & Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__003_intent-problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:2 — Intent & Problem"
-line_start: 55932
-line_end: 55937
+line_start: 56878
+line_end: 56883
 dependencies:
   - "A.17"
   - "A.18"
@@ -28,7 +28,7 @@ keywords:
 
 ### B.5.2.1:2 - Intent & Problem
 
-**Intent.** Use this pattern when an explanatory question needs instrumented exploration of candidate quality and variety, or an appraisal of its results. For an appraisal, use an available candidate package when its population, criteria and evidence cover the question. When new generation is needed or a fresh run is commissioned, use NQD-Generate or a declared equivalent under the applicable exploration policy. Use B.5.2 directly when ordinary generation and plausibility comparison suffice.
+**Intent.** For Steps 2–3 of B.5.2, use an available comparison when its candidates, criteria and evidence cover the question. When new explanations are needed or a fresh run is commissioned, use NQD-Generate or a declared equivalent under the applicable exploration policy.
 
 **Problem.** Candidate generation can produce too little variety to expose meaningful rivals, or candidates without interpretable implications. **B.5.2** addresses these failures; this method makes candidate construction and comparison explicit through declared operations and Characteristics.
 

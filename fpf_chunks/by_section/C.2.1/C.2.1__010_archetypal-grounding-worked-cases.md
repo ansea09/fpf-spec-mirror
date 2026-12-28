@@ -6,12 +6,12 @@ section_id: "C.2.1:9"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.1/C.2.1__010_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
   - "C.2.1:9 — Archetypal Grounding — Worked Cases"
-line_start: 57765
-line_end: 57847
+line_start: 58711
+line_end: 58793
 dependencies:
   - "A.1"
   - "A.10"
@@ -57,7 +57,7 @@ A curriculum model concerns an exact competence structure under a scheme that re
 
 A learner-facing episteme is a `U.View` when it conforms to an exact learner-facing viewpoint under `E.17.0`. If the account needs to establish how the source curriculum model licenses its claims, `A.6.3` tests that viewing relation; an assertion that authoring actually used the source requires its own historical grounds. Changing the selected competence claims changes the receiving episteme; changing only its display preserves it.
 
-For a claim about one learner, a team, or a learner using particular assistance, identify that holder and the conditions the claim covers. For empirical grounding under :4.3, connect the covered claims to the observations or tests involving the relevant holon. The performance of a group can establish what its members accomplished together. An inference about one member needs grounds for that member’s contribution. A claim of development, transfer or retention also needs the evidence that distinguishes it from an already available ability or performance with different support. Use `A.10` when the source-to-use account must remain replayable and :4.0 when particular teaching, assessment or construction Work must be established. For model identity alone, the claims, exact subject and effective scheme suffice.
+For a claim about one learner, a team, or a learner using particular assistance, identify that holder and the conditions the claim covers. For empirical grounding under :4.3, connect the covered claims to the observations or tests involving the relevant holon. The performance of a group can establish what its members accomplished together. An inference about one member needs grounds for that member’s contribution. To claim development, check what the learner could already do. For transfer, compare a demonstrated contribution with performance on a relevant unfamiliar variation. For retention, compare earlier and delayed performance. In each case establish what support the learner had and what it supplied. For human learners see HCD.11–13. Use `A.10` when the source-to-use account must remain replayable and :4.0 when particular teaching, assessment or construction Work must be established. For model identity alone, the claims, exact subject and effective scheme suffice.
 
 #### C.2.1:9.4 - Episteme about an episteme
 
@@ -94,7 +94,7 @@ For a concrete typed receiving use, let local kind `K_H` admit already identifie
 | a layout change preserving every connector, pin, connection claim, and S1 rule | the same E1; the receiver still checks that its representation exposes the connections needed for diagnosis |
 | the same claim field now denies that P1 is connected to P2 | a different episteme that still meets K_H; admissible input does not mean equal content or a conservative replacement of E1 |
 | the same marks now mean spatial proximity under S2 | a different episteme because interpretation changes; it fails K_H's fixed physical-connectivity criterion |
-| a proposed input whose governing legend is unavailable | membership and any identity comparison depending on that legend remain unresolved; a PDF carrier alone is not an episteme candidate |
+| a proposed input whose governing legend is unavailable | leave membership or identity open to the extent that it depends on rules you cannot recover; a PDF carrier alone is not an episteme candidate |
 
 A readability score can improve while the diagram makes the connections needed for diagnosis harder to recover. When that score is used as the practical value, apply `E.13`: name the intended diagnostic value, the readability proxy, and what became worse. Use the representation branch in :4.0 for the transition and its preserved or lost structure.
 

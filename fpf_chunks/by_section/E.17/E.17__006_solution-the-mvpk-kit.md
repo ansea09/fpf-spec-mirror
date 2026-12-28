@@ -6,12 +6,12 @@ section_id: "E.17:5"
 section_title: "Solution — the MVPK Kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__006_solution-the-mvpk-kit.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:5 — Solution — the MVPK Kit"
-line_start: 131556
-line_end: 131911
+line_start: 132506
+line_end: 132861
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -224,7 +224,7 @@ Use the FPF pattern that defines, constrains, or tests the claim being made or e
 
 **Most-likely careful interpretation constraint.** Design and word a publication-facing unit so its most likely careful interpretation does not exceed its named source relation and bounded use. A visible `Approved` head needs a recoverable approval basis under its governing rule, including the gate result when gate passage is claimed, or a different head. Sorted output needs its comparator or sorting relation visible if no recommendation is intended. Generated explanation separates inferred links from pinned source claims by wording, label, or source reference.
 
-**Visual cue claim pressure.** Layout, order, color, prominence, icon, grouping, and proximity can imply evidence, readiness, preference, equivalence, approval, or verification. Green can suggest readiness, top position can imply preference, and grouping can imply equivalence. Proximity to evidence can suggest an evidence relation, a badge can suggest approval, and a lock or checkmark can suggest verification. If that implication would change the next action, recover the evidence, assurance, gate, decision, recommendation, bridge, approval, or other record or relation that carries it, or redesign the face so the unsupported overread is no longer invited.
+**Visual cue claim pressure.** Layout, order, color, prominence, icon, grouping, and proximity can imply evidence, readiness, preference, equivalence, approval, or verification. Green can suggest readiness, top position can imply preference, and grouping can imply equivalence. Proximity to evidence can suggest an evidence relation, a badge can suggest approval, and a lock or checkmark can suggest verification. If the reader could rely on that implication for a conclusion or action, recover the evidence, assurance, gate, decision, recommendation, bridge, approval, or other record or relation that carries it, or redesign the face so the unsupported overread is no longer invited.
 
 **Extraction survival.** Read the excerpt, screenshot, translation or retelling on its own. What can the recipient recover at the point of use? A screenshot may show a whole gate decision or just a colour. A quoted row may omit the comparison rule. A paragraph may lose a source or a boundary of use. Restore what the judgement requires in the extract or through references the reader can follow with the time and permissions available. Recheck the judgement there.
 

@@ -6,12 +6,12 @@ section_id: "F.18:9"
 section_title: "Conformance Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__011_conformance-checks.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:9 — Conformance Checks"
-line_start: 151967
-line_end: 151992
+line_start: 152917
+line_end: 152942
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -64,7 +64,7 @@ Use these checks before a durable name is reused in a pattern. If an F.17 row is
 
 Regression checks:
 
-- When either the effective reference-scheme edition or the `LocalSenseClaim` changes, compare the resulting semantic-context projections. Re-check any obtaining Bridge, the separate claim about the named use between different projections, and that claim's current reliance; same-projection expression changes stay with designation, and no current correspondence use creates no Bridge or use claim.
+- After a change of scheme, meaning or expression, compare the exact cells. A new expression for the same meaning under the same scheme needs no Bridge to the old expression. For any affected correspondence, check the exact pair, the proposed use and current reliance (F.15 §11.5). This includes using a renamed cell as an endpoint in a comparison with a third term. Preserve any still valid reference to the old cell.
 - When a system-role-kind description changes in a way that may alter the C.3 candidate domain, membership distinction, member/non-member boundary, continuity, or the naming settlement's reader meaning, re-check the local kind name and any assignment name that depends on it. A provenance-only edit does not split the kind.
 - When a subject pattern changes the named value or the interpretation of borrowed morphology, re-check the affected name.
 - When repeated reader errors occur, reopen candidate comparison instead of adding aliases indefinitely.

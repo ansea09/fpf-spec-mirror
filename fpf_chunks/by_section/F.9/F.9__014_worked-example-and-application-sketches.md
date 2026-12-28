@@ -6,12 +6,12 @@ section_id: "F.9:12"
 section_title: "Worked example and application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__014_worked-example-and-application-sketches.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:12 — Worked example and application sketches"
-line_start: 146828
-line_end: 146883
+line_start: 147778
+line_end: 147833
 dependencies:
   - "A.10"
   - "A.13"
@@ -109,5 +109,5 @@ A contradicted relation invariant makes the Bridge predicate false; a use-specif
 
 #### F.9:12.4 - Setpoint versus service target
 
-Suppose the controller’s `setpoint` gives a physical reference value for this control calculation and the service `target` specifies a fraction of requests to be completed on time. Both are called a “target”. Recover and compare the two meanings to determine whether the stated profile warrants `Partial-overlap` or `Disjoint`. The service fraction supplies no physical reference value for that calculation, so a claim that it can be substituted on those terms is negative. A didactic comparison may receive a different affirmative claim. Neither claim changes which Bridge obtains.
+Suppose the controller’s `setpoint` gives a physical reference value for this control calculation and the service `target` specifies a fraction of requests to be completed on time. Both are called a “target”. In this case each target entry in this register specifies just one quantity. The controller needs a temperature. The two sets of entries are `Disjoint` in this register. Transferring the fraction as the temperature would lose the required quantity, so reject that use. An explanation showing both meanings side by side can preserve the distinction. If one entry can specify both quantities, test the relation again.
 

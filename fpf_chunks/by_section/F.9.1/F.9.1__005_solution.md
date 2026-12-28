@@ -6,12 +6,12 @@ section_id: "F.9.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:4 — Solution"
-line_start: 147233
-line_end: 147291
+line_start: 148183
+line_end: 148241
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -57,7 +57,7 @@ Write the note in this order:
 - state the nearest overread only when F.19's grounded-contribution test requires the correction; and
 - emphasize a material loss only when that emphasis changes how the reader should understand the claim.
 
-The stance note may cite evidence or a current A.10 or B.3 reliance result, but it does not create either. If the proposed direction, rule, tolerated loss, polarity, or reliance result changes, repair that object under F.9, A.10, or B.3 rather than editing the stance as a proxy.
+The stance note may cite evidence or a current A.10 or B.3 reliance result, but it does not create either. If the proposed direction, rule, tolerated loss, polarity, or reliance result changes, return to F.9, A.10 or B.3 for the affected judgement. Check whether the note still explains the claim. A different claim needs its own note if the reader still needs help (§2).
 
 #### F.9.1:4.3 - Starter stance vocabulary
 
@@ -85,11 +85,11 @@ A Bridge Card is optional claim-bearing packaging. A Card may package the Bridge
 
 The Card's layout and edition, and any publication occurrence or file carrying it, remain separate from the objects it brings together.
 
-`CL` is optional F.9 shorthand for evidence strength about a stated correspondence. It is not a substitution threshold and does not rank the stance. A stance note establishes neither suitability nor permission from `CL`, a loss note, or the gloss itself.
+`CL` is optional F.9 shorthand for evidence strength about a stated correspondence. It ranks no stance. F.9 sets no substitution threshold. Check any separate minimum under the receiving policy (G.7 §4.2.1). A stance note establishes neither suitability nor permission from `CL`, a loss note, or the gloss itself.
 
 #### F.9.1:4.5 - Preserve source return and coarsening boundaries
 
 A `projection` or `nonEquivalent` stance can highlight loss, but it does not provide the source tether, narrower admissible use, blocked downstream use, or return trigger required for controlled coarsening. When those duties are live, use A.6.3.CSC and keep the stance note only if it still helps explain an independently established bounded-use claim.
 
-When checking the Bridge or bounded-use claim requires the source episteme or source publication, return to that source first. Publication cannot substitute for the missing source.
+When checking the Bridge or bounded-use claim requires the source episteme or source publication, return to that source first. Check what the available edition actually supplies. Publishing the gloss alone cannot supply missing grounds.
 

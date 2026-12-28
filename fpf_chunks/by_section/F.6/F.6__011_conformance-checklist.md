@@ -6,12 +6,12 @@ section_id: "F.6:9"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__011_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:9 — Conformance Checklist"
-line_start: 145738
-line_end: 145758
+line_start: 146688
+line_end: 146708
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -63,7 +63,7 @@ keywords:
 12. Assertions and evidence may support reliance on the attribution claim but do not make it true.
 13. Classification, assignment state, capability, Method, result, evidence, source reliance, publication, responsibility, authority, gate, and decision claims use direct patterns.
 14. Any selected model-use structure is designated by the receiving assertion or use, not by an optional generic slot.
-15. Missing evidence leaves reliance unresolved rather than proving non-attribution; missing pair grounding leaves the positive relation unasserted.
+15. Where a record is missing, the grounds for any inference from its absence are explicit. State the support available for the intended use and withhold any ungrounded attribution.
 16. Source shorthand is unfolded before a receiver depends on hidden values.
 17. The Method enacted by W remains a separate fact, and no kind, assignment, capability, Method, or description is made the actor.
 18. A short practitioner sentence may omit declaration and occurrence detail only after the Work–assignment link and its constraints are established.

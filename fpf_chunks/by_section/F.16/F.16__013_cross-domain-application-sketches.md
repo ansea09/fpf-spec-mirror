@@ -6,12 +6,12 @@ section_id: "F.16:12"
 section_title: "Cross-domain application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__013_cross-domain-application-sketches.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:12 — Cross-domain application sketches"
-line_start: 149731
-line_end: 149756
+line_start: 150681
+line_end: 150706
 dependencies:
   - "A.10"
   - "A.15"
@@ -64,7 +64,7 @@ Identify the products returned by each query under its own rules and match the p
 
 Recover the local system-role kind under A.2 with C.3 and the exact assignment under A.2.1. For claimed dated Work, recover the performer's A.13 core and independently admit the Work under A.15.1; add F.6 only for precise attribution through that same obtaining assignment. F.4 supplies a kind description only when one is needed.
 
-Use the access-control pattern for the permission grouping, E.10.ROLE and F.0.1 for the trigger word, and the direct rule for any separation-of-duties constraint. A table row or shared spelling establishes neither sameness nor disjointness.
+Resolve *role* under E.10.ROLE and F.0.1 §5.2.5. Apply the governing access policy to the grouping and A.2.8.PER to each claim of granted permission before and after the handover. Check any separation-of-duties constraint. Whether either person actually has access is a further question (F.9 §12.2). A table row or shared spelling establishes neither sameness nor disjointness.
 
 #### F.16:12.3 - Method description, Work, and service promise
 
@@ -72,5 +72,5 @@ Use the access-control pattern for the permission grouping, E.10.ROLE and F.0.1 
 
 Use A.3.2 for MethodDescription membership, A.15 and B.1.5 for delivery Work and any claimed evaluation Work or Method enactment, C.16 for observations and measured values, and A.2.3 with F.12 for promise evaluation. Use A.6.1 when the exact evaluation application and result binding are current; use A.10 for a descriptive account of independently established evidence relations and bounded reliance, and B.3 only for an actual named assurance claim.
 
-Cite the MethodDescription edition only if it changes the result or replay, and state separately whether the Work used it. A comparison table may show promised and observed values, but it establishes neither Work, result, status, nor a verdict episteme.
+Identify the MethodDescription edition where the claim or its replay depends on it. To show which edition the performer used, identify evidence of use (F.11). The same duration can fit two editions. A comparison table may show promised and observed values, but it establishes neither Work, result, status, nor a verdict episteme.
 

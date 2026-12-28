@@ -6,14 +6,15 @@ section_id: "C.11.DUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:4 — Solution"
-line_start: 63951
-line_end: 64108
+line_start: 64897
+line_end: 65054
 dependencies:
   - "A.10"
+  - "B.5.2"
   - "C.11"
   - "C.11.CRC"
   - "C.18"
@@ -21,6 +22,8 @@ dependencies:
   - "C.28"
   - "C.28.CM"
   - "C.28.IE"
+  - "C.38"
+  - "C.40"
   - "C.43"
   - "C.46"
   - "D.4"
@@ -90,7 +93,7 @@ Compare the full continuation: understanding and discussing the advice, obtainin
 
 Keep deciding to think further, presenting advice, deciding to change and performing the change separate. Cheap computation can justify frequent consideration while interruption and transition costs justify infrequent advice or intervention. Consider timing and a smaller change when those alternatives matter. A change in performer capability or adaptation cost can justify reconsidering the encompassing way of working.
 
-Use the available basis before asking the recipient for more work. Unclear benefit alone gives the recipient no obligation to prove an optional suggestion useless or fund an expensive evaluation. Obtain more information only when a plausible attainable answer can change a worthwhile continuation.
+Use the available basis before asking the recipient for more work. Unclear benefit alone gives the recipient no obligation to prove an optional suggestion useless or fund an expensive evaluation. Seek optional information only when what it could add to a finding, its grounds or a choice warrants the work (§4.2).
 
 If presenting the advice has no proportionate basis, continue without presenting it; no rejection record is required merely to finish. Preserve a reason or reconsideration condition only for a receiving use that needs it.
 
@@ -120,9 +123,9 @@ For a guaranteed outcome from a single choice with preparations fixed, group the
 
 **Can we give timely help and settle a question afterwards?** What the adviser can tell when offering help may be lost to a later investigator. See §5.5 on whether the recipient [would have asked in time](https://fpf.tools/C.46:4.5). [Choose how to intervene](https://fpf.tools/C.28.IE:4.3) so that the adviser can act on what they know then and the investigator can answer from what they will get. Could the same record require two different answers? Would [waiting for another observation](https://fpf.tools/C.28.IE:4.4) or [a note from the right witness](https://fpf.tools/C.28.IE:4.5) resolve that conflict? If [the prospect or timing of help](https://fpf.tools/C.43:4.6) changes what people do, compare the proposals from their first influence.
 
-**How much of the available effort should go into finding out?** Include starting at once with no further study. For each feasible trial, count what it achieves or loses while it runs. For each result, including failure to learn, find the best continuation with the time, means and information then left. Can the recipient select it from what they will know? If not, compare the rules they can use. When gains add on one scale and the chances are known, add the expected gain during the trial to the expected gain from the continuation and subtract any costs not already counted. Compare whole totals. Work forgone during the trial may already be missing from the total; do not subtract it twice.
+**How much of the available effort should go into finding out?** Include starting at once without further study if permitted. For each feasible trial, count what it achieves or loses while it runs. For each result, including failure to learn, find the best continuation with the time, means and information then left. Can the recipient select it from what they will know? If not, compare the rules they can use. When gains add on one scale and the chances are known, add the expected gain during the trial to the expected gain from the continuation and subtract any costs not already counted. Compare whole totals. Work forgone during the trial may already be missing from the total; do not subtract it twice.
 
-To separate the value of receiving the findings from that of doing the work, keep the trial fixed and [compare with withholding the report](https://fpf.tools/C.11:4.2.2) when that alone can change. With a finite choice of sizes and methods, select the best feasible combination, including the option of no trial. For an upper bound, suppose the recipient could use or ignore all the findings and any missing distinctions at the end of each trial, leaving the other effects unchanged. If even then no trial beats starting now, none can offer a strict gain: the recipient could have ignored the extra detail. A [small trial](https://fpf.tools/C.11.DUA:5.2) can cost more than it saves even when a larger one pays. To evaluate another observation, work out what it could add given the earlier findings. Use the joint chances of the reports under each explanation. One report may copy another. Two new readings together may justify a change that neither warrants alone. If you can decide whether to repeat after seeing the first result, compare stopping with paying for another reading at each result you can distinguish. Did an earlier rule stop the investigation on some of those results? For each such result, check what evidence supports the prediction for a further reading. If several predictions fit, would they change the decision to repeat (§5.2)? If no single measure settles the choice, keep the separate effects with the decision makers (§4.2.1).
+To separate the value of receiving the findings from that of doing the work, keep the trial fixed and [compare with withholding the report](https://fpf.tools/C.11:4.2.2) when that alone can change. With a finite choice of sizes and methods, select the best feasible combination, including no trial where permitted. For an upper bound, suppose the recipient could use or ignore all the findings and any missing distinctions at the end of each trial, leaving the other effects unchanged. If starting now is permitted and even this advantage leaves every trial no better, no trial can offer a strict gain. The recipient could have ignored the extra detail. A [small trial](https://fpf.tools/C.11.DUA:5.2) can cost more than it saves even when a larger one pays. To evaluate another observation, work out what it could add given the earlier findings. Use the joint chances of the reports under each explanation. One report may copy another. Two new readings together may justify a change that neither warrants alone. If you can decide whether to repeat after seeing the first result, compare stopping with paying for another reading at each result you can distinguish. Did an earlier rule stop the investigation on some of those results? For each such result, check what evidence supports the prediction for a further reading. If several predictions fit, would they change the decision to repeat (§5.2)? If no single measure settles the choice, keep the separate effects with the decision makers (§4.2.1).
 
 Compare what each course still lets the participants do and learn, at the cost to each (§4.2). Losing the means to find out can justify arranging an observation even when today's advice will stand. It gives no reason by itself to delay help or collect information. Give help that is due in time and limit any later claim to what the evidence can support. If duties conflict, bring the conflict and feasible changes to whoever can resolve it while they can still act.
 
@@ -134,7 +137,7 @@ Compare what each course still lets the participants do and learn, at the cost t
 
 For each question also ask what effort is available to reduce the uncertainty, how far the answers could be distinguished with it and what result would arrive in time. A high priority for learning can remain a poor use of this study budget. Where the ranking could change a commitment, have contributors express their uncertainty about the scores. They can distribute weight among the descriptions they consider plausible. Recalculate the ranking under the plausible assignments, including changes in any threshold used to select the leading group ([§5.4](https://fpf.tools/C.11.DUA:5.4)). Clarify reasons for differences and invite a fresh judgement where that could settle the choice. Vary together scores that depend on the same premise. A change of order is a reason to find which judgement matters, not a reason to take more votes.
 
-**What is the most that finding out could save?** Suppose we minimize expected loss, with a finite set of possible states and two actions available throughout. Each state fixes the loss for each action. The report can affect only the choice. For each state take the extra loss from choosing the worse action, weighted by the probability of that state. Add up the amounts against the first action and separately against the second. The smaller sum is the gain from knowing the state before choosing: it is the least loss above the state-by-state best that we must accept without the answer. Ties add nothing.
+**What is the most that finding out could save?** Suppose we minimize expected loss, with a finite set of possible states and two actions available throughout. Each state fixes the loss for each action. The report can affect only the choice. Assume we can combine the responses freely. If a promise links them, compare complete rules (§4.2). For each state take the extra loss from choosing the worse action, weighted by the probability of that state. Add up the amounts against the first action and separately against the second. The smaller sum is the gain from knowing the state before choosing: it is the least loss above the state-by-state best that we must accept without the answer. Ties add nothing.
 
 Now split each amount among the finitely many possible reports in proportion to their chances in that state. Total the two columns within each report. If we may respond separately, take the smaller total there and add those minima. This is the extra loss the best rule still incurs. Subtract it from the first minimum to obtain the gross value of the report. It can never exceed the value of knowing the state. For a strict gain we must be able to improve somewhere on a fixed best action: that action must lose strictly on at least one report of positive probability. Changing our response just there proves sufficiency. For more actions use [the full comparison](https://fpf.tools/C.11:4.2.2).
 
@@ -152,7 +155,7 @@ If learning also changes what we can do, use the commitments and complete rules 
 
 For a disputed threshold, compare the current limit with a plausible alternative. Which cases would one rule admit and the other exclude? For those cases, what harm could result from admission and what benefit would exclusion forgo? Estimate how often such cases arise and who would bear each loss. Establish what supports the expected effect of acting on the measurement. If changing the limit would also change how participants prepare for the test, include those effects.
 
-Check whether the available observations let the decision maker distinguish those cases in time (C.16.RM). If measurement uncertainty spans the limit, find out how the rule treats that uncertainty. A better measurement could settle which side of the limit a case falls on. To justify placing the limit there, compare the extra protection with the effort, delay and risks it introduces. Include any protection lost when the work consumes resources needed elsewhere. Identify whose judgement about those trade-offs governs the choice.
+Check whether the available observations let the decision maker distinguish those cases in time (C.16.IR §§4.4–4.5). If they cannot, what could a change to the measurement achieve (C.16.RM §4.3)? If measurement uncertainty spans the limit, find out how the rule treats that uncertainty. A better measurement could settle which side of the limit a case falls on. To justify placing the limit there, compare the extra protection with the effort, delay and risks it introduces. Include any protection lost when the work consumes resources needed elsewhere. Identify whose judgement about those trade-offs governs the choice.
 
 For an activity specified by a proposal or rule, compare what it adds to the protection already in place with what a different activity could supply. Consider retaining, tightening, relaxing, replacing or removing the safeguard where those choices make sense. Apply §4.2 to further evidence proposed for the appraisal itself.
 

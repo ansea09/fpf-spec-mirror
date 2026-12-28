@@ -6,12 +6,12 @@ section_id: "C.39.INV:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:5 — Archetypal Grounding"
-line_start: 96704
-line_end: 96719
+line_start: 97654
+line_end: 97669
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

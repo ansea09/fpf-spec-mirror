@@ -6,12 +6,12 @@ section_id: "E.23:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:12 — Relations"
-line_start: 140200
-line_end: 140234
+line_start: 141150
+line_end: 141184
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -48,7 +48,7 @@ keywords:
 | `G.2` | Supplies a broad, refreshable CG-Frame pack when that source-synthesis contribution is needed. Carry its adopted contributions and limits into the affected improvement claim; other source routes keep their own bounded basis. For a DPF seed, select the smallest sufficient source route through `E.4.DPF:4`; any evidence claim remains under its applicable evidence rule. |
 | `F.18` | Supplies durable-name evaluation for naming loops. |
 | `C.25`, `C.16.Q` | Govern engineering quality bundles and quality-word precision repair. |
-| `C.19.1` | Governs BLP and cost and risk comparison for method-family choice. |
+| `C.19.1` | Use for a claimed scale advantage or an adopted generality preference. Compare costs and risks in all cases (§4.6). |
 | `C.22.1`, `C.24` | Govern durable task-family adaptation and tool-call planning when the loop makes those claims. |
 | `C.17`, `C.18`, `C.19`, `G.5`, `G.9`, `G.11` | Govern OEE and NQD candidate characteristics, archive, front, pool, selected set, parity, and refresh. |
 | `E.18`, `E.18.3` | When the selected A.22 improvement structure also satisfies transformation-flow membership and boundary conditions, recognize that same `U.Structure` as the current transformation-flow unfolding structure. A visible loop, method, record, or series of Work occurrences supplies neither membership nor a second TFS by shape. |

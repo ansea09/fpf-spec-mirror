@@ -6,12 +6,12 @@ section_id: "G.4:4"
 section_title: "Solution — author the smallest lawful CAL pack"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__005_solution-author-the-smallest-lawful-cal-pack.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:4 — Solution — author the smallest lawful CAL pack"
-line_start: 154970
-line_end: 155234
+line_start: 155920
+line_end: 156184
 dependencies:
   - "A.10"
   - "A.13"
@@ -23,6 +23,7 @@ dependencies:
   - "A.21"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.11"
   - "C.18"
   - "C.19"
@@ -70,7 +71,7 @@ Complete these actions in order. Extend a step only when the task needs the addi
 2. **C2 — Declare one typed operator.** Give it a stable id, CHR-typed signature, preconditions, postconditions, result kind, and a reference to the failure rule in this card or a shared policy. The card declares the operation under `A.6.1`. Evidence for an application comes from its execution (§4.4a).
 3. **C3 — Declare one acceptance clause.** Name the exact Characteristic and the A.6.1 argument declaration for the relevant C.16 measurement result or scheme classification (§4.2). Declare the predicate or threshold, `ClaimScope`, any evaluation window required by the predicate or receiving use, any separate qualification window that limits use, unknown handling, and the stated stop, degrade, or abstain behavior. Keep the exact current result episteme for the later application. If the clause claims statistical risk or coverage control, also name the loss, target, calibration population and window, sampling or exchangeability assumptions, declared treatment of shift, and the exact policy that states the guarantee.
 4. **C4 — Compose only a legal flow.** Cite the operators and gating clauses. Preserve each operator’s declared result. For an admitted CPM comparison this is its relation-token set. When the flow uses a selector, preserve its declared outcome. A declared DAG describes a possible composition. Evidence of execution establishes which work ran.
-5. **C5 — Name the minimum evidence/currentness need.** Cite the exact A.10 source/provenance anchors and G.11 currentness conditions needed to judge the clause. Do not turn an evidence profile, citation, or graph membership into a verdict or actual reliance.
+5. **C5 — Name the minimum evidence/currentness need.** Cite the exact A.10 sources and provenance and the currentness conditions needed to judge the clause (B.3.4, with G.11 for refresh). Do not turn an evidence profile, citation, or graph membership into a verdict or actual reliance.
 6. **C6 — Add an extension only when the task needs one.** Select its current subject pattern first, then pin only the descriptor, distance, insertion, exploration, branch, or path records that change the present CAL action. Otherwise omit the extension.
 7. **C7 — Record proof or an explicit gap.** For every operator, flow, or clause, cite each required justification for legality, monotonicity or boundedness. If any required justification is missing, publish the gap and the consequent degrade/abstain behavior.
 8. **C8 — Exercise declaration behavior.** Provide one worked authoring example and focused conformance tests for illegal operations, `pass | fail | unknown`, currentness conditions when they are part of admissibility, and failure behavior. The example and test remain declarations/test records unless separately grounded dated work is named.
@@ -119,7 +120,7 @@ By the `G.Core` Expansion rule, the effective conformance ids / trigger kinds / 
 
 Notes (normative intent, delegated semantics):
 
-* Apply `G.Core` for tri-state outcomes, penalty routing, set-return discipline, crossing visibility, the P2W split and typed RSCR causes. Its Default Governing Definition Index identifies the rule for each default.
+* Distinguish the clause verdict (`pass`, `fail`, `unknown`) from a guard decision (`pass`, `degrade`, `abstain`). Apply `G.Core` for the guard, penalty routing, set-return discipline, crossing visibility, the P2W split and typed RSCR causes. Its Default Governing Definition Index identifies the rule for each default.
 * EvidenceGraph/Path pins, when used, are declared only via **`G.4:Ext.EvidenceGraphWiring`** in **G.4:4.5**.
 * Method‑specific pins (e.g., QD descriptor/distance/insert policy pins; open‑ended transfer rules pins) MUST appear only in **Extensions** blocks (see **G.4:4.5**) and MUST NOT introduce competing defaults.
 
@@ -173,7 +174,7 @@ A CAL clause that consumes G.7 calibration states its exact receiving use and pr
 Boundary discipline (normative):
 
 * **No shadow specs**: CAL artefacts cite `CN‑Spec`/`CG‑Spec` and do not introduce competing “local specs” (delegated; see `CC‑GCORE‑CN‑CG‑1` via **CC‑G4‑CoreRef**).
-* **Shipping boundary:** `G.10` governs shipping; see `CC-GCORE-SKP-1` via **CC-G4-CoreRef**.
+* **Shipping boundary:** `G.10` governs shipping; see `CC‑GCORE‑SKP‑1` via **CC‑G4‑CoreRef**.
 * **Refresh boundary:** CAL publishes pins/payload for refresh; `G.11` governs refresh orchestration.
 
 **Minimal schema fragments (notation‑independent; fields for citation, not an implementation schema):**
@@ -243,7 +244,7 @@ A CAL pack declares reusable operations and clauses. Its stored references descr
 
    **What follows with incomplete readings?** For a claim that must hold across the admitted possibilities, first establish that at least one combination fits the evidence. If none fits, revisit the assumptions and the readings. Use one value of each common unknown throughout a combination. Can any such combination violate the criterion? Can any meet it? Excluding violations establishes satisfaction. Excluding satisfaction establishes a shortfall. With both possible, the evidence leaves the underlying outcome open. A loose bound crossing the threshold alone establishes neither possibility. Apply the declared policy for this state of knowledge. The policy can require withholding approval even when no violation has been established.
 5. When a durable assertion is needed, constitute one `C.2.1` result episteme whose ClaimGraph states that local result, evaluated subject, interpretation basis, polarity or domain status, and uncertainty when current. The episteme is not the domain result and does not create it.
-6. Attach source recovery and provenance through A.10/G.6 and currentness through G.11. State the A.10 evidence-provenance account and local `RelianceDisposition` for the bounded use, citing the direct rule for any reliance relation. Enter B.3 when an actual named assurance claim is current; a consequential use without one retains its direct governing rule. A citation, ledger edge, evidence profile, disposition, or assurance record does not establish the work, participant, application, or local result it describes.
+6. Use A.10 for source recovery and provenance, adding G.6 for a shared or required path. Check currentness for this use under B.3.4 and apply G.11 for refresh. State the A.10 evidence-provenance account and local `RelianceDisposition` for the bounded use, citing the direct rule for any reliance relation. Enter B.3 when an actual named assurance claim is current; a consequential use without one retains its direct governing rule. A citation, ledger edge, evidence profile, disposition, or assurance record does not establish the work, participant, application, or local result it describes.
 7. A later selector, acceptance action, or decision is another governed occurrence. It relies on the result episteme through an exact premise, reference, decision-use, or operation-argument relation; mere storage, citation, or graph membership does not establish actual use.
 
 This chain keeps declaration, execution, local result, result episteme, provenance, bounded reliance, currentness, acceptance, and decision independently recoverable.

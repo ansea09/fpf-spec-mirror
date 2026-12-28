@@ -6,12 +6,12 @@ section_id: "A.6.RO:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RO/A.6.RO__011_architectural-rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
   - "A.6.RO:10 — Architectural Rationale"
-line_start: 18367
-line_end: 18370
+line_start: 19117
+line_end: 19120
 dependencies:
   - "A.4"
   - "A.6"

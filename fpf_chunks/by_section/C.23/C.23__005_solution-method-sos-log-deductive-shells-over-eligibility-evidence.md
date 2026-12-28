@@ -6,12 +6,12 @@ section_id: "C.23:4"
 section_title: "Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__005_solution-method-sos-log-deductive-shells-over-eligibility-evidence.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:4 — Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
-line_start: 71602
-line_end: 71773
+line_start: 72548
+line_end: 72719
 dependencies:
   - "A.10"
   - "B.3"
@@ -44,7 +44,7 @@ keywords:
 - **`MethodFamily.AdmissionEvidenceDescription`** states what the evidence establishes about a family for a particular use (§4.3). A rule can cite the evidence directly. Publish a separate description when a recipient needs to cite or reuse that account.
 - **`SoS‑LOG.Rule`** (this pattern) is an executable rule schema.
 
-Evaluating a rule returns one of `{Admit | Degrade(mode) | Abstain}` for a `(TaskSignature, MethodFamily)` pair.
+Evaluating a rule returns one of `{Admit | Degrade(mode) | Abstain}` for a `(TaskSignature, MethodFamily)` pair under the specified use, conditions, evidence and policies. Fix those inputs for each evaluation of the rule below (§4.5, W2).
 
 A qualifying description episteme uses `…Description`; `…Spec` names that same episteme only after the E.10.D2 specification-use gate grants the named use.
 
@@ -60,7 +60,7 @@ with the following **branch obligations**:
 
 **What the family claim covers.** State which tasks the claim covers and what it promises about the registered members. Evidence that one member works on one task can support that use. A claim that every task has a suitable member allows the member to vary with the task. Promising one fixed member throughout requires evidence for that member throughout. Permitting arbitrary substitution requires the promised performance from each permitted member on each task where it may be used. When the work requires several methods together, identify what each supplies to the joint result and the conditions under which their contributions fit. B.1.5.CM supplies the construction of a composite Method. A registered member that already provides this whole can be evaluated directly for that use. Membership or separate admission of its constituents leaves their compatibility to be established.
 
-For each task, identify which members the evidence supports under the promised conditions. To guarantee a usable choice, group the tasks the chooser cannot yet distinguish ([C.22 §5.2](https://fpf.tools/C.22:5.2)). Within each group, find a member supported throughout and show how to select it in time. If waiting might help, re-form the groups with the information then available and exclude members that would now finish too late. A gap in support leaves actual performance open.
+For each task, identify which members the evidence supports under the promised conditions. To guarantee a usable choice, group the tasks the chooser cannot yet distinguish ([C.22 §5.2](https://fpf.tools/C.22:5.2)). Within each group, find a member supported throughout and show how to select it in time. If waiting might help, re-form the groups with the information then available and exclude members that would now finish too late. If tasks can arise together or an early choice binds later ones, test whether one permitted course of action meets the promise across all cases still possible at each choice (C.43 §4.3). A gap in support leaves actual performance open.
 
 For a fixed nonempty set of tasks, confirmed successes divided by the total give a lower bound on the success proportion. Include all unresolved tasks as possible successes for an upper bound. To estimate a rate for a future population, give the selection method, the grounds for transfer and the uncertainty. A guarantee for every future task requires the wider argument in §4.3.
 
@@ -163,9 +163,9 @@ These descriptions qualify report entries; they do not extend the S2 value sets 
 
 **How could the decision be reopened?** When the applicant needs a review, start with the reason for the refusal. For a proven violation, identify which members and uses it rules out. What could the developer change and which authorized check would distinguish the revised method? For a gap in support, work back from the first missing ground. Who can obtain a result that bears on that claim and get it to the decision maker? Check where the relevant cases could be generated, which would pass selection and which outcomes anyone would observe. If earlier decisions determined which outcomes became observable ([the selective labels problem](https://doi.org/10.1145/3097983.3098066)), the available record can leave out precisely the cases needed for review.
 
-Can any permitted sequence supply the missing grounds? For a finite set of requirements, try to identify a group for which no member is initially available and every permitted way of obtaining a member already requires one from the group. No operation can produce the first one. Check substitutes and permitted joint production before relying on this argument. If the admission standard itself prevents a review, refer the missing starting condition to whoever can change it. For instance, a new family cannot earn a required service record if only admitted families can enter service and there is no other accepted route. The original decision stands.
+Can any permitted sequence supply the missing grounds? For a finite set of requirements, try to identify a group for which no member is initially available and every permitted way of obtaining a member already requires one from the group. No operation can produce the first one. To rule out review on this basis, show why every way to meet its requirements needs at least one member of this group. Check substitutes and permitted joint production before relying on this argument. If the admission standard itself prevents a review, refer the missing starting condition to whoever can change it. For instance, a new family cannot earn a required service record if only admitted families can enter service and there is no other accepted route. The original decision stands.
 
-Start with evidence and permissions already usable. Find an authorized operation whose prerequisites can hold together ([B.1.1:4.4](https://fpf.tools/B.1.1:4.4)). With consumable inputs, check what will still be available at each step. Could the attainable findings together change the conclusion, even if they could only rule the family out? A separate trial needs its own grounds and permission, including R0 and any applicable R0.QD for the proposed use. It cannot turn a failed gate on the original use into `Degrade`. Arrange for the result, even an adverse one, to reach both the developer and the admission decision maker.
+Start with evidence and permissions already usable. Find an authorized operation whose prerequisites can hold together ([B.1.1:4.4](https://fpf.tools/B.1.1:4.4)). With consumable inputs, check what will still be available at each step. Could the attainable findings together change the conclusion, even if they could only rule the family out? A separate trial needs its own grounds and permission, including R0 and any applicable R0.QD for the proposed use. It cannot turn a failed gate on the original use into `Degrade`. Arrange an authorized return of the finding, even an adverse one, to the developer and admission decision maker in time and in a form each may use. Identify any gap that still prevents review or correction.
 
 
 #### C.23:4.3 - Evidence for the intended use
@@ -176,7 +176,7 @@ What do you need to know about this method family to admit it for the proposed t
 
 **What can a run settle?** An admissible failure can refute a guarantee. Derive the expected result independently of the procedure under examination. A pass establishes what happened under the observed conditions. To extend it to a class, show why the relevant result carries over to every member or cover the entire class. For independent reproduction, recover what each evaluator repeated and obtained with what assistance. A comparison on community benchmarks can already be established before that repetition. For an F.9 Bridge identify its direction and loss under R4.
 
-**Where could contrary evidence still be found?** Trace the variation at risk from its origin through selection, execution and reporting. Who could supply a missing trial? If only a report was lost, recover the outcome. If a trial was excluded, find out whether its input survives. If the procedure never produced the input, revise how it is obtained ([C.40 §4.2](https://fpf.tools/C.40:4.2)). Distinguish recovering an earlier result from observing a new one after a change. When the procedure itself chooses the order of operations, vary the order of arrival wherever the use allows it. Observe which operation takes effect first and compare the resulting outcome with the independently derived one ([§5](https://fpf.tools/C.23:5)).
+**Where could contrary evidence still be found?** Trace the variation at risk from its origin through selection, execution and reporting. Who could supply a missing trial? If the report was lost, check whether the outcome can still be recovered. If a trial was excluded, find out whether its input survives and could pass the filter. If the procedure never produced the input, revise how it is obtained. Check that the same trial can be generated, admitted and observed ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). Distinguish recovering an earlier result from observing a new one after a change. When the procedure itself chooses the order of operations, vary the order of arrival wherever the use allows it. Observe which operation takes effect first and compare the resulting outcome with the independently derived one ([§5](https://fpf.tools/C.23:5)).
 
 Where only a narrower use has support, apply §§4.2 (R2–R3) and 4.4. Report the branch actually reached (§4.2.1).
 

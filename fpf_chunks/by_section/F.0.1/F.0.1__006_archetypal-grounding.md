@@ -6,12 +6,12 @@ section_id: "F.0.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:5 — Archetypal Grounding"
-line_start: 143071
-line_end: 143143
+line_start: 144021
+line_end: 144093
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -90,14 +90,14 @@ Keep the formal reading and the open question separate.
 - **Direction check.** Preserve the direction and limits of the actual relation; a reverse or broader reading needs its own support.
 - **Chain check.** Keep intermediate meanings and accumulated loss visible; test a direct endpoint relation separately when needed.
 - **Contradiction check.** Incompatible relation claims about the same cells remain explicit rather than being averaged into a vague alignment.
-- **Row check.** A Concept-Set row needs the relation and bounded receiving-use judgment required by F.7 and F.9; a label or confidence level cannot admit a member.
+- **Row check.** A teaching contrast in F.7 can keep the entries distinct without asserting a relation. For a claim that relies on an F.9 relation, establish it and assess the intended use separately. Neither a shared label nor a confidence score can do that work.
 
 #### F.0.1:5.4 - Quick reference
 
 - **Ordinary result:** a plain account of the supported reading or the alternatives still open.
 - **Durable local meaning:** an optional F.17 `SchemeSenseCell`.
 - **Current support:** an optional obtaining `LocalSenseBasisRelation`.
-- **Different local meanings:** separate cells; use F.9 only for an actual relation.
+- **Different local meanings:** keep the readings distinct. Use separate cells when exact addresses are needed and F.9 to test a required correspondence.
 - **Source selection:** F.1; **synthesis:** F.0.2; **naming:** F.18; **subject reasoning:** the defining or testing rule for the recovered claim.
 
 > What does the reader need from this passage? Identify its source and edition, locate the expression and give the reading or readings the passage supports. If that settles the question, finish there. If the question concerns the subject described, use the recovered meaning to establish the relevant claim. Give the meaning a durable address when a later use needs one.

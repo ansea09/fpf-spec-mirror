@@ -6,12 +6,12 @@ section_id: "C.40.JF:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 105504
-line_end: 105514
+line_start: 106454
+line_end: 106464
 dependencies:
   - "A.10"
   - "A.15.9"

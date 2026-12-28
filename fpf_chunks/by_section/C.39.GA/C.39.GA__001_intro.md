@@ -6,12 +6,12 @@ section_id: "C.39.GA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:intro — Intro"
-line_start: 98972
-line_end: 98977
+line_start: 99922
+line_end: 99927
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

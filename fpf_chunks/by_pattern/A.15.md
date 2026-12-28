@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
-line_start: 32678
-line_end: 33101
+line_start: 33539
+line_end: 33962
 dependencies:
   - "A.10"
   - "A.13"
@@ -84,7 +84,7 @@ keywords:
 
 **Ordinary use.** “The museum needs a readable copy by noon. The archive can supply its approved copy by ten, and the museum can open that edition.” That can settle how to supply the copy. If the order calls for a fresh transcription, identify who can make it and when the archive can release its source. For an actual inspection, “Robot-7 performed InspectionWork-17 under InspectionAssignment-17, and the Work enacted TurbineInspectionMethod” can be enough when the A.13 core, same obtaining assignment, F.6 link, and `enactsMethod` relation remain recoverable and the receiving use needs no additional identifiers. A Grade or autonomy profile is not implied.
 
-**Reliance-bearing use.** Use the fuller frame when assignment identity, assignment state, Method edition, capability fit, plan baseline, approval, evidence, release, or disputed responsibility changes the decision. Responsibility and authority remain separate direct relations; neither follows from a system-role kind or assignment.
+**Reliance-bearing use.** Use the fuller frame when assignment identity, assignment state, Method edition, capability fit, plan baseline, approval, evidence, release, or disputed responsibility could change the finding, its grounds or the decision. Responsibility and authority remain separate direct relations; neither follows from a system-role kind or assignment.
 
 **Stop condition.** Stop when the needed values and relations are clear enough for the supported next use and further separation would not change that use.
 
@@ -249,9 +249,9 @@ For a precise performed occurrence, first recover the A.13 core for the actual p
 
 For a human-plus-AI pair planning tool calls or probing a route, recover only the Systems, assignments, Methods, plans and Work needed by the alignment claim, with their applicable admission grounds. The pair may use four local system-role kinds for this bounded work: `OutcomeCriterionHolderSystemRole`, `AIScoutSystemRole`, `AISpecialistProbeSystemRole`, and `CommitAuthoritySystemRole`. Claim an assignment only by naming its occurrence and declared species under `U.SystemRoleAssignment`. The `CommitAuthoritySystemRole` name does not supply decision authority; any authority relation must obtain independently.
 
-First distinguish the current question. If another probe could change which option survives the `OptionSet`, return to C.11. If changed live facts or domain-Method limits could change the next action during ongoing Work, return to A.15.7. Use C.24 when an applicable domain prescription or a completed decision has fixed the action or option and tool or service calls must be planned.
+First distinguish the current question. If another probe could change which option survives the `OptionSet`, return to C.11. If changed live facts or domain-Method limits could change the next action during ongoing Work, return to A.15.7. Use C.24 when an operative commission, an applicable domain prescription or a completed decision has fixed the action or option and tool or service calls must be planned.
 
-Use a sufficient existing `CallPlan` directly. Otherwise use C.24 to construct the fixed action's route from available inputs, qualified Method contributions and required intermediate results, then check its feasibility. Select a bounded scout or probe only for a specific unresolved fact that could change the usable route and when the attainable answer justifies the inquiry under the applicable criterion, budget and permission. After actual probing, return what was tested and observed in a `CheckpointReturn`. Use A.15 for the assignment, Method, plan and Work claims this use needs, and C.24 for planning and checkpoint semantics. When an E.16 autonomy budget governs the scouting, retain its scout budget, probe budget, commit checkpoint and guard or override path.
+Use a sufficient existing `CallPlan` directly. Otherwise use C.24 to construct the fixed action's route from available inputs, qualified Method contributions and required intermediate results, then check its feasibility. Include required checks. Choose an optional probe when its attainable answer could change the route or the grounds for using it enough to justify the inquiry within budget and permission. After actual probing, return what was tested and observed in a `CheckpointReturn`. Use A.15 for the assignment, Method, plan and Work claims this use needs, and C.24 for planning and checkpoint semantics. When an E.16 autonomy budget governs the scouting, retain its scout budget, probe budget, commit checkpoint and guard or override path.
 
 After a bounded probe, its `CheckpointReturn` carries the C.24 action basis and:
 
@@ -260,9 +260,9 @@ After a bounded probe, its `CheckpointReturn` carries the C.24 action basis and:
 - the evidence observed for those tests and important failure signals, including progress toward any work-measure threshold used by the decision;
 - burned and residual budget;
 - the recommended next action, such as a further bounded probe, adoption of an identified `CallPlan`, a narrower supported claim, return to the applicable pattern or domain prescription, or stop; and
-- the commit trigger for considering whether to end the probe and adopt an identified `CallPlan`.
+- the conditions for using the identified `CallPlan` and whether adoption is still pending.
 
-The return is evidence about the tested approaches, observed results, budget and proposed continuation. It is not the selected Method, `U.WorkPlan` or actual Work. Use the trigger, probe evidence, residual budget and any required safety or assurance result to decide whether to adopt the identified plan, probe further or stop. Plan adoption, permission to perform calls and actual Work remain separate. Recover the execution-evidence, provenance or rollout-decision claims consumed by that decision or later rollout under their applicable rules.
+The return is evidence about the tested approaches, observed results, budget and proposed continuation. It is not the selected Method, `U.WorkPlan` or actual Work. Check the trigger, probe evidence, residual budget and required safety or assurance results. Does an earlier conditional adoption now apply? If a choice remains, who may adopt the plan, probe further or stop? Retain any required checkpoint decision (E.16). Plan adoption, permission to perform calls and actual Work remain separate. Recover the execution-evidence, provenance or rollout-decision claims consumed by that decision or later rollout under their applicable rules.
 
 #### A.15:4.4 - Boundary to A.15.4 Work-Relevant Appearance-Based Reliance Repair
 
@@ -437,8 +437,8 @@ Application choices:
 1. Name the holder systems, local system-role kinds, assignments, Methods, Work occurrences, and separate results needed by the claim.
 2. State which Work occurrences and which separate C.2.1 assertions, traces, observations, reports, or metrics make the coordination visible.
 3. Ask whether ordinary system-role–Method–Work alignment explains the case. If yes, stop in A.15.
-4. Add a C.26.2 low-recoverability distributed-state reading only after establishing its collective `U.System` bearer and boundary under C.26.2, and only when no participant statement, local component report, single evidence record, dashboard, or exported representation carries the inferred state faithfully enough for its intended use. Without that collective bearer, retain ordinary A.15 alignment of individual performers.
-5. State the weakest evidence-bound reading, its time window, rival explanations, and export loss.
+4. If the question is what the participants did together, use C.26.2. Establish the collective `U.System` and its boundary, then trace the connections the claim needs. A single record may supply them. Without that collective bearer, retain ordinary A.15 alignment of individual performers.
+5. State the weakest evidence-bound reading, its time window, any material rival explanations and any consequential loss in reporting.
 6. Use C.26.2:4.11 to select the evidence posture and additional support needed by the intended use. Use A.10 when the selected posture or intended reliance requires a replayable account of evidence provenance and bounded reliance. Obtain a B.3 assurance result for the named target claim and receiving use when an actual assurance claim is current. QLP-3 use or a direct domain requirement for assurance requires that claim and result. Momentary, low-consequence local Work guidance does not by itself require B.3.
 
 The C.26.2 reading is a minimal evidence-bound `U.Episteme` claim about that collective System. It is not a group mind, performed Work, evidence sufficiency, or assurance by itself.
@@ -450,9 +450,9 @@ The C.26.2 reading is a minimal evidence-bound `U.Episteme` claim about that col
 | Probe or occasion | The question, task, workshop, incident, handover, dashboard, or coordination situation that made the state inferable |
 | Weakest claim | The minimal distributed-state reading carried by the sources |
 | Rival explanations | For example, routine compliance, policy, command, coincidence, incentive, documentation, or local skill |
-| Export loss | What is lost when the reading is summarized into one report, score, or statement |
+| Export loss | If a summary is used, which needed distinctions, if any, does it lose? |
 
-Useful outputs are an A.15 alignment claim when assignments and Work explain the case; a C.26.2 reading about the declared collective System within its boundary when the evidence survives ordinary rivals; an A.10 account of the evidence relation; a B.3 assurance result for a current named assurance claim, including the claim required by QLP-3 use or a direct domain rule; or no distributed-state reading when the sources, rivals, or time window cannot be named.
+Useful outputs are an A.15 alignment claim when assignments and Work explain the case; a C.26.2 reading about the declared collective System within its boundary when the evidence survives ordinary rivals; an A.10 account of the evidence relation; a B.3 assurance result for a current named assurance claim, including the claim required by QLP-3 use or a direct domain rule; or no distributed-state reading when the evidence, boundary or time window leaves the required connection unestablished.
 
 ### A.15:12b - C.29 mathematical-lens use relation
 

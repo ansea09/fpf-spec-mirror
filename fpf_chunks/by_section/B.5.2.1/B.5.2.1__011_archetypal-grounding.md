@@ -6,12 +6,12 @@ section_id: "B.5.2.1:10"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__011_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:10 — Archetypal Grounding"
-line_start: 56091
-line_end: 56144
+line_start: 57037
+line_end: 57090
 dependencies:
   - "A.17"
   - "A.18"
@@ -74,7 +74,7 @@ In a second service, earlier warning has always come with priority access. Work 
 * Priority is necessary and sufficient.
 * We need both advantages.
 
-All four predict success with both advantages. Try early warning alone. The first two predict success, the other two failure. Suppose the archive groups candidates by whether early warning alone suffices and keeps any one from each group. The next investigator can still see the disagreement over early warning alone. Could they also find a disagreement over priority alone?
+Suppose all four predict success with both advantages. Try early warning alone. The first two predict success, the other two failure. Suppose the archive groups candidates by whether early warning alone suffices and keeps any one from each group. The next investigator can still see the disagreement over early warning alone. Could they also find a disagreement over priority alone?
 
 [Check the possible unanimous answers](https://fpf.tools/B.5.2.1:4). The first and third accounts would both predict success with priority alone. The second and fourth would both predict failure. Either unanimous pair can survive. To keep both disputes, one possibility is to reserve the second and third accounts together. Their predictions differ on each trial. That choice still loses the first and fourth explanations. To recover **each account’s predictions** for both trials from its cell alone, use all four pairs of predictions as separate cells. [How many places would still protect both disagreements if selectors could choose freely within each of the original two groups?](https://fpf.tools/C.19:5.4)
 

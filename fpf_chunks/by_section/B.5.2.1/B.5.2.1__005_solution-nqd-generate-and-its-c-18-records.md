@@ -6,12 +6,12 @@ section_id: "B.5.2.1:4"
 section_title: "Solution — NQD-Generate and its C.18 records"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__005_solution-nqd-generate-and-its-c-18-records.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:4 — Solution — NQD-Generate and its C.18 records"
-line_start: 55956
-line_end: 56003
+line_start: 56902
+line_end: 56949
 dependencies:
   - "A.17"
   - "A.18"
@@ -70,7 +70,7 @@ When a proposed change is still out of reach, [use the missing condition to desi
    **Before dropping a candidate**, start from a variation the successor might need. Which earlier candidates can supply it? Work back through each available constructor to the inputs it needs together. Charge the work to recover them as well as the variation itself. Losing one candidate costs that opportunity if a feasible route used it and no remaining route fits the means and deadline ([C.40 §4.2](https://fpf.tools/C.40:4.2)). Test planned removals together. [Which inputs must you secure before you know which comparison will be needed?](https://fpf.tools/C.18:4.4.3) If recovery takes time, [which arrivals must you notice](https://fpf.tools/C.18:4.4.6)? An unchanged front can hide this loss.
 
    **When reopening a rejection**, recover what happened. A prediction may have failed, the comparison or archive may have excluded the candidate, or the test may have cost too much. Trace the changed observation or assumption to every explanation that relied on it. A cheaper test changes what can now be learned. Derive its discriminatory power separately (§10).
-3. **Budget‑bounded loop.** Iterate until the budget or declared coverage-convergence condition is reached, or the applicable C.19 policy ends active exploration; report the front over the eligible comparison population under the declared `DominanceSet` and any applicable ε policy. To extend the front beyond that population, account for the remaining eligible possibilities under C.18:4.4. When the Context consumes the ordinary default, that means the declared `Q` components under `DefaultId.DominanceRegime`. Keep `N`, `D=ΔDiversity_P`, `Surprise`, and `IlluminationSummary` as archive/tie-break/telemetry signals unless one Context policy explicitly promotes one of them into dominance and records the policy id. `Use-Value` enters dominance only when the Context declares it inside the active `Q` tuple; otherwise it may appear as one decision-side/supporting side note.
+3. **Budget‑bounded loop.** Iterate until the budget or declared coverage-convergence condition is reached, or the applicable C.19 policy ends active exploration; report the front over the eligible comparison population under the declared `DominanceSet` and any applicable ε policy. To extend the front beyond that population, account for the remaining eligible possibilities under C.18:4.4. By default use the declared `Q` components. For policy exceptions and the treatment of `Use-Value`, see §5.
 4. **Traceability.** Keep the generator settings, grids/metrics versions, seeds, policy, `TimeWindow`, filled cells and each exclusion’s reason recoverable in the generation and comparison account. Use C.18 for the archive and front returns. State how the final set was produced, including `ε`, `K` and deduplication. Keep any decision rationale required by the use in that account; reuse an adequate account.
 5. **Algorithmic freedom (informative).** Implementations MAY use MAP‑Elites/illumination, novelty search with local competition, Bayesian/surrogate‑assisted search, or deterministic enumerations; a tolerance that defines dominance belongs to the stated comparator. When ε or a knee-point rule is used only to thin an already computed front, preserve that front and identify the thinned return separately. For a promised approximation, establish the stated error guarantee over its domain. A coverage guarantee needs an attainable representative within the promised tolerance for every outcome it covers.
 

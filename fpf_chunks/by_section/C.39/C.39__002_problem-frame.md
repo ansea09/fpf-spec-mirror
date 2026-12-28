@@ -6,12 +6,12 @@ section_id: "C.39:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:1 — Problem frame"
-line_start: 94902
-line_end: 94919
+line_start: 95852
+line_end: 95869
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -47,5 +47,5 @@ Reuse a suitable result or method. Where a known way breaks down, try supplying 
 
 The first result can be one sufficiently explained candidate, a recovered applicable Method, or a precise unsolved operation and a worthwhile next question. A connected account can extend that result when several uses need it. This transdisciplinary guidance does not supply missing professional knowledge, instruments, skill or permission, and a conditional construction does not establish empirical effectiveness.
 
-Do not start this development when a qualified existing way already answers the current use. C.38 compares several complete-enough ways for the same result. C.40 develops and examines available material through variations. C.32.MWA supplies an architecture account when the question relates Methods to Work, objects, means, capabilities and development across several structures. If the intended result itself is too unclear to distinguish success from failure, clarify that local question first; a settled ultimate purpose is unnecessary for a sufficiently clear local result.
+Do not start this development when a qualified existing way already answers the current use. Use C.38 when proposals for the same result need a common basis for comparison. They may turn out to describe the same way, or none may qualify. C.40 develops and examines available material through variations. C.32.MWA supplies an architecture account when the question relates Methods to Work, objects, means, capabilities and development across several structures. If the intended result itself is too unclear to distinguish success from failure, clarify that local question first; a settled ultimate purpose is unnecessary for a sufficiently clear local result.
 

@@ -6,12 +6,12 @@ section_id: "F.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:4 — Solution"
-line_start: 146138
-line_end: 146327
+line_start: 147088
+line_end: 147277
 dependencies:
   - "A.11"
   - "A.15"
@@ -73,7 +73,7 @@ Recover missing facts through the pattern that governs the subject. Where severa
 
 **When is a maintained name worth the work?** Compare the same expected uses over the same period. Count the work of settling the name once, learning it for each new reader who needs it, resolving ambiguity at each use, and finding and revising affected uses at each change. Include the cost of moving existing users to a different name. A shared definition can spare many explanations while adding work to keep its references current.
 
-For comparable effort, suppose a designation takes $A$ additional hours to introduce. Across $r$ revisions it adds $b$ hours per revision and saves $s$ hours per use, after accounting for learning by the readers involved. For $n$ uses it saves work overall when $ns>A+rb$. This calculation assumes constant differences and counts each contribution once. With uncertain frequency compare the savings at the plausible limits. If the choice reverses, identify which frequency would change it. When readers or revisions differ materially, sum their separate contributions. Where people cannot exchange time or a deadline binds, check who can actually do that work and when. Where costs cannot be compared, take the trade-off to whoever can decide it (C.11.CRC:4.1). Saving time gives no authority to publish a term.
+For comparable effort, suppose a designation takes $A$ additional hours to introduce. Across $r$ revisions it adds $b$ hours per revision and saves $s$ hours per use, after accounting for learning by the readers involved. For $n$ uses it saves work overall when $ns>A+rb$. This calculation assumes constant differences and counts each contribution once. With uncertain frequency compare the savings at the plausible limits. If the choice reverses, identify which frequency would change it. When readers or revisions differ materially, sum their separate contributions. Where people cannot exchange time or a deadline binds, check who can actually do that work and when. Where costs cannot be compared, give the separate consequences (C.11.CRC §4) to whoever can settle the priority (C.11 §4.2.4). Saving time gives no authority to publish a term.
 
 Choose the disposition that serves the proposed use.
 
@@ -100,14 +100,14 @@ The corresponding F.8 result labels are `localPhraseOnly`, `reuseExistingDesigna
 | --- | --- | --- |
 | A one-off phrase after local repair | `localPhraseOnly` | `E.10` or the subject pattern |
 | An existing selected designation for the governed value and use | `reuseExistingDesignation` | The subject pattern, with `F.1`, `F.2`, and `F.3` for local-sense discovery; use `F.5` or `F.18` only when naming work is separately needed |
-| A wording variant for the same value, kind, scope, occurrence identity, and use | `aliasOnly` | `F.5`, `F.13`, and `F.18` |
+| A wording variant for the same value, kind, scope, occurrence identity, and use | `aliasOnly` | `F.5`, `F.13` and, for durable naming, `F.18` |
 | An adequate name already supplied by the subject pattern | `reuseDirectPatternName` | The subject pattern |
 | A cross-local or public reading admitted by one F.17 row | `reuseAdmittedTermRow` only for its declared use | `F.17`; `F.9` only when an obtaining Bridge between the named cells is used |
 | A new designation for a recovered local system-role kind | `localPhraseOnly` when local wording is enough; otherwise `openDurableNamingSettlement` when durable reuse is needed | `A.2` and `C.3` for the kind, then `F.5`; `F.18` only for a durable settlement |
 | A label for a separately justified `SystemRoleKindDescription` episteme about that kind | `nameSystemRoleKindDescription` | `F.4` for the description, then `F.5`; `F.18` only when the description's own name must be durable |
 | Any other governed subject | `reuseDirectPatternName`, or `openDurableNamingSettlement` only after that subject is recovered | Its subject pattern, then `F.5` or `F.18` when needed |
-| A durable naming settlement not served by lighter dispositions | `openDurableNamingSettlement` | `F.14`, then `F.18`; a NameCard is optional until its own enduring-use gate passes |
-| A public, Core-facing, durable, or cross-local term not covered by an admitted row | `proposePublicTermRow` | `F.17` after the F.18 inputs and row threshold are met |
+| A durable naming settlement not served by lighter dispositions | `openDurableNamingSettlement` | `F.14`, then `F.18`. Record the new settlement in a NameCard |
+| A citation that needs a term row under F.17 §6 and lacks one | `proposePublicTermRow` | `F.17` after the F.18 inputs and row threshold are met |
 | A policy identifier | reuse the existing identifier, or select `introducePolicyIdentifier` for a recovered policy specification; add a mint-occurrence basis only for the stronger history uses in §8.1 | `F.8:8.1` and the subject pattern for the policy use |
 | An expression offered as a new cross-family primitive before its admission disposition is stable | `blockOrLowerUse`; no naming disposition is available yet | `E.24.CD` when the governed object is still unclear; if a U-kind proposal remains, `E.24.UK` decides admission. Return only after the governed object is recovered or one stable `root`, `same-individual-dependent`, `identity-dependent`, `reuse`, `local-kind`, or `reject` result is available. |
 
@@ -123,7 +123,7 @@ Use the following questions to recover an adequate disposition without hiding a 
 6. **Try an alias.** Use `aliasOnly` when the governed meaning is unchanged and lineage can expose the wording variation. An alias may not change kind, scope, occurrence identity, use, or authority.
 7. **Try the subject's existing name.** Use the name supplied for the governed subject. A.2 and C.3 govern a local system-role kind and F.5 governs its designation; use F.18 only for a durable settlement and F.4 only for a separately needed `SystemRoleKindDescription`. A.2.1 continues to govern any assignment. The name of a completed joint review may designate the commission's Work as a whole even if the author of one observation is unknown. Establish the A.13 performer at the scale claimed and the actual review under A.15.1. For a member's particular contribution under an assignment, check that link under F.6.
 8. **Try one admitted F.17 row.** Reuse only the row's declared `AdmissibleUse`. Local-sense reuse does not imply cross-local sameness; a row and equal spelling create no F.9 Bridge.
-9. **Create the next naming object only when its use justifies the cost.** A stable local address may justify a cell; an enduring naming settlement may justify a NameCard; a public/Core/durable/cross-local need may justify an F.17 row. None implies the next object.
+9. **Create the next naming object only when its use justifies the cost.** A stable local address may justify a cell. For a durable name reuse a current F.18 settlement that covers this use or record the new choice in a NameCard. For a stable citation, including public, Core-facing or cross-local use, check whether the reader also needs a term row (F.17 §6).
 10. **Introduce a policy identifier only for a recovered policy specification.** A local identifier can stop with that specification and its scope. If the mint history is cited, replayed, normative, cross-local, or accountable, recover its decision or choice occurrence through the subject pattern. If the occurrence cannot be established, give the applicable §4.5 outcome for the history claim. Keep any C.11 result, decision-making Work, result episteme, and record separate.
 11. **Stop before naming an unsettled U-kind proposal.** Select `blockOrLowerUse`. If the governed object is still unclear, use E.24.CD; otherwise send the recovered proposal episteme or source construct to E.24.UK. F.8 does not test or admit the candidate. After E.24.UK returns a stable `root`, `same-individual-dependent`, `identity-dependent`, `reuse`, `local-kind`, or `reject` disposition, re-enter F.8 only if the admitted or reused kind, local kind, or recovered non-kind object needs a designation.
 12. **Block or lower.** Where warranted, quote the expression or restrict its use (for a term row, see §4.4). Keep any unmet need open.

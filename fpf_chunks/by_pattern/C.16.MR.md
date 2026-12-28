@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.MR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
-line_start: 65232
-line_end: 65464
+line_start: 66178
+line_end: 66410
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -38,7 +38,7 @@ The Method constructs a measurement relation: how sought values, the measuring a
 
 The worked constructions concern quantities and event counts; they require elementary algebra and, in the assessment case, conditional probabilities. Subject Methods supply the physical laws, instrument response, assessment meaning or computational operations. C.16 supplies the Characteristic, Scale and performed-measurement account. This construction can return a conditional relation before any measurement is performed.
 
-When a usable relation already supplies the needed answer under the current procedure and conditions, use it. If the relation is available but several sought values fit the indication, the next work is to determine what that indication can resolve. If an existing measurement disagrees with a prediction, compare possible changes to the models and arrangements.
+If the available relation settles the question under the current procedure and conditions, use it. If you need to know what the indication can resolve, use C.16.IR. If the measurement disagrees with a prediction or cannot answer the question, compare possible repairs to the models and arrangements (C.16.RM).
 
 ### C.16.MR:2 - Problem
 
@@ -120,7 +120,7 @@ Carry uncertainty that can change the conclusion. C.16:5.4 gives its interpretat
 
 Return the relation with the meanings of its inputs and sought value, the conditions that make it applicable, and the first result it supports. Preserve this information in the calculation, model or explanation being used; a new record is needed only when the receiving work requires one.
 
-Can one estimate cover the compatible values within the requested tolerance? If it cannot, or if the values call for different decisions, locate the first stage that loses a needed distinction. Could an earlier observation survive that stage, or could a change in the procedure keep the responses apart? If the difference survives but falls within uncertainty, bound the reduction needed. Compare the attainable gain and cost with C.11.DUA.
+Can one estimate cover the compatible values within the requested tolerance? Even when the decision is settled, an estimate or explanation may still be due. If needed distinctions are missing, locate the first stage that loses them. Could an earlier observation survive that stage, or could a change in the procedure keep the responses apart? If the difference survives but falls within uncertainty, bound the reduction needed. Compare the attainable gain and cost with C.11.DUA.
 
 When a discrepancy calls for repair, keep open the distinct possibilities of changing the subject model, the measurement model, the subject arrangement or the measuring arrangement. Additional mathematical detail is one option. Removing an unwanted interaction or restoring the specified procedure can be simpler.
 
@@ -203,7 +203,7 @@ The construction can be shared across human, organizational and machine measurem
 - **CC-C16.MR-4 - Influences.** Consequential effects enter where they act; unknown effects retain their relevant uncertainty.
 - **CC-C16.MR-5 - First result.** The relation yields a value, compatible set, conditional result or a specific gap for the requested measurement.
 - **CC-C16.MR-6 - Interpretation.** A statistical expectation, sample estimate and obtained measurement retain the qualifications needed by the use.
-- **CC-C16.MR-7 - Useful return.** Further work addresses a distinction that can change the receiving result.
+- **CC-C16.MR-7 - Useful return.** Respect required checks. Further optional work must contribute enough to the requested finding, its grounds or the decision to justify its cost.
 - **CC-C16.MR-8 - Changed conditions.** The construction identifies which relation must be reconsidered when the procedure, range or target changes.
 
 ### C.16.MR:8 - Common Anti-Patterns and How to Avoid Them
@@ -214,7 +214,7 @@ The construction can be shared across human, organizational and machine measurem
 | Copy a correction without its measurement relation | Its direction, magnitude or range can be wrong for the current arrangement. | Recover where the effect enters and derive its contribution. |
 | Fill an unknown influence with zero | A numerical answer hides unresolved alternatives. | Keep the influence unknown and use available bounds or a justified distribution. |
 | Treat expected response as an error-free observed proportion | The inferred population property loses sampling uncertainty. | Keep the response model and sampling inference distinct. |
-| Repeat measurements to remove structural ambiguity | The same indication can still fit different sought values. | Change the relation or observation that distinguishes those values. |
+| Repeat measurements to remove structural ambiguity | The same indication can still fit different sought values. | If the difference matters, find a constraint or observation that distinguishes the values (C.16.RM §4). |
 | Continue modeling an influence once its contribution has been shown to be negligible for the intended use | The work expands without changing the result. | Test the consequence of the influence for the intended use and stop with an adequate result. |
 
 ### C.16.MR:9 - Consequences

@@ -6,12 +6,12 @@ section_id: "B.3.5:6"
 section_title: "Archetypal Grounding - Running example"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__008_archetypal-grounding-running-example.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:6 — Archetypal Grounding - Running example"
-line_start: 50373
-line_end: 50408
+line_start: 51317
+line_end: 51352
 dependencies:
   - "B.3"
   - "C.13"
@@ -21,7 +21,7 @@ keywords:
 
 ### B.3.5:6 - Archetypal Grounding - Running example
 
-> An engineer wants to know whether PumpA belongs on the list of components installed in Skid12. An auditor wants to inspect the grounds for including it. The refinery team publishes `:PumpA ut:ComponentOf :Skid12`. What does that relation assert, and what would let the auditor check that it holds?
+> An engineer wants to know whether PumpA is an installed component of Skid12. An auditor wants to inspect the grounds for that assertion. The refinery team publishes `:PumpA ut:ComponentOf :Skid12`. What does that relation assert, and what would let the auditor check that it holds?
 
 **Optional local wording.** The team’s glossary uses “assembly component of” for A.14 `ComponentOf`, with the component first and its containing whole second. It can state “In this assembly glossary, ‘assembly component of’ is an alias of `ut:ComponentOf` as defined in A.14.” This one declaration lets readers recover the relation intended by “PumpA is an assembly component of Skid12.” Whether PumpA satisfies that rule is examined in the account below.
 
@@ -41,7 +41,7 @@ Because the assertion is linked to the construction account required by its elec
 * **Contrast (epistemic).**
 The team also publishes `:MassFlowRepresentation RepresentationOf :FlowModel`. The diagram legend binds its arrow and displayed quantity to the mass-flow variable of this edition of `:FlowModel`. The reviewer can check that correspondence against the model. If the engineer also needs to know the accuracy of the displayed flow at a stated operating point, check both the installed meter’s calibration and the transformations from reading to display under those conditions. Record the applicable validation mode for each claim covered by the profile. A configuration change can reopen the measurement conclusion while the legend still expresses the same model variable.
 
-Result: **one** visible relation for engineers, a grounding reference and a validation-mode declaration for reviewers.
+For each covered assertion, readers can follow the reference to its grounds and see which justification the author declares.
 
 **Collection case — Fleet North.** Consider a reader asking whether Vehicle 12 belongs to Fleet North. Under this fleet’s rule, the occurrence begins when the fleet accepts the vehicle’s registration, ends on withdrawal or transfer, and a later accepted registration begins another occurrence. State the membership supported for the date in question. This can finish the membership inquiry when no profile or further evidence has been requested.
 

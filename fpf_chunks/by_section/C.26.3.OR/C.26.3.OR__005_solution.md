@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:4 — Solution"
-line_start: 74460
-line_end: 74565
+line_start: 75406
+line_end: 75515
 dependencies:
   - "C.26.3"
   - "C.27.RTA"
@@ -76,6 +76,10 @@ Fix how we watch until we respond. One operator remembers all the evidence, can 
 3. With that reserve, use the response at the first mark we can afford. Each course must reach such a mark unless we have acted already. That mark covers the wait too.
 
 Why not take the best time on each course in hindsight? Wherever we actually respond, all the courses still indistinguishable would have led to the same earlier decisions to wait. The response must work on all of them. It needs at least the mark there. On the course with the largest minimum no smaller reserve can work. Requiring one fixed time in advance could instead rule out an affordable arrangement ([§5.2](https://fpf.tools/C.26.3.OR:5.2)).
+
+**How long can we wait with the reserve we have?** On a finite schedule, ask at each decision whether every course still possible has a later mark we can afford. If so, we can wait. Those later times may differ. If any course has its last affordable mark now, use the response for the whole group now. If any course has no affordable mark left, we cannot guarantee the result. Count continuing unchanged as a final response only where it works for the group. This rule preserves a way to finish after each wait. A later mark already covers every course we would still be unable to distinguish then, including the cost of waiting ([C.43 §4.6](https://fpf.tools/C.43:4.6)).
+
+For a response time fixed in advance, require an affordable mark at that time on every course. A completion deadline alone permits earlier responses at otherwise admissible marks. Keep only marks that leave time to finish. Exclude equality at a strict limit. If our choices change the later observations or available actions, use §4.7.
 
 If a warning service holds a constant amount of capacity throughout, first omit that charge but use exactly the evidence the service would supply. Subtract the resulting requirement from the available reserve. The difference is the most the service can tie up. A negative difference rules it out even for free. When capacity returns during the work, include its real periods of use instead.
 

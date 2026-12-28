@@ -6,16 +6,18 @@ section_id: "G.5:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__011_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:9 — Consequences"
-line_start: 156144
-line_end: 156151
+line_start: 157094
+line_end: 157101
 dependencies:
+  - "A.19.SelectorMechanism"
   - "C.11"
   - "C.18"
   - "C.19"
+  - "C.22"
   - "C.23"
   - "C.24"
   - "C.32.P2S"
@@ -26,7 +28,7 @@ dependencies:
   - "G.0"
   - "G.11"
   - "G.2"
-  - "G.2-G.4"
+  - "G.4"
   - "G.5"
   - "G.6"
   - "G.9-G.11"
@@ -59,6 +61,6 @@ keywords:
 * **Auditable plurality.** Multiple Traditions can co-exist without forced semantic flattening; dispatch remains explainable and evidence-pinned.
 * **Core stability.** Universal invariants are pinned through `G.Core`; method innovation and generator innovation do not churn the selector head.
 * **Evolvability.** Registries allow growth, retirement, and refresh with typed RSCR causes and explicit payload pins.
-* **Composability.** Strategy templates and fallbacks remain admissibility-checked and portable across implementations.
+* **Composability.** A strategy template can be reused across implementations. Check that each fallback is still available under the receiving conditions (S4).
 * **Recoverable result content.** A downstream reader can distinguish a shortlist or joint-use set from a handoff, abstention or escalation, and recover the grounds for the declared outcome.
 

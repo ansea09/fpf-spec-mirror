@@ -6,12 +6,12 @@ section_id: "B.5.WN:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:1 — Problem frame"
-line_start: 51749
-line_end: 51760
+line_start: 52693
+line_end: 52704
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -26,7 +26,7 @@ keywords:
 
 ### B.5.WN:1 - Problem frame
 
-**Use this when** a thought keeps recurring. I can find my note, yet I have lost the grounds or still cannot see how to develop the argument.
+**Use this when** you want to develop an idea from a passage, observation or note. What could I still recover if I kept only the conclusion?
 
 **What makes a working note useful?** Take an observation, passage or rough idea. Say what it lets me claim or ask. Compare it with an earlier thought. Record the connection that matters, even an unresolved difference.
 

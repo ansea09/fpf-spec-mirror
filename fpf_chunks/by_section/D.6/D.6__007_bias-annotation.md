@@ -6,12 +6,12 @@ section_id: "D.6:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:6 — Bias-Annotation"
-line_start: 113470
-line_end: 113473
+line_start: 114420
+line_end: 114423
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"

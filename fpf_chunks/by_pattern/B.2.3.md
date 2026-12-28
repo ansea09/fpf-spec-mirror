@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
-line_start: 48937
-line_end: 49184
+line_start: 49881
+line_end: 50128
 dependencies:
   - "A.1"
   - "A.10"
@@ -138,7 +138,7 @@ B.2’s optional `MHTTriggerProfile` concerns the existing whole. Use these cues
 | Supervision or coordination change | Recover a supervision or coordination relation under its defining pattern. Principles, axioms, invariants, reference schemes, and claim-graph constraints instead organize claim interpretation; inspect that change as a constitution or claim-composition claim rather than filling a relation-occurrence field with it. | `C.2.1`, `A.6.0`, `A.6.1`, `C.29` when formal lens is current |
 | Capability or closure claim | Which new explanation, prediction, specification or coordination does the candidate support? Establish the grounds for that use. | `C.2.1`, `C.16`, the pattern for that use; `A.10` for a needed replayable source-to-use account |
 | Agency threshold | The episteme remains non-agentive. For an agency-characteristic claim, recover the System and characteristic predicate, with any scope and window required by the receiving use, and test the characteristic independently; that characteristic claim does not require an assignment. A precise agency claim requires the separate A.13 core. For Work and attribution apply `CC-B2.3-5`. | `A.12`, `A.2.1`, `A.13`, `A.19`, `C.16`, `A.15.1`, `F.6` |
-| Temporal consolidation | A chronology or source-currentness change prompts inspection of the knowledge body. Test any changed ClaimGraph, EntityOfConcern or effective ReferenceScheme under C.2.1; currentness alone changes none of those identity values. | `C.2.1`, `C.27`, `G.11`, `E.17`, and source-use patterns |
+| Temporal consolidation | A chronology or source-currentness change prompts inspection of the knowledge body. Test any changed ClaimGraph, EntityOfConcern or effective ReferenceScheme under C.2.1; currentness alone changes none of those identity values. | `C.2.1`, `C.27.TA`, `C.27`, `G.11`, `E.17`, and source-use patterns |
 | Context reframe | Which change to terms, reference schemes or EntityOfConcern mapping affects interpretation? | `C.2.1`, `A.6.3`, `A.6.4`, `F.18` |
 
 These cues identify claims and relations to inspect. They neither constitute the candidate episteme nor select B.2; the facts, A.1 criterion, C.2.1 constitution test, and B.2 existing-whole/new-whole comparison decide the result.
@@ -211,7 +211,7 @@ A family of models can remain a toolbox. To propose one theory, identify the cla
 
 For example, compare two models of how a developer selects controller designs. In each, a generator chooses what to submit to a checker. All three designs initially pass both steps. The developer can change both rules. The checker distinguishes each design and can refuse any subset without changing submissions. Whatever the generator distinguishes, **every subset can therefore reach the recipient**.
 
-Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other, a fixed rule sees identical inputs, including all indirect clues and state, so it must pass or withhold all three. Both models supported exactly the same list of possible selections before the change.
+Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other, every permitted generator rule must give the same response to identical inputs. Even including indirect clues and state, its inputs are identical for all three designs. Changing the rule can only pass all three or withhold all three. Both models supported exactly the same list of possible selections before the change.
 
 To answer after the change, retain what each step can distinguish, what it would do on arrival and whose rules can change (C.40:4.2.3). To explain an actual refusal, recover what reached each step and which rule applied then (C.40:4.2.1). The original conclusion still holds under its stated permissions.
 
@@ -269,7 +269,7 @@ FPF distinguishes the ClaimGraph in C.2.1 constitution from its representation, 
 
 For example, the finite base construction in C.40:4.2.3 preserves all attainable selections under given permissions. To infer what remains after a change of permissions in :5.2, we need the distinctions available to the performer at each step. To check the model against an operating platform see B.2.2:4.5–5.2.
 
-For publication and reader views use `CC-B2.3-4`. For bounded reliance requiring a source-to-use account use A.10 (:5.1).
+For publication and reader views use `CC-B2.3-4`. To trace reliance on a source in a case such as the doctrine in §5.1, see A.10 §§4.4–4.5.
 
 ### B.2.3:11 - Relations
 

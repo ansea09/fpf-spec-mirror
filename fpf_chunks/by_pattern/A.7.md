@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
-line_start: 29173
-line_end: 29541
+line_start: 29923
+line_end: 30291
 dependencies:
   - "A.1"
   - "A.10"
@@ -57,7 +57,7 @@ Use this pattern when one sentence, diagram, card, identifier, file, plan, or ru
 
 **Primary working object.** The sentence or publication position whose nearby objects have been conflated. A.7 restores the distinctions; A.3.1 is the pattern for the Method, C.2.1 is the pattern for episteme identity, A.3.2 is the pattern for same-individual `U.MethodDescription` membership, A.15 is the pattern for plan and Work, and naming/reference patterns contain the defining content for designation and resolution.
 
-**First useful move.** Name the object the receiving use needs. If several readings fit, restate them. What difference would change the decision? Look for it in the source or the work itself. For a suspected MethodDescription, first identify one admitted `U.Episteme`, then require one admitted `U.Method` as its `EntityOfConcern` and at least one substantive claim about that Method as a way of doing. For a direct Method use, resolve the identifier or receiving `methodRef` under its effective reference scheme; do not invent a MethodDescription.
+**First useful move.** Name the object the receiving use needs. If several readings fit, restate them. What difference would change the claim you can make, its grounds or the decision? Look for it in the source or the work itself. For a suspected MethodDescription, first identify one admitted `U.Episteme`, then require one admitted `U.Method` as its `EntityOfConcern` and at least one substantive claim about that Method as a way of doing. For a direct Method use, resolve the identifier or receiving `methodRef` under its effective reference scheme; do not invent a MethodDescription.
 
 **Not this pattern when.** If the current object and direct relation are already clear, use the applicable pattern immediately. A.7 supplies no decision about Method identity, episteme identity, MethodDescription membership, capability adequacy, work readiness, occurrence, evidence, publication, or gate passage; handle each such claim under its applicable pattern.
 

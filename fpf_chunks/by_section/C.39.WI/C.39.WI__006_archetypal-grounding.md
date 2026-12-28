@@ -6,12 +6,12 @@ section_id: "C.39.WI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:5 — Archetypal Grounding"
-line_start: 99989
-line_end: 100107
+line_start: 100939
+line_end: 101057
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -104,7 +104,7 @@ An AI-assisted author repeatedly starts new source searches after it already has
 
 The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
 
-On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when its answers would leave the decision unchanged? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
+On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when no attainable answer could improve the required finding, decision or grounds enough to justify its cost? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
 This is a proposed mechanism and observation design. Actual traces and receiving results are needed before claiming reduced recurrence or a measured saving. If the failure instead arises because the agent cannot recover its instruction after a context change, retention and re-entry are different necessary remedies.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.EV.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
-line_start: 106807
-line_end: 107001
+line_start: 107757
+line_end: 107951
 dependencies:
   - "C.18"
   - "C.19"
@@ -111,7 +111,7 @@ A near-zero mean can conceal large changes of both signs. Compare the spread of 
 
 **What if a share has no identified source?** For each successor set `rⱼ = qⱼ − Σᵢ cᵢⱼ ≥ 0` using just the shares you can attribute without counting any share twice. Subtract the original mean from every score on both sides. Use the same equation with these centred scores and add `Σⱼ rⱼ vⱼ` on the right, also in centred scores. The attributed terms now account for exactly the assigned part of the successors' scores. The extra term supplies the rest. Do not turn a missing attribution into a claim of independent discovery.
 
-If all contributions came from known predecessors but the division is uncertain, find how far H could vary. For shares free to move independently among eligible sources, put each uncertain share first on an eligible source with the lowest score, then on one with the highest. These assignments attain the extremes because each share enters H with its source's score. Where rights, totals or joint contributions tie the assignments together, these can be outer bounds only. [Find the feasible assignments](https://fpf.tools/C.16.IR:4.4). A higher H raises the first term and lowers the second by the same amount. If the conclusion changes within the attainable range, which evidence of transfers could settle it? [Would that evidence change the decision enough to justify getting it](https://fpf.tools/C.11.DUA:4)?
+If all contributions came from known predecessors but the division is uncertain, find how far H could vary. For shares free to move independently among eligible sources, put each uncertain share first on an eligible source with the lowest score, then on one with the highest. These assignments attain the extremes because each share enters H with its source's score. Where rights, totals or joint contributions tie the assignments together, these can be outer bounds only. [Find the feasible assignments](https://fpf.tools/C.16.IR:4.4). A higher H raises the first term and lowers the second by the same amount. If the conclusion changes within the attainable range, which evidence of transfers could settle it? Obtain any evidence required. For further inquiry, [would the gain for the explanation or decision warrant the effort and delay](https://fpf.tools/C.11.DUA:4.2)?
 
 A change in the contributors' shares can reflect circumstances shared by successful sources. An increase along the links can reflect different conditions of use. To attribute either to a mechanism, return to §§4.2–3 and compare what changes when that mechanism varies.
 

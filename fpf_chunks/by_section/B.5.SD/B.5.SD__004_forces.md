@@ -6,12 +6,12 @@ section_id: "B.5.SD:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:3 — Forces"
-line_start: 56642
-line_end: 56651
+line_start: 57588
+line_end: 57597
 dependencies:
   - "A.3.1"
   - "B.5.RA"

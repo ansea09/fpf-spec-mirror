@@ -6,12 +6,12 @@ section_id: "A.11:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:2 — Solution"
-line_start: 31337
-line_end: 31379
+line_start: 32087
+line_end: 32129
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -27,7 +27,7 @@ keywords:
 
 ### A.11:2 - Solution
 
-Work back from the decision to the distinctions the expression must carry. Use the strongest applicable combination of existing terms and rules you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
+Work back from the required claim or action to the distinctions the expression must carry. Use the strongest applicable combination of existing terms and rules you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
 
 For a positive parsimony finding or a complete assessment, apply all four tests to the same candidate, use and facts. Take any admission question to E.24/E.24.UK or the subject-kind governor.
 

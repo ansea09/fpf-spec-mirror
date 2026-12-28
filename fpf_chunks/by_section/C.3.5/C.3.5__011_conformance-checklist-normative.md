@@ -6,12 +6,12 @@ section_id: "C.3.5:10"
 section_title: "Conformance checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.5/C.3.5__011_conformance-checklist-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
   - "C.3.5:10 — Conformance checklist (normative)"
-line_start: 62309
-line_end: 62318
+line_start: 63255
+line_end: 63264
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -38,5 +38,5 @@ keywords:
 | **AT-02** | The tag designates one local kind; catalogs only represent that assignment and its references. |
 | **AT-03** | No text makes KindAT change F, G, R, classification truth, or extension contents. |
 | **AT-04** | KindBridge relation, bridge assertion, `CL^k`, and KindAT remain separate. |
-| **AT-05** | A catalog identifies the kind and reference scheme and separately references any related objects it uses. |
+| **AT-05** | When a catalogue gives a tag it should identify the kind and reference scheme and separately reference any related objects it uses. |
 

@@ -6,12 +6,12 @@ section_id: "C.17:10"
 section_title: "Manager quick start"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__012_manager-quick-start.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:10 — Manager quick start"
-line_start: 67356
-line_end: 67378
+line_start: 68302
+line_end: 68324
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -52,8 +52,8 @@ keywords:
 ### C.17:10 - Manager quick start
 
 1. Identify the bearer and what the receiver needs to judge. Name the reference for novelty, the objective for usefulness or the applicable condition for eligibility.
-2. State the smallest supported difference and consequence; stop if that answers the question.
-3. When numbers matter, select the space and specification and build each coordinate through C.16 or C.2.1.
+2. State what the evidence establishes and where support ends. Stop if that meets the request and any required checks are complete.
+3. For a coordinate, including an ordered category, select the space and specification. For a measurement, reuse an applicable C.16 result or obtain one. For a non-measurement ascription under C.2.1, state the rule and check its conditions.
 4. For a comparison of profiles, apply the declared eligibility and dominance rules. Preserve open comparisons and established incomparability. For a single collection, report the set reading the question needs. For a change in that reading, identify the collections the change relates and compare them under the declared policy (§5.1).
 5. **Where could a missing alternative come from?** Identify the requirements that no assessed candidate met together. For each one, look for a prior attempt that met it. Did that result fail another requirement or disappear before evaluation? Recover the grounds for exclusion. Where two attempts supply different parts of what is wanted, try combining them. If one would undo an effect needed in the other, find the interfering action and check whether the effect could be used earlier ([C.39.INV §4.4](https://fpf.tools/C.39.INV:4.4)). Use C.40 for developing a variation, C.18 for generation and retention claims, C.19 for pool policy, G.5 for a selector-facing declaration and C.11 for a choice.
 

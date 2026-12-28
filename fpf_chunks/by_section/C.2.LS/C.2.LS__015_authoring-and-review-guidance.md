@@ -6,12 +6,12 @@ section_id: "C.2.LS:14"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__015_authoring-and-review-guidance.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:14 — Authoring and Review Guidance"
-line_start: 59553
-line_end: 59569
+line_start: 60499
+line_end: 60515
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -49,7 +49,7 @@ When publishing a language-state facet profile:
 
 1. identify the decision or operation for which the recipient will use the profile;
 2. choose the facet readings and any conditions that could change that result, and cite the assessments that supply them;
-3. add threshold refs only when a threshold changes routing, repair, or another operative decision;
+3. state or cite any threshold the recipient must apply or needs to check the finding or decision;
 4. when a label such as "mature", "raw", or "ready" carries an operational claim, make the relevant facet readings and conditions visible.
 
 #### C.2.LS:14.2 - For assurance readers

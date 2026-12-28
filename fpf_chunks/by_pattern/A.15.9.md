@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.9.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
-line_start: 36684
-line_end: 36923
+line_start: 37545
+line_end: 37784
 dependencies:
   - "A.10"
   - "A.13"
@@ -54,7 +54,7 @@ Use the supplying practice for the specialist answer, A.2.2 for capability, A.13
 
 ### A.15.9:2 - Problem
 
-A receiver often asks for *legal approval*, *a safety review*, *an architect sign-off*, *a tax memo*, or *an AI check*. Those phrases identify a search direction or artifact, not the result that can change the receiving decision. They hide the subject, configuration, interval, assumptions, evidence, qualification, authority boundary, and non-use condition.
+A receiver often asks for *legal approval*, *a safety review*, *an architect sign-off*, *a tax memo*, or *an AI check*. What does the recipient need to establish or do with it? The name of a document or review can leave that question open. Which details are still missing? Check the subject, configuration, period, assumptions, evidence, qualifications, limits of authority and conditions that rule out use.
 
 The opposite failure is to rebuild an organization around a small question. A reversible exchange acquires a fixed role catalogue, responsibility matrix, approval workflow, supplier account, and mandatory record even though an existing qualified answer could have closed the issue. The administrative apparatus grows while the result remains vague.
 
@@ -140,7 +140,7 @@ For each failure set B of size at most k, let n count candidates with that set a
 
 Keeping fewer leaves an omission short of substitutes even if we keep all d. Process groups by increasing set size. If all d were kept, the count suffices. Otherwise a previous omission among them already has f + 1 substitutes. All work here too.
 
-**Which losses can occur together?** If we cannot drop exactly B(x) or cannot lose its substitutes together, the necessity argument can fail (§5.1, [A.16 §5.2](https://fpf.tools/A.16:5.2)). For each permitted combination of changes, list the original candidates that would still qualify and survive. Where the list is nonempty, keep at least one of its members. This suffices if the recipient can identify and use one in time. For finite lists, meeting every inclusion-minimal list meets them all. Try different representatives together. The same candidate can serve several lists (C.18 §4.4.1).
+**Which losses can occur together?** If we cannot drop exactly B(x) or cannot lose its substitutes together, the necessity argument can fail (§5.1, [A.16 §5.2](https://fpf.tools/A.16:5.2)). For each permitted combination of changes, list the original candidates that would still qualify and survive. Where the list is nonempty, keep at least one of its members. This suffices if the recipient can identify and use one in time. For finite lists, meeting every inclusion-minimal list meets them all. Try different representatives together. The same candidate can serve several lists (C.18 §4.4.3). Use C.18 §4.4.1 for changes to the front after withdrawals.
 
 **Who will know what changed?** If the recipient has to name one candidate, group the changes by everything the recipient can tell at that decision. Intersect the lists within each group where a choice is required. A candidate in the intersection serves throughout. Without one, even keeping every candidate fails to guarantee a choice. If a verdict of “none” is also due, distinguish an empty list from a nonempty one. Could the supplier name a qualifying survivor on the information available to them, or pass on the missing distinction (§5.1)? Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
 

@@ -6,12 +6,12 @@ section_id: "C.21:14"
 section_title: "Practitioner Quick Template"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__017_practitioner-quick-template.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:14 — Practitioner Quick Template"
-line_start: 69810
-line_end: 69833
+line_start: 70756
+line_end: 70779
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -56,12 +56,12 @@ Minimal DHC claim
   Characteristic(s) and Scale(s): <definitions needed for this question>
   For a joint claim: <what connects the observations for the relevant units and period, or a sufficient bound>
   Comparison or observation basis: <population/corpus/cohort/window>
-  Ordinary result: <what is supported; what is not>
+  Ordinary result: <answer, grounds and limits>
 
 Only if measurement, comparison, or aggregation is current
   DHC replay basis: <for measured inputs, active exact refs and editions from C.21:4.0a>
   TargetSlice: <optional; only if consumed, with relation to ClaimScope>
-  Comparison branch: <direct compatible semantics | exact F.9 relation + separate use/direction/rule/tolerance claim + loss evidence + current reliance>
+  Comparison branch: <direct compatible semantics | exact F.9 relation + separate affirmative claim for this use, direction, rule and tolerance + loss evidence + current reliance>
   Legal operation or target-distance rule: <exact ref>
 
 Only if a reusable series, dashboard, or publication is current

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
-line_start: 64856
-line_end: 65231
+line_start: 65802
+line_end: 66177
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -71,7 +71,7 @@ keywords:
 
 **What changes in practice.** The practitioner constructs or recovers the relation that makes a reading informative about the subject. This can reveal an influence to include, an ambiguity to preserve, or an arrangement to change. When reporting a performed measurement, connect the attributed values and their uncertainty to the method, model, calibration and work that obtained them. A later diagnosis or decision uses that interpreted result.
 
-**Not this pattern when.** Use A.17 for the Characteristic, A.18 for scale-operation legality, C.16.P while measurement wording is still ambiguous, A.19.CPM for comparison, A.19.SelectorMechanism for selection, C.28 for causal use, A.10/G.6 for provenance, B.3 for assurance, G.4 for an acceptance declaration, G.11 for currentness, and C.11 for a decision result. C.16 supplies none of those results by implication.
+**Not this pattern when.** Use A.17 for the Characteristic, A.18 for scale-operation legality, C.16.P while measurement wording is still ambiguous, A.19.CPM for comparing profiles, A.19.SelectorMechanism for selection from existing comparisons, C.28 for causal use, A.10/G.6 for provenance, B.3 for assurance, G.4 for an acceptance declaration, G.11 for currentness, and C.11 to choose among known courses of action. C.16 supplies none of those results by implication.
 
 **Local designators.** `MeasurementSpecification`, `MeasurementMethod`, `MeasurementModel`, `MeasurementWork`, `MeasurementResult`, and `MeasurementResultEpisteme` name objects in one case; they are not new public U-kinds or universal relation types. `MeasurementMethod` is one `U.Method`; `MeasurementWork` is one dated `U.Work`; `MeasurementResultEpisteme` is one C.2.1 episteme.
 
@@ -118,7 +118,7 @@ If a fact needed for that interpretation is unavailable, state which conclusion 
 
 **M‑SUB‑1.** What must the recipient establish, explain or do? Identify the subject, the quantity or other Characteristic sought and the conditions it must describe. Which places, times and participants does the question cover? If the question leaves a choice of composition scales or levels of model abstraction, use [C.39.SA §4](https://fpf.tools/C.39.SA:4).
 
-**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). An upper bound at or below a permitted maximum settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. For a result about a maximum, how would you obtain both an upper and a lower bound (§8.3)?
+**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). Check that the readings and conditions admit at least one case ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). An upper bound at or below a permitted maximum then settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. For a result about a maximum, how would you obtain both an upper and a lower bound (§8.3)?
 
 **M‑SUB‑2.** Preserve arity. An entity Characteristic has one subject; a relation Characteristic has the exact ordered tuple required by A.17. A relation reading is not silently rewritten as a unary property of one participant.
 
@@ -243,7 +243,7 @@ A.18 governs operation admissibility by Scale type; CG-frame admissibility profi
 - G‑2 (Differences). On interval or ratio, **Δ** is meaningful; on ordinal or nominal, it is undefined.
 - G‑3 (Ratios). Ratios of raw values require a ratio Scale and a nonzero divisor. Ratios of derived differences require their own quantity interpretation and model conditions.
 - G‑4 (Unit coherence). Interval or ratio arithmetic presumes compatible units (or a declared conversion).
-- G‑5 (Target polarity). If polarity is targeted, comparisons use distance‑from‑target semantics as declared by the relevant subject pattern, template, and cited method or mechanism.
+- G‑5 (Target polarity). To rank values against a target or range, use the declared preference rule. Rank by distance only when the Scale and that rule warrant it (A.17 §4, A17-R6 and A17-R7).
 
 
 ### C.16:7 - Provenance and use semantics (Normative)
@@ -266,10 +266,10 @@ Keep the following objects distinct even when one carrier displays several of th
 | Indication | What displayed or decoded value did the instrument provide under its indication semantics? |
 | Actual subject state | What obtains for the physical, social, architectural, or epistemic subject independently of the record? |
 | Measurement result | What value or values are attributed to the measurand, with relevant method, model, calibration, uncertainty, and time information? |
-| Measurement-result episteme | What durable C.2.1 claim states that result and its interpretation basis? |
+| Measurement-result episteme | Which C.2.1 episteme states that result and its interpretation basis? |
 | Diagnosis or causal conclusion | What later domain interpretation is supported under its own method and result algebra? |
-| Criterion or acceptance verdict | Did the criterion application return pass, fail, or unknown? |
-| Decision result | What did separate C.11 decision work decide? |
+| Criterion or acceptance verdict | What did applying the criterion establish? Does that settle acceptance under the rule, or must someone also accept the item (§11)? |
+| Decision result | If a choice was needed, who decided what, on what grounds (C.11)? |
 
 The carrier, dashboard, ledger, criterion clause, and evidence path may represent or cite several rows. None collapses their identities or establishes another row by presence alone.
 
@@ -311,7 +311,7 @@ For the question “which temperatures are compatible with this account at W?”
 
 | Bias | Symptom | Correction |
 | --- | --- | --- |
-| Number-as-fact | A displayed value lacks measurand, Characteristic, Scale, model, calibration, uncertainty, or time stance. | Rebuild the complete C.16 chain. |
+| Number-as-fact | A displayed value lacks measurand, Characteristic, Scale, model, calibration, uncertainty, or time stance. | Recover what the intended inference requires (§5). Establish any separately required performance too. |
 | Instrument realism | Raw output or indication is asserted as the actual subject state. | Separate output, indication, attributed result, and subject state. |
 | Uncertainty laundering | A point estimate is carried forward while model and calibration uncertainty disappear. | Recover input uncertainties, correlations, propagation, and interpretation. |
 | Dashboard authority | A tile or score is reused as diagnosis, assurance, acceptance, or decision authority. | Route the later use to the patterns for its Work, result, provenance, currentness, and reliance claims. |
@@ -339,7 +339,7 @@ For a proposed model, apply the subject, scale, model and applicable calibration
 - **Evidence algebra.** Evidence locators are unioned as though idempotence or count determined uncertainty or warrant. Use measurement-model uncertainty propagation and A.10/B.3 reliance separately.
 - **Scale drift.** A template id is reused as though changed Scale, model, unit, or calibration requirements preserved the same specification. Publish a successor and state the relation; do not mutate historical readings.
 - **Arithmetic on ordinal.** Encoded levels are averaged or ratio-compared. Stay with order-preserving operations or introduce a separately governed scoring method and Scale.
-- **Multi-Characteristic stuffing.** One reading carries a vector while pretending to be one measurement. Create separate results and declare any later aggregation.
+- **Multi-Characteristic stuffing.** A vector combines independent attributions as one reading. Keep a profile of the readings (§5.5.1) and declare any later aggregation.
 - **From a reading to acceptance.** Compare the result and its uncertainty with the applicable criterion. If satisfying that criterion gives the result binding effect under the operative rule, establish those conditions. If an authorized party must also accept the item, establish that party’s decision before reporting acceptance.
 
 ### C.16:13 - Consequences
@@ -424,7 +424,7 @@ When the ordinary account leaves a named contextual or probe-order obstruction t
 
 ### C.16:15b - C.29 mathematical-lens use relation
 
-If a mathematical lens depends on a measurement, recover the C.16 measurand, Scale, model, calibration, work, uncertainty, result episteme, and comparability basis first. C.29 may then state the lens-use admissibility claim; it does not construct the measurement, make values comparable, or provide provenance. A.10/G.6 retain provenance and B.3 retains assurance.
+If a mathematical lens depends on a measurement, recover the measurement grounds that use requires (§5). A proposed model may suffice for a conditional calculation. For an actual measurement, establish the work and result as well. C.29 may then state the lens-use admissibility claim; it does not construct the measurement, make values comparable, or provide provenance. A.10/G.6 retain provenance and B.3 retains assurance.
 
 ### C.16:End
 

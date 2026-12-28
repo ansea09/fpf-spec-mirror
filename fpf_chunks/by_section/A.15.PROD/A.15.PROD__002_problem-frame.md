@@ -6,12 +6,12 @@ section_id: "A.15.PROD:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:1 — Problem Frame"
-line_start: 37422
-line_end: 37465
+line_start: 38283
+line_end: 38326
 dependencies:
   - "A.1"
   - "A.10"
@@ -37,7 +37,7 @@ keywords:
 
 ### A.15.PROD:1 - Problem Frame
 
-**Use this when.** You **SHOULD** separate the claims behind “made”, “assembled”, “grew”, “generated” or “finished” when the distinction affects a decision. Look especially for concurrent or nested work, a product identifiable before work ends, or a report of acceptance being used to date completion.
+**Use this when.** You **SHOULD** separate the claims behind “made”, “assembled”, “grew”, “generated” or “finished” when the distinction could change the answer, its grounds or a decision. Look especially for concurrent or nested work, a product identifiable before work ends, or a report of acceptance being used to date completion.
 
 **EntityOfConcern by selected branch.** Production wording is the umbrella. A production-work-participation claim concerns `currentWork`; an entity-inception claim concerns `producedEntity` after inception. Completion needs two claims when Work closure is asserted: the state-satisfaction claim concerns `completionSubject`, while the production-work-completion claim concerns `productionWork` and cites the separate closure governor.
 
@@ -47,7 +47,7 @@ Keep each in its own C.2.1 episteme when persisted; never manufacture a union co
 
 **Viewpoint.** You **SHOULD** identify the `EntityOfConcern` for each answer you need and stop once you can give that answer or explain what prevents it.
 
-**First useful move.** You **SHOULD** ask what the next decision depends on.
+**First useful move.** You **SHOULD** ask what needs establishing and what any further decision depends on.
 
 1. Is this dated Work the whole production Work for this use, or a declared proper part of it?
 2. Under the applicable identity rule, when did this entity first exist? If the recipient also asks which Work brought it into existence, establish how that Work changed the conditions in the rule.

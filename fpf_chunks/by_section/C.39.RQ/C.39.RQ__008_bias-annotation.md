@@ -6,12 +6,12 @@ section_id: "C.39.RQ:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__008_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:6 — Bias-Annotation"
-line_start: 100682
-line_end: 100692
+line_start: 101632
+line_end: 101642
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -25,7 +25,7 @@ keywords:
 
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
-| universal-checklist bias | One source model becomes the criterion set for every situation. | Use source models as prompts and build only decision-changing situated rows. |
+| universal-checklist bias | One source model becomes the criterion set for every situation. | Use source models as prompts. Keep the criteria needed for the finding or decision and any required checks. |
 | candidate-shaped criteria | A familiar step becomes a condition for every alternative. | State the contribution or protection needed. Could a different design provide it or remove the need for it? Which rule, if any, calls for the step itself? |
 | description-reification bias | Goal, rationale, framing, or mindset text becomes a world-side Method part or capability fact. | Place each answer with the description, account, capability, or cultural subject it concerns. |
 | capability-assignment-authority collapse | A capable System is assumed assigned and authorized, or an authority holder is assumed capable and assigned. | Record capability, responsibility, access, assignment, permission, authority, performed Work, and decision result separately. |

@@ -6,12 +6,12 @@ section_id: "C.41.TF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:1 — Problem frame"
-line_start: 107387
-line_end: 107394
+line_start: 108337
+line_end: 108344
 dependencies:
   - "C.37"
   - "C.41"

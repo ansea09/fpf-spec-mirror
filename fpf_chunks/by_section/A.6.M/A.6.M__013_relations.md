@@ -6,12 +6,12 @@ section_id: "A.6.M:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:12 — Relations"
-line_start: 26857
-line_end: 26879
+line_start: 27607
+line_end: 27629
 dependencies:
   - "A.10"
   - "A.20"
@@ -50,7 +50,7 @@ keywords:
 | --- | --- |
 | `A.6.P` | A.6.M is an RPR specialization for module-interface claim and interface-specification language; its record forms do not create a direct relation occurrence. |
 | `A.6.RSIR` | Bare interface-like wording is recovered before A.6.M is applied; A.6.M governs only recovered module-interface claim content, interface specification, platform grammar, substitutability policy, change policy, or open-architecture slice. |
-| `A.6.RCD` and `A.6.REL` | A needed reusable direct module relation requires its subject pattern and A.6.RCD for participants, obtaining, applicability, recurrence, and identity. A.6.REL applies after admission when the receiving use needs explicit identity for an obtaining occurrence. |
+| `A.6.RCD` and `A.6.REL` | A needed reusable direct module relation requires its subject pattern and A.6.RCD for participants, obtaining, applicability, recurrence, and identity. After admission, A.6.REL §4.2 applies that rule to counts and the identification of particular occurrences. |
 | `C.2.1`, `A.2.6`, and `A.22` | Govern the `ModuleInterfaceClaim` episteme, the separate `InterfaceSpecification` episteme, effective reference scheme, ClaimScope, and any independently selected dependency or model-use structure. None creates a module relation. |
 | `C.30.STRAT` | Recovers stratification and architecture-operation source labels before A.6.M governs only recovered module-interface relation cases. |
 | `E.16` | Governs autonomy-budget, autonomous operation, independent acting, unsupervised decision or action, and freedom-of-action claims when those description or view uses are being made; A.6.M keeps only the module-interface relation, boundary, interface specification, and substitution or change-policy slice. |
@@ -64,6 +64,6 @@ keywords:
 | `E.18` and `C.30.TFS-REL` | E.18 transformation-flow relations, path slices, crossings, and flow valuations are not interface specifications. |
 | `C.31` | Modularity and reusable-structure characteristics are governed by C.31 after relation repair when characteristic or measurement use is being made. |
 | `C.31.RSA` | Reusable-structure accounting is governed by C.31.RSA when reusable loci, bespoke residue, or report-only share claims are being made. |
-| `A.17`, `A.18`, `C.16`, `C.16.P`, and `A.19.CPM` | Use A.17 for the Characteristic, A.18 for scale-operation legality, C.16 for measurement, C.16.P while measurement wording is ambiguous, and A.19.CPM for comparison. An evidence stub remains an optional locator into A.10/G.6 provenance. |
+| `A.17`, `A.18`, `C.16`, `C.16.P`, and `A.19.CPM` | Use A.17 for the Characteristic, A.18 for scale-operation legality, C.16 for measurement, C.16.P while measurement wording is ambiguous, and A.19.CPM for comparing admitted profiles. An evidence stub remains an optional locator into A.10/G.6 provenance. |
 | `A.10`, `B.3`, `A.20`, `A.21`, `C.28`, `E.20`, `G.5`, `C.11` | Evidence, assurance, gates, causal use, mechanism suites, set-return selection, and local decisions use their subject patterns; they are not A.6.M claims. |
 

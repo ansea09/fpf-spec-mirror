@@ -6,12 +6,12 @@ section_id: "E.11.PUR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUR/E.11.PUR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
   - "E.11.PUR:4 — Solution"
-line_start: 127439
-line_end: 127679
+line_start: 128389
+line_end: 128629
 dependencies:
   - "A.10"
   - "A.15"
@@ -233,16 +233,16 @@ A changed closure can change readiness without changing the prospective dependen
 3. Inspect all five fit aspects. In ordinary use, keep them in one compact rationale. Under `relianceBearing`, materialize five separate findings and one applicability finding.
 4. Establish the aggregate applicability under `4.1`. A known `misfit` ends the applicability inquiry for that candidate under the inspected conditions.
 
-   If the aggregate is `insufficientBasis`, obtain missing information only when an attainable answer can change a worthwhile continuation; otherwise return the missing-basis boundary.
+   If the aggregate is `insufficientBasis`, make any required checks. For further inquiry, weigh what an attainable answer could add to the finding, its grounds or the decision against the full cost. State what remains unresolved.
 
    State the aggregate separately when the current question needs it. If step 5 supports a recommendation, include it there; when a reliance-bearing applicability finding exists, the two result values agree.
-5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the receiving decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
+5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the required finding or decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
 6. Check whether each contribution is available or still to be obtained.
 7. Establish the ordering the receiving work needs under §4.4. When the commission concerns a combined result, use the rationale to explain how the contributions fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
 
    For prerequisiteResult, name exact required content, the selected supplier-use basis and its expectation.
 
-   Assess readiness separately from precedence. When a continuation depends on a prerequisite result, check whether an actual result and its basis satisfy the receiving conditions. Reuse an adequate earlier result before requiring another use.
+   Assess readiness separately from precedence. When a continuation depends on a prerequisite result, check whether an actual result and its basis satisfy the receiving conditions. Reuse an adequate earlier result where it suffices. Check separately any fresh or independent work owed (§4.2.1).
 8. Return the applicability judgement, recommendation, reused result or coordination to its intended recipient in a form that recipient can use. When that is what the recipient asked for, the work can finish here. If a wider commission remains, apply the result in that work and obtain the remaining contributions. When a premise is missing, distinguish the work it prevents from work that can proceed.
 
    If proceeding without a new use serves best, existing obligations remain in force. A separate refusal document is unnecessary.

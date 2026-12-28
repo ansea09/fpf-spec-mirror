@@ -6,12 +6,12 @@ section_id: "B.2.P:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:0 — Use This When"
-line_start: 48470
-line_end: 48494
+line_start: 49414
+line_end: 49438
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ Use this pattern when wording such as `emergence`, `emergent`, `synergy`, `highe
 
 **First useful move.** Recover what the wording is offered to establish and what the recipient needs to do with it. Write the claim in terms of its subject, the change or relation at issue, and the conditions under which it would hold. One phrase may join several claims. Preserve the connection between them when the recipient needs it.
 
-B.2.P is selected only when the source wording hides one of these recurring questions:
+Does the wording leave it unclear whether people did the work together, could succeed only together or did better together (§4.1)? Other questions it can hide include the following.
 
 - Is this a B.2 whole-reidentification claim?
 - Is the candidate new whole a system or episteme, or do capability and functioning facts make whole reidentification necessary?

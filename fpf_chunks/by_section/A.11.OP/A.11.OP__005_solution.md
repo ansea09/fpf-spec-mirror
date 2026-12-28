@@ -6,12 +6,12 @@ section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 31520
-line_end: 31593
+line_start: 32270
+line_end: 32343
 dependencies:
   - "A.10"
   - "A.11"
@@ -76,7 +76,7 @@ If the step makes no contribution even with the other omissions allowed, leave i
 
 To judge whether a consequence is *materially plausible*, establish how omission could produce that consequence in this work. Assess the evidence by the standards of the practice involved. A rare outcome can matter if its consequences change which risks the participants can accept. For a proposed inquiry, ask what use would change with the finding, however much information the inquiry might collect.
 
-A step may contribute in several ways. If one contribution is uncertain, say which decision or use is in doubt and what evidence is missing. Keep the conclusions supported by the other contributions. Consider an experiment only when a finding you can obtain could improve the decision enough to justify the full cost (§4.2).
+A step may contribute in several ways. If one contribution is uncertain, say which decision or use is in doubt and what evidence is missing. Keep the conclusions supported by the other contributions. For an optional experiment, weigh what it could add to the finding or decision against its full cost (§4.2). Check any duty to perform the experiment separately (§4.4).
 
 #### A.11.OP:4.4 - Return authority and claims to their direct owners
 

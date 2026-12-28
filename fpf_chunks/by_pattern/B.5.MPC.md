@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MPC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
-line_start: 52031
-line_end: 52558
+line_start: 52975
+line_end: 53502
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -115,11 +115,11 @@ Derive the mathematical constraints from the physical rules. For each step ident
 
 Try to defeat the interpretation. Find two permitted histories that yield the same representation but require different answers. If you find them, no calculation on that representation alone can distinguish the answers. If you can choose the measurement, [work out when and where the histories are still distinguishable](https://fpf.tools/B.5.MPC.R:4.3). A reading sufficient for the old purpose can [come too late for the new one](https://fpf.tools/C.40.CD:5.3). Retain the missing difference, restrict the cases or derive a weaker consequence. For a choice among several acceptable actions, test the whole group below.
 
-**How much must the instrument distinguish?** Start at the point of choice. What can we send or set there? For each command derive the physical conditions in which we can execute it and every allowed execution meets the requirement. For each reading recover all conditions that could have produced it ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). Include what the target itself tells you and any changes before the command takes effect. Keep the commands that work throughout that group. One suffices if we can prescribe the command. If the operator may choose its form, [preserve that choice](https://fpf.tools/B.5.MPC.IC:4.2). Without a common command, each choice on that information can fail in some compatible situation. Checking pairs alone can miss this obstruction when different pairs rely on different commands.
+**How much must the instrument distinguish?** Start at the point of choice. What can we send or set there? For each command derive the physical conditions in which we can execute it and every allowed execution meets the requirement. For each reading recover all conditions that could have produced it ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). Include what the target itself tells you and any changes before the command takes effect. If none of the allowed conditions fits an actual reading, check the report and the assumptions before choosing. For each nonempty group keep the commands that work throughout it. One suffices if we can prescribe the command. If the operator may choose its form, [preserve that choice](https://fpf.tools/B.5.MPC.IC:4.2). Without a common command, each choice on that information can fail in some compatible situation. Checking pairs alone can miss this obstruction when different pairs rely on different commands.
 
 **Where did we lose the choice?** Work forward from the conditions in the model. If even a known condition admits no command, revisit the physical means and the requirement. Otherwise group the conditions successively by what the instrument reports, what the computation retains and what the operator can use by the deadline. Include any other information actually available at each choice. Locate a group with no common command at the point of choice. Trace its alternatives back to where the distinction was lost and could still have been retained. A new display of the same insufficient reading cannot restore the missing fact. If the computation merged distinguishable inputs, change its state or update rule (CMP.16 §4.2). If it kept the distinction, follow the operator’s reading and access to it (NOT.1 §4.3, NOT.7 §4.2). If an early signal can guide another measurement but will disappear, [design the question and the later reading together](https://fpf.tools/A.6.3.RT.OE:4.5).
 
-**Must we choose the form of command before the reading?** One form can work for some readings and another for the rest, yet neither may work throughout. [Work out what to report](https://fpf.tools/B.5.MPC.IC:4.3) from the decisions still open. If the sender must report before learning the target, each signal has to support a [rule for acting on the later information](https://fpf.tools/C.39:4.3.4.13). Which moves must it serve? Use the [interval construction and display test](https://fpf.tools/B.5.MPC.IC:4.5) when one measured parameter sets the range of each command (§5.1).
+**Must we choose the form of command before the reading?** One form can work for some readings and another for the rest, yet neither may work throughout. [Work out what to report](https://fpf.tools/B.5.MPC.IC:4.3) from the decisions still open. If the sender must report before learning the target, each signal has to support a [rule for acting on the later information](https://fpf.tools/C.39:4.3.4.13). Which moves must it serve? Use the [interval construction and display test](https://fpf.tools/B.5.MPC.IC:4.5) when each command for a target works on one closed interval of a measured parameter. Check the targets, readings and other conditions there (§5.1).
 
 **Can we turn the question round?** Keep the interpreted relations. Identify what the new question supplies and what it asks for. Release a former given only if it can now vary. Impose the new requirement and retain all simultaneous solutions within the physical and computational limits. Read off the possible values of the new unknown. Substituting them back checks a proposed solution. To exclude other values, show why every admissible solution must obey the restrictions you used.
 
@@ -219,7 +219,7 @@ For a remaining uncertainty, find alternatives consistent with what is known tha
 
 Distinguish the consequence of an obstruction. A mathematical contradiction blocks a construction under its stated premises. A physical restriction blocks an intervention under the applicable laws. An expensive computation can remain mathematically possible while unavailable within the resources of this use. Their repairs can require different questions, arrangements or Methods.
 
-Stop when the supported result answers the intended use. When development is the purpose, work one consequential variation far enough to reveal a new construction, obstruction or missing operation. Explain which additional action or longer inquiry it could enable. Can the result [suggest another problem worth solving](https://fpf.tools/C.40.CD:4.2)? Use B.5 §4.4, C.39 and C.40 to develop the question and the means of answering it. Weigh the gain against the cost of continuing.
+Stop the inquiry when the supported result answers the intended question. Carry out any demonstration, test or execution still required. When development is the purpose, work one consequential variation far enough to reveal a new construction, obstruction or missing operation. Explain which additional action or longer inquiry it could enable. Can the result [suggest another problem worth solving](https://fpf.tools/C.40.CD:4.2)? Use B.5 §4.4, C.39 and C.40 to develop the question and the means of answering it. Weigh the gain against the cost of continuing.
 
 #### B.5.MPC:4.8 - Divide work by the result each contributor must supply
 
@@ -246,7 +246,7 @@ First construct the relation from the participants. One wheel revolution rolls t
 ~~~text
 wheel revolutions = N / (1,000 × 10)
 s = [N / (1,000 × 10)] × 2π × 0.05 m
-distance per motor increment = 0.0000314159265359 m
+distance per motor increment ≈ 0.0000314159265359 m
 ~~~
 
 The factors identify wheel and motor revolutions and the unit of the command. Compare remaining still with rolling through one full turn of the wheel. The final wheel orientations agree modulo one turn, but the travel differs by one circumference. The accumulated count N retains that distinction.
@@ -255,7 +255,7 @@ Invert this relation for the target displacement:
 
 ~~~text
 N_ideal = 1 m / (2π × 0.05 m) × 10 × 1,000
-        = 31,830.9886183791 motor increments
+        ≈ 31,830.9886183791 motor increments
 N_command = nearest integer to N_ideal = 31,831
 ~~~
 
@@ -267,11 +267,11 @@ Read the completed command back through the physical model:
 
 ~~~text
 s_command = 31,831 / 10,000 × 2π × 0.05 m
-          = 1.00000035756417 m
+          ≈ 1.00000035756417 m
 
 maximum error from rounding to the nearest increment
           = 0.5 / 10,000 × 2π × 0.05 m
-          = 0.0000157079632679 m
+          ≈ 0.0000157079632679 m
 ~~~
 
 No whole count gives exactly 1 m in this model. Compare the nearest command’s overshoot of about 0.358 μm with the allowed error. The half-increment bound covers rounding alone. Slip, radius error and incomplete execution can change actual travel. Motor counts alone cannot distinguish rolling from slip. Measuring travel needs a relation to position. The largest single positive command here represents about 1.0294056648 m. If even the smallest acceptable distance exceeds that, justify combining commands or change the realization.
@@ -390,11 +390,11 @@ Work two entries followed by one exit:
 | Visitor A leaves | 1 | 0 | 1 | 1 | 1 |
 | Return card A | 2 | 0 | 1 | 0 | 1 |
 
-Counting free cards gives an upper bound on occupancy during handover and return. It gives the occupancy when R = E = 0. That distinction changes what an observer may infer from the same stock. The admission rule can preserve the bound without an exact instantaneous occupancy readout.
+Subtracting the free count from three bounds occupancy from above during handover and return. It gives the exact occupancy when R = E = 0. That distinction changes what an observer may infer from the same stock. The admission rule can preserve the bound without an exact instantaneous occupancy readout.
 
-Connect the abstract transition rule to the physical means. Exclusive possession realizes consumption of a free token. Carrying it through entry preserves the visitor association. Returning it only after exit prevents its use for a fourth visitor while the first three remain inside. If a visitor passes their card to someone outside while staying inside, the allowed-transition premise fails: the reused card no longer represents one occupied or reserved place. The attendant needs to know that a free card is available and be able to give it to just one visitor. The person counting free cards need not have authority to admit anyone.
+Connect the abstract transition rule to the physical means. Exclusive possession realizes consumption of a free token. Carrying it through entry preserves the visitor association. Once the visitor enters, returning the card only after exit prevents its use for a fourth visitor while the first three remain inside. If a visitor passes their card to someone outside while staying inside, the allowed-transition premise fails: the reused card no longer represents one occupied or reserved place. The attendant needs to know that a free card is available and be able to give it to just one visitor. The person counting free cards need not have authority to admit anyone.
 
-A second entrance needs access to the same total stock. A copied stock of three additional accepted cards permits six simultaneous admissions, even if both attendants follow their local rule correctly. A shared pool of the original three cards preserves the common bound.
+For two entrances keep the total stock of accepted cards at three. A copied stock of three additional accepted cards permits six simultaneous admissions, even if both attendants follow their local rule correctly. A shared pool of the original three cards preserves the common bound.
 
 Partitioning those cards, for example two at one entrance and one at the other, also preserves it. The partition can make a visitor wait at one entrance while a card is free at the other; redistribution then needs a transfer of an existing free card.
 
@@ -441,7 +441,7 @@ A short sufficient calculation can satisfy these questions without separate reco
 | Repair the drawing while leaving the arrangement unchanged | An odd-cycle edge is deleted from the contact graph but the gears remain meshed. | Change the contact or revise the contact rule with its physical basis, then reconstruct the graph consequence. |
 | Count reservations as occupants | Three cards outside the free pool are reported as three visitors inside during handover. | Retain Reserved and Awaiting-return states, or report the resulting occupancy bound. |
 | Preserve local rules while duplicating a shared resource | Each entrance has its own three-card stock and both are used for one room. | Use one total stock or a partition of it; transfer existing free cards when balancing entrances. |
-| Traverse every contribution before using a sufficient result | A proof excludes a design, yet simulation and implementation continue as compulsory stages. | Return the proved physical obstruction under its assumptions and choose a revised design question. |
+| Traverse every contribution before using a sufficient result | A proof excludes a design, yet simulation and implementation continue as compulsory stages. | Return the proved physical obstruction under its assumptions. Revise the design question if the work calls for another option. |
 | Ask a contributor for an unexplained answer | The receiver gets a count, proof or program whose needed meaning cannot be recovered. | Request the interpretation, decisive argument or operating condition required by the next use. |
 
 ### B.5.MPC:9 - Consequences
@@ -494,7 +494,7 @@ A second alternative is to make one formal language carry the whole inquiry. Thi
 
 Levenchuk's [2012 robotics account](https://ailev.livejournal.com/1034484.html) describes difficulty combining familiar speed calculations, several distance quantities, program expressions and physical timing. It motivates changing the question while retaining the interpreted relations in :4.3, and examining the timing of observation and execution in :4.5. To design the measurement, recover what the controller must distinguish before it chooses a command (§4.3).
 
-AI can reduce the cost of obtaining a calculation, candidate proof or explanation while leaving the choice and interpretation of the receiving question open. Klowden and Tao discuss the difference between a formally checked statement, its intended meaning and the understanding that enables further use. Section :4.8 turns that distinction into a contribution question: who can recover the decisive connection and adapt it when the premise changes? This is a capability to arrange, not an assertion that every participant must reproduce every proof. See [*Mathematical Methods and Human Thought in the Age of AI*, 2026, §4](https://arxiv.org/html/2603.26524v1).
+AI can reduce the cost of obtaining a calculation, candidate proof or explanation while leaving the choice and interpretation of the receiving question open. Klowden and Tao’s distinction (§11) prompts the question in §4.8. Who can recover the decisive connection and adapt it when the premise changes? This is a capability to arrange, not an assertion that every participant must reproduce every proof. See [*Mathematical Methods and Human Thought in the Age of AI*, 2026, §4](https://arxiv.org/html/2603.26524v1).
 
 #### B.5.MPC:10.4 - Why a sufficient answer can also open a better question
 
@@ -557,7 +557,7 @@ The source-supported distinctions remain useful even when their historical origi
 | **Uses A.6.1 for realization semantics** | Keeps a declared operation, its realization relation and the performance of a Method distinguishable when those claims matter to the executing arrangement. |
 | **Uses A.15.9 for a needed contribution from another practice** | Helps obtain the result, explanation or formulation that the next operation needs, with its receiving use made explicit. |
 | **Coordinates with C.39, C.39.INV and C.40** | Constructs a rule for a later choice, finds a missing operation from its required effect and develops the repertoire when a useful new construction becomes possible. |
-| **Uses C.11.DUA for a decision about further effort** | Compares whether additional calculation, observation, explanation or checking can change the receiving action enough to justify its cost. |
+| **Uses C.11.DUA for a decision about further effort** | Compares whether additional calculation, observation, explanation or checking could improve the answer, its grounds or the action enough to justify the full cost. Keep any required check. |
 | **Uses B.3 and B.3.3 for stronger assurance questions** | Qualifies evidence and assurance for the claim and use when a conditional consequence or ordinary construction no longer suffices. |
 
 ### B.5.MPC:End

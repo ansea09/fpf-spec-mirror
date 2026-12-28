@@ -6,12 +6,12 @@ section_id: "B.5.RA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:12 — Relations"
-line_start: 53642
-line_end: 53651
+line_start: 54588
+line_end: 54597
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -29,7 +29,7 @@ keywords:
 - **B.5.RC:** obtains an auxiliary construction that a decisive transition requires.
 - **B.5.MPC:** connects arguments and constructions across physical, mathematical and computational contributions.
 - **B.3 and B.3.3:** govern confidence and assurance questions when the intended reliance requires them.
-- **C.11.DUA:** selects additional checking and information for the decision at hand.
+- **C.11.DUA:** weighs additional inquiry against the grounds needed for the answer or decision.
 - **C.2.8 and C.37:** characterize recipient-accessible structure and support selection of representations.
 
 

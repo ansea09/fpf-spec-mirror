@@ -6,12 +6,12 @@ section_id: "C.43:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:12 — Relations"
-line_start: 109567
-line_end: 109580
+line_start: 110517
+line_end: 110530
 dependencies:
   - "A.12"
   - "C.11"

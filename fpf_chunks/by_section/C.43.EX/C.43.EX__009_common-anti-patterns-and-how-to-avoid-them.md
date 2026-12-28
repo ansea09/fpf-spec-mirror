@@ -6,12 +6,12 @@ section_id: "C.43.EX:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 109737
-line_end: 109744
+line_start: 110687
+line_end: 110694
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

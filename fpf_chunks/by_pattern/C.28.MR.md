@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.MR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
-line_start: 76833
-line_end: 77031
+line_start: 77783
+line_end: 77981
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -50,7 +50,7 @@ Observing a value tells us about the mechanisms in operation. Imposing that valu
 
 ### C.28.MR:4 - Solution
 
-**Choose the intervention and question → recover the mechanisms and input law → replace the selected mechanisms → solve the affected relations → obtain the requested consequence → return its interpretation and useful limit.**
+**Choose the intervention and question → recover the mechanisms and the input conditions the answer needs → replace the selected mechanisms → solve the affected relations → obtain the requested consequence → return its interpretation and useful limit.**
 
 *Which rule would the action change, and for how long? What would still act in the same way? What would it act on now? Which differences must we carry through to the answer?* A few equations can carry the complete result.
 
@@ -62,7 +62,7 @@ Does the question need one value, a comparison with another intervention or a co
 
 #### C.28.MR:4.2 - Recover the model that gives the replacement meaning
 
-Write or recover each relevant mechanism in a form such as `X_i = f_i(parents, U)`. The function tells how the modeled quantity is determined by other modeled quantities and by U, the inputs left outside these mechanisms. Recover their domains and the joint distribution of U, or their given values for a deterministic calculation.
+Write or recover each relevant mechanism in a form such as `X_i = f_i(parents, U)`. The function tells how the modeled quantity is determined by other modeled quantities and by U, the inputs left outside these mechanisms. Recover their domains and what the question requires about U. Use given inputs, a joint law or constraints on the possible inputs or laws. A bound may hold for all of them (§4.5).
 
 **Which equation would the action replace?** Trace what receives the instruction and how it produces its output. Which influence would the action remove, which would it introduce, and what would still respond to the new output? Solving a relation for a different variable preserves the relation wherever the transformation is reversible. It cannot establish which mechanism determines that variable. Recover how the subject of the model works (§5.2).
 
@@ -98,7 +98,7 @@ Let `Y_g(u)` be the queried output obtained with replacement g and input u. For 
 
 `E[Y_g] = sum_u p(u) Y_g(u).`
 
-For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the choice. Separate computation or sampling error from uncertainty about model and parameters.
+For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the requested result and any choice it informs. Separate computation or sampling error from uncertainty about model and parameters.
 
 **Could the difference be better determined than either outcome?** When several accounts still fit, derive the two consequences **within each account**. Keep every shared mechanism, input condition and parameter fixed across the comparison unless the intervention changes it. If either calculation leaves several solutions, establish which pairings the question and model permit. Form the contrast for each permitted pairing before bounding it across accounts.
 
@@ -160,7 +160,7 @@ If the requested result is only Y under the intervention, return one. If the req
 
 ### C.28.MR:6 - Bias-Annotation
 
-Small equation examples favor deterministic reasoning and can hide shared disturbances, partial observation and delayed effects. Carry the joint input law and intervention horizon into stochastic or dynamic applications. The directness of a software assignment can also bias the modeler toward treating any variable as independently controllable. Recover the physical or organizational mechanism that would implement the proposed change.
+Small equation examples favor deterministic reasoning and can hide shared disturbances, partial observation and delayed effects. Carry the relevant input conditions, including any dependence, and the intervention horizon into stochastic or dynamic applications. The directness of a software assignment can also bias the modeler toward treating any variable as independently controllable. Recover the physical or organizational mechanism that would implement the proposed change.
 
 The examples illustrate derivation under supplied assumptions. They do not estimate how often those assumptions hold in another practice. A user can retain a useful conditional result while investigating a particular assumption that matters to its application.
 

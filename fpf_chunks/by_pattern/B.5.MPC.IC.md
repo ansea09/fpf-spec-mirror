@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MPC.IC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
-line_start: 52809
-line_end: 53023
+line_start: 53753
+line_end: 53967
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -31,7 +31,7 @@ keywords:
 
 Use this when **what to measure depends on how you can give the order**. You know the physical effect you need, but the same indication may call for different settings. Before asking for a better instrument, find out which orders you could carry out on the information you can already get.
 
-Take two situations that give the operator the same reading. What would each command actually do in each situation? If one command works in both, try it on the rest of the situations that could give that reading. If the operator must still be free to use either form of command, find a working setting for each form.
+Take two situations that give the operator the same reading. What would each command do in each situation? For a guarantee, check the whole group the operator cannot tell apart in time. A working command for each pair need not give one for all. Keep the commands that work in both situations and check which of them also work in every remaining one. If the operator must still be free to use either form of command, find a working setting for each form.
 
 The result is a choice of observation, report and rule for acting on it, with the conditions under which they secure the effect. You may instead find which cases the present instrument must distinguish but cannot, or which demand on the equipment to change. The operator can be a person or a controller. You need a physical account of how the equipment works and enough arithmetic to follow the settings back to their effects.
 
@@ -62,7 +62,7 @@ For each situation work back from the required effect through the physical opera
 
 #### B.5.MPC.IC:4.2 - Decide when the form of command may change
 
-Take the situations that the operator could still face on **one and the same information**, including what the operator knows about the job. Within each form of command keep the settings that work throughout this group. Compare what remains for different groups.
+For a guarantee, take the situations that the operator could still face on **one and the same information**, including what the operator knows about the job. Within each form of command keep the settings that work throughout this group. Compare what remains for different groups.
 
 * **Fix the form before the report.** Keep a form only if it leaves a setting in every group still possible when we commit. We may use different settings on different reports.
 * **Choose the form on receipt.** In each group select a form with a working setting there. The form can vary from group to group.
@@ -124,7 +124,7 @@ Make a table with one row for each possible `X` and one column for each possible
 * **Let the signal select the form.** Cover the marks with as few rows and columns together as possible. Each signal can direct one target or one increment and so can cover at most one such line. Conversely give each selected line a signal and send either one where two cross.
 * **Leave both forms to the operator.** The signal must supply both the row and the column. A separate signal for each occupied cell is necessary and sufficient.
 
-For the middle choice try a row or a column through any uncovered mark and continue as in §4.3. Marked cells in distinct rows **and** distinct columns require different signals. If you find as many such cells as lines in your cover, you have proved the minimum. For a large table use [bipartite matching](https://math.mit.edu/~goemans/18433S07/matching-notes.pdf#page=2). A mark joins a row to a column. A matching selects marks with neither end in common. By Kőnig’s theorem a maximum matching has as many marks as a minimum cover has lines. The linked construction gives lines meeting **all** marks, including those outside the matching. Compare the three choices on the same observations in §5.1.
+For the middle choice try a row or a column through any uncovered mark and continue as in §4.3. Marked cells in distinct rows **and** distinct columns require different signals. If you find as many such cells as lines in your cover, you have proved the minimum. For a large table use [bipartite matching](https://math.mit.edu/~goemans/18433S07/matching-notes.pdf#page=2). A mark joins a row to a column. A matching selects marks with neither end in common. By Kőnig’s theorem a maximum matching has as many marks as a minimum cover has lines. Given a maximum matching, start from the unmatched rows. Follow marks outside the matching from rows to columns and matched marks back to rows until no further line is reached. Take all unreached rows and reached columns. Every mark from a reached row leads to a reached column. For a matched row, its matched column is the one from which we reached it. Each reached column brings its matched row with it if it has one. A reached unmatched column would give a path on which swapping matched and unmatched marks increases the matching. Thus each selected line meets a different matched mark and all marks are covered. Compare the three choices on the same observations in §5.1.
 
 **What can the sender establish?** A later movement can be unknown even to the person at the instrument. Group the cells by the readings that could actually reach the sender. Still assume the operator has only the signal to go on. For each reading crossing rows, a position setting is out. If it crosses columns too, no command works. If it lies in one column but crosses rows, we have to take that column. Likewise take each forced row. For the middle choice, cover the remaining single cells that still need an instruction. This works because every reading spanning several cells has already forced its only line. For a nonzero tolerance a command can serve several rows or columns. Use the intervals in §4.4 and cover readings with the instructions they actually admit.
 
@@ -134,7 +134,7 @@ A calibration service can measure the effect of one step before learning which m
 
 Suppose the service knows the exact value of one parameter on a bounded closed range, every target is possible throughout and each usable command works on a single closed interval for its target. Take finite lists of targets and commands. A rule covers the intersection of its commands’ intervals. To minimize the number of reliable signals, cover the range with as few such intervals as possible. Any successful scheme covers it. Conversely the reporter can send the signal for any selected interval containing the parameter.
 
-Start at the left end. Among intervals containing it, choose one reaching furthest right. Continue from the end reached until the range is covered. Replacing a shorter extension by this one preserves everything still needed to its right ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). With finitely many closed intervals, reaching further without a gap requires an interval containing the end reached. If none covers the start or none extends a still incomplete cover, the guarantee fails. If the commands can be chosen independently, take the furthest reach from that point for each target. The shortest of those reaches is both attainable and the limit for a single signal. If choices constrain one another, compare only feasible combinations. [B.5.MPC §5.1](https://fpf.tools/B.5.MPC:5.1) works through the cover and the display test.
+Start at the left end. Among intervals containing it, choose one reaching furthest right. Continue from the end reached until the range is covered. Replacing a shorter extension by this one preserves everything still needed to its right ([C.29.1 §4.4.2, “How few records suffice?”](https://fpf.tools/C.29.1:4.4.2)). With finitely many closed intervals, reaching further without a gap requires an interval containing the end reached. If none covers the start or none extends a still incomplete cover, the guarantee fails. If the commands can be chosen independently, take the furthest reach from that point for each target. The shortest of those reaches is both attainable and the limit for a single signal. If choices constrain one another, compare only feasible combinations. [B.5.MPC §5.1](https://fpf.tools/B.5.MPC:5.1) works through the cover and the display test.
 
 **Can the instrument make the switch?** Suppose the selected rules cover successive closed intervals, and two neighbours overlap on `[L,R]`. If every reading error from `−e` to `e` is possible, which true values can give a reading at the switch `t`? For an interior switch with the full error range, the values run from `t − e` to `t + e`. Readings on either side can come arbitrarily close to the same extremes. Both rules must cover that whole interval. Hence `L + e ≤ t ≤ R − e`. Either rule works at the switch. For a rounded display put an actual boundary there. Choose the boundaries together in order. Near a range limit or with restricted errors, use the actual compatible values for each reading. Failure to place the switches rules out that arrangement. To exclude every choice based on the display and target, find a displayed value and target for which no command works throughout.
 
@@ -172,7 +172,7 @@ A report of the current position alone can fail. Reading 2 can mean the end of t
 * **Let the signal determine the mode.** Send “set 10” for the first preparation and “add 10” for the second. Either works in their common cell. The two cells giving current position 2 have neither row nor column in common, so one signal cannot suffice. The technician need only report the preparation.
 * **Leave both modes open to the operator.** All five cells give different pairs of settings. The technician can identify the cell from the preparation and the reading. Send its index.
 
-Suppose the technician knows only the preparation. Two signals still solve the middle job. No increase in the number of signals will let the operator demand either mode: the technician would have to supply three different increments on the same information in the first preparation, or three different targets in the second.
+Suppose the technician knows only the preparation and the operator still gets only the signal. Two signals still solve the middle job. No increase in the number of signals will let the operator demand either mode: the technician would have to supply three different increments on the same information in the first preparation, or three different targets in the second.
 
 **Would one signal suffice for a less exact move?** Keep the two preparations. The operator still gets only the agreed signal. Allow nine to eleven divisions, inclusive, and let the signal specify the mode and setting. Setting 11 gives a move of 11, 10 or 9 as the original position on the current scale runs from 0 to 2. One signal suffices. It cannot give a positive margin: with whole divisions only a move of ten would do, and we have shown why one instruction cannot always give ten. The two signals selecting the mode restore a full division of margin, the most the tolerance allows (§4.3).
 

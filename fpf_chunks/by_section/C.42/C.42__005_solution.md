@@ -6,12 +6,12 @@ section_id: "C.42:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:4 — Solution"
-line_start: 108320
-line_end: 108506
+line_start: 109270
+line_end: 109456
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -71,7 +71,7 @@ Follow interruptions back into the work they displaced. What did the performer h
 
 Locate the condition that makes an occurrence wait. It might lack usable input, permission, a decision, an available resource or the result of another operation. Trace a consequential dependency until there is a condition someone can change or a justified limit. If the condition is shared, examine the combined demands: a proposed earlier slot is not available merely because each request separately fits it.
 
-Collect only the detail needed to distinguish the changes. An existing timestamp and a conversation with the responsible participant may settle the question. If measurement or inquiry would be substantial work, C.11.DUA compares its attainable decision contribution with its whole burden.
+Meet the requirements for observation and reporting. For the comparison itself, collect only the detail needed to distinguish the changes and establish their effects. An existing timestamp and a conversation with the responsible participant may settle the question. For optional measurement or inquiry, [compare what it can add to the finding or decision with its full burden](https://fpf.tools/C.11.DUA:4.2).
 
 #### C.42:4.3 - Diagnose the avoidable demand without calling every difficulty waste
 
@@ -199,11 +199,11 @@ Distinguish a useful result from its explanation. Observed improvement can suppo
 
 Return to the part whose grounds changed. A new use reopens the purpose comparison. Recurrent failure reopens the intervention. A change in waiting or support can alter the comparison of complete alternatives. An unhandled case reopens the supported range or the fallback. Which earlier answers still hold ([§5.1](https://fpf.tools/C.42:5.1))?
 
-Keep the change when the supported gain remains worthwhile. Restrict or replace it when only some uses remain adequate. Restore a suitable earlier way when the new one loses a needed condition. End this improvement undertaking when its useful result has been obtained or further work is not worthwhile. Review again on a change in demand, support, receiving use or evidence that could change a decision.
+Keep the change when the supported gain remains worthwhile. Restrict or replace it when only some uses remain adequate. Restore a suitable earlier way when the new one loses a needed condition. End this improvement undertaking when its useful result has been obtained or further work is not worthwhile. Review again on a change in demand, support, receiving use or evidence that could affect the finding, the choice or the grounds for relying on it.
 
 #### C.42:4.8 - Continue development without turning economy into its only purpose
 
-**Can the saving be used elsewhere?** Locate the released intervals, equipment or attention. Which commitments and recovery reserves still have to be covered? Fit the proposed work into what remains, with the people, rights and means it needs together. If the intervals are too short, find which other work can move to make a usable interval. Check the displaced obligations again. A reduction in total hours can leave every required appointment out of reach. Where interchangeable hours in one period are the only limit, compare [what remains even under the heaviest demand](https://fpf.tools/MA.2:4.2) for each plan. Otherwise check the actual occasions for use ([§5.2](https://fpf.tools/C.42:5.2)). C.40.NP develops a new opportunity from what has actually become available.
+**Can the saving be used elsewhere?** Locate the released intervals, equipment or attention. Which commitments and recovery reserves still have to be covered? Fit the proposed work into what remains, with the people, rights and means it needs together. If the intervals are too short, find which other work can move to make a usable interval. Check the displaced obligations again. A reduction in total hours can leave every required appointment out of reach. To guarantee a fixed amount of extra work when interchangeable hours in one period are the only limit and the job changes nothing else, check that its duration fits the [least time left free](https://fpf.tools/MA.2:4.2) under each plan you would rely on. Match demand to the supply available in each possible situation. For a different promise, test its actual terms. If hours cannot be exchanged freely, check the actual occasions for use ([§5.2](https://fpf.tools/C.42:5.2)). C.40.NP develops a new opportunity from what has actually become available.
 
 **Did we have to change the method to take that work?** Try the arrangements we could have used before the change, including ones we passed over. If one could have met the same commitments, the improvement may still have made the work cheaper. It did not open that possibility. [Work back from a proposed order](https://fpf.tools/MA.10:4.2.1) when you need to know what to reduce. If a lower cost changes who uses the service or how often, [recalculate the total burden](https://fpf.tools/ECO.10:4.2) before offering the time elsewhere.
 

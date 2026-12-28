@@ -6,12 +6,12 @@ section_id: "C.38:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:1 — Problem frame"
-line_start: 94671
-line_end: 94695
+line_start: 95621
+line_end: 95645
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -41,7 +41,7 @@ keywords:
 
 **What changes in practice.** Instead of comparing *buy* against *AI* or *internal* as if the labels were peer kinds, the practitioner asks how each whole way could make the same accepted result available. Duplicate labels merge, materially different ways under one label split, and omitted integration, evidence, support, capability, custody, resource, consequence, and exit burdens become visible before commitment.
 
-**When to stop.** If the receiver can already obtain the ordered result on the agreed terms and no further choice or appraisal is due under the applicable commission, show how the existing provision meets those terms and omit the proposed new work. If one authorized way suffices and no comparison is due, use the direct domain Method. A domain comparison that already answers the decision can go straight to the chooser. For a choice, follow the governing decision method. Use `C.11` when it governs selection from the complete `OptionSet`.
+**When to stop.** If the receiver can already obtain the ordered result on the agreed terms and no other way, appraisal or choice is due, show how the existing provision meets those terms and omit the proposed new work. If the job calls only for one authorized way, use the direct domain Method. A domain comparison that already answers the decision can go straight to the chooser. For a choice, follow the governing decision method. Use `C.11` when it governs selection from the complete `OptionSet`.
 
 **Use another pattern for these questions:**
 

@@ -6,12 +6,12 @@ section_id: "B.5.2.0:14"
 section_title: "Prompt package discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__016_prompt-package-discipline.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:14 — Prompt package discipline"
-line_start: 55850
-line_end: 55879
+line_start: 56796
+line_end: 56825
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -62,8 +62,8 @@ A prompt account states what is being asked and why, while leaving the answer op
 
 #### B.5.2.0:14.3 - Prompt provenance remains load-bearing
 
-The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If neither makes those grounds available to that investigator, qualify that use.
+The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If the investigator cannot obtain the necessary grounds, state what this prevents. Keep the original account distinct from what the investigator can use now.
 
 #### B.5.2.0:14.4 - Check prompt against silent promotion
-An assurance reader should watch for the common mistake where authors silently upgrade a prompt into a hypothesis merely because the prose sounds explanatory. If the text already leans on one preferred answer as settled, either rewrite it back into an open question or explicitly apply the governing pattern that carries the asserted answer.
+What conclusion would a reader take as settled? Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
 

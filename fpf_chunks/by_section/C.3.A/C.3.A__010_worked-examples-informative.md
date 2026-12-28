@@ -6,12 +6,12 @@ section_id: "C.3.A:9"
 section_title: "Worked examples (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__010_worked-examples-informative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:9 — Worked examples (informative)"
-line_start: 62543
-line_end: 62558
+line_start: 63489
+line_end: 63504
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -45,5 +45,5 @@ Plant B evaluates the candidate under its target edition. Suppose the source rul
 
 For `req-884` suppose key validation is unavailable and the other facts leave authentication open. For this admissible request the receiving judgment is `unknown` and the filter withholds it. Failure of a different necessary condition already gives `false`. Restored key support alone cannot remove that failure.
 
-**E4 — Masked clinic use.** Pin `AdultPatient@Clinic`, the base signature, candidate and slice. C.3.4 §10.3 illustrates how an age bound of 22 settles the added condition while a range permitting both 20 and 22 leaves it open. A mask name and row can identify the declarations. They cannot supply that age bound by themselves.
+**E4 — Clinic use.** Pin `ClinicAdultPatientUse-2026`, the base signature, candidate and slice. For an admissible patient with established base membership, a lower age bound of 22 settles the extra requirement. A range permitting both 20 and 22 leaves it open (C.3.4 §10.3). A name and row can identify the declarations without establishing age.
 

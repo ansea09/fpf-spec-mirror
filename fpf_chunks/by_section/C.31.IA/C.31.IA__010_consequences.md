@@ -6,12 +6,12 @@ section_id: "C.31.IA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:9 — Consequences"
-line_start: 85685
-line_end: 85688
+line_start: 86635
+line_end: 86638
 dependencies:
   - "C.31"
   - "C.32"

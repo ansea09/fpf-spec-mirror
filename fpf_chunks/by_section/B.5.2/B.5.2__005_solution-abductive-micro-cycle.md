@@ -6,12 +6,12 @@ section_id: "B.5.2:4"
 section_title: "Solution - Abductive micro-cycle"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__005_solution-abductive-micro-cycle.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:4 — Solution - Abductive micro-cycle"
-line_start: 55425
-line_end: 55506
+line_start: 56371
+line_end: 56452
 dependencies:
   - "A.10"
   - "A.16"
@@ -27,7 +27,7 @@ keywords:
 
 ### B.5.2:4 - Solution - Abductive micro-cycle
 
-Start from the question admitted under `B.5.2.0` (§4.3). Use the four steps below. Preserve enough of the comparison for another investigator to reopen it (§14.3). Abduction alone assigns no `AssuranceLevel`.
+For a check of a supplied explanation, use its implications first (§1). To generate or compare explanations, start from the question admitted under `B.5.2.0` (§4.3). Use the four steps below. Preserve enough of the comparison for another investigator to reopen it (§14.3). Abduction alone assigns no `AssuranceLevel`.
 
 #### B.5.2:4.1 - Nature of abduction in FPF
 
@@ -37,7 +37,7 @@ Abduction develops candidate explanations, models or conjectures for a declared 
 
 | Step | Core activity | Required publication outcome |
 |---|---|---|
-| **1. Frame the prompt** | State the initiating explanatory question precisely enough that the unexplained contrast, opportunity, or probe pressure is explicit. | A prompt account with its open question, species, scope and motivating grounds under `B.5.2.0`; reuse an adequate existing account. |
+| **1. Frame the prompt** | State the initiating explanatory question precisely enough that the finding, difficulty or expected effect to be explained is explicit. | A prompt account with its open question, species, scope and motivating grounds under `B.5.2.0`; reuse an adequate existing account. |
 | **2. Generate candidate hypotheses** | Develop candidates that could explain the prompt and look for serious rivals. | The candidates considered, including any limit from not identifying a serious rival. |
 | **3. Apply plausibility filters** | Compare candidates against explicit plausibility criteria. | A short rationale stating why each considered candidate remains live, is deferred or is rejected, and what comparison those grounds support. |
 | **4. Return the supported result** | Select a conjecture when the comparison warrants it; otherwise return the applicable outcome in §14.2. | A hypothesis-bearing `U.Episteme` with its prompt, selection rationale, any live rivals, supports, fragilities and allowed use when a conjecture is selected; otherwise the justified abort, defer or split outcome. |
@@ -50,7 +50,7 @@ Abduction develops candidate explanations, models or conjectures for a declared 
 
 What do even my rivals assume? Can I explain the contrast without that assumption? Could the [choice of evidence](https://fpf.tools/Library.Reference:9.3.2.2.1) account for the agreement? If so, model the observer’s choice too. Would I still expect the contrast with material selected another way? Keep a candidate when I can show what follows for the prompt. A rival strengthened by deduction, evidence or a probe may lead me to replace, narrow or reopen the prime hypothesis (§14.3).
 
-If the decision needs a deliberate search across different kinds of explanations, [choose what differences to preserve and how to generate them](https://fpf.tools/B.5.2.1:4). If the next question is what to do, [turn the competing accounts into changes you could make](https://fpf.tools/C.39:4.3). Sometimes the same change works under all of them. If no intervention comes to mind, [start with the next action you want to enable](https://fpf.tools/C.39.INV:4).
+If the inquiry needs a deliberate search across different kinds of explanations, [choose what differences to preserve and how to generate them](https://fpf.tools/B.5.2.1:4). If the next question is what to do, [turn the competing accounts into changes you could make](https://fpf.tools/C.39:4.3). Sometimes the same change works under all of them. If no intervention comes to mind, [start with the next action you want to enable](https://fpf.tools/C.39.INV:4).
 
 #### B.5.2:4.3 - Entry discipline via `U.AbductivePrompt`
 
@@ -72,9 +72,9 @@ Choose the filters for the explanatory question and intended use. Give their gro
 
 **A fixed offset.** Suppose two accounts predict known responses `f(x)` and `g(x)`, each up to an arbitrary additive constant fixed throughout a series. Each reading can err by any amount from `−e` to `e`, in any combination. A single reading fits either account. For a series subtract the predicted value at each setting from the reading. The unknown constant must lie within `e` of every residual. This is possible exactly when the extreme residuals are at most `2e` apart. Their midpoint then works. If neither account fits, reopen the assumptions.
 
-**Which settings should we request?** Choose two settings attainable in one series with the same offset and establish whether the report preserves the signed change at the assumed precision. Subtraction cancels the constant. Each predicted change allows errors up to `2e` either way. The intervals are disjoint exactly when the predictions differ by more than `4e`. Their difference is the change in `f − g`. Stop when a feasible pair clears that margin (§15.1).
+**Which settings should we request?** Choose two settings attainable in one series with the same offset and establish whether the report preserves the signed change at the assumed precision. Subtraction cancels the constant. Each predicted change allows errors up to `2e` either way. The intervals are disjoint exactly when the predictions differ by more than `4e`. Their difference is the change in `f − g`. For one guaranteed distinction, stop when a feasible pair clears that margin (§15.1).
 
-If any two settings in an explicit finite menu can be combined, keep the smallest and largest values seen and their settings in one pass. Their final spread is `D`. For a monotone difference on a closed interval use its endpoints if attainable. To exclude separation, an upper bound of `4e` on the spread suffices. A search cut short without such a bound may leave the question open.
+If any two settings in an explicit finite menu can be combined, keep the smallest and largest values seen and their settings in one pass. Their final spread is `D`. For a monotone difference on a closed interval use its endpoints if attainable. To rule out guaranteed separation, an upper bound of `4e` on the spread suffices. A search cut short without such a bound may leave the question open.
 
 If `D ≤ 4e`, add the midpoint of those extremes to `g`. These curves differ by at most `2e` everywhere. At every setting their halfway reading fits both. Even choosing each new setting from earlier readings cannot guarantee separation. For `0 < D ≤ 4e` a particular change can still fit just one account. Recalculate for a constrained offset, a different error relation or a coarser report.
 

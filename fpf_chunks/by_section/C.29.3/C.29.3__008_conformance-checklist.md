@@ -6,12 +6,12 @@ section_id: "C.29.3:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:7 — Conformance Checklist"
-line_start: 79863
-line_end: 79876
+line_start: 80813
+line_end: 80826
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -33,5 +33,5 @@ Apply the checks to the realization and use. Their answers can remain in the wor
 | CC-C29.3.4 - Interpretation | The obtainable state or indication and the relation that turns it into the result used. |
 | CC-C29.3.5 - Scope of comparison | The comparison of preparation, operation and readout has grounds for the claimed inputs or histories. A case can expose an uncertain connection. A claim about completed operation has evidence for the particular work. |
 | CC-C29.3.6 - Changed conditions | Which preparation, execution or interpretation must be reconsidered when range, timing, ordering or uncertainty changes. |
-| CC-C29.3.7 - Usable outcome | A sufficient realization or interpreted consequence, or a named incompatibility with the next repair. The strength of the claim matches its grounds. |
+| CC-C29.3.7 - Usable outcome | A sufficient realization or interpreted consequence, a demonstrated incompatibility or an open connection. State what would repair or establish the connection if needed. The strength of the claim matches its grounds. |
 

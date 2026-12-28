@@ -6,12 +6,12 @@ section_id: "C.18:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__003_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:1 — Problem Frame"
-line_start: 67493
-line_end: 67498
+line_start: 68439
+line_end: 68444
 dependencies:
   - "A.15"
   - "A.19"
@@ -45,5 +45,5 @@ keywords:
 
 Open-ended search and quality-diversity work keep leaders, promising intermediates and variants selected for coverage. A style variant alone establishes no new cultural kind (§4.5).
 
-The `EntityOfConcern` is the archive or front relation. Which variants were generated or retained? Under what descriptors, characteristic space, editions and lineage? For what further use?
+Identify the subject of the question. It can be a search, the possibilities under its rules, an archive or a front. Which variants were generated or retained? Under what descriptors, characteristic space, editions and lineage? For what further use?
 

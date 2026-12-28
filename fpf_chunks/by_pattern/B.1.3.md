@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
-line_start: 46082
-line_end: 46454
+line_start: 47026
+line_end: 47398
 dependencies:
   - "A.1"
   - "A.10"
@@ -29,6 +29,7 @@ dependencies:
   - "B.2"
   - "B.3"
   - "C.11"
+  - "C.11.DUA"
   - "C.19.2"
   - "C.2"
   - "C.2.1"
@@ -75,7 +76,7 @@ Naive aggregation of knowledge holons causes recurring failures:
 3. **Semantic drift.** Combining mismatched concepts without explicit **mappings** and their interpretation limits can change or obscure the resulting claim despite its formal appearance.
 4. **Order blindness.** Arguments with essential **dependency order** (premise ⇒ lemma ⇒ conclusion) are treated as sets; non‑commutativity is lost and results become non‑reproducible.
 5. **Semantic-context chimeras.** Combining claims whose local senses or reference schemes differ, without mappings and—when meanings cross—an F.9 Bridge plus a separately warranted bounded-use claim, corrupts claims and inflates **R**.
-6. **Category errors.** Applying a physical quantity’s addition rule to truth, or averaging ordinal formality, ignores the value’s meaning and scale. Use C.16 for admissible scale operations and B.3 for the warranted support inference.
+6. **Category errors.** Applying a physical quantity’s addition rule to truth, or averaging ordinal formality, ignores the value’s meaning and scale. Use A.18 for admissible scale operations, C.16 for measurement and B.3 for the warranted support inference.
 
 ### B.1.3:3 - Forces
 
@@ -158,7 +159,7 @@ If the knowledge fold depends on **argument order**, the internal fold uses **Γ
 
 * **IDEM (singleton identity and source-repetition discipline).** Folding a single episteme while preserving its claim content, EntityOfConcern and effective ReferenceScheme returns that same episteme. Repeating the same source or data creates no additional evidence or accidental assurance upgrade.
 * **COMM/LOC (Local commutativity / locality).** Reordering independent contributions does not change a result under its declared model. A derivation or other order-dependent argument uses **Γ_ctx**; source order does not establish statistical independence.
-* **WLNK (Weakest-link bound).** An unsupported indispensable premise limits the conclusion that needs it. A numerical minimum is appropriate only when the named quantity and dependency model justify a bottleneck or lower-bound interpretation. WLNK does not impose minimum over every cited source or every argument.
+* **WLNK (Weakest-link bound).** An unsupported indispensable premise limits the conclusion that needs it. Before using a numerical minimum, establish from the quantity and dependency model whether it gives the value, an upper bound or a lower bound. For the probabilities of necessary conditions below it gives an upper bound. WLNK does not impose minimum over every cited source or every argument.
 * **MONO (Monotonicity).** A monotonicity claim names the support change and the model under which it holds. Duplicate data, a contrary result, a changed target population, or the failure of a necessary assumption is not simply “more support”.
 
 **How likely are two conditions to hold together?** Establish probabilities `p` and `q` for the two conditions over the same population of occasions (B.3 §4.4). Every occasion on which both hold counts towards each. Their joint probability `j` therefore cannot exceed `min(p, q)`. Adding the two probabilities counts their overlap twice. Hence `p + q − j` is the probability of at least one and cannot exceed one. This gives
@@ -259,13 +260,13 @@ When computing **Γ_epist^{compile,S}(E_synth)**, retain the fixed rules `S` and
 
 Could the sender report just the number withdrawn in each of several classes of records? Each record belongs to one class. Try exchanging two records in the same class **everywhere** in the list of minimal losses. Do we get the same family of sets, possibly in a different order?
 
-* If every such exchange preserves the family, the counts suffice. Any two withdrawals with the same counts can be matched by exchanges within the classes. Each preserves whether the withdrawal contains a minimal loss. To answer, try any withdrawal matching the counts.
+* If every such exchange preserves the family, the counts suffice. Any two withdrawals with the same counts can be matched by exchanges within the classes. Each preserves whether the withdrawal contains a minimal loss. Find a withdrawal matching the counts and use its answer. If none fits, resolve or report the discrepancy.
 * Conversely, if the counts suffice, exchanging two records in a class preserves the answer on every withdrawal. It must also take a minimal loss to a minimal loss. If a proper subset of the exchanged withdrawal defeated support, exchanging back would give a proper subset of the original withdrawal that also defeated support. A change in the family thus exposes a distinction the counts must retain.
 * To find the largest possible classes, put together records that pass the pair test. If the first exchanges with the second and the second with the third, perform those two exchanges followed by the first again. That exchanges the first and third and preserves the family. Thus the classes fit together. No admissible class can cross them.
 
 This shortens the notice for that question only (§5.3). Retain the source account. [Identifying the evidence that still warrants the claim](https://fpf.tools/B.3:4.8) may require names. For restricted withdrawals compare feasible withdrawals with the same counts directly. Intermediate exchanges need no longer be possible. For other sufficient arguments, [find the minimal losses](https://fpf.tools/B.5.RR:4.3.1) when support survives additions, or test the answers themselves under the applicable inference rules.
 
-Compare groups directly even when many arguments can support the claim (C.39.SMS §4.4). If you have a complete list of **alternative sufficient arguments**, take the premises of each original argument alone. Can the recipient still justify the conclusion? If every such combination is allowed and support survives additions in both accounts, this test suffices. Every adequate collection contains the premises of at least one of those arguments. A recipient who can use them can still reach the conclusion with the other material present. Otherwise compare conclusions on allowed combinations, including counterevidence. Check both directions for equivalence. When the losses are known, set aside every argument that used a lost premise. Return a surviving argument with its mappings and grounds when you can identify one. With partial information, distinguish knowing that some argument survives from knowing which one to present. For the latter, find one that survives every withdrawal still compatible with the report. If none survives in a particular case, work back from the missing points to what the recipient could still establish (§4.4). A correction can also introduce counterevidence or change a rule. Reassess the affected inferences under that change.
+Compare groups directly even when many arguments can support the claim (C.39.SMS §4.4). If you have a complete list of **alternative sufficient arguments**, take the premises of each original argument alone. Can the recipient still justify the conclusion? If every such combination is allowed and support survives additions in both accounts, this test suffices. Every adequate collection contains the premises of at least one of those arguments. A recipient who can use them can still reach the conclusion with the other material present. Otherwise compare conclusions on allowed combinations, including counterevidence. Check both directions for equivalence. When the losses are known, set aside every argument that used a lost premise. Return a surviving argument with its mappings and grounds when you can identify one. With partial information, first establish that at least one withdrawal fits the report (A.10.1 §4.4). Distinguish knowing that some argument survives from knowing which one to present. For the latter, find one that survives every withdrawal still compatible with the report. If none survives in a particular case, work back from the missing points to what the recipient could still establish (§4.4). A correction can also introduce counterevidence or change a rule. Reassess the affected inferences under that change.
 
 ### B.1.3:5 - Archetypal grounding
 
@@ -279,7 +280,7 @@ This is an evidence-composition case, not a clinical recommendation. The receivi
 * **Complementary case:** a limited `E₂` may help assess a confounding explanation left open by `E₁`; `E₃` may constrain a mechanism without establishing the clinical effect size. Explain those contributions and their limits. The minimum of three unexplained scores neither captures them nor defeats the existing trial conclusion.
 * **Dependence case:** if two reports reuse a cohort or share an outcome-measurement bias, do not count them as two independent confirmations. Different designs alone are insufficient to establish different biases.
 * **Contrary-result case:** a credible `E₂` result conflicts with `E₁` in an overlapping subgroup. Keep the disagreement. Different baseline severity is a possible explanation only to the extent supported by the sources. Narrow or qualify the guidance claim; do not average the conflict away or call it an uninformative study.
-* **Completion:** return the bounded guidance statement with its distinct supporting contributions, contrary result, scope, and unresolved interpretation. No common quantitative model has been supplied, so no aggregate R is returned. Whether another study is feasible and worth its total burden is a separate C.11/C.19.2 decision, not a condition for completing this synthesis.
+* **Completion:** return the bounded guidance statement with its distinct supporting contributions, contrary result, scope, and unresolved interpretation. No common quantitative model has been supplied, so no aggregate R is returned. Whether another study is feasible and worth its total burden is a separate question (C.11.DUA §4.2). Use C.19.2 for the effort of applying a method and C.11 for a choice among options. This synthesis can finish without choosing a study.
 
 **Completion of the case.** Use the following invented findings only to illustrate the synthesis. `P` is the trial's enrolled acute low-back-pain cohort; `S` is its identified high-baseline-severity subgroup. `E₁` reports lower pain at six weeks with intervention X than with its comparator, both in P and in S. Suppose the authors of `E₂` use a separate observational cohort to estimate that six-week contrast for S. The comparison assumes their transfer to S is warranted. In this constructed case, its reported uncertainty interval excludes the range of benefit supported for S by `E₁`. The estimates disagree on the size of the effect in S. Both could still indicate benefit. The designs and enrolled people differ, and the sources have not resolved confounding or another explanation of the difference. `E₃` supplies a mechanism compatible with benefit but no clinical effect estimate. No common quantitative support model is available.
 
@@ -299,7 +300,7 @@ For **Γ_epist^compile**, map the retained claims into the journal's scheme, car
 * **How far does the proof reach?** Establish that the installed controller implements the model under the conditions of use. If the logs reveal a case outside A, the theorem A ⇒ P still holds. Use other evidence to check protection in that case. A successful read in one trial establishes that result for the trial. To rely on it across interruptions, establish what covers the other writes and interruption times.
 * **Threshold case:** a receiving acceptance clause requires a justified probability of at least 0.95 for the real protective function. Substituting a high F or its rescaled value cannot meet it. A declared ordinal checkability comparison remains usable as an ordinal comparison. Acceptance can follow from a justified lower bound at or above the threshold. An upper bound strictly below it establishes failure to meet the clause. Where neither conclusion follows, return the narrower formal result and identify the unresolved system assurance.
 * **What is already ruled out?** Suppose the real protective function requires two conditions, each with probability 0.9. Under independence the probability of both is 0.81. The function can succeed only when both hold, so its probability is at most 0.81. This rules out even a proposed threshold of 0.85. The probability of success equals that of the conjunction exactly when the probability of failure with both conditions present is zero. Without independence the probability of both lies between 0.8 and 0.9. Even one necessary condition with probability 0.9 rules out the 0.95 threshold. The formal proof remains available under its own assumptions.
-* **What would suffice?** Consider the proposed threshold of 0.85 separately, with the same marginal probabilities but without assuming independence. Suppose joint observations and an applicable argument establish an overlap of at least 0.88. Then a conditional failure bound of `1 − 0.85/0.88 = 3/88` within that overlap would suffice. A bound of 0.03 there gives at least `0.88 × 0.97 = 0.8536`. This would still fall short of the original threshold. A failure rate measured on a different mix of writes would need grounds for transfer (§4.3).
+* **What would suffice?** Consider the proposed threshold of 0.85 separately, with the same marginal probabilities but without assuming independence. Suppose joint observations and an applicable argument establish an overlap of at least 0.88. Then a conditional failure bound of `1 − 0.85/0.88 = 3/88` within that overlap would suffice. A bound of 0.03 there gives at least `0.88 × 0.97 = 0.8536`. This lower bound alone would leave 0.95 open. The upper bound of 0.9 from either necessary condition rules it out. A failure rate measured on a different mix of writes would need grounds for transfer (§4.3).
 
 For **Γ_epist^compile**, map the retained claims to the certification scheme. Where local meanings differ, identify source and receiving `SchemeSenseCell` values, test the F.9 Bridge, state the bounded certification use and permitted loss, and establish relied-on use separately. C.2.1 identifies the resulting episteme. Certification, authorization, a publication occurrence, and system protection remain separate claims.
 
@@ -404,7 +405,7 @@ Now require all four reports. Each single withdrawal defeats coverage. Any excha
   For attribution of a dated synthesis or compilation apply §4.2 (A.13 and A.15.1, adding F.6 for assignment-bound attribution).
 * **Coordinates with:** B.1.1 §4.4 for alternative supports and losses, B.1.2 §4.3 for obtaining a replacement, B.1.4 (Γ\_ctx/Γ\_time inside knowledge folds), B.1.6 (Γ\_work for compute/collection spend).
 * **Coordinates with:** F.9 for cross-context Bridges and bounded-use claims; A.10 for reliance accounts and the same-use `RelianceDisposition` required for relied-on Bridge use; B.3 additionally when a named assurance claim is current; A.15.PROD when production, first existence, or completion is current; and E.17/E.24.PUB for publication, form, and carrier. B.2 is used only when construction facts leave a separate whole-reidentification question after the existing-whole explanation check.
-* **Used by:** B.3 assurance uses the aggregate's formal basis, scope, and support account, including any justified R calculation and mapping limitations; C.11 and C.19.2 govern a separately selected inquiry or action decision.
+* **Used by:** B.3 assurance uses the aggregate's formal basis, scope, and support account, including any justified R calculation and mapping limitations; use C.11.DUA to appraise a demand for more evidence, C.19.2 for the effort of applying a method and C.11 for a local choice.
 
 > **One‑sentence takeaway.**
 > **Γ\_epist** preserves provenance, distinguishes what each source contributes, and combines support only as its meanings and dependencies warrant—returning a useful bounded synthesis when no common score is justified.

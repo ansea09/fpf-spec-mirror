@@ -6,12 +6,12 @@ section_id: "F.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:5 — Archetypal Grounding"
-line_start: 144059
-line_end: 144186
+line_start: 145009
+line_end: 145136
 dependencies:
   - "A.10"
   - "A.7"
@@ -38,7 +38,7 @@ keywords:
 
 ##### F.1:5.1.1 - Role assignment, performed work, sensing, and execution
 
-Suppose a reviewer asks first which task the workflow design assigns to a participant, then who performed yesterday’s task. The workflow declaration can settle the first question. For the second question, establish who performed that activity from its execution record, direct observation or another suitable source. Retain a sensing or permission source only if a separate observation or authorization claim needs it. Candidate sources include BPMN 2.0 (designed workflow structures), PROV-O (performed activities and provenance), ITIL 4 (service vocabulary), ODRL 2.2 (permissions, prohibitions, and duties), SOSA/SSN (observations and results), and IEC 61131-3 (control-program execution). Retain only those whose exact claims change the receiving question.
+Suppose a reviewer asks first which task the workflow design assigns to a participant, then who performed yesterday’s task. The workflow declaration can settle the first question. For the second question, establish who performed that activity from its execution record, direct observation or another suitable source. A sensing record may identify the performer even when nobody asked for an account of the observation itself. Permission alone leaves performance open. Candidate sources include BPMN 2.0 (designed workflow structures), PROV-O (performed activities and provenance), ITIL 4 (service vocabulary), ODRL 2.2 (permissions, prohibitions, and duties), SOSA/SSN (observations and results), and IEC 61131-3 (control-program execution). Retain only those whose inspected claims can change the answer or its limits.
 
 The cut keeps false friends visible: a BPMN participant is not an RBAC role; a PROV activity is not a BPMN process; an SOSA observation is an act, not a status; an ITIL incident is not automatically a plant fault. F.1 exposes these source roles but does not settle their relations.
 
@@ -76,11 +76,11 @@ The resulting `SourceCutNote` is identified by that ClaimGraph, the stated recei
 
 “First hour” means a compact entry slice, not a deadline or completeness claim.
 
-**Receiving question.** Which current FPF sources must a Systems Engineering author use to prepare a first function-to-module allocation teaching slice without collapsing functions into modules? The project identifies this sentence as one exact question before treating the note as a C.2.1 episteme; that question is its EntityOfConcern.
+**Receiving question.** Which FPF sources in the project edition would help a Systems Engineering author to prepare a first function-to-module allocation teaching slice without collapsing functions into modules? The project identifies this sentence as one exact question before treating the note as a C.2.1 episteme; that question is its EntityOfConcern.
 
 **Receiving use.** Prepare a slice that helps a practitioner generate and compare candidate bearers, modules, allocations, interfaces, and trade-offs instead of copying functions into a component list or selecting familiar bearers first. This use stays in the note's ClaimGraph.
 
-**Effective ReferenceScheme.** `FPFCoreReferenceScheme`, applied to the FPF August 2026 edition and the exact section locators below.
+**Effective ReferenceScheme.** Suppose the project uses `FPFCoreReferenceScheme`. Its archive resolves “FPF August 2026” to one fixed copy and the following references to sections of that copy.
 
 **Retained sources and answer-changing roles.** All five are exact passages in that edition.
 
@@ -99,11 +99,11 @@ The resulting `SourceCutNote` is identified by that ClaimGraph, the stated recei
 #### F.1:5.4 - Readable reasoning moves
 
 - **Retain:** “This exact source stays because this inspected claim changes the answer in this way.”
-- **Exclude:** “No inspected claim from this source changes the stated use; record the exclusion and what would reopen it.”
+- **Exclude:** “Here is why the remaining sources suffice for this question and use, and what would reopen the choice.”
 - **Return a gap:** “This unavailable or uninspectable source may be load-bearing; the cut remains limited here.”
 - **Keep meanings local:** “Selection puts both sources in view; it does not say their terms are identical or related.”
 - **Use search assistance.** “The ranking led us to the drawing. The archive service retained it because it checked the relevant clause and its exception against our question.”
-- **Reopen:** “This question, use, relied claim, rival, counterexample, or transfer boundary changed, so select again.”
+- **Reopen:** “This question, use, relied claim, rival, counterexample, or transfer boundary changed, so revisit the affected choices.”
 
 
 

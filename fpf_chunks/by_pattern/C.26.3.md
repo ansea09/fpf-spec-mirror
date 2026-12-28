@@ -6,16 +6,17 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
-line_start: 74018
-line_end: 74432
+line_start: 74964
+line_end: 75378
 dependencies:
   - "A.10"
   - "A.15"
   - "A.19"
   - "A.3"
+  - "A.3.3"
   - "A.6"
   - "B.3"
   - "C.16"
@@ -63,7 +64,7 @@ QL is an optional coordination branch. Use `C.26` and its QL vocabulary only whe
 | Primary EntityOfConcern | The viability bearer: either one System with its A.1 identity, one A.22 `U.Structure` identified by its four discriminators, or another subject identified under its direct identity rule. The primary result is a `C.2.1` episteme about that bearer, not a plan or the writing card. |
 | Admissible move | Identify the bearer and protected result; obtain the relevant variables and limits from that result's requirements and available support; compare observed or expected effects, including costs and changed conditions. |
 | Outside work | One-metric quality tuning, generic control theory, biological proof, full FEP doctrine, and ordinary feedback without an envelope/boundary claim. |
-| What changes in practice | The team stops treating one dashboard value as viability and designs the envelope-regulation move. |
+| What changes in practice | The team stops treating one dashboard value as viability and checks the conditions together. Where needed, it designs a way to keep them satisfied. |
 
 Plain glosses:
 - `viability bearer`: a local lens position, not a kind or relation.
@@ -71,9 +72,9 @@ Plain glosses:
   - If it is a selected organization of systems, system-role kinds, and assignment occurrences, identify one A.22 `U.Structure` from independently identified constituents, selected obtaining relation occurrences, constraints as applied, and one named selection-use frame. Kind declarations or assignment occurrences listed together do not identify a Structure.
   - A population or market slice instead needs a declared domain and effective reference scheme, membership or scope, and identity basis.
 
-  If no branch supplies one object, stop.
+  For any other subject, use its own identity rule. Stop if you cannot identify one object.
 - `protected promise / function`: the separately governed `U.PromiseContent`, stakeholder-value claim, function claim, operating-regime claim, commitment payload, or delivery promise whose continued satisfaction or realization the regulation decision is meant to protect. It is not a slot or part of the object in the local viability-bearer position.
-- `service` or market wording: the wording does not itself identify the viability bearer. Apply the A.1 System branch, the four-discriminator A.22 Structure branch above, or the population/market-slice branch, as applicable. Keep claims about promise content, access points, assignments, commitments, Work occurrences, evidence, and direct relations separate. If no branch identifies one object, stop; do not turn the phrase or a list of role kinds and assignments into a bearer kind, situation kind, or bundle.
+- `service` or market wording: the wording does not itself identify the viability bearer. Apply the A.1 System branch, the four-discriminator A.22 Structure branch above, the population/market-slice branch or the direct rule for another subject, as applicable. Keep claims about promise content, access points, assignments, commitments, Work occurrences, evidence, and direct relations separate. If no branch identifies one object, stop; do not turn the phrase or a list of role kinds and assignments into a bearer kind, situation kind, or bundle.
 - `viability envelope`: the region of declared characteristic values within which the object remains inside the viability bounds stated for the current protected claim or use.
 - `envelope variable`: one characteristic that must stay within bounds, such as latency, reliability, support load, compliance exposure, safety margin, energy, or operator attention.
 - `actuator` / `candidate intervention`: *actuator* is a control-theory or source label, not an FPF kind and not a synonym for Work. Use *candidate intervention* only as a local prompt until its proposal-side object is recovered:
@@ -104,16 +105,16 @@ Recover whether the proposal concerns a Method or description, setting proposal,
 | Bundle vs scalar | Viability usually concerns a bundle, but dashboards often expose one or two proxies. |
 | Stability vs change | The system may preserve function by changing internal settings, external environment, boundary conditions, or operating regime. |
 | Sensing vs intervention | A measurement value is not a change or Work. Its use may report, probe, or participate in a separately grounded behavior-changing Work, interaction, or governance claim. |
-| General envelope regulation vs optional QL coordination | Use C.26.3 for the envelope-regulation claim and `C.25`, `U.Dynamics`, `A.6`, `A.15`, and `C.16` for its constituent claims and objects. Add `C.26` / QL only under the residual-obstruction condition in §1. |
+| General envelope regulation vs optional QL coordination | Use C.26.3 for the envelope-regulation claim and `C.25`, `A.3.3` (`U.Dynamics`), `A.6`, `A.15`, and `C.16` for its constituent claims and objects. Add `C.26` / QL only under the residual-obstruction condition in §1. |
 | Light use vs dynamics detail | Rate, inertia, damping, latency, and effort of the recovered intervention object or resulting change matter only when load-bearing. |
 
 ### C.26.3:4 - Solution
 
-Use C.26.3 when the work must regulate a multi-characteristic viability envelope under disturbance. Use `C.25`, `U.Dynamics`, measurement, boundary, causal, and work patterns to state the qualities, changes, observations, relations, and Work on which the envelope claim relies. Add `C.26` / QL only under the residual-obstruction condition in §1. If no such obstruction remains, omit the QL fields and checks and retain an otherwise useful envelope-regulation result.
+Use C.26.3 to assess or regulate a multi-characteristic viability envelope under disturbance. Use `C.25`, `A.3.3` (`U.Dynamics`), measurement, boundary, causal, and work patterns to state the qualities, changes, observations, relations, and Work on which the envelope claim relies. Add `C.26` / QL only under the residual-obstruction condition in §1. If no such obstruction remains, omit the QL fields and checks and retain an otherwise useful envelope-regulation result.
 
 *What must remain possible, for whom and under which disturbance? → Which combination of conditions protects it? → What can I still observe or change? → Who can tell when to change course? → What must we have in reserve to find out and still act? → While I do that, which other condition could fail? → How will I know the protected result was maintained?*
 
-Identify the viability bearer (§1) and protected promise or function. Derive the envelope variables and bounds together with their subjects (§4.5). Recover any service and access claims separately. Locate the disturbance, the sensors and the effects of probing. Follow the proposed intervention to the direct object and any change in access, ownership, interface, promise or environment. State the trade-off, cost of adaptation and failure that would expose it (§§4.6–4.7). A short account can suffice. Use C.26 only for a further contextual-model obstruction.
+Identify the viability bearer (§1) and protected promise or function. Derive the envelope variables and bounds together with their subjects (§4.5). Recover any service and access claims separately. Locate the disturbance, the sensors and the effects of probing. Name the failure condition. For a proposed intervention, identify its direct object, any change in access, ownership, interface, promise or environment, the trade-off and the cost of adaptation (§§4.6–4.7). A short account can suffice. Use C.26 only for a further contextual-model obstruction.
 
 #### C.26.3:4.1 - Homeostasis and allostasis reading
 
@@ -130,8 +131,8 @@ State what is known about each required bound. One established violation can set
 | Envelope claim | State the bearer, protected result, variables and justified bounds, disturbance, observations and failure condition. Include sensors/probes and boundary conditions where they affect the conclusion; a proposed regulation also needs its candidate change, trade-off and adaptation cost. Ordinary prose may carry these claims. |
 | Candidate-intervention recovery or redesign | Recover the direct object first. Revise only the current proposal—its Method or description, setting proposal, WorkPlan, access or permission claim, or Bridge proposal or description—and identify any dated Work, actual change, obtaining relation occurrence, and resulting state separately. A fixed F.9 Bridge is not an intervention object: after an endpoint sense or profile changes, test another F.9 candidate and identify it only if the predicate obtains. |
 | Measurement/probe redesign | Redesign a dashboard, alert, health check, readiness score, or review process because it distorts the envelope it reports. |
-| Neighbor coordination without QL | Keep the C.26.3 envelope-regulation claim and use `C.25`, `C.16`, `A.6`, `A.15`, `U.Dynamics`, `C.18`, `C.19`, or `A.19` for the neighboring objects and claims. Omit `C.26` / QL when no contextual-model obstruction remains. |
-| No envelope claim | Drop the viability-envelope wording when the bearer and its identity basis, protected promise/function, viable region/bounds, disturbance, or failure mode cannot be stated. A proposed regulation also needs at least one candidate intervention recovered under its direct pattern and its adaptation cost. An envelope diagnosis with no intervention yet may retain only the supported diagnostic claim. |
+| Neighbor coordination without QL | Keep the C.26.3 envelope-regulation claim and use `C.25`, `C.16`, `A.6`, `A.15`, `A.3.3` (`U.Dynamics`), `C.18`, `C.19`, or `A.19` for the neighboring objects and claims. Omit `C.26` / QL when no contextual-model obstruction remains. |
+| No envelope claim | Drop the viability-envelope wording when the bearer and its identity basis, protected promise/function, bounds needed for even a limited conclusion (§4.2), disturbance, or failure mode cannot be stated. A proposed regulation also needs at least one candidate intervention recovered under its direct pattern and its adaptation cost. An envelope diagnosis with no intervention yet may retain only the supported diagnostic claim. |
 
 #### C.26.3:4.3 - Metric-induced distortion
 
@@ -140,12 +141,12 @@ Name sensors, probes, dashboards, alerts, metrics, disturbances, and candidate i
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
 | Metric-as-envelope | A proxy is treated as the whole envelope. | Recover the viability bearer and the pattern used to identify it, protected promise, full envelope, unmeasured dimensions, and admissible use. |
-| Goodharted viability | Actors optimize measured slots while damaging unmeasured survivor relations or future adaptability. | Use `C.26.1` when the probe changes represented state but its output is used as a passive read for the decision; add evidence for unmeasured envelope dimensions. |
+| Goodharted viability | Actors optimize measured slots while damaging unmeasured survivor relations or future adaptability. | Use `C.26.1` if a possible effect of probing matters to the interpretation; add evidence for unmeasured envelope dimensions. |
 | Intervention overfit | A proposed or enacted move preserves one parameter while pushing another cost, latency, boundary relation, or promise outside bounds. | Add the trade-off condition, authority, latency, adaptation cost, and failure mode; recover any Method, description, plan, Work, change, setting, or relation under its subject pattern. |
 
 #### C.26.3:4.4 - Conditional dynamics detail
 
-When rate, acceleration, second-order change, inertia, damping, resistance, effort, or the strength and latency of a recovered intervention or resulting actual change is load-bearing, state:
+When rate, acceleration, second-order change, inertia, damping, resistance, effort, or the strength and latency of a recovered intervention or resulting actual change matters, answer the questions below that bear on the claim:
 
 - what rate or acceleration matters;
 - what slows or speeds the change;
@@ -162,7 +163,7 @@ Identify an envelope account under `C.2.1` when its claim-bearing identity is us
 
 Keep the object of a proposal clear. A setting or policy proposal may be part of that account's claims; mentioning it does not require another episteme. A separately identified proposal, `U.WorkPlan`, Method, description or relation retains the identity supplied by its direct pattern. In particular, a modal F.9 proposal designates possible endpoints and a profile; it does not establish an obtaining Bridge.
 
-The first useful move is to replace a one-scalar stability account with an inspectable envelope-regulation claim for the decision.
+The first useful move is to replace a one-scalar stability account with a check of the conditions that must hold together (§4.2).
 
 Envelope-regulation sequence:
 
@@ -171,7 +172,7 @@ Envelope-regulation sequence:
    - For selected organization, cite one A.22 `U.Structure` through independently identified constituents, selected obtaining relation occurrences, constraints as applied, and one named selection-use frame; a role-kind/assignment list is insufficient.
    - For a population or market slice, state its declared domain and effective reference scheme, membership or scope, and identity basis.
 
-   Then name the separately defined promise or function being preserved. If no branch identifies the bearer, stop.
+   For another subject apply its own identity rule. Then name the separately defined promise or function being preserved. If no branch identifies the bearer, stop.
 2. Recover the protected work or result from the receiving requirement, promise, operating procedure or current failure. Follow what must remain possible: successful outputs, necessary inputs, supporting work, resources and timing. For each relevant way it can fail, identify the quantity or condition that distinguishes continued operation from that failure. Keep the subject of each constraint explicit; support-team load is not automatically a characteristic of the service System.
 3. Obtain each bound from its governing basis. Reuse an applicable customer requirement, commitment, safety or operating limit, or an established resource constraint. Where the constraint is capacity, relate the demand in the stated window to the people, equipment, time or other provision actually available under that same workload and service condition.
 
@@ -179,7 +180,7 @@ Envelope-regulation sequence:
 4. Identify the disturbance or regime change and the observations needed to locate the current state against those bounds. Use existing observations where adequate. Recover what each sensor or probe measures, including timing, coverage and a supported behavior-changing effect; use `C.26.1` for a material unresolved interpretation. Match the observation to the time covered by each bound. A total over a longer period can conceal a breach within it. One verified breach in a required interval settles failure of a requirement that applies to every such interval. To confirm compliance throughout, cover all the intervals by observations or by a justified bound on the unobserved ones.
 5. If regulation is needed, trace the failure to an available change in the mechanism, resource, operating rule or boundary condition. Reuse a suitable domain Method. When the dependency is unresolved, `C.28.CM` develops the causal account; `C.28.MR` derives consequences of a specified mechanism change, and `C.29` contributes when formulation or transfer needs mathematical work. Recover the proposal's object and distinguish it from any performed Work, actual transformation or obtaining relation. An F.9 endpoint/profile change requires testing the resulting Bridge candidate; Work does not revise a fixed Bridge occurrence.
 6. Follow the proposed change to every affected constraint, including displaced work, transition time and adaptation cost. First derive what the constraints imply. For remaining effects use an appropriate model, case evidence or other justified grounds. State the conditions and uncertainty of a prediction. Claims of actual change and outcome require evidence of those events. Improving one variable suffices only when the remaining requirements also hold. Return each threatened condition to the participant who can still revise the proposal ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). Where protection depends on several participants, [design a division of decisions](https://fpf.tools/C.32.LCA:4.4) from what each can learn in time (§4.5.1). [Establish readiness for the joint response](https://fpf.tools/C.26.2:4.7) on evidence about the actual participants.
-7. Return the supported diagnosis or conditional proposal. A known violation can rule out restoration of the envelope even while another effect remains unknown. A positive viability claim needs all its required conditions supported; an unresolved limit or effect may instead warrant a restricted action, further inquiry or no change. New inquiry is conditional on its attainable contribution to the receiving decision, not a required extra step.
+7. Return the supported diagnosis or conditional proposal. A known violation can rule out restoration of the envelope even while another effect remains unknown. A positive viability claim needs all its required conditions supported; an unresolved limit or effect may instead warrant a restricted action, further inquiry or no change. Carry out required checks. Weigh what further optional inquiry could add to the finding, decision or its grounds against its full cost (C.11.DUA §4.2).
 8. Add rate, inertia, damping, latency, resistance, acceleration or a reprobe condition only when it changes that result.
 
 Ordinary output: explain the viability bearer, variables and bounds, disturbance, observations and failure condition. When regulation is proposed, add the identified proposal, trade-off and adaptation cost. A record is useful when its layout helps recover those distinctions; ordinary prose can preserve them.
@@ -190,11 +191,11 @@ For a diagnosis, return the supported state and any limit on that conclusion. To
 
 **What would still work without another reading?** Start from all the conditions the service has to meet, through the observation, the response and what follows. Include the cases that never reach a second check (C.26.1 §4.4.1). Fix one attainable preparation (C.24 §4.1, A.3.1.QM §4.1.1). Which observations, reports and actions does it leave open? Look for a response that protects the whole service on what the performer can already tell.
 
-For one decision on a finite table, group the situations the performer cannot tell apart by decision time. Include silence if possible. In each group discard any response that would breach another condition anywhere in it. With one limiting resource and the same reserve left throughout, find the greatest requirement of each surviving response in that group. Keep a response with the least such requirement. Once the entries are known one scan suffices. The largest of these group minima is necessary, since one group requires it, and sufficient, since whichever report arrives we can follow its instruction. This assumes the requirements are attainable, surplus can remain unused and all the instructions can be prepared together and used in time. Include the cost of preparing the instructions, recognising the report and carrying out the response. If any group has no surviving response, this arrangement fails.
+For one decision on a finite table, group the situations the performer cannot tell apart by decision time. Include silence if possible. In each group discard any response that would breach another condition anywhere in it. With one limiting resource and the same reserve left throughout, find the greatest requirement of each surviving response in that group. Keep a response with the least such requirement. Once the entries are known one scan suffices. The largest of these group minima is necessary, since one group requires it, and sufficient, since whichever report arrives we can follow its instruction. This assumes the requirements are attainable, surplus can remain unused and all the instructions can be prepared together and used in time. Subtract the full cost committed before the report from the reserve in every case. Count recognition and execution in each case. If the instructions compete for preparation, compare feasible preparations separately (C.26.3.OR §4.1). If any group has no surviving response, this arrangement fails.
 
 If the remainder varies, include whatever the performer knows of it when grouping. Before eliminating any alternative on cost, compare each response with the actual remainder in each situation. For an addition that remains available one for one throughout and changes nothing else, [apply the same calculation to the shortfalls](https://fpf.tools/C.26.3.OR:4.2). Include earlier needs. With several limits keep each plan’s requirements together. Only a plan meeting them all will do.
 
-**Which cases must we distinguish?** For a group that needs R units for one common response, at most B − R of a shared reserve B can be tied up in checks throughout that response. This applies even to checks made for other groups. Above that expense some members must be distinguished. When no response protects them together even with the entire reserve, a split is necessary even at zero expense. An individual case we cannot serve defeats that preparation. For fixed possibilities and definite readings independent of the other checks, [select the checks and recompute the groups](https://fpf.tools/C.26.3.OR:4.3). A cheaper set may [free enough capacity to use a common response](https://fpf.tools/C.26.3.OR:5.1). If announcing or making a check changes what anyone can observe or do, start at that change ([C.26.1 §4.4](https://fpf.tools/C.26.1:4.4)). [Derive the new possibilities](https://fpf.tools/C.43:4.3) and [compare the continuations](https://fpf.tools/C.26.3.OR:4.7).
+**Which cases must we distinguish?** For a group whose least demanding feasible common response needs R units under the fixed preparation, at most B − R of a shared reserve B can be tied up in checks throughout that response. This applies even to checks made for other groups. Above that expense some members must be distinguished. When no response protects them together even with the entire reserve, a split is necessary even at zero expense. An individual case we cannot serve defeats that preparation. For fixed possibilities and definite readings independent of the other checks, [select the checks and recompute the groups](https://fpf.tools/C.26.3.OR:4.3). A cheaper set may [free enough capacity to use a common response](https://fpf.tools/C.26.3.OR:5.1). If announcing or making a check changes what anyone can observe or do, start at that change ([C.26.1 §4.4](https://fpf.tools/C.26.1:4.4)). [Derive the new possibilities](https://fpf.tools/C.43:4.3) and [compare the continuations](https://fpf.tools/C.26.3.OR:4.7).
 
 **Can we wait for the next reading?** To keep the function going, find when a change of operating mode could still take effect without a break. Include the cost of watching and the time to bring the new mode into use. For one prepared switch, [find the starts the operator can recognise and use](https://fpf.tools/C.27.RTA:4.4). An opportunity in each possible course can be useless if no one can tell when to take it. Could a [different warning](https://fpf.tools/C.44:4.2) recover a start? Would the resources left after arranging it still cover the switch? When reviewing an incident, distinguish [readiness at the same time](https://fpf.tools/C.26.2:4.7) from evidence that the participants actually used the opportunity.
 
@@ -264,9 +265,9 @@ Use the minimal reading that carries the case:
 | Reading | Use when | Practical output |
 | --- | --- | --- |
 | Scalar quality repair | One characteristic or Q-bundle dimension is enough. | Use `C.16` for the Characteristic/measurement claim, `C.25` for an engineering-quality bundle when needed, and evidence patterns for the reliance. |
-| Homeostatic envelope | The target is to keep a bundle inside a stable range under disturbance. | State variables, range, disturbance, sensor, candidate intervention with its recovered direct object, and failure mode. |
-| Allostatic envelope | Function is preserved through one or more separately governed changes. | State the proposal's Method or description, setting proposal, WorkPlan, access or permission claim, or Bridge proposal or description; separately state any dated Work, actual transformation or other change, obtaining relation occurrence, resulting state, and moved cost. |
-| Probe-coupled viability | The measurement, dashboard, review, or readiness check changes the envelope it reports, but its output is used as a passive read for the decision. | Coordinate with `C.26.1`. |
+| Homeostatic envelope | The target is to keep a bundle inside a stable range under disturbance. | State the variables, range, disturbance, relevant observations and failure mode. For any proposed intervention identify its direct object and cost. |
+| Allostatic envelope | Function is preserved through one or more separately governed changes. | For a proposal state its Method or description, setting proposal, WorkPlan, access or permission claim, or Bridge proposal or description; separately state any dated Work, actual transformation or other change, obtaining relation occurrence, resulting state, and moved cost. |
+| Probe-coupled viability | The measurement, dashboard, review, or readiness check may change the conditions it reports in a way that matters to the assessment. | Coordinate with `C.26.1`. |
 | Enacted viability state | The envelope assessment depends on how parts of a collective actually worked together. | Use `C.26.2` to establish what the observed activities and their connections warrant. |
 
 **Can we get back in time?** Identify the last service event that may rely on the temporary arrangement. What has to be ready before its protection ends? Follow the return through the first event that must use the successor. Check which resources and permissions both arrangements will need during the handover. What would tell us it is safe to withdraw the temporary protection? If that evidence might arrive late, secure a longer overlap, provide another way to cover the interval or rule out this transition. Recheck the limits for work already accepted and for obligations that run beyond the disturbance (§5.2).
@@ -304,7 +305,7 @@ Compare two matched one-hour windows under the stipulated spike condition, befor
 | CheckoutSystem-1 stale payment-failure statuses over the incident hour | <=1% | 0.2% | 3% |
 | Incident support demand: customer contacts requiring handling during that hour | <=20 | 10 | 45 |
 
-In this constructed case the highest five-minute p95 falls from 350 to 180 ms. In the second hour the status and support bounds are both exceeded. That hour therefore fails the joint requirement. The hourly stale count together with the eligible volume settles a limit on the hour as a whole. To check the latency condition we need each required five-minute interval. A fast final interval cannot undo a breach in an earlier one (§4.5).
+In this constructed case the highest five-minute p95 falls from 350 to 180 ms. In the second hour the status and support bounds are both exceeded. That hour therefore fails the joint requirement. The hourly stale count together with the eligible volume settles a limit on the hour as a whole. A single five-minute p95 above 250 ms establishes a breach of the latency limit. To confirm compliance with that limit, cover every required interval by readings or justified bounds. A fast final interval cannot undo a breach in an earlier one (§4.5).
 
 The decision combines properties of CheckoutSystem-1 with demand on the incident-support team. The support figure counts contacts requiring handling; a count of completed handling would concern actual support Work. Operator attention, if added, would concern the people handling those contacts. Fulfillment of CheckoutPromiseContent-1 still needs its own evaluation.
 
@@ -343,7 +344,7 @@ Suppose decisions are made on minute boundaries. Ten minutes remain in the hour.
 
 **Can the team wait for confirmation?** Suppose the warning could also be a false alarm. Once switching starts on a false alarm, even cancelling it would overload support. Preparing alone is allowed and leaves the other work intact in either case. Until a reliable report arrives, neither the operator nor the team can tell a false alarm from a course with two stale replies per minute. The report arrives two minutes after the warning, in time to decide at that boundary. Start preparing on the warning. On confirmation switch immediately. Otherwise release the provision, provided the normal route meets all three conditions. Check latency and support capacity on the dangerous course too, from the warning through the switch. If the report takes a third minute, the dangerous course can already require the switch while the false alarm still rules it out. Under these choices and bounds we need earlier evidence or a different response. If the check itself occupies the only worker who can prepare, this schedule fails even with the two-minute report. [Check the actual overlap](https://fpf.tools/C.26.3.OR:4.1).
 
-**Can we stand down?** Suppose the bypass has to be released at the end of the hour. Refreshing the cache and checking it before reuse takes two minutes of work and the bypass must stay available until the check passes. Start by minute 58 if both steps can finish successfully in that time, the result can be used before release and the work can proceed while the bypass is still running. If the check can fail, provide for continued service on that branch too (§4.8). A command to resume normal operation at minute 60 does not establish readiness. Before approving the plan verify the latency and support limits during the change, during the overlap and once the cache is back in use.
+**Can we stand down?** Suppose the bypass has to be released at the end of the hour. Refreshing the cache and checking it before reuse takes two minutes of work and the bypass must stay available until the check passes. If the work can proceed while the bypass runs, a start at minute 58 suffices only if a result available at minute 60 can still be used before release. Start earlier if interpreting or acting on it takes time or an earlier result is required. If the check can fail, provide for continued service on that branch too (§4.8). A command to resume normal operation at minute 60 does not establish readiness. Before approving the plan verify the latency and support limits during the change, during the overlap and once the cache is back in use.
 
 
 
@@ -353,7 +354,7 @@ This pattern emphasizes constraints that a favorable scalar can hide, including 
 
 It also biases authors toward actionable architecture work. The pattern asks which direct object a boundary, access, protocol, staffing, cache, throttle, bridge, or measurement proposal denotes and how quickly its separately governed effects can matter. For a particular dated Work claim, establish each actual performer's A.13 core and independently admit the dated occurrence under A.15.1. Add F.6 attribution only if the account must also identify the assignment under which that Work was performed. Any actual transformation is grounded separately.
 
-Use `C.25` alone when one quality bundle or metric can be handled without envelope, disturbance, boundary condition, recovered candidate intervention, adaptation cost, or viability failure mode.
+For a quality claim that needs several contributors together, C.25 can suffice. Use C.16 for a measurement question. Stay here when you need to establish or restore viability under disturbance.
 
 ### C.26.3:7 - Conformance Checklist
 
@@ -380,7 +381,7 @@ Use `C.25` alone when one quality bundle or metric can be handled without envelo
 | --- | --- | --- |
 | One metric as viability | Availability, latency, or score stands for the whole envelope. | Add the viability bearer and the pattern used to identify it, protected promise, other dimensions, and failure mode. |
 | Fixed setpoint thinking | Stability means one variable must never move. | Ask whether allostasis preserves function by changing settings, environment, boundary, or regime. |
-| Passive sensor assumption | A dashboard is treated as neutral even after it changes behavior. | Use `C.26.1` when the false passive reading changes the architecture decision; use evidence patterns for its support. |
+| Passive sensor assumption | A dashboard is treated as neutral even after it changes behavior. | Use `C.26.1` if a possible effect matters to the finding or the decision; use evidence patterns for its support. |
 | Candidate intervention without a recovered object, predicate, or applicable authority | The text recommends a change without recovering its proposal-side Method, description, setting proposal, WorkPlan, access or permission claim, or Bridge proposal or description; fails to identify separately any dated Work, actual transformation, obtaining relation occurrence, or resulting state on which it relies; or claims Work no system can perform in time. | Recover the proposal-side object first; identify every actuality separately under its subject pattern; state authority and latency only for the applicable Work, change, or relation. |
 | Biological proof jump | Homeostasis or FEP language is used as proof for software or organizations. | Treat it as modeling discipline and apply existing FPF patterns to claims. |
 | Markov-blanket collapse | A statistical separation, physical interface, interface module, functional element, component, boundary description, and agency threshold are all called the Markov blanket. | Split the source phrase through `A.6.RSIR` using the routes below. |
@@ -394,7 +395,7 @@ Use `C.25` alone when one quality bundle or metric can be handled without envelo
 | `A.6.P`, `A.6.0`, and `A.6.5` | Relation, signature, or slot claims. |
 | `A.6.M` | Module-interface claims. |
 | `A.6.F` | Functional claims. |
-| `A.14`, `C.13`, or `B.3.5` | Component claims. |
+| `A.14`, `C.13`, `B.3.5` | Test component status under A.14. Use C.13 to explain the assembly and B.3.5 when its assurance profile applies. |
 | `C.2.1` | Description content. |
 | `C.30.AD` | Architecture descriptions. |
 | `E.24.PUB` | A publication occurrence or form. |
@@ -433,7 +434,7 @@ Apply these source contributions:
 - state the envelope before importing source terminology;
 - use a source analogy only through the subject claim and relations it supports;
 - keep sensors, probes, metrics, candidate interventions, and every recovered direct object distinct;
-- state adaptation cost and failure mode;
+- state the failure mode and the cost of any adaptation;
 - apply ordinary quality and measurement patterns to one-scalar quality concerns.
 
 ### C.26.3:12 - Relations
@@ -447,8 +448,8 @@ Apply these source contributions:
 
 **General relations.**
 
-- Builds on: `C.26`, `C.25`, `U.Dynamics`, `A.6`, `A.15`, `C.16`, `A.10`, `B.3`, `A.3`, `A.19`, `C.18`, `C.19`.
-- Coordinates with: `C.26.1` when a state-changing probe's output is used as a passive read for the decision; `C.26.2` when the observations of parts and their connections must support a claim about the collective. For the [joint choice of observations and responses](https://fpf.tools/C.26.3.OR:4), the reserve can be the only constraint to resolve. Bring the resulting plan back to §4.5.1 whenever other conditions must hold with it.
+- Builds on: `C.26`, `C.25`, `A.3.3` (`U.Dynamics`), `A.6`, `A.15`, `C.16`, `A.10`, `B.3`, `A.3`, `A.19`, `C.18`, `C.19`.
+- Coordinates with: `C.26.1` if a possible effect of a probe matters to the interpretation; `C.26.2` when the observations of parts and their connections must support a claim about the collective. For the [joint choice of observations and responses](https://fpf.tools/C.26.3.OR:4), the reserve can be the only constraint to resolve. Bring the resulting plan back to §4.5.1 whenever other conditions must hold with it.
 - Does not replace: ordinary quality-bundle patterns, generic control theory, full FEP doctrine, or biological homeostasis claims outside FPF bridge and loss discipline.
 - Name: `Viability-Envelope Boundary Regulation` names architecture work over a viability envelope and boundary/action conditions.
 

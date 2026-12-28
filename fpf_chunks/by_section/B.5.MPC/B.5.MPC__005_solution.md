@@ -6,12 +6,12 @@ section_id: "B.5.MPC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:4 — Solution"
-line_start: 52070
-line_end: 52227
+line_start: 53014
+line_end: 53171
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -77,11 +77,11 @@ Derive the mathematical constraints from the physical rules. For each step ident
 
 Try to defeat the interpretation. Find two permitted histories that yield the same representation but require different answers. If you find them, no calculation on that representation alone can distinguish the answers. If you can choose the measurement, [work out when and where the histories are still distinguishable](https://fpf.tools/B.5.MPC.R:4.3). A reading sufficient for the old purpose can [come too late for the new one](https://fpf.tools/C.40.CD:5.3). Retain the missing difference, restrict the cases or derive a weaker consequence. For a choice among several acceptable actions, test the whole group below.
 
-**How much must the instrument distinguish?** Start at the point of choice. What can we send or set there? For each command derive the physical conditions in which we can execute it and every allowed execution meets the requirement. For each reading recover all conditions that could have produced it ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). Include what the target itself tells you and any changes before the command takes effect. Keep the commands that work throughout that group. One suffices if we can prescribe the command. If the operator may choose its form, [preserve that choice](https://fpf.tools/B.5.MPC.IC:4.2). Without a common command, each choice on that information can fail in some compatible situation. Checking pairs alone can miss this obstruction when different pairs rely on different commands.
+**How much must the instrument distinguish?** Start at the point of choice. What can we send or set there? For each command derive the physical conditions in which we can execute it and every allowed execution meets the requirement. For each reading recover all conditions that could have produced it ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). Include what the target itself tells you and any changes before the command takes effect. If none of the allowed conditions fits an actual reading, check the report and the assumptions before choosing. For each nonempty group keep the commands that work throughout it. One suffices if we can prescribe the command. If the operator may choose its form, [preserve that choice](https://fpf.tools/B.5.MPC.IC:4.2). Without a common command, each choice on that information can fail in some compatible situation. Checking pairs alone can miss this obstruction when different pairs rely on different commands.
 
 **Where did we lose the choice?** Work forward from the conditions in the model. If even a known condition admits no command, revisit the physical means and the requirement. Otherwise group the conditions successively by what the instrument reports, what the computation retains and what the operator can use by the deadline. Include any other information actually available at each choice. Locate a group with no common command at the point of choice. Trace its alternatives back to where the distinction was lost and could still have been retained. A new display of the same insufficient reading cannot restore the missing fact. If the computation merged distinguishable inputs, change its state or update rule (CMP.16 §4.2). If it kept the distinction, follow the operator’s reading and access to it (NOT.1 §4.3, NOT.7 §4.2). If an early signal can guide another measurement but will disappear, [design the question and the later reading together](https://fpf.tools/A.6.3.RT.OE:4.5).
 
-**Must we choose the form of command before the reading?** One form can work for some readings and another for the rest, yet neither may work throughout. [Work out what to report](https://fpf.tools/B.5.MPC.IC:4.3) from the decisions still open. If the sender must report before learning the target, each signal has to support a [rule for acting on the later information](https://fpf.tools/C.39:4.3.4.13). Which moves must it serve? Use the [interval construction and display test](https://fpf.tools/B.5.MPC.IC:4.5) when one measured parameter sets the range of each command (§5.1).
+**Must we choose the form of command before the reading?** One form can work for some readings and another for the rest, yet neither may work throughout. [Work out what to report](https://fpf.tools/B.5.MPC.IC:4.3) from the decisions still open. If the sender must report before learning the target, each signal has to support a [rule for acting on the later information](https://fpf.tools/C.39:4.3.4.13). Which moves must it serve? Use the [interval construction and display test](https://fpf.tools/B.5.MPC.IC:4.5) when each command for a target works on one closed interval of a measured parameter. Check the targets, readings and other conditions there (§5.1).
 
 **Can we turn the question round?** Keep the interpreted relations. Identify what the new question supplies and what it asks for. Release a former given only if it can now vary. Impose the new requirement and retain all simultaneous solutions within the physical and computational limits. Read off the possible values of the new unknown. Substituting them back checks a proposed solution. To exclude other values, show why every admissible solution must obey the restrictions you used.
 
@@ -181,7 +181,7 @@ For a remaining uncertainty, find alternatives consistent with what is known tha
 
 Distinguish the consequence of an obstruction. A mathematical contradiction blocks a construction under its stated premises. A physical restriction blocks an intervention under the applicable laws. An expensive computation can remain mathematically possible while unavailable within the resources of this use. Their repairs can require different questions, arrangements or Methods.
 
-Stop when the supported result answers the intended use. When development is the purpose, work one consequential variation far enough to reveal a new construction, obstruction or missing operation. Explain which additional action or longer inquiry it could enable. Can the result [suggest another problem worth solving](https://fpf.tools/C.40.CD:4.2)? Use B.5 §4.4, C.39 and C.40 to develop the question and the means of answering it. Weigh the gain against the cost of continuing.
+Stop the inquiry when the supported result answers the intended question. Carry out any demonstration, test or execution still required. When development is the purpose, work one consequential variation far enough to reveal a new construction, obstruction or missing operation. Explain which additional action or longer inquiry it could enable. Can the result [suggest another problem worth solving](https://fpf.tools/C.40.CD:4.2)? Use B.5 §4.4, C.39 and C.40 to develop the question and the means of answering it. Weigh the gain against the cost of continuing.
 
 #### B.5.MPC:4.8 - Divide work by the result each contributor must supply
 

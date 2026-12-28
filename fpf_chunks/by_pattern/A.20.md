@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.20.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
-line_start: 43999
-line_end: 44253
+line_start: 44860
+line_end: 45114
 dependencies:
   - "A.10"
   - "A.15"
@@ -176,7 +176,7 @@ An A.21 gate may consume an A.20 result or summary as one declared input. A.20 d
 
 Every other applicable gate-fit check keeps its own result. A failed or unresolved internal constraint may prevent the aggregate gate decision from passing, but it does not make freshness, system-role fit, channel fit, regulatory conformance, reference-plane crossing, or another independent fact undefined or not applicable.
 
-A performer may defer an expensive required check after a blocking result if the evaluation policy permits. The deferred check remains required and `notRun`. Before losing access to the means of testing, ask which deferred check could change a later decision (A.21 §4.6).
+A performer may defer an expensive required check after a blocking result if the evaluation policy permits. The deferred check remains required and `notRun`. Before access ends, identify the checks and reports still owed and the results needed for a later finding or decision. Can you still obtain them in time (A.21 §4.6)?
 
 #### A.20:4.5 - Retargeting boundary
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
-line_start: 133415
-line_end: 133685
+line_start: 134365
+line_end: 134635
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -204,7 +204,7 @@ A comparison sheet already keeps one stable primary subject and one clear outsid
 
 #### E.17.AUD:5.4 - Explanation-laundering case
 
-An onboarding explainer starts from one stable source-pinned note, but then the simplified prose begins to sound like canonical assurance or policy. The publication unit may still be readable, yet its main problem has shifted from unit stability to explanation use. Use `E.17.EFP`'s simpler source-linked boundary sentence first; instantiate `ExplanationFaithfulnessProfile` only when explanation-class ambiguity still changes the next action.
+An onboarding explainer starts from one stable source-pinned note, but then the simplified prose begins to sound like canonical assurance or policy. The publication unit may still be readable, yet its main problem has shifted from unit stability to explanation use. Use `E.17.EFP`'s simpler source-linked boundary sentence first; instantiate `ExplanationFaithfulnessProfile` only when ambiguity about the class still affects what the reader can conclude or do.
 
 #### E.17.AUD:5.5 - Downstream decision and reliance case
 

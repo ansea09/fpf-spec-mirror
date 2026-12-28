@@ -6,12 +6,12 @@ section_id: "F.4:8"
 section_title: "Anti-Patterns and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__010_anti-patterns-and-repairs.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:8 — Anti-Patterns and Repairs"
-line_start: 145026
-line_end: 145040
+line_start: 145976
+line_end: 145990
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -53,10 +53,10 @@ keywords:
 | Description as classification | “The card lists Alice, so Alice is a reviewer.” | Test Alice in this situation against the applicable `KindSignature`. If it requires actual review, establish that performance. |
 | Description as assignment | “The inspector is assigned” appears without an exact holder, kind, direct species, and assignment occurrence. | Use A.2.1; keep F.4 for description of the kind. |
 | Description as capability proof | “ReviewerSystemRole can verify formal models.” | Put capability under A.2.2; F.4 may cite the requirement. |
-| Description as Method | The description contains a procedure. | Move the procedure to Method or MethodDescription patterns. |
+| Description as Method | The description of who qualifies substitutes for an account of how to do the work. | Explain the procedure under its Method or MethodDescription. Keep any membership condition that requires using it. |
 | Description as Work evidence | A card is cited as proof that review occurred. | Recover the exact `U.Work` occurrence and evidence relation. |
-| Episteme as system-role holder | A report, standard, dataset, theorem, dashboard, or publication is said to hold a role. | Recover the exact evidence, source, standard, requirement, publication, status, or assurance relation. |
+| Episteme as system-role holder | A report, standard, dataset, theorem, dashboard or publication is treated as a holder because of its use as an episteme. | Recover the particular use. For a system such as a deployed display, check classification and any assignment separately. |
 | Status-template fusion | A status, permission, or evidence standing becomes another kind-description branch. | Use the direct status, policy, permission, or evidence relation. |
 | Relation position as system role | “The subject role in this relation …” | Recover participant meaning, `SlotKind`, `ValueKind`, and `RefKind` under A.6.RSIR and A.6.5. |
-| Bridge by label | Shared spelling, or a changed practice or source, is treated as proof of kind sameness or difference. | Compare the exact C.3 definitions first. Reuse one kind when its candidate domain and operative distinction continue; identify two only when those distinctions differ. Use C.3.3 only when a relation between two exact kinds obtains. Use F.9 only for an actual relation between distinct F.17 local-sense cells. |
+| Bridge by label | Shared spelling, or a changed practice or source, is treated as proof of kind sameness or difference. | Compare the exact C.3 definitions first. Check the candidate domain, membership distinction and continuity rule. If the kind continues, reuse it. For a proposed correspondence between distinct kinds use C.3.3. For a relation between distinct local meanings use F.9. |
 

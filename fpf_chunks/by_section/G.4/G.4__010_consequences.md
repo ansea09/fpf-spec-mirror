@@ -6,12 +6,12 @@ section_id: "G.4:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:9 — Consequences"
-line_start: 155339
-line_end: 155345
+line_start: 156289
+line_end: 156295
 dependencies:
   - "A.10"
   - "A.13"
@@ -23,6 +23,7 @@ dependencies:
   - "A.21"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.11"
   - "C.18"
   - "C.19"
@@ -59,7 +60,7 @@ keywords:
 ### G.4:9 - Consequences
 
 * CAL operator/acceptance semantics become stable, citable CAL Pack content rather than tacit code behavior.
-* Legality failures are surfaced as authoring defects (RSCR‑testable) rather than run‑time surprises.
+* RSCR tests can expose illegal declarations. An inadmissible input can still arrive at runtime (§5).
 * Downstream patterns (`G.5`, `G.8`, `G.9`, `G.10`, `G.11`) can reference stable ids/pins without redefining acceptance or operator semantics.
 * Method pluralism is supported: multiple calculi can coexist as separate operator/flow/acceptance families, wired via Extensions rather than mixed into the core kit.
 

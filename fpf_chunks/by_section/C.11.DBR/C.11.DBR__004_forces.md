@@ -6,12 +6,12 @@ section_id: "C.11.DBR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:3 — Forces"
-line_start: 63736
-line_end: 63745
+line_start: 64682
+line_end: 64691
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -32,6 +32,6 @@ keywords:
 | Responsiveness and continuity | Act on a defeated premise while keeping independently supported results usable. |
 | Later evidence and prior reliance | Qualify the new result and recover what the old choice relied on; neither substitutes for the other. |
 | Comparable observations and changing conditions | A changed population, configuration or horizon can alter applicability without contradicting an earlier bounded claim. |
-| Useful uncertainty and inquiry cost | An unresolved cause can coexist with a justified current choice; further inquiry must earn its receiving value. |
+| Useful uncertainty and inquiry cost | An unresolved cause can coexist with a justified current choice; weigh an optional inquiry against what it could add. A required investigation remains due. |
 | Shared reasoning and subject judgement | The common comparison prepares reconsideration; the subject practice supplies materiality, consequences, feasible alternatives and authority. |
 

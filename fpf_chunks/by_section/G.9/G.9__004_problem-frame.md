@@ -6,12 +6,12 @@ section_id: "G.9:2"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.9/G.9__004_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
   - "G.9:2 — Problem frame"
-line_start: 157495
-line_end: 157507
+line_start: 158445
+line_end: 158457
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -54,7 +54,7 @@ Parity claims become non‑reproducible or non‑comparable when any of the foll
 * evidence window and freshness regime,
 * comparator semantics, including any normalization or comparability mapping,
 * the active C.21 replay basis when DHC coordinates are compared, including the exact Characteristic, Scale, measurement definition, Method, MethodDescription or model, and time or population basis,
-* reuse across distinct F.17 source-local meanings or ReferencePlanes (the obtaining relation, crossing pins, and CL penalty placement),
+* reuse across distinct F.17 source-local meanings, kinds or ReferencePlanes (the relation relied on, crossing pins and any model-based loss calculation),
 * dominance and `PortfolioMode` interpretation rules,
 * gate outcomes (why a run abstained or degraded).
 

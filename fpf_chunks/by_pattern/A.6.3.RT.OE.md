@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.OE.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
-line_start: 22088
-line_end: 22597
+line_start: 22838
+line_end: 23347
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -116,7 +116,7 @@ Use the amount of labeling the operation needs. Reuse familiar conventions; expl
 
 A table also needs an interpretation for its rows and columns. A row may represent a case or relation with several participants, rather than one object. A column can ask for an object, quantity, condition or judgement. Explain what its entries denote and which combinations are meaningful before relying on alignment.
 
-**What can go in this position?** Work back from the operation that consumes the entry. Does it require a particular participant, a distinction that classifies participants or a value of a characteristic? If a participant must belong to a domain kind, check the classification (C.3.1). Establish the participant’s part in this occurrence separately. When the entry names the classifying distinction itself, that distinction is an individual of `U.Kind`. For a quantity, check the unit and what the value refers to (§5.4). A heading or acceptance of an entry cannot establish the underlying facts.
+**What can go in this position?** Work back from the operation that consumes the entry. Does it require a particular participant, a distinction that classifies participants or a value of a characteristic? If a participant must belong to a domain kind, [check applicability and classify that participant (C.3.2 §6)](https://fpf.tools/C.3.2:6). Establish the participant’s part in this occurrence separately. When the entry names the classifying distinction itself, that distinction is an individual of `U.Kind`. For a quantity, check the unit and what the value refers to (§5.4). A heading or acceptance of an entry cannot establish the underlying facts.
 
 Retain such annotations where the distinction changes inference, comparison or transfer. Familiar domain wording can be enough for an experienced reader. A computational validator can enforce the declared checks only when its implemented rules match this interpretation.
 

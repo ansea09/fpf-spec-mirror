@@ -6,12 +6,12 @@ section_id: "B.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:5 — Archetypal Grounding"
-line_start: 51328
-line_end: 51489
+line_start: 52272
+line_end: 52433
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -150,7 +150,7 @@ The data documentation also describes a stable participant identifier, making a 
 
 For this correction, the identifier must track the participant for the relevant period, and the receiving leader must be permitted to see the resulting information. Those are questions for the data owner and the arrangement. If the owner is unavailable today, the analyst can inspect the transformation and prepare a proposed change; that work supplies neither the missing qualification nor permission.
 
-Suppose the owner might be available. The analyst can request help now. A qualified reply establishing both conditions could let the analyst use the revised report. If the same silence could mean either that the owner is away or that the identifiers fail the check, the analyst cannot rely on the identifiers in either event on that evidence alone (§4.1.2).
+Suppose the owner might be available. The analyst can request help now. A qualified reply establishing both conditions could let the analyst use the revised grouping. What else must the leader know to identify everyone to contact? If the same silence could mean either that the owner is away or that the identifiers fail the check, the analyst cannot rely on the identifiers in either event on that evidence alone (§4.1.2).
 
 A qualified manual source may support today's contact decision, or the dependent decision may have to wait. The total attendance count can remain usable if it is all the recipient needs and its conditions hold.
 
@@ -176,7 +176,7 @@ If the supplied panel does not fit, the next contribution is a compatible panel,
 
 #### B.5:5.11 - What can a successor recover?
 
-A fitter asks which pump to disconnect. Its unique designation “P” can settle that question. At another installation a successor needs the mass of liquid delivered to the user. Here is how the first engineer might explain the discovery (§4.3).
+A fitter asks which pump the instruction to disconnect “P” refers to. A unique, current designation “P” on the pump can settle that question. At another installation a successor needs the mass of liquid delivered to the user. Here is how the first engineer might explain the discovery (§4.3).
 
 “My meter gave the mass discharged by P. Could the unit deliver different amounts with that same reading? Where could liquid go between this meter and the customer’s outlet? I followed the installed pipe and found a branch. With the valves in their operating positions it carried some liquid back to the pump. I checked the rest of the run. There was no other inlet or outlet and the amount in the pipes stayed constant.”
 

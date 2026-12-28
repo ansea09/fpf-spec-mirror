@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.7.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
-line_start: 60270
-line_end: 60464
+line_start: 61216
+line_end: 61410
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -49,7 +49,7 @@ keywords:
 **What this buys.** Find which units carry the distinction a recipient needs, even when the rule for acting on it will be chosen later (§4.1.2).
 
 ### C.2.7:1 - Problem frame
-Published position claims in the declared language-state chart over `U.CharacteristicSpace` must keep representation factors such as locality, sparsity, and symbolicity distinct.
+What must a reader distinguish, and can the available signals tell those cases apart? Published position claims in the declared language-state chart over `U.CharacteristicSpace` must keep representation factors such as locality, sparsity, and symbolicity distinct.
 
 ### C.2.7:2 - Problem
 Using `EncodingBasis` without its underlying factors collapses several independent choices. That makes comparison brittle and encourages one-factor stories such as distributed = informal or local = precise.
@@ -152,7 +152,7 @@ The triple is an FPF starting choice for :4.1.1, with bounded external compariso
 ### C.2.7:13 - Worked Examples and Factor Interaction Notes
 
 #### C.2.7:13.1 - Distributed but explicit
-The pair code in :4.1 is distributed. Publishing its unit order and complete decoding rule can make its interpretation highly articulated without changing the code's locality. A symbolic wrapper with an unspecified decoder would leave that interpretation unresolved.
+The pair code in §5 distributes the identity of the complete state across the two active positions. Together they identify one of 28 states. Knowing only that a particular light is on leaves seven possible partners. If the sender always reports the lower address, receiving 7 identifies the pair (§5). Publishing its unit order and complete decoding rule can make its interpretation highly articulated without changing the code's locality. A symbolic wrapper with an unspecified decoder would leave that interpretation unresolved.
 
 #### C.2.7:13.2 - Symbolic but still low-articulation
 A shift card tells the dispatcher to send the alert to `R2`. Two crew lists use that code, one for North and one for West. The symbol is legible on the card. To direct the call, the dispatcher needs the list in force for this shift and its entry for `R2`.
@@ -182,7 +182,7 @@ Check expression, closure, source and use on their own grounds (§4.2).
 A new factor needs its own question. Test it under §18.2.
 
 #### C.2.7:15.2 - Migration from alias-heavy prose
-Expand aliases before comparisons, Bridge claims or later use (§16.3).
+Recover the factors behind an alias when the comparison, Bridge claim or later use depends on them (§16.3, §18.3).
 
 #### C.2.7:15.3 - Boundary reminder
 A change of code can leave the permitted use unchanged. Check its conditions (§17.2).

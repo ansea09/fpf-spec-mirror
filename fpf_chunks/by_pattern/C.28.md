@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
-line_start: 75574
-line_end: 76460
+line_start: 76524
+line_end: 77410
 dependencies:
   - "A.10"
   - "A.15"
@@ -108,10 +108,10 @@ CausalUseTriageRecord:
   liveThreats?
   supportedUse?
   unsupportedUse?
-  nextCausalUseAction
+  nextCausalUseAction?
 ```
 
-`supportedUse` states the warranted claim or reliance within its limits. `unsupportedUse` gives the nearby stronger use still open.
+`supportedUse` states the warranted claim or reliance within its limits. `unsupportedUse` gives the nearby stronger use still open. In triage or on the local card (§4.2), omit `nextCausalUseAction` when returning the assessment completes the task.
 
 ```text
 nextCausalUseAction =
@@ -239,7 +239,7 @@ CausalUseClaimKind =
   causalAssuranceSupportClaim
 ```
 
-Choose the kind by the claim being supported, not by the tool or source. Simulation for a causal claim uses the appropriate claim kind plus `simulationResultRef`; it does not need a simulation-only claim kind.
+Choose the kind by the claim being supported, not by the tool or source. For a review of the evidence for an explanation, use `causalEvidenceSupportClaim`. Simulation for a causal claim uses the appropriate claim kind plus `simulationResultRef`; it does not need a simulation-only claim kind.
 
 #### C.28:4.2 - Question cards and support result
 
@@ -254,10 +254,10 @@ LocalCausalUseQuestionCard:
   causalEstimandRef?
   supportedUse
   unsupportedUse
-  nextCausalUseAction
+  nextCausalUseAction?
 ```
 
-For a reusable or consequential claim whose receiving use needs the fuller distinctions, use this durable card:
+For a reusable or consequential claim whose receiving use needs the fuller distinctions, use this durable card. Identify the mathematical target whenever the question calls for one:
 
 ```text
 DurableCausalUseQuestionCard:
@@ -265,7 +265,7 @@ DurableCausalUseQuestionCard:
   targetCausalityLadderRung: CausalityLadderRung
   causalUseClaimKind
   comparatorOrCounterfactualRef?
-  causalEstimandRef: CausalEstimandRef
+  causalEstimandRef?: CausalEstimandRef
   potentialOutcomeContrastRef?: PotentialOutcomeContrastRef
   interventionOrAssignmentWindowRef?
   followUpWindowRef?
@@ -402,7 +402,7 @@ CounterfactualSamplingRealizabilityResult:
 
 A `realizable` result cites the sampling construction that the decision Method accepts for the exact target and constraints. A `nonrealizable` result exposes the obstruction or failure witness. `unclear` names what remains unresolved. Bounds on a counterfactual probability belong to the identification result at :4.4; they constrain what can be inferred about that probability, while this result asks how draws from the target distribution can be obtained. “Realized counterfactual sampling” never means observing incompatible outcomes for one unit in one realized world.
 
-If the team plans to draw samples, use a separate A.15.2 WorkPlan. For a claim that sampling occurred, establish the dated sampling Work under A.15.1. A run record can identify the sampling system, protocol and output even when the operator's name is unknown. When the claim attributes Work to a particular performer, establish its A.13 core. Use F.6 when the claim relies on a precise assignment. If the samples are used as evidence, cite the resulting data through an A.10 evidence path. Actual sampling support requires both the dated Work and resulting data or evidence ref; neither `realizable` nor a WorkPlan can stand in for them. Identification from those data, when claimed, is another `CausalIdentificationResult`.
+If the team plans to draw samples, use a separate A.15.2 WorkPlan. For a claim of sampling Work, establish each actual performer's A.13 basis and the dated occurrence under A.15.1. A run record can identify the sampling system, protocol and output even when the operator's name is unknown. Use F.6 when the claim relies on a precise assignment. If the samples are used as evidence, cite the resulting data through an A.10 evidence path. Actual sampling support requires both the dated Work and resulting data or evidence ref; neither `realizable` nor a WorkPlan can stand in for them. Identification from those data, when claimed, is another `CausalIdentificationResult`.
 
 #### C.28:4.6 - Applied profiles
 
@@ -468,7 +468,7 @@ CausalEstimateResult:
 
 At least one identification or explicit design-based basis is required before the estimate supports a causal use. Use `methodSpecificDetailRefs` for the choices the estimator relies on, including the orthogonal score, nuisance models and cross-fitting when required by the chosen [DML Method](https://academic.oup.com/ectj/article/21/1/C1/5056401). `estimationConsistencyResultRef` points to the consistency result defined by the selected estimation Method or its direct evaluation pattern.
 
-**Counterfactual fairness.** Before D.5 uses a counterfactual-fairness support result, its C.28 components cite the identification result and the extra assumptions needed to connect the available data to that counterfactual question. When the fairness conclusion depends on an estimate, they also cite the estimate and its `estimationConsistencyResultRef`. Without those conditions, return `bounded` or `unsupported`; more data, even an unlimited amount of the same data, does not repair missing counterfactual identification or an inconsistent estimator. Associative or interventional fairness claims use their own rung and do not inherit this stronger branch by label.
+**Counterfactual fairness.** Before D.5 uses a counterfactual-fairness support result, its C.28 components cite the identification result and the extra assumptions needed to connect the available data to that counterfactual question. When the fairness conclusion depends on an estimate, they also cite the estimate and its `estimationConsistencyResultRef`. If the required grounds are missing, return `bounded` for a supported narrower claim or `unsupported` for the failed justification. If their adequacy remains open, use `undecided` (§4.9). More data, even an unlimited amount of the same data, does not repair missing counterfactual identification or an inconsistent estimator. Associative or interventional fairness claims use their own rung and do not inherit this stronger branch by label.
 
 When the study design supplies the grounds for identification, check whether the estimator still compares the assigned groups under the stated treatment of missing outcomes. Give its uncertainty on the scale and over the follow-up used in the claim (§5.3).
 
@@ -575,7 +575,7 @@ These values classify the formal support form. References point to the model, di
 
 #### C.28:4.8 - Causal evidence design and Work
 
-Use `CausalUseEvidenceDesignRecord` when additional evidence could change the support boundary:
+When evidence work is due or worth considering, use `CausalUseEvidenceDesignRecord` if the design needs a separate reference:
 
 ```text
 CausalUseEvidenceDesignRecord:
@@ -605,9 +605,9 @@ CausalUseEvidenceDesignRecord:
   unsupportedUseWithoutFurtherEvidence
 ```
 
-The three optional specialist refs are included only when an existing target-trial mapping, off-policy evaluation, or causal-variable representation result shows what additional evidence could change the support boundary. Before execution, cite a MethodDescription or WorkPlan only when used. An observation can be adequately documented even when the observer is unnamed. Check the conditions of production, interpretation and timing against the question. To report a new observation, obtain it. To report a named observer's contribution, establish what that observer did. When the question requires independent observations, trace how each was obtained. Count each shared observation once (§5.3). For an explicit Work claim, cite the dated occurrence under A.15.1. Use A.13 for the performer identified in an attribution claim and F.6 for a claim about a precise assignment. If performed counterfactual sampling is used as evidence, also cite the resulting sample or data through `evidencePathRefs`; Work without output data and data without its Work and provenance path each remain incomplete for that claim. Do not copy performer-kind, assignment, or occurrence mechanics into this record unless one of those facts changes causal validity, safety, authorization, or supported use.
+The three optional specialist refs are included only when an existing target-trial mapping, off-policy evaluation, or causal-variable representation result shows what additional evidence could change the support boundary. Before execution, cite a MethodDescription or WorkPlan only when used. An observation can be adequately documented even when the observer is unnamed. Check the conditions of production, interpretation and timing against the question. To report a new observation, obtain it. To report a named observer's contribution, establish what that observer did. When the question requires independent observations, trace how each was obtained. Count each shared observation once (§5.3). For an explicit Work claim, establish each actual performer's A.13 basis and cite the dated occurrence under A.15.1. Use F.6 for attribution through a precise assignment. If performed counterfactual sampling is used as evidence, also cite the resulting sample or data through `evidencePathRefs`; Work without output data and data without its Work and provenance path each remain incomplete for that claim. Do not copy performer-kind, assignment, or occurrence mechanics into this record unless one of those facts changes causal validity, safety, authorization, or supported use.
 
-For each live alternative explanation, identify a difference that can reach the observer before it disappears. Could [obtaining the evidence itself change that difference](https://fpf.tools/C.28.CM:4.6.2)? Establish separately what the participant knew, how it entered the choice and what would have happened otherwise (§5.1). When both help and an investigation are due, [choose their order while both are possible](https://fpf.tools/C.28.IE:4.2). If several studies share the same uncertainty, use [RMP.12 §4.2](https://fpf.tools/RMP.12:4.2) to decide what to vary and what to keep comparable. Additional evidence is worth planning only when it can change a material causal statement or downstream decision enough to justify cost, risk and delay, or when the commission or a governing rule requires it.
+For each live alternative explanation, identify a difference that can reach the observer before it disappears. Could [obtaining the evidence itself change that difference](https://fpf.tools/C.28.CM:4.6.2)? Establish separately what the participant knew, how it entered the choice and what would have happened otherwise (§5.1). When both help and an investigation are due, [choose their order while both are possible](https://fpf.tools/C.28.IE:4.2). If acting could erase evidence, decide how to act and what to preserve together (C.28.IE §§4.3–4.5). If several studies share the same uncertainty, use [RMP.12 §4.2](https://fpf.tools/RMP.12:4.2) to decide what to vary and what to keep comparable. Additional evidence is worth planning only when it can change a material causal statement or downstream decision enough to justify cost, risk and delay, or when the commission or a governing rule requires it.
 
 #### C.28:4.9 - Support is not authority
 
@@ -682,7 +682,7 @@ For two given deterministic rules, accumulate the off-diagonal + and − capacit
 
 **What will let someone else compare rules?** If the effects are established, keep the gain Δ(i,a) over following the proposal under that same procedure from changing just proposal group i to action a. Include the group share in each gain. Set Δ(i,i) = 0. For deterministic rules `gain(g,h) = Σᵢ (Δ(i,g(i)) − Δ(i,h(i)))`. For draws, sum each Δ(i,a) times the difference in the two chances of choosing a on proposal i. Groups partition the jobs. If the recipient can ask about any such rule, each single change can itself be requested. The answers must then allow recovery of every Δ. Bounds on them can share a constraint. Optimize the difference jointly as above.
 
-**Which proposals must the person acting be able to tell apart?** Suppose a message about the proposal is all they can use to choose the action directly. For a fixed deterministic rule, group the possible proposals by the action required. If any permitted rule can be chosen independently of the proposal after the message, split each group wherever one such rule prescribes different actions. Stop when every permitted rule gives one action per group. Reporting the group suffices if the sender can identify it and the recipient learns the rule in time. Merge any two final groups and some rule would require different actions on the same report. When the rule itself can tell the recipient something about the proposal, compare only combinations that can actually occur ([A.15.7 §4.2](https://fpf.tools/A.15.7:4.2)).
+**Which proposals must the person acting be able to tell apart?** Suppose a message about the proposal is all they can use to choose the action directly. For one permitted deterministic rule, group the possible proposals by the action required. If any permitted deterministic rule can be chosen independently of the proposal after the message, split each group wherever one such rule prescribes different actions. Stop when every permitted rule gives one action per group. Reporting the group suffices if the sender can identify it and the recipient learns the rule in time. Merge any two final groups and some rule would require different actions on the same report. When the rule itself can tell the recipient something about the proposal, compare only combinations that can actually occur ([A.15.7 §4.2](https://fpf.tools/A.15.7:4.2)).
 
 **Would more detail improve the result?** Now suppose we can choose any action separately for each group in a proposed report. For each action sum its established gains Δ(i,a) over the proposals in one group. Choose an action with the greatest sum. Revealing the individual proposals would let us sum the separate maxima instead. The two values agree exactly when some action is best for every proposal in the group. Otherwise every common action loses on at least one and can gain on none. Thus even a report that preserves the best attainable result can prevent a particular switch. [Compare the gain with the cost of asking](https://fpf.tools/C.43:4.4). If the request or the new rule changes how proposals arise, [rebuild the comparison from that change](https://fpf.tools/C.28.MR:4.3).
 
@@ -700,7 +700,7 @@ If whole jobs cannot be divided, a change in one column’s total can settle a q
 
 | Current issue | Use | C.28 contribution |
 | --- | --- | --- |
-| missing causal model or materially different mechanism account | `C.28.CM` | causal question and required support; returns explicit models with conditional consequences |
+| model or intervention question | `C.28.CM`, `C.28.MR` or `C.28.IE` | Build or challenge the account with CM. Given a model, derive consequences with MR. If the change could erase evidence needed later, plan both with IE. Return the result under its stated assumptions. |
 | measurement or metric | `C.16` | causal support only when the measure is used causally |
 | temporal trend or rate | `C.27` | Use C.28 for attribution or the effect of a change on the rate, whatever the proposed grounds. |
 | evidence path and provenance | `A.10` | support-result and component refs |
@@ -746,7 +746,7 @@ Distinguish an obstacle to the offered justification from evidence against the c
 
 **Transport.** Care environment and measurement can change for the same population. Give both environments and data-generating regimes, assumptions and transfer formula.
 
-**Benchmark.** Comparing an observational predictor, intervention optimizer and counterfactual policy in G.9 may yield a set or abstention after :4.16.
+**Benchmark.** Comparing an observational predictor, intervention optimizer and counterfactual policy in G.9 can establish a comparison, leave only a narrower question answerable or require abstention after :4.16. Use G.5 if selection is also required.
 
 #### C.28:5.1 - Who would finish under either course?
 
@@ -858,13 +858,13 @@ Recover the question, support components, live threats, supported statement, uns
 2. Every reference required by the current use resolves to the exact question, target or result defined at :4.0; a sentence-level triage can finish without such references.
 3. Data regime, identification, estimate, sampling realizability, performed sampling evidence, simulation, and transport remain distinct and may be combined.
 4. A downstream decision uses the causal-support result within its stated limits and checks its remaining conditions under the receiving pattern, as required by :4.9.
-5. An identified result cites an expression or derivation; a bounded result cites a bound; a nonidentified result cites an obstruction or witness.
+5. For identification (§4.4), give the identifying expression or derivation, the bound on possible values or the obstruction to identification, as applicable. For a narrower supported use (§4.9), state what the evidence supports and what remains open.
 6. A causal estimate cites an identification or explicit design-based result. Method-family details appear only when that Method is selected.
 7. Resolve each relevant threat from available grounds or restrict the affected conclusion (§4.3).
 8. Non-causal simulator reporting and simulation-supported causal use take different routes at first entry.
 9. A counterfactual sampling feasibility result gives its decision Method, any derivation, and the required construction or obstruction. For `unclear` state the gap. `realizable` alone claims no Work or data. Keep quantity bounds under identification.
 10. Using performed counterfactual sampling as evidence requires independently admitted dated Work and the resulting data through A.10. Losing the data can leave evidence that the run took place.
-11. Apply :4.8 to evidence design. Cite a MethodDescription or WorkPlan only if used. Check occurrence (A.15.1), any performer claim (A.13) and any relied-on exact assignment (F.6).
+11. Apply :4.8 to evidence design. Cite a MethodDescription or WorkPlan only if used. For Work, check the performers (A.13), occurrence (A.15.1) and any attribution through a precise assignment (F.6).
 12. Transport identifies every changed population/domain/environment/data-generating-regime endpoint separately from semantic schemes.
 13. A counterfactual-fairness escalation exposes its additional identification assumptions and, when an estimate is used, estimation consistency before D.5 consumes it.
 14. For `CausalActionPolicyClass` preserve :4.10’s rule or family, reductions, mixtures and unknowns across uses. Omit unused fields. Check the information required to act separately from that required to evaluate.
@@ -901,7 +901,7 @@ Temporal change, a better metric, a persuasive graph or simulation may leave the
 
 ### C.28:11 - SoTA-Echoing
 
-**Which question does the available model answer?** In :4.4, the same observed alarm distribution gives `P(H=1 | S=0)=0.1`, while replacing the alarm mechanism gives `P(H=1 | do(S=0))=0.5` under the stipulated no-feedback model. Reusing the observational answer is cheaper but answers the wrong question when the user proposes to set the output. Mechanism replacement, as explained in [Pearl, Glymour and Jewell's corrected primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf), supplies the operation used in the second derivation.
+**Which question does the available model answer?** In §5.2, applying §4.4 to the observed alarm distribution gives `P(H=1 | S=0)=0.1`, while replacing the alarm mechanism gives `P(H=1 | do(S=0))=0.5` under the stipulated no-feedback model. Reusing the observational answer is cheaper but answers the wrong question when the user proposes to set the output. Mechanism replacement, as explained in [Pearl, Glymour and Jewell's corrected primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf), supplies the operation used in the second derivation.
 
 Use the observation directly when it suffices. For intervention, give the mechanism and derivation. If the alarm starts cooling, reconsider the later load in time order.
 

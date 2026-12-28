@@ -6,12 +6,12 @@ section_id: "A.2.5:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__016_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:13 — Relations"
-line_start: 7724
-line_end: 7739
+line_start: 7733
+line_end: 7748
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -46,5 +46,5 @@ keywords:
 | `A.19` and `C.16` | Govern characteristic spaces, predicates over measured coordinates, measurement, and comparability when used by a state predicate. |
 | `A.15`, `A.15.1`, `A.15.2`, and `A.21` | Govern Method participation, performed or planned Work, and gate outcomes that consume state claims. |
 | `A.1.1` | Use for any selected `BoundedModelUseStructure`; A.2.5 includes its edition in predicate identity only when meaning depends on it. |
-| `C.27` and `G.11` | Govern temporal currentness, decay, and evidence refresh when those claims are current. |
+| `C.27.TA`, `C.27`, `B.3.4` and `G.11` | State currentness for the use in question. Check the reach of that temporal claim, evidence decay and any refresh needed. |
 

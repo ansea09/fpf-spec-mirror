@@ -6,12 +6,12 @@ section_id: "C.28.IE:End"
 section_title: "C.28.IE:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__014_c-28-ie-end.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:End — C.28.IE:End"
-line_start: 77291
-line_end: 77292
+line_start: 78241
+line_end: 78242
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"

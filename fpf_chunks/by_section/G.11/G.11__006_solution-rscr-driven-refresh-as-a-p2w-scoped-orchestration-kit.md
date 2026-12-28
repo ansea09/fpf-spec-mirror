@@ -6,12 +6,12 @@ section_id: "G.11:4"
 section_title: "Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__006_solution-rscr-driven-refresh-as-a-p2w-scoped-orchestration-kit.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:4 — Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
-line_start: 158548
-line_end: 158836
+line_start: 159498
+line_end: 159786
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -121,7 +121,7 @@ Use the following artifacts for refresh planning and reporting. `RefreshPlanId` 
 4. **`DeprecationNotice@Context` and `EditionBumpLog@Context`.**
    Controlled evolution artefacts that preserve ID-continuity:
 
-   * **DeprecationNotice** explains scope, reason class (canonical trigger kind ids), and successor refs.
+   * **DeprecationNotice** explains scope, reason class (canonical trigger kind ids), and which successor applies, or that none is current.
    * **EditionBumpLog** records edition increments and the pins that justify them.
 
    > `G.Core` governs ID continuity and the use of aliases.
@@ -158,9 +158,9 @@ When the governed object is a reusable `A.6.RCD` predicate definition or an admi
 
 
 
-Use `G.11` to plan scoped actions from typed causes; action semantics remain with their subject patterns.
+Identify what changed (G.11:4.3.1). Follow each change to the conclusions, grounds, actions and required checks it could affect (G.11:4.3.2). Plan the work still needed (G.11:4.3.3), then check what was done and what the results support (G.11:4.3.4). Use the applicable subject method for each action.
 
-**4.3.1 Ingestion.**
+##### G.11:4.3.1 - Identify the changes behind each signal
 Consume RSCR triggers from:
 
 * telemetry hooks (e.g., `G.8`, `G.10`, `G.12`),
@@ -169,8 +169,8 @@ Consume RSCR triggers from:
 
 Identify the changes behind each signal. Record an `RSCRTrigger` with canonical kind, scope and payload pins for each applicable cause and scope. Retain any alias used. A joint change of crossing bundle and penalty policy (`G.11:T4`) requires both kinds.
 
-**4.3.2 Scope closure over the actual dependencies.**
-Start from the changed premise and the receiving question. Establish the minimal dependency closure that includes every dependent use whose claim, action or required check can change. Minimality excludes unrelated uses. A smaller node count or the first slice found can leave a dependent use out. Follow:
+##### G.11:4.3.2 - Trace the affected uses and their dependencies
+Start from the changed premise and the receiving question. Establish the minimal dependency closure that includes every dependent use whose claim, grounds, action or required check can change. Minimality excludes unrelated uses. A smaller node count or the first slice found can leave a dependent use out. Follow:
 
 * cited evidence and source relations, using G.6 `PathId` and `PathSliceId` refs where those dependencies are graph-expressed;
 * declared crossings, including G.7 sentinels and required `CrossingBundle` visibility; and
@@ -188,9 +188,9 @@ Reconsider the dependent conclusions. Some may still hold. If a required check c
 
 Apply the subject rules with available evidence. An affected branch may retain the same supported conclusion, acquire a narrower use, need refresh or require suspension; an independent result remains reusable on its own qualified basis.
 
-Use B.3.4 to identify what the trigger changes. When available evidence settles the claim, record the supported answer. Which work, if any, remains due? A date can mark a review, the end of a permission or the last day covered by an assessment. Follow the terms that set the date. Keep any limitation or reason a later recipient needs. If the subject judgement exposes another dependency that can change the decision, include it before planning the work.
+Use B.3.4 to identify what the trigger changes. When available evidence settles the claim, record the supported answer. Which work, if any, remains due? A date can mark a review, the end of a permission or the last day covered by an assessment. Follow the terms that set the date. Keep any limitation or reason a later recipient needs. If the subject judgement exposes another dependency that can change the conclusion, required grounds, action or check, include it before planning the work.
 
-**4.3.3 Planning (P2W boundary).**
+##### G.11:4.3.3 - Plan the refresh (P2W boundary)
 For a scheduled review or rerun, establish who is responsible, which work counts and when it is due. Check what the applicable rule itself permits and whether any separate exception needed for this case has taken effect. For discretionary inquiries, use C.11.DUA to compare the answer already available with what further work can change, including cost, delay and displaced work. C.11 and C.19.2 support that choice. Keep the applicable evidence and authority conditions in force. Produce `RefreshPlan@Context` only for selected refresh work that needs planning. Select the actions that serve the affected use.
 
 * `RerunHarvest` (delegates to the selected harvesting or SoTA method, such as `G.2`; use `G.1` additionally only when its generator-kit cards or wiring must change)
@@ -203,12 +203,12 @@ For a scheduled review or rerun, establish who is responsible, which work counts
 * `UpdateDashboardSlice` (delegates to `G.12`)
 * `EmitDeprecationNotice` or `EmitEditionBumpLog` (publication units governed by this pattern)
 
-**4.3.4 Execution and audit.**
+##### G.11:4.3.4 - Execution and audit
 When the commission calls for an account of the refresh, record the actual Work or Work-bound audit in `RefreshReport@Context`, with the results and the attribution required for that use. If publication is due, a party authorized to issue the report makes it available to the intended audience under the applicable publication conditions.
 
 Assess the returned subject results for each receiving use, including any result that combines refreshed and retained branches. Reuse sufficient existing observations where applicable; a plan supplies no new observation or performance.
 
-When a gate applies, record its `G.Core` outcome (`pass`, `degrade` or `abstain`) with the policy IDs and cited evidence or source relations.
+For an admissibility or eligibility guard, record its `G.Core` outcome (`pass`, `degrade` or `abstain`), policy IDs and evidence or source relations. When an A.21 gate applies, establish its separate `GateDecisionResult` under the profile, including any `block` and what it prevents.
 
 #### G.11:4.3a - Causal-use refresh sentinels
 

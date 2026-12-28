@@ -6,12 +6,12 @@ section_id: "G.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.9/G.9__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
   - "G.9:4 — Solution"
-line_start: 157518
-line_end: 157871
+line_start: 158468
+line_end: 158821
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -78,7 +78,7 @@ Effective obligations/pins/triggers are computed as **union(expand(sets), explic
   `DefaultId.PortfolioMode`,
   `DefaultId.GammaFoldForR_eff`
   }
-  *(Use each default when its operation needs it. G.Core.DefaultGoverningDefinitionIndex identifies the governing definitions CC‑G5.28, CC‑G5.23 and CC‑G5.4 respectively.)*
+  *(Use each default when its operation needs it. G.Core.DefaultGoverningDefinitionIndex identifies the governing definitions CC‑G5.28, CC-G5.23 and CC‑G5.4 respectively.)*
 
 * `CorePinSetIds` := {
   `GCorePinSetId.PartG.AuthoringMinimal`,
@@ -143,7 +143,7 @@ ParityPlan := ⟨
 
 `ParityPlanRef := <ParityPlanId, planEdition>` designates one immutable plan edition. Changing its subject, baseline binding, comparator edition, or another active value that can change the run or its interpretation creates a new `planEdition`.
 
-For G.5 pin `TaskSignatureRef` and the effective `PortfolioMode`. When that selector uses G.4 CAL gates, pin its `TaskMapRef` and require the map’s task-signature reference to match. Omit selector references if no selector is used. Pin the effective dominance rule and portfolio mode wherever used.
+For a new selection (G.5-3) pin `TaskSignatureRef` and the effective `PortfolioMode`. When that selector uses G.4 CAL gates, pin its `TaskMapRef` and require the map’s task-signature reference to match. For a declaration alone cite the task and inclusion basis and retain any selector inputs the parity contract requires. Omit inapplicable selector references. Pin the effective dominance rule and portfolio mode wherever used.
 
 A later edition may retain the lineage ID only if it continues the same plan. Earlier `ParityPlanRef` values still resolve their original editions.
 
@@ -198,7 +198,7 @@ The report carries the `ParityPlanRef` and echoes the `BaselineBindingRef` used 
 
 #### G.9:4.2 — Parity planning (one `U.WorkPlan`)
 
-Start with the conclusion the report must support. Comparing how two methods perform on the same work holds that work fixed. Comparing the arrangements for providing a service can require following the different work, assistance and outcomes each arrangement produces under the same external conditions. Decide how far to follow the parts and their interaction by asking where a difference could change the recipient’s judgement. The time spent on one operation may settle a question about that operation. It may leave waiting between operations, or the work of another participant, decisive for the service as a whole.
+Start with the conclusion the report must support. To compare two methods on the same task, hold the task and the relevant starting conditions fixed. Each method can require different work. Comparing the arrangements for providing a service can require following the different work, assistance and outcomes each arrangement produces under the same external conditions. Decide how far to follow the parts and their interaction by asking where a difference could change the recipient’s judgement. The time spent on one operation may settle a question about that operation. It may leave waiting between operations, or the work of another participant, decisive for the service as a whole.
 
 If the comparison basis is yours to design, try keeping the proposed benchmark answers the same while varying an allowed method, use or dependence between parts. Could the recipient then need a different conclusion or a different explanation for it? Bring the missing distinction into the task, comparator or grounds for transfer. A known relation may already establish the answer throughout the intended range. If the task and comparator were supplied, check their applicability and use them. Record the conditions that make the resulting comparison repeatable:
 
@@ -214,7 +214,7 @@ If the comparison basis is yours to design, try keeping the proposed benchmark a
 7. **Bind comparator choice to CG-Spec.** Any numeric comparison or aggregation MUST be CSLC-admissible and cite the corresponding CG-Spec entry (`ComparatorSpecRef`). Compare corresponding coordinates on compatible scales and bases. A Pareto comparator can compare kWh with kWh and minutes with minutes in their own units. When a coordinate needs conversion or the admitted operation uses normalization, declare the applicable `UNM_id?`, `NormalizationMethodId[]?` and `NormalizationMethodInstanceId[]?` and establish that the mapping preserves the distinctions the comparator uses.
 8. **Declare the required result.** An admitted A.19.CPM comparison returns relation or poset tokens. Preserve established incomparability. `CompareEligibility` can also withhold comparison if required evidence is missing. Pin the dominance regime when using dominance, including for a frontier. Pin the portfolio mode when the operation uses one. Each can cite its applicable default through `G.Core.DefaultGoverningDefinitionIndex`. IlluminationSummary, coverage and regret remain telemetry unless a cited CAL policy promotes them.
 9. **Attach planned fillings when applicable.** If parity depends on planned slot fillings, this WorkPlan contains the relevant A.15.3 rows in `PlannedFillingRows[]`; each row points to a declaration member defined by its own pattern and has no independent reference or identity. Omit the field when no such row is needed.
-10. **Publish the relation and its receiving use (when invoked).** For distinct recovered F.17 meanings, establish the F.9 relation and the separate bounded-use claim and matching reliance. Cite G.7 calibration, CL and policy pins when that account uses them; its summary does not decide parity admissibility. For distinct kinds establish the directional correspondence and where it is defined (C.3.3, KB-01 and KB-03). If the comparison relies on preservation of a subkind order, establish that separately (KB-05). For a claim about an individual candidate, check its admissibility there and, if admitted, establish its classification under the receiving criterion (KB-04). Reuse an earlier judgement when it suffices for this use. Perform any separately required new check. A plane relation keeps its own basis. Any numerical assurance penalty follows the applicable B.3 model for the named use.
+10. **Publish the relation and its receiving use (when invoked).** For transfer between distinct F.17 meanings, establish the F.9 relation and the separate bounded-use claim and matching reliance. Cite any required calibration, CL and policy pins. The calibration summary does not decide parity admissibility. When relying on correspondence between kinds, establish its direction and where it is defined (C.3.3, KB-01 and KB-03). If the comparison relies on preservation of a subkind order, establish that separately (KB-05). For a claim about an individual candidate, check its admissibility there and, if admitted, apply the receiving criterion, retaining `unknown` when the evidence leaves it open (KB-04). Reuse an earlier judgement when it suffices for this use. Perform any separately required new check. A plane relation keeps its own basis. Any numerical assurance penalty follows the applicable B.3 model for the named use.
 
 #### G.9:4.3 — Execution protocol (run‑time / selector‑adjacent)
 
@@ -317,8 +317,8 @@ The extensions specify only the pins, references, policy IDs, triggers and links
   * `BridgeMatrixId?`
   * `CalibrationLedgerId?` / `BCT.id?`
   * `RegressionSetId?` / `SentinelId[]?` *(when sentinel wiring is used)*
-  * `CL/CL^k/CL^plane` *(only the channel values consumed or required by the calibration or named assurance account)*
-  * `Φ(CL) policy-id`, `Φ_plane policy-id`, `Ψ(CL^k) policy-id?` *(only when the receiving model or assurance account requires that policy)*
+  * `CL/CL^k/CL^plane` *(only the channel values consumed or required by the calibration, receiving rule or named assurance account)*
+  * `Φ(CL) policy-id`, `Φ_plane policy-id`, `Ψ(CL^k) policy-id?` *(when required by the calibration, receiving model or rule, loss calculation or named assurance account)*
   * `CrossingBundleId?` *(required for an actual flow/gate use whose governing rule requires the bundle)*
 * **RSCRTriggerSetIds:** `{GCoreTriggerSetId.BridgeCalibrationKit}` *(preferred; expands in `G.Core`)*
 * **RSCRTriggerKindIds (delta, if any):** `∅`
@@ -366,7 +366,7 @@ The extensions specify only the pins, references, policy IDs, triggers and links
   * `TargetSliceRef?`
   * `DistanceDefRef.edition?`
 * **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.EvidenceSurfaceEdit}`
-* **Notes (wiring-only):** Carry exactly the active fields of the C.21 replay basis. `TargetSliceRef` appears only when the parity computation consumes that A.2.6 selection and states its relation to `ClaimScopeRef`. Compatible same-semantics readings use the admitted C.16 comparison basis directly; actual distinct-local-sense use also cites the obtaining F.9 relation, direction, admitted use, and loss. C.21 defines the DHC semantics.
+* **Notes (wiring-only):** Carry exactly the active fields of the C.21 replay basis. `TargetSliceRef` appears only when the parity computation consumes that A.2.6 selection and states its relation to `ClaimScopeRef`. Compatible same-semantics readings use the admitted C.16 comparison basis directly. When a comparison relies on a relation between local senses, cite the obtaining F.9 relation, observed loss and the separate affirmative claim for the intended use, direction, rule and loss tolerance, with its current reliance basis. C.21 defines the DHC semantics.
 
 **GPatternExtension block: `G.9:Ext.QDArchiveParity`**
 **GPatternExtension: QDArchiveParity**
@@ -399,5 +399,5 @@ The extensions specify only the pins, references, policy IDs, triggers and links
   * `ExplorationBudgetPolicyId?`
   * `EvidenceTrace.PathSliceId?` *(for transfer‑keyed events)*
 * **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta}`
-* **Notes (wiring-only):** For open-ended parity, cite the policies and editions above and connect their telemetry to refresh. The extension adds no core rule.
+* **Notes (wiring-only):** For open-ended parity, cite the policies and editions above and connect their telemetry to refresh. If autonomy interacts with open-ended search, include the budget consumption and guard violations required by E.16-S7. The extension adds no core rule.
 

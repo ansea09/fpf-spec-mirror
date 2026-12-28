@@ -6,12 +6,12 @@ section_id: "E.23.CAE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:1 — Problem frame"
-line_start: 140551
-line_end: 140582
+line_start: 141501
+line_end: 141532
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -43,7 +43,7 @@ keywords:
 
 **First useful result.** Return the controlled observations, one or more qualified differential dispositions, the competing explanations still relevant to the inquiry, the limits of the result, and candidate routes to the patterns or domain Methods that could receive it. The disposition can inform a later choice. It does not choose or authorize the next Work or establish that the Work was performed. The probe result alone does not establish hidden memory or a causal mechanism. Either claim needs further grounds specific to this holder.
 
-**What changes in practice.** One failed performance alone does not show that the capability or memory disappeared. Ask whether the claimed demand, configuration, cue or routing, applicability selection, response access, adaptation, and enactment can be separated by a safe contrast. If an existing instruction selects development or redesign when the observed condition obtains, apply it within its terms. Where the choice remains open, obtain the authorized steering decision. Establish separately what was carried out.
+**What changes in practice.** One failed performance alone does not show that the capability or memory disappeared. Which safe contrast could distinguish the remaining explanations? Consider what a cue might reveal or a change in routing might affect. If an existing instruction selects development or redesign when the observed condition obtains, apply it within its terms. Where the choice remains open, obtain the authorized steering decision. Establish separately what was carried out.
 
 **What this buys.** The probe can recover a still-available response, avoid unnecessary redevelopment, locate an observed failure in a contribution or in its coordination with others, and return a smaller next question to the applicable pattern or domain Method. It works across unlike holders because the common part is the contrast and disposition, not one theory of memory, organization, learning, or model internals.
 

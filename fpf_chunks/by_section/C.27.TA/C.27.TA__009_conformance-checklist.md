@@ -6,12 +6,12 @@ section_id: "C.27.TA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__009_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:7 — Conformance Checklist"
-line_start: 75246
-line_end: 75259
+line_start: 76196
+line_end: 76209
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -48,7 +48,7 @@ keywords:
 | Check | Requirement |
 | --- | --- |
 | `CC-C27TA-1` | The result identifies the bearer or claim, temporal property, and reference and extent needed to interpret it. A window is required when the asserted claim depends on that window. A materialized result has claim content in a `C.2.1` episteme. |
-| `CC-C27TA-1a` | No generic context value is required. Measurement, effective scheme or scope, selected Structure, source or use boundary, local-use condition, currentness, reopen, coupling, direct relation, PatternID citation, and blocked overread appear only when changing that value could change the claim or receiving action. |
+| `CC-C27TA-1a` | No generic context value is required. Measurement, effective scheme or scope, selected Structure, source or use boundary, local-use condition, currentness, reopen, coupling, direct relation, PatternID citation, and blocked overread appear only when that value matters to the claim, its grounds or its use. |
 | `CC-C27TA-2` | The aspect label is a predicate or qualifier in claim content, not an identified temporal-aspect object, and the statement distinguishes the positive claim from C.27 adequacy. |
 | `CC-C27TA-3` | When present, PatternID citations are ordinary rule locators. Any direct relation uses a separate declaration reference and cites an obtaining occurrence only after its own predicate passes. |
 | `CC-C27TA-4` | Rhythm or cadence claims identify recurrence or order and its timing basis. Observational claims retain their observation window; general or planned rules retain their applicability. Cross-bearer fields are needed when the receiving use depends on that relation. |

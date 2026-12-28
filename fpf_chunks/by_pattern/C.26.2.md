@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.2.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
-line_start: 73659
-line_end: 74017
+line_start: 74605
+line_end: 74963
 dependencies:
   - "A.10"
   - "A.15"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.26.2:1 - Problem frame
 
-Use this pattern when you need to establish how a collective system acted from what its parts did and how their actions were connected. A single incident record can show one team sending a particular item and another receiving it. Several reports of activity can leave that same handoff open. Recover the actions and relations the claim requires, wherever their evidence is recorded.
+Use this pattern when you need to establish how a collective system acted or whether its participants were ready together (§4.7). Trace what its parts did and how their actions were connected. A single incident record can show one team sending a particular item and another receiving it. Several reports of activity can leave that same handoff open. Recover the actions and relations the claim requires, wherever their evidence is recorded.
 
 The pattern supports a bounded claim about the collective's current organization or behavior from the evidence available across its parts. Distinguish what those observations establish about the state from what explains its occurrence, and preserve uncertainty in either question.
 
@@ -50,7 +50,7 @@ Plain glosses:
 - `coordinated work or behavior`: role-work, service behavior, market participant traces, routine, commitment, artifact use, or coordinated action.
 - `distributed-state reading`: a minimal evidence-bound interpretation of coordinated work or behavior.
 - `carrier`: a log, trace record, dashboard, report, API response or other artifact that makes relevant work inspectable. A commitment, routine or change in work is distinguished from the record or observation used as evidence of it.
-- `faithful-enough export`: a representation good enough for the current decision; when it is not faithful enough, state what was lost and any cause established.
+- `faithful-enough export`: a representation adequate for the required finding or action; when it is not faithful enough, state what was lost and any cause established.
 
 ### C.26.2:2 - Problem
 
@@ -89,11 +89,11 @@ This separates two questions: what the collective was doing, and why it did so. 
 
 *What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → Were we ready together, and who could tell in time? → What could the recipient infer or do if the report lost that connection?*
 
-Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and, where needed, its cause or remedy (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
+Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the finding or decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and, where needed, its cause or remedy (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
 
 #### C.26.2:4.1 - Minimal claim principle
 
-Start with the narrowest claim that would let the recipient act. Name the participants, what they did together and for how long the evidence supports it. Separate following a standing instruction, taking a decision together and responding independently to the same event. If the work fits several accounts, keep the result they all establish. To claim a decision, recover who could decide and how they exercised that authority. To claim a change in expectations, find what the participants anticipated and how you know. Compare the readings in §5 and §5.2.
+Start with the narrowest claim that would answer the question or guide the action. Name the participants, what they did together and for how long the evidence supports it. Separate following a standing instruction, taking a decision together and responding independently to the same event. If the work fits several accounts, keep the result they all establish. To claim a decision, recover who could decide and how they exercised that authority. To claim a change in expectations, find what the participants anticipated and how you know. Compare the readings in §5 and §5.2.
 
 #### C.26.2:4.2 - Finish conditions
 
@@ -103,7 +103,7 @@ Keep established actions even if coordination remains unresolved. A supported re
 | --- | --- |
 | Minimal evidence-bound state assertion | State the collective bearer, the supported pattern of work or behavior, its observations or records and time window; add uncertainty, live alternatives and export limits when they affect the claim or use. |
 | Export-loss repair | Keep the state reading minimal and add a bridge or publication note about what the attempted report, survey, API response, dashboard, or policy sentence lost. |
-| Probe-coupled neighboring-pattern handoff | Apply `C.26.1` when the survey work, dashboard publication or use, interview, API operation, or publication act changed the state being evidenced while its output is being used as a passive read. |
+| Probe-coupled neighboring-pattern handoff | Apply `C.26.1` when the survey work, dashboard publication or use, interview, API operation, or publication act may have affected the interpretation of the output as evidence of state. |
 | Measurement or evidence neighboring-pattern handoff | Route the main support requirement to `C.16` for a measurement's scale and method, `A.10` for evidence provenance and bounded reliance, or `B.3` for a named assurance claim; keep audit requirements under their direct domain pattern. |
 | Work or authority question | Use the relevant work or authority pattern when the unresolved question concerns a command, routine, incentive or playbook. An adequate such account may already explain the enacted state. |
 | State claim not established | Retain the supported observations and identify the missing bearer, relation, timing or evidence basis. Do not assert the distributed state that those inputs fail to establish. |
@@ -123,9 +123,9 @@ Consider these alternatives when they change the proposed claim. Explaining obse
 
 ##### C.26.2:4.3.1 - Did the next participant use the result?
 
-**Trace one dependence at a time.** Which choice was still open when the result reached the chooser? Follow the value from production through dispatch, receipt and interpretation to the rule actually applied or the grounds of the decision. An answer arriving after commitment cannot have informed that commitment. It may still have guided a later revision. An earlier arrival establishes opportunity only. Applying a rule to the value can establish use even if a second condition independently settles the verdict.
+**Trace one dependence at a time.** When the result arrived, which step or choice could it still inform? Follow the value from production through dispatch, receipt and interpretation to the rule actually applied or the grounds of the decision. An answer arriving after commitment cannot have informed that commitment. It may still have guided a later revision. An earlier arrival establishes opportunity only. Applying a rule to the value can establish use even if a second condition independently settles the verdict.
 
-**What survived the handoff?** Start with a distinction that could change the next action. Follow how people and equipment stored it, changed its form, combined it with other results or left it out. Include what a participant could recover locally. At each transformation try two inputs requiring different uses. If the two inputs leave the recipient with the same output and the same other evidence, can the recipient still do the required work (§4.4)? A copied identifier can link the records without showing that anyone consulted the result. Conversely, an earlier decision can shape the work of a later participant who never receives the original value.
+**What survived the handoff?** Start with a distinction that could change the required finding, its grounds or the next action. Follow how people and equipment stored it, changed its form, combined it with other results or left it out. Include what a participant could recover locally. At each transformation try two inputs requiring different uses. If the two inputs leave the recipient with the same output and the same other evidence, can the recipient still do the required work (§4.4)? A copied identifier can link the records without showing that anyone consulted the result. Conversely, an earlier decision can shape the work of a later participant who never receives the original value.
 
 **Did a proposal change the plan before anyone acted on it?** Find who anticipated a consequence, who could still revise the choice and how the forecast entered that choice ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). The revision may avert the very event the warning described. To establish collective coordination, connect the participants’ contributions to that revision. Establishing who used the warning leaves open what would have happened without it.
 
@@ -146,7 +146,7 @@ For transfer, give the next developer the relation needed for the change. A coun
 To establish a loss in export, identify
 
 - what export was attempted;
-- what would have counted as faithful enough for the current decision;
+- what would have counted as faithful enough for the current use;
 - what state, coordination, evidence path, timing, role alignment, option structure, survivor relation, or use limit was lost.
 
 First check that at least one history fits the records. To test what the recipient can recover, try to reconstruct the claimed relation from the report and what else the recipient can use together by the deadline. Could it hold in one compatible history and fail in another? If so, find what distinguished the histories before export. If the source already left that question open, seek a better observation. If the recipient needs only an action, check for one feasible response across the entire group of histories still possible ([C.22 §5.2](https://fpf.tools/C.22:5.2)). Two histories indistinguishable at that point requiring incompatible actions suffice to refute the report’s adequacy. Even when each pair permits a common response, the whole group may lack one. Trace any loss back through the timing, roles, measurement, translation and changes of state before prescribing a remedy. Could a different message, observation or window preserve the distinction? Check that the sender can make it in time and may disclose it.
@@ -172,7 +172,7 @@ The evidence-bound state reading is a `U.Episteme` reading over coordinated work
 
 The useful state claim retains the collective bearer and boundary, the observed pattern, the evidence supporting it and its time window. Include persistence, probe or export conditions, serious alternatives and further subject work only when the receiving claim depends on them.
 
-Read the timing condition from the decision. Some decisions combine separately completed checks. For an ordered handoff, follow the same item from completion by one part to receipt by the next. For joint readiness, identify the required instant or period. A single observation can establish the joint state at an instant. Observations made at different times can also suffice when other evidence establishes the necessary overlap. One verified interruption during a period of required continuous readiness defeats that claim. When every history compatible with the observations satisfies the specified timing condition, accept it. When every such history violates it, report failure. When some satisfy it and others do not, retain the local readings and leave joint readiness open. If the observations conflict so that no history fits them, resolve that conflict before using them together.
+Which timing condition does the claim require? Some decisions combine separately completed checks. For an ordered handoff, follow the same item from completion by one part to receipt by the next. For joint readiness, identify the required instant or period. A single observation can establish the joint state at an instant. Observations made at different times can also suffice when other evidence establishes the necessary overlap. One verified interruption during a period of required continuous readiness defeats that claim. When every history compatible with the observations satisfies the specified timing condition, accept it. When every such history violates it, report failure. When some satisfy it and others do not, retain the local readings and leave joint readiness open. If the observations conflict so that no history fits them, resolve that conflict before using them together.
 
 A group may act together before any participant describes what it is doing. Start with the work even when the description arrives later. To carry a conclusion from the first window into the next, identify what had to persist, what could disrupt it and what evidence covers the gap (§5).
 
@@ -215,7 +215,7 @@ EnactedDistributedStateEvidence(
   unresolvedInterpretation? = ...,
   exportLoss? = ...,
   minimalSupportedClaim = ...,
-  boundedActionSupported = ...,
+  boundedActionSupported? = ...,
   unsupportedUse? = ...
 )
 ```
@@ -246,7 +246,7 @@ Follow the use of the same object in each role. A record of a rule can guide act
 
 #### C.26.2:4.10 - Case bank and near misses
 
-**Which rival account would change the next action?** Try to reproduce the observations without the proposed connection. Then keep the connection but change the explanation. A reading can survive the second test even when the explanation fails. If rival accounts differ only after a condition changes, seek that occasion before advising a change of practice. In [the cases in §5.2](https://fpf.tools/C.26.2:5.2), compare what you could report immediately with what you would need to establish separately.
+**Which rival account could change the finding or the next action?** Try to reproduce the observations without the proposed connection. Then keep the connection but change the explanation. A reading can survive the second test even when the explanation fails. If your finding or advice depends on a difference that appears only under other conditions, look for an occasion that could reveal it. In [the cases in §5.2](https://fpf.tools/C.26.2:5.2), compare what you could report immediately with what you would need to establish separately.
 
 #### C.26.2:4.11 - Evidence posture and confidence
 
@@ -261,7 +261,7 @@ EDSE claims become useful when the text says how much consequence the evidence c
 
 Publication or reuse under unchanged assumptions does not by itself raise the evidence posture. Select additional support from the receiving conclusion under C.26:12b.
 
-For a momentary claim, name the bearer, observations or carriers, window and minimal supported reading. Add the temporal, alternative or export detail that changes the receiving action; local use, reuse or a fuller form alone does not create that need.
+For a momentary claim, name the bearer, observations or carriers, window and minimal supported reading. Add the temporal, alternative or export detail needed to support the reading or the receiving action; local use, reuse or a fuller form alone does not create that need.
 
 The ordinary EDSE claim is minimal but actionable. It says: "this coordinated work or behavior supports this bounded reading for this use."
 
@@ -330,7 +330,7 @@ It also biases authors to keep primary grounding in distributed cognition, team 
 | CC-C26.2.7 | Serious alternative readings are considered when they change the claim or its use; no rival is invented merely to fill a field. |
 | CC-C26.2.8 | A load-bearing collective reading states the local observations and relations supporting the pattern. Its causal explanation is separately qualified and need not leave an unexplained residue. |
 | CC-C26.2.9 | Any survey, dashboard, report, API response, or policy sentence is typed as representation, carrier, or export, not as the distributed state itself. |
-| CC-C26.2.10 | For a measurement or export state the fidelity needed, what is preserved and any consequential loss. Establish a cause or remedy where the decision needs one, or state what remains open. |
+| CC-C26.2.10 | For a measurement or export state the fidelity needed, what is preserved and any consequential loss. Establish a cause or remedy where the question or decision calls for one, or state what remains open. |
 | CC-C26.2.11 | Export loss is stated when the claim depends on export that is not faithful enough for the declared use. |
 | CC-C26.2.12 | The evidence and uncertainty qualifications needed by the receiving claim remain recoverable. |
 | CC-C26.2.13 | Formal measurement uses `C.16`; a needed replayable source-to-use account uses `A.10`; a named assurance claim uses `B.3`. `QLP-3` retains the B.3 result for that target claim and use. A cross-context sense Bridge uses `F.9`. |
@@ -373,13 +373,13 @@ Apply these source contributions:
 - ground the claim in coordinated work before QL vocabulary appears;
 - state the evidence carriers and time window before stating the state reading;
 - examine alternatives where they change the state claim or receiving use;
-- treat survey/report/dashboard outputs as carriers or as instruments of a stated probe, not as the state;
+- distinguish the survey, report or dashboard output from the probe, the record carrying the output and the state it concerns;
 - escalate to measurement, evidence, assurance, or authority patterns when the use requires measurement, evidence, assurance, or authority support.
 
 ### C.26.2:12 - Relations
 
 - Builds on: `C.26`, `A.15`, `A.10`, `B.3`, `F.9`, `C.16`, `E.17.EFP`, `C.11`.
-- Coordinates with: `C.26.1` when the probe changes the state being evidenced and its output is being used as a passive read; `C.26.3` when the coordinated state is part of viability-envelope regulation.
+- Coordinates with: `C.26.1` when a possible probe effect leaves the reading in question; `C.26.3` when the coordinated state is part of viability-envelope regulation.
 - The distributed-state reading concerns the declared collective bearer and remains bounded by its supporting observations and time window.
 
 ### C.26.2:End

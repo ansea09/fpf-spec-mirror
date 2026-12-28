@@ -6,12 +6,12 @@ section_id: "C.2.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:5 — Archetypal Grounding"
-line_start: 59715
-line_end: 59721
+line_start: 60661
+line_end: 60667
 dependencies:
   - "A.13"
   - "A.15"
@@ -46,7 +46,7 @@ keywords:
 ---
 
 ### C.2.4:5 - Archetypal Grounding
-“Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
+“Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role”, recover the claim it came from, if any. Use `E.10.ROLE` when the claim leaves that word unclear. The word alone establishes no kind or assignment.
 
 On an operator’s console “P7 low” can draw attention to the pump. “P7 indicates 70 kPa, below the alarm setting of 90 kPa” makes the triggering observation explicit. Did this reading trigger the alarm? Check that the rule was enabled and that applying it to this reading raised the alarm. An earlier alert could still be latched. To choose a repair, distinguish instrument error from a change in the installation.
 

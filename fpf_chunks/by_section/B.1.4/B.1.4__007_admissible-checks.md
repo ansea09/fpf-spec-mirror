@@ -6,14 +6,13 @@ section_id: "B.1.4:4"
 section_title: "Admissible Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__007_admissible-checks.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:4 — Admissible Checks"
-line_start: 46623
-line_end: 46662
+line_start: 47567
+line_end: 47606
 dependencies:
-  - "A.1.1"
   - "A.14"
   - "A.15.1"
   - "A.15.2"
@@ -21,6 +20,7 @@ dependencies:
   - "A.3.2"
   - "A.3.4"
   - "B.1"
+  - "B.1.1"
   - "B.1.6"
   - "B.2"
   - "B.2.P"
@@ -50,7 +50,7 @@ For a temporal rule, establish how its user can determine the bearers, intervals
 - a reference and any conversion make the times comparable, and the rule for selecting the window or its actual bounds are available as the claim requires;
 - the selected combining rule and coverage/overlap policy hold; handle allowed overlaps and gaps as that rule requires, or narrow the use;
 - a changed identity is represented as a distinct input when appropriate, rather than hidden as another phase of the same carrier;
-- work-resource claims use `B.1.6`; positive temporal-aspect claims use `C.27.TA`, while a separate temporal-claim adequacy question uses `C.27`. Currentness uses `G.11`, and `A.10` recovers provenance and bounded reliance when needed.
+- work-resource claims use `B.1.6`; positive temporal-aspect claims use `C.27.TA`, while a separate temporal-claim adequacy question uses `C.27`. For continued use of earlier evidence see `B.3.4`. Use `G.11` for refresh of a shipped pack or related result and `A.10` for provenance and reliance.
 
 **B.1 invariant carry-through.** Apply an algebraic law only when the recovered relation and operator justify it. A unique prediction needs one value across all admitted orders, joins and choices or a further condition selecting it. Otherwise retain the supported alternatives. A bound can still settle a question across them (§2.1). An order structure can itself be the requested result.
 

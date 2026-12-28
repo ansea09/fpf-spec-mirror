@@ -6,12 +6,12 @@ section_id: "B.1.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:4 — Solution"
-line_start: 45919
-line_end: 45985
+line_start: 46863
+line_end: 46929
 dependencies:
   - "A.1"
   - "A.10"
@@ -56,11 +56,11 @@ Use an established fact about the whole directly when it settles the decision. T
 | Which characteristic of the whole is claimed? | `C.16` and `A.19`; `C.29` when a mathematical representation-choice, transfer or reliance question remains unresolved | Recover the bearer, characteristic, assignment or value, and scale, together with any threshold, aggregation or inference rule, and lens-use boundary required by the claim; identify any missing basis needed for that claim. |
 | What lets us inspect the claim? | C.2.1 for the account, A.2.4 for evidence or status use, A.10 for a source-to-use question, B.3 for assurance, C.29 for a mathematical lens, E.17 for a publication face | Identify the account and the evidence, assurance, description, representation, source or publication relation needed for this use. For architecture descriptions apply their specific pattern. |
 
-If grounds are missing, check whether the remaining possibilities support the same decision. Give that decision and its grounds when they do. Otherwise return the established contribution and identify the missing result that could change the answer.
+If a fact is missing, check that at least one possibility remains. Do all the possibilities support the same conclusion and the grounds you must give? If so, return it with those grounds. Otherwise return the established contribution and identify the missing result that could change the answer.
 
 #### B.1.2:4.2 - Select A Structure Only When The Joint Organization Matters
 
-When a decision depends on several results together, explain how they combine for that decision. In a design comparison, the relations and constraints stipulated for each option can warrant a conditional conclusion. When the claim selects a `U.Structure` under `A.22`, identify the subject whose organization is selected. Establish its independently identified constituents, the relation occurrences that obtain for that subject, the applied constraints and the named selection-use frame with its admissible action and stop or return condition. Relations between elements of a design can be present before the designed assembly exists.
+When a decision depends on several results together, explain how they combine for that decision. In a design comparison, the relations and constraints stipulated for each option can warrant a conditional conclusion. When the claim selects a `U.Structure` under `A.22`, identify the subject whose organization is selected. Establish its independently identified constituents, the relation occurrences that obtain for that subject, the applied constraints and the named selection-use frame with its admissible conclusion or action and stop or return condition. Relations between elements of a design can be present before the designed assembly exists.
 
 The selected structure is non-agentive. Selecting it does not establish systemhood or the relations being selected. A diagram or other representation can express the selected organization; its form alone supplies none of the four discriminators.
 
@@ -74,7 +74,7 @@ Mark the outcomes that meet the requirement. A request secures the result if its
 
 **What must we agree before committing the whole?** Work back from each promise to the outside contributions it needs and when. Keep alternative ways of meeting the promises together (B.1 §4.4). For requests drawing on one supply, ask the provider which combinations it can accept and which deliveries can result together. Include capacity already held for other work and any change triggered by the requests themselves. A guarantee for each request made alone leaves their joint fulfilment open.
 
-Which histories are possible under the same proposed rules? Start with the last decision. For each possible joint delivery, which actions would meet all the promises? Keep only actions that work across all deliveries the decision maker could still confuse at that point. Work back through earlier choices, keeping a choice only if it leaves a way to proceed after every possible response (C.43 §4.3). When the next decision maker may have forgotten an earlier choice or never learnt it, bring the possible histories together again by what that person can tell. Require the same instruction wherever they cannot distinguish histories that remain possible together. If none works, reconsider earlier choices you can still set. An earlier rule may prevent the conflict. If the choice belongs to someone else, keep all the alternatives they must be free to take. Check the instructions together, including decisions made separately by several parties ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)).
+Which histories are possible under the same proposed rules? For a promised chance of success, fix one feasible rule. For each circumstance the promise covers, calculate or bound the chance of success over the outcomes that can arise there ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)). Check individual guarantees as well. For a guarantee covering every case, proceed as follows. Start with the last decision. For each possible joint delivery, which actions would meet all the promises? Keep only actions that work across all deliveries the decision maker could still confuse at that point. Work back through earlier choices, keeping a choice only if it leaves a way to proceed after every possible response (C.43 §4.3). When the next decision maker may have forgotten an earlier choice or never learnt it, bring the possible histories together again by what that person can tell. Require the same instruction wherever they cannot distinguish histories that remain possible together. If none works, reconsider earlier choices you can still set. An earlier rule may prevent the conflict. If the choice belongs to someone else, keep all the alternatives they must be free to take. Check the instructions together, including decisions made separately by several parties ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)).
 
 Where no choice remains, find why. If an allowable delivery rules out every action, identify the shortfall and the terms that permit it. If the difficulty is deciding in time, group deliveries by the action that would work. Can the provider commit to one such group or tell us in time which group covers the delivery? Return the consequence to both parties while they can revise the proposal. Check what the revision would leave for the other promises (C.43 §4.1.1).
 

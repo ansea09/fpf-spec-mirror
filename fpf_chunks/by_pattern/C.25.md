@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.25.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
-line_start: 72362
-line_end: 72774
+line_start: 73308
+line_end: 73720
 dependencies:
   - "A.15"
   - "A.18"
@@ -53,14 +53,14 @@ keywords:
 
 - `C.17-C.19` for quality-related measurement families;
 - `C.16.P` when characteristic/scale/score wording is not yet recoverable;
-- `A.15` for method, work-plan, or work-occurrence gating;
+- `A.15` to distinguish the Method, WorkPlan and performed Work, and `A.21` for a decision at a gate;
 - `C.16.Q` for quality/evaluative-characterization wording before the endpoint is one explicit characteristic, Q-Bundle-shaped claim content, objective, or another governing pattern.
 
 **Use this pattern when** an engineering quality such as availability, resilience, security or maintainability may depend on several contributors that a reader must distinguish.
 
-**First useful move.** For which decision about which system or other subject? Which characteristic would settle it? Hold its value fixed. What could still change the answer? If one Characteristic on one declared Scale settles it, state it and stop. If the answer depends on several measures, or on a measure together with a scope, window or mechanism to be checked, keep those contributors together in one Q-Bundle.
+**First useful move.** What do you need to establish about which system or other subject? Hold a proposed characteristic’s value fixed. What could still change the answer or its required grounds? If one Characteristic on one declared Scale settles the question, state it and stop. If several contributors must hold together, express their connection in one Q-Bundle.
 
-**First result.** Write one readable quality claim about one exact bearer and include only the contributors on which its truth or the next receiving action depends. Ordinary prose can express that structure; no separate template is required. Before dropping several contributors, check what the proposed shorter account still tells its reader (§13).
+**First result.** Write one readable quality claim about one exact bearer and include only the contributors needed to establish it, explain it or act on it. Ordinary prose can express that structure; no separate template is required. Before dropping several contributors, check what the proposed shorter account still tells its reader (§13).
 
 **Nearest non-use.** Stay with the direct Characteristic pattern when one measure and Scale carry the claim. Use the direct scope, measurement, evidence, assurance, gate, publication, viability-envelope, or temporal pattern when that neighboring question—not quality-family decomposition—is the current work.
 
@@ -95,7 +95,7 @@ What did the reading leave open? If the uncertainty concerns the value of that o
 
 The full escalation form is:
 
-`Q-Bundle := <Name, QualityBearer, ClaimScope?, WorkScope?, Measures[CHR], QualificationWindow?, Mechanisms?, Status?, Evidence?>`
+`Q-Bundle := <Name, QualityBearer, ClaimScope?, WorkScope?, Measures[CHR]?, QualificationWindow?, Mechanisms?, Status?, Evidence?>`
 
 `Q-Bundle` names a C.25-local record-shaped portion of one episteme's claim content. It is not a new Kernel kind, an independently identified world object, or a second identity beside the enclosing episteme. That episteme supplies the claim content, one independently identified `QualityBearer` as its EntityOfConcern, and the effective reference scheme under which the quality claim is read.
 
@@ -110,7 +110,7 @@ A gate, publication, proxy, comparison, or roll-up cites the exact episteme or o
 - **Name.** The engineering quality family label. It need not identify a particular claim.
 - **QualityBearer.** The one independently identified EntityOfConcern of the enclosing claim episteme. It may be a `U.System`, `U.PromiseContent`, `U.Episteme`, or another entity under its direct identity pattern. When selected organization is the subject, use one `A.22` `U.Structure` with exact constituents, selected obtaining relations, applied constraints, and one selection-use frame. A list of local system-role kinds and assignment occurrences does not by itself identify a bearer.
 - **ClaimScope / WorkScope.** USM sets over `U.ContextSlice` describing where the claim holds or where the capability's deliverability claim may be evaluated. These are **set-valued scope objects**, not characteristics.
-- **Measures[CHR].** One or more admissible CHR characteristics, each bound to one declared scale.
+- **Measures[CHR].** One or more admissible CHR characteristics, each bound to one declared scale. Include them whenever the claim involves measurement. If it depends solely on a mechanism and a status, state how they must hold together.
 - **QualificationWindow.** The temporal policy under which the quality claim is judged.
 - **Mechanisms / Status.** References to realizations of operation families declared in `U.Mechanism` epistemes, control presences, certification states, or other named gating prerequisites. They are not measurements.
 - **Evidence.** Anchors that justify the measures, mechanisms, or scope claims.
@@ -197,7 +197,7 @@ Which properties must we keep distinct when deciding whether the quality has bee
 | [NIST SP 800-160 Vol. 2 Rev. 1](https://doi.org/10.6028/NIST.SP.800-160v2r1), cyber resilience | Separates the outcomes sought from the techniques used. | The presence of a technique can leave recovery under a particular disruption untested. | Adapt that separation in §§4.3 and 15.2. Keep a mechanism as a condition when the promise requires it. |
 | [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Distinguishes claims, arguments and evidence for interchange. | Their separation leaves the rule for joint success open. | Keep the distinction in §4.3. Use A.10 or B.3 for reliance or assurance when needed. |
 
-**What we derive here.** Identify the unit on which the properties have to coincide. For a given summary, vary the overlap it leaves open. Pay for distinctions that can change the recipient’s answer.
+**What we derive here.** Identify the unit on which the properties have to coincide. For a given summary, vary the overlap it leaves open. Make any required checks. For extra work, weigh what it can add to the answer or its grounds against its cost (C.11.DUA §4.2).
 
 **Defeating and reopen conditions.** Prefer a direct domain pattern when it already supplies a clearer composite-quality identity, aggregation law, and practitioner route. Reopen C.25 when:
 
@@ -212,15 +212,15 @@ Which properties must we keep distinct when deciding whether the quality has bee
 
 **C.27 temporal-claim relation.**
 
-Consult C.27 when effort, braking, redirection, stabilization, recovery rate or rhythm changes action. Include such a factor here only when it contributes to the quality claim. Temporal adequacy alone can leave other failure modes open.
+Consult C.27 when effort, braking, redirection, stabilization, recovery rate or rhythm matters to an explanation or a choice. Include such a factor here only when it contributes to the quality claim. Temporal adequacy alone can leave other failure modes open.
 
 **Other relations.**
 
 - **Builds on:** `A.2.6` for scope algebra, `A.6.1` for operation-declaration references when current, and `C.16 / A.18` for CHR legality.
 - **Coordinates with:**
-  - `C.2.2a`, `A.16.0`, `A.10` for ordinary reliance on a bounded cross-context use;
+  - `C.2.2a` for a language-state position, `A.16.0` for its history when needed, and `A.10` for ordinary reliance on a bounded cross-context use;
   - `B.3` only when a named assurance claim is current;
-  - `A.15` for gate use;
+  - `A.15` for role, Method and Work alignment, `A.21` for a gate decision;
   - `C.16.P` for unresolved characteristic, scale, score, metric, or proxy wording inside a quality-family statement;
   - `C.16.Q` for overloaded quality or evaluative-characterization wording;
   - `C.33`, `C.34`, and `C.35` when captured structure, lost structure, preservation, or generated-result adequacy becomes part of a composite architecture quality family;
@@ -230,7 +230,7 @@ Consult C.27 when effort, braking, redirection, stabilization, recovery rate or 
 
 #### C.25:12.1 - Endpoint function in evaluative classification
 
-Enter directly when the quality and its contributors are clear (§2). If you used `qualityTermAscription(...)`, follow it to the resulting Characteristic, Q-Bundle or objective under its own pattern.
+When the quality is clear, test which contributors the claim needs (§4.1). If you used `qualityTermAscription(...)`, follow it to the resulting Characteristic, Q-Bundle or objective under its own pattern.
 
 ### C.25:13 - Decision Test: Single Characteristic or Bundle?
 
@@ -339,7 +339,7 @@ Translate *resilience must be high* into the acceptance conditions of this decis
 
 Keep a familiar label such as *security requirement* when its content already makes the intended claim clear. If the label hides what is required, recover the endpoint:
 
-- fix the decision and subject, then choose the endpoint by what can still change the answer (§13),
+- fix the question and subject, then choose the endpoint by what can still change the answer or its required grounds (§13),
 - distinguish a proposed target, a prediction, an acceptance condition and a commitment by their grounds. For design, [express the intended quality as a test](https://fpf.tools/C.25:4.4) while the means of achieving it are still open.
 
 `C.16.Q` may still be the entry repair for overloaded quality wording, and `C.16.P` may repair characteristic, scale, score, metric, or proxy wording inside the same statement; `C.25` is the resting place only after the engineering quality family has been made explicit.
@@ -371,11 +371,11 @@ This boundary matters because the same word *quality* appears across those zones
 Align each measure with the corresponding measure, each scope with its scope, and likewise mechanisms, statuses, windows and evidence. Check the relation between them. A mechanism on one side cannot stand in for measured performance on the other.
 
 #### C.25:18.2 - Narrow slice versus whole family
-Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the decision differs, keep the distinction or restrict the use. To justify the reduction, show why the decision is determined throughout the proposed range.
+Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the answer or required justification differs, keep the distinction or restrict the use. Show how to obtain the required result from the summary throughout the proposed range (§13).
 
 **Can one service replace another across different continuations?** Compare services supplying the same usable result, followed by the same work requiring `k` free units of an interchangeable resource. Each service needs `h` units at its peak, then keeps `d` of them through the remaining work, with `0 ≤ d ≤ h`. With sequential use and these as the only limits, the requirement is `max(h, d + k)` (C.24 §4.1). Assume exact requirements and a fixed pair for each service throughout the family.
 
-**Will a replacement ever need more space?** Compare at the smallest and largest required `k` in the family. Let `F(k)` be the old requirement. The replacement fits within it exactly when its peak is at most `F(k)` and its retention is at most `F(k) − k`. The first limit is tightest at the smallest continuation requirement because `F` never decreases. The second is tightest at the largest because `max(h − k, d)` never increases. Gaps between sizes do not matter. With only outer bounds on size, passing at both bounds suffices. Failure at an unreachable size leaves the decision open. With no upper limit, test the peak at the minimum size and compare retention directly. If all nonnegative sizes are allowed, neither peak nor retention may increase. At zero only the peak matters and beyond both peaks the difference in requirements equals the difference in retention. With only upper estimates of the pairs, this compares sufficient reserves. The actual minima may rank differently.
+**Will a replacement ever need more space?** Compare at the smallest and largest required `k` in the family. Let `F(k)` be the old requirement. The replacement fits within it exactly when its peak is at most `F(k)` and its retention is at most `F(k) − k`. The first limit is tightest at the smallest continuation requirement because `F` never decreases. The second is tightest at the largest because `max(h − k, d)` never increases. Gaps between sizes do not matter. At an omitted finite endpoint that allowed sizes approach arbitrarily closely, use the limiting value. Both limits are continuous and allow equality. With only outer bounds on size, passing at both bounds suffices. Failure at a loose outer bound alone leaves the decision open. Check whether the family reaches or approaches sizes where the replacement fails. With no upper limit, test the peak at the lower endpoint, taking the limit if needed, and compare retention directly. If all nonnegative sizes are allowed, neither peak nor retention may increase. At zero only the peak matters and beyond both peaks the difference in requirements equals the difference in retention. With only upper estimates of the pairs, this compares sufficient reserves. The actual minima may rank differently.
 
 For an application where peak and retention move in opposite directions, see [§5](https://fpf.tools/C.25:5).
 
@@ -421,15 +421,15 @@ Before losing access, ask which revised requirements the next developer must han
 
 ### C.25:20 - Review Matrix and Repair Tests
 
-1. Could one Characteristic settle this use? Could a different case with the same figure reverse the decision?
+1. Could one Characteristic settle this use? Could a different case with the same figure change the answer or its required justification?
 2. Have scope, mechanisms, status and measures kept their distinct roles?
 3. Do the needed contributors hold together on the right bearer and occasions? What does the source leave open?
 4. Can the reader apply the gate without the family label or a report-only proxy?
-5. Where comparison needs cross-context correspondence, has the separate F.9 Bridge predicate been tested?
+5. If the comparison needs a semantic correspondence across different interpretation bases, have you tested the F.9 Bridge predicate and checked the proposed use separately (§18.3)?
 
 ### C.25:20a - Viability-envelope, quantum-like, and temporal-claim relation note
 
-Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence affects action. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
+Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence matters to an explanation or a choice. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
 
 For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, derive the relevant conditions from ways that work can fail, and obtain bounds from the receiving requirements and actual provision. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. A supported diagnosis can finish the use: a known violation establishes failure of the conjunction even while another condition is unknown; a positive viability claim needs all required conditions supported.
 
@@ -439,7 +439,7 @@ Useful outputs:
 
 - one `C.2.1` quality-claim episteme with Q-Bundle-shaped content when the issue is quality decomposition;
 - a `C.26.3` supported envelope diagnosis or conditional regulation proposal, with the grounds required by that result;
-- a `C.27` temporal-claim adequacy card when a claim used to change action says that an intervention changes a rate, recovery, or cadence; state its effort, window, and resistance where load-bearing;
+- a `C.27` assessment in prose or on a card when an intervention is said to change a rate, recovery or cadence. State the effort, window and resistance where they matter.
 
 #### C.25:20b - Architecture-decision Q-Bundle boundary
 

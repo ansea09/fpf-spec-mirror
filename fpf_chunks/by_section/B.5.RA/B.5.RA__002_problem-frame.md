@@ -6,12 +6,12 @@ section_id: "B.5.RA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:1 — Problem frame"
-line_start: 53271
-line_end: 53280
+line_start: 54217
+line_end: 54226
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -25,11 +25,11 @@ keywords:
 
 ### B.5.RA:1 - Problem frame
 
-Use this pattern when you have an argument or a reported result but cannot understand why it supports the conclusion you want to use. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and which conclusion they are offered to support. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
+Use this pattern when you need to recover or challenge the reasoning behind a reported result or conclusion. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and which conclusion they are offered to support. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
 
 The **argument** is the reasoning that connects premises to a conclusion. It may use a mathematical construction, a calculation or a subject inference from observations. The relevant practice supplies the permitted inference and the grounds for its premises.
 
-**First useful move:** state what you want to do with the conclusion, then recover the main reason offered for it. Follow the needed intermediate claims until you can explain the decisive transition and its conditions.
+**First useful move:** state what you want to do with the conclusion, then identify the main reason offered for it. If the reasoning is already clear and you need to challenge it, start with a question that could alter its support (§4.4a.5). Where the reasoning is unclear, follow the needed intermediate claims until you can explain the decisive transition and its conditions.
 
 The reader needs the subject preparation assumed by the source, or access to the missing explanation. Use an adequately understood result when its conditions fit the task. A request to understand the argument can stop before re-proving every established result it uses. A separate obligation to validate the entire proof or underlying observations selects the corresponding checking work.
 

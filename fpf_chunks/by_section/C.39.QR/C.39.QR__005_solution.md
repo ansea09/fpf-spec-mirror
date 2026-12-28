@@ -6,12 +6,12 @@ section_id: "C.39.QR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:4 — Solution"
-line_start: 98328
-line_end: 98514
+line_start: 99278
+line_end: 99464
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -193,7 +193,7 @@ When you deliberately take on only part of the work, settle who will use the ans
 
 **What else can I settle with this result?** You can return to the last question you put aside when the questions nest, each answer belongs to the question immediately enclosing it and earlier decisions can wait. Independent answers may arrive in any order. Find the questions each answer bears on and how long each decision can wait. If questions share a premise, follow that premise. Where did you rely on the same observation, choice or assumption? Match by what each refers to, including its version and time where they matter. Look for different names for the same subject. Follow intermediate conclusions into the decisions that used them.
 
-To check coverage, work back from the decisions in the original request as well. Which of their grounds can this result change? If this brings another use to light, follow it too. If you can check only some uses, say which. At each affected decision, work out what still follows. A conclusion can survive on its previous grounds or on independent evidence, need revision or have to wait.
+To check coverage, work back from the findings, decisions and other results originally requested. Which of their grounds can this result change? If this brings another use to light, follow it too. If you can check only some uses, say which. For each affected use, work out what still follows. A conclusion can survive on its previous grounds or on independent evidence, need revision or have to wait.
 
 A reference can reveal a possible dependency. To decide what to reopen, identify the premise the recipient actually used and which conclusions still follow when it changes ([§5.6](https://fpf.tools/C.39.QR:5.6)).
 

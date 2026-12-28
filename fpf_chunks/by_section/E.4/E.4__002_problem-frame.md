@@ -6,12 +6,12 @@ section_id: "E.4:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4/E.4__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4 — FPF Ecosystem Architecture: Framework Families, Products and DPF Suites"
   - "E.4:1 — Problem frame"
-line_start: 114490
-line_end: 114497
+line_start: 115440
+line_end: 115447
 dependencies:
   - "C.20"
   - "C.33"
@@ -51,5 +51,5 @@ This pattern helps FPF users, framework authors and stewards answer any of these
 
 Primary `EntityOfConcern`: the FPF-grounded pattern ecosystem for one named ecosystem question. For a first answer, name the question and classify the likely case. Point to the pattern that addresses it, or state which distinction is missing. Open a complete ecosystem-architecture record only when the answer must settle durable architecture or support later reliance.
 
-The distinction determines the next contribution: `E.4.FPF` handles the form of FPF itself; `E.11` and `E.17` handle first entry and publication; `E.4.DPF` handles domain or local framework authorship. Use §4.2 for a proposed Suite and §4.1 for support units and adjacent products.
+For the form of FPF itself use `E.4.FPF`. Use `E.11` for first entry, `E.17` for a presentation derived from a source and `E.24.PUB` to establish what is available to the reader. For domain or local framework authorship use `E.4.DPF`. Use §4.2 for a proposed Suite and §4.1 for support units and adjacent products.
 

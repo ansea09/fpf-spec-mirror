@@ -6,12 +6,12 @@ section_id: "C.40.OD:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:9 — Consequences"
-line_start: 106364
-line_end: 106367
+line_start: 107314
+line_end: 107317
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

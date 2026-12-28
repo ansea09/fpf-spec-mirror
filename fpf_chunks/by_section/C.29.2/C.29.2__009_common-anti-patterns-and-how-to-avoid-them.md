@@ -6,12 +6,12 @@ section_id: "C.29.2:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 79520
-line_end: 79533
+line_start: 80470
+line_end: 80483
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -40,7 +40,7 @@ keywords:
 | A branch chooses an exactly known sign of an arbitrary real value | Explain how that sign is obtainable from the available representation; use a justified enclosure or return the unresolved comparison. |
 | The invariant holds, so the loop finishes | Supply the separate progress argument or state the continuing behavior intended. |
 | A tiny equation residual proves a tiny answer error | Connect residual to output error under the applicable conditioning or other subject argument. |
-| One matrix operation costs one step | Expand the operation count and storage for the matrix dimensions and representation. |
+| One matrix call is taken to cost the same for every size | Check which operations the cost model counts. For time or space, include the work and storage the call needs at the stated dimensions and representation. |
 | The dense array fails, so no simulation is possible | Retain the dense-allocation rejection; examine the needed output and an applicable alternative algorithm. |
 | A smaller numeric type is an exact compression | State the changed precision and establish the error consequence. |
 | A reference simulator defines what the physical system did | Retain the computational result and use C.29.3 for preparation, execution and result-reading correspondence. |

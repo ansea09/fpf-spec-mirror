@@ -6,12 +6,12 @@ section_id: "A.17:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.17/A.17__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.17 — Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured"
   - "A.17:4 — Solution"
-line_start: 38998
-line_end: 39037
+line_start: 39859
+line_end: 39898
 dependencies:
   - "A.17"
   - "A.18"
@@ -43,7 +43,7 @@ keywords:
 
 **Establish “Characteristic” as the one canonical construct for “what is measured.”** In every FPF context, the _aspect or trait_ being measured MUST be referred to as a **Characteristic**. This term replaces “axis” or “dimension” when they are used as names for the measured aspect; Plain aliases must keep that mapping clear. By fixing a single name and schema, we separate a **Characteristic** from its **Scale** (and **Unit**), and from any observed **Value/Level** on that scale. The solution also differentiates single-entity vs multi-entity cases and binds all measurements to the standard CSLC sequence.
 
-**Which aspect matters?** Work back from the act that could fail. What would count as enough, for whom and under which conditions? Vary the counterpart while leaving the proposed bearer unchanged. If the answer changes, a reading about that bearer alone leaves something out. You may need the relation, or separate readings and a rule connecting them.
+**Which aspect matters?** What finding or action will rely on the measurement? What would count as enough, for whom and under which conditions? Vary the counterpart while leaving the proposed bearer unchanged. If the answer changes, a reading about that bearer alone leaves something out. You may need the relation, or separate readings and a rule connecting them.
 
 Suppose the available amount must meet the requirement on each occasion. Match them on the **same** occasion. If the least supply covers the greatest requirement, all matches work. If it falls short, can those extremes occur together? To rule out a guarantee, find a possible match in which supply falls short. Where subtraction is meaningful, subtract the requirement from the supply in each allowed match. A nonnegative lower bound on these margins suffices. If someone must also decide which amount to change, check whether the margin alone still suffices.
 

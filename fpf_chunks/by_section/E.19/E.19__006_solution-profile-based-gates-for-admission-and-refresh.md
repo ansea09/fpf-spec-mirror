@@ -6,12 +6,12 @@ section_id: "E.19:4"
 section_title: "Solution — Profile-based gates for admission and refresh"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__006_solution-profile-based-gates-for-admission-and-refresh.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:4 — Solution — Profile-based gates for admission and refresh"
-line_start: 137278
-line_end: 137831
+line_start: 138228
+line_end: 138781
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -162,7 +162,7 @@ Focus review effort where it can improve semantic and ontological trust. Keep ro
 * **Whole-span precise language.** Reviewers SHOULD apply the complete connected Solution in `F.19` to the selected FPF-governed span: recover meaning, test the contribution of each optional expression, and compare useful content before and after repair. Retain its precision-before-coarsening order, cold intended-reader recovery, evidence-selection and coverage conditions. For a claim spanning kinds of holon, composition scales or levels of model abstraction, use F.19:4.3.1.1. If the text supports only a narrower conclusion, apply C.39.GA when it promises the broader argument. If an FPF meaning remains unresolved, use E.10 or its subject pattern.
 * **Precision-restoration distribution must be preserved.** Apply `CC-E19-21`; keep only review-specific questions here and use the declared language or subject owner for the repair.
 * **Review-specific continuity questions.** Apply these to the changed claim and affected uses:
-  1. Is the pattern's own `EntityOfConcern`, first useful move, practical delta, and any action-changing applicability boundary recoverable, with its action guidance before auxiliary wording, publication, architecture-placement, package, or quality apparatus?
+  1. Can the reader recover the pattern’s own `EntityOfConcern`, first useful move, practical gain and any limit that affects the conclusion or action before encountering auxiliary wording, publication, architecture-placement, package or quality guidance?
   2. After wording or reference migration, does the claim still reach the same referent through the intended slot or reference position and alignment path? Record any deliberate retargeting in the governing change decision.
   3. When phrase apparatus, semio bias, architecture placement, package rationale, or quality apparatus changed, did the repair preserve the function the claim needed and remove only the displaced apparatus? Name each outside definition, constraint, or test by its supplying pattern and use a formal identity only for a live distinction or named reliance.
   4. Do the affected current consumers still receive the intended meaning and use? Resolve semantic, mechanical, or compatibility changes in the affected sources; report unresolved conflicts rather than creating a disposition for every unaffected consumer.
@@ -521,12 +521,12 @@ A grouped verdict such as `uses preserved or added` or `usability preserved` can
 For each changed wording group:
 
 1. pin the old and candidate wording and the exact use it serves;
-2. state in plain language the subject, concrete action or choice, visible result, and any stop or exit the use needs;
+2. state in plain language the subject, concrete judgement, action or choice, visible result, and any stop or exit the use needs;
 3. compare the old and candidate head and modifiers, modal force, admitted referents or actions, applicability boundary under its governing rule, and local interpretation burden. Check every widening or narrowing against that rule and the accepted change decision, independently of the reader-plausibility question in the next step;
 4. if independent local evidence makes one rival reading plausible to the intended reader and its treatment can differ, test that case. Use the plausible-reader test to decide whether an explicit guard contributes to the final wording; the extension comparison remains required. Do not invent an alien or excluded case to fill the review form; and
-5. apply the differential disposition. `preserved` requires no unauthorized widening or narrowing and no greater decoding burden: a reader must not need campaign memory or an ontology-development memorandum to recover the action.
+5. apply the differential disposition. `preserved` requires no unauthorized widening or narrowing and no greater decoding burden: a reader must not need campaign memory or an ontology-development memorandum to recover the judgement or action.
 
-For a new action-guiding paragraph with no predecessor, do not invent history or a foil. Verify that the local wording exposes a recognizable situation, concrete action or choice, visible first result, and any independently grounded applicability or neighboring-pattern boundary needed for use.
+For a new action-guiding paragraph with no predecessor, do not invent history or a foil. Verify that the local wording exposes a recognizable situation, concrete judgement, action or choice, visible first result, and any independently grounded applicability or neighboring-pattern boundary needed for use.
 
 Formatting, typo, link, citation, or exact-reference corrections remain mechanical when the smallest comparison proves that no `E.8:4.1.2` materiality value changed. A bounded semantic edit checks only its affected wording group and use probe. Reuse an earlier hunk or language result only when the object and compared editions, changed scope, and assurance question match this extension, modal-force, applicability, and interpretation-burden test; idea presence or broad-use preservation is not enough. Complete the review in the same increment on the stable candidate before acceptance or landing. It requires neither per-edit review nor a new ledger, and the first finding does not trigger a handoff.
 
@@ -534,9 +534,9 @@ Formatting, typo, link, citation, or exact-reference corrections remain mechanic
 
 | Disposition | Semantic test and recoverability |
 | --- | --- |
-| `preserved` | The situation, action, result, and any action-changing boundary carried by the prior use remain semantically available; every material changed wording group retains its head-and-modifier extension, modal force, admitted valid cases, valid rule-defined exclusions, and no-greater-decoding-burden condition. The declared use remains admissible and replayable from the pinned editions. |
+| `preserved` | The situation, judgement or action, result and boundaries that affected the prior use remain recoverable. Every material changed wording group retains its head-and-modifier extension, modal force, admitted valid cases, valid rule-defined exclusions, and no-greater-decoding-burden condition. The declared use remains admissible and replayable from the pinned editions. |
 | `improved` | The required old use and every required changed-wording boundary remain preserved, and the same bounded comparison also demonstrates an action, result, boundary, affordability, or interpretation-burden gain. |
-| `transferred` | A discoverable handoff leads through the named neighboring pattern or combination to the needed action and its result. A bare pattern ID or unreachable action is `regressed`. |
+| `transferred` | A discoverable handoff leads through the named neighboring pattern or combination to the needed judgement or action and its result. A bare pattern ID or an unreachable step is `regressed`. |
 | `intentionally retired` | An accepted decision drops a harmful or false old action and supplies the corrected positive action or boundary as the recoverability endpoint. |
 | `regressed` | A required action, result, risk disclosure, cheap exit, or usable handoff is absent; or changed wording changes modal force, widens or narrows admitted referents or actions without an accepted basis, alters a rule-defined applicability boundary, or makes the reader decode more unstated ontology. Repair or an explicit retirement decision is required. |
 
@@ -548,7 +548,7 @@ A required `regressed` probe prevents a positive conclusion, but it does not sto
 
 | Outcome | Semantic test |
 | --- | --- |
-| **adequate for the candidate-only use** | The intended reader can recognize the situation and use the candidate's guidance to obtain the result specified by the independent basis for this use. The entry makes the first move available. The developed text supplies the choices, grounds, connections and action-changing boundaries needed to finish. |
+| **adequate for the candidate-only use** | The intended reader can recognize the situation and use the candidate's guidance to obtain the result specified by the independent basis for this use. The entry makes the first move available. The developed text supplies the choices, grounds, connections and limits needed to finish. |
 | **absent or insufficient for the candidate-only use** | The use is only promised, ambiguous or unsupported. The reader would have to invent a necessary operation or ask about a condition the text gives them no way to recognize. A correct first result or a successful worked case can expose precisely where the promised use still lacks guidance. |
 
 A missing candidate-only decision or basis is `absent or insufficient`; it never licenses a fabricated prior edition. Absence for a required new use prevents a positive conclusion but does not stop the other independent probes. Missing optional breadth alone does not block a positive conclusion. It provides no grounds for breadth, transfer or exceptional-expression claims. If no exact new intended use is selected, no candidate-only check opens.
@@ -562,7 +562,7 @@ A missing candidate-only decision or basis is `absent or insufficient`; it never
 
 Read the connected treatment from the practitioner's original question. Where the intended use spans kinds of holon, composition scales or levels of model abstraction, follow the relations that the conclusion requires. Can the reader recognize which conditions matter from the situation and use the stated grounds when those conditions change? When a particular occurrence is the subject, its own facts can settle the question. For a method, set aside the illustrations and identify where readers can recover the reasoning for the whole promised use. Return any missing step to the choice it affects.
 
-**When the Solution uses a boundary or guard.** Judge each guard for which independent local evidence makes the exact rival reading plausible to the intended reader and whose presence changes action. Check whether any remaining guard merely supplies the outline that the positive Solution should state directly. Refine this question by boundary whenever boundaries can pass, fail, or route independently. This guard check leaves the rule-defined extension comparison above intact.
+**When the Solution uses a boundary or guard.** Judge each guard for which independent local evidence makes the exact rival reading plausible to the intended reader and whose presence affects what the reader can establish or do. Check whether any remaining guard merely supplies the outline that the positive Solution should state directly. Refine this question by boundary whenever boundaries can pass, fail, or route independently. This guard check leaves the rule-defined extension comparison above intact.
 
 **When the Solution concerns a Method, work, or world-side change.** First distinguish content that defines, constrains, tests, or guides from an assertion of one actual occurrence. Method guidance alone triggers no fictive performer or Work. When an account asserts dated `U.Work`, verify the §4 actual-Work account; when it asserts a world-side change, identify the change relation, the pattern that defines it, and the things it relates. Keep the intended-reader position, any qualifying A.3.2 method-description episteme, actual performer, Work, and problem-facing result separate. A literal dated-Work claim is defective if an episteme, checklist, plan, prose, or intended-reader or representation position performs Work. Judge ordinary metonymy through `F.19`.
 

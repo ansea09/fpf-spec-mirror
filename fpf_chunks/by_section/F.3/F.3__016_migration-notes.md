@@ -6,12 +6,12 @@ section_id: "F.3:15"
 section_title: "Migration notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__016_migration-notes.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:15 — Migration notes"
-line_start: 144752
-line_end: 144760
+line_start: 145702
+line_end: 145710
 dependencies:
   - "A.11"
   - "A.7"
@@ -35,7 +35,7 @@ keywords:
 ### F.3:15 - Migration notes
 
 1. **Usage clarifies.** Merge only when the recovered source uses support interchangeability for the receiving question; lack of a decisive comparison leaves it unresolved.
-2. **Usage diverges.** Split and add a counterexample when argument patterns or entailments pull apart.
+2. **Usage diverges.** Show which difference in the source’s meaning requires a split. Check it with a counterexample, keeping the relevant facts fixed.
 3. **Edition changes.** Recover the changed basis and claim.
 4. **Labels drift.** Repair Tech or Plain without silently changing the claim.
 5. **Dormant claim.** Omit it from the active comparison when it no longer changes the receiving answer; do not fold it into another claim without evidence.

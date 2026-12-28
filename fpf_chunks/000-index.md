@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `b3afa1ddf451abe2dcc66e17bc6af88a787ced43`
+Commit SHA: `e63a5140c4c2a88a604bbf739677adb742bd0ecc`
 
 Chunking method: `pattern-aware`
 
-Patterns: `436`
+Patterns: `445`
 
 ## Patterns
 
@@ -27,6 +27,7 @@ Patterns: `436`
 - [A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds](by_pattern/A.2.7.md)
 - [A.2.8 — U.Commitment — Individual Duties to Act or Refrain](by_pattern/A.2.8.md)
 - [A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition](by_pattern/A.2.8.PER.md)
+- [A.2.8.RT — Establish Who Can Require or Change What](by_pattern/A.2.8.RT.md)
 - [A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use](by_pattern/A.2.9.md)
 - [A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description](by_pattern/A.3.md)
 - [A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability](by_pattern/A.3.1.md)
@@ -52,6 +53,12 @@ Patterns: `436`
 - [A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description](by_pattern/A.6.RSIG.md)
 - [A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)](by_pattern/A.6.B.md)
 - [A.6.C — Contract Unpacking for Boundaries](by_pattern/A.6.C.md)
+- [A.6.CO — Design Cooperation Between Autonomous Agents](by_pattern/A.6.CO.md)
+- [A.6.CO.NET — Design an Offer Through a Group or Intermediary](by_pattern/A.6.CO.NET.md)
+- [A.6.CO.AL — Align What Participants Can Conclude About an Undertaking](by_pattern/A.6.CO.AL.md)
+- [A.6.CO.ST — Coordinate Through the Work Itself](by_pattern/A.6.CO.ST.md)
+- [A.6.CO.FIX — Make Local Corrections Work Together](by_pattern/A.6.CO.FIX.md)
+- [A.6.CO.RE — Decide What to Rely On and What to Check](by_pattern/A.6.CO.RE.md)
 - [A.6.RO — Choose Which Reporting Options to Offer Together](by_pattern/A.6.RO.md)
 - [A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed](by_pattern/A.6.REL.md)
 - [A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme](by_pattern/A.6.0.md)
@@ -91,6 +98,7 @@ Patterns: `436`
 - [A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory](by_pattern/A.11.OP.md)
 - [A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What](by_pattern/A.12.md)
 - [A.13 — The Agential Role & Agency Spectrum](by_pattern/A.13.md)
+- [A.13.IP — Infer an Agent’s Policy or Aim from Its Actions](by_pattern/A.13.IP.md)
 - [A.14 — Mereology: Components, Portions, Aspects & Phases](by_pattern/A.14.md)
 - [A.15 — System-Role–Method–Work Alignment](by_pattern/A.15.md)
 - [A.15.1 — U.Work: Dated Performed Work Occurrence](by_pattern/A.15.1.md)
@@ -127,6 +135,7 @@ Patterns: `436`
 - [A.19.SelectorMechanism — Selection Kernel](by_pattern/A.19.SelectorMechanism.md)
 - [A.20 — Constraint Validity for Transformation Steps](by_pattern/A.20.md)
 - [A.21 — Gate Decisions from Independent Check Results](by_pattern/A.21.md)
+- [A.21.AU — Put Authority Checks Where They Can Still Govern Action](by_pattern/A.21.AU.md)
 - [A.22 — Structure and Structural Views](by_pattern/A.22.md)
 - [A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)](by_pattern/A.22.CGUS.md)
 - [B.1 — Holon Aggregation and Part-Whole Construction](by_pattern/B.1.md)

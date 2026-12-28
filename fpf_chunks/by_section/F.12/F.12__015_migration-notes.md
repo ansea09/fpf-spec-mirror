@@ -6,15 +6,17 @@ section_id: "F.12:14"
 section_title: "Migration notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__015_migration-notes.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:14 — Migration notes"
-line_start: 148332
-line_end: 148340
+line_start: 149282
+line_end: 149290
 dependencies:
   - "A.10"
   - "A.15.1"
+  - "A.17"
+  - "A.18"
   - "A.2.3"
   - "A.3.2"
   - "A.6.1"
@@ -51,8 +53,8 @@ keywords:
 
 1. **Promise revision.** Keep the old promise-content identity, evaluation results, and status assertions; evaluate the new claim separately.
 2. **Monitor change.** State whether the new observation model directly measures the promised characteristic or needs a separately defined indicator relation; preserve past evidence identity.
-3. **Scope correction.** Retire a result or status assertion about the wrong Work or population and issue a corrected evaluation rather than redefining the promise.
+3. **Scope correction.** Withdraw the inference about the wrong Work or population. Keep any valid finding within its scope and issue a corrected evaluation for the original promise.
 4. **Scale and unit change.** Apply the direct conversion and measurement relations; use F.9 only when local meanings also differ.
 5. **Population refinement.** Check what the promise distinguishes. A new regional breakdown can refine the evidence for the same joint test. A minimum for each region changes the test if only the joint total mattered.
-6. **Indicator retirement.** Prefer direct measurement when available; keep prior indicator-dependent results, status assertions, and evidence uses with their original limits.
+6. **Indicator retirement.** Use direct measurement when adequate and permitted by the terms. Check any separate duty to report the indicator. Keep prior indicator-dependent results, status assertions, and evidence uses with their original limits.
 

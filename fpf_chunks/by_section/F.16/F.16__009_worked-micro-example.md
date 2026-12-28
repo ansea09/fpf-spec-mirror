@@ -6,12 +6,12 @@ section_id: "F.16:8"
 section_title: "Worked micro-example"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__009_worked-micro-example.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:8 — Worked micro-example"
-line_start: 149640
-line_end: 149697
+line_start: 150590
+line_end: 150647
 dependencies:
   - "A.10"
   - "A.15"
@@ -76,7 +76,7 @@ With 40 confirmed minutes lost and four unobserved, the rest available, both ver
 
 **Change only the acceptance rule.** Suppose it counts every unobserved minute as downtime. The calculation now counts 44 minutes and returns `NotMet`. The total time the service was actually unavailable is still uncertain. If the provider also promised to deliver a complete trace, check delivery of that trace separately. For the author, varying the rule while keeping the observations fixed lets the reader see which conclusion came from the agreement.
 
-**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations use the full allowance per day. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and records before showing the grouping.
+**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations even forty minutes can fit if distributed evenly. Each day would lose 1⅓ minutes, within the 1.44-minute limit. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and records before showing the grouping.
 
 #### F.16:8.1 - Applying the canvas to a multi-source availability case
 
@@ -88,7 +88,7 @@ The following is an application sketch. Supply the named source passages, exact 
 
 **Actual subjects and routes.** The agreed promise content and its promise-use, delivery, and fulfilment relations use A.2.3; the service-delivery Work and separate evaluation Work use A.15.1; the exact observations, availability characteristic, scale, and values use C.16; A.6.1 identifies the evaluation application and result binding; F.12 supplies the evaluation shape; A.10 describes the independently established evidence relations and qualifies the bounded reliance; and B.3 applies only when an actual named assurance claim is current.
 
-To recognize the runbook as a MethodDescription under A.3.2, identify its one admitted Method as its exact subject and a substantive claim about that Method as a way of doing. Name the edition here only when it changes the evaluation result or replay.
+To recognize the runbook as a MethodDescription under A.3.2, identify its one admitted Method as its exact subject and a substantive claim about that Method as a way of doing. Identify the edition where the claim or its replay depends on it. If the question is which runbook staff used, seek evidence of that use (F.11).
 
 **Source basis.** Cite the applicable agreement and its availability clause, the log definitions, and the observation procedure. Where a party has adopted an ITIL definition or an IEC convention, give the relevant edition and passage and show how it applies here. Identify which adoption or agreement gives it effect.
 

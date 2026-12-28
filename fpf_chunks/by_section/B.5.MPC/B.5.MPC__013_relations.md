@@ -6,12 +6,12 @@ section_id: "B.5.MPC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:12 — Relations"
-line_start: 52537
-line_end: 52556
+line_start: 53481
+line_end: 53500
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -52,6 +52,6 @@ keywords:
 | **Uses A.6.1 for realization semantics** | Keeps a declared operation, its realization relation and the performance of a Method distinguishable when those claims matter to the executing arrangement. |
 | **Uses A.15.9 for a needed contribution from another practice** | Helps obtain the result, explanation or formulation that the next operation needs, with its receiving use made explicit. |
 | **Coordinates with C.39, C.39.INV and C.40** | Constructs a rule for a later choice, finds a missing operation from its required effect and develops the repertoire when a useful new construction becomes possible. |
-| **Uses C.11.DUA for a decision about further effort** | Compares whether additional calculation, observation, explanation or checking can change the receiving action enough to justify its cost. |
+| **Uses C.11.DUA for a decision about further effort** | Compares whether additional calculation, observation, explanation or checking could improve the answer, its grounds or the action enough to justify the full cost. Keep any required check. |
 | **Uses B.3 and B.3.3 for stronger assurance questions** | Qualifies evidence and assurance for the claim and use when a conditional consequence or ordinary construction no longer suffices. |
 

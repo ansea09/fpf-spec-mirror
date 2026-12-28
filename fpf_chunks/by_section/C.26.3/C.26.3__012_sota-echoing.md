@@ -6,17 +6,18 @@ section_id: "C.26.3:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:11 — SoTA-Echoing"
-line_start: 74396
-line_end: 74414
+line_start: 75342
+line_end: 75360
 dependencies:
   - "A.10"
   - "A.15"
   - "A.19"
   - "A.3"
+  - "A.3.3"
   - "A.6"
   - "B.3"
   - "C.16"
@@ -56,6 +57,6 @@ Apply these source contributions:
 - state the envelope before importing source terminology;
 - use a source analogy only through the subject claim and relations it supports;
 - keep sensors, probes, metrics, candidate interventions, and every recovered direct object distinct;
-- state adaptation cost and failure mode;
+- state the failure mode and the cost of any adaptation;
 - apply ordinary quality and measurement patterns to one-scalar quality concerns.
 

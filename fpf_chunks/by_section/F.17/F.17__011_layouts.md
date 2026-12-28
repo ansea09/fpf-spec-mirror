@@ -6,12 +6,12 @@ section_id: "F.17:9"
 section_title: "Layouts"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__011_layouts.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:9 — Layouts"
-line_start: 150074
-line_end: 150091
+line_start: 151024
+line_end: 151041
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -53,7 +53,7 @@ keywords:
 
 F.17 admits two common layouts.
 
-Layout A, scheme-first: keep the left rail fixed and add one exact reference-scheme column per selected interpretation basis. Use this when the reader's comparison concerns local senses under named schemes.
+Layout A, scheme-first: keep the left rail fixed and add one exact reference-scheme column per selected interpretation basis. In each column give the exact expressions and sense claims or references to their cells. Two meanings under one scheme still need separate cells. Use this layout when comparing local senses under named schemes.
 
 ```text
 UTSRowId | Unification thread | Block | Governed value | Governed value kind | Defining or constraining pattern

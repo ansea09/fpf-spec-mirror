@@ -6,12 +6,12 @@ section_id: "B.1.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:0 — Use This When"
-line_start: 45661
-line_end: 45676
+line_start: 46605
+line_end: 46620
 dependencies:
   - "A.1"
   - "A.10"
@@ -33,7 +33,7 @@ keywords:
 
 Use this pattern when a claim about an assembly, its architecture or its assurance depends on connections among parts, members, phases, portions or outside suppliers. A single arrow can stand for order, mapping, parthood, supply of a resource or several relations at once.
 
-**First useful move.** What change could reverse the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
+**First useful move.** What change could alter the conclusion, its grounds or the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
 **What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
 

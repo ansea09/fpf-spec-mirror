@@ -6,12 +6,12 @@ section_id: "C.27:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__010_common-anti-patterns.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:8 — Common Anti-Patterns"
-line_start: 74970
-line_end: 74988
+line_start: 75920
+line_end: 75938
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -65,7 +65,7 @@ keywords:
 | Every temporal word gets a profile | Use practical-use relevance, not keyword matching. |
 | Influence on the situation is treated as sufficient to identify an actor | Name the actual System actor or the non-system object's direct relation. |
 | C.27 profile becomes promise or gate | Keep the unsupported use explicit and cite the direct promise, service, gate, or assurance result. |
-| Coasting becomes free evidence of success | Name the basis and window as evidence, assumption, or unknown, then state reopen. |
+| Coasting becomes free evidence of success | State how long the work could continue and on what grounds. Identify assumptions and unknowns. Say when to reconsider if further use depends on it. |
 | Reversibility is assumed | State reversible, costly, irreversible in the window, or unknown only when the use relies on it. |
-| Probe or active-sensing wording activates QL | Complete ordinary-pattern non-use tests; use C.26 only for a residual cue. |
+| Probe or active-sensing wording activates QL | After accounting for ordinary effects of measurement and action, what still obstructs the representation the task needs (C.26 §4)? |
 

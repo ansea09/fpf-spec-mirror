@@ -6,12 +6,12 @@ section_id: "A.6.6:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__011_rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:10 — Rationale"
-line_start: 27619
-line_end: 27635
+line_start: 28369
+line_end: 28385
 dependencies:
   - "A.10"
   - "A.14"
@@ -35,7 +35,6 @@ dependencies:
   - "F.17"
   - "F.18"
   - "F.9"
-  - "U.KindBridge"
 keywords:
 ---
 

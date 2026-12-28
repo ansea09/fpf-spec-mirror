@@ -6,12 +6,12 @@ section_id: "C.2.2a:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:intro — Intro"
-line_start: 58835
-line_end: 58852
+line_start: 59781
+line_end: 59798
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -58,7 +58,7 @@ keywords:
 **Used by.**
 `C.2.LS`, `C.2.3`, `C.2.4`, `C.2.5`, `C.2.6`, `C.2.7`, `A.16.0`, `A.16`, `A.16.1`, `A.16.2`, `B.4.1`, `B.5.2.0`, `F.9.1`, `A.6.P`, `C.16.Q`, `A.6.A`.
 
-**Use this pattern when.** A comparison, routing or publication decision depends on what “early”, “ready” or “settled” means. A polished document may leave the claim open. A rough cue may already justify inquiry.
+**Use this pattern when.** You need to assess or compare accounts, route an inquiry or decide what to publish. Your answer depends on what “early”, “ready” or “settled” means. A polished document may leave the claim open. A rough cue may already justify inquiry.
 
-**Which readings change the next action?** Recover the expression, articulation, closure or representation properties it needs, their grounds and any separate source or use conditions. If only the earlier decision survives, start at §4.10.
+**Which readings could change the finding, the next action or the grounds you need to give?** Recover the relevant expression, articulation, closure or representation properties, their grounds and any separate source or use conditions. If only the earlier decision survives, start at §4.10.
 

@@ -6,12 +6,12 @@ section_id: "F.9.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:5 — Archetypal Grounding"
-line_start: 147292
-line_end: 147323
+line_start: 148242
+line_end: 148273
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -38,21 +38,21 @@ keywords:
 
 #### F.9.1:5.1 - Local rename inside one bounded use
 
-See the `localRename` row in [F.9.1:4.3](https://fpf.tools/F.9.1:4.3).
+Two registers call a submitted request “filed” and “received”. Suppose F.9 establishes the correspondence and supports copying the label from the first to the second for requests submitted in person, with the filing date preserved. Readers take “received” to mean accepted for processing. A note can say, “For these entries, ‘received’ tells you that the request was filed. You still need to check whether it was accepted.” This `localRename` leaves other submission routes open.
 
 #### F.9.1:5.2 - Operational reading of a control cue
 
-In the training exercise consider signals received by one operator. One alarm triggers a response, another is only logged. A manual cue triggers a response without an alarm. Under the definitions in use these establish `Partial-overlap` between alarms and response cues (F.9). The affirmative bounded-use claim concerns explaining how the first alarm works as a cue. Preserve the trigger, leave the rest of the control model out and allow no inference to authority to change it.
+In the training exercise consider signals received by one operator. In the signal register only the first two of three signals are alarms. The third is a manual cue. The exercise instructions require the operator to intervene on the first and third and only to log the second. An intervention cue here means a signal requiring that response. These rules establish `Partial-overlap` between alarms and intervention cues (F.9). The affirmative bounded-use claim concerns explaining how the first alarm works as a cue. Preserve the trigger, leave the rest of the control model out and allow no inference to authority to change it.
 
 For this training use, a current A.10 reliance judgment says the available evidence supports relying on that narrow claim.
 
-A trainer who has seen learners treat every alarm as a command could add, “This alarm calls for the response. The logged alarm does not.” The stance `operationalizes` concerns this trigger only.
+A trainer who has seen learners treat every alarm as a command could add, “The first alarm calls for intervention. For the second, log it.” The stance `operationalizes` concerns this trigger only.
 
 #### F.9.1:5.3 - Projection into a report
 
 The Bridge relates the two local senses. The bounded-use claim says that this relation suits a weekly report showing one aspect of the operations concept. The claim names the report use, direction, correspondence rule, and tolerated omission. A `projection` stance note may foreground that the report keeps only queue age and drops causal and capacity distinctions.
 
-If readers must return to the source account before making a staffing or release decision, follow A.6.3.CSC: return to the source and do not use the report for those decisions. The stance note alone cannot set that boundary.
+If readers must return to the source account before making a staffing or release decision, follow A.6.3.CSC: identify what should prompt a return, where to recover the missing distinctions in time and which uses must wait. The report may still tell readers when to look. The stance note alone cannot set that boundary.
 
 #### F.9.1:5.4 - Partial analogy without substitution
 

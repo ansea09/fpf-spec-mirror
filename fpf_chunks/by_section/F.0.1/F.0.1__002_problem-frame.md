@@ -6,12 +6,12 @@ section_id: "F.0.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:1 — Problem frame"
-line_start: 142979
-line_end: 142990
+line_start: 143929
+line_end: 143940
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -33,11 +33,11 @@ keywords:
 
 > **One-sentence summary.** Recover what one expression means in one exact source passage before comparing, translating, or reusing it elsewhere.
 
-Use `F.0.1` when a word in an already selected source may be read in more than one way and the reading can change the present answer or action. Name the exact source and edition, state the source-local meaning in ordinary language, and point to what in the passage supports it over the alternative. If both survive, check whether that affects the decision.
+Use `F.0.1` when a word in an already selected source may be read in more than one way and the reading can change the present answer or action. Name the exact source and edition, state the source-local meaning in ordinary language, and point to what in the passage supports it over the alternative. If several readings survive, check which answers or actions still depend on the difference.
 
 One sentence can answer a question about meaning. “In OMG BPMN 2.0.2, §10.1, *Process* names the flow elements describing how work is to proceed.”
 
 **What changes in practice.** The meaning and its source are inspectable from one statement. Add a formal result only when a named receiving use needs it.
 
-**Not this pattern when.** Use an already clear source claim directly when no lexical distinction changes the work. Use `F.1` when the open question is which sources can change the answer, `F.0.2` when several source ontologies must be compared for one receiving claim, and `F.18` when the problem is selecting an FPF term after the subject is settled. When the problem is not lexical, use the rule that defines or tests the exact entity, relation, claim, measurement, permission, or Work question. Use `F.9` only when an actual relation between already recovered source-local meanings is current.
+**Not this pattern when.** Use an already clear source claim directly when no lexical distinction changes the work. Use `F.1` when the open question is which sources can change the answer, `F.0.2` when several source ontologies must be compared for one receiving claim, and `F.18` when the problem is selecting an FPF term after the subject is settled. When the problem is not lexical, use the rule that defines or tests the exact entity, relation, claim, measurement, permission, or Work question. Use `F.9` to test a correspondence between recovered local meanings when the question depends on that relation.
 

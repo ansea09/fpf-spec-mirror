@@ -6,12 +6,12 @@ section_id: "C.16.Q:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:4 — Solution"
-line_start: 66300
-line_end: 66666
+line_start: 67246
+line_end: 67612
 dependencies:
   - "A.10"
   - "A.16"
@@ -126,8 +126,8 @@ The checked bearer, any dated assessment work, the resulting claim episteme, wit
 `qualityTermAscription` is bearer-centred.
 Keep the subject of the evaluation in the bearer position. Publish `evaluatorRef` and `viewpointRef` separately, using `none` when the corresponding reference is absent. When an existing account names a policy as evaluator, establish whether the reference identifies a service acting in the case or the policy that supplies the rule. Put the rule in the assessment frame and identify an assessing system only on evidence for that attribution. A known endpoint retains its own form and the same participant distinctions.
 
-* When the evaluating architects are identified as `ArchitectureReviewBoard`, “Architects rate the system highly” rewrites to `qualityTermAscription(bearerTuple={System}, evaluatorRef=ArchitectureReviewBoard, viewpointRef=none, …)`.
-* When `BenchmarkPolicy` gives the scoring rule, “The benchmark says model quality is high” can mean that the model scores highly under that rule. Use `qualityTermAscription(bearerTuple={Model}, probeOrModelFrameRef=BenchmarkFrame, evaluatorRef=none, viewpointRef=none, …)` with `BenchmarkPolicy` identified in `BenchmarkFrame`. If an assessment service actually assigned the score, identify that service in `evaluatorRef` on the grounds for its work.
+* When the evaluating architects are identified as `ArchitectureReviewBoard`, a transitional reading of “Architects rate the system highly” can take the form `qualityTermAscription(bearerTuple={System}, evaluatorRef=ArchitectureReviewBoard, viewpointRef=none, …)`.
+* When `BenchmarkPolicy` gives the scoring rule, “The benchmark says model quality is high” can mean that the model scores highly under that rule. To keep this possible reading for inspection, use `qualityTermAscription(bearerTuple={Model}, probeOrModelFrameRef=BenchmarkFrame, evaluatorRef=none, viewpointRef=none, …)` with `BenchmarkPolicy` identified in `BenchmarkFrame`. If an assessment service actually assigned the score, identify that service in `evaluatorRef` on the grounds for its work.
 
 There is no inverse token that silently makes the evaluator the bearer.
 If inverse wording is used in Plain prose, rewrite it into the bearer-centred form, or use the explicit inverse form supplied by the applicable pattern.
@@ -138,7 +138,7 @@ When the endpoint pattern or explicit endpoint source relation is already known,
 
 Typical direct endpoints are:
 
-* engineering `-ility` heads expressed by a `Characteristic` or `Bundle` under §4.5,
+* engineering quality claims expressed by a `Characteristic` or `Bundle` under §4.5,
 * the selector’s evaluative Q head expressed as an `Objective` under `QS.UseValue` unless explicitly overridden,
 * architecture-description uses published under the description-side evaluative head already selected by the viewpoint bundle,
 * explanatory-merit uses published under the explicit merit bundle when that bundle head is already known.
@@ -300,8 +300,8 @@ C.16.Q SHALL prevent the collapse of **function or capability** claims into **qu
 * A statement about **what a system does** uses `A.6.F` first when function-like wording hides the FPF kind, relation, or claim, then applies the pattern for the recovered capability, Method, Work, system-role kind or assignment, `A.6.M` module-interface, architecture, mathematical, evidence, assurance, gate, decision, or release claim.
 * Choose the sense of **how well** by the bearer and the evaluation. Maintaining the controlled quantity under a stated class of disturbances over a given horizon uses `QS.ControlAdequacy`. Evaluating a system's maintainability under stated service conditions uses `QS.EngineeringQualityFamily`.
 * “Quality characteristic” and “functional characteristic” SHALL NOT be used as interchangeable labels.
-* In engineering contexts, `-ility` names are **quality-family labels**, not automatically Characteristics.
-  Resolve them to one explicit `U.Characteristic` or `Bundle` (§4.5).
+* Does an engineering term such as `availability` name a quality family here? A word ending in `-ility` can also concern what a system can do (`A.2.2`) or when a rule applies (`A.2.6`).
+  Resolve a quality-family claim to one explicit `U.Characteristic` or `Bundle` (§4.5).
 * Cross-references are allowed; category collapse is not.
 
 #### C.16.Q:4.7 - Local repair stances and cross-local Bridge discipline
@@ -378,7 +378,7 @@ Do not let the bare word *quality* carry L/A/D/E claim by itself.
 
 In **Tech and normative prose**:
 
-* a consequentially ambiguous quality claim MUST resolve to its known endpoint or, when needed, an explicit transitional `QualitySense`;
+* before relying on a quality claim you MUST resolve any ambiguity that affects that use. While it remains open, retain an early cue if that is all you have. Use an explicit `QualitySense` for each transitional ascription (§§4.0a–4.1);
 * **high-quality, low-quality, quality metric, quality score, quality requirement, model quality, architecture quality, and solution quality** cue inspection of the intended claim;
 * **quality characteristic** MAY appear only as:
 

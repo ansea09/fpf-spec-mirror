@@ -6,12 +6,12 @@ section_id: "C.39.RQ:5"
 section_title: "Archetypal Grounding — EC-417 Situational Criteria"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-ec-417-situational-criteria.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:5 — Archetypal Grounding — EC-417 Situational Criteria"
-line_start: 100590
-line_end: 100681
+line_start: 101540
+line_end: 101631
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -89,7 +89,7 @@ Return to the case where nobody uses copying as a check. Change only the reviewe
 
 In the recommendation, name the rule and identify who can amend it. The release decider can change the rule only if the decider also holds that authority.
 
-If the change cannot take effect in time, the team needs a way to comply within the available time or a later release slot. The recommendation can stand. Choose a further investigation only if what it could reveal would change the judgement enough to justify its full cost.
+If the change cannot take effect in time, the team needs a way to comply within the available time or a later release slot. The recommendation can stand. Conduct any required investigation. Choose an additional one only if what it could reveal would change the judgement enough to justify its full cost.
 
 #### C.39.RQ:5.2 - Can two examiners check an assessment plan?
 

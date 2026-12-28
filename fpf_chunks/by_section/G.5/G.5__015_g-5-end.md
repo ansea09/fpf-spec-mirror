@@ -6,16 +6,18 @@ section_id: "G.5:End"
 section_title: "G.5:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__015_g-5-end.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:End — G.5:End"
-line_start: 156205
-line_end: 156206
+line_start: 157155
+line_end: 157156
 dependencies:
+  - "A.19.SelectorMechanism"
   - "C.11"
   - "C.18"
   - "C.19"
+  - "C.22"
   - "C.23"
   - "C.24"
   - "C.32.P2S"
@@ -26,7 +28,7 @@ dependencies:
   - "G.0"
   - "G.11"
   - "G.2"
-  - "G.2-G.4"
+  - "G.4"
   - "G.5"
   - "G.6"
   - "G.9-G.11"

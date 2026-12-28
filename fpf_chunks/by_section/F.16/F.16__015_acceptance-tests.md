@@ -6,12 +6,12 @@ section_id: "F.16:14"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__015_acceptance-tests.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:14 — Acceptance tests"
-line_start: 149771
-line_end: 149793
+line_start: 150721
+line_end: 150743
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,7 +67,7 @@ keywords:
 * **RSCR-F16-E01 (edition drift).** Changed editions reopen only affected local claims and relations; no silent rewrite.
 * **RSCR-F16-E02 (relation change).** A changed relation updates dependent conclusions and limits, not unrelated parts of the page.
 * **RSCR-F16-E03 (sense split).** A changed local claim leaves no ambiguous F.17 address or table entry.
-* **RSCR-F16-E04 (window change).** Changed cadence or population creates an explicit new evaluation boundary.
+* **RSCR-F16-E04 (window change).** If the cadence or population changes, check what follows for the evaluation window, eligible cases and coverage. More frequent observation can improve coverage under the same weekly promise.
 * **RSCR-F16-E05 (plain-language guard).** Repairing ontology does not replace readable sentences with avoidable symbolic or bureaucratic language.
 * **RSCR-F16-E06 (choice).** Withhold the particular solution and the author's choice of inputs. Starting with the information the practitioner had, what in the explanation would guide that choice? If the lesson promises only execution with supplied inputs, assess that operation on its own terms.
 

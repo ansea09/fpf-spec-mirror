@@ -6,12 +6,12 @@ section_id: "C.16.IR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:intro — Intro"
-line_start: 65465
-line_end: 65470
+line_start: 66411
+line_end: 66416
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"

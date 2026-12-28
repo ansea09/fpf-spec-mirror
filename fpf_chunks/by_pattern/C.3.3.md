@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
-line_start: 61723
-line_end: 61944
+line_start: 62669
+line_end: 62890
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.3.3:1 - Purpose and Audience
 
-A catalogue editor importing `Vehicle` as `TransportUnit` needs to know which distinctions survive (§9.1). A change in claim scope or word sense calls for a separate check (§7.1).
+Can you reuse an earlier classification, or did the import lose a distinction you need? Compare the definitions first (§5). For missing cases available only in batches, see §7.2. A catalogue editor importing `Vehicle` as `TransportUnit` needs to know which distinctions survive (§9.1). A change in claim scope or word sense calls for a separate check (§7.1).
 
 ### C.3.3:2 - Context
 
@@ -115,7 +115,7 @@ Another assertion, mapping expression, card, signature, scheme edition, or publi
 
 #### C.3.3:6.4 - Congruence & Assurance
 
-**KB-08 (Anchor reuse and AT neutrality).** `CL^k` reuses the ordinal anchor semantics of CL but assesses the declared bridge use over kind intent and order. The bridge-assertion episteme labels it kind-congruence. KindAT remains editorial under C.3.5 and independent of `CL^k`.
+**KB-08 (Kind congruence and KindAT neutrality).** For `CL^k`, state which properties and order relations the correspondence preserves for this use (§8.3). Establish the evidence separately. F.9’s CL rates support for a sense correspondence, so its numbers do not rate preservation of kind distinctions. The bridge-assertion episteme labels it kind-congruence. KindAT remains editorial under C.3.5 and independent of `CL^k`.
 **KB-09 (Effect on R only).** After receiving admissibility has been checked and the receiving judgment for an admissible candidate has been established, a claim that relies on both that result and an obtaining KindBridge may apply only the bridge assertion's justified monotone `Ψ(CL^k)` consequence to R, alongside any independently established scope-relation consequence. A `not-applicable` candidate forms no judgment; `unknown` stays `unknown`; F and G do not change.
 **KB-10 (Chaining).** A minimum over comparable link assessments reports the lowest link rank on their common scale and calibration question. It does not by itself assess the composed correspondence. For a receiving use that depends on preservation through the chain, recover the mappings and intermediate interpretations, establish their joint definedness, and check that the required source distinctions survive every link and the composition. Keep each obtaining KindBridge and its assertion distinct. Return the preserved structure, losses and unresolved requirements; use another correspondence, narrower application or additional basis when an essential distinction is unavailable.
 
@@ -154,7 +154,7 @@ For a named candidate apply KB-04 under the receiving `KindSignature`. Author a 
 * Mark each crossing where a required case can occur, even if some cannot occur together. Request rows and columns covering every mark, counting duplicate deliveries once. An uncovered mark allows a missing case. Establish that the source itself would receive the case.
 * For equal fees use [matching and cover](https://fpf.tools/C.39.SMS:4.3.3). For unequal fees use the [minimum cut in C.40 §4.11.2](https://fpf.tools/C.40:4.11.2). Give each source-to-row and column-to-sink arrow capacity equal to its fee. At each mark draw a row-to-column arrow of capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A row-to-column arrow crosses forward exactly at a missed mark. Buying all rows costs less than one such arrow. Thus every minimum cut gives a cheapest cover and every cover yields a cut at its price.
 
-**What if we do not know all the crossings?** Start with those shown possible, even in different admissible situations. Find a cheapest cover for those marks. Its price is a lower bound. Try to construct a required case with both groups unbought. If successful, add that mark and choose again before ordering. Each return adds a new crossing. Ruling out all such cases proves optimality. An unsuccessful search alone leaves it open. For a sufficient order cover the known marks and all crossings still in doubt. If its price meets the lower bound, stop. Otherwise compare the cost of further inquiry with the saving still possible.
+**What if we do not know all the crossings?** Start with those shown possible, even in different admissible situations. Find a cheapest cover for those marks. Its price is a lower bound. Try to construct a required case with both groups unbought. If successful, add that mark and choose again before ordering. Each return adds a new crossing. Ruling out all such cases proves optimality. An unsuccessful search alone leaves it open. For a sufficient order cover the known marks and all crossings still in doubt. If its price meets the lower bound, stop. If the least price is required, close any gap or report it. For optional inquiry, compare its burden with the saving still possible.
 
 If a source cannot supply a missing candidate at all, change where you look or what you can generate (C.40 §§4.2.1, 4.11). If only counts are available, [C.3.2 §7](https://fpf.tools/C.3.2:7) examines what can still be inferred. Inferring membership cannot meet an order for an original record.
 
@@ -198,7 +198,7 @@ A catalogue editor imports a factory's vehicle classifications. Can a query over
 
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
-The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`. Under the declared correspondence, the separate source subkinds of battery-electric and combustion-only passenger cars both map to `PassengerTransportUnit`. The assertion records this collapse and the loss of battery-health data and limits the mapping to `registryAPI v1.4` in the selected time window.
+Suppose the target definition requires every passenger transport unit to qualify as a transport unit (§6.3). The bridge assertion records that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`. Under the declared correspondence, the separate source subkinds of battery-electric and combustion-only passenger cars both map to `PassengerTransportUnit`. The assertion records this collapse and the loss of battery-health data and limits the mapping to `registryAPI v1.4` in the selected time window.
 
 The editor checks receiving admissibility and classification under KB-04. The preserved order allows inclusion of passenger transport units. Any scope translation has its own grounds. The kind correspondence leaves F and G unchanged.
 

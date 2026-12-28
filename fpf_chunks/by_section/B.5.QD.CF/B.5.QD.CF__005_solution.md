@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:4 — Solution"
-line_start: 55113
-line_end: 55192
+line_start: 56059
+line_end: 56138
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -25,7 +25,7 @@ keywords:
 
 ### B.5.QD.CF:4 - Solution
 
-**A mantra for working through a conflict.** *Which results do I need together? What can I get separately? Where does getting one cost me the other? What made me think I had to do it that way? Who needs which effect, where and when? What could I let vary? What will do the separating, switching or sharing? Can I deliver both results under the original conditions?*
+**A mantra for working through a conflict.** *Which results do I need together? What can I get separately? Which combination fails, even if every pair works? What made me think I had to do it that way? Who needs which effect, where and when? What could I let vary? What will do the separating, switching or sharing? Can I deliver all the results together under the original conditions?*
 
 Enter at the unresolved step. A short explanation beside the model can carry the result.
 
@@ -45,7 +45,7 @@ Pay attention to necessity. “To obtain A, D is necessary” means A implies D.
 
 Work back from the incompatible consequences. Which statements supplied each premise? With finitely many constraints, hold the requirements fixed and try dropping an assumption. A solution to the remaining constraints shows that dropping it would remove the conflict in this account. What would let you replace that assumption in the work itself? Several assumptions may have to change together (§4.3).
 
-Find a minimal conflicting set only when the smaller explanation changes the task. “Subset-minimal” means that removing any member of that set removes its inconsistency. It does not mean that the set is the smallest possible, that repairing it is cheapest, or that no other conflict remains outside it.
+Look for a minimal conflicting set when asked for one or when the smaller explanation would help you find or justify a change. “Subset-minimal” means that removing any member of that set removes its inconsistency. It does not mean that the set is the smallest possible, that repairing it is cheapest, or that no other conflict remains outside it.
 
 #### B.5.QD.CF:4.3 - Turn the consequential premise into a constructive question
 
@@ -55,7 +55,7 @@ Choose a premise whose change could matter and whose status is open to examinati
 - **One value is imposed across different conditions.** Do the requirements concern distinguishable participants, times or situations? If so, what construction permits the required values in those conditions? If they concern the same participant and condition, a second name supplies no new possibility.
 - **A restriction belongs to the representation or construction.** Describe the two uses without the name of the object said to serve both. Which relationships have to remain? B.5.FM constructs the relation. B.5.RR carries its change through the affected reasoning.
 
-**How could I build the difference?** Start with a conflict between two demands. For each demand, start with a way to satisfy it on its own. Where one is missing, temporarily leave the competing demand out of the design and try to meet the first. If that alone defeats you, start with the missing means. Follow the effect you want in each to the operation that needs it. At what point does the same decision, part or resource force a loss on the other side? Try changing how the effects reach their uses.
+**How could I build the difference?** Take a combination that fails. What can you do for each demand on its own? Where you lack a way, try designing it with the other demands temporarily set aside. If that fails, start with that missing means. Otherwise combine the demands until the first loss. Trace each effect to the operation that needs it. Where does a shared decision, part or resource force the loss? Try changing how the effects reach their uses.
 
 * **At different times.** Work back from the second use through the switch and any recovery. Is the first use over by the time the switch must start? Where the order varies, find an event that could start the switch in time. Include who can notice and act on it.
 * **At different places or for different recipients.** Where do the paths from a shared source divide? Try changing one path after that point. If changing the source will destroy what the other use needs, obtain that contribution before the change and carry it separately (§5.2). Can a copy serve, or does the work require the original?
@@ -85,7 +85,7 @@ Return the change to the complete need. Show how the **same arrangement** meets 
 
 **When must the choices separate?** Follow each proposed commitment to the choices it would leave open. If it would foreclose a required response, [return that consequence to the planner](https://fpf.tools/C.43:4.1.1). When a later signal will tell you which result is needed, work back from the time the result is due. Include receiving, interpreting and acting on the signal (C.27.RTA:4.4).
 
-Suppose one controller starts in a known state, actions have known deterministic effects and the possible messages are fixed. Include absence of a signal as an observation whenever delivery by the decision time can fail. Suppose the controller can first distinguish cases at the appointed observation time. At a proposed time for observing the result, find the states reachable under the earlier obligations. Include in each state everything the continuation depends on. For each message, work back to the states from which one permitted response can finish in time **in every case giving that message**. Keep only reachable states that pass for every message. Before the signal the same preparation must serve them all. Conversely, reach any such state and attach a continuation for each message ([§5.1](https://fpf.tools/B.5.QD.CF:5.1)).
+Suppose one controller starts in a known state, actions have known deterministic effects and the possible messages are fixed. Include absence of a signal as an observation whenever delivery by the decision time can fail. Suppose the controller can first distinguish cases at the appointed observation time. At that proposed observation time, find which states the controller can reach while meeting the earlier obligations. Include in each state everything the continuation depends on. For each message, work back to the states from which one permitted response can finish in time **in every case giving that message**. Keep only reachable states that pass for every message. Before the signal the same preparation must serve them all. Conversely, reach any such state and attach a continuation for each message ([§5.1](https://fpf.tools/B.5.QD.CF:5.1)).
 
 If the same information can arrive earlier and be held unused without changing the available actions, means or obligations, any such earlier arrival also works. On a finite calendar find the last workable time by moving back from the deadline. If the message itself changes what is permitted, derive the reachable states anew for each timing. When preparation changes what can be learned, use the messages it leaves possible, including silence. One continuation rule must still work for all cases left indistinguishable by the same message.
 

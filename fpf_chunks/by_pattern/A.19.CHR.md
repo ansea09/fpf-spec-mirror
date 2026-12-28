@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CHR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
-line_start: 41416
-line_end: 41995
+line_start: 42277
+line_end: 42856
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -246,7 +246,7 @@ Use A.6.7:4.2 to state which conditions apply when the mechanisms work together.
 
 ##### A.19.CHR:4.3.5 - Thresholds and defaults
 
-* **`no_thresholds_in_suite_core`:** acceptance thresholds live in AcceptanceClauses / TaskSignature / GateProfile, not in CHR suite core.
+* **`no_thresholds_in_suite_core`:** keep acceptance thresholds outside the CHR suite core. Use the governing AcceptanceClauses or GateProfile. A TaskSignature may cite G.4 clauses (§5.1 of C.22).
 * **Default discipline (no competing defaults):** the suite MUST NOT introduce competing defaults. If a default is used (e.g., `PortfolioMode`), it MUST be cited from its single declared source (typically a TaskSignature or a policy-id), and all other mentions are citations.
 
 ##### A.19.CHR:4.3.6 - Implementation export discipline (when cited)
@@ -559,7 +559,7 @@ If a face publishes an edition reference, retain that reference. For a comparabi
 | Using `MechFamilyDescription` as a suite container | Collapses “many implementations of one mechanism” into “many mechanisms”, breaking reuse constraints | Use `MechSuiteDescription` for multi-mechanism sets; use `MechFamilyDescription` only for multiple implementations of a single `U.Mechanism` |
 | Embedding a second CG‑Spec or CL/Φ/Φ_plane tables inside the suite or plan item | Duplicates the governing spec refs and creates drift between planning, gates, and audit | Publish refs and pins only (`CGSpecRef`, `BridgeCardRef`, policy-id pins); keep tables in their canonical registries and cite them |
 | Implicit UNM/UINDM/ULSAM “inside” score/compare/select | Breaks auditability and violates the suite rule for making dependencies explicit | Make dependencies explicit as protocol steps (`Uses`) and cite the chosen mechanism instances in the planned baseline and audit pins |
-| Hidden thresholds or weights in CHR core | Moves acceptance criteria into the wrong layer, defeating the declared defaults source and traceability | Keep thresholds in AcceptanceClauses, TaskSignature, or GateProfile; if a policy is needed, mint a policy-id and cite it |
+| Hidden thresholds or weights in CHR core | Moves acceptance criteria into the wrong layer, defeating the declared defaults source and traceability | Keep thresholds in the governing AcceptanceClauses or GateProfile. Cite any needed G.4 clauses from the TaskSignature. If a policy is needed, mint a policy-id and cite it |
 | Scalarizing partial orders “for convenience” | Violates set-return semantics and hides incomparability | Keep comparisons set-valued via CPM and selectors set-returning; any scalar summary must be declared as report-only telemetry or as a lawful comparator |
 | Treating planned baseline as a launch witness | Smuggles execution facts into planning and blurs P2W separation | Record the edition/reference baseline in A.15.2; add A.15.3 fillings only for declared positions and keep bindings and launch witnesses in enactment |
 | Using `CompareGuard` / `LaunchGuard` as mechanism lexemes | Collides with reserved gate-level pins and blurs guard vs gate responsibilities | In mechanisms use `…Eligibility` / `…Admissibility`; reserve `USM.CompareGuard` and `USM.LaunchGuard` for gate-visible pins |

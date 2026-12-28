@@ -6,12 +6,12 @@ section_id: "C.43.EX:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:1 — Problem frame"
-line_start: 109589
-line_end: 109598
+line_start: 110539
+line_end: 110548
 dependencies:
   - "C.28.CM"
   - "C.28.MR"
@@ -30,5 +30,5 @@ Use this when you need to **explain a control response or the lack of one**. A c
 
 You can finish with a supported account of how the response depends on a signal or on an earlier action, even when the internal arrangement remains uncertain. Say what that uncertainty leaves open for the next change of plan, sensor or controller.
 
-If the question is [how the parts are connected](https://fpf.tools/C.30.LCA), an adequate account of the structure can suffice. If you already know enough to [act in time](https://fpf.tools/C.43:4.2), act on those grounds. You may have no reason to settle which mechanism is at work.
+If the question is [how the parts are connected](https://fpf.tools/C.30.LCA), an adequate account of the structure can suffice. If you already know enough to [act in time](https://fpf.tools/C.43:4.2), you can act on those grounds while the mechanism remains open. If you also owe an explanation, [check which accounts you can still distinguish](https://fpf.tools/C.43.EX:4.6). What evidence can you secure before or during the change?
 

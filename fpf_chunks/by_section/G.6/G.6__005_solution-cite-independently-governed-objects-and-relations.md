@@ -6,12 +6,12 @@ section_id: "G.6:4"
 section_title: "Solution — cite independently governed objects and relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__005_solution-cite-independently-governed-objects-and-relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:4 — Solution — cite independently governed objects and relations"
-line_start: 156253
-line_end: 156416
+line_start: 157203
+line_end: 157366
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -23,10 +23,12 @@ dependencies:
   - "A.6.1"
   - "B.1.6"
   - "B.3"
+  - "B.3.4"
   - "C.16"
   - "C.2.1"
   - "C.28"
   - "C.29"
+  - "C.3.3"
   - "E.17"
   - "E.18"
   - "E.18.2"
@@ -37,6 +39,7 @@ dependencies:
   - "G.11"
   - "G.4"
   - "G.5"
+  - "G.7"
   - "G.9"
 keywords:
   - "EvidenceGraph"
@@ -75,9 +78,9 @@ Create an `EvidenceGraph` only after the relied-on claim or bounded use and its 
 | Outcome, later action, acceptance, gate passage, permission, or decision | its exact work and domain governor, including `C.11` or `A.21` when applicable |
 | Source publication, carrier, copy, extraction, or publication occurrence | `E.17` for a source-backed face and source return; `E.24.PUB` for an obtaining publication occurrence; the direct rule for each copy, extraction or source relation |
 | Representation correspondence | `C.29` |
-| Bridge, congruence, loss, or cross-context transfer | `F.9` |
+| Correspondence, loss or transfer | `F.9` for source-local meanings, `C.3.3` for kinds, `G.7` for calibration. Check the inference under the rule for the receiving use. |
 | Transformation-flow structure distinct from performed work | `E.18` and `E.18.2` |
-| First evidence/status use, provenance and bounded reliance, currentness, or assurance | `A.2.4`, `A.10`, `G.11`, or `B.3` respectively |
+| First evidence/status use, provenance and bounded reliance, currentness, or assurance | `A.2.4`, `A.10`, `B.3.4` or `B.3` respectively. Use `G.11` for refresh. |
 
 If the subject pattern or relation cannot be recovered, record an unresolved gap in the path and leave the edge unasserted.
 
@@ -143,7 +146,7 @@ G.6 defines no fallback core edge vocabulary. Legacy or display labels such as `
 
 Bind the citation to the exact graph edition, represented relations and qualifications used. A `PathId` identifies one claim-local path inside an `EvidenceGraph`. A `PathSliceId` identifies the same path under a declared time window, reference plane, bounded context, edition, bridge, policy, or selected object/relation subset.
 
-To choose the contents of a slice, work back from the inference its recipient must replay. At each step, [compare the claim supplied with the premise needed](https://fpf.tools/A.10.1:4.2). Do the subject, conditions and applicable edition match? Where they differ, identify the correspondence or transformation that would preserve this premise and include its grounds. For a claimed guarantee, could everything cited still hold while the conclusion fails? For a statistical claim, recover the assumptions and uncertainty needed for the stated inference. Supply the missing support or narrow the conclusion.
+To choose the contents of a slice, work back from the inference its recipient must replay. At each step, [compare the claim supplied with the premise needed](https://fpf.tools/A.10.1:4.2). Do the subject, conditions and applicable edition match? Where they differ, identify the correspondence or transformation that would preserve this premise and include its grounds. Where several sources contribute, which premises are needed together? Which could substitute for one another? Trace shared inputs back to the same observation or assumption. Check the conditions for using the contributions together at each point where their paths meet. For a claimed guarantee, could everything cited still hold while the conclusion fails? For a statistical claim, recover the assumptions and uncertainty needed for the stated inference. Supply the missing support or narrow the conclusion.
 
 Use this compact record:
 
@@ -152,7 +155,7 @@ PathCitationRecord:
   ReliedOnClaimOrBoundedUseRef
   EvidenceGraphRef
   PathId
-  PathSliceId
+  PathSliceId?   // when citing a slice or when required by the receiving use
   BoundedContext
   ReferencePlane
   RepresentedObjectRefs
@@ -195,9 +198,9 @@ Use a ledger when even one recipient needs to find these paths again by object o
 
 #### G.6:4.5 - Refresh and source return
 
-When a cited object, direct relation, governor, source, bridge, representation correspondence, edition, policy, time window, currentness result or reliance boundary changes, start at its node or relation-edge projection. Identify the exact changed claim or condition and the receiving use it may alter. Use the represented-object and direct-relation indexes to locate other `PathId` or `PathSliceId` values that consume the same basis. Treat the first slice as a starting point. Check for other uses of the changed basis before concluding how far the change reaches.
+When a cited object, direct relation, governor, source, bridge, representation correspondence, edition, policy, time window, currentness result or reliance boundary changes, start at its node or relation-edge projection if known. If the index omits it or the change affects what entered the record, use A.10.1 §4.4 to check other uses and the selection that led to the retained evidence. Identify the exact changed claim or condition and the receiving use it may alter. Use the represented-object and direct-relation indexes to locate other `PathId` or `PathSliceId` values that consume the same basis. Treat the first slice as a starting point. Check for other uses of the changed basis before concluding how far the change reaches.
 
-For each candidate path, recover the actual premise, evidence-use, operation-argument or other direct use under its governor. Follow that dependence while a receiving claim, action or required check can change. A shared calibration, causal assumption or source conclusion can affect several otherwise separate paths; include each affected use. Common storage, a citation or graph reachability alone establishes no such dependence. When a changed source requires discovery beyond an adequate existing index, use A.10.1 for its bounded search, direct-use test and coverage limits. An unsearched or unresolved branch is a limit on the conclusion, not an unaffected branch.
+For each candidate path, recover the actual premise, evidence-use, operation-argument or other direct use under its governor. Follow that dependence while a receiving claim, its grounds, an action or a required check can change. A shared calibration, causal assumption or source conclusion can affect several otherwise separate paths; include each affected use. Common storage, a citation or graph reachability alone establishes no such dependence. When a changed source requires discovery beyond an adequate existing index, use A.10.1 for its bounded search, direct-use test and coverage limits. An unsearched or unresolved branch is a limit on the conclusion, not an unaffected branch.
 
 Retain independent results and their qualified paths. For an affected branch, return to the subject pattern to determine whether the available basis supports the same result, a narrower use, a changed result or a scoped gap. If a represented relation no longer obtains or its required support is unavailable, remove it from the relied-on path or mark that gap; keep earlier citations resolvable to their original basis. G.11 uses the resulting dependency scope to decide which refresh actions, if any, are needed. Updating a projection does not establish a replacement relation or perform that Work.
 
@@ -212,7 +215,7 @@ Retain independent results and their qualified paths. For an affected branch, re
 | produced carrier, model, report, or episteme | exact produced entity and either its subject-specific direct production relation, when the subject pattern declares one, or the one local A.15.PROD production-work or inception claim that the current use needs |
 | reading, score, verdict, estimate, aggregate, diagnosis, or outcome | exact domain result and direct governor; distinct C.2.1 episteme when durably stated |
 | publication, view, export, or graph rendering | exact source relation, E.17 source-backed face, E.24.PUB publication occurrence, and C.29 representation correspondence when each is current |
-| evidence, provenance, currentness, reliance, or assurance | A.2.4/A.10, G.11, and B.3 under their separate entry conditions |
+| evidence, provenance, currentness, reliance, or assurance | A.2.4 for evidence use, A.10 for provenance and reliance, B.3.4 for currentness, G.11 for refresh and B.3 for assurance |
 | later acceptance, gate, release, or decision | its local result and exact later-use relation under their direct rules; dated Work admitted under §4.1 when that occurrence is asserted |
 
 #### G.6:4.7 - Extension wiring without core drift

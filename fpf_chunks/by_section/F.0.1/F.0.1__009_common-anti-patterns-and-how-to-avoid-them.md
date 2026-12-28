@@ -6,12 +6,12 @@ section_id: "F.0.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 143174
-line_end: 143187
+line_start: 144124
+line_end: 144137
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -34,7 +34,7 @@ keywords:
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Global term | A load-bearing word has no recoverable source reading. | Name the exact source and passage and state the local meaning. |
-| String-match identity | The same label in two sources is treated as one meaning. | Recover both meanings and use F.9 to test whether a relation obtains. |
+| String-match identity | The same label in two sources is treated as one meaning. | Recover both meanings. Test a correspondence under F.9 if the answer relies on one. |
 | Edition blur | A source is cited without the edition that fixes the reading. | Identify the edition and reopen only affected uses when it changes. |
 | Domain equals source | “Control” or another shelf label is treated as one vocabulary. | Identify the source or practice behind the label and state its claim. |
 | Time-stance confusion | A design description and a performed occurrence are treated as the same thing. | State the source-local distinction and any supported relation. |

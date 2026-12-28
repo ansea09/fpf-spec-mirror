@@ -6,12 +6,12 @@ section_id: "B.5.RA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:4 — Solution"
-line_start: 53299
-line_end: 53424
+line_start: 54245
+line_end: 54370
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -145,7 +145,7 @@ Learning to do this reliably can require practice with feedback; a completed map
 
 Perform the intended use. Apply the result, explain the decisive step, raise a consequential objection or locate the missing premise and show how it limits the conclusion. Another sufficient argument can settle the question while that premise remains open.
 
-When a premise or the question changes, follow the affected dependencies and reuse the grounds that still hold (B.5.RR). Understanding an argument, verifying it and establishing its real-world premises may call for different work. Use C.11.DUA to decide which further inquiry could change the decision.
+When a premise or the question changes, follow the affected dependencies and reuse the grounds that still hold (B.5.RR). Understanding an argument, verifying it and establishing its real-world premises may call for different work. Carry out the checks required for that use. Weigh further optional inquiry against what it could contribute to the conclusion, its grounds or the decision (C.11.DUA).
 
 If another agent takes up a missing inference, supply its premises and intended use. On return, try using the inference in the argument. When assessing who found a way to reason, distinguish receiving the data, receiving the decisive comparison already made and using it to draw a further conclusion.
 

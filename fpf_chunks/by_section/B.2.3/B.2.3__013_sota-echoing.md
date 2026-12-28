@@ -6,12 +6,12 @@ section_id: "B.2.3:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__013_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:10 — SoTA-Echoing"
-line_start: 49167
-line_end: 49174
+line_start: 50111
+line_end: 50118
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,5 +40,5 @@ FPF distinguishes the ClaimGraph in C.2.1 constitution from its representation, 
 
 For example, the finite base construction in C.40:4.2.3 preserves all attainable selections under given permissions. To infer what remains after a change of permissions in :5.2, we need the distinctions available to the performer at each step. To check the model against an operating platform see B.2.2:4.5–5.2.
 
-For publication and reader views use `CC-B2.3-4`. For bounded reliance requiring a source-to-use account use A.10 (:5.1).
+For publication and reader views use `CC-B2.3-4`. To trace reliance on a source in a case such as the doctrine in §5.1, see A.10 §§4.4–4.5.
 

@@ -6,12 +6,12 @@ section_id: "G.6:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:3 — Forces"
-line_start: 156242
-line_end: 156252
+line_start: 157192
+line_end: 157202
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -23,10 +23,12 @@ dependencies:
   - "A.6.1"
   - "B.1.6"
   - "B.3"
+  - "B.3.4"
   - "C.16"
   - "C.2.1"
   - "C.28"
   - "C.29"
+  - "C.3.3"
   - "E.17"
   - "E.18"
   - "E.18.2"
@@ -37,6 +39,7 @@ dependencies:
   - "G.11"
   - "G.4"
   - "G.5"
+  - "G.7"
   - "G.9"
 keywords:
   - "EvidenceGraph"

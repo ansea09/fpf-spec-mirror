@@ -6,12 +6,12 @@ section_id: "E.8:4"
 section_title: "Solution — One template, enriched by style principles"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__006_solution-one-template-enriched-by-style-principles.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:4 — Solution — One template, enriched by style principles"
-line_start: 119327
-line_end: 119981
+line_start: 120277
+line_end: 120931
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -232,7 +232,7 @@ Physical line count, file size, section count, inventory rows, and the author's 
 1. Recover what the earlier edition enabled the reader to accomplish, from the first admissible move through the result of each declared use. Include how the reader could recognize a consequential condition and act on it, including one they had no reason to name at entry. Recover the subject claims, grounds and examples on which that work depends. Classify a changing or disappearing earlier-edition use only as retained, a valid outcome whose defective mechanism is repaired, an explicitly authorized retirement with a corrected action or boundary, or unsupported residue.
 2. Draft the connected answer in the language of the practice. Derive its organization from what the reader must understand, produce or decide. When a first result supplies a premise, develop the reasoning or work that uses it. Explain what can change within the declared range and how to recognize when another way applies. Read that account without the illustrations (§4.2.1.3). If a worked solution is where you found the argument, give the argument its own passage.
 3. Compare the earlier edition and proposed text at comparable application effort. Preserve every useful earlier-edition move or deliberately replace it with an at-least-equally-usable action, result, or boundary. Admit a candidate-only use only from an exact accepted decision, source/SoTA stance, finding, or working need.
-4. Apply `F.19` to each changed natural span. Remove exactness intensifiers, invented counterreadings, role or process wrappers, formal identities, and assurance apparatus that fail its contribution test, while preserving every kind, relation, use, and action-changing detail. Keep ordinary pattern-use wording ordinary; open a deeper FPF route only for an unresolved value.
+4. Apply `F.19` to each changed natural span. Remove exactness intensifiers, invented counterreadings, role or process wrappers, formal identities, and assurance apparatus that fail its contribution test, while preserving every kind, relation, use, and detail needed for the reader’s judgement or action. Keep ordinary pattern-use wording ordinary; open a deeper FPF route only for an unresolved value.
 5. Check that recognition, first action, and first useful result still precede optional modeling, evidence, conformance, and assurance work. `F.19` is the common semantic pass over the changed span. `E.10` supplies cues and routes unresolved FPF wording to its governing rule, not a second normal-pass algorithm.
 6. For every changed public or consumed interface—entry wording, input or result, field or position meaning, action order, stop, return, or reconsideration condition—repair each determinate stale ToC or README cue, example, relation, and direct consumer in the same authoring increment. Find consumers by the meaning they teach or use. A shared word, identifier, or nearby reference is not enough.
 
@@ -245,12 +245,12 @@ Use desk replay by default and escalate to a cold reader, AI-agent, or observed-
 Test first-use affordability by checking whether the positive Solution supports this short rendering:
 
 ```text
-recognizable situation -> proposed action or judgement -> first useful result -> next action-changing condition or stop
+recognizable situation -> proposed action or judgement -> first useful result -> condition that changes the judgement or action, or a reason to stop
 ```
 
 This rendering tests whether a reader can begin. Read the developed Solution to judge whether the reader can finish the work it promises. A mnemonic can recall the connections once the text has explained them. Keep the explanation of independent choices, dependencies or repeated work in the form that makes their use clear.
 
-Explanatory rows may fade as competence or task demand permits, but an independently action-changing condition or boundary may not. An explanation retained for reuse can concern the actual subject, question or proposed continuations before CGUS qualification. Use C.2.1 when its episteme identity matters. A demonstrative slice about a qualified CGUS is a separate episteme under A.22.CGUS, whose use depends on that qualification.
+Explanatory rows may fade as competence or task demand permits, but keep any condition needed to justify the answer or choose the action. Test the proposed omissions together (E.8.ML:4.3.1). An explanation retained for reuse can concern the actual subject, question or proposed continuations before CGUS qualification. Use C.2.1 when its episteme identity matters. A demonstrative slice about a qualified CGUS is a separate episteme under A.22.CGUS, whose use depends on that qualification.
 
 Put the check where it changes the practitioner’s next step. Include authoring, review or release checks in the Solution when that is the practitioner’s work.
 
@@ -274,9 +274,9 @@ A Method pattern describes a Method and its use. Its content includes the reason
 
 For a proposed composite Method, compare the whole's organization and explanation as well as its constituent operations. Apply the same use comparison to an account of independent Methods: compare the explained result uses, shared conditions and returns without assuming one composite. Existing operations do not by themselves supply selection, joining, coordination, adaptation or return rules. C.39:4.3–4.6 develops those connections. E.4.CM adds their framework-authoring treatment. A supplier list or an expert's private successful reconstruction does not establish that the public explanation is sufficient.
 
-An action-changing difference shows that the contribution is distinct. It does not show that the contribution is worth keeping. Retain or merge it only when the changed action, result, boundary, or saved source reconstruction is warranted and useful for the declared reader, use, and scope under the applicable domain, evidence, currentness, affordability, and architecture checks.
+A difference in what readers can establish, justify or do shows that the contribution is distinct. It does not show that the contribution is worth keeping. Retain or merge it only when the changed action, result, boundary, or saved source reconstruction is warranted and useful for the declared reader, use, and scope under the applicable domain, evidence, currentness, affordability, and architecture checks.
 
-Use only the checks that can change this decision. Repair or reject a distinct contribution that is wrong, stale, unsafe, unsupported, incompatible, or needlessly burdensome. Keep an explicit gap when no acceptable contribution answers the situation.
+Complete the required checks. For additional checks, consider what they could change in the decision or its grounds and what they would cost (C.11.DUA:4.2). Repair or reject a distinct contribution that is wrong, stale, unsafe, unsupported, incompatible, or needlessly burdensome. Keep an explicit gap when no acceptable contribution answers the situation.
 
 Naming a dependency does not settle the comparison. Say which available result supplies the reusable part, what kind of result it is, which product and edition or current state supplies it, how the reader uses it, and which currentness or availability condition can change that use. State maintenance separately only when it changes the receiving use. Then preserve any remaining domain problem, filling, constraint, relation, evidence limit, return, or discovery need without copying the general rule.
 
@@ -285,7 +285,7 @@ When reuse or a gap closes the reader's question, state which of these applies:
 1. **Use an available result.** Name the result, what kind of result it is, the product and edition or current state that supplies it, the receiving use, and any currentness or availability condition that can change that use. The supplying product may be an FPF, DPF, LPF, or a separate non-framework product. If maintenance changes the use, state its separately established relation and evidence.
 2. **Use a MethodDescription.** Name the public description, the Method it describes, and how the reader uses the description to select or perform that Method. State availability, currentness, or a separately established maintenance fact only when it changes that use. Do not report the expected result as already obtained.
 3. **Use a direct source as evidence.** Name the source, the claim or decision it supports, the receiving use, its limits, and a usable locator. Source availability is not result production.
-4. **State a named unavailable result.** Name what is missing, the action or decision it blocks, the missing condition, and the observable condition for retry.
+4. **State a named unavailable result.** Name what is missing, the conclusion, decision or action it blocks, the missing condition, and the observable condition for retry.
 
 When two contributions agree about what has happened, ask whether they support the same conclusions about what could happen next. A need to predict or choose a continuation can change which contribution to retain. See [§5.4](https://fpf.tools/E.8:5.4).
 
@@ -306,7 +306,7 @@ The `Solution` explains the organization and use of the described Methods: their
 
 The same explanation must make recoverable how constituent actions perform encompassing work where that connection matters to learning, performance or change. In a proposed Method, show how its constituents could produce the overall result under conditions they can satisfy together. To explain work under way, show what larger work is being done through the selected action, which constituents make it possible and how conditions of the whole constrain it. Preserve genuine result-before-use dependencies alongside the constituent–whole relations of the relevant Method and Work structures.
 
-A representative case should let the reader change the action when a relevant condition of the whole changes. Use B.1.5.EW for recovery and B.1.5.RS for a constituent replacement. Do not require a separate level diagram or exhaustive decomposition when the connection is already understood.
+A representative case should show how a change in the whole can alter the warranted conclusion or the action. Use B.1.5.EW for recovery and B.1.5.RS for a constituent replacement. Do not require a separate level diagram or exhaustive decomposition when the connection is already understood.
 
 The pattern heading, header block, section grammar, and footer apply to each individually declared pattern. The whole-framework account uses the publication form in `E.11.PFP`. Its content questions do not turn every publication unit or intermediate group into another pattern. Its Architectural Reference subsection headings identify the framework, publication unit and ordinal path through `E.11.PFP:4.7.1`, so an isolated excerpt remains locatable without being classified as a pattern body.
 
@@ -314,7 +314,7 @@ Keep generality, specialization, Method composition, reuse, bounded-use projecti
 
 ##### E.8:4.1.5 - Choose a title that helps the reader select the pattern
 
-Recover the intended question from the original practical need or an authorized revision. Read the `Problem frame`, `Problem`, action-changing `Forces` and `Solution` together to see which question the body actually answers. If an example has supplied a narrower subject or the wording has lost a distinction needed for the work, repair the contribution before selecting a title for the whole. A narrow contribution can keep its own title and use when the commission gives it that role. Recover the intended reader, governed object, useful result and nearest non-use boundary before trying shorter wording. The title should let that reader consider the pattern without already knowing an unfamiliar solution name.
+Recover the intended question from the original practical need or an authorized revision. Read the `Problem frame`, `Problem`, `Forces` that shape the answer and `Solution` together to see which question the body actually answers. If an example has supplied a narrower subject or the wording has lost a distinction needed for the work, repair the contribution before selecting a title for the whole. A narrow contribution can keep its own title and use when the commission gives it that role. Recover the intended reader, governed object, useful result and nearest non-use boundary before trying shorter wording. The title should let that reader consider the pattern without already knowing an unfamiliar solution name.
 
 Use a recognizable question, a result under distinguishing conditions, or a familiar method name. Preserve the object and condition that separate the pattern from its nearest neighbors. A title that fits several different decisions loses its power to distinguish them. A single striking example should not narrow a more general construction, and a failure symptom should not hide constructive use before anything goes wrong.
 
@@ -529,7 +529,7 @@ Rework instead of adding a second copy when the existing expression contains the
 
 An expert construction establishes what that construction makes available; evidence of reader success or lower effort requires an actual reading under stated conditions.
 
-**What can the reader leave out?** Determine which distinctions the surrounding work supplies reliably at each use. Try removing the corresponding material from the expression. Can the reader still recover every answer the operation requires? Now try each promised use away from the original context. Restore the distinctions lost on separation, or limit where the shorter expression applies. [Section 5.3](https://fpf.tools/E.8:5.3) works through both choices.
+**What can the reader leave out?** Determine which distinctions the surrounding work supplies reliably at each use. Try removing the corresponding material from the expression. When several passages supply the same information, test the proposed cuts together (E.8.ML:4.3.1). Can the reader still recover every answer the operation requires? Now try each promised use away from the original context. Restore the distinctions lost on separation, or limit where the shorter expression applies. [Section 5.3](https://fpf.tools/E.8:5.3) works through both choices.
 
 **Apply the construction to the pattern's own arrangement.** Keep the operation, its grounds and its use-changing conditions in Solution. In Archetypal Grounding give the example together with the instruction needed to interpret it. Connect it to the step it illustrates.
 
@@ -689,7 +689,7 @@ Use the recognition and assurance functions in §4.2.1. Put the working situatio
 
 **Entry-cue authoring rule.** Begin with one ordinary question about the user's object and claim, before any PatternID, card, template label, or internal taxonomy. In the same compact cue, state what cited content contributes, cite the pattern id, and name the smallest result usable now plus its stop or return condition.
 
-Add a tempting overread only when the `F.19` plausible-reader test finds independent local ground and an action-changing effect. Name an exact episteme, `ClaimGraph`, or edition only when a later use depends on that identity. The cue guides reading; it does not by itself constitute a result or relation.
+Add a tempting overread only when the `F.19` plausible-reader test finds independent local grounds and a consequence for the reader’s understanding, judgement or action. Name an exact episteme, `ClaimGraph`, or edition only when a later use depends on that identity. The cue guides reading; it does not by itself constitute a result or relation.
 
 
 

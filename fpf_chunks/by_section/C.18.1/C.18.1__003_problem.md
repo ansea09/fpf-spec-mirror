@@ -6,12 +6,12 @@ section_id: "C.18.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__003_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:2 — Problem"
-line_start: 68114
-line_end: 68117
+line_start: 69060
+line_end: 69063
 dependencies:
   - "C.16"
   - "C.17"
@@ -42,5 +42,5 @@ keywords:
 
 ### C.18.1:2 - Problem
 
-Omitting **Scale Variables** and the comparison window causes: (i) **unfair parity** (compute/data/FoA mismatched), (ii) **illumination/coverage report-metric  creep** into dominance by default, (iii) late detection of knees and budget waste. **G.9** already forbids scalarising mixed scales and mandates equal **FreshnessWindows**/**pinned editions**; SLL complements this with **ScaleWindow** & elasticity.
+A result at one budget leaves the return on the next increment open. Comparing mismatched trials can hide diminishing returns or turn a coverage report into an apparent performance advantage. Combine readings from different scales only under a justified rule. G.9 requires a common freshness policy and pinned editions. Preserve resource differences that define the alternatives. A claim of equal resources requires evidence of that equality. The **ScaleWindow** specifies where the response is being studied.
 

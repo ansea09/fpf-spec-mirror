@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:1 — Problem frame"
-line_start: 11143
-line_end: 11168
+line_start: 11231
+line_end: 11254
 dependencies:
   - "A.10"
   - "A.13"
@@ -30,9 +30,9 @@ keywords:
 
 ### A.3.1.MR:1 - Problem frame
 
-**Use this when.** Start with the work the recipient needs to understand. Is the question what someone did once, which reusable way they followed, or what holds across other settings? Choose the part of the performance, the encompassing work and the differences between candidate rules that can change that answer. One sufficiently informative performance and its grounds can distinguish the way followed on that occasion. A visible feature may also be all the recipient needs. When different rules still fit and the difference matters, retain the alternatives and seek evidence that distinguishes them. Wider applicability needs grounds covering the wider conditions.
+**Use this when.** Start with the work the recipient needs to understand. Is the question what someone did once, which reusable way they followed, or what holds across other settings? Choose the part of the performance, the encompassing work and the differences between candidate rules that can change that answer. One sufficiently informative performance and its grounds can distinguish the way followed on that occasion. A visible feature may also be all the recipient needs. When different rules still fit and the difference matters, retain the alternatives and check what the available evidence distinguishes. Wider applicability needs grounds covering the wider conditions.
 
-**First useful result.** Return a traceable provisional explanation of the reusable way the material may show, its rivals, important gaps and limits—or state that the material shows only what happened. A distinguishing question is included when it changes the intended recovery or downstream use; neither an answerable future test nor an investigation plan is required merely to finish the account.
+**First useful result.** Even incomplete evidence can let you compare explanations. Give a separate provisional account of each way of working the evidence suggests. Identify that way, what it explains and which sources support each claim. Keep rivals, ambiguities, material gaps and limits visible. Sometimes you can establish only what happened. When it matters to the account or its use, ask what could distinguish, revise or rule out a candidate. You can finish the account without designing a test or committing to a study. See §4.5 for a targeted trial or a reconstruction programme (`RMP.10`).
 
 **Three recognition cases.**
 
@@ -41,8 +41,6 @@ keywords:
 - Several practitioners describe “the same practice,” but their accounts differ in applicability, participant meanings, intended result, or stop. The question is whether one candidate reusable way, several candidates, or no reusable account can yet be distinguished.
 
 **What goes wrong if missed.** One vivid occurrence is generalized into a Method. Repeated event order is treated as reusable applicability. Several rival candidate subjects are combined into one false EntityOfConcern. A mined model, executable diagram, or coherent account is called a MethodDescription before a Method has been admitted. Missing tacit or discretionary contributions disappear behind the record format.
-
-**What this buys.** A project can use imperfect evidence without overclaiming. Each positive candidate has a truthful subject, source-to-claim trace and important limits, with rivals or unresolved ambiguity preserved. A useful distinguishing question remains separate from a commitment to investigate it. Weak evidence can return a useful record-only result; `RMP.10` follows only when its larger contribution is needed.
 
 **Not this pattern when.** Use the closest applicable pattern instead:
 

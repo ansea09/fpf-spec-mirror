@@ -6,12 +6,12 @@ section_id: "A.19.UNM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:4 — Solution"
-line_start: 42075
-line_end: 42312
+line_start: 42936
+line_end: 43173
 dependencies:
 keywords:
   - "CV→NCV"
@@ -31,7 +31,7 @@ UNM declares directed normalization operations. For an admitted input in the sel
 
 Select the configured method and apply the declaration below:
 - **Routing** lives in `CN_Spec.normalization` and `CN_Spec.comparability.mode`.
-- **Evidence/calibration legitimacy** lives in `C.16 (MM‑CHR)`.
+- **Evidence and validity.** Apply the eligibility rule in §4.1. Use C.16 for measurement and calibration (§4.3).
 - **Method definitions** come from the selected normalization methods and their descriptions. G.2 can supply method families; extensions identify the methods and references used.
 
 #### A.19.UNM:4.0 - Vocabulary (normative)
@@ -43,7 +43,7 @@ Select the configured method and apply the declaration below:
 2) its **closure rules** (composition, and inverses where defined), and
 3) its **validity rules** (admitted bearer, reference or comparison basis, intended use, and any scope or qualification window that constrains them).
 
-**NormalizationMethodDescription.** An editioned epistemic description of a normalization method (bounds, validity region/window, scope constraints, and evidence links governed by `C.16`). For an A.3.2 `U.MethodDescription` claim, its EntityOfConcern must be an independently admitted A.3.1 Method and its content must make a substantive claim about that Method as a way of doing.
+**NormalizationMethodDescription.** An editioned epistemic description of a normalization method (bounds, validity region/window, scope constraints, and links to its grounds, including any measurements under `C.16`). For an A.3.2 `U.MethodDescription` claim, its EntityOfConcern must be an independently admitted A.3.1 Method and its content must make a substantive claim about that Method as a way of doing.
 
 **NormalizationMethodDescriptionRef.** A ref to an editioned `NormalizationMethodDescription`, used in `CN_Spec.normalization.method_descriptions`.
 
@@ -99,7 +99,7 @@ A different realizer of the same declaration changes no suite member. A correcte
 - `A.19.CHR:4.5` (suite protocols: ordering/optionality; suite closure)
 - `A.19.CN` (CN-frame routing: `normalization`, `comparability.mode`)
 - `G.0` (CG-Spec admissibility and evidence conditions where required downstream)
-- `C.16` (evidence carriers; calibration/validity for normalization legitimacy)
+- `C.16` (measurement and calibration grounds where applicable)
 - `A.17/A.18` (measurement meaning & scale lawfulness; not redefined here)
 
 **SubjectBlock**
@@ -180,7 +180,7 @@ The **ApplicationExtentRule** takes that invocation's interval: first use of its
 For example, with fixed method `n(x)=x/10`, domain [0,100] and the same CN-Spec, two separate calculations of `n(20)` both return 2. The first operand-to-return episode and the second are two `apply` occurrences; each binds 20 and its own return of 2. A third record containing 2, with no corresponding calculation, supplies no third result binding. Two constructions of `g∘n`, or of the same quotient, are likewise distinct when performed in separate construction episodes; their equal constructed mathematical values do not merge those episodes. Conversely, a second description of the first episode adds no application.
 
 **LawSet (UNM laws; identifiers are stable)**
-- **UNM‑L0 (Values, not characteristics).** UNM produces `NCV` as a **value** under declared invariants; it does not redefine the underlying characteristic meaning (measurement meaning remains governed by A.17/A.18 and evidence by C.16).
+- **UNM‑L0 (Values, not characteristics).** UNM produces `NCV` as a **value** under declared invariants; it does not redefine the underlying characteristic meaning (A.17 and A.18 govern the Characteristic and Scale, C.16 any measurement).
 - **UNM‑L1 (Declared method classes).** A normalization method instance is admissible only if its method is declared in the allowed method class set: `{ratio:scale, interval:affine, ordinal:monotone, nominal:categorical, tabular:LUT(+uncertainty)}`.
 - **UNM‑L1a (Method semantics are governed by the method).** `NormalizationMethod` defines invariants, closure (composition / inverses where defined), and validity rules. UNM consumes these declarations; it does not invent extra admissibility.
 - **UNM-L2 (Directed result before narrower claims).** Return the defined transformed value with its domain and preserved/lost distinctions. Functional equality of outputs forms equivalence classes on that domain. A receiving operation descends only after compatibility and, for a partial operation, representative-independent availability hold. A query descends only when constant on the classes; otherwise retain/refine the input or return the missing distinction.
@@ -203,7 +203,7 @@ where `GuardDecision ∈ {pass | degrade | abstain}` and follows this predicate 
   - (**Target coordinate binding**) the input `CV`’s `slot_id` belongs to the method instance’s declared bound coordinate set and its value lies in the selected transformation's input domain;
   - (**Scale‑regime compatibility**) the method kind is compatible with the coordinate’s regime (`ratio:scale | interval:affine | ordinal:monotone | nominal:categorical | tabular:LUT(+uncertainty)`) and preserves the declared `NormalizationInvariant[*]` (from `CN_Spec.normalization.invariants` and/or the method description);
   - (**Validity window**) the method instance’s validity window covers the active slice/time policy (no implicit “latest”);
-  - (**Evidence sufficiency when routed into governance**) when `comparability.mode = normalization-based` (or downstream uses `NCV` in gated decisions), the method instance’s evidence pins satisfy `CN_Spec.comparability.minimal_evidence` (minimal-evidence conditions defined in `G.0`; evidence semantics governed by `C.16`).
+  - (**Evidence sufficiency when routed into governance**) when `comparability.mode = normalization-based` (or downstream uses `NCV` in gated decisions), the method instance’s evidence pins satisfy `CN_Spec.comparability.minimal_evidence` (see `G.0` for these conditions, `C.16` for measurements and A.19.CN CC‑A19.D1‑11 for evidence use).
 - **degrade** iff all non‑evidence conditions above hold, but the evidence check does not pass and the declared failure behavior permits producing a policy‑gated degraded `NCV` rather than abstaining.
 - **abstain** otherwise (including missing binding, coordinate mismatch, undefined input, out-of-window validity, or evidence failure when the declared failure behavior is abstain).
 
@@ -245,9 +245,9 @@ CN-Spec selects normalization and the basis of comparison:
 (If present) `normalization.admissible_reparameterizations` constrain which re‑parameterizations count as “admissible” under the declared invariants.
 A.19.CN defines these CN-Spec fields; this section states how UNM uses them.
 
-#### A.19.UNM:4.3 - Evidence and calibration are governed by MM‑CHR (normative-by-reference)
+#### A.19.UNM:4.3 - “Evidence and calibration are governed by MM‑CHR”? (normative-by-reference)
 
-Ground the normalization's applicability and preservation claims in the relevant evidence, calibration and validity account under C.16, referenced from the configured method. A reference identifies that basis; assess its content for the receiving use.
+C.16 governs the measurement and calibration, when used. Check the method's domain, validity window and actual preservation of the distinctions required (§§4.1, 4.4). Follow its references to the grounds required by A.19.CN CC‑A19.D1‑11. A reference identifies that basis; assess its content for the receiving use.
 
 #### A.19.UNM:4.4 - Select the result needed by the receiver
 

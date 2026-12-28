@@ -6,12 +6,12 @@ section_id: "C.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__007_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:5 — Archetypal Grounding"
-line_start: 68527
-line_end: 68635
+line_start: 69473
+line_end: 69581
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -64,7 +64,7 @@ A regional or stakeholder-diverse pool may have to sunset one line while keeping
 
 The following **lens profiles** are **illustrative heuristics, not norms**. Practitioners MAY reuse or modify them.
 - **Frontier‑sweeper** — maintain attention on the full front; promote only when the direct graduation condition holds.
-- **Barbell** — enforce `explore_share ≥ θ` with a `wild_bet_quota`; otherwise exploit top‑trust region.
+- **Barbell** — enforce `explore_share ≥ θ` with a `wild_bet_quota`; use the balance in the most trusted region eligible and qualified for that use (§4.1a), if any.
 - **Spike‑first** — pick highest **Use‑Value** subject to `ConstraintFit=pass` and a small **Cost‑to‑Probe** cap.
 - **Safety‑first** — minimize **SafetyRisk** subject to `Use‑Value ≥ θ` and `ConstraintFit=pass`.
 - **Platform‑option** — maximize **Option‑Value** under probe cost bounds.
@@ -84,7 +84,7 @@ When the point is to keep several lines active under one declared lens, the pool
 livePool = frontier_F
 governingLens = frontier_sweeper_v3
 currentTreatment = keep_frontier
-changeTrigger = one retained line satisfies graduation_condition_v3
+changeTrigger = one retained line satisfies graduation_condition_v3 or the cost or prospective contribution no longer warrants retention
 whyNotLocalChoice = three family regions remain live
 ```
 

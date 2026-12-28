@@ -6,12 +6,12 @@ section_id: "D.1:10"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.1/D.1__014_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)"
   - "D.1:10 — Relations"
-line_start: 112294
-line_end: 112305
+line_start: 113244
+line_end: 113255
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -43,6 +43,6 @@ keywords:
 - Coordinates with `A.10` when the source-to-use relation behind a relied-on claim is implicit or needs a replayable account.
 - Coordinates with `C.11.DUA` when a proposed ethical record or evidence demand needs appraisal of its contribution, feasibility, burden, or requirement merits.
 - Coordinates with `B.3` when an assurance claim is current.
-- Use `D.2` to identify who may benefit or bear harm, `D.3` to describe conflicts, `D.4` to develop and compare continuations, and `D.5` to select and interpret an ethical audit.
+- Use `D.2` to identify who may benefit or bear harm, `D.3` to describe conflicts, `D.4` to develop and compare responses to those conflicts, and `D.5` to select and interpret an ethical audit.
 - Coordinates with `C.28` for causal fairness use and with `C.30.ILC` when an architecture residual is current.
 

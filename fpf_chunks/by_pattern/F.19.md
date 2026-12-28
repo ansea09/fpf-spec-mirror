@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.19.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
-line_start: 152038
-line_end: 152627
+line_start: 152988
+line_end: 153577
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -187,7 +187,7 @@ When a heading tells a reader whether to follow or question an instruction, pres
 
 If changing “for example” to “that is” or “therefore” changes the inference, choose the relation the author can support. A passage can also define a term, report a finding or refute a claim. An ongoing example can continue under one clear introduction.
 
-If a second reading is plausible, try both on the work this reader has to do. Check whether both readings direct the recipient to the same subject and warrant action over the same range. Establish what the source actually supplies. State the missing identifier, criterion, condition or relation at the point where the readings diverge. If the evidence cannot decide between them, keep both readings open and obtain the particular fact the decision needs. Where the document already identifies the right unit or operation, use its ordinary name.
+If a second reading is plausible, try both on the work this reader has to do. Check whether both readings direct the recipient to the same subject and warrant action over the same range. Establish what the source actually supplies. State the missing identifier, criterion, condition or relation at the point where the readings diverge. If both remain possible, say what holds under both and what still turns on the difference. Seek the distinguishing fact where the task requires it. Where the document already identifies the right unit or operation, use its ordinary name.
 
 Follow the method as well as the object. If the text promises to teach a way to check an item, recover the operation, the conditions under which it applies and what would count as success. When repeatability is in question, try the wording on another item to which the rule should apply. The very same case may admit two ways to do the work. If the passage says which method was chosen or prescribed, identify the separate grounds for that choice. To use a report as an instruction, establish why the operation applies on the next occasion and which choices have to be made again. To report an outcome, obtain grounds for it. Direct observation or an adequately supported account may suffice. Obtain a particular record where the commission or applicable rule requires it.
 
@@ -203,7 +203,7 @@ When each item requires one particular action, try to find two items the reader 
 
 If several actions qualify and any one will do, [look for an action that works for every item the reader could still be dealing with](https://fpf.tools/C.39.SQ:4.2). Each pair might have an action in common while the whole group has none. If so, what else can the reader learn before choosing? Try again with each group left by the answer. Two instructions about the same product can need different distinctions ([§5.2](https://fpf.tools/F.19:5.2)).
 
-Reread the whole passage after the edit. Which object would two competent users pick, what claim could each support, and what operation would each perform? Can they still say why moving from the case to the wider rule, or applying that rule here, is warranted? Keep familiar wording if both readings preserve what the reader is to decide, do and learn, including the grounds for the choice. Use C.3 to test a candidate against the kind criterion. Use A.2.6 to check whether a claim covers the conditions of use, and A.3.1 to identify a repeatable method. When a change of subject affects the conclusion or action, use C.39.WA:4.3 to find the relation and the grounds the subject practice supplies. When rewriting a model or specification, compare what the earlier and revised words allow under the same conditions. An example allowed by both can conceal a lost alternative or a newly permitted one. Use B.5.MR if the difference changes a decision.
+Reread the whole passage after the edit. Which object would two competent users pick, what claim could each support, and what operation would each perform? Can they still say why moving from the case to the wider rule, or applying that rule here, is warranted? Keep familiar wording if both readings preserve what the reader is to decide, do and learn, including the grounds for the choice. Use C.3 to test a candidate against the kind criterion. Use A.2.6 to check whether a claim covers the conditions of use, and A.3.1 to identify a repeatable method. When a change of subject affects the conclusion or action, use C.39.WA:4.3 to find the relation and the grounds the subject practice supplies. When rewriting a model or specification, compare what the earlier and revised words allow under the same conditions. An example allowed by both can conceal a lost alternative or a newly permitted one. Use B.5.MR to test a claim of refinement or abstraction once the assertions of both models are clear.
 
 **Reconstruct the trajectory from the unmarked account.** Stop wherever the answer, the operation to reproduce or the grounds for a conclusion could differ. What am I following here, on which branch, under which assumptions? If I keep the previous reading, what does it still let me infer or choose? Which operation or justification could I bypass? [What further distinction would change the answer?](https://fpf.tools/C.39.SC:4.1) [Which steps could I recover from the words, and which did I supply myself?](https://fpf.tools/A.6.3.RT.OE.LR:4.2) Compare with the actual work where the text purports to describe it. Signal the change before the first operation that needs the distinction or might erase it. A repeated name, a heading or a clause can already do so. If the conclusion lacks grounds, restore them before choosing a connective (C.39:4.3.5).
 
@@ -267,7 +267,7 @@ A PatternID may remain an ordinary citation; expand it into a claim-bearing epis
 
 Keep ordinary practitioner action and instrumental pattern-use wording ordinary when it does not assert a particular dated Work occurrence. A direction to use a pattern or a description of customary practice need not assign an identity to a specific execution. See [§5.4](https://fpf.tools/F.19:5.4).
 
-Open the identity-bearing branch only when the sentence deliberately asserts a particular dated `U.Work` occurrence. Then point to its basis: A.13 first, independent A.15.1 Work admission second, and F.6 afterward only for precise assignment-bound attribution. Add a local system-role kind or a separate System-classification judgment only when that neighboring claim matters.
+Open the identity-bearing branch only when the sentence deliberately asserts a particular dated `U.Work` occurrence. Then point to its basis: A.13 first, independent A.15.1 Work admission second, and F.6 afterward only for precise assignment-bound attribution. A.13 already requires a local agential system-role kind and classification under it. Add another classification only if the claim needs it.
 
 Treat a pattern episteme as a `U.MethodDescription` only after `A.3.2` establishes that it has an already admitted Method as its exact `EntityOfConcern` and makes at least one substantive claim about that Method as a way of doing. Otherwise cite the applicable pattern content as guidance and use `A.3.1` for the Method itself.
 
@@ -283,7 +283,7 @@ Use two reader tests for different decisions.
 
 Recover the instruction from the publication, its stated prerequisites and the knowledge presupposed for its intended reader. An application-test scenario may supply task-specific inputs, such as workload or available resources. Distinguish those inputs from explanations of the instruction supplied only for the test.
 
-When the scenario alone explains an action, a successful performance shows use with that explanation available. It leaves open what the publication itself conveys. Restore the action or a reference to it in the publication and check recovery without the added explanation.
+When the scenario alone explains an action, a successful performance shows use with that explanation available. It leaves open what the publication itself conveys. Restore the action or a reference to it in the publication and check recovery without the added explanation. Could the reader already know it from the earlier trial? Use §4.5 to select the evidence you need.
 
 Retain a negative alternative, denied consequence, warning, or non-use statement only when three conditions hold. The particular reading being rejected has an independent local ground. A plausible intended reader could adopt that reading here, including through an evidenced type mistake. The distinction changes truth, understanding, selection, safety, stop, reliance, or action.
 
@@ -303,7 +303,7 @@ An expert can judge recoverability from the public text for the intended reader.
 Use expert reading for a bounded wording judgement when it resolves the question from the permitted public inputs and no actual response is required. Obtain actual public-only recovery when:
 
 - the intended conclusion claims that a reader actually recovered the instruction;
-- plausible reconstructions still differ in an action-changing participant, operation, result or condition, and the reader's response can change the repair or use decision;
+- plausible reconstructions still differ in what the reader would infer, be able to explain or do, and the reader's response can change the repair or use decision;
 - it remains materially uncertain whether the publication supplies the needed instruction or the evaluator supplies it from private knowledge or test-only explanation; or
 - demonstrated misses undermine the sufficiency of the earlier expert reading for the affected instruction family.
 
@@ -398,7 +398,7 @@ These cases show repairs and situations in which ordinary wording should remain.
 | Pattern use, ordinary | "`A.15` handles the work-planning claim." | Retain ordinary pattern-use wording when its meaning is clear. If the claim specifically concerns a WorkPlan, cite `A.15.2`; no dated Work trace is needed merely to state which pattern governs that claim. |
 | Pattern use, identity-bearing | "The pattern performed the planning." | If the passage prescribes how to plan, recover the instruction. For a report of actual planning, identify the System and Work the evidence supports at the claimed scale, using A.13 and A.15.1. For a planning service, identify the team or system that provides it. Leave the performer open when only the plan is known. Use F.6 for precise attribution under an assignment and A.3.2 for a claimed description of the enacted Method. |
 | Pattern and relation, ordinary | "The governing relation is `C.29`." | Recover what the reader has to establish. For a question about mathematical admissibility, “Use `C.29` to test whether the mathematical lens is admissible for this task.” |
-| Pattern and relation, identity-bearing | "`C.29` says so." | "If a comparison depends on the rule edition, cite the claim-bearing episteme and `ClaimGraph` that contain the admissibility rule." |
+| Pattern and relation, identity-bearing | "`C.29` says so." | "Identify the edition and the admissibility rule the comparison uses. If it depends on the identity of a particular claim, resolve that claim in the edition’s `ClaimGraph` (C.2.1 §4.2.5)." |
 | Pattern-text purpose | "Pattern text must not contain corpus projection evidence." | "Keep projection evidence about a pattern edition outside its practitioner explanation unless that projection is itself the subject of the pattern." |
 | Evaluation scope | "The evaluation has pre-landing host-set use." | “The evaluation informs the decision on these hosts before integration.” Check its actual scope before relying on it for the corpus as published. |
 | Unsupported negative classification | “This guide is not a seminar, not a transcript, but a learning route.” No seminar-or-transcript confusion has been established. | “This guide sets out a learning sequence.” If the commission or the guide establishes what readers will learn or do, name that result. |
@@ -486,7 +486,7 @@ For a lesson on assigning a type, the author can say “the engine as a subsyste
 
 **Keep ordinary wording when it works.** A diagram may show, a framework may help, a reminder may cue and a constraint may limit. “Use `E.9` to record the decision” and “the framework maintainer compares the editions” need no invented Method, MethodDescription, performer, assignment or Work identity. In contrast, adding `comparative`, `safe`, `interactive` or `reliable` to an ambiguous noun can still leave the reader unsure what has the property.
 
-**What did the test supply?** Suppose an instruction says “Perform B2” and only the test scenario explains what B2 means. A reader succeeds with that help. Give the action in the instruction or a reference the practitioner can use. To check the repair, leave the job inputs in the trial and withdraw the explanation supplied only by the test.
+**What did the test supply?** Suppose an instruction says “Perform B2” and only the test scenario explains what B2 means. A reader succeeds with that help. Give the action in the instruction or a reference the practitioner can use. Keep the job inputs in the trial. For an actual first reading of the repaired instruction, use a reader with the intended preparation who has not already been told what B2 means. The earlier reader can show what they can do now.
 
 **How much of a warning should stay?** For the evidence row above, suppose the instruction already reads “When new evidence arrives, check the first distinction and revise it if necessary.” A search for suspect verbs can miss both verbs in the added denial if neither is on the list. Read the paragraph once more. What difference does the denial make to the reader’s choice? With no reason to expect the mistake, I delete the denial and keep the instruction. If the instruction is missing, I need grounds for the intended response before writing it. For the seminar row, suppose the record confirms the date and the reader needs a rule for use today. Write “This guide covers the seminar held on 1 February 2026. For current practice, consult the current FPF edition.”
 
@@ -570,7 +570,7 @@ Technical prose becomes easier to trust and use because every asserted relation 
 
 A repaired passage can give later authors an example of direct wording. It shows guards and lists where they serve the reader, without presenting defensive denials, false symmetry or exhaustive-looking catalogues as marks of precision.
 
-A routine edit needs a reread of the changed wording and its meaning-dependent context. If the meaning remains disputed or recovery depends on a reader’s response, the additional work follows §§4.5–4.6. Ordinary correction produces repaired text; only a named high-risk or disputed decision needs comparison evidence.
+A routine edit needs a reread of the changed wording and its meaning-dependent context. If the meaning remains disputed or recovery depends on a reader’s response, the additional work follows §§4.5–4.6. Return the repaired text. Include the comparison where the receiving decision requires it (§4.6).
 
 ### F.19:10 - Rationale
 
@@ -608,7 +608,7 @@ For a rewrite of an FPF claim, use the relevant definitions and checks below in 
 | `E.10` | Use its compact cues to find wording to examine. If an FPF use remains unresolved, follow the row for that use. The final ordinary semantic disposition belongs to `F.19` or the subject pattern. |
 | `E.10.ARCH` | Use the shared wording-use architecture only when subject, predicate, relation, representation, or another ontological value remains unresolved after ordinary reading. |
 | `E.10.ROLE` and `A.6.F` | Route an unresolved role- or function-shaped claim once; `F.19` keeps the capable-subject and metonymy boundary without copying either taxonomy. |
-| `F.18` | Use it for durable reusable names after kind and use are known. |
+| `F.18` | Use §4.3.2 of F.18 when accurate wording still suggests the wrong operation. For a durable name establish the kind and use first. |
 | `A.6.P` | Use it when the remaining content hides relation kind, endpoint, basedness, anchoring, slot, relation position, or use relation. |
 | `A.19.SPR`, `C.2.P`, `C.16.P`, `C.30.P` | Use the applicable pattern for unresolved state-family, source or publication, characteristic or scale, and architecture or structure claims. |
 | `E.17.EFP` | Reuse its reader-fit boundary only when a reader distinction changes explanation use; `F.19` does not require a persona record. |

@@ -6,12 +6,12 @@ section_id: "F.13:6"
 section_title: "Solution — Continuity"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__007_solution-continuity.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:6 — Solution — Continuity"
-line_start: 148434
-line_end: 148463
+line_start: 149384
+line_end: 149413
 dependencies:
   - "F.1"
   - "F.17"
@@ -34,7 +34,7 @@ keywords:
 
 ### F.13:6 - Solution — Continuity
 
-Use the least-committing continuity relation that tells the truth after recovering the subject's identity or change under its own rule.
+For a question about earlier usage, recover what the passage meant then. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
 
 #### F.13:6.1 - Continuity relations (normative meanings)
 
@@ -48,7 +48,7 @@ Use the least-committing continuity relation that tells the truth after recoveri
 
 3. **`splits(label_old ⇒ {label_A, label_B})`** — one earlier label gives way to distinct labels for previously combined senses or rows.
    *Use when:* The designation decision distinguishes uses F.3 has recovered or comparisons F.7 requires separately. Preserve a comparison that still needs both meanings.
-   *Effect:* Deprecate the old label for new writing and retain a disambiguating read-path. Neither new label is asserted to continue the whole earlier meaning.
+   *Effect:* Deprecate the old label for new writing and show which clues in the earlier passage and its circumstances identify the intended sense. Retain any unresolved alternatives (§12.3). Neither new label is asserted to continue the whole earlier meaning.
 
 4. **`merges({label_A, label_B} ⇒ label_new)`** — several labels are consolidated for one recovered naming use.
    *Use when:* The local label uses have the same scheme, local-sense claim and use, with the same governed value where applicable; or two F.7 rows are duplicate displays of the same named comparison or use, exact entries, independently established relations, losses, basis and receiving-use conclusion.
@@ -58,7 +58,7 @@ Use the least-committing continuity relation that tells the truth after recoveri
    *Use when:* The label misleads and no single successor preserves its earlier use.
    *Effect:* Keep a warning for historical reading and point to the relevant meanings or rows. A known single successor for an unchanged meaning belongs to rename, not retirement.
 
-**Meaning-change boundary.** These five label relations do not exhaust changes to the things being named. For a one-to-one changed criterion, recover the revision or replacement under the subject's rule, preserve the exact earlier claim, and settle the later name under F.18. If the governing continuity decision is unavailable, state that missing decision instead of inventing a split or merge.
+**Meaning-change boundary.** These five label relations do not exhaust changes to the things being named. For a one-to-one changed criterion, recover the revision or replacement under the subject's rule, preserve the exact earlier claim, and use F.18 for any durable successor name. If the governing continuity decision is unavailable, state that missing decision instead of inventing a split or merge.
 
 A needed relation between different semantic projections is a separate F.9 question.
 

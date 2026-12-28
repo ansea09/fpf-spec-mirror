@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
-line_start: 54557
-line_end: 54770
+line_start: 55503
+line_end: 55716
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -86,7 +86,7 @@ Give competing accounts corresponding inputs and interpret their results in the 
 
 **Can we combine the contributions?** Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
 
-For a finite choice of ways to do each of two successive parts, suppose costs add. The sum of the two separate minima bounds every combined cost from below. Each excess above a part’s minimum is nonnegative. Their sum vanishes exactly when a permitted combination attains all the minima together. If none does, retain the dependence between choices. Group earlier choices by which later options and costs they leave available. Skip groups with no continuation. Within each remaining group combine the least earlier cost with the least later cost. These choices fit by construction. The least such total is the minimum since the groups cover every allowed combination. To give instructions as well, recover choices attaining them (§5.1).
+Suppose each of two successive parts has a finite nonempty choice of ways to proceed and costs add. The sum of the two separate minima bounds every combined cost from below. Each excess above a part’s minimum is nonnegative. Their sum vanishes exactly when a permitted combination attains all the minima together. If none does, retain the dependence between choices. Group earlier choices by which later options and costs they leave available. Skip groups with no continuation. If none remain, no complete route is possible. Within each remaining group combine the least earlier cost with the least later cost. These choices fit by construction. The least such total is the minimum since the groups cover every allowed combination. To give instructions as well, recover choices attaining them (§5.1).
 
 For a transfer, justify the correspondence for arbitrary permitted inputs (C.29.1). A single admissible difference refutes universal agreement. For a physical application, align the phenomenon, conditions and quantity. Derive the predicted change before comparing approximations and actual execution.
 
@@ -104,7 +104,7 @@ For rival answers, follow each back to the first step where the applications cea
 | An approximation or execution | Compare the mathematical result with the implemented procedure and its error under the relevant conditions. |
 | The proposed physical or causal account | Derive a consequence on which the accounts disagree. Can we already observe it? For a proposed intervention, express how it changes the targeted mechanism in each account. Work forward through what depends on it, including any responses to the intervention itself. If the answers differ while both accounts fit all available observations, seek evidence about the disputed link or an observation under conditions that separate their predictions (C.28). |
 
-Aligning one premise may expose another difference. A correspondence may be missing or impossible. Keep the uncertainty explicit. Return separate answers where no comparison is warranted. Seek further evidence only where it could change the use. Try an available derivation, counterexample, observation or established result first. C.11.DUA helps decide whether to obtain more.
+Aligning one premise may expose another difference. A correspondence may be missing or impossible. Keep the uncertainty explicit. Return separate answers where no comparison is warranted. Meet any evidence requirements. For an open question try an available derivation, counterexample, observation or established result first. Weigh further inquiry against what it could add to the answer or its grounds (C.11.DUA).
 
 **What exactly did we rule out?** If both accounts require a property the proposed method loses, express that property as a condition on the missing step. What could the step do to satisfy it? For a quantity both accounts conserve, express its change across the proposed step in terms of the unknown outputs. Require zero change. Solve this relation together with what the step must accomplish. It may suggest how to make competing effects cancel. Check what else the application requires, including errors that can accumulate while that quantity stays fixed (§5.2).
 
@@ -117,7 +117,7 @@ Return the decisive reasoning with the use it supports.
 - **One sufficient account.** Use the account that answers the question under acceptable conditions and effort. State the limitation that would make another account necessary.
 - **Agreement for a stated range.** Reuse either account for that result, choosing by effort, available tools or the further construction it makes easier. Preserve the relation that supports the agreement.
 - **Complementary uses.** Give each account its question and contribution. When combining their results, establish the compatibility needed at the connection.
-- **A consequential unresolved difference.** Keep the conditional answers and the premise or observation that would discriminate them. Continue with an unaffected result, a sufficient bound or the worthwhile inquiry selected for that difference.
+- **A consequential unresolved difference.** Keep the conditional answers and the premise or observation that would discriminate them. Continue with an unaffected result, a sufficient bound or the worthwhile inquiry selected for that difference. For prediction, compare a combination with the separate predictions on the same target under the intended conditions of use. An improvement there can leave the mechanism unsettled (§11).
 
 Accuracy, reach, computational effort, learning effort and the ability to change the construction can matter differently across uses. Compare the values that can change this choice. If their trade-off is unresolved, C.11 supplies the decision method.
 
@@ -163,7 +163,7 @@ Make the terms cancel. Use the average of the two velocities instead of just the
 
 `V = ((1 − s²)v − 2sq)/(1 + s²)`
 
-**What if my tool allows only a fixed sequence of additions, subtractions and multiplications?** From q = 1 and v = 0, with h the only variable input, these operations keep both outputs polynomial in h. Exact conservation on an interval would give `Q² + V² = 1` throughout it. If either polynomial varies, the leading coefficient of `Q² + V² − 1` is a sum of positive squares. Such a polynomial cannot vanish on an interval. But constant outputs cannot give the initial rate `dV/dh = −1` at zero required by the equation of motion.
+**What if my tool allows only a fixed sequence of additions, subtractions and multiplications?** From q = 1 and v = 0, with h the only variable input, these operations keep both outputs polynomial in h. Exact conservation on an interval of positive length would give `Q² + V² = 1` throughout it. If either polynomial varies, the leading coefficient of `Q² + V² − 1` is a sum of positive squares. Such a polynomial cannot vanish on an interval. But constant outputs cannot give the initial rate `dV/dh = −1` at zero required by the equation of motion.
 
 If a supplier gives us the reciprocal of `1 + s²` for each chosen h, those same operations now suffice. To vary h independently we need a way to obtain the new factor. The theories agreed all along. The restriction concerned the construction.
 
@@ -226,7 +226,7 @@ For prediction, an alternative to choosing a single account is combining predict
 
 **Adapt** that question-relative choice into :4.5's permission to retain combinations. **Reject** using such predictive weights as a verdict about causal mechanism or mathematical equivalence; those are different comparison questions. The statistical method remains with its domain, including its scoring and validation conditions. Reopen when prediction under another distribution or a different use is required. [Authors' paper](https://sites.stat.columbia.edu/gelman/research/published/stacking.pdf).
 
-Give rival accounts the corresponding inputs for the disputed inference. For complementary contributions establish which premises hold together and derive the result they make available.
+What could a comparison of final numbers miss? A lower bound can lack a route that attains it. Equal energy can conceal a phase error. Accurate predictions in ordinary use can leave the effect of intervention open (§§4.3–4.5).
 
 ### B.5.TC:12 - Relations
 

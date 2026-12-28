@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__013_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:11 — SoTA-Echoing"
-line_start: 13599
-line_end: 13607
+line_start: 13685
+line_end: 13693
 dependencies:
   - "A.3.2"
   - "C.37"

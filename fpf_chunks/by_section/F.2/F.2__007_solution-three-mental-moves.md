@@ -6,12 +6,12 @@ section_id: "F.2:6"
 section_title: "Solution — three mental moves"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__007_solution-three-mental-moves.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:6 — Solution — three mental moves"
-line_start: 144371
-line_end: 144390
+line_start: 145321
+line_end: 145340
 dependencies:
   - "A.11"
   - "A.7"
@@ -37,7 +37,7 @@ keywords:
 
 Ask which expressions in this source could change the answer the reader needs. For a glossary, recover how the source uses the words in its declared scope. For a question about the practice described, look for the wording of the relevant action or relation, including an expression that connects several passages.
 
-Name the source and edition, locate the passages that support the meaning, and recover the effective reference scheme with F.0.1. Quote representative wording when it helps the reader recover that meaning. If the basis cannot be identified, leave the interpretation unresolved.
+Name the source and edition, locate the passages that support the meaning, and recover the effective reference scheme with F.0.1. Quote representative wording when it helps the reader recover that meaning. Keep each supported reading. If the basis leaves a choice open, say which distinction it fails to resolve.
 
 #### F.2:6.2 - Move B — Name the local meaning faithfully
 

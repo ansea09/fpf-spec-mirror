@@ -6,12 +6,12 @@ section_id: "G.7:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__006_archetypal-grounding-system-episteme.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:5 — Archetypal Grounding (System / Episteme)"
-line_start: 156826
-line_end: 156880
+line_start: 157776
+line_end: 157830
 dependencies:
   - "A.21"
   - "B.3"
@@ -77,7 +77,7 @@ keywords:
 4. **Open‑ended transfer semantics (Method; RowScope = “transfer‑rule intent”).**
    *Cells:* `POET-class transfer rule` ↔ `Enhanced-POET-class transfer rule`
    *Loss notes:* environment validity region differs; transfer timing and selection pressures differ; pinning transfer rule editions is mandatory for audit.
-   *Receiving question:* one benchmark tests immediate transfer to a new puzzle. Another permits practice first. For immediate unassisted transfer use the first unassisted attempt with the solver frozen before practice on that puzzle. For assisted transfer match the help to the intended use (C.22.1). A post-practice result alone answers only the question about performance after that allowance.
+   *Receiving question:* one benchmark tests immediate transfer to a new puzzle. Another permits practice first. For immediate unassisted transfer check that the solver's first attempt on that puzzle was unassisted and used its state from before any practice or hint. For assisted transfer match the help to the intended use (C.22.1). A post-practice result alone answers only the question about performance after that allowance.
 
 **Paired receiving case — Vehicle to TransportUnit.** Build a row from the two correspondences in [C.3.3 §9.1](https://fpf.tools/C.3.3:9.1). Keep the exact source and target kind declarations, scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record both obtaining KindBridges, the preserved PassengerCar/Vehicle subkind order and the losses. Battery-electric and combustion-only passenger cars both map to PassengerTransportUnit. Battery health is also lost. This combination of preserved order and collapsed subkinds fits the *medium* description in [C.3.3 §8.3](https://fpf.tools/C.3.3:8.3). This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
 
@@ -93,7 +93,7 @@ In [C.3.3 §9.3](https://fpf.tools/C.3.3:9.3), AdultPatient requires a minimum a
 
 | Use | What the result must retain |
 | --- | --- |
-| VehicleTransportOrder kind-only calibration | both C.3.3 kind relations, endpoints, assertions, preserved order, basis for the qualitative rating in C.3.3 §8.3, battery-health loss, row/freshness and kit references; a live sentinel can use PatternScopeId. No sense Bridge, plane relation or loss policy follows from this row. |
+| VehicleTransportOrder kind-only calibration | both C.3.3 kind relations, endpoints, assertions, preserved order, basis for the qualitative rating in C.3.3 §8.3, battery-health loss, row/freshness and kit references; when no path is available a live sentinel identifies its scope by PatternScopeId. No sense Bridge, plane relation or loss policy follows from this row. |
 | F.9 sense-only calibration | exact F.17 sense endpoints, BridgeCard with its claim mode, obtaining Bridge for actual reuse and any reported CL basis; add neither a kind correspondence nor a plane claim without its own basis. |
 | Plane-only calibration | the independently governed plane relation, planes and calibration rule/basis; add a numerical loss policy only if that receiving model is used. Plane change alone supplies no F.9 Bridge. |
 | A G.2 harvest with no crossing, or a suite contract reused on another entity of the same kind | ordinary source/edition and applicability information; no crossing pin set is instantiated merely from the harvest, entity change or a new declaration edition. |
@@ -101,10 +101,10 @@ In [C.3.3 §9.3](https://fpf.tools/C.3.3:9.3), AdultPatient requires a minimum a
 | A safety-assurance comparison using an F.9 calibration, a defined plane-loss model and an A.21 gate | the exact Bridge/Card and row, BCT/regression/freshness evidence, actual plane relation and model/policy pins, matching A.10/B.3 reliance and assurance grounds, and every required gate anchor. A required missing pin leaves that use unresolved; favourable calibration alone grants no permission. |
 
 **System case:** *Cross-standard comparison of safety claims about one physical system.*
-A team must compare a safety assurance claim across two regulatory Traditions (e.g., a “functional safety case” tradition and an “ML system testing” tradition) for the *same physical system scope*. Where “hazard”, “evidence carrier” or “pass criterion” has distinct source-local meanings, the team establishes the corresponding F.9 relations and uses G.7 to calibrate them. It records losses and any plane relation used in the comparison, then watches the affected uses so a protocol-edition change reopens their dependent claims under G.11.
+A team must compare a safety assurance claim across two regulatory Traditions (e.g., a “functional safety case” tradition and an “ML system testing” tradition) for the *same physical system scope*. Where the comparison relies on a correspondence between the different local meanings of “hazard”, “evidence carrier” or “pass criterion”, the team establishes the corresponding F.9 relations and uses G.7 to calibrate them. It records losses and any plane relation used in the comparison, then watches the affected uses so a protocol-edition change reopens their dependent claims under G.11.
 
 Consider two local test rules for the same station and time window. Rule A asks whether pump P17 ran. Rule B requires P17 to run and the station to deliver the stipulated outlet flow. For the pump question, the reviewer can use a supported pass under B as evidence that A's condition held because B requires that very pump to run in that window. A pass under A leaves the station flow open. If a later B edition permits the standby pump to supply the flow while P17 is idle, its pass no longer settles the P17 question. Whether the receiving authority accepts this evidence remains governed by its own rule.
 
 **Episteme case:** *Benchmark protocol pluralism.*
-An archive researcher wants to compare transcription results from two evaluation Traditions. Both score each complete line as correct or incorrect and test the same 50 printed lines. The second protocol also tests 50 handwritten lines and reports only its combined total of 90 correct lines. Can the researcher use 90% as the result **on the printed lines**? The second result is consistent with 50 printed lines and 40 handwritten lines correct, or with 40 printed lines and all 50 handwritten lines correct. The printed-line score therefore lies between 80% and 100%. That meets a requirement of at least 80% correct on those printed lines. To compare the results on the printed lines, use a common scoring rule. If the range overlaps the first score, the second protocol’s printed-line count resolves the comparison. For the mixed collection its published score is 90%. G.7 records the scope of each supported correspondence, the distinctions lost and the protocol editions used. Cite the BridgeCard for each F.9 relation. If a scoring rule changes, G.11 reopens its dependent uses.
+An archive researcher wants to compare transcription results from two evaluation Traditions. Both score each complete line as correct or incorrect and test the same 50 printed lines. The second protocol also tests 50 handwritten lines and reports only its combined total of 90 correct lines. Can the researcher use 90% as the result **on the printed lines**? The second result is consistent with 50 printed lines and 40 handwritten lines correct, or with 40 printed lines and all 50 handwritten lines correct. Under the second rule, at most 50 handwritten lines can be correct, so at least 40 printed lines are correct. The range 80%–100% settles a requirement of at least 80% under that rule. For comparison, first establish a common scoring rule. If the original rules agree, a first score below 80% settles the order. Within the range, recover enough information to distinguish the outcomes the question needs. The second printed-line count suffices. If the rules differ, check what carries over or rescore the relevant responses. For the mixed collection its published score is 90%. G.7 records the scope of each supported correspondence, the distinctions lost and the protocol editions used. Cite the BridgeCard for each F.9 relation. If a scoring rule changes, G.11 reopens its dependent uses.
 

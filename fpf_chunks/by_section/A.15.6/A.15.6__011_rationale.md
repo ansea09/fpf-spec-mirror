@@ -6,12 +6,12 @@ section_id: "A.15.6:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__011_rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:10 — Rationale"
-line_start: 35592
-line_end: 35607
+line_start: 36453
+line_end: 36468
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -45,7 +45,7 @@ One plan can fit no attempt, a failed attempt or two separate attempts. Start wi
 
 Ground enactment, containment and Work parts separately. Then use F.6 for attribution under a specific assignment. Include assignment identifiers, further boundaries, episodes, continuity or aggregation as the claim requires. Resource use, changes, production, evaluation, delivery, acceptance, later use and other Work-to-referent claims each need their own grounds.
 
-Repeatability belongs to `U.Method`; direct method-side relations remain unbundled until the structure's constituents are identified independently, its selected relations obtain, its constraints are applied, and one use frame names the selection question, admissible action and stop or return condition. Only then select one `U.Structure` under `A.22` and, if useful for that question, call it `MethodRelationStructure`. Transformation-flow organization belongs to `TransformationFlowStructure`. None is the unique dated Work occurrence.
+Repeatability belongs to `U.Method`; direct method-side relations remain unbundled until the structure's constituents are identified independently, its selected relations obtain, its constraints are applied, and one use frame names the selection question, admissible conclusion or action and stop or return condition. Only then select one `U.Structure` under `A.22` and, if useful for that question, call it `MethodRelationStructure`. Transformation-flow organization belongs to `TransformationFlowStructure`. None is the unique dated Work occurrence.
 
 A case remains centered on the subject or claim named by its closure question, even when several Methods, structures, Work occurrences, Systems, results, measures, and decisions are relevant. Recovery therefore preserves more information than a three-label hierarchy.
 

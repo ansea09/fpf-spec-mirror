@@ -6,12 +6,12 @@ section_id: "B.5.4:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:11 — SoTA-Echoing"
-line_start: 56354
-line_end: 56369
+line_start: 57300
+line_end: 57315
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -26,7 +26,7 @@ In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources 
 
 Here the reader understands a concept but cannot yet use it. Steps 3–4 start from the places in its relation. Fill them with participants from the situation, recover what makes the relation hold and check what is lost by keeping only that relation. In §5.2 this exposes both the causes of the edges and the joint restriction an empty graph would miss.
 
-This takes extra work for each participant in the relation, using the same data. With the correspondence in hand, return to the calculation. When no usable relation has been selected, B.5 retains the wider search. Comparative learning speed and transfer remain empirical questions.
+Checking each participant takes work even when the data are available. Once the correspondence is clear, return to the original task. If none of the available relations fits, B.5 supports a wider search. Comparative learning speed and transfer remain empirical questions.
 
 [Sirnoorkar, Bergeron and Laverty (2023), §III](https://journals.aps.org/prper/pdf/10.1103/PhysRevPhysEducRes.19.010118) supplies the target-to-representation, internal-reasoning and interpretation-back account used in steps 4–6. Its discussion of problem assessment, model construction and interpretation makes the broader modeling route an alternative. The adaptation here unfolds the target-to-representation work from the relations in an understood concept.
 

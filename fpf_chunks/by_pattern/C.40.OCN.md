@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OCN.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
-line_start: 103815
-line_end: 104102
+line_start: 104765
+line_end: 105052
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -130,7 +130,7 @@ Reject or revise a lead when evidence defeats it. Where value remains uncertain,
 
 Hold a required contribution fixed. Trace one way to supply it back to the first dependency that could fail. Can the same holder acquire what is missing, exercise a capability already present or rely on someone else for that step? Could a different arrangement remove the need for that step ([C.40.CU §4.4](https://fpf.tools/C.40.CU:4.4))? Follow each change forward. Which decisions, access and continuing support would it leave to each party? Price the transition as well as use. Compare with the current way, a smaller repair or a staged change where these could suffice.
 
-**When need and means never coincide**, find the step that requires a condition the receiving work rules out. What must pass from that step to the next? Try moving the step to where it is possible and supplying just its useful result. Or keep the step in place and seek a substitute input that the holder can obtain there. Work back to available means. Then follow the changed sequence forward, including how the receiver could tell when to rely on the result. Which difference could still change the receiver’s decision? A smaller offer works only if it preserves what that use requires (§5.1). If no single condition explains the conflict, check which conditions fail together (§4.5).
+**When need and means never coincide**, find the step that requires a condition the receiving work rules out. What must pass from that step to the next? Try moving the step to where it is possible and supplying just its useful result. Or keep the step in place and seek a substitute input that the holder can obtain there. Work back to available means. Then follow the changed sequence forward, including how the receiver could tell when to rely on the result. Which difference could still change the receiver’s conclusion, its grounds or the decision? A smaller offer works only if it preserves what that use requires (§5.1). If no single condition explains the conflict, check which conditions fail together (§4.5).
 
 If the holder can supply only part, return that part to the receiver’s work. Can the receiver still obtain something worthwhile? What demand would the smaller contribution put on others? For a changed result, renew the reason to pursue it (§4.1) and what could be offered (§4.3). For the same result, use C.40.DC and the applicable organisational method to compare complete alternatives. Use A.15.9 to decide which further grounds to seek.
 

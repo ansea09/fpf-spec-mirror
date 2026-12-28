@@ -6,12 +6,12 @@ section_id: "G.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:4 — Solution"
-line_start: 153973
-line_end: 154290
+line_start: 154923
+line_end: 155240
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -106,7 +106,7 @@ GCoreLinkageManifest := ⟨
 
 **Counted-family basis.** The HarvestPolicy defines which candidates enter the counted population and when two entries represent the same family for this receiving question. Count equivalence classes under that rule. Repeated cards, aliases and source references for one family add zero. A combined method/generator population needs one receiving purpose and an overlap rule: a generator that is also a method is not counted twice unless the policy deliberately defines separate role-qualified units and justifies that interpretation. Freeze this basis before inspecting the count; changing it to turn a failure into three is not a repair of coverage.
 
-The pack's coverage judgement carries the policy/edition, counted units, deduplication basis, count, k and pass/fail result, or the exact missing basis when unassessable. Give this existing pack component a local `CoverageJudgementRef` for citation. Meeting k settles the stated count. To conclude that nothing qualifies or that nothing better is available, show why omissions could not change the answer. Evaluate lineage and materially distinct entry plurality separately. Cards and downstream consumers cite this same judgement instead of choosing their own unit. Compare counts across packs only when their bases match, or after an explicitly justified common-basis recount.
+The pack's coverage judgement carries the policy/edition, counted units, deduplication basis, the count or supported bounds, k and whether the threshold is met, missed or still open. If assessment is impossible, name the missing basis. Give this existing pack component a local `CoverageJudgementRef` for citation. Meeting k settles the count threshold for this basis. A bound that settles the threshold can leave an exact count still due (§4.3). To conclude that nothing qualifies or that nothing better is available, show why omissions could not change the answer. Evaluate lineage and materially distinct entry plurality separately. Cards and downstream consumers cite this same judgement instead of choosing their own unit. Compare counts across packs only when their bases match, or after an explicitly justified common-basis recount.
 
 #### G.2:4.2 - Kit: `SoTA Synthesis Pack@CG‑Frame` (surface governed by this pattern)
 
@@ -178,7 +178,7 @@ A one-page `ClaimSheets[Tradition]` template can collect the scope, claims, evid
 
 #### G.2:4.3 - Harvester loop (conceptual choreography; pattern-governed)
 
-Apply the following operations to the declared source population. A conforming pack satisfies its declared gates. When the available basis does not satisfy them, return the supported bounded result and the unmet condition; repeat a search or repair only when an attainable contribution justifies it.
+Apply the following operations to the declared source population. A conforming pack satisfies its declared gates. When the available basis does not satisfy them, return the supported bounded result and the unmet condition. Perform any required further search or repair. For optional work, weigh the attainable contribution against the burden of obtaining and using it.
 
 1. **Declare scope and plurality.**
    Identify the exact CG-frame (the declared framing episteme), the initial `Tradition` set, each intended claim region and EntityOfConcern, the comparison basis, and the receiving use. Record the cited CG-frame and source editions and evidence anchors in the pack pins rather than hiding them in a generic context field. Before counting, fix the HarvestPolicy's receiving question, counted population, grouping and same-family equivalence, including overlap handling for a combined population.
@@ -204,7 +204,7 @@ Apply the following operations to the declared source population. A conforming p
 6. **(Alias: G.2‑F) Construct a needed synthesis and record asserted fusion/substitution.**
    Use B.1.3:4.4 to construct a joint conclusion from the source claims when the receiving question needs one. Recover their support and conflict relations, shared dependencies, subject and applicability before composing. A joint conclusion with separately stated support can suffice when no common numerical model is justified. When the commission concerns authorship or independence, distinguish the source observations, the selection of the corpus and the inference that relates its claims. Establish the contribution of the participant credited with each. A bibliography can identify the source material even when the identity of its selector is unknown.
 
-   **Is a common method needed?** One action can settle today’s choice if it works under every reading still supported. To build a synthesis of methods, identify what the schools distinguish and change. Find the relation that explains their achievements, name its participants and derive the operations of each school with its own premises (C.39.SMS:4). Try a change that would separate their recommendations. Preserve differences that change the result. Where premises conflict, state what the receiver can still decide.
+   **Is a common method needed?** When only one suitable action is needed, look for one permitted and feasible under every reading still supported. Preserve any further explanation, comparison or choice the recipient requires. To build a synthesis of methods, identify what the schools distinguish and change. Find the relation that explains their achievements, name its participants and derive the operations of each school with its own premises (C.39.SMS:4). Try a change that would separate their recommendations. Preserve differences that change the result. Where premises conflict, state what the receiver can still decide.
 
    If a `G.2` pack publication asserts fusion or substitution across sources or across `Tradition` records (beyond mere “parallel divergent claims”), it **MUST** emit `GammaEpistSynthId` records per `G.2:Ext.GammaEpistSynthesis` (provenance union + explicit object alignment refs + assurance tuple refs), and it **MUST** apply `CC‑GCORE‑PEN‑1` to its loss assessment and any numerical assurance penalty.
 
@@ -212,11 +212,11 @@ Apply the following operations to the declared source population. A conforming p
    For each load-bearing claim family give the premises and the inference that yields the result. For a method, show how to obtain the premises in use and how a change in one of them could alter the choice. Keep this reasoning available independently of the illustration. For a singular finding, show where its support ends. Give the source and edition, claim region, EntityOfConcern, comparison basis, intended use and evidence carrier or A.10 evidence-provenance path. One passage can serve several claims.
 
 8. **Apply gates and record repairs.**
-   Apply the fixed HarvestPolicy basis and count its distinct units before comparing coverage with `FamilyCoverageFloorK` (and apply any optional diversity-by-distance gate under its own basis). Missing count semantics returns an unassessable result and the exact missing basis. If a defined gate fails:
+   Apply the fixed HarvestPolicy basis and count its distinct units before comparing coverage with `FamilyCoverageFloorK` (and apply any optional diversity-by-distance gate under its own basis). Missing count semantics returns an unassessable result and the exact missing basis. If the counting rule is fixed but the evidence leaves membership or overlap unresolved, bound the count across the combinations consistent with that evidence. If none fit, check the premises. Report a threshold result when the bounds settle it. State any remaining uncertainty and keep a required exact count open. If a defined gate fails:
 
-   * record the failed criterion, count and basis in `FlowRecord`, with the relevant corpus entries recoverable;
-   * identify a missing relevant lineage, venue or source region that could change the result, and judge whether the available search or repair is worth undertaking for the receiving use;
-   * if the search or repair is warranted and covered by the commission or a standing duty, carry it out and recount under the declared policy. When only a coverage report is due, identify the useful further search and the gap it could resolve. Record what was done and the new result in `FlowRecord`, citing any affected `CorpusLedger` entries. Pin the new references for any justified change to the policy or criteria and keep the earlier judgement with its original basis;
+   * record the failed criterion, relevant count, bound or distance result and basis in `FlowRecord`, with the relevant corpus entries recoverable;
+   * ask whether a missing lineage, venue, source region or unresolved fact could change the result. If the declared population rules out meeting the criterion, give those grounds. For optional work, assess the value of further inquiry for this use.
+   * perform any required search or repair and any optional one justified and authorized for this use. Reapply the affected tests under the declared policy. If only a coverage report is due, identify any useful further search and the gap it could resolve. Record what was done and the new result in `FlowRecord`, citing any affected `CorpusLedger` entries. Pin the new references for any justified change to the policy or criteria and keep the earlier judgement with its original basis;
    * otherwise return the scoped claims and failed or incomplete pack judgement, its receiving-use limit and any precise remaining inquiry. Preserve the failed gate rather than treating the partial result as a conforming pack.
 
    For the effect of changing the counting policy see [§5.1](https://fpf.tools/G.2:5.1).
@@ -235,8 +235,8 @@ Apply the following operations to the declared source population. A conforming p
 
 | Interface         | Consumes                                                      | Produces                                                                    |
 | ----------------- | ------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| **G.2-1 Harvest** | exact CG-frame (the declared framing episteme) identified by `CGFrameId`, initial `Tradition[]`, source edition and claim-region boundary, EntityOfConcern, comparison basis, receiving use, `HarvestPolicyRef` whenever coverage is judged | `SoTA Synthesis Pack@CG-Frame` (G.2a-G.2l) |
-| **G.2‑2 Extend**  | existing Pack + new sources/anchors + the applicable policy pins, updated if the policy changed     | updated Pack + RSCR‑relevant trigger emissions (canonical kinds)            |
+| **G.2-1 Harvest** | exact CG-frame (the declared framing episteme) identified by `CGFrameId`, initial `Tradition[]`, source edition and claim-region boundary, EntityOfConcern, comparison basis, receiving use, `HarvestPolicyRef` whenever coverage is judged | A conforming `SoTA Synthesis Pack@CG-Frame` (G.2a-G.2l as applicable) or the supported claims and unmet conditions (§4.3) |
+| **G.2‑2 Extend**  | existing Pack + new sources/anchors + the applicable policy pins, updated if the policy changed     | The updated pack or the bounded result under §4.3, with all applicable canonical trigger kinds            |
 | **G.2‑3 HandOff** | Pack                                                          | `CHR‑handoff` (to G.3), `CAL‑handoff` (to G.4), `Registry‑handoff` (to G.5) |
 
 *Note:* Orchestration of re‑runs is governed by `G.11`; this pattern only defines what a conforming (re)harvest produces and what pins it must expose.
@@ -258,7 +258,7 @@ Apply the following operations to the declared source population. A conforming p
 * `GammaEpistSynthId[]` *(pack‑local ids of synthesis records; emitted iff fusion/substitution is asserted)*
 * `EvidenceAnchorRef[]` *(provenance union; evidence carriers cited by A.10 evidence-provenance paths)*
 * `BridgeMatrixId` and the applicable correspondence references when a sense, kind or plane relation is used; include `BridgeCardId[]` for an F.9 semantic bridge
-* `CL/CL^plane` and `Φ/Ψ/Φ_plane policy-ids` when required by the cited crossing or actually used loss model *(semantics and penalties → `R_eff` remain governed by the cited definitions)*
+* `CL/CL^k/CL^plane` and `Φ/Ψ/Φ_plane policy-ids` when required by the cited crossing or actually used loss model *(semantics and penalties → `R_eff` remain governed by the cited definitions)*
 * `PathId/PathSliceId?` *(only when citing via `G.6`)*
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EvidenceSurfaceEdit, RSCRTriggerKindId.CrossingBundleEdit, RSCRTriggerKindId.ReferencePlaneEdit, RSCRTriggerKindId.PenaltyPolicyEdit, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.EditionPinChange}`
@@ -306,7 +306,7 @@ Apply the following operations to the declared source population. A conforming p
 
 **Notes (extension discipline):**
 * If DHC alignment summaries are emitted, this extension ensures the DHC method edition and the cited evidence paths are visible.
-* AlignmentDensity uses C.21's Unit `obtaining_relations/100_compared_cells`: fix the exact compared F.17 cell set and count the exact obtaining directed F.9 relations, retaining each relation's orientation and admitted-use qualifier. Keep observed loss in its evidence account. A CL calibration label does not include or exclude a relation by itself. Any independently justified receiving-use filter must name its own policy and resulting population; it is not a C.21 CL threshold.
+* AlignmentDensity uses C.21's Unit `obtaining_relations/100_compared_cells`: for a nonempty set of `c` compared F.17 cells report `100r/c`. Count each of the `r` distinct obtaining directed F.9 relations in that set once, retaining each relation's orientation and admitted-use qualifier. Keep observed loss in its evidence account. A CL calibration label does not include or exclude a relation by itself. Any independently justified receiving-use filter must name its own policy and resulting population; it is not a C.21 CL threshold.
 * Check what actually changed when a calibration is revised. Recompute the density if the counted relations or compared cells changed ([§5.1](https://fpf.tools/G.2:5.1)).
 
 ##### G.2:4.5.4 - GPatternExtension: NQDAnnex

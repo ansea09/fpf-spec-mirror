@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.4.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
-line_start: 61945
-line_end: 62166
+line_start: 62891
+line_end: 63112
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.3.4:0 - Use This When
 
-Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
+Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. What would dropping a requirement do to an earlier refusal (§5)? Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
 
 Pin the base `KindSignature` and name the local constraints or bindings. For a candidate, establish admissibility under both declarations before evaluating the conditions. Stop when that gives the required result. For a new stable kind use C.3.1.
 
@@ -115,7 +115,7 @@ For one proposed revision, first check that at least one combination fits the ev
 
 Each row passes exactly when all its failures are dropped. If every such revision is allowed, the answers themselves identify the saved distinctions. Look for the inclusion-minimal sets of waivers yielding `true` and, separately, those allowing a pass. No `true` means the union exceeds the limit.
 
-For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. When testing a single fixed set of outcomes, stop once `k + 1` distinct failures are established ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition.
+For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. If all you need to know is whether up to `k` waivers could clear a single fixed set of outcomes, stop at `k + 1` distinct failures ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition.
 
 When exactly `r` conditions fail and **any** set of that size is possible, fewer than `r` waivers leave a failure in every case. With at least `r`, a pass is possible. If `r > 0` and even one condition remains, it could fail. Only dropping all the additional conditions guarantees a pass then. With `r = 0` the candidate already passes.
 
@@ -153,7 +153,7 @@ A recurring test may distinguish a narrower kind. Identify it by its criterion a
 
 #### C.3.4:6.4 - Cross-local Use
 
-**KUA-09 (Identity check before bridge).** Compare exact base-kind definitions on a locality change. For the same kind, use the receiving declaration. For distinct kinds, establish any `KindBridge` the use depends on and any correspondence between the relevant constraints or bindings. For a candidate, decide what the earlier grounds establish under the receiving conditions. Check additional constraints when they can change the answer. Apply a requirement for new independent work according to its terms. Justified bridge consequences affect R only.
+**KUA-09 (Identity check before bridge).** Compare exact base-kind definitions on a locality change. For the same kind, use the receiving declaration. For distinct kinds establish any `KindBridge` the use depends on. In either case establish any required correspondence between the constraints or bindings. For a candidate, decide what the earlier grounds establish under the receiving conditions. Check additional constraints when they can change the answer. Apply a requirement for new independent work according to its terms. Justified bridge consequences affect R only.
 
 **KUA-10 (Definedness and fail-closed use).** Outside adaptation applicability, return `not-applicable` and form no judgment. For an admissible request, return `unknown` when an unavailable dependency leaves the conjunction unsettled under KUA-04; a known false conjunct still gives `false`. Outside correspondence definedness, the guard declines that cross-local use without rewriting an independently evaluated receiving result.
 
@@ -182,7 +182,7 @@ For the same base kind use KUA-09 directly. For distinct kinds establish the rel
 
 #### C.3.4:8.4 - With Guards
 
-`Guard_KindUseAdaptation` pins both editions, checks admissibility and Scope separately and evaluates the admissible candidate (KUA-06, KUA-10). Compose with the C.3.3 guard only after recovering the distinct-kind bridge and receiving declarations. Apply KUA-09 to earlier evidence and any independent work due.
+`Guard_KindUseAdaptation` (C.3.A §4.4) pins both editions, checks admissibility and Scope separately and evaluates the admissible candidate (KUA-06, KUA-10). Compose with the C.3.3 guard only after recovering the distinct-kind bridge and receiving declarations. Apply KUA-09 to earlier evidence and any independent work due.
 
 ### C.3.4:9 - Anti-patterns and Repairs
 

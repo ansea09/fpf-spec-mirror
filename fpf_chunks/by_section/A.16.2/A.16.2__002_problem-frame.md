@@ -6,12 +6,12 @@ section_id: "A.16.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:1 — Problem frame"
-line_start: 38790
-line_end: 38792
+line_start: 39651
+line_end: 39653
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -34,5 +34,5 @@ keywords:
 ---
 
 ### A.16.2:1 - Problem frame
-A governed history across the language-state chart must support admissible retreat as well as tightening. When a route, publication form, or framing scaffold over-commits, teams need a way to reopen, back off, respecify, or retire a branch while making the change visible.
+A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions can people still rely on? They may have acted on the explanation or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
 

@@ -6,12 +6,12 @@ section_id: "B.2.3:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__007_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:5 — Archetypal Grounding (Worked Cases)"
-line_start: 49051
-line_end: 49126
+line_start: 49995
+line_end: 50070
 dependencies:
   - "A.1"
   - "A.10"
@@ -98,7 +98,7 @@ A family of models can remain a toolbox. To propose one theory, identify the cla
 
 For example, compare two models of how a developer selects controller designs. In each, a generator chooses what to submit to a checker. All three designs initially pass both steps. The developer can change both rules. The checker distinguishes each design and can refuse any subset without changing submissions. Whatever the generator distinguishes, **every subset can therefore reach the recipient**.
 
-Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other, a fixed rule sees identical inputs, including all indirect clues and state, so it must pass or withhold all three. Both models supported exactly the same list of possible selections before the change.
+Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other, every permitted generator rule must give the same response to identical inputs. Even including indirect clues and state, its inputs are identical for all three designs. Changing the rule can only pass all three or withhold all three. Both models supported exactly the same list of possible selections before the change.
 
 To answer after the change, retain what each step can distinguish, what it would do on arrival and whose rules can change (C.40:4.2.3). To explain an actual refusal, recover what reached each step and which rule applied then (C.40:4.2.1). The original conclusion still holds under its stated permissions.
 

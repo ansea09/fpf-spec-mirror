@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.7.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
-line_start: 35648
-line_end: 35923
+line_start: 36509
+line_end: 36784
 dependencies:
   - "A.10"
   - "A.13"
@@ -60,7 +60,7 @@ For a reversible local choice, ordinary project language is enough. When a use n
 
 **What goes wrong if missed.** A plan, policy, score, case file, recommender output, dashboard, trace, or pattern body is treated as the chooser. Every cue is forced into a heavy decision record, or every adjustment is called improvisation. The team may also invent an option set after the real issue has become stale information, missing authority, missing capability, or no current Work at all.
 
-**What this buys.** The user gets a supported continuation or a named blocker, with the domain Method, current Work, deciding System, intended performer when one is needed, and applicable authority, stop and feedback conditions clear. Familiar recognition, quick adaptation, explicit comparison, candidate generation, and tool-call planning remain different branches rather than one universal procedure.
+**What this buys.** You can tell who decides how to continue the current Work, what authority they have and what the domain Method allows. A familiar response or a quick adaptation may suffice. Compare actions, develop candidates or plan tool calls as the situation requires (§4.3).
 
 **Not this pattern when.** Use the nearest applicable pattern instead:
 
@@ -69,7 +69,7 @@ For a reversible local choice, ordinary project language is enough. When a use n
 - When ongoing Work is blocked because a performer, support, or continuation-state relation is missing or unsupported—not because known candidates need choosing—use the actual-Work branch of `A.15.8` to repair that configuration or stop, then return here.
 - For a settled short procedure with no material branch, use the applicable domain Method; consult its `A.3.2` MethodDescription when a description is needed.
 - For a choice outside current Work when the chooser and `OptionSet` are already known, use `C.11`.
-- For missing action candidates, use a subject-specific generation Method; use `C.18` only for an open-ended candidate archive and front.
+- For missing action candidates, use a subject-specific generation Method; use `C.18` for the account of what was tried or retained, or for a front.
 - After the action is fixed, use `C.24` if calls to tools or services must be planned. An already prescribed action can enter C.24 before Work begins; it needs no A.15.7 decision.
 - For intended-work content or plan revision before or during Work, use `A.15.2`; return here when current facts require a next-action choice.
 - For retrospective Method recovery, use `A.3.1.MR`.
@@ -142,7 +142,7 @@ To claim that the domain Method includes this steering Method, establish both id
 
    **What if the sender knows less?** Give the same message to situations the sender cannot distinguish. For each message and each set of clues at the recipient, try one action and any required report that work throughout the remaining cases. Try other assignments of messages where this fails ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Check against the actual means of signalling. What will the rule in use choose, and will it work in time?
 
-   When further candidate development is needed to make a supported choice, use a subject-specific generation Method; use `C.18` only when an open-ended candidate archive and front are needed.
+   When further candidate development is needed to make a supported choice, use a subject-specific generation Method; use `C.18` if you need a generation account, an archive or a front.
 
    When the obstacle is a known constraint or missing required ground, resolve that question under its rule or stop; see step 6 and section 4.3. Do not hide invention inside choice.
 5. **Use the lightest choice mode.** State the cue, comparison, quick forecast, value concern, or mandatory criterion that can change the answer. A familiar response fits when the cue reliably identifies conditions for that response and the consequences meet the requirement. A claim that it is better than alternatives additionally needs the comparison rule and basis that establish that claim.
@@ -172,8 +172,8 @@ To claim that the domain Method includes this steering Method, establish both id
 | The domain Method already requires one action | Skip comparison. Check timely allocation and performance under step 6. | Follow the Method or its selected description with its existing stop. |
 | One familiar live cue points to one response and a quick consequence check passes | Use the recognition branch in this pattern. | The decision, its live cue, any performer condition and any stop or feedback condition needed for the continuation. |
 | Several admissible actions remain and comparison can change the choice | Use `C.11`. Add `A.19` kernels only when their comparison or selection result matters. | For an action selected under the applicable constraints, return to §4.2 steps 6–7 to establish who will act or how that choice can be made later, and what feedback is needed. If the task accepts a set, distinguish ties, incomparability and uncertain comparisons and identify who may choose an action. If a single choice is still open, state what would settle it and who can decide. Follow any next question named in the `ChoiceResult`. |
-| Adequate action candidates need to be developed | Use a subject-specific generation Method; use `C.18` only for an open-ended archive/front question. | New candidates or a failure to generate; no premature choice. |
-| The action is fixed but calls to tools or services must be planned | Use `C.24`. | A call plan and checkpoint return; the call plan is not the underlying choice. |
+| Adequate action candidates need to be developed | Use a subject-specific generation Method; use `C.18` for a generation account, an archive or a front. | New candidates or a failure to generate; no premature choice. |
+| The action is fixed but calls to tools or services must be planned | Use `C.24`. | A call plan or, after a route probe, a checkpoint return; the call plan is not the underlying choice. |
 | A changed condition or missing required support defeats an action-guiding claim | Keep the other qualified information; compare feasible, worthwhile refresh with a supported narrower action, the named safe fallback or stopping under §4.2. | Qualified information supports the selected continuation, with the affected limit stated. Age or a missing administrative time field alone does not invalidate an applicable claim. |
 | A required safety, authority, capability, applicability, or current-Work condition is unresolved or fails | Use `A.2.2` for capability, `A.15.1` for performed Work and `A.15.5` only for readiness to start. Use the governing pattern for each condition of safety, authority or applicability. | Retain the supported result. Identify the missing fact or the condition that failed. Obtain a needed basis, make a permitted repair, choose a supported alternative, or stop. An unresolved or failed condition does not establish action, permission, capability, Work, or a Method change. |
 
@@ -301,7 +301,7 @@ The pattern begins before late-stage option comparison and ends before tool-call
 ### A.15.7:12 - Relations
 
 - **Builds on:** `A.3.1` for domain and steering Method identity; A.13 for each actual performer; `A.15.1` for independently admitted current Work and each separately obtaining enactment; F.6 when the result must also identify the assignment under which that Work was performed; and `A.10` when a source-to-use account must remain replayable.
-- **Coordinates with:** `A.15` for SystemRole–Method–Work alignment before next-action selection; `A.15.6` for recovery of the subject from project, process, or case wording before live Work steering; `A.15.2` for intended-work content and a separate WorkPlan change; `A.15.5` for work-entry readiness; `B.1.5` for admitted Method composition; `C.11` for comparison among a current `OptionSet`; `A.19` only for a comparison or selector result; `C.18` only for an open-ended candidate archive/front; `C.24` for tool-call planning after the action is fixed; and `G.11` for scoped refresh.
+- **Coordinates with:** `A.15` for SystemRole–Method–Work alignment before next-action selection; `A.15.6` for recovery of the subject from project, process, or case wording before live Work steering; `A.15.2` for intended-work content and a separate WorkPlan change; `A.15.5` for work-entry readiness; `B.1.5` for admitted Method composition; `C.11` for comparison among a current `OptionSet`; `A.19` only for a comparison or selector result; `C.18` for a generation account, an archive or a front; `C.24` for tool-call planning after the action is fixed; and `G.11` for scoped refresh.
 - **Keeps separate:** chooser, intended performer, authority, capability, MethodDescription, plan, recommendation, performed action, result, and later Method or description change.
 
 ### A.15.7:End

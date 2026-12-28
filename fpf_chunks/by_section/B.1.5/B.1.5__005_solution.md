@@ -6,12 +6,12 @@ section_id: "B.1.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:4 — Solution"
-line_start: 46805
-line_end: 46998
+line_start: 47749
+line_end: 47942
 dependencies:
   - "A.1"
   - "A.15"
@@ -39,7 +39,6 @@ dependencies:
   - "E.24.PUB"
   - "E.24.UK"
   - "F.6"
-  - "G.5"
   - "U.Signature"
   - "U.Work"
 keywords:
@@ -91,9 +90,9 @@ The same part Method may also stand in `methodPartOf` relations to several whole
 
 For one pair, its construction rule can settle inclusion. For all applicable wholes, bound the population by the commission. Establish coverage by accounting for the members of that population individually or by a rule that covers them. Check the coverage of any registry you use. With partial coverage report the inclusions and what remains unexamined, even if you found none.
 
-For each encompassing Method, what must the operation preserve? Include the requirements of outside users and proposed designs. Which differences in its output, timing or conditions would change the caller’s next action? Try one operation under those requirements together. If it fails, trace the conflict back to the uses that impose it. Can the performer distinguish those uses in time to choose a variant? Would changing a caller remove the conflict? B.1.5.CM develops the combination and B.1.5.RS compares a replacement across its affected uses.
+For each encompassing Method, what must the operation preserve? Include the requirements of outside users and proposed designs. Which differences in its output, timing or conditions could change what the caller can do, deliver or justify? Try one operation under those requirements together. If it fails, trace the conflict back to the uses that impose it. Can the performer distinguish those uses in time to choose a variant? Would changing a caller remove the conflict? B.1.5.CM develops the combination and B.1.5.RS compares a replacement across its affected uses.
 
-**What if we lack a way to make the contribution?** If a temporary substitute is available, follow what the next operation uses from it. Otherwise compare situations that call for different next actions. What would the contribution have to change or let the performer distinguish? Can an available operation already produce that effect, perhaps in another practice (C.39 §§4.1–4.3)? If one attempt produces what another needs but loses it before use, locate the interfering step. Try moving it, separating its effects or restoring the lost result after it (C.39.INV §§4.1–4.4). Return any new condition to each affected use. For a known Method, find out whether the next performer needs its description, access to a suitable implement or coordination with another participant (C.32.MWA.PP).
+**What if we lack a way to make the contribution?** If a temporary substitute is available, follow what the next operation uses from it. Otherwise compare situations that require different results, grounds or next actions. What would the contribution have to change or let the performer distinguish? Can an available operation already produce that effect, perhaps in another practice (C.39 §§4.1–4.3)? If one attempt produces what another needs but loses it before use, locate the interfering step. Try moving it, separating its effects or restoring the lost result after it (C.39.INV §§4.1–4.4). Return any new condition to each affected use. For a known Method, find out whether the next performer needs its description, access to a suitable implement or coordination with another participant (C.32.MWA.PP).
 
 **What must the successor be able to repeat?** Which inputs should change the answer and which should leave it alone? Derive this from the requirements of the receiving Method. Vary the requirement while holding performance fixed, then vary performance under the same requirement. When the task is to check performance against that requirement, a successor who copies the observed answer can conceal a failure under either change. With reusable inputs, can the successor produce each required result from the operation’s inputs and the supplies still available (B.1.1 §4.4)? Trace the first missing contribution to the rule for the whole.
 
@@ -247,7 +246,7 @@ An asserted dated selection Work needs its A.13/A.15.1 grounds; add an operation
 
 Where labels recur under different effective reference schemes, resolve their local senses. An F.9 Bridge between senses can explain a correspondence. Establish Method identity independently under A.3.1.
 
-The selected structure is a dependent organization for its named use. It does not create its constituents or relations, become a Method, or supply holonhood. Conversely, the internal construction of one Method whose composite qualification has been established does not become a second generic structure merely because a diagram can display it. Select a `U.Structure` only when that organization itself changes the next question or action.
+The selected structure is a dependent organization for its named use. It does not create its constituents or relations, become a Method, or supply holonhood. Conversely, the internal construction of one Method whose composite qualification has been established does not become a second generic structure merely because a diagram can display it. Select a `U.Structure` when the organization itself is needed to answer the question or guide the work.
 
 A selected structure is useful when the question concerns relation organization and does not require a composite Method.
 

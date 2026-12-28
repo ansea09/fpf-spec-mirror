@@ -6,12 +6,12 @@ section_id: "F.19:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__011_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:9 — Consequences"
-line_start: 152571
-line_end: 152578
+line_start: 153521
+line_end: 153528
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -38,5 +38,5 @@ Technical prose becomes easier to trust and use because every asserted relation 
 
 A repaired passage can give later authors an example of direct wording. It shows guards and lists where they serve the reader, without presenting defensive denials, false symmetry or exhaustive-looking catalogues as marks of precision.
 
-A routine edit needs a reread of the changed wording and its meaning-dependent context. If the meaning remains disputed or recovery depends on a reader’s response, the additional work follows §§4.5–4.6. Ordinary correction produces repaired text; only a named high-risk or disputed decision needs comparison evidence.
+A routine edit needs a reread of the changed wording and its meaning-dependent context. If the meaning remains disputed or recovery depends on a reader’s response, the additional work follows §§4.5–4.6. Return the repaired text. Include the comparison where the receiving decision requires it (§4.6).
 

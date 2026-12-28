@@ -6,12 +6,12 @@ section_id: "A.6.A:4"
 section_title: "Solution - Recover the claim, apply its subject rule and return sufficient wording"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__005_solution-recover-the-claim-apply-its-subject-rule-and-return-sufficient-wording.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:4 — Solution - Recover the claim, apply its subject rule and return sufficient wording"
-line_start: 25529
-line_end: 25829
+line_start: 26279
+line_end: 26579
 dependencies:
   - "A.15"
   - "A.16"
@@ -156,7 +156,7 @@ Consider these candidate meanings and any source-local alternative that can chan
 * In **operator-interface, alarm, or operator-panel** contexts, consider the interface-prompt and control-option readings, retaining both only when the sentence makes both claims. If the wording instead claims module interface, functional port, API, protocol, signature, interface specification, or service-access compatibility, use `A.6.RSIR`, `A.6.M`, `A.6.F`, or `A.6.0` according to the recovered EoC rather than treating the cue as an action invitation.
 * In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover that result directly.
 * In **learned world-model, active-inference, or policy** contexts, consider a learned policy tendency and a control option as different readings. A model state does not by itself establish a control decision, duty or performed action.
-* If the sentence is chiefly about **better, worse, fit, or merit**, use **C.16.Q** instead of A.6.A.
+* If the difficulty is what **better, worse, fit, or merit** means in the judgement, use **C.16.Q**.
 
 #### A.6.A:4.4 - Recover details that change the result
 
@@ -248,7 +248,7 @@ A conforming `PolicyHook` publishes:
 
 A.6.A SHALL prevent the collapse of action invitation language into neighbouring families.
 
-* A statement about **better, worse, fit, or merit** belongs to **C.16.Q**.
+* Use **C.16.Q** to resolve ambiguity about **better, worse, fit, or merit**. Test a clear evaluation on its own grounds.
 * A statement about **what a system can do in general** belongs to capability wording, method wording, or method-description wording under **A.6.F** and the subject pattern for the asserted capability, method, or method-description claim.
 * For **what must or may be done**, distinguish a generic prescription, an individual duty, a right and admission of a named action or application. A.6.B distinguishes their boundary claims; the normative source, A.2.8 commitment rule, A.2.8.PER permission rule or admission rule supplies the basis.
 * Ordinary statements of **what someone did** may remain ordinary. A deliberately asserted dated U.Work follows A.13 and independent A.15.1 admission with its enactsMethod relation; precise assignment-bound attribution additionally uses F.6.

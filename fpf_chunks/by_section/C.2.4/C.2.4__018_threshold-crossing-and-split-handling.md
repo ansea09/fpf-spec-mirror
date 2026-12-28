@@ -6,12 +6,12 @@ section_id: "C.2.4:17"
 section_title: "Threshold Crossing and Split Handling"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__018_threshold-crossing-and-split-handling.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:17 — Threshold Crossing and Split Handling"
-line_start: 59820
-line_end: 59841
+line_start: 60766
+line_end: 60787
 dependencies:
   - "A.13"
   - "A.15"
@@ -59,7 +59,7 @@ At `AE3+`, use the local threshold of the direct branch rather than one universa
 - for a Characteristic or Scale claim, use `A.17` and `A.18`, with `C.16.P` when its scalar wording hides the construction;
 - for an ordinary domain claim, use the domain pattern that governs its subject; use `C.2.1` when episteme identity is needed.
 
-If the branch or threshold is unresolved, preserve the episteme through `B.4.1` or `A.16.1` and state what is missing. Use an applicable recognition or clarification step to resolve that question before relying on the receiving result. `AE` reports recoverable articulation; it does not itself choose the branch or authorize the receiving use.
+If the branch or threshold is unresolved, keep what is established and state what is missing. Use `A.16.1` to preserve an early cue and `B.4.1` to publish possible continuations from a stabilized cue. Use an applicable recognition or clarification step to resolve that question before relying on the receiving result. `AE` reports recoverable articulation; it does not itself choose the branch or authorize the receiving use.
 
 #### C.2.4:17.2 - High-articulation, low-closure cases
 A note may reach `AE4+` while remaining low or mid in `CD`. In such cases state that articulation is sufficient for precise handling while closure still leaves rival routes or frames live.

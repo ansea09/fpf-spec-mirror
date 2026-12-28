@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.12.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
-line_start: 31733
-line_end: 32066
+line_start: 32483
+line_end: 32816
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -243,7 +243,7 @@ Robot-R17 remains the containing holon. CalibrationWork-R17 and SensorCalibratio
 
 Source wording: "the document updates its cross-references."
 
-What changed in the build? Follow the job to its performer. Here BuildRunner-4 updates the cross-references in PublicationFile-17 by following CrossReferenceUpdateMethod-3. BuildScriptEpisteme-9 describes how to make those changes. Its exact EntityOfConcern is that admitted Method, so it qualifies as a MethodDescription under A.3.2. To explain what happened to the original file, follow the carrier through the update. A question about the revised claims calls for a separate comparison.
+**Did the build change the original file?** Follow the job to its performer. Here BuildRunner-4 updates the cross-references in PublicationFile-17 by following CrossReferenceUpdateMethod-3. BuildScriptEpisteme-9 describes how to make those changes. Its exact EntityOfConcern is that admitted Method, so it qualifies as a MethodDescription under A.3.2. To explain what happened to the original file, follow the carrier through the update. A question about the revised claims calls for a separate comparison.
 
 For this claim count the update as continuing PublicationFile-17 exactly when the file object opened for the build still exists when the build closes, every write asserted to update PublicationFile-17 targets that same open object, and the build neither deletes and recreates that file, atomically replaces it, nor substitutes another carrier. E.24.PUB states which independently identified expression the carrier's actual state yields; it does not supply this case-local identity rule.
 
@@ -306,7 +306,7 @@ This explanatory claim does not supply an occurrence identity for `holonBoundary
 | --- | --- | --- |
 | Self-action convenience | "The system changed itself" hides the acting side and exact continuing changed subject. | Recover that changed subject by the identity rule that defines it, identify the acting-side entity, and then state each direct relation used by the claim. |
 | Episteme agency | A document, model, report or source record is treated as acting. | Identify the acting entity; apply A.1 if Systemhood is claimed and §4.1’s admission order if Work is claimed. Keep C.2.1 episteme identity and E.17/E.24.PUB publication claims separate. |
-| Containing-whole inference from interaction | A system that changes another holon is treated as that holon’s containing whole. | Test parthood independently under A.14 or C.13. §5.3 supplies a local contribution and boundary explanation while keeping a durable crossing-reference question separate. |
+| Containing-whole inference from interaction | A system that changes another holon is treated as that holon’s containing whole. | Test parthood under A.14. Use C.13 if you also need to explain the assembly. §5.3 supplies a local contribution and boundary explanation while keeping a durable crossing-reference question separate. |
 | Self-evidence shortcut | The acting system’s output is treated as sufficient evidence by default. | Apply §4.5’s claim-first evidence question; add B.3 only for an assurance conclusion. |
 
 ### A.12:6 - Conformance Checklist

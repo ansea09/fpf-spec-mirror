@@ -6,12 +6,12 @@ section_id: "C.22.2:2"
 section_title: "Thin First Use and Output Kind"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__003_thin-first-use-and-output-kind.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:2 — Thin First Use and Output Kind"
-line_start: 70966
-line_end: 71124
+line_start: 71912
+line_end: 72070
 dependencies:
   - "A.10"
   - "A.15"
@@ -73,7 +73,7 @@ The first substantive use is the Thin form. It is a practitioner-facing prompt f
 A `ProblemCard` is complete for its current use when it states:
 
 1. what signal or cue made the practitioner stop;
-2. the one exact joint `EntityOfConcern`, effective reference scheme, and `U.ClaimScope` for the claims being carried;
+2. the one exact joint `EntityOfConcern`, the effective reference scheme and the `U.ClaimScope` of each claim being carried;
 3. which claim family is current: actual-PFR assertion, anticipated-condition claim, method-availability or solvability claim, or another directly governed problem-side claim;
 4. what observation, need or constraint makes the concern worth addressing, independently of a proposed solution;
 5. what would count as improvement or as an acceptance probe when the next use needs one, or what remains missing; and
@@ -100,9 +100,9 @@ When a downstream reader asks whether intended Work can enter a work boundary, t
 
 #### C.22.2:2.2 - Required Solution Use
 
-Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. When two accounts disagree, trace each to the event that would justify acting. Under what allowed conditions would one event occur without the other? Follow both decisions from that point. If they differ, recover which event grants the right or creates the obligation. When both rules have the same effect throughout the intended work, a wording difference alone leaves the source of the difficulty open ([the support example](#c222201a---compact-p2w-ready-disposition-slice)).
+Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. When two accounts disagree, what would distinguish the conclusions they support? If they give different conditions for acting, try a permitted case in which only one condition holds. Follow the consequences. Establish what grants the right or creates the obligation, or who can settle the question. When both rules have the same effect throughout the intended work, a wording difference alone leaves the source of the difficulty open ([the support example](#c222201a---compact-p2w-ready-disposition-slice)).
 
-Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern, effective ReferenceScheme, ClaimScope and claim family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
+Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern and effective ReferenceScheme. Identify each claim’s scope and family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
 
 Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 
@@ -123,7 +123,7 @@ What must the reader establish elsewhere before using this card? Keep the refere
 | Current claim, relation, or boundary that changes the card use | Local `ProblemCard` content | Subject pattern |
 |---|---|---|
 | Characterization, measurement, indicator, Q-bundle, comparison, acceptance, or parity | Characterization cue, acceptance probe, candidate criterion, comparator cue or window cue, and the current reason the relation changes the problem formulation. | `C.16`, `A.19`, `C.25`, `G.0`, `G.4`, or `G.9` according to the relation named by value. |
-| Archive, pool, front, shortlist, selected set, retained candidate, or set-return source | `sourceSetRef`, source-set kind, selection or retention criterion, budget or window when current, and declared next use. | `C.18`, `C.19`, `G.5`, `G.9`, `G.11`, `A.6.P:7a`, or `C.16.Q` according to the relation named by value. |
+| Archive, pool, front, shortlist, selected set, retained candidate, or set-return source | `sourceSetRef`, source-set kind, selection or retention criterion, budget or window when current, and declared next use. | `C.18`, `C.19`, `G.5`, `G.9`, `G.11`, `A.6.P:4.11`, or `C.16.Q` according to the relation named by value. |
 | Method family, work planning, work-entry readiness, performed work, result record, evidence, provenance, assurance, gate, or autonomy | Problem-side cue, source reference when it changes formulation, and stop condition before that outside use. | `G.5`, `A.15`, `A.15.5`, `A.10`, `G.6`, `B.3`, `A.21`, or `E.16` according to the claim named by value. |
 | Temporal, causal-use, representation-transition, retargeting, bridge, structural-reinterpretation, or wording-use relation | Relation reference plus the inheritance boundary: what can be reused from the old card and what relation is reopened. | `C.27`, `C.28`, `A.6.3.RT`, `A.6.4`, `E.17`, `F.9`, `E.18`, or `E.10` according to the relation named by value. |
 | First-principles or mathematical structure cue | Candidate structure, preserved and lost structure when current, practical payoff for problem formulation, problem-formulation follow-up reason, and stop condition. | `C.29` for mathematical-lens use; `A.6.0` for a `FormalSubstrate` `U.Signature` declaration when that signature declaration is current. |
@@ -146,7 +146,7 @@ Stop at Standard when it supplies enough input for a minimal `TaskSignature`, `T
 Use these readable labels only when current for the case:
 
 - problem signal and exact signal reference;
-- one ClaimGraph, joint EntityOfConcern, effective ReferenceScheme, and ClaimScope;
+- one ClaimGraph, joint EntityOfConcern, effective ReferenceScheme and the ClaimScope of each claim;
 - actual-PFR assertion with its polarity. Refer to an occurrence only when independently established under C.22.PFR.
 - anticipated-condition, forecast, scenario, or counterfactual claim with assumptions and horizon;
 - method-availability or solvability claim with admitted method set, evidence qualification, constraints, and intended use;
@@ -202,7 +202,7 @@ The checklist protects a completed or reviewed card from overread; the writing o
 |---|---|
 | C.2.1 identity | The card has one ClaimGraph, one independently identified joint EntityOfConcern, and one effective ReferenceScheme. Unrelated PFRs or other concerns force ClaimGraph/card split. |
 | Claim-family separation | Actual-PFR assertion polarity, reliance result, anticipated-condition claim, and method-availability or solvability claim remain distinct. |
-| PFR boundary | Establish whether the relation obtained at the stated time. For episode identity apply C.22.PFR. Recording or denying a problem or proposing a repair does not by itself change the condition. |
+| PFR boundary | For a claim about actual adversity, test whether the relation obtained at the stated time. Identify any missing grounds. For episode identity apply C.22.PFR. Recording or denying a problem or proposing a repair does not by itself change the condition. |
 | Core usability | The card states signal, ClaimScope, claim family, not-wish reason, improvement check or acceptance probe when needed, and next use. |
 | `P2W-ready` reason | `P2W-ready` appears only with an improvement check or acceptance probe and one named downstream use; it is problem-side readiness only. |
 | Field budget | Conditional content appears only when current; absence and admitted `unknown` remain distinct. |

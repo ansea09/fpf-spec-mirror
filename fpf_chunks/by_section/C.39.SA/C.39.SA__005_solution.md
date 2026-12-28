@@ -6,12 +6,12 @@ section_id: "C.39.SA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:4 — Solution"
-line_start: 99076
-line_end: 99210
+line_start: 100026
+line_end: 100160
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -81,7 +81,7 @@ For your own system, establish how the model connects the scales. It might use a
 
 Start with the promise to the recipients who will use the design. Who needs what result, under which conditions, and what choices will they still have? Derive the cases from those terms. A drawing of the proposed design can show how it handles a case. It cannot tell you whether the customer also needs a case the drawing leaves out.
 
-**Where can demand concentrate?** With separate provision each unit needs capacity for its own peak. With shared provision group together exactly the requests that can use the same set of slots in time. Suppose there are finitely many requests and slots, each request needs one slot, and any assignments to distinct eligible slots can run together. For any collection of groups, count the requests and subtract the number of distinct slots open to them. A positive difference is a shortage no rearrangement can remove.
+**Where can demand concentrate?** To serve every request under every permitted demand with separate provision, each unit needs capacity for its own peak. For a promised proportion or chance, [test the specified condition](https://fpf.tools/C.39.SA:5.1) and any individual guarantees. To size shared provision for full coverage, group together exactly the requests that can use the same set of slots in time. Suppose there are finitely many requests and slots, each request needs one slot, and any assignments to distinct eligible slots can run together. For any collection of groups, count the requests and subtract the number of distinct slots open to them. A positive difference is a shortage no rearrangement can remove.
 
 **Find the largest shortage without listing the collections.** For the demand at hand put requests in rows and slots in columns. Mark eligible pairs. Match them by [C.39.SMS §4.3.3](https://fpf.tools/C.39.SMS:4.3.3). Search from all unassigned requests. At termination no free slot is reachable, since a path to one would extend the matching. So every reachable slot serves a reached request. These are all the slots open to the reached requests, and each serves a different one. The excess of reached requests over slots is exactly the number left unassigned. Including the rest of each reached group adds no slots. Thus one collection attains the bound and the matching leaves just that many unserved. With a complete matching the empty collection gives zero.
 

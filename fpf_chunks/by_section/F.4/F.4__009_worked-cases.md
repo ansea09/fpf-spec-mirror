@@ -6,12 +6,12 @@ section_id: "F.4:7"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__009_worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:7 — Worked Cases"
-line_start: 144984
-line_end: 145025
+line_start: 145934
+line_end: 145975
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -65,7 +65,7 @@ The description makes `PumpInspectorSystemRole` recognizable. It does not say th
 
 `PatternReview-2026-Reviewer-KindSignature-v2` states the current condition. The PatternReview source locates that definition; it does not identify the kind. The same kind continues only while the candidate range and substantive-review distinction continue under aligned editions.
 
-This criterion requires evidence that the system made the comparison and returned the judgement. A prior appointment alone leaves both open. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
+This criterion requires evidence that the system made the comparison and returned the judgement. A prior appointment alone leaves both open. Compare A.2’s JournalReview case, where the criterion asks whether the candidate can supply the judgement. A candidate can satisfy that condition before doing this review. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
 
 Alice's classification under that kind, any review appointment she holds, any dated review Work she performs, and any report used as evidence remain four separate claims. This compact description names none of their occurrence identities.
 

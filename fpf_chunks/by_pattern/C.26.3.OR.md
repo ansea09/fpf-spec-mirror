@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.3.OR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
-line_start: 74433
-line_end: 74656
+line_start: 75379
+line_end: 75606
 dependencies:
   - "C.26.3"
   - "C.27.RTA"
@@ -34,7 +34,7 @@ Start with a result you must secure, the occasions on which it matters and the w
 
 Give the participants a way to observe, communicate and act that they can carry out together. Or identify what would have to change and why. A feasible arrangement may suffice. If the decision concerns a minimum, say what we are minimising. Spending least on inspection and needing least in reserve for the whole job are different aims.
 
-Use an established affordable response directly if it covers the work and no further observation is due. To find out what a reading means, [reconstruct the measurement](https://fpf.tools/C.16.MR:4). To decide whether a possible gain warrants an enquiry, [compare the attainable courses of work](https://fpf.tools/C.11.DUA:4.2). Here the question is which of them we could actually carry through.
+Use an established affordable response directly if it covers the work, feasibility is enough and no further observation is due. To find the least provision, compare it with what a check could save (§4.3). To find out what a reading means, [reconstruct the measurement](https://fpf.tools/C.16.MR:4). To decide whether a possible gain warrants an enquiry, [compare the attainable courses of work](https://fpf.tools/C.11.DUA:4.2). Here the question is which of them we could actually carry through.
 
 ### C.26.3.OR:2 - Problem
 
@@ -103,6 +103,10 @@ Fix how we watch until we respond. One operator remembers all the evidence, can 
 
 Why not take the best time on each course in hindsight? Wherever we actually respond, all the courses still indistinguishable would have led to the same earlier decisions to wait. The response must work on all of them. It needs at least the mark there. On the course with the largest minimum no smaller reserve can work. Requiring one fixed time in advance could instead rule out an affordable arrangement ([§5.2](https://fpf.tools/C.26.3.OR:5.2)).
 
+**How long can we wait with the reserve we have?** On a finite schedule, ask at each decision whether every course still possible has a later mark we can afford. If so, we can wait. Those later times may differ. If any course has its last affordable mark now, use the response for the whole group now. If any course has no affordable mark left, we cannot guarantee the result. Count continuing unchanged as a final response only where it works for the group. This rule preserves a way to finish after each wait. A later mark already covers every course we would still be unable to distinguish then, including the cost of waiting ([C.43 §4.6](https://fpf.tools/C.43:4.6)).
+
+For a response time fixed in advance, require an affordable mark at that time on every course. A completion deadline alone permits earlier responses at otherwise admissible marks. Keep only marks that leave time to finish. Exclude equality at a strict limit. If our choices change the later observations or available actions, use §4.7.
+
 If a warning service holds a constant amount of capacity throughout, first omit that charge but use exactly the evidence the service would supply. Subtract the resulting requirement from the available reserve. The difference is the most the service can tie up. A negative difference rules it out even for free. When capacity returns during the work, include its real periods of use instead.
 
 ##### C.26.3.OR:4.4.1 - Which sources could give us a usable occasion?
@@ -161,7 +165,7 @@ Start at the first consequential difference, including [notice of the proposed c
 
 **Which response can we afford to identify?** On another switch both routes are ready. Each fault needs its own two-channel route. Only a three-channel fallback works for both. There are three spares. A diagnostic holds one of them until rerouting finishes. If it distinguishes the faults reliably, the remaining two suffice. So would using the fallback without the check.
 
-Now either fault can leave the diagnostic silent. We can recognise silence by the decision time. The silent group requires three channels. By [§4.3](https://fpf.tools/C.26.3.OR:4.3) we may spend at most three minus three on a check that leaves those faults together. Skip it or verify that we can release its channel before rerouting, even on silence. In the latter case both uses can fit in time if rerouting can still finish. Recheck the transition, including the service while we wait.
+Now allow two cases for each fault, a correct indication and silence. Treat each combination of fault and diagnostic behaviour as one possible situation. We can recognise silence by the decision time. The silent group requires three channels. By [§4.3](https://fpf.tools/C.26.3.OR:4.3) we may spend at most three minus three on a check that leaves those faults together. Skip it or verify that we can release its channel before rerouting, even on silence. In the latter case both uses can fit in time if rerouting can still finish. Recheck the transition, including the service while we wait.
 
 #### C.26.3.OR:5.2 - Must the dispatcher know which line to use?
 
@@ -188,7 +192,7 @@ There are three hours to share across the two desks, and enough time at each des
 
 If both operators can wait for the agreed decision time and any call will have been heard by then, call for the two-channel fault. Agree to take the other route on silence. Three channels suffice and the three-channel fault requires them all. Calling for that fault instead would require four. [Counting the two messages](https://fpf.tools/C.32.LCA:4.4.1) gave us no way to choose between these agreements. Now suppose a call can go missing for either fault. The receiver cannot see the channel occupancy or any other trace of the attempt before choosing. Silence is then possible under either fault. More channels alone cannot settle which route to take ([§4.6](https://fpf.tools/C.26.3.OR:4.6)).
 
-**What can we still learn?** Keep the agreement to call for the two-channel fault, but that call can now be lost. Suppose a third fault requires a different warning on a separate line. It is always sent and always arrives in time when that fault occurs. No warning and no call rule out the third fault. They still leave the operator unable to choose a route for the other two. Under [§4.6](https://fpf.tools/C.26.3.OR:4.6) we need a further distinction or a response that can protect both routes until we learn more.
+**What can we still learn?** Keep the agreement to call for the two-channel fault, but that call can now be lost. Suppose a third fault requires a different warning on a separate line. It is always sent and always arrives in time when that fault occurs. If neither signal has arrived by the decision, the missing warning rules out the third fault. The missing call still leaves the operator unable to choose a route for the other two. Under [§4.6](https://fpf.tools/C.26.3.OR:4.6) we need a further distinction or a response that can protect both routes until we learn more.
 
 #### C.26.3.OR:5.5 - Can we use the label after the trial?
 

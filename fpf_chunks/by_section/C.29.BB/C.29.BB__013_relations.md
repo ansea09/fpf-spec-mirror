@@ -6,12 +6,12 @@ section_id: "C.29.BB:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:12 — Relations"
-line_start: 80196
-line_end: 80205
+line_start: 81146
+line_end: 81155
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -29,5 +29,5 @@ keywords:
 - **C.29.2 - Computational Formulation:** constructs the computation and its approximation conditions; the balance test here checks its aggregate update.
 - **B.5.MPC.R:** coordinates a changed question across physical, mathematical and computational accounts when revising the balance requires more than an arithmetic update.
 - **E.18.2 - Transformation Flow Mathematical Description:** applies when the balance mathematically describes a transformation-flow structure or network.
-- **C.11.DUA:** helps decide whether resolving a remaining discrepancy or term can improve the available action enough to justify the effort.
+- **C.11.DUA:** distinguishes required investigation from further work justified by what it could add to the explanation or decision (§4.2).
 

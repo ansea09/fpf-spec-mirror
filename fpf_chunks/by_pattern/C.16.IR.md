@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.IR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
-line_start: 65465
-line_end: 65725
+line_start: 66411
+line_end: 66671
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -73,7 +73,7 @@ Recover the relation used to interpret the indication, including the domain of e
 
 Apply a domain restriction only where you can justify it for the subject under the stated conditions. If a mathematical solution falls outside the range, name the condition it violates. If a branch merely looks implausible, inspect the model and the evidence for that restriction (§5.4).
 
-State whether the receiving question needs a point value, an interval, a threshold decision or a comparison. This selects which remaining differences matter.
+State whether the receiving question needs a point value, an interval, a threshold verdict, a comparison or a command that will work. Include any evidence or explanation the recipient needs. This selects which remaining differences matter.
 
 #### C.16.IR:4.2 - Construct the jointly compatible cases
 
@@ -155,7 +155,7 @@ With [overlapping counters](https://fpf.tools/C.29.1:4.4.1), unchanged totals ca
 
 Return the value, range or comparison with the conditions that support it. Stop when it is sufficient for the intended use. A lower bound can suffice. If the question is whether the readings determine the answer, two compatible histories giving different answers can complete the inquiry. If a decision is still due, check what you can do under either explanation and every other one that fits.
 
-[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? What would distinguish two histories that still fit? When could we still arrange to record it? When could we observe it? To combine readings, establish what stays fixed. Include possible changes in the joint relation. Can we eliminate the unknown change when solving for the quantity of interest? If it still affects the answer, what bounds would suffice (§5.1)? Before repeating a measurement, ask what each possible reading could rule out and whether some reading would still leave the question open (§5.2). [Compare the prospective gain](https://fpf.tools/C.11.DUA:4.2.3) with the work and delay.
+[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? What would distinguish two histories that still fit? When could we still arrange to record it? When could we observe it? To combine readings, establish what stays fixed. Include possible changes in the joint relation. Can we eliminate the unknown change when solving for the quantity of interest? If it still affects the answer, what bounds would suffice (§5.1)? Before repeating a measurement, ask what each possible reading could rule out and whether some reading would still leave the question open (§5.2). For an optional repeat, [compare the gain at each possible first result](https://fpf.tools/C.11.DUA:4.2.2) with the work, delay and opportunities lost.
 
 **Would the distinction change the action?** For each indication take all histories still possible on the operator’s information. Which commands secure the effect in every one of those histories? A command common to all can make the remaining uncertainty immaterial. If there is none, would better information reveal a usable choice, or is the effect unattainable even in a known situation? Check also whether the operator must [remain free to choose the form of command](https://fpf.tools/B.5.MPC.IC:4.2).
 
@@ -226,7 +226,7 @@ The set-based branch treats uncertainty as admitted possibilities. Statistical i
 - **CC-C16.IR-2 - Joint premises.** Readings, domains, influences, errors and shared-value assumptions enter the available relation with their meanings preserved.
 - **CC-C16.IR-3 - Inverse operations.** Elimination or numerical calculation retains the needed branches and tests candidates in the original relations.
 - **CC-C16.IR-4 - Result strength.** Feasible cases, outer bounds, proved emptiness and incomplete computation have distinct interpretations.
-- **CC-C16.IR-5 - Supported answer.** Uniqueness or a threshold answer follows across the compatible cases; claimed ambiguity has feasible witnesses with different answers.
+- **CC-C16.IR-5 - Supported answer.** For a unique value or threshold verdict, at least one case fits and every compatible case gives that answer. To show ambiguity, give two feasible cases that fit the same observations but give different answers. Distinguish inconsistent premises from an unfinished calculation (§4.4).
 - **CC-C16.IR-6 - Uncertainty meaning.** A range, confidence statement or probability distribution keeps the assumptions that justify that form.
 - **CC-C16.IR-7 - Useful return.** Give the supported result. If the reading leaves the requested answer open, identify the unresolved distinction, what could separate the alternatives if known and any limit on obtaining it.
 

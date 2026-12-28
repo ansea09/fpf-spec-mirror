@@ -6,12 +6,12 @@ section_id: "F.13:14"
 section_title: "Migration notes (conceptual playbook)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__015_migration-notes-conceptual-playbook.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:14 — Migration notes (conceptual playbook)"
-line_start: 148638
-line_end: 148648
+line_start: 149588
+line_end: 149598
 dependencies:
   - "F.1"
   - "F.17"
@@ -41,5 +41,5 @@ keywords:
 5. **Keep historical reading clear.** For a rename, point from the legacy label to its preferred successor. For retirement without a single successor, point to the relevant meanings or rows.
 6. **Rows before names.** If a rename request coincides with a shift in what the row covers, **refactor rows** (F.7) first, then choose labels.
 7. **Edition changes.** Compare the affected definitions. When meaning changes, recover the revision, replacement, split, merge or retirement and preserve the earlier claim. If the source adopted a new designation with scheme, local sense, named subject and use unchanged, record that change and retain the historical alias where readers need it. The new edition establishes its designation even when the audience preferred the old one.
-8. **Teach the delta.** In primers, show a **mini table** with legacy → preferred pairs only where readers will encounter both.
+8. **Teach the delta.** Where readers will encounter both uses, show how to read the older wording. A table can help with several changes. Preserve any split or uncertainty.
 

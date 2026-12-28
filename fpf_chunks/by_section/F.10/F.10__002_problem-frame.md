@@ -6,18 +6,19 @@ section_id: "F.10:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:1 — Problem frame"
-line_start: 147401
-line_end: 147418
+line_start: 148351
+line_end: 148368
 dependencies:
   - "A.10"
   - "A.15.1"
   - "A.2.4"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "C.28"
   - "C.29"
@@ -57,5 +58,5 @@ Recover the rule application and result when they are used. Identify dated evalu
 
 **What this buys.** You can say how well the evidence supports a claim, which edition a body endorses and whether a particular clause applies or has been met. Each conclusion can change while the others stand. When two groups use the same label differently, you can explain what carries over.
 
-**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `G.11` for currentness; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, clause, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
+**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `B.3.4` for currentness and `G.11` for refresh; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, clause, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
 

@@ -6,16 +6,18 @@ section_id: "G.5:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:0 — Use this when"
-line_start: 155400
-line_end: 155511
+line_start: 156350
+line_end: 156461
 dependencies:
+  - "A.19.SelectorMechanism"
   - "C.11"
   - "C.18"
   - "C.19"
+  - "C.22"
   - "C.23"
   - "C.24"
   - "C.32.P2S"
@@ -26,7 +28,7 @@ dependencies:
   - "G.0"
   - "G.11"
   - "G.2"
-  - "G.2-G.4"
+  - "G.4"
   - "G.5"
   - "G.6"
   - "G.9-G.11"
@@ -55,7 +57,7 @@ keywords:
 ---
 
 ### G.5:0 - Use this when
-Use `G.5` to declare a selector-facing result when several already identified candidates remain available for downstream choice, or when several already identified members are all included for one named use. The members may be method candidates or other identified objects, such as framework editions; the applicable branch below preserves that distinction. The declared result states the outcome kind, members or keyed member entries, ordering status, named use when applicable, basis pins and next use. It does not prove that any member improved, that work occurred, that a local choice has been made, or that the result is available to an audience.
+Use `G.5` to declare a selector-facing result to say which candidates remain for later choice, which members are all included for one named use, or why selection stopped (§4.4b). Identify the members of any set returned. The criteria can leave just one candidate, or even none. The members may be method candidates or other identified objects, such as framework editions; the applicable branch below preserves that distinction. State the outcome kind, ordering status, applicable use, basis pins and next use. Give the details for that outcome (§4.4c). The declaration does not prove that any member improved, that work occurred, that a local choice has been made, or that the result is available to an audience.
 
 Use `Shortlist` or `RankedShortlist` for alternatives retained for later choice. Use `JointUseSet` only when every named member is included for one bounded use. This joint-use branch consumes exact member identities under their own rules; it does not require `MethodRef`, a method-family registry row, or Method classification for framework editions or other non-Method values.
 
@@ -72,7 +74,7 @@ For Method dispatch, resolve each exact A.3.1 Method and the row's independent g
 
 - rival families are compared under silent comparator drift, hidden baseline changes, or unspoken crossing costs
 - the selector hides its choice of a single winner even when only a partial order is admissible
-- an upstream record in `C.11`, `C.19`, or `C.24` leaves the selector result implicit: downstream users cannot tell which upstream choice, pool treatment, or enactment result G.5 consumes or which set it declares
+- an upstream record in `C.11`, `C.19`, or `C.24` leaves the selector result implicit: downstream users cannot tell which upstream choice, pool treatment, or call plan or checkpoint result G.5 consumes or which set it declares
 - a selector adopts an exploration, open-ended, or specialization policy for architectural convenience without declaring that choice
 
 #### G.5:0.2 - What this buys
@@ -97,7 +99,7 @@ Registry and dispatch remain the primary concern. A set declaration can communic
 
 State the outcome and next use under §4.4b. Use the quick card in §4.4c. When declaring an established set, identify the members and what settles their inclusion and ordering. If selecting, carry the actual inputs and audit basis of S3 (§4.2).
 
-A prior C.11 choice, C.19 pool-policy result, C.24 next action or another governed inclusion basis can supply the inputs. G.5 states the resulting membership or handoff. Exact framework editions retain their own identities and use `G.5-6 DeclareSetResult`; E.4.PFR governs their dependency or compatibility claims. Add a stable public identity only when needed. For audience availability, use E.17's source-backed face and E.24.PUB's publication conditions through S5.
+A prior C.11 choice, C.19 pool-policy result, C.24 call plan or checkpoint return or another governed inclusion basis can supply the inputs. G.5 states the resulting membership or handoff. Exact framework editions retain their own identities and use `G.5-6 DeclareSetResult`; E.4.PFR governs their dependency or compatibility claims. Add a stable public identity only when needed. For audience availability, use E.17's source-backed face and E.24.PUB's publication conditions through S5.
 
 #### G.5:0.5 - Minimum ordinary slice and bounded non-use
 
@@ -140,10 +142,10 @@ SelectorOutcome(
 **Near misses and non-use.** Do not use `G.5` merely because several names appear in one list.
 
 - If the Method-dispatch candidates are only labels, descriptions, cards, or unresolved references, require A.3.1 and C.2.1 before dispatch.
-- If the current question is one local choice among already available options, use `C.11`; if it is the policy for retaining or retiring live candidate lines, use `C.19`; if it is enactment planning after choice, use `C.24` for the plan and the applicable A.15/A.6 patterns for actual Work and operation applications.
+- If the current question is one local choice among already available options, use `C.11`; if it is the policy for retaining or retiring live candidate lines, use `C.19`; use A.15.2 for intended work, `C.24` for planning tool or service calls once the action is fixed and the applicable A.15/A.6 patterns for actual Work and operation applications.
 - If the current object is only a composition sketch, keep the S4 template; use B.1.5 only for a qualified composite Method and A.22 only for an independently selected Structure.
-- If no rival candidate set, selector result, narrowed handoff, abstain, or escalation is current, do not open `G.5`.
-- Open F.9, A.10, B.3, stable registry or UTS identity, and E.24.PUB only for an actual crossing, relied-on evidence, assurance claim, reusable identity, or audience-availability claim respectively; their absence does not invalidate the smaller same-scheme selector result.
+- Use `G.5` for a registry, dispatch, composition template, selection telemetry or result declaration (§4.4). A list of names alone needs none of these.
+- For a relation between local senses, use F.9. Use A.10 for evidence relied on, B.3 for assurance, S1 or S1′ for a registry, F.17 for UTS identity and E.24.PUB for actual availability. A same-scheme declaration can use existing identities and the agreed membership directly.
 
 #### G.5:0.6 - Reuse a local grouping, then register it publicly when needed
 
@@ -158,9 +160,9 @@ TaskSignatureRef = PumpVibrationTriage-T1
 ComparisonBasis = no admitted ordering; retain admissible alternatives unordered
 ```
 
-The grouping criterion is “these admitted review Methods are candidates for pump vibration triage using the stated 24-hour input and 30-minute budget.” This project-local row fixes those exact members and basis; changed membership or an action-changing policy makes R2. It requires neither a UTS row nor an AssuranceProfile when this ordinary use has no assurance gate. A later real gate still consumes its required evidence and follows its unknown/fail behavior.
+The grouping criterion is “these admitted review Methods are candidates for pump vibration triage using the stated 24-hour input and 30-minute budget.” This project-local row fixes those exact members and basis; changed membership or a policy change affecting selection or the comparison basis makes R2 here. It requires neither a UTS row nor an AssuranceProfile when this ordinary use has no assurance gate. A later real gate still consumes its required evidence and follows its unknown/fail behavior.
 
-If the team instead intends a stable public registry entry, its proposed public continuation can be `<PumpReviewCandidates, P1>`, linked by an explicit naming/continuity mapping to the local R1 grouping. P1 retains the same exact Method refs and grouping criterion, adds the typed `EligibilityStandardRef` for the pump task and an `AssuranceProfileRef` stating expectations for its declared uses, and satisfies UTS naming/publication requirements under S1 and CC-G5.6. Registration is complete only when those public-contract obligations are met. For this P1 example, `PumpTriageEligibilityStandard-E1` states the two Methods' required 24-hour series and 30-minute budget, with unknown when a required input cannot be determined. `PumpTriageAssuranceProfile-E1` names the evidence expectations and failure behavior for the declared triage uses; `UTS-PumpReviewCandidates-P1` supplies the public name and continuity mapping to R1. P1 registration consumes these completed declarations and that UTS entry alongside the unchanged exact member/grouping basis. A missing one leaves public registration incomplete. The assurance profile supplies no B.3 result.
+If the team instead intends a stable public registry entry, its proposed public continuation can be `<PumpReviewCandidates, P1>`, linked by an explicit naming/continuity mapping to the local R1 grouping. P1 retains the same exact Method refs and grouping criterion, adds the typed `EligibilityStandardRef` for the pump task and an `AssuranceProfileRef` stating expectations for its declared uses, and satisfies UTS naming/publication requirements under S1 and CC‑G5.6. Registration is complete only when those public-contract obligations are met. For this P1 example, `PumpTriageEligibilityStandard-E1` states the two Methods' required 24-hour series and 30-minute budget, with unknown when a required input cannot be determined. `PumpTriageAssuranceProfile-E1` names the evidence expectations and failure behavior for the declared triage uses; `UTS-PumpReviewCandidates-P1` supplies the public name and continuity mapping to R1. P1 registration consumes these completed declarations and that UTS entry alongside the unchanged exact member/grouping basis. A missing one leaves public registration incomplete. The assurance profile supplies no B.3 result.
 
 R1 itself completes through RegisterFamily with the six values shown above: neither AuthoringBase nor AuthoringMinimal is activated because this local grouping has no CG-Frame use. P1 adds the three public references just described and activates UTSWhenPublicIdsMinted. Now suppose a later G.5-3 Select use is governed by `PumpTriage-CG-E1`, whose MinimalEvidence clause requires a valid sensor calibration for the cited vibration series. Its CN/CG editions and frame pins are required. If the calibration input is missing, the evidence predicate is unknown and this example's gate rule returns abstain; neither successful local R1 registration nor completed public P1 registration makes that selection pass.
 

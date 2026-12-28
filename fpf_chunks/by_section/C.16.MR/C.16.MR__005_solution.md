@@ -6,12 +6,12 @@ section_id: "C.16.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:4 — Solution"
-line_start: 65269
-line_end: 65335
+line_start: 66215
+line_end: 66281
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -84,7 +84,7 @@ Carry uncertainty that can change the conclusion. C.16:5.4 gives its interpretat
 
 Return the relation with the meanings of its inputs and sought value, the conditions that make it applicable, and the first result it supports. Preserve this information in the calculation, model or explanation being used; a new record is needed only when the receiving work requires one.
 
-Can one estimate cover the compatible values within the requested tolerance? If it cannot, or if the values call for different decisions, locate the first stage that loses a needed distinction. Could an earlier observation survive that stage, or could a change in the procedure keep the responses apart? If the difference survives but falls within uncertainty, bound the reduction needed. Compare the attainable gain and cost with C.11.DUA.
+Can one estimate cover the compatible values within the requested tolerance? Even when the decision is settled, an estimate or explanation may still be due. If needed distinctions are missing, locate the first stage that loses them. Could an earlier observation survive that stage, or could a change in the procedure keep the responses apart? If the difference survives but falls within uncertainty, bound the reduction needed. Compare the attainable gain and cost with C.11.DUA.
 
 When a discrepancy calls for repair, keep open the distinct possibilities of changing the subject model, the measurement model, the subject arrangement or the measuring arrangement. Additional mathematical detail is one option. Removing an unwanted interaction or restoring the specified procedure can be simpler.
 

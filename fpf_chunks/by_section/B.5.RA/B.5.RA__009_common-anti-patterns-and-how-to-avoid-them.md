@@ -6,12 +6,12 @@ section_id: "B.5.RA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 53582
-line_end: 53595
+line_start: 54528
+line_end: 54541
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -28,7 +28,7 @@ keywords:
 | Failure in the situation | Repair |
 | --- | --- |
 | Choosing a scheme from a keyword or title and supplying its absent premises | Match the claims; recover contextual evidence for an implicit premise or revise the scheme. |
-| Splitting a conditional into two asserted facts | Keep the conditional relation intact and obtain a separate ground for its antecedent before using it. |
+| Splitting a conditional into two asserted facts | Keep the conditional intact. To infer its consequent by applying it here, establish its antecedent separately. |
 | Making a charitable repair indistinguishable from the source's argument | State which additions have contextual support and which are your new grounds or proposed revision. |
 | Paraphrasing successive claims while the inference remains missing | Apply the relevant definition, rule or earlier result to the transition's premises. |
 | Checking local steps while failing to explain why a lemma or construction appears | Recover the difficulty that contribution resolves and connect it to the conclusion. |

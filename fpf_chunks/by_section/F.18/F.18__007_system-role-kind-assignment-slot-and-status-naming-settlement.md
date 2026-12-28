@@ -6,12 +6,12 @@ section_id: "F.18:5"
 section_title: "System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__007_system-role-kind-assignment-slot-and-status-naming-settlement.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:5 — System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
-line_start: 151632
-line_end: 151761
+line_start: 152582
+line_end: 152711
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -75,7 +75,7 @@ Keep these separate:
 - `ShipbuilderSystemRole` names one exact local system-role kind;
 - `ShipbuildingCapability` names a capability of an admitted `U.System`, including an acting holon admitted as a system for that capability claim;
 - `ShipbuildingMethod` names a method or method family;
-- `HullAssemblyWork` names a work family or planning-level work label until an exact performed occurrence is current.
+- `HullAssemblyWork` can designate a work family or the work intended in a plan. To refer to an actual assembly, identify that occurrence separately (§7.1).
 
 A role-derived or role-method-coupled expression is only a naming cue. First recover the exact value it refers to. If that value is an exact Method or Method family under A.3.1, choose a Method name. If it is an exact `U.MethodDescription`, `U.WorkPlan`, or dated `U.Work` occurrence, name that description episteme, plan episteme, or occurrence separately under A.3.2, A.15.2, or A.15.1; those names are not Method names. If the expression refers to another value, use the rule that defines or tests that value.
 

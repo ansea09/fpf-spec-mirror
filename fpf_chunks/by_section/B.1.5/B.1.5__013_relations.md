@@ -6,12 +6,12 @@ section_id: "B.1.5:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:12 — Relations"
-line_start: 47148
-line_end: 47171
+line_start: 48092
+line_end: 48115
 dependencies:
   - "A.1"
   - "A.15"
@@ -39,7 +39,6 @@ dependencies:
   - "E.24.PUB"
   - "E.24.UK"
   - "F.6"
-  - "G.5"
   - "U.Signature"
   - "U.Work"
 keywords:
@@ -76,7 +75,7 @@ B.1.5.CM constructs the prospective whole, constituent contributions, joins and 
 - Uses `C.13` only after B.1.5 supplies Method parts, whole-forming facts and constraints, and the whole reidentification rule; C.13 consumes those facts but does not create them or require one relation kind per fact.
 - Keeps A.14 structural-component parthood distinct from Method composition; uses `B.3.5` only when its additional assurance profile is elected for the structural claim.
 - Uses `B.2` when a separate reidentification of the whole or emergence-family explanation is current; ordinary composite-Method identity still needs its B.1.5 rule.
-- Uses `G.5` when a Method-family registry, selector, fallback, or candidate-set decision is current but no whole construction is claimed.
+- Use `G.5` to register a Method family or establish which candidates to pass on. A local fallback rule can suffice (§4.6). For a choice entrusted to one decision maker, see `C.11`.
 - Use `C.29` for an unresolved mathematical representation, correspondence or transfer question; an adequate local calculation can suffice. Use `A.6.1` for a needed law-governed operation declaration or application binding, and `E.20` when a proposed change affects mechanism meaning, suite semantics, wiring, governing-definition assignment or citeable-token meaning.
 - Uses `E.10` for method, step, process, workflow, ownership/stewardship, requirement, and source wording precision recovery.
 - Stops before any positive transformation-composition or transformation-part claim until a governor supplies participants, obtaining semantics, and occurrence identity.

@@ -6,12 +6,12 @@ section_id: "E.3:6"
 section_title: "Governing policies and conflict resolution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.3/E.3__007_governing-policies-and-conflict-resolution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.3 — Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)"
   - "E.3:6 — Governing policies and conflict resolution"
-line_start: 114370
-line_end: 114438
+line_start: 115320
+line_end: 115388
 dependencies:
   - "E.1"
   - "E.2"
@@ -46,7 +46,7 @@ keywords:
 **BLP — Bitter-Lesson Hooks into Precedence**
 1) **Comparison and tie-breaking.** Under E.2 BLP-2, compare usable performance over the declared range and receiving conditions, with uncertainty in the contrast and applicable α/δ tolerances. When the comparison yields no scale-based preference, identify whether it establishes equivalence, establishes a trade-off or leaves the order open. A declared generality policy can settle the case if its terms cover that outcome and higher rules permit the choice.
 2) **Procedure and search.** Select a positive procedure or general search under the task/control requirements and applicable policy. A mandated safety procedure keeps its force. BLP adds no universal prohibition-first rule or waiver for a fixed procedure.
-3) **Publication.** A BLP precedence result retains the policy/edition and comparison basis. A performed full audit publishes its material resource and assurance accounts under E.2 BLP-1d and G.11. A bounded use with no scale claim creates no audit package.
+3) **Publication.** A BLP precedence result retains the policy/edition and comparison basis. For a full audit publish the material resource and assurance accounts under E.2 BLP-1d and the references under BLP-1e. Use G.11 for refresh. A bounded use alone calls for no audit. Check any scale claim, generality policy and independently applicable requirements (§6).
 
 **ABL — Autonomy‑Budget & Oversight Profiles (GateProfile)**
 For a tool-using agent, which actions may it choose, within what budget, and whose decision authorizes it to proceed? A budget that covers a proposed action can coexist with an outstanding safety approval. Apply the precedence rule to the provisions that actually govern that action. The following **extensible family of autonomy oversight profiles** defines the terms for this use: each profile specifies (i) a budget envelope, (ii) a Freedom‑of‑Action (FoA) descriptor, and (iii) the required **publication of a gate decision authorizing execution** under that envelope. The labels **L0…L4** are treated here as **profile identifiers** (not a fixed managerial ladder): projects MAY introduce additional profiles or sub‑profiles by minting new profile ids, provided they publish the same fields (budgets, FoA, decision roles, telemetry requirements) and keep profile changes explicit and auditable. For a further profile, declare which standard obligations it inherits and which additional safeguards govern it. Here “L1+” and “L2+” apply to the named standard profiles at or above those identifiers and to any additional profile that inherits the specified obligation. In documents that also use model abstraction levels, write *autonomy profile L2* for the oversight rule and *model abstraction level L2* for the modelling use in B.5.MR. A model at any abstraction level can be discussed under any applicable oversight profile.

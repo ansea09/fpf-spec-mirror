@@ -6,16 +6,18 @@ section_id: "G.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:4 — Solution"
-line_start: 155550
-line_end: 155988
+line_start: 156500
+line_end: 156938
 dependencies:
+  - "A.19.SelectorMechanism"
   - "C.11"
   - "C.18"
   - "C.19"
+  - "C.22"
   - "C.23"
   - "C.24"
   - "C.32.P2S"
@@ -26,7 +28,7 @@ dependencies:
   - "G.0"
   - "G.11"
   - "G.2"
-  - "G.2-G.4"
+  - "G.4"
   - "G.5"
   - "G.6"
   - "G.9-G.11"
@@ -70,7 +72,7 @@ For crossing-aware selection, `CorePinsRequired` below lists the crossing pins i
 
   * `GCoreConformanceProfileId.PartG.AuthoringBase` *(when the current operation authors a registry in a selected CG-Frame or performs G.5-3 Select within that frame)*
   * `GCoreConformanceProfileId.PartG.TriStateGuard` *(when evaluating eligibility or acceptance predicates)*
-  * `GCoreConformanceProfileId.PartG.UTSWhenPublicIdsMinted` *(when public identities are minted or evolved, including intentional public registration under S1/S1′ and CC-G5.6; a reusable project-local row alone does not activate this profile)*
+  * `GCoreConformanceProfileId.PartG.UTSWhenPublicIdsMinted` *(when public identities are minted or evolved, including intentional public registration under S1/S1′ and CC‑G5.6; a reusable project-local row alone does not activate this profile)*
   * `GCoreConformanceProfileId.PartG.ShippingBoundary` *(when an output is shipped)*
 * `CorePinSetIds :=`
 
@@ -85,13 +87,13 @@ For crossing-aware selection, `CorePinsRequired` below lists the crossing pins i
 
   * `GeneratorFamilyRowRef[]?` *(exact `<GeneratorFamilyId, rowEdition>` values when generator families are in scope)*
   * `PathId[]?`, `PathSliceId[]?` *(when audit or evidence citations use a G.6 graph, or an independently applicable gate or shipping contract requires those citations)*
-  * `UTSRowId[]?` *(when the operation mints, evolves or consumes a public identity; intentional public registration activates S1/S1′ and CC-G5.6 obligations)*
+  * `UTSRowId[]?` *(when the operation mints, evolves or consumes a public identity; intentional public registration activates S1/S1′ and CC‑G5.6 obligations)*
   * `FailureBehaviorPolicyId?` *(only when degrade or abstain behavior is explicitly policy‑bound)*
-  * `SoSLogBranchId?` *(only when degrade or abstain behavior is explicitly policy‑bound)*
+  * `SoSLogBranchId?` *(when a C.23 branch governs that behavior, including any escalation branch used)*
   * `BridgeId/BridgeCardId?` *(the obtaining Bridge used by this selection; a Bridge Card is cited only when that Card is relied on)*
   * `BridgeMatrixId?` *(when this selection uses a BridgeMatrix)*
-  * `CL/CL^k/CL^plane?` *(the applicable values when cited or required by the consumed calibration or named assurance account)*
-  * `Φ/Ψ/Φ_plane policy-ids?` *(the applicable policy ids and editions when required by the consumed calibration or named assurance account, or when crossing or plane penalties are applied)*
+  * `CL/CL^k/CL^plane?` *(the applicable values when cited or required by the calibration in use, receiving rule, loss calculation or named assurance account)*
+  * `Φ/Ψ/Φ_plane policy-ids?` *(the applicable policy ids and editions when required by the calibration in use, receiving rule, loss calculation or named assurance account, or when crossing or plane penalties are applied)*
   * `CrossingBundleId?` *(when the selector cites a CrossingBundle or its named downstream use requires one under `E.18` or `CC‑G5.27`)*
 * `DefaultsConsumed :=`
 
@@ -121,12 +123,12 @@ One exact row edition fixes its method members, grouping basis, and every select
 * `Eligibility and comparison basis`: the actual rule and applicable editions used for this selection, including whether any comparison justifies ordering. A local row may cite its existing project rule; it need not manufacture a public eligibility artifact.
 * `Assurance expectations`, only when the local use requires them, with the applicable evidence, unknown and failure rules. A real assurance or minimal-evidence gate keeps every input required by its governing clause.
 
-**Public-registry continuation.** Intentional registration under a stable public identity additionally requires `EligibilityStandardRef` as a typed predicate record (tri-state per G.Core, using CHR/CAL terms and applicable edition pins), `AssuranceProfileRef` for declared evidence-lane expectations and assurance-lane pins, and the UTS naming/continuity obligations of CC-G5.6. The AssuranceProfile states expectations; it is not a B.3 assurance result. The public contract retains the same immutable members and grouping basis. The remaining fields below apply when their subject conditions hold in either branch.
+**Public-registry continuation.** Intentional registration under a stable public identity additionally requires `EligibilityStandardRef` as a typed predicate record (identify the CHR/CAL terms, applicable editions and how predicate findings feed the G.Core eligibility guard), `AssuranceProfileRef` for declared evidence-lane expectations and assurance-lane pins, and the UTS naming/continuity obligations of CC‑G5.6. The AssuranceProfile states expectations; it is not a B.3 assurance result. The public contract retains the same immutable members and grouping basis. The remaining fields below apply when their subject conditions hold in either branch.
 * `AdmissibilityBindings`: when the row is authored for an actual CG-Frame or consumed by its gate, cite its single governance card and gate (`CNSpecRef`, `CGSpecRef`) and every required admissibility constraint, such as scale/unit conditions for a measurement use. An ordinary local grouping with no such use adds no CN/CG reference.
 * `EvidencePins`: cite what supports the asserted claim about the registered members. When applicability varies with the task, identify the supported member–task combinations and any grounds for transfer under C.23:4.2. An ordinary grouping can continue to list candidates while their applicability is being investigated. Cite `G.6` `PathId` or `PathSliceId` values when that support is represented in a graph or an independently applicable receiving contract requires those citations.
 * `CrossingAllowance`: references to the exact F.17 endpoint senses, one obtaining F.9 Bridge, the separate C.2.1 bounded-use proposition, and the current A.10 or B.3 reliance basis, plus CL or observed-loss evidence when material, **only** when expressions with distinct recovered source-local meanings are actually related for this selector use. These are audit references; the field makes none of the referenced facts obtain.
 
-For an actual crossing, first resolve both exact F.17 `SchemeSenseCell` endpoints and establish the two-participant F.9 Bridge under its own predicate profile. Then identify a separate C.2.1 episteme whose exact `EntityOfConcern` is that Bridge and whose ClaimGraph states the proposed use `u`, direction `d`, use-specific rule `r`, tolerated loss `t`, and polarity. For ordinary reliance require the matching current A.10 evidence-provenance path and local `RelianceDisposition`; when an actual named assurance claim is current, use B.3's separate assurance branch. A consequential use without one retains its direct governing rule. Observed loss and CL are evidence, defeater or assurance-policy material, not Bridge participants or permission. Authorization and the actual `Select` application remain with their subject patterns. A Bridge id, `CrossingAllowance`, registry row, policy pin, `CrossingBundle`, DRR or SCR entry cannot substitute for any step.
+For a selector use relying on a relation between source-local meanings, first resolve both exact F.17 `SchemeSenseCell` endpoints and establish the two-participant F.9 Bridge under its own predicate profile. Then identify a separate C.2.1 episteme whose exact `EntityOfConcern` is that Bridge and whose ClaimGraph states the proposed use `u`, direction `d`, use-specific rule `r`, tolerated loss `t`, and polarity. For ordinary reliance require the matching current A.10 evidence-provenance path and local `RelianceDisposition`; when an actual named assurance claim is current, use B.3's separate assurance branch. A consequential use without one retains its direct governing rule. Observed loss and CL are evidence, defeater or assurance-policy material, not Bridge participants or permission. Authorization and the actual `Select` application remain with their subject patterns. A Bridge id, `CrossingAllowance`, registry row, policy pin, `CrossingBundle`, DRR or SCR entry cannot substitute for any step.
 
 * `PolicyHooksRef?`: optional pointers to policy records (not defined here; wired via Extensions).
 
@@ -144,10 +146,10 @@ A reusable row groups generators of tasks and environments, which may co-evolve 
 * `TransferRulesRef.edition?`: required when the Open-Ended mode is enabled (semantics come from the cited extension refs).
 * `CouplerRefs?`: exact `MethodFamilyRowRef[]` values that may be coupled with this generator-row edition.
 
-Both branches also fix the applicable eligibility/comparison basis and every selection-changing source or policy pin; assurance expectations are conditional on the use. Changing generator members, grouping basis, or another selection-changing pin creates a new generator `rowEdition`; old `GeneratorFamilyRowRef` values continue to resolve their old editions. Intentional public registration activates CC-G5.6 naming, continuity and UTS obligations, with the applicable generator signature and use contracts. It does not import A.3.1 Method membership into generator rows.
+Both branches also fix the applicable eligibility/comparison basis and every selection-changing source or policy pin; assurance expectations are conditional on the use. Changing generator members, grouping basis, or another selection-changing pin creates a new generator `rowEdition`; old `GeneratorFamilyRowRef` values continue to resolve their old editions. Intentional public registration activates CC‑G5.6 naming, continuity and UTS obligations, with the applicable generator signature and use contracts. It does not import A.3.1 Method membership into generator rows.
 
 **S2 — C.22 `TaskSignature` input and conditional G.4 map.**
-C.22 constitutes the `TaskSignature` episteme and defines its edition rule. G.5 consumes its `TaskSignatureRef` and does not reconstruct it from a task, CAL pack, or map. Its edition identifies the task basis used by selection.
+C.22 constitutes the `TaskSignature` episteme and defines its edition rule. G.5 consumes its `TaskSignatureRef` and does not reconstruct it from a task, CAL pack, or map. Before relying on that input for this task, check that the declaration was adopted for this problem and use and that its conditions hold (C.22 §5.2). Replaying an earlier selection uses its original basis.
 
 When this selector uses G.4 CAL gates, it also consumes one exact `TaskMapRef`. Resolve that immutable map edition, require its `taskSignatureRef` to equal the C.22 `TaskSignatureRef` supplied to this selector, and follow its exact `CALCharterRef` and edition-bearing clause, operator, flow, and evidence-profile refs. The map carries references, not a duplicate TaskSignature or clause thresholds. If no G.4 gate is current, omit `TaskMapRef`; an ordinary selector does not need a CAL pack merely to return a truthful bounded result.
 
@@ -164,19 +166,19 @@ A notation‑independent selector that:
 
 When `TaskMapRef` is present, resolve its exact immutable G.4 map edition before applying any cited gate. Its `taskSignatureRef` must match this selector's C.22 `TaskSignatureRef`; its `CALCharterRef` must recover the CG frame, EntityOfConcern, ReferencePlane, specification editions, and assumption envelope; and each cited clause, operator, flow, and evidence profile must resolve at its exact edition. Carry the exact map ref among the result basis and refresh pins. Do not copy thresholds or acceptance semantics into G.5.
 
-If a cited gate consumes R, resolve the quantity and support model under `CC‑G5.4` before evaluating its threshold. Keep formal and empirical inputs, required premises, complementary support, dependence, scope, and counterevidence distinguishable. No common model means no invented aggregate: retain a qualified synthesis, and apply the clause's unknown behavior only where that missing quantity is actually required. The ordinary selector result in §0.4 is not an assurance claim and needs no new R calculation.
+If a cited gate consumes R, resolve the quantity and support model under `CC‑G5.4` before evaluating its threshold. Keep formal and empirical inputs, required premises, complementary support, dependence, scope, and counterevidence distinguishable. No common model means no invented aggregate: retain a qualified synthesis, and apply the clause's unknown behavior only where that missing quantity is actually required. The ordinary selector result in §0.5 is not an assurance claim and needs no new R calculation.
 
 For every `MethodFamilyRowRef` consumed here, resolve the exact immutable row edition and then its A.3.1 `MethodRef[]`, grouping basis, and selection-changing pins before admitting the candidate. For every `GeneratorFamilyRowRef`, resolve its immutable edition, generator refs under their subject patterns, grouping basis, signature, and selection-changing pins under S1′. The selector may compare or return exact row refs as auditable selector-facing addresses, but row selection neither creates its members nor proves that every listed member belongs, is admissible, is selected, or will be enacted. An unresolved member reference or missing grouping basis blocks that row's use; it is not repaired by a label, description, UTS identity, policy, or evidence pin.
 
 When a selector consumes an organization among Methods, cite an exact `SelectedStructureRef` only after A.22 has independently identified the `U.Structure` from exact constituents, exact already-obtaining relation occurrences, applied constraints, and one named use frame. G.5 neither supplies those discriminators nor selects the Structure by listing it. If the organization instead constitutes one composite Method, consume the exact A.3.1 Method only after B.1.5 has qualified that candidate from its independent parts and whole-forming basis.
 
-**Can selection proceed?** Apply the gates to each candidate. A triage rule may retain just those with positive findings. If the task requires a comparison with a candidate whose eligibility remains open, excluding it changes the task (G.11 §5). Establish authority for a reduced use and cover all comparisons it still requires. Evaluate `SelectEligibility` on the actual proposal under A.19.SelectorMechanism. Its `abstain` blocks `Select`. On `degrade` retain the permitted restrictions. Recover each A.6.1 application separately with its effective arguments and result, including `SelectionSlot` for a returned set.
+**Can selection proceed?** Apply the gates to each candidate. A triage rule may retain just those with positive findings. If the task requires a comparison with a candidate whose eligibility remains open, excluding it changes the task (G.11 §5). Establish authority for a reduced use and cover all comparisons it still requires. Evaluate `SelectEligibility` on the actual proposal under A.19.SelectorMechanism. Its `abstain` blocks `Select`. On `degrade` retain the permitted restrictions. Recover each A.6.1 application separately with its effective arguments and result. To choose the candidate set, check that the comparisons cover the pairs the criteria need. Apply the choice rule to those results, keeping every survivor the rule calls for. Even a total order needs a rule for how many to keep (A.19.SelectorMechanism). Preserve the returned set in `SelectionSlot`.
 
 When the account asserts dated selection `U.Work`, or the receiving contract requires that identity, establish the Work under A.15.1 from its performance history, enacted Method, temporal extent and containing-System relation. Identify under A.13 each System credited at the scale of the claim. The commission’s decision can be established from its dated proceedings while authorship of a particular proposal remains open. Apply F.6 when the receiving use requires attributing a contribution under its obtaining assignment.
 
 A compact Work account may omit an assignment identifier unused by its receiving claim; it retains every criterion, classification, assignment, admission or attribution fact the claim consumes. Holder equality or overlapping times alone does not establish the F.6 relation.
 
-Replay upstream CPM applications through their own declaration-local bindings. Separately admitted comparison or selection Work is required when that Work is asserted or consumed. Evidence use, A.10 reliance/provenance, G.11 currentness and a C.2.1 result episteme retain their independent grounds when asserted or consumed by the receiving use.
+Replay upstream CPM applications through their own declaration-local bindings. Separately admitted comparison or selection Work is required when that Work is asserted or consumed. Evidence use, A.10 reliance/provenance, B.3.4 currentness and a C.2.1 result episteme retain their independent grounds when asserted or consumed by the receiving use.
 
 **S3.A — `TaskFamilySpecializationProfile@Context` (run‑time; conditional).**
 When the selection question is whether or how candidates can acquire usable specialization on a declared task family, the selector may emit one `TaskFamilySpecializationProfile@Context` for each candidate, one `SpecialistHandoff`, or one narrowed handoff plan. Here `profile` means one selector-time comparison record for bounded specialization, not a new U-kind and not a generic narrative profile. Use the adaptation-signature fields defined by `C.22.1` for this comparison. Identify who performed the operation and which help was available in the check and will be available in the receiving work. For a claim about transfer, establish what the participant did on the other task and what was supplied there. State which capability that evidence supports in the receiving conditions. The work can establish mastery of the original operation while transfer remains open.
@@ -212,7 +214,7 @@ S5 governs the selector-facing record boundary, not truth or actuality by record
 Use §4.4b for outcome kinds and §4.4c for conditional public-identity fields.
 
 **S6 — `Governance and evolution` declaration boundary (design-time).**
-State how registry entries are versioned, deprecated and published through UTS, and how continuity is maintained as entries change. These changes use the existing Part-G types.
+State how to version or retire a row while preserving its lineage and earlier editions. For public registration include the UTS obligations in S1 or S1′. These changes use the existing Part-G types.
 
 #### G.5:4.3 - Selector head and narrower selector families
 
@@ -224,8 +226,8 @@ Method- and generator-specific pressures such as `QD` archives, open-ended decla
 
 | Selector relation                 | Consumes                                                                                                                                                     | Produces                                                                                                                                                                                                                                                   |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **G.5-1 RegisterFamily** | declared local or public registry-identity contract; continuing MethodFamilyId and new immutable row edition; nonempty exact admitted A.3.1 MethodRef[]; obtaining grouping relation or explicit grouping criterion; eligibility/comparison basis; selection-changing source, policy and CHR/CAL/CN/CG pins as applicable; public-continuation fields when selected | One immutable MethodFamilyRowRef = <MethodFamilyId, rowEdition>, resolving the members, grouping, eligibility/comparison basis and applicable pins. Public registration additionally fixes EligibilityStandardRef, AssuranceProfileRef and UTSRowId under S1/CC-G5.6. A local row retains conditional assurance expectations without requiring a public UTS entry. Neither branch creates Methods or grouping facts. |
-| **G.5-2 RegisterGeneratorFamily** | declared local or public registry-identity contract; continuing GeneratorFamilyId and immutable row edition; nonempty exact generator refs under their subject patterns; grouping basis; GeneratorSignatureRef; applicable eligibility/comparison, source and policy pins, including TransferRulesRef.edition when required | One immutable GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>, resolving those members, basis, signature and applicable pins. Intentional public registration additionally meets S1′/CC-G5.6 naming, continuity and UTS requirements. Local reuse retains the same replayable member/basis core; neither branch creates generator identity or membership. |
+| **G.5-1 RegisterFamily** | declared local or public registry-identity contract; continuing MethodFamilyId and new immutable row edition; nonempty exact admitted A.3.1 MethodRef[]; obtaining grouping relation or explicit grouping criterion; eligibility/comparison basis; selection-changing source, policy and CHR/CAL/CN/CG pins as applicable; public-continuation fields when selected | One immutable MethodFamilyRowRef = <MethodFamilyId, rowEdition>, resolving the members, grouping, eligibility/comparison basis and applicable pins. Public registration additionally fixes EligibilityStandardRef, AssuranceProfileRef and UTSRowId under S1/CC‑G5.6. A local row retains conditional assurance expectations without requiring a public UTS entry. Neither branch creates Methods or grouping facts. |
+| **G.5-2 RegisterGeneratorFamily** | declared local or public registry-identity contract; continuing GeneratorFamilyId and immutable row edition; nonempty exact generator refs under their subject patterns; grouping basis; GeneratorSignatureRef; applicable eligibility/comparison, source and policy pins, including TransferRulesRef.edition when required | One immutable GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>, resolving those members, basis, signature and applicable pins. Intentional public registration additionally meets S1′/CC‑G5.6 naming, continuity and UTS requirements. Local reuse retains the same replayable member/basis core; neither branch creates generator identity or membership. |
 | **G.5-3 Select**                  | `TaskSignatureRef`; exact matching `TaskMapRef` when G.4 CAL gates are current; exact `MethodFamilyRowRef[]` and/or `GeneratorFamilyRowRef[]` for the candidate rows in scope; each immutable method row resolves non-empty exact A.3.1 `MethodRef[]` under S1, and each generator row resolves non-empty exact generator refs under their subject patterns and its signature under S1′; every row resolves its grouping basis and selection-changing pins; pinned `CNSpecRef` and `CGSpecRef` editions; effective criteria, applicable policies, evidence and comparison inputs; sufficient audit basis refs, with `PathId` or `PathSliceId` only for actual graph citations or an independently applicable gate or shipping contract | For admitted selection: the actual `CandidateSet` return, its result binding and the declared selector outcome and next use, with `PortfolioMode`, exact row/map refs and sufficient DRR/SCR basis pins. For abstention: `AbstainOutcome` with the failed or unknown condition and no SelectionSlot binding. An actual empty-set return retains its criteria and scope; a justified further inquiry or action may supply an `ActionHint` or `EscalationOutcome`. |
 | **G.5-4 Compose**                 | `CandidateSet`, composition template refs, pinned admissibility constraints                                                                                       | Composite strategy template (template-level; admissibility-checked; pinned)                                                                                                                                                                                      |
 | **G.5-5 Telemetry**               | run outcomes, citations, and policy or edition pins                                                                                                               | refresh cues (typed RSCR causes and payload pins), parity deltas (if parity harness is in use), telemetry pins (selector-side; orchestration governing definition is `G.11`)                                                                                              |
@@ -241,7 +243,7 @@ Method- and generator-specific pressures such as `QD` archives, open-ended decla
 
 To reconstruct a selection, recover the actual alternatives, their eligibility, the selection rule and any preferences used. Which comparison results did the choice depend on? What outcome did the selector return? To attribute the choice, establish which system made it. If the claim concerns work under an assignment, establish that link separately. [Follow the catalyst search in §5](https://fpf.tools/G.5:5) to distinguish the selection from its attribution.
 
-- When one upstream `C.19` pass has already narrowed the live pool to one internal retained subset over registered families, `G.5-6 DeclareSetResult` may declare that result as one `Shortlist` with one `ShortlistId` and explicit basis pins only when selector-facing result declaration is now the question. Until that declaration occurs, the internal retained subset is not yet one G.5 shortlist result.
+- When one upstream `C.19` pass has already narrowed the live pool to one internal retained subset over registered families, `G.5-6 DeclareSetResult` may declare that result as one `Shortlist` with explicit basis pins when the recipient needs that declaration and no ordering is asserted. Add a `ShortlistId` when stable public identity is needed. Until that declaration occurs, the internal retained subset is not yet one G.5 shortlist result.
 - When one upstream `C.11` pass has already fixed one local choice over one declared source set, `C.19` has fixed one retained pool treatment, an accepted decision has fixed all-member inclusion, or `C.24` has produced one enactment-facing narrowed handoff, use `G.5-6 DeclareSetResult` when selector-facing set-result content is now the question. Until that declaration occurs, the `ChoiceResult`, `PoolPolicyResult`, accepted inclusion basis, `CallPlan`, or `CheckpointReturn` is not itself that G.5 result. A `JointUseSet` over non-Method members uses `DeclareSetResult` and does not pass through `RegisterFamily` or `G.5-3 Select`; ordinary generator selection retains the S1′/S3 branch.
 
 #### G.5:4.4b - Declared selected-set result and closure rule
@@ -259,7 +261,7 @@ The admissible selector outcome families here are:
 
 `G.5-3 Select` uses grounded candidates and the applicable eligibility/comparison basis. An admitted Select may return an empty candidate set under its declared criteria; a corresponding empty `Shortlist` retains that actual return, criteria and scope. An abstention instead records the failed or unknown condition and has no Select result binding. `G.5-6 DeclareSetResult` emits `SetResultOutcome` from exact already identified members and a current inclusion basis; it does not perform that upstream choice.
 
-When the recipient asks which members were agreed for joint use, the agreement can settle their membership. To recommend a feasible combination, establish that the members meet their uses together under the shared constraints. If several recipients may choose independently from menus, check the joint choices their rights permit. A promise to honor them all needs one jointly feasible way for the participants to act. Each participant must act alike in situations they cannot yet distinguish when they commit, within their own authority (C.11:4.2 and C.43:4.1.1). For a claim that the recipients actually used the members, establish the relevant Work.
+When the recipient asks which members were agreed for joint use, the agreement can settle their membership. To recommend a feasible combination, establish that the members meet their uses together under the shared constraints. If several recipients may choose independently from menus, check the joint choices their rights permit. A promise to honor them all needs one jointly feasible way for the participants to act. For a promised proportion or risk limit, check that condition over the agreed cases and retain any individual guarantees. Each participant must act alike in situations they cannot yet distinguish when they commit, within their own authority (C.11:4.2 and C.43:4.1.1). For a claim that the recipients actually used the members, establish the relevant Work.
 
 A `JointUseSet` uses this bounded representation:
 
@@ -346,15 +348,15 @@ Use the outcome definitions in §4.4b and fill only the applicable fields:
 | --- | --- |
 | `selectorOutcomeKind` | Every result: the admitted set, handoff, abstain or escalation kind. |
 | `setResultFamily`, `members` | For retained alternatives: the admitted shortlist family and exact surviving refs; preserve a justified order for `RankedShortlist`. For a selected method set state the exact task and selection or inclusion conditions (CC-G5.12). |
-| `setResultFamily`, `namedUse`, `memberEntries`, `inclusionConditions` | For joint inclusion: `JointUseSet` and its §4.4b keyed membership declaration. |
+| `setResultFamily`, `namedUse`, `memberEntries`, `inclusionConditions` | For joint inclusion: `JointUseSet` and its §4.4b keyed membership declaration. For a selected Method set also state the exact task (CC-G5.12). |
 | `handoffKind`, `handoffContent` | For a handoff: `SpecialistHandoff` or another admitted narrowed handoff and the content the next receiver needs. |
-| `blockingPins` | For abstain or escalation: the actual blocking conditions. |
+| `blockingPins` | State what blocked selection. For escalation, identify the justified inquiry, decision or action and who can take it. |
 | `ordering` | Unordered, ordered (include the justified comparisons even when partial), or inapplicable. |
 | `basisPins`, `nextUse` | The supporting basis and next use boundary; `none` when there is no next use. |
 | `PortfolioMode`, S3 audit refs | For selection, state the effective mode and preserve the inputs and grounds for replay (CC-G5.2, CC-G5.23). |
 | `publicId` | Only for stable public identity. `ShortlistId` is specific to a shortlist. |
 
-For complete set declarations see §0.5 and §4.4b. Actual selection also requires S3.
+See §0.5 for a complete shortlist, and §4.4b for joint inclusion and an abbreviated shortlist. Actual selection also requires S3.
 
 #### G.5:4.4ca - Derived tradition-view result stays derived over one declared palette
 
@@ -362,7 +364,7 @@ When the source is `TraditionFront` or `TraditionArchive`, keep its base `SoTAPa
 
 #### G.5:4.4d - Worked result-declaration closure slice
 
-What can the recipient still decide? Check whether the result leaves alternatives open, supplies a justified order or calls for joint use. If the list is empty, did an admitted comparison yield no members, or did selection stop before it could return a set? [Compare the declarations in §5](https://fpf.tools/G.5:5).
+What can the recipient still decide? Check whether the result leaves alternatives open, supplies a justified order or calls for joint use. If the list is empty, did an admitted `Select` return an empty set, or did selection stop before it could return a set? [Compare the declarations in §5](https://fpf.tools/G.5:5).
 
 The following extensions apply only when their corresponding mode is active. Their declared `Uses` and pins cite the governing semantics.
 

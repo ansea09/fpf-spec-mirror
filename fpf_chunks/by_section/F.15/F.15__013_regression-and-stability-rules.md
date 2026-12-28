@@ -6,12 +6,12 @@ section_id: "F.15:11"
 section_title: "Regression and stability rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__013_regression-and-stability-rules.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:11 — Regression and stability rules"
-line_start: 149266
-line_end: 149324
+line_start: 150216
+line_end: 150274
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -26,6 +26,7 @@ dependencies:
   - "A.6.1"
   - "A.6.5"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "E.10.D2"
   - "E.17"
@@ -112,5 +113,5 @@ Preserve, retire, or restate each exact incompatibility, monotonic kind order, r
 #### F.15:11.7 - Public naming, publication, and currentness
 
 **RSCR-F15-E13 (Public name continuity).**
-F.13/F.18 record the exact selected-expression lineage and NameCard change; F.17 separately records the later row episteme and admitted use. E.24.PUB publication occurrence/form/carrier and G.11 currentness need a fresh check when the grounds can have changed, including expiry with unchanged refs. A local rename, row edition, or upload does not prove public-name continuity or publication.
+F.13 and F.18 record the selected expression’s lineage and any change to the NameCard. For an affected row, check its later disposition and admitted use under F.17. E.24.PUB publication occurrence/form/carrier and B.3.4 currentness need a fresh check when the grounds can have changed, including expiry with unchanged refs. A local rename, row edition, or upload does not prove public-name continuity or publication.
 

@@ -6,12 +6,12 @@ section_id: "B.3.5:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:intro — Intro"
-line_start: 50230
-line_end: 50245
+line_start: 51174
+line_end: 51189
 dependencies:
   - "B.3"
   - "C.13"
@@ -33,5 +33,5 @@ keywords:
 
 **Ordinary boundary.** Stop with a sufficient relation claim where no profile is elected. Use `C.13` to construct a trace, `A.14` to distinguish mereological relations, `B.2` to reidentify a whole and `E.24.UK` to consider durable U-kindhood.
 
-> **One‑line summary.** State the relation the reader needs. For covered claims let the reader follow each assertion to the grounds required for that kind of relation (§4).
+> **Can we reuse a trial after a change?** Check whether the argument for the whole family still applies. For a prediction from one run, would the revised method warrant the same answer on every path the evidence permits ([§4.1](https://fpf.tools/B.3.5:4.1))?
 

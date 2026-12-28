@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MWA.TR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
-line_start: 90823
-line_end: 91075
+line_start: 91773
+line_end: 92025
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"
@@ -231,13 +231,13 @@ A supplier sees the cases submitted to it. A local specialist may see only dispu
 
 ### C.32.MWA.TR:8 - Common Anti-Patterns and How to Avoid Them
 
-| Temptation | What can go wrong | What to try |
+| Proposed safeguard | What can go wrong | What to try |
 |---|---|---|
-| Have a second reviewer check every referral. | Both reviewers depend on the same selection. | Trace an omission from the original intake (§4.2). |
-| Keep every raw reading. | The local specialist used to ask a further question while taking the reading. The answer can no longer be obtained. | Find what prompted the question. Keep that opportunity or arrange a timely substitute. |
-| Require a named person to approve exceptions. | That person cannot hold the work or get a correction through. | Follow one timely objection past approval, including a possible refusal (§4.3). |
-| Check transfers one at a time. | Each can remove the fallback for the other. | Try them together, including how much work they release (§4.4). |
-| Rely on an exit clause. | The supplier alone can start the return and will no longer be available. | Begin from an unfinished job and prepare what cannot wait (§4.5). |
+| Is a second review of every referral enough to catch omissions? | Both reviewers may depend on the same selection. | Trace an omission from the original intake (§4.2). |
+| Would keeping every raw reading preserve all we need? | A reading may omit what prompted a follow-up question. There may be no chance to ask it later. | Find what prompted the question. Keep that opportunity or arrange a timely substitute. |
+| Is it enough to name someone to approve exceptions? | The approver may lack the power or time to hold the work or get a correction through. | Follow one timely objection past approval, including a possible refusal (§4.3). |
+| Is it enough to check each transfer on its own? | Each can remove the fallback for the other. | Try them together, including how much work they release (§4.4). |
+| Can we rely on an exit clause alone? | What if only the supplier can start the return and has already left? | Begin from an unfinished job and prepare what cannot wait (§4.5). |
 
 ### C.32.MWA.TR:9 - Consequences
 

@@ -6,12 +6,12 @@ section_id: "A.15.6:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:12 — Relations"
-line_start: 35624
-line_end: 35645
+line_start: 36485
+line_end: 36506
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -42,7 +42,7 @@ keywords:
 ### A.15.6:12 - Relations
 
 - `A.1` supplies the common construction of the candidate occurrence and defines the identities of participating Systems, affected holons and description-grounding holons.
-- `A.3.1` defines reusable `U.Method` identity and composition. Apply `A.22` to select a method-side `U.Structure`: identify its constituents, selected obtaining relations, applied constraints, and a use frame with the selection question, admissible action and stop or return condition. Use `MethodRelationStructure` only as a local designator after that selection.
+- `A.3.1` defines reusable `U.Method` identity and composition. Apply `A.22` to select a method-side `U.Structure`: identify its constituents, selected obtaining relations, applied constraints, and a use frame with the selection question, admissible conclusion or action and stop or return condition. Use `MethodRelationStructure` only as a local designator after that selection.
 - Use `A.3.4` for one actual bounded change of one continuing referent. State actor-side participants only when the applicable dynamics, interaction, participation, or causal-use predicate obtains; Work-facing performer, assignment, Work, and work-to-change claims remain separate.
 - Apply `A.13` to recover each actual performer's local agential kind and criterion, classification, obtaining assignment, scope, working situation and window, with evidence adequate for those core claims; add a characteristic profile only when a Grade, autonomy or profile result, criterion-dependent characteristic, or assurance use consumes it.
 

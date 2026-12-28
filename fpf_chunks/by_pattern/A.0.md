@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.0.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
-line_start: 2796
-line_end: 3057
+line_start: 2805
+line_end: 3066
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -98,7 +98,7 @@ This glossary names the generative terms in **Plain** register and ties them to 
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
 | **Novelty (N)** | How the candidate differs from the stated comparison set. For measurement use the declared **CharacteristicSpace**, scale and any `DescriptorMapRef` and `DistanceDefRef` used or required. Normalize only as specified. | C.17, C.18 |
 | **Use‑Value (U / ValueGain)** | What supports the candidate’s usefulness for the stated objective or acceptance criterion? For an improvement identify the baseline and comparison method. For measurements give applicable units, scale kind, polarity and ReferencePlane. | C.17, C.18 |
-| **Constraint‑Fit (C)** | Does the candidate satisfy the mandatory resource, risk and ethical constraints? Use lawful CG‑Spec tests. Retain unresolved conditions and apply the uncertainty rule. One failed requirement can already rule out the candidate. | C.18, G.4 |
+| **Constraint‑Fit (C)** | Does the candidate satisfy the mandatory resource, risk and ethical constraints? Use lawful CG‑Spec tests. Retain unresolved conditions and apply the uncertainty rule. One failed requirement can already rule out the candidate. | C.17 §4.4, C.18, G.4 |
 | **Diversity_P (declared retained set)** | Coverage or dispersion of the declared retained set under a named measurement policy; declare **ReferencePlane**. Its change on adding one candidate is **DeltaDiversity_P**. | C.17, C.18 |
 | **E/E‑LOG**               | *Named, versioned **explore↔exploit** policy*; governs when to widen space vs refine candidates; **policy‑id is published**.                                   | C.19       |
 | **ReferencePlane**        | *Where a value lives:* **world** (system), **concept** (definition), **episteme** (about a claim). For a plane relation, retain its source/target planes and basis. Cite **CL^plane** for a used or required calibration and the **Φ_plane** policy and loss model for a used or required loss calculation; any numerical assurance penalty requires an applicable B.3 model. | F.9, G.Core:4.2.3 |

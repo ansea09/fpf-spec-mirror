@@ -6,12 +6,12 @@ section_id: "C.37.CF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:1 — Problem frame"
-line_start: 94073
-line_end: 94080
+line_start: 95023
+line_end: 95030
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -25,5 +25,5 @@ keywords:
 
 The working reader is a Method engineer comparing descriptions, pattern languages or other inspectable representations for a named reader and action. Start by asking: **what answer or action should improve, and what changed in the material available to that reader?**
 
-The first useful result is a bounded comparison: the earlier and proposed answers, the content and representation differences, what the evidence supports, and the next repair or selection. One local contrast can be enough. If the problem is simply choosing a representation for one action, use C.37; if several unlike Method uses need complementary representations, use C.37.MP. Use C.11.MV when the question is the practical worth of the Method itself.
+The first useful result is a bounded comparison: the earlier and proposed answers, the content and representation differences, what the evidence supports, and any repair or selection the comparison warrants. One local contrast can be enough. If the problem is simply choosing a representation for one action, use C.37; if several unlike Method uses need complementary representations, use C.37.MP. Use C.11.MV when the question is the practical worth of the Method itself.
 

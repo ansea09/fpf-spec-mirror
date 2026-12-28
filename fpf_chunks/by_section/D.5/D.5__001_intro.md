@@ -6,12 +6,12 @@ section_id: "D.5:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:intro — Intro"
-line_start: 113024
-line_end: 113043
+line_start: 113974
+line_end: 113993
 dependencies:
   - "A.10"
   - "B.3"
@@ -34,7 +34,7 @@ keywords:
 > **Status:** Stable
 
 
-**Use this when.** You need to examine bias or fairness in a current or intended use, assess its effects on the parties covered by the claim, or establish what an ethical-assurance claim supports.
+**Use this when.** The overall rate looks good. Does it also cover the people who could not apply? You need to examine bias or fairness in a current or intended use, assess its effects on the parties covered by the claim, or establish what an ethical-assurance claim supports.
 
 **Not this pattern when.**
 

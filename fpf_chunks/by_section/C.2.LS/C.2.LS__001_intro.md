@@ -6,12 +6,12 @@ section_id: "C.2.LS:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:intro — Intro"
-line_start: 59387
-line_end: 59400
+line_start: 60333
+line_end: 60346
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -52,7 +52,7 @@ keywords:
 
 **Technical alias.** `LanguageStateFacetProfile` names the optional record form below. A filled profile is an assessment account governed by C.2.1.
 
-**Use this pattern when.** You need to interpret, compare or reuse several language-state readings together. Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
+**Use this pattern when.** You need to interpret, compare or reuse language-state readings and the conditions for using them. If a rule changed, does the old report distinguish the cases that matter now, including cases it omitted (§4.3)? Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
 
 **When to stop.** Reuse an adequate description, reading or profile. Cite existing assessments. Include only what the receiving use needs.
 

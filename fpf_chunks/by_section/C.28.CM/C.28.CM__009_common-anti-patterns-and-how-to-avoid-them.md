@@ -6,12 +6,12 @@ section_id: "C.28.CM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 76781
-line_end: 76792
+line_start: 77731
+line_end: 77742
 dependencies:
   - "A.15.9"
   - "B.5.2"

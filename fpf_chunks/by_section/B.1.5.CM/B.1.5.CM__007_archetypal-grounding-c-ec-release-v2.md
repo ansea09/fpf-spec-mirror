@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:5"
 section_title: "Archetypal Grounding — C-EC-Release-v2"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__007_archetypal-grounding-c-ec-release-v2.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:5 — Archetypal Grounding — C-EC-Release-v2"
-line_start: 47729
-line_end: 47777
+line_start: 48673
+line_end: 48721
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -68,5 +68,5 @@ A later opportunity with useful obtainable observations can warrant implementati
 
 A test generator consulted the approved requirement because it found no local override. Adding an override can change the generated test even though the approved text is intact. By §4.1 the earlier negative finding was one of the inputs. Run the search with the override in place. Which test inputs and expected answers would the generator now supply? If only the latter changed and the program ran independently of them, compare the recorded responses again. If the program itself changed, establish which responses carry over separately.
 
-Suppose the override lowers the permitted delay from ten seconds to eight. It leaves the stimulus and the program’s response unchanged. A recorded nine seconds changes the decision from pass to fail. A record that says only “passed” leaves the new decision open. Both seven seconds and nine would have passed. Recover the earlier timing or derive what that run established. Otherwise leave its revised verdict open. Run another trial if the decision can use a new observation (§4.1).
+Suppose the override lowers the permitted delay from ten seconds to eight. It leaves the stimulus and the program’s response unchanged. A recorded nine seconds changes the decision from pass to fail. A record that says only “passed” leaves the new decision open. Both seven seconds and nine would have passed. Recover the earlier timing or derive what that run established. Otherwise leave its revised verdict open. A new trial may answer a question about the current version. Run it if required or if its expected contribution warrants the cost (§4.1).
 

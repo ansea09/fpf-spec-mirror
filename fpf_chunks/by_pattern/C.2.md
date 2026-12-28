@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
-line_start: 56828
-line_end: 56974
+line_start: 57774
+line_end: 57920
 dependencies:
   - "A.1"
   - "A.10"
@@ -45,7 +45,7 @@ keywords:
 
 **Use this when** you need to combine epistemes for a claim and intended use, or determine what an epistemic change or proposed substitution preserves.
 
-**First useful result.** Start with the conclusion the recipient needs. Work back to the premises and connections that could warrant it (B.1.3:4.4). A claim about what parts do together can need grounds missing from every separate account. If you must choose the parts or models, use C.39.SA:4. For a change, compare the source and proposed result. What must the change preserve? Return the conclusion, its scope, support and unresolved conditions. Use F–G–R or the CL substitution test where the receiving operation needs it. Identification alone may stop at C.2.1.
+**First useful result.** Start with the conclusion the recipient needs. Work back to the premises and connections that could warrant it (B.1.3 §§4.3–4.4). Must the recipient also produce a particular kind of evidence (§4.3)? A claim about what parts do together can need grounds missing from every separate account. If you must choose the parts or models, use C.39.SA:4. For a change, compare the source and proposed result. What must the change preserve? Return the conclusion, its scope, support and unresolved conditions. Use F–G–R or the CL substitution test where the receiving operation needs it. Identification alone may stop at C.2.1.
 
 **Scope & exports.** A substrate-neutral calculus for composing **epistemic holons** (`U.Episteme`) and reasoning about their change and equivalence.
 
@@ -137,7 +137,7 @@ A limited complementary source need not weaken existing grounds. Reconsider affe
 
 *What claim must hold here? Which premises do we need together? Which share a source? Where does each apply? Who established the connection, and on what grounds? What can we infer without a common measure of support? Which argument can I still make if a premise changes?*
 
-**System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. Can it keep the cells within the specified temperature range during fast charge? “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” The installed flow path and operating conditions govern how much of that flow reaches the cells, and the heat-flow model connects heat removal to cell temperature over the fast-charge operating envelope. A validated bound for these conditions could settle the question directly. The model describes the pack. When the installed loop operates, coolant carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource balance and C.16 its measurements.
+**System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. Can it keep the cells within the specified temperature range during fast charge? “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” The installed flow path and operating conditions govern how much of that flow reaches the cells, and the heat-flow model connects heat removal to cell temperature over the fast-charge operating envelope. A validated bound for these conditions could settle the question directly. The model describes the pack. When the installed loop operates, coolant carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource totals and C.16 its measurements. Use C.29.BB with the physical law for a heat balance.
 
 **Which reports will the next team need?** Suppose five reports establish the bound directly for particular charging settings. The next team can retrieve only the ones we keep. Initially at most one report can be withdrawn. The team learns of any withdrawal before choosing. They must then present one valid report for whichever setting is requested.
 
@@ -176,7 +176,7 @@ Two expressions can convey one claim with quite different demands on the reader.
 ### C.2:10 - Relations
 
 * **Depends on:** `C.2.1 U.Episteme: Constitution, Empirical Grounding, and Edition Relations` for episteme identity, the constitution relation, and the separate grounding and edition relations; `E.17.0` for viewpoint selection and `U.View` conformance; `A.6.3.RT.OE`/`A.6.3.RT` for expression construction and scheme changes; `C.29` for an unresolved question about choosing, transferring, or relying on a mathematical representation; and `E.17`/`E.24.PUB` for publication occurrence, form, and carrier.
-* **System-related claims:** system composition, boundary, state, conservation, resource, and measurement claims use `A.1`, `A.14`, `A.22`, `A.3.4`, `B.1.6`, and `C.16` as applicable. KD-CAL composes **epistemes** and feeds assurance lenses in Part B.
+* **System-related claims:** system composition, boundary, state, conservation, resource, and measurement claims use `A.1`, `A.14`, `A.22`, `A.3.4`, `B.1.6`, and `C.16` as applicable. Use C.29.BB for a balance across a boundary. KD-CAL composes **epistemes** and feeds assurance lenses in Part B.
 
 ### C.2:11 - Worked mini‑examples
 

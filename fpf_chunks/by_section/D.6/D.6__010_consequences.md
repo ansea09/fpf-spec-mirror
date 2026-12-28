@@ -6,12 +6,12 @@ section_id: "D.6:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:9 — Consequences"
-line_start: 113495
-line_end: 113498
+line_start: 114445
+line_end: 114448
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"
@@ -36,5 +36,5 @@ keywords:
 
 ### D.6:9 - Consequences
 
-A practitioner can challenge an apparently successful aim, change the terms of cooperation or defend continuing it. Investigating remote effects also consumes time and can burden the very people at risk. Pursue a further dependency when a plausible difference could change the decision or the protection owed. Where delay itself matters, compare acting within the supported limits with waiting for better grounds.
+A practitioner can challenge an apparently successful aim, change the terms of cooperation or defend continuing it. Investigating remote effects also consumes time and can burden the very people at risk. Carry out any required inquiries. When considering further work, ask what it could change in the decision, the reasons you owe or the protection required. Where delay itself matters, compare acting within the supported limits with waiting for better grounds.
 

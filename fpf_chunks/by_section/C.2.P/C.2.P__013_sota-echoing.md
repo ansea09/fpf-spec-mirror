@@ -6,12 +6,12 @@ section_id: "C.2.P:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__013_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:11 — SoTA-Echoing"
-line_start: 58416
-line_end: 58479
+line_start: 59362
+line_end: 59425
 dependencies:
   - "A.10"
   - "A.15"
@@ -106,13 +106,13 @@ Use the internal patterns above for the particular claim left unresolved. Under 
 
 Use this section for an E.19 judgment of a pattern edition. Select only the profiles whose triggers hold for that edition and use. For an ordinary sentence repair, :4.6 supplies the completion test.
 
-Run `PCP-TERM` when the repair changes episteme-publication-heavy naming, umbrella words, slash compounds, trigger-word replacements, or relation wording.
+Apply E.19’s `PCP-TERM` trigger to terminology, proposed kinds and governed names or unresolved wording about a kind, claim or use boundary. A slash in an established designation alone need not trigger it (§4.1.1).
 
 Run `PCP-BRIDGE` when the repair imports claims, terms, or norms across contexts, disciplines, or reference planes under E.19.
 
-Run `PCP-ENTRY` only when the repair changes which FPF pattern a working reader should apply in a problem situation. Do not use `PCP-ENTRY` as a substitute for the epistemic precision restoration itself.
+Use E.19’s `PCP-ENTRY` trigger classes to assess changes in how readers recognize a case, compare candidate patterns or find the applicable guidance. Even when the right pattern stays the same, a change in how readers recognize the case can need the core check. A change in punctuation alone with no effect on selection does not. This check does not replace the wording repair.
 
-Run `PCP-PRAG` when the repair changes reader action, practical payoff, or what the working reader can safely do next. A type-correct but inert repair fails this line even when every recovered kind is technically right.
+Use `PCP-PRAG` for normative guidance on practice. Check the effect of the repair on what the reader can do and rely on. A type-correct but inert repair fails this line even when every recovered kind is technically right.
 
 When the repair changes evidence, proof, witness, grounding, explanation, gate, release, or engineering-justification claims, apply the relevant FPF pattern (`A.10`, `E.17.EFP`, `A.20`, `A.21`, `B.3`, or another applicable pattern) and select the current `E.19` profile by the changed claim. Do not mint a local evidence-review profile inside `C.2.P`.
 

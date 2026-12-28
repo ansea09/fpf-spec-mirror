@@ -6,12 +6,12 @@ section_id: "A.19.UNM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__012_rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:10 — Rationale"
-line_start: 42410
-line_end: 42420
+line_start: 43271
+line_end: 43281
 dependencies:
 keywords:
   - "CV→NCV"
@@ -30,7 +30,7 @@ keywords:
 UNM separates three contributions needed to justify a normalized value:
 - The selected transformation defines its domain, output and preservation/loss conditions.
 - CN-Spec states when normalization is needed and which configured method applies to the comparison.
-- C.16 supplies measurement and calibration grounds for that use.
+- The grounds for the supplied values include C.16 measurement and calibration when those values are measured.
 
 The receiving use determines which distinctions must survive and whether a relation to another meaning, kind or plane is required. Those relations and any assurance calculation retain their own conditions; a common numeric range supplies none of these grounds.
 

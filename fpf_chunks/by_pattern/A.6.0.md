@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.0.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
-line_start: 18868
-line_end: 19438
+line_start: 19618
+line_end: 20188
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -249,7 +249,7 @@ A signature profile is a constrained use of the same `U.Signature` kind. The pro
 
 **`profile = PrincipleFrame`.** Write the postulates and invariants, then name the observable distinction each one requires: what must be observed or compared to tell whether the frame's claim holds. Cite a separately identified characteristic or measurement declaration when it is needed to state or check that distinction; units, scales, `CHR:ReferencePlane` values, comparators, and normalizations remain under A.17, A.18, C.16, CHR, A.19.CPM, and A.19.UNM.
 
-If the text decides whether a proposed operation application, run, or gate may proceed, move that decision to A.6.1 or the direct evaluation and gate pattern, including A.21/C.11 where applicable. A PrincipleFrame may state what a decision must respect, but it is not that admission decision.
+If the text decides whether a proposed operation application, run, or gate may proceed, move that decision to A.6.1 or the direct evaluation and gate pattern, including A.21 for the gate. Use C.11 for a separate choice among options. A PrincipleFrame may state what a decision must respect, but it is not that admission decision.
 
 For ordinary reuse, apply the frame's Applicability and the direct subject rules for any reference-plane or model-use-structure question.
 
@@ -334,7 +334,7 @@ R8's succession claim names R7, R8, `changeClass = reusable-law-change`, the add
 | Evidence-use or status-use relation | A.2.4 |
 | Evidence-provenance graph or path | A.10 |
 | Named assurance claim and its bounded result | B.3 |
-| Operational gate profile and the decision that uses its result | A.21 and C.11 |
+| Operational gate profile and the decision that uses its result | A.21 for the gate, C.11 for a choice among available options |
 
 The rows name the direct patterns that define or constrain these common adjacent objects and claims.
 
@@ -477,7 +477,7 @@ Practical payoff: formal-methods engineers can fill and inspect the dependent A.
 
 A thermal-modeling team writes a `PrincipleFrame` for a selected system boundary and interval. Under the explicit assumption that heat is the only net energy transfer, net heat transferred across that boundary during the interval equals the change in stored energy. The frame distinguishes inward and outward transfer. It cites the heat-flow characteristics, units, selected `CHR:ReferencePlane` and measurement declaration needed to check the balance; Applicability states the modeled systems and conditions under which this assumption and balance hold.
 
-A comparison result may show that the residual is below the chosen tolerance. The comparator and tolerance remain under their direct comparison and measurement patterns; operation admission remains under A.6.1, and a gate-passage verdict remains under A.21/C.11. If a laboratory measurement sense is proposed for use in a plant-model sense, resolve both F.17 local senses and apply F.9. Cite a Bridge only when its predicate obtains; state the bounded use and any preservation or loss of sign convention, unit, and boundary interpretation separately.
+A comparison result may show that the residual is below the chosen tolerance. The comparator and tolerance remain under their direct comparison and measurement patterns; operation admission remains under A.6.1, and A.21 gives the gate verdict. A chooser can use it to compare available options under C.11. If a laboratory measurement sense is proposed for use in a plant-model sense, resolve both F.17 local senses and apply F.9. Cite a Bridge only when its predicate obtains; state the bounded use and any preservation or loss of sign convention, unit, and boundary interpretation separately.
 
 Practical payoff: the physical principle remains reusable while the measurement setup, comparator, run decision, and cross-scheme transport can change or fail independently.
 
@@ -540,7 +540,7 @@ Each worked declaration has its own C.2.1 identity, which remains independent of
 | Citation as declaration dependency | A bibliography entry, shared term, or manifest row is treated as proof that one declaration depends on another. | Remove the candidate provider: if the consumer can still interpret every required term and replay every stated law, keep a citation rather than an import. Otherwise name the provider, exact term or law, direct dependency predicate, and named dependent use. |
 | Mandatory maximum form | Every sentence receives SlotSpecs, dependencies, editions, and occurrence records. | Name the receiving use and include only the declaration or occurrence-identity objects it needs. |
 | Mnemonic as executable sequence | Imperative wording is treated as a runnable continuation structure. | Keep mnemonic wording as Plain recall. Use A.22.CGUS's ordinary branch to clarify continuation conditions; continue to formal qualification only when the receiving use needs structure identity or replayable results. |
-| PrincipleFrame as admission verdict | A postulate, invariant, measurement threshold, or comparator result is treated as permission for an operation, run, or gate to proceed. | Keep the postulate and observable distinction in the PrincipleFrame; cite any measurement or comparison declaration needed for that distinction; use A.6.1 for operation admission and A.21/C.11 for gate passage. |
+| PrincipleFrame as admission verdict | A postulate, invariant, measurement threshold, or comparator result is treated as permission for an operation, run, or gate to proceed. | Keep the postulate and observable distinction in the PrincipleFrame; cite any measurement or comparison declaration needed for that distinction; use A.6.1 for operation admission and A.21 for gate passage. Use C.11 for a separate choice among available options. |
 | Realization inside the declaration | Current mechanism behavior or test outcomes become signature laws. | Keep declared laws here; state the mechanism declaration or realization under A.6.1 and the evaluation claim under its direct evaluation pattern. |
 
 ### A.6.0:9 - Consequences

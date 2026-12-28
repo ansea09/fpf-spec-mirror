@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:9 — Consequences"
-line_start: 91044
-line_end: 91049
+line_start: 91994
+line_end: 91999
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"

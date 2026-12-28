@@ -6,12 +6,12 @@ section_id: "C.32.ACS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:1 — Problem frame"
-line_start: 88046
-line_end: 88132
+line_start: 88996
+line_end: 89082
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -115,7 +115,7 @@ If precise Work is asserted, establish the A.13 basis for the System or Systems 
 
 What goes wrong if C.32.ACS is missed: the team says that the architecture should be more maintainable, scalable, modular, safe, or evolvable, but no one can say which selected structures carry the characteristic, which few rows are criteria for the next optimization, which rows only guard against loss, which C.25 Q-Bundle is involved, or which eval result can reopen synthesis.
 
-The practitioner can narrow catalogue or starter material to criteria that change the next action, with optimization indicators distinguished from binding constraints and safeguards against proxy loss.
+The practitioner can narrow catalogue or starter material to criteria that matter to the assessment or choice, with optimization indicators distinguished from binding constraints and safeguards against proxy loss.
 
 Adoption test: after using C.32.ACS, the project can name the few rows that drive optimization, the guardrail rows that protect against loss, and the bearer, scale, proxy risk, receiving use, and reopen condition for each live row.
 

@@ -6,14 +6,16 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
-line_start: 49603
-line_end: 49955
+line_start: 50547
+line_end: 50899
 dependencies:
   - "A.10"
   - "A.15.1"
+  - "A.17"
+  - "A.18"
   - "A.2.4"
   - "A.2.6"
   - "A.21"
@@ -43,7 +45,7 @@ keywords:
 > **Plain-English headline.**
 > B.3 helps a practitioner state what an assurance claim is about, which argument and results support it, what use they support, what remains unsupported, and what would reopen the conclusion. A visible label or artifact contributes only through the claim and basis the argument uses.
 
-**Use this when.** Use B.3 when a named assurance claim is current: for example, a claim that a model claim is credible for one decision, or that a safety claim is adequately supported for one release use.
+**Use this when.** Can we rely on this prediction for the comparison we have to make? How could we tell in future cases? Use B.3 to assess the argument for a specific claim and use or to design that assessment.
 
 **First useful move.** Identify the conclusion its recipient must assess, how it will be used and the work entrusted to the assessor. A sufficient existing argument can settle a question about one claim. To design an assessment, work back from the recipient’s decision to the distinctions the assessment must make (§4.1). To establish how someone actually used a result, identify the decision and the evidence about its use (§4.6). The domain rule governs the resulting action.
 
@@ -51,7 +53,7 @@ keywords:
 
 **What this buys.** A result the recipient can inspect and reopen. Each characteristic keeps its own scale.
 
-**Not this pattern when.** Stay with `A.2.4` for the classification of an episteme as evidence, `A.10` and `G.6` for source recovery and bounded reliance, `G.11` for currentness, `F.10` for a status value and its use, `A.21` for a gate decision, and the domain pattern for safety, permission, access, responsibility, release, compliance, or controlled action. Apply B.3 when there is a claim to assess (§4.7).
+**Not this pattern when.** Stay with `A.2.4` for the classification of an episteme as evidence, `A.10` and `G.6` for source recovery and bounded reliance, `G.11` for currentness, `F.10` for a status value and its use, `A.21` for a gate decision, and the domain pattern for safety, permission, access, responsibility, release, compliance, or controlled action. Use B.3 for the separate question of what warrants reliance on a claim for this use (§4.7).
 
 **First output.** Return the bounded `AssuranceResult` for each question and the joint conclusion where needed (§4.2). For future cases supply the way to reach it under the permitted conditions.
 
@@ -135,7 +137,7 @@ AssuranceResult:
 
 `targetClaimRef` identifies the C.2.1 episteme or one C.2.1 `ClaimAddress` when the use concerns one addressed claim inside a larger episteme. `basisRefs` cite the results, evidence-use relations, provenance paths, argument claims, or domain rules used. A compact result is complete when these fields decide the named use and its basis and limits are recoverable.
 
-Make the **assurance case** readable beside the result or through its references. Explain why the cited basis supports this claim for this use, including assumptions, limitations and contrary results. Revise the argument as you uncover faulty premises or inferences. A paragraph may suffice. Add detail as needed for review, transfer or reconsideration.
+Make the **assurance case** readable beside the result or through its references. Explain what the cited basis establishes for this use, including assumptions, limitations and contrary results. If reliance is blocked, say whether the claim itself has been refuted, a requirement for reliance has failed or the grounds remain insufficient. Revise the argument as you uncover faulty premises or inferences. A paragraph may suffice. Add detail as needed for review, transfer or reconsideration.
 
 Use C.2.1 to identify the epistemes whose claims make up the case. A claim about a system retains that system as its subject. For an assurance-result episteme, the EntityOfConcern is the target claim content or episteme whose support is being judged; `targetClaimRef` locates that subject.
 
@@ -211,7 +213,7 @@ Cite each governing rule as a premise or limitation. If it requires assurance, s
 
 State the window only when time changes the assurance conclusion. Monitoring, drift, incidents, evidence refresh, version change, policy change, gate change, or a newly discovered defeater can narrow, reopen, or withdraw a result while the target fact and target-claim identity remain unchanged.
 
-**Can we rely on the result without knowing which premise was lost?** Identify the possible changes consistent with what the recipient can establish. Check that at least one possibility remains. Apply all the changes in each possibility together, including any change in the scope of the evidence. For each possible loss, can we find at least one surviving argument? If so, a proof by cases can establish continued support. If even one possibility leaves no argument, the guarantee fails. If none leaves an argument, the stated grounds no longer suffice. If the recipient must name a valid argument now, can they identify one that survives every possible loss?
+**Can we rely on the result without knowing which premise was lost?** Identify the possible changes consistent with what the recipient can establish. Check that at least one possibility remains. Apply all the changes in each possibility together, including any change in the scope of the evidence. For each possible loss, can we find at least one surviving argument? If so, a proof by cases can establish continued support. If even one possibility defeats every sufficient argument on the stated basis, that basis cannot guarantee continued support. Failure to find a surviving argument can leave the question open. If none leaves an argument, the stated grounds no longer suffice. If the recipient must name a valid argument now, can they identify one that survives every possible loss?
 
 For a finite list of sufficient arguments under pure withdrawals, this is a test on their premises. Suppose the list is complete, the requirements on each argument stay fixed and withdrawal only removes support. A loss defeats the claim’s support exactly when it removes at least one required premise from **each** argument. To find one argument that is safe to name now, collect all premises that could be lost and seek an argument needing none of them. That collection may itself be an impossible loss (§6.3). For changing time limits, [work out when each argument holds](https://fpf.tools/B.3.4:4.2). For changed rules or new contrary evidence, [reassess the affected inferences](https://fpf.tools/A.10.1:4.4).
 
@@ -285,7 +287,7 @@ An engineer wants to use model edition M’s prediction of response Y in a rever
 
 Return `supported-for-use` for this comparison within that region and validity window. Cite the claim, validation, A.2.4 first-use classification and direct support relation, A.10 provenance path and expiry condition. A correction to the validation reopens the dependent conclusion. Insufficient coverage or tolerance calls for a narrower or unresolved result. Release, safety and operation remain open. Here the engineer can inspect the inference through `basisRefs` without knowing who performed the validation.
 
-To design the assessment for future comparisons, ask what the prediction must decide. For a strict ranking, a predicted advantage greater than the absolute error bound on the difference establishes its sign. A common offset cancels. For an absolute limit that offset can matter. Check whether the validation covers the quantity and range needed in each case (B.3.3 §3.4).
+To design the assessment for future comparisons, ask what the prediction must decide. For a strict ranking, a predicted advantage greater than the absolute error bound on the difference establishes its sign. A common offset cancels. For an absolute limit that offset can matter. Check whether the validation covers the quantity and range needed in each case (B.3.3 §3.3, worked case in §9).
 
 Suppose the comparison is useful only if results arrive before the design meeting. The accuracy evidence alone leaves timeliness open. Check the timing under the very conditions for which the error bound holds (§4.4).
 
@@ -372,7 +374,7 @@ Assurance-case practice supports explicit claims, arguments, evidence, and maint
 
 ### B.3:11 - Relations
 
-- **Builds on:** `C.2.1` for target and assurance-result epistemes; `A.2.4` for evidence-use classification; `A.10` and `G.6` for source-provenance paths and bounded reliance; `A.2.6` for ClaimScope; `C.16` and `C.16.Q` for characteristic and scale discipline; and the domain patterns for every input result.
+- **Builds on:** `C.2.1` for target and assurance-result epistemes; `A.2.4` for evidence-use classification; `A.10` and `G.6` for source-provenance paths and bounded reliance; `A.2.6` for ClaimScope; `A.17` and `A.18` for characteristics and scales, `C.16` for measurements, `C.16.Q` for ambiguous evaluations; and the domain patterns for every input result.
 - **Coordinates with:** `A.15.1` and `A.6.1` only when assessment Work and applications matter; `G.11` for currentness; `F.10` for status; `A.21` for gates; permission, commitment, release, access, responsibility, contest, redress, safety, and controlled-action patterns for their results; and `E.17`, `E.24.PUB`, and `C.29` for publication and representation.
 - **Coordinates with:** `C.28` for causal-use results; `B.1.5`, `G.5` or the pattern for the relied-on Method fact; `A.22` only for an independently selected organization needed by the assurance argument.
 - **Used by:** a pattern or project decision that consumes one assurance result. The consumer applies its decision, permission, gate, status, or work rule.

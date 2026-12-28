@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:1 — Problem Frame"
-line_start: 11372
-line_end: 11401
+line_start: 11458
+line_end: 11487
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -24,11 +24,11 @@ keywords:
 
 **Use this when.** You want to use or revise a way of working described in a document. What did the author prescribe, what did the author decide just for a worked case, and what will you have to work out yourself? You may face the same question about a whole package. For example, a standard or a tool suite may describe several Methods alongside the Systems, capabilities, evidence, authority and support they require.
 
-Begin with one decision and the source edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
+Start with the question you must answer or the decision you must support. Identify the edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
 
 The first useful result is a source-traceable Method-recovery dossier. Identified Methods and individually scoped candidate accounts can proceed to A.3.1.QM with their support and evidence limits. A proposed whole proceeds to B.1.5.CM when its identity and relations are the question. Tools, descriptions, capability, authority, and other useful contributions remain available under their kinds.
 
-**Ordinary non-use.** Do not decompose an already precise Method to populate a library or inventory material whose presence cannot change the receiving decision. If records, interviews, traces, or observations are offered as evidence from which a reusable way must be reconstructed, use A.3.1.MR; enter specialist RMP.10 only when its additional evidence programme is needed.
+**Ordinary non-use.** Do not decompose an already precise Method to populate a library or inventory material that cannot affect the answer, its grounds or the decision. If records, interviews, traces, or observations are offered as evidence from which a reusable way must be reconstructed, use A.3.1.MR; enter specialist RMP.10 only when its additional evidence programme is needed.
 
 A document can contain both prescribed guidance and testimony about performance: route the selected contribution by its use, not by its file extension.
 
@@ -41,8 +41,8 @@ A document can contain both prescribed guidance and testimony about performance:
 | recovery profile | How much source-local recovery the use needs. It differs from what the source is evidence for. |
 | dossier entry | One source-traceable contribution retaining its existing kind or ordinary unresolved status. |
 | source meaning | What the selected source says or uses the contribution to do, before local adaptation or cross-source comparison. |
-| bounded use | The receiving decision, scope, conditions, and claim for which the contribution is recovered. |
-| decision-bearing relation | A direct relation whose truth changes whether or how the contribution can be used. |
+| bounded use | The question or decision, scope, conditions and claim for which the contribution is recovered. |
+| decision-bearing relation | A direct relation whose truth can change a required finding, its grounds or whether or how the contribution can be used. |
 | provenance-preserving dependency slice | The part of the source you keep to judge one Method or candidate account, with a way back to the source. Remove material you can spare without losing that judgement or its grounds. The slice can include claims, descriptions, inputs and results, support conditions, references to evidence and relations among them. |
 | navigation section | An open reading aid, such as “Methods and accounts” or “Systems and support”; membership creates no type. |
 

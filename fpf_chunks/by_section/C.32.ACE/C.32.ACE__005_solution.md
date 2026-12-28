@@ -6,12 +6,12 @@ section_id: "C.32.ACE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:4 — Solution"
-line_start: 88444
-line_end: 88476
+line_start: 89394
+line_end: 89426
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -60,7 +60,7 @@ Use these steps for the question still open.
 3. Identify the candidates, bearers and structures. Which claims concern the chosen arrangement and which concern what it achieves in use?
 4. Identify the `U.ClaimScope`, relevant A.2.6 `U.ContextSlice` membership and effective reference scheme. Preserve each declared selector. Include any plane, time stance, observation window, input projection, budget, units, admissible inputs and treatment of missing data that the answer depends on. Establish comparability for the inference required. For an atemporal structural judgement a window may be irrelevant. Actual work still has an extent in time.
 5. **What has to work together?** For a configuration you can commit to, establish the [required combination](https://fpf.tools/C.25:4.4) there. For a guarantee across operating modes or choices left to others, cover the entire promised range. If the same readings permit both success and failure, establish the missing relation or use a sufficient result for the whole. For a required share with a known positive total, [bound the failures](https://fpf.tools/C.25:19.3). The share falls short if failures must exceed the allowance. It meets the target if they cannot exceed it. Otherwise narrow the bounds.
-6. **Derive the evaluation operation from the unresolved difference.** Reuse a sufficient result within its conditions. Otherwise look for two arrangements or performances that fit the evidence so far but would require different judgements. Even with the same design, which uses might turn out differently? Trace the difference to the first observation or argument that could distinguish them. If failure could prevent recording, obtain the starting events from a source that would still register them.
+6. **Derive the evaluation operation from the unresolved difference.** Account for any required test or independent assessment. Reuse sufficient results where allowed. For an unresolved question, look for two arrangements or performances that fit the evidence so far but would require different judgements. Even with the same design, which uses might turn out differently? Trace the difference to the first observation or argument that could distinguish them. If failure could prevent recording, obtain the starting events from a source that would still register them.
 
    * For a consequence of the structure, trace the action through it. A walkthrough can reveal an obstruction. If the architecture must exclude an interaction, check whether any permitted configuration enables it, even if no run has used it. For a calculated bound give the derivation and premises. To transfer a model or simulation result to an installation, establish the correspondence the conclusion needs.
    * For actual performance, obtain evidence of that performance. For a comparison, exercise the alternatives under conditions that expose the difference and meet the parity conditions. If the scope of the evidence is doubtful, audit how it was obtained.

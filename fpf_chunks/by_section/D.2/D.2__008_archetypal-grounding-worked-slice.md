@@ -6,12 +6,12 @@ section_id: "D.2:5"
 section_title: "Archetypal Grounding (Worked Slice)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__008_archetypal-grounding-worked-slice.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:5 — Archetypal Grounding (Worked Slice)"
-line_start: 112411
-line_end: 112418
+line_start: 113361
+line_end: 113368
 dependencies:
   - "A.1"
   - "A.15"
@@ -35,5 +35,5 @@ A product team wants to reduce service cost by making a medical device harder to
 
 This is a possible consequence of the restriction, with its likelihood and extent still to be established. The next question is which service restriction, if any, addresses the hazard without imposing avoidable access harm. That question and the connected sides complete the present `D.2` recognition; `D.3` can describe their tension from this account.
 
-If a decision on the restriction follows, compare its expected protective contribution with the access harm to people who depend on local repair. For instance, a proposal that preserves a qualified local service can be compared on both consequences. Use `C.11.DUA` when that comparison calls for an intervention decision. `D.4` addresses who can change the restriction or accept a residual harm. If the commission was to identify the affected sides, the team can already report them and the uncertainty about delayed access.
+If a decision on the restriction follows, compare its expected protective contribution with the possible harm to people who rely on local repair. Consider an alternative that preserves a qualified local service. If the claims conflict, use `D.4` to compare responses and identify who may change the restriction or accept any remaining harm. Use `C.11.DUA` if the contribution, feasibility or burden of a proposed inquiry or protective requirement remains in question. If asked only who could be affected, the team can already report the parties and the uncertainty about delayed access.
 

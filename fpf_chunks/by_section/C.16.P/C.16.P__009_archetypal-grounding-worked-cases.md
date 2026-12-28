@@ -6,12 +6,12 @@ section_id: "C.16.P:7"
 section_title: "Archetypal Grounding - Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.P/C.16.P__009_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
   - "C.16.P:7 — Archetypal Grounding - Worked cases"
-line_start: 66152
-line_end: 66166
+line_start: 67098
+line_end: 67112
 dependencies:
   - "A.17"
   - "A.18"
@@ -33,12 +33,12 @@ keywords:
 
 | Wording | Repair |
 | --- | --- |
-| "This pattern is stronger." | Recover which claim is meant, including any characteristic and scale it uses. If the sentence means pattern-quality evaluation, use `E.21`; if it means relation strength, use `A.6.P`; if the claimed degree has no basis, state the supported narrower gain or leave that degree unresolved. |
+| "This pattern is stronger." | Recover which claim is meant, including any characteristic and scale it uses. If the sentence means pattern-quality evaluation, use `E.21`; if a relation is still unclear, use `A.6.P` before assessing its strength; if the claimed degree has no basis, state the supported narrower gain or leave that degree unresolved. |
 | "Architecture score improved." | Recover whether this is a score on a declared scale, pattern-quality coordinate, grounded architecture adequacy value, selected-structure characteristic value, Q-bundle value, benchmark result, gate threshold, or ordinary comparison. Repair the wording only while the intended comparison remains unclear; use the recovered score construction directly. |
-| "The metric supports launch." | Which launch condition could this measurement settle? Recover what was measured and how, its scale, scoring rule, applicable limit or reference and the remaining launch conditions. To explain an actual launch, check how the measurement was obtained and what part, if any, it played in the decision. |
+| "The metric supports launch." | Which launch condition could the value settle? What was measured, computed or assigned and how? Recover the scale, any scoring rule, the applicable limit or reference and the remaining launch conditions. For an actual launch, establish what part, if any, the result played in the decision. |
 | "The model has robust quality." | Recover robustness perturbation and scale, quality-term or evaluative characterization under `C.16.Q`, Q-bundle under `C.25`, or mathematical-lens use under `C.29`. |
 | "Latent axis explains behavior." | Recover the coordinate, factor, characteristic or local meaning of `axis`. Which behaviours does it separate or help predict, under what comparison? Establish any causal role separately (C.28). Use C.29 where the mathematical representation remains in question. |
-| "The benchmark proves the method is better." | Recover benchmark harness, characteristic space, comparison set, scale, statistical or evidential claim, and decision use. Use the patterns governing the evidence, decision and work claims as needed. |
+| "The benchmark proves the method is better." | Recover the benchmark, conditions of testing, comparison set, characteristic and scale. What does the evidence support? Check any statistical inference and use in a decision. Use the patterns governing the evidence, decision and work claims as needed. |
 
 **Worked comparison.** A report calls a new implementation “stronger.” The receiving question is how typical response time changed across four specified, matched workloads. The agreed summary is the median, here the mean of the two middle ordered times. Response time is elapsed duration on a ratio Scale. The earlier times are 80, 100, 120 and 140 ms. The corresponding new times are 70, 90, 110 and 130 ms. For these four cases, median response time fell from 110 to 100 ms.
 

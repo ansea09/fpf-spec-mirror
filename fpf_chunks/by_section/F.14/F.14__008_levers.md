@@ -6,12 +6,12 @@ section_id: "F.14:7"
 section_title: "Levers"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__008_levers.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:7 — Levers"
-line_start: 148803
-line_end: 148840
+line_start: 149753
+line_end: 149790
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -84,5 +84,5 @@ Time, location, object type, seniority, permission, Method, capability, evidence
 
 #### F.14:7.6 - Stop before a naming-object cascade
 
-A candidate can justify one object without justifying all later objects. Durability alone requires no cell. A stable local sense may need a cell but no NameCard. A durable naming settlement may need a NameCard but no public row. A row may exist without a current publication occurrence. Publication availability creates neither row truth nor governed-value truth. Apply the next gate only when its own use is current.
+A candidate can justify one object without justifying all later objects. Durability alone requires no cell. A stable local sense may need a cell but no NameCard. An F.18 NameCard can record a durable settlement with the exact local meaning stated directly and no public row. A row may exist without a current publication occurrence. Publication availability creates neither row truth nor governed-value truth. Apply the next gate only when its own use is current.
 

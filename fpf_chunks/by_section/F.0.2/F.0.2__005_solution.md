@@ -6,12 +6,12 @@ section_id: "F.0.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:4 — Solution"
-line_start: 143267
-line_end: 143341
+line_start: 144217
+line_end: 144291
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -61,7 +61,7 @@ A rule applying separately to each part, a conclusion that carries from one scal
 
 | Source situation | How to use the source | Boundary |
 | --- | --- | --- |
-| An admitted maintained synthesis already integrates a field | Recover every occurrence that can change the receiving question. Follow its cited sources where a load-bearing distinction or limit depends on them, and compare current alternatives that could change the answer. | The synthesis is a valuable conceptual map, not independent confirmation of its own integrated claims. |
+| An admitted maintained synthesis already integrates a field | Recover each passage that could change the question, the answer or its grounds. Follow its cited sources where a load-bearing distinction or limit depends on them, and compare current alternatives that could change the answer. | The synthesis is a valuable conceptual map, not independent confirmation of its own integrated claims. |
 | Several independent sources answer the question | Give each source an explicit role: proposed contribution, rival explanation, counterexample, boundary, evidence limit, or current alternative. | A reading list or source count does not establish coverage or relevance. |
 | An identified `G.2` pack already exists | Reuse its identified source claims, editions, alignment records, and provenance when they answer the bounded question. | Pack conformance, a fusion record, or a coverage measure does not establish the receiving-framework claim. |
 | An earlier DPF supplies a lesson | Separate direct FPF reuse and a bounded proposal to improve FPF from the field knowledge, method or local decision that belongs in the receiving DPF. | Precedent does not create ecosystem law or prescribe package shape. |

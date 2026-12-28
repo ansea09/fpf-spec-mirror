@@ -6,12 +6,12 @@ section_id: "C.43.EX:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:12 — Relations"
-line_start: 109763
-line_end: 109768
+line_start: 110713
+line_end: 110718
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

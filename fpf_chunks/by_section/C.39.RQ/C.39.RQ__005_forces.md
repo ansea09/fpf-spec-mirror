@@ -6,12 +6,12 @@ section_id: "C.39.RQ:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__005_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:3 — Forces"
-line_start: 100463
-line_end: 100473
+line_start: 101413
+line_end: 101423
 dependencies:
   - "A.3.1"
   - "C.11"

@@ -6,12 +6,12 @@ section_id: "E.1:4"
 section_title: "Solution — Shared Grounds and Reusable Methods"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.1/E.1__005_solution-shared-grounds-and-reusable-methods.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.1 — Vision & Mission"
   - "E.1:4 — Solution — Shared Grounds and Reusable Methods"
-line_start: 113802
-line_end: 113825
+line_start: 114752
+line_end: 114775
 dependencies:
   - "E.2"
 keywords:
@@ -45,7 +45,7 @@ FPF expresses these shared grounds and reusable contributions through:
 
 Start with one affected use of a proposed rule or artifact. For a claim across uses, apply E.2 §4 to the other uses and the grounds they share.
 
-1. Identify whose work the proposal would change, the decision or action at issue, and the failure it addresses. If the intended benefit is a capability, say who could then do what, with which support.
+1. Identify whose work the proposal would change, the finding, decision or action at issue, and the failure it addresses. If the intended benefit is a capability, say who could then do what, with which support.
 2. For a normative rule, name at least one core invariant and explain the rule's contribution in that use. A copied invariant label is insufficient; if the contribution is unresolved, retain the proposal and return the missing argument or case before treating it as charter-conformant.
 3. State the artifact's intended measurable benefit, its comparison basis and how it could be checked, or the reason a benefit statement is inapplicable. Distinguish an aim or supported prediction from an observed result. Withdraw an unsupported outcome claim or obtain the evidence needed by that claim; do not substitute conformance for benefit.
 4. Apply only the additional feasibility and lexical conditions that the claim activates. State any remaining gap and the next useful action. A changed benefit basis or invariant argument reopens the affected claim, not unrelated conclusions.

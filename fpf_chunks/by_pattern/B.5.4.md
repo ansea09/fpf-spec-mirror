@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.4.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
-line_start: 56255
-line_end: 56381
+line_start: 57201
+line_end: 57327
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -29,9 +29,9 @@ keywords:
 
 ### B.5.4:1 - Problem frame
 
-**Use this when** you understand a concept's explanation but cannot connect it to an unfamiliar situation. You need to interpret what is happening before you can explain it, construct a model or choose the next observation.
+**Use this when** you understand a concept but cannot yet find its participants and relations in a situation, or need to choose among familiar concepts.
 
-Begin with the question this interpretation should help answer. Identify what you can point to or describe, recover the relations a candidate concept requires, and construct their correspondence in this case. The first useful result is an interpretation with a consequence that guides the next action.
+Begin with the question this interpretation should help answer. Identify what you can point to or describe, recover the relations a candidate concept requires, and construct their correspondence in this case. What does that interpretation let you explain, predict or do?
 
 This requires an accessible domain account and enough background to understand it. If the concept is unfamiliar, obtain that explanation first. If the interpretation is settled and only a calculation remains, use the calculation Method.
 
@@ -59,7 +59,7 @@ The missing contribution is the passage from the encountered situation to a usab
 5. **Derive and examine a consequence.** Work out what should follow in this situation and compare it with relevant available observations or constraints. When an unresolved correspondence or condition can change the needed answer, examine it through a variation, counterexample or feasible trial, or retain it as unresolved. Where competing interpretations support the same sufficient action, keep that bounded answer.
 6. **Return to the question.** Give the explanation, construction, action or next observation supported. When a consequence fails, revisit the object boundary, relation, condition, representation or candidate concept that produced it. Identify the missing domain contribution if the available account cannot resolve the question.
 
-An interpretation and a next action can suffice. For later revision, find different grounds for the same relation. Which permitted change would remove it under one account and leave it under another? Retain what distinguishes those grounds. If the relation holds exactly while at least one of its causes remains and up to `k` named causes can be removed together with no other effects, keep the set of causes up to size `k`. Above that size the relation survives every allowed removal. For two distinct sets of size at most `k`, removing the smaller set, or either in a tie, distinguishes them ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). This assumes all those removals are available.
+If the interpretation settles the question, you can stop there. For later revision, find different grounds for the same relation. Which permitted change would remove it under one account and leave it under another? Retain what distinguishes those grounds. If the relation holds exactly while at least one of its causes remains and up to `k` named causes can be removed together with no other effects, keep the set of causes up to size `k`. Above that size the relation survives every allowed removal. For two distinct sets of size at most `k`, removing the smaller set, or either in a tie, distinguishes them ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). This assumes all those removals are available.
 
 Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
 
@@ -71,7 +71,7 @@ You want to reduce the reflected glare in a photograph of water using a polarizi
 
 For unpolarized illumination of a smooth dielectric interface at Brewster incidence, reflected light is polarized perpendicular to that plane. To minimize the reflection from that patch, turn the camera filter’s pass axis perpendicular to the reflected polarization. This is the domain relation supplied by [Feynman, I.33, §33-4](https://www.feynmanlectures.caltech.edu/I_33.html#Ch33-S4).
 
-The interpretation tells you what to adjust. Moving the viewpoint changes incidence; ripples change local normals, so a single planar sketch may need several patches. Inspect a changed view and determine whether the proposed adjustment follows.
+The interpretation tells you what to adjust. A changed viewing direction can change the angle of incidence. Ripples change local normals, so a single planar sketch may need several patches. Inspect a changed view and determine whether the proposed adjustment follows.
 
 #### B.5.4:5.2 - Recognize a conflict relation before colouring a graph
 
@@ -124,7 +124,7 @@ In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources 
 
 Here the reader understands a concept but cannot yet use it. Steps 3–4 start from the places in its relation. Fill them with participants from the situation, recover what makes the relation hold and check what is lost by keeping only that relation. In §5.2 this exposes both the causes of the edges and the joint restriction an empty graph would miss.
 
-This takes extra work for each participant in the relation, using the same data. With the correspondence in hand, return to the calculation. When no usable relation has been selected, B.5 retains the wider search. Comparative learning speed and transfer remain empirical questions.
+Checking each participant takes work even when the data are available. Once the correspondence is clear, return to the original task. If none of the available relations fits, B.5 supports a wider search. Comparative learning speed and transfer remain empirical questions.
 
 [Sirnoorkar, Bergeron and Laverty (2023), §III](https://journals.aps.org/prper/pdf/10.1103/PhysRevPhysEducRes.19.010118) supplies the target-to-representation, internal-reasoning and interpretation-back account used in steps 4–6. Its discussion of problem assessment, model construction and interpretation makes the broader modeling route an alternative. The adaptation here unfolds the target-to-representation work from the relations in an understood concept.
 

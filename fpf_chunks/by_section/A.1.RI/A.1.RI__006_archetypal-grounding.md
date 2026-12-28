@@ -6,12 +6,12 @@ section_id: "A.1.RI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:5 — Archetypal Grounding"
-line_start: 3563
-line_end: 3603
+line_start: 3572
+line_end: 3612
 dependencies:
   - "A.1"
   - "A.3.3.PI"
@@ -59,9 +59,9 @@ Now increase the displacement limit to 3 cm. This admits A-S. Changing the propo
 
 #### A.1.RI:5.3 - Separate a process run from a reused number
 
-An operator wants to compare resource use in two reports carrying the same process number. The object of interest is one process run. Both reports concern the same machine boot and PID naming scope; their fields are assumed to describe the indicated process consistently.
+An operator wants to compare resource use in two reports carrying the same process number. The object of interest is one process run. Both reports concern the same machine boot and PID naming scope. Assume reliable reports and a fixed start time for each run. Do the two observers measure time from the same origin in the same units (§4.1)?
 
-The first report gives start time 1,000 ticks after boot; the second gives 2,400 ticks. Linux exposes such a start-time field in `/proc/pid/stat`. The changed start time excludes continuation of the earlier run, despite the repeated number. Keep the two runs' resource totals separate; subtracting the earlier total from the later one would not measure one run's interval use.
+The reports give start times of 1,000 and 2,400 ticks after boot. On Linux the value in `/proc/pid/stat` can depend on the reader’s time namespace. At 100 ticks per second a 14-second difference between clock offsets could account for the entire gap. Until the clocks are related, the gap alone cannot rule out one run. Suppose instead that both observers use the same clock and tick rate. The different start times exclude continuation of the earlier run. Keep the two runs’ resource totals separate. Subtracting them would give no measure of interval use by one run.
 
 If the reports contain only the number and executable name, they can fit either continuation or termination followed by reuse. An available lifecycle event may distinguish them. For ongoing supervision, a retained process reference such as a Linux PID file descriptor can make a fresh number-based inference unnecessary.
 

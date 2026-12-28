@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.1.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.1 — Coordinate Development States: Explore → Shape → Evidence → Operate"
-line_start: 55316
-line_end: 55384
+line_start: 56262
+line_end: 56330
 dependencies:
   - "B.3.3"
   - "B.4"
@@ -35,11 +35,11 @@ How can a project coordinate concept development and operational readiness witho
 
 ### B.5.1:3 - **Solution**
 
-Use the four development states to name the current focus for the episteme or system under development. For an intended transition, identify the design, evidence and operational conditions that need to hold. The Canonical Reasoning Cycle (B.5) can supply the reasoning contributions; the state names do not prescribe an assurance ladder.
+Identify the episteme or system and configuration in question. Which activity in the table describes the project’s present focus for it? A service can be in operation while the team shapes its replacement. For an intended transition, identify the design, evidence and operational conditions that need to hold. The Canonical Reasoning Cycle (B.5) can supply the reasoning contributions; the state names do not prescribe an assurance ladder.
 
 Start with the project decision. For a report on actual use, obtain evidence of operation during the period. A current state record can suffice when its meaning establishes that use. For a proposed transition, identify the configuration and the conditions it must sustain. Reuse a qualification that covers this arrangement.
 
-Where the available results concern the parts, follow each part to the others it relies on. Which demands can coincide? Compare what they require together with what the shared means can supply under those same conditions ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). A single permitted combination beyond the limit defeats a guarantee for the range. Adding separate peaks can overstate the need if they cannot coincide. Return a predicted shortfall while the configuration or commitments can still change.
+Where the available results concern the parts, follow each part to the others it relies on. Which demands can coincide? Compare what they require together with what the shared means can supply under those same conditions ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). One permitted combination beyond capacity defeats a promise to serve every such combination. For a promised service rate, check that rate over the specified cases and any individual guarantees. Adding separate peaks can overstate the need if they cannot coincide. Return a predicted shortfall while the configuration or commitments can still change.
 
 **The Four Development States:**
 
@@ -54,7 +54,7 @@ B.3.3 governs any assurance conclusion about the claim and receiving use. Retain
 
 > **For Managers: Aligning States with Your Project Plan**
 >
-> Work back from the intended start of operation. When must the evidence be available for the last decision it could change? Which design choices would make it impossible to obtain that evidence in time? Report those consequences during planning. A supported answer can settle another decision even while the project is still exploring designs.
+> Work back from the intended start of operation. Which decisions and checks require the evidence? When must each recipient be able to use it? Which design choices would prevent obtaining, retaining or delivering it in time? Report those consequences during planning. A supported answer can settle another decision even while the project is still exploring designs.
 
 **Worked case.** A service team completes B.5.2's latency-spike inquiry with a qualified backup-interaction conjecture and live rivals. The possible causal probe is unavailable, so the explanatory result remains limited. An existing operational qualification supports a permitted diversion to a spare instance for this traffic and interval. The team can use that basis for the diversion without declaring the explanation validated or advancing a new design through Evidence.
 
@@ -66,7 +66,7 @@ Two live services may each qualify to divert to the same spare. If traffic rates
 
 * **CC-B5.1.1 (State Explicitness):** A state-bearing `U.Episteme` or `U.System` coordinated through this development model **MUST** be tagged with its current state from {Exploration, Shaping, Evidence, Operation}. Identify the subject and configuration. A separate bounded result need not be given that subject's state.
 * **CC-B5.1.2 (Sequential Progression):** When advancing the development subject through this cycle, the project **SHALL** follow the state sequence. A departure **MUST** be justified against the intended transition's prerequisites; it cannot waive binding proof, validation or operational conditions. Completing or using a sufficient bounded result without advancing the development subject is not a skipped state and needs no skip justification.
-* **CC-B5.1.3 (Reasoning Cycle Alignment):** A transition **MUST** have the reasoning contributions and results needed by its project and domain conditions. Before a hypothesis-led test, derive the consequences needed to interpret it. Reuse prior reasoning or evidence when it meets those conditions; repeat a phase only for an unresolved need. Phase completion alone **SHALL NOT** confer an assurance level or operational permission.
+* **CC-B5.1.3 (Reasoning Cycle Alignment):** A transition **MUST** have the reasoning contributions and results needed by its project and domain conditions. Before a hypothesis-led test, derive the consequences needed to interpret it. Reuse prior reasoning or evidence where it meets those conditions. Carry out any required repeat. Otherwise repeat a phase only for an unresolved need. Phase completion alone **SHALL NOT** confer an assurance level or operational permission.
 
 ### B.5.1:5 - **Consequences**
 

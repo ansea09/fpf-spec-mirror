@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.21.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
-line_start: 44254
-line_end: 44564
+line_start: 45115
+line_end: 45425
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -177,7 +177,7 @@ Recover each required check from the profile, including every separately require
 - `notRun` never becomes `abstain` or `pass`.
 - `unknown` and `error` remain visible before their explicit profile mapping.
 - a failed A.20 result can prevent passage but cannot make freshness, channel, role-fit, regulatory, crossing, or another independent check inapplicable.
-- evaluation work may defer an expensive check after a blocking result, but the deferred required check remains `notRun` in the result.
+- after a blocking result, defer a required check only if the evaluation rules permit it. Keep the check in the required set as `notRun` until performed. Can it still be completed and reported in time (§4.6)?
 
 If a profile deliberately accepts known uncertainty, its mapping rule names the checked subject, tolerated uncertainty, permitted bounded action, consequence, and expiry or recheck condition. A generic neutral fold is insufficient.
 

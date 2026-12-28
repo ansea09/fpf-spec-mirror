@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.IE.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
-line_start: 77032
-line_end: 77292
+line_start: 77982
+line_end: 78242
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"
@@ -30,7 +30,7 @@ keywords:
 
 Use this when **how you intervene affects what you or someone else can establish later**. Can you put things right in time and still find out what went wrong? Sometimes the only chance to observe a difference comes during the intervention itself.
 
-**What would I still be able to tell if I did this?** Try two possible courses of events that give different answers to the later question. If both would leave the same evidence, look for a different way to intervene, a change in the order of the work or an observation you can keep.
+**What would I still be able to tell if I did this?** For a definite answer, could two courses requiring different conclusions leave the same evidence? Where several answers would do, check for one acceptable across all the courses that look alike (§4.3). If the evidence could leave no adequate answer, look for a different way to intervene, a change in the order of the work or an observation you can keep.
 
 Use an existing arrangement if it meets both needs. Otherwise you can finish with a way to do the work and a way to answer the question afterwards, together with the conditions both rely on. If no available arrangement will do, show which choices conflict and what would have to change while someone can still change it.
 
@@ -56,7 +56,7 @@ Start with the effect you need and when you need it. Which conditions must hold 
 
 **What will I want to know afterwards?** Suppose the intervention works. What might you do differently next time if you knew why it was needed or what made it work? What if it fails? Include any question you still need to answer even if it makes no difference to the immediate action. If someone else will investigate, find out which distinctions matter to them. For each answer, [construct a way it could be true](https://fpf.tools/C.28.CM:4.3) that fits what you already know. If the existing evidence suffices, check that it will remain available with its meaning intact.
 
-Do you need to recover a past state, establish what someone did or explain why the outcome changed? To establish what someone **would have done** without help, justify how your observations bear on that alternative. Even the prospect of help may have changed the work. Use an existing observation where permitted. If waiting would delay help beyond the time it is due, give the help and leave open what you cannot establish.
+Do you need to recover a past state, establish what someone did or explain why the outcome changed? To establish what someone **would have done** without help, justify how your observations bear on that alternative. Even the prospect of help may have changed the work. Use an existing observation where permitted. If waiting would make help late, could another way of acting or keeping evidence meet both duties (§4.2)? If they conflict, use §4.6. Give the help that remains due and say what you cannot establish.
 
 How much must you establish, and by when? Can you establish the order of events, the opportunity to act, the action taken or its effect? For each required conclusion, identify what would warrant it. If the requirement is to compare interventions, name both and what evidence the comparison needs ([C.28.CM §4.6.2](https://fpf.tools/C.28.CM:4.6.2)). Establishing that one event preceded another leaves the question of its effect open (§5.2).
 
@@ -111,7 +111,7 @@ Try taking one instruction from each group they could reach next. Can the invest
 
 Continue back to the start. Combine the instructions across all possible initial groups in the same way. Each combination shows how to proceed: the person can recognize which choice to make after waiting, and the investigator can follow the combined instruction. Conversely, a successful rule must specify an intervention now, finish without intervening where allowed, or provide a continuation for every observation possible after waiting. All those continuations must enable a single investigator to answer. This is why keeping only one successful continuation for each observation can lose the solution. For a choice that remains possible for the person acting but loses the answer for the investigator, see §5.2.
 
-**When is it enough to remember that a continuation exists?** Suppose the investigator can tell whether anyone intervened and, if so, how and when. In either case they can recover the initial information of the person acting, what that person observed and when, up to the intervention or, if none took place, through the end. Then different branches will be distinguishable, so the instructions from them cannot conflict. Keep a group if acting now or finishing without intervention meets both duties there, or if waiting is permissible and every group reachable next has passed. Each possible start must pass. If the investigator cannot recover a branch, compare the actual instructions again before relying on this simplification.
+**When is it enough to remember that a continuation exists?** Suppose the investigator can tell whether anyone intervened and, if so, how and when. In either case they can recover the initial information of the person acting, what that person observed and when, up to the intervention or, if none took place, through the end. Then different branches will be distinguishable, so the instructions from them cannot conflict. Keep a group if acting now or finishing without intervention meets both duties there, or if waiting is permissible and every group reachable next has passed. Each possible start must pass. To carry out the plan, keep or recover a successful choice at each opportunity. If the investigator cannot recover a branch, compare the actual instructions again before relying on this simplification.
 
 If two branches become indistinguishable through forgetting or a handover, the next choice must work for both. Return to the complete proposals in §4.3. For [trials and a report you can design](https://fpf.tools/MMP.16:4.5.1), you can also work back from the instructions the recipient could follow. Here the intervention itself can leave the only evidence available.
 
@@ -238,7 +238,7 @@ People who design a repair often have access to both the original indications an
 
 * Which intervention is due, what must the investigator establish, and by when? Which assumptions about the undisturbed course matter?
 * Can the participants recognize when to act and carry out the same plan through every promised contingency?
-* Could courses requiring different answers still give the investigator the same evidence, including all the choices left open? What would observers learn who have different rights of access?
+* With all the choices left open, can the investigator give one adequate answer across every course that leaves the same evidence? What would observers learn who have different rights of access?
 * What evidence supports the assumed effects of intervening, observing and waiting? What did the participants actually obtain, and which conclusion still has grounds?
 
 ### C.28.IE:8 - Common Anti-Patterns and How to Avoid Them

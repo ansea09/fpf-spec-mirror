@@ -6,12 +6,12 @@ section_id: "C.3.A:1"
 section_title: "Purpose and audience"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__002_purpose-and-audience.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:1 — Purpose and audience"
-line_start: 62342
-line_end: 62347
+line_start: 63288
+line_end: 63293
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.3.A:1 - Purpose and audience
 
-Use §4.1 for a claim about a whole kind, §4.2 for an application to one candidate, §4.3 for connecting producers and consumers, §4.4 for a tailored use, §4.5 for combining support and §4.6 for reuse across contexts. Annexes A–C apply these to regulation, evidence, state transitions and actual work.
+Use §4.1 for a claim about a whole kind, §4.2 for an application to one candidate, §4.3 for connecting producers and consumers, §4.4 for a tailored use, §4.5 for combining independent support (for coverage with shared premises see A.2.6 §7.3) and §4.6 for reuse across contexts. Annexes A–C apply these to regulation, evidence, state transitions and actual work.
 
 When the receiving rule already makes the checks and disposition clear, apply it directly. No macro notation is required.
 

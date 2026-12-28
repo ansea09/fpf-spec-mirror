@@ -6,12 +6,12 @@ section_id: "F.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:4 — Solution"
-line_start: 144862
-line_end: 144937
+line_start: 145812
+line_end: 145887
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -87,7 +87,7 @@ These are claims or references in an episteme. They are not `SlotSpec` declarati
 | Conditional neighboring references | Add neighboring references for assignment state, capability, Method, naming, and Bridges only when the receiving use depends on them. |
 | Non-inference boundary | Keep description, classification, assignment and other neighboring claims separate; state an explicit contrast when it prevents a plausible mistake in the current use. |
 
-A description can suffice for recognition. For classification check the candidate and situation against the applicable `KindSignature`. If either lies outside its scope, return `not-applicable`. With a defined criterion, settle whatever the evidence warrants. One failed necessary condition rules out membership. Missing facts leave a result unknown only when they can change it (C.3). For an appointment before performance, check the qualifications the appointment actually requires.
+A description can suffice for recognition. For classification check the candidate and situation against the applicable `KindSignature`. Return `not-applicable` for a candidate outside the declared domain or a situation outside the declared applicability. If applicability is unresolved, withhold judgement (C.3.2 §6). Apply the criterion only to an admissible case. One failed necessary condition rules out membership. Missing facts leave a result unknown only when they can change it (C.3). For an appointment before performance, check the qualifications the appointment actually requires.
 
 #### F.4:4.2 - Description versus Neighboring Values
 
@@ -100,8 +100,8 @@ A description can suffice for recognition. For classification check the candidat
 | Which Method, MethodDescription, WorkPlan, or Work occurrence is current? | A.3, A.15, A.15.1, and A.15.2 |
 | Which substitution, incompatibility, qualification, bundle, or other relation among kinds obtains? | A.2.7 |
 | What durable name should the kind or description have? | F.18 and F.5 |
-| How are two exact local kinds related? | C.3.3, only when its predicate obtains |
-| How are two exact source-local senses related? | F.9 between exact F.17 `SchemeSenseCell` values, only when its predicate obtains |
+| Can a claim about one kind serve a purpose stated in terms of another? | C.3.3 to test a directional correspondence between distinct kinds |
+| How are two exact source-local senses related? | F.9 to test the proposed relation between exact F.17 `SchemeSenseCell` values with distinct meanings |
 | How is an episteme used in evidence, source, requirement, status, publication, or assurance claims? | The exact direct relation |
 | Which relation position admits which filler kind? | A.6.5 and A.6.RSIR |
 
@@ -116,8 +116,8 @@ Write a description in this order:
 1. Name the described local system-role kind and state its candidate domain, operative membership distinction, one useful member/non-member boundary, and continuity rule. Record source or practice provenance only when it helps the reader locate or compare the definition.
 2. Name the current `KindSignature` edition and effective reference scheme.
 3. Give one short recognition paragraph, including the broad A.1 system range when a cold reader could narrow it incorrectly.
-4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? Apply them to the system named in the question. When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Restore it if a member could be excluded, a non-member admitted or a required judgement left open. Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
+4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? If asked about a particular system, check applicability and apply the conditions to that system (§4.1). When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Restore it if a member could be excluded, a non-member admitted or a required judgement left open. Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
 5. State an explicit boundary when the current use could otherwise confuse the description with classification, assignment, capability, Method, Work or another neighboring claim.
 6. Add neighboring references only when the receiving use depends on them.
-7. Use F.18 for a durable public name. Use C.3.3 only when the receiving claim concerns an obtaining relation between exact local kinds; use F.9 only when the receiving claim relates distinct F.17 local-sense cells.
+7. Use F.18 for a durable public name. Use C.3.3 to test a proposed correspondence between distinct kinds and F.9 for a proposed relation between distinct local meanings.
 

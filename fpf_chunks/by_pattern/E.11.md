@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
-line_start: 125697
-line_end: 126524
+line_start: 126647
+line_end: 127474
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -68,7 +68,7 @@ Attempts to help can create a second problem. Public guidance becomes a numbered
 | --- | --- |
 | Project recognizability | Public entry starts from situations engineers recognize, not internal pattern topology. |
 | First value before apparatus | The first useful result or blocker appears before schemas, PatternIDs, quality vocabulary, or exact reliance fields. |
-| Technical precision | The direct pattern, result kind, identity or obtaining basis, and neighboring boundary remain recoverable when they change the choice; ordinary wording need not expose every exact field. |
+| Technical precision | The direct pattern, result kind, identity or obtaining basis, and neighboring boundary remain recoverable when they affect the reader’s choice or the conclusion they need to justify. Ordinary wording need not expose every field. |
 | Low burden | A newcomer should not fill forms or fabricate project values before seeing what the direct pattern can do. |
 | Bounded search | Several entries may remain plausible, so comparison needs a stop and a recoverable wrong-turn return rather than one perfect first guess. |
 | Durable reliance | Only a named later review, replay, audit, automation, or costly decision justifies addressable comparison history. |
@@ -155,7 +155,7 @@ Before selecting a card, compare the proposed entry with the same truthful conte
 
 Decide what readers need to recover, with what aids and after what delay. Seeing the answer on the first attempt can teach it for the second. Use comparable unfamiliar tasks, or compare readers whose prior preparation and assignment to conditions allow the mnemonic's effect to be distinguished. Faster initial learning, a correct first choice and successful return after an interruption answer different questions. One reader can show the route that reader took. A claim about repeated use across the intended audience needs grounds covering those readers and tasks.
 
-Select a card only when, without the repeatable formula, the reader is materially more likely to lose a choice-changing question, intermediate result, check, branch, or return, and repeating the mantra restores that reasoning.
+Select a card only when, without the repeatable formula, the reader is materially more likely to lose a question, intermediate result, check, branch or return needed for a sound conclusion or choice, and repeating the mantra restores that reasoning.
 
 Immediate recognition, repeated exposure, fluent recitation, pattern count, heading depth, an existing label, a quota, or a wish to avoid validation is not evidence.
 
@@ -223,7 +223,7 @@ Use `demonstrativeSliceRef` only when the example independently passes A.22.CGUS
 
 ##### E.11:4.1.1 - Cold-reader recognition and grounded public value
 
-Read the public entry as someone in its intended practice who has the stated prerequisites and has never used this route. For an entry to an engineering decision this might be a practising engineer or an assisting agent. The heading and opening sentence should let the recipient recognize their own question. The next sentence should identify an attainable result or blocker and the distinction that changes the next action. Introduce PatternIDs, FPF kind names and assurance fields where the reader needs them.
+Read the public entry as someone in its intended practice who has the stated prerequisites and has never used this route. For an entry to an engineering decision this might be a practising engineer or an assisting agent. The heading and opening sentence should let the recipient recognize their own question. The next sentence should identify an attainable result or blocker and the distinction that changes what the reader can conclude or do next. Introduce PatternIDs, FPF kind names and assurance fields where the reader needs them.
 
 A public value claim is grounded when the reader can recover the project need, first useful result or blocker, why one direct pattern can help, and the ordinary boundary. Add the exact potential-result kind, identity or obtaining basis, result-relative object, or conditional receiver only when omitting it would change the truth, the starting choice, the stop, or a named later reliance. The entry may stay readable prose; the reader never has to fill a card before opening the direct pattern.
 
@@ -578,7 +578,7 @@ For publication, expand an ambiguity only when compact guidance cannot resolve i
 
 You can remove every clue to forming a query without changing what it retrieves. You can also find a useful passage without typing a word. Start with the reader’s work **before the query**. If noticing a need is part of the job, start before anyone points it out (B.5.PI:4.1).
 
-Before watching the search, decide from the work what a useful passage must let the reader distinguish. Where confusion matters, identify a plausible neighbour and the difference that would favour it. Keep that judgement out of the prompt. Preserve the reader’s actual materials, language, preparation, tools and ordinary help. Set a limit on effort, including help and false starts. Even asking someone to record a search can suggest starting one. Prefer an existing account of the work when it shows those choices. Keep the edition and what the interface can expose identifiable. For an unfamiliar task use material independent of the examples and queries used to tune the entry.
+Before watching the search, decide from the work what a useful passage must let the reader distinguish. Where confusion matters, identify a plausible neighbour and the difference that would favour it. Keep that judgement out of the prompt. Preserve the reader’s actual materials, language, preparation, tools and ordinary help. Set a limit on effort, including help and false starts. Even asking someone to record a search can suggest starting one. Prefer an existing account of the work when it shows those choices. Keep the edition and what the reader could open. For a query, keep the words as entered and the search settings. A supplied query tests retrieval. To study discovery, observe how readers choose their own words or find a route without a query. For an unfamiliar task use material independent of the examples and queries used to tune the entry.
 
 **1. Can the reader get and use the recommended search method?** From the ordinary starting place, how would someone meet the advice before needing the words it helps them find (A.15.11:4.3)? In this Library the README question “What if I don’t know what to search for?” leads to *Choose what to read* in *Using FPF Library* and to E.11.FIND, *Find a Pattern for Your Work*. F.1:4.4 helps locate the sources. Look separately for the encounter and the work the advice enables. Can readers turn the difficulty into a first move, tell when a hit answers a neighbouring question, change course for a reason or justify stopping? Match the choices to what the advice supplies.
 
@@ -683,7 +683,7 @@ If the material already contains an atomic boundary claim, open `A.6.B` or `A.6.
 
 A reader says, “The API or contract-language description says X.” First distinguish recognizing the encountered description from unpacking what its sentence claims. A description can mix an admissibility gate, duty, evidence claim, action invitation and access note; its familiar label does not settle any of them.
 
-If the unresolved question is “what description is this?”, open `A.6.RSIG`. When recognition is sufficient and the sentence mixes boundary claims, open the `Solution` of `A.6.B` or `A.6.C` to recover atomic L/A/D/E-classified claims under `A.6`. Use `A.6.P` if relation wording hides participants or predicate, `C.16.Q` if quality wording hides its characteristic and scale, and `A.6.A` if an action invitation is the actual subject.
+If the unresolved question is “what description is this?”, open `A.6.RSIG`. When recognition is sufficient and the sentence mixes boundary claims, open the `Solution` of `A.6.B` or `A.6.C` to recover atomic L/A/D/E-classified claims under `A.6`. Use `A.6.P` if relation wording hides participants or predicate, `C.16.P` for a hidden characteristic or scale, `C.16.Q` if the wording leaves unclear what is judged or in what sense, and `A.6.A` if an action invitation is the actual subject.
 
 An already accepted engineering account may instead need reader-facing publication under `E.17`; `E.17.0` answers view recognition, and `E.24.PUB` answers publication occurrence, form or carrier. Stop when the direct boundary-claim body is opened or the Claim Register or atomic claim set is ready for the next governing use. Return to description recognition if its defining episteme is still unclear. One API sentence supplies neither a complete Contract Bundle nor proof of downstream effect, performed action, quality or evidence.
 
@@ -701,7 +701,7 @@ Use [C.40 to generate variants](https://fpf.tools/C.40:4.1). Use C.18 to [record
 
 Use `G.5-6 DeclareSetResult` when already identified members and a current choice, pool treatment or other inclusion basis need a selector-facing set declaration. `G.5-3 Select` applies when selection among its admitted Method or generator candidates is itself needed. `E.24.PUB` separately makes a declared result available.
 
-For one local choice use C.11. For a tool call, call plan or checkpoint return after the action is fixed use C.24. If the first choice is still unclear, apply §4.6.2. Could another plausible entry still change the choice? A short list can leave that question open. For a recommendation or coordination across remaining methods use E.11.PUR.
+For one local choice use C.11. For a plan of tool or service calls or a checkpoint return after the action is fixed use C.24. To use a selected tool and apply its answer, see SYSE.42. If the first choice is still unclear, apply §4.6.2. Could another plausible entry still change the choice? A short list can leave that question open. For a recommendation or coordination across remaining methods use E.11.PUR.
 
 
 
@@ -729,9 +729,9 @@ Stop when the same-entity rewrite body is opened or an explanation-facing render
 
 A team says, “Adding review capacity for two sprints will double backlog reduction rate.” Inspect what the claim will be used to support. Ordinary prose, a snapshot, a measured rate and an intervention-sensitive temporal claim need different first results. Speed or rhythm wording alone does not select `C.27`.
 
-Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` when the temporal claim changes admissible action because effort, window, resistance or cost, basis and reopening conditions matter. Its local `Dyn2TemporalClaimAdequacyCard`, or a boundary-crossing `Dyn2TemporalClaimProfile`, states that temporal-use question; it is not benchmark or causal proof.
+Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
 
-Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle only when differently typed contributors jointly determine the claim; `C.26.3` for viability diagnosis and selected boundary regulation.
+Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle where the claim or its required grounds depend on several contributors together; `C.26.3` for viability diagnosis and selected boundary regulation.
 
 `C.24` addresses call planning for an already fixed action. A relied-on causal effect belongs to `C.28`, not to the fact that the rate changed.
 

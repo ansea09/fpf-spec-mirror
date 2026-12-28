@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
-line_start: 139583
-line_end: 140236
+line_start: 140533
+line_end: 141186
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -66,7 +66,7 @@ The loop also fails when an ordinal value becomes a work target. `5` is an assig
 
 Below-floor values return a repair proposal or intended-work claim; they do not establish that Work occurred.
 
-Above-floor improvement becomes a selected proposal when chosen under the applicable selection rule, but the target is a substantive content improvement: stronger positive action guidance, worked slice, case and countercase coverage, source-currentness carry-through, mature-content discharge, relation cleanup, deletion of displaced apparatus, split of overloaded content, or another named content gain. `Stay at 4` or `no proposal` is admissible only after a by-value search finds no non-dominated content improvement worth its cost under protected qualities. Selection does not perform the Work or bring about the Transformation. Each occurrence needs its own grounds.
+Above-floor improvement becomes a selected proposal when chosen under the applicable selection rule, but the target is a substantive content improvement: stronger positive action guidance, worked slice, case and countercase coverage, source-currentness carry-through, mature-content discharge, relation cleanup, deletion of displaced apparatus, split of overloaded content, or another named content gain. When the commission includes improvement beyond the floor, report `stay at 4` or `no proposal` only after searching the content and finding no non-dominated improvement worth its cost under the protected qualities. Reaching a commissioned floor alone makes no such claim (§4.3). Selection does not perform the Work or bring about the Transformation. Each occurrence needs its own grounds.
 
 A below-floor value, finding, improvement aim, or repeated-evaluation need is not by itself an actual Problem. If one improvement use relies on an actual Problem, cite one current C.22.PFR `ProblematicForRelation` occurrence with its actual-condition and criterion-applicability participants and its maximal continuous adverse-episode identity. Evaluation Work, result epistemes, evidence, and loop records may support a claim about that occurrence; they neither create nor split it.
 
@@ -383,11 +383,11 @@ For a structured use, the complete result of the selected evaluation belongs to 
 
 **What is complete?** Check the floor and any further commissioned improvement against their own criteria. For an assignment limited to meeting the floor, stop there if the protected qualities hold. For continued improvement, compare the feasible alternatives under the current use, evidence, cost and risk. Stop that search when none offers a worthwhile gain under the protected trade-offs. Give the grounds and scope of the comparison. A change that only makes a score easier to defend can harm use or increase cost. Rejecting it leaves other possibilities open. If the work must end with a requirement unmet, state what remains and decide the fate of the object.
 
-Continue only when at least one predicted evaluation-result change states a scale-qualified change worth its cost and risk. Use `ExpectedEvaluationResultChange@Context` when the conditional account in §4.2a is needed.
+Choose another improvement pass under the same frame only when at least one predicted evaluation-result change states a scale-qualified change worth its cost and risk. Use `ExpectedEvaluationResultChange@Context` when the conditional account in §4.2a is needed.
 
 If the current method stalls, costs too much or no longer fits, compare a feasible alternative with continuing or stopping. Switch when its expected gain warrants the change, including the cost of switching. Use `holdUntilInformationBasisSufficient` only with non-empty unfilled-position descriptions and the sufficiency condition that would make continuation admissible.
 
-A needed observation can prepare that continuation without itself changing the object under improvement. Identify the unresolved question, how the observation could change the next decision, and what information would be enough. For example, §4.4.1 can return to current-process observation before selecting an intervention. Keep that preparatory result distinct from an improvement pass and from evidence that quality improved.
+A needed observation can prepare that continuation without itself changing the object under improvement. Identify the unresolved question, how the observation could change the finding, the next decision or its grounds, and what information would be enough. Complete any required observation even when the decision is settled. For example, §4.4.1 can return to current-process observation before selecting an intervention. Keep that preparatory result distinct from an improvement pass and from evidence that quality improved.
 
 An all-`5`, all-exceptional, current-front-reaching, or current-front-improving result is neither necessary nor sufficient to stop. Use the practical gain, protected trade-offs and attainable cost in the preceding rule. A stopped loop can reopen when a new use, `Q` component, source anchor, `SoTA` front, comparison set, affordability boundary or worthwhile proposal changes that judgement. If the object still fails its required use and no repair is feasible, choose replacement, withdrawal or another admissible continuation; stopping work does not make that object adequate.
 
@@ -401,11 +401,11 @@ Treat the five decision values as current continuation dispositions, not as Work
 | Improvement Kata for work processes (§4.4.1) | A desired direction is meaningful, the next operating condition can be bounded, and the effective way to reach it needs to be learned from the process. Add coached practice through HCD.9:4.10 when developing the people applying this way is also a goal. |
 | `POOGIFamily` | The evaluation problem is throughput-shaped or constraint-shaped. |
 | `OODAFamily` | Orientation quality and feedback under changing conditions affect the evaluation. |
-| `RalphLikeGeneralAdaptiveFamily` | A broadly capable agent can improve the object through repeated specification, feedback, memory, and verification under `C.19.1` cost and risk discipline. |
+| `RalphLikeGeneralAdaptiveFamily` | A broadly capable agent can improve the object through repeated specification, feedback, memory, and verification within the cost and risk limits (§4.6). |
 | `FixedPerformerObjectVersionUnderImprovementOptimizationFamily` | The performer or harness stays fixed while the object version is edited and re-evaluated. |
 | `NQDQualitySideImprovementFamily` | The evaluation supplies the `Q` side for a declared NQD and OEE comparison and loop changes seek a non-dominated change in evaluated `Q` coordinates. |
 | `SoTAReachAndMaintainFamily` | Reaching or maintaining an externally assigned front depends on composing several accepted source or practice anchors. |
-| `SpecializedObjectFamilyCycle` | A specialized method family fits a declared characteristic space and is BLP-compatible. |
+| `SpecializedObjectFamilyCycle` | A specialized method family fits a declared characteristic space and meets the applicable cost, risk and policy conditions (§4.6). |
 
 Justify the family by the characteristic space, predicted changes at the declared scales, cost, risk and protected trade-offs. If an existing cycle suffices, use it. **Which decision does the evidence need to change?** [Work back from the effect still attainable](https://fpf.tools/C.43:4.7).
 
@@ -664,7 +664,7 @@ When §4.2a is needed, A.22 carries the guarded alternatives, selected continuat
 | `G.2` | Supplies a broad, refreshable CG-Frame pack when that source-synthesis contribution is needed. Carry its adopted contributions and limits into the affected improvement claim; other source routes keep their own bounded basis. For a DPF seed, select the smallest sufficient source route through `E.4.DPF:4`; any evidence claim remains under its applicable evidence rule. |
 | `F.18` | Supplies durable-name evaluation for naming loops. |
 | `C.25`, `C.16.Q` | Govern engineering quality bundles and quality-word precision repair. |
-| `C.19.1` | Governs BLP and cost and risk comparison for method-family choice. |
+| `C.19.1` | Use for a claimed scale advantage or an adopted generality preference. Compare costs and risks in all cases (§4.6). |
 | `C.22.1`, `C.24` | Govern durable task-family adaptation and tool-call planning when the loop makes those claims. |
 | `C.17`, `C.18`, `C.19`, `G.5`, `G.9`, `G.11` | Govern OEE and NQD candidate characteristics, archive, front, pool, selected set, parity, and refresh. |
 | `E.18`, `E.18.3` | When the selected A.22 improvement structure also satisfies transformation-flow membership and boundary conditions, recognize that same `U.Structure` as the current transformation-flow unfolding structure. A visible loop, method, record, or series of Work occurrences supplies neither membership nor a second TFS by shape. |

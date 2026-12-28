@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.MR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
-line_start: 11133
-line_end: 11366
+line_start: 11221
+line_end: 11452
 dependencies:
   - "A.10"
   - "A.13"
@@ -39,9 +39,9 @@ keywords:
 
 ### A.3.1.MR:1 - Problem frame
 
-**Use this when.** Start with the work the recipient needs to understand. Is the question what someone did once, which reusable way they followed, or what holds across other settings? Choose the part of the performance, the encompassing work and the differences between candidate rules that can change that answer. One sufficiently informative performance and its grounds can distinguish the way followed on that occasion. A visible feature may also be all the recipient needs. When different rules still fit and the difference matters, retain the alternatives and seek evidence that distinguishes them. Wider applicability needs grounds covering the wider conditions.
+**Use this when.** Start with the work the recipient needs to understand. Is the question what someone did once, which reusable way they followed, or what holds across other settings? Choose the part of the performance, the encompassing work and the differences between candidate rules that can change that answer. One sufficiently informative performance and its grounds can distinguish the way followed on that occasion. A visible feature may also be all the recipient needs. When different rules still fit and the difference matters, retain the alternatives and check what the available evidence distinguishes. Wider applicability needs grounds covering the wider conditions.
 
-**First useful result.** Return a traceable provisional explanation of the reusable way the material may show, its rivals, important gaps and limits—or state that the material shows only what happened. A distinguishing question is included when it changes the intended recovery or downstream use; neither an answerable future test nor an investigation plan is required merely to finish the account.
+**First useful result.** Even incomplete evidence can let you compare explanations. Give a separate provisional account of each way of working the evidence suggests. Identify that way, what it explains and which sources support each claim. Keep rivals, ambiguities, material gaps and limits visible. Sometimes you can establish only what happened. When it matters to the account or its use, ask what could distinguish, revise or rule out a candidate. You can finish the account without designing a test or committing to a study. See §4.5 for a targeted trial or a reconstruction programme (`RMP.10`).
 
 **Three recognition cases.**
 
@@ -50,8 +50,6 @@ keywords:
 - Several practitioners describe “the same practice,” but their accounts differ in applicability, participant meanings, intended result, or stop. The question is whether one candidate reusable way, several candidates, or no reusable account can yet be distinguished.
 
 **What goes wrong if missed.** One vivid occurrence is generalized into a Method. Repeated event order is treated as reusable applicability. Several rival candidate subjects are combined into one false EntityOfConcern. A mined model, executable diagram, or coherent account is called a MethodDescription before a Method has been admitted. Missing tacit or discretionary contributions disappear behind the record format.
-
-**What this buys.** A project can use imperfect evidence without overclaiming. Each positive candidate has a truthful subject, source-to-claim trace and important limits, with rivals or unresolved ambiguity preserved. A useful distinguishing question remains separate from a commitment to investigate it. Weak evidence can return a useful record-only result; `RMP.10` follows only when its larger contribution is needed.
 
 **Not this pattern when.** Use the closest applicable pattern instead:
 
@@ -83,7 +81,7 @@ The practical gap lies between two existing results. `A.15.1` can identify what 
 
 ### A.3.1.MR:4 - Solution
 
-Start with the alternatives suggested by the work, sources or commission. Which differences would change the next decision? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
+Start with the alternatives suggested by the work, sources or commission. Which differences could change the account the recipient needs, its grounds or what the recipient can do with it? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
 
 #### A.3.1.MR:4.1 - Identify each candidate account truthfully
 
@@ -99,7 +97,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 
 #### A.3.1.MR:4.2 - Run the nine-step recovery Method
 
-1. **State the receiving use and useful grain.** Say why a reusable Method is being sought and which later action or decision would change. Do not reconstruct a fine sequence when the use needs one broad way, or a broad routine when a safety-critical branch must remain explicit.
+1. **State the receiving use and useful grain.** Say what the recipient needs to establish about the way of working and why. Which details could change that finding, its grounds or a decision it informs? A broad routine may suffice for one question. Keep a safety-critical branch explicit when the answer depends on it.
 2. **Select the evidence that can distinguish the claimed way.** Identify the performance or performances, evidence of what governed the action, and any additional direct source the recovery needs. For every claimed Work occurrence, recover each precise performer's A.13 core, at least one independently admitted Method enacted, and the other A.15.1 admission conditions. The recovered whole may remain a candidate while those enacted Methods are established, as in A.3.1.WT:0.1. If that admission basis is unavailable, retain the observations and sources as direct evidence without claiming Work membership.
 
    Add F.6 only when the candidate account also needs precise assignment-bound attribution. Keep sources such as videos, logs, notebooks, interviews, artifacts, measurements, and assertions as separate entities or epistemes with their actual evidence relations. For example, a record of the operator acting on a displayed signal can distinguish that rule from a fixed delay if the times differ and the record establishes what guided the choice. That can identify the rule followed in this job. Its domain of valid use requires grounds for that domain.
@@ -112,7 +110,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. Frequency alone establishes neither a Method part nor its value.
 8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When the evidence begins with an instruction or a selected case, check which choices it leaves open (§4.2.1). When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
 
-   Separately select investigation only when its attainable contribution warrants its whole design, acquisition, interpretation and displaced-Work burden.
+   For a required investigation, check who must do what and on what terms. Choose an optional inquiry only if what it can establish justifies the cost of designing it, obtaining and interpreting the evidence and the work it displaces.
 9. **Return the result warranted for the receiving use.** Return one or more candidate accounts ready for `A.3.1` identification or specialist work, with a separate comparison only when needed; or lower to a Work-related record, local regularity, performer-specific habit, observed sequence, or unresolved cue. Prepare MethodDescription-authoring input separately. The same account can qualify as `U.MethodDescription` only after its `EntityOfConcern` is admitted as one `U.Method` and its claims pass `A.3.2`.
 
 **When the source is a live demonstration.** Identify what the observer can see and what is already known about the proposed method. A performance of a known method can show a visible feature directly. If a signal arrives just as a fixed waiting time expires in the recorded or observed episode, acting on the signal and acting after a fixed delay can both explain the timing. For example, suppose the signal can arrive after the fixed delay. If each rule calls for immediate action at its own cue, look for a record that places the action relative to the end of the delay and the arrival of the signal, with enough precision to resolve the gap. A single completion date could be the same for both rules. If either rule allows deferral, check whether both would permit the observed time. Retain the evidence at its actual scope when the methods remain indistinguishable. Admission of the observed episode as `U.Work` uses independently established enactment grounds from step 2.
@@ -180,7 +178,7 @@ Verify the source window, correlation key and preparation settings (§4.2). Can 
 
 #### A.3.1.MR:5.3 - Record-only lowering
 
-Three timestamped records show that one operator checked A before B on three shifts, but the performer assignments, applicability, source window, and purpose of the sequence cannot be grounded. The useful result is an observed sequence in those records and a list of missing facts. It is not a candidate Method account, Method, or MethodDescription.
+Three shift records establish that the same operator checked A before B on all three occasions. They leave the assignment, purpose, conditions of use and extent of observation unknown. Report the observed regularity and those gaps. The records alone establish neither what guided the order nor when the operator would follow it again. They do not establish a Method or a MethodDescription.
 
 #### A.3.1.MR:5.4 - A useful account without another investigation
 
@@ -188,7 +186,7 @@ In a constructed continuation of the pump-inspection case, the supervisor needs 
 
 If the receiving use changes to deciding whether to retain the fixed inspection order when a vibration cue is present, the cue response becomes a load-bearing distinction. State the question and preserve the unresolved boundary even when a fifth visit is unavailable.
 
-Select an investigation only if a suitable performer, source access, permission and window make useful discrimination worth its whole burden. Neither the useful question nor an available plan admits a Method or supplies an observed answer.
+Choose an optional investigation only if a suitable performer, source access, permission and time make useful discrimination worth the whole burden. Neither the useful question nor an available plan admits a Method or supplies an observed answer.
 
 ### A.3.1.MR:6 - Bias-Annotation
 

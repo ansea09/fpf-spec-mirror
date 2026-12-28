@@ -6,12 +6,12 @@ section_id: "C.25:18"
 section_title: "Bundle Decomposition and Comparison Law"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__019_bundle-decomposition-and-comparison-law.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:18 — Bundle Decomposition and Comparison Law"
-line_start: 72693
-line_end: 72713
+line_start: 73639
+line_end: 73659
 dependencies:
   - "A.15"
   - "A.18"
@@ -41,11 +41,11 @@ keywords:
 Align each measure with the corresponding measure, each scope with its scope, and likewise mechanisms, statuses, windows and evidence. Check the relation between them. A mechanism on one side cannot stand in for measured performance on the other.
 
 #### C.25:18.2 - Narrow slice versus whole family
-Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the decision differs, keep the distinction or restrict the use. To justify the reduction, show why the decision is determined throughout the proposed range.
+Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the answer or required justification differs, keep the distinction or restrict the use. Show how to obtain the required result from the summary throughout the proposed range (§13).
 
 **Can one service replace another across different continuations?** Compare services supplying the same usable result, followed by the same work requiring `k` free units of an interchangeable resource. Each service needs `h` units at its peak, then keeps `d` of them through the remaining work, with `0 ≤ d ≤ h`. With sequential use and these as the only limits, the requirement is `max(h, d + k)` (C.24 §4.1). Assume exact requirements and a fixed pair for each service throughout the family.
 
-**Will a replacement ever need more space?** Compare at the smallest and largest required `k` in the family. Let `F(k)` be the old requirement. The replacement fits within it exactly when its peak is at most `F(k)` and its retention is at most `F(k) − k`. The first limit is tightest at the smallest continuation requirement because `F` never decreases. The second is tightest at the largest because `max(h − k, d)` never increases. Gaps between sizes do not matter. With only outer bounds on size, passing at both bounds suffices. Failure at an unreachable size leaves the decision open. With no upper limit, test the peak at the minimum size and compare retention directly. If all nonnegative sizes are allowed, neither peak nor retention may increase. At zero only the peak matters and beyond both peaks the difference in requirements equals the difference in retention. With only upper estimates of the pairs, this compares sufficient reserves. The actual minima may rank differently.
+**Will a replacement ever need more space?** Compare at the smallest and largest required `k` in the family. Let `F(k)` be the old requirement. The replacement fits within it exactly when its peak is at most `F(k)` and its retention is at most `F(k) − k`. The first limit is tightest at the smallest continuation requirement because `F` never decreases. The second is tightest at the largest because `max(h − k, d)` never increases. Gaps between sizes do not matter. At an omitted finite endpoint that allowed sizes approach arbitrarily closely, use the limiting value. Both limits are continuous and allow equality. With only outer bounds on size, passing at both bounds suffices. Failure at a loose outer bound alone leaves the decision open. Check whether the family reaches or approaches sizes where the replacement fails. With no upper limit, test the peak at the lower endpoint, taking the limit if needed, and compare retention directly. If all nonnegative sizes are allowed, neither peak nor retention may increase. At zero only the peak matters and beyond both peaks the difference in requirements equals the difference in retention. With only upper estimates of the pairs, this compares sufficient reserves. The actual minima may rank differently.
 
 For an application where peak and retention move in opposite directions, see [§5](https://fpf.tools/C.25:5).
 

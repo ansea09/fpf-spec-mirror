@@ -6,12 +6,12 @@ section_id: "C.16:6"
 section_title: "Scale-type admissibility quick reference (Informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__007_scale-type-admissibility-quick-reference-informative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:6 — Scale-type admissibility quick reference (Informative)"
-line_start: 65030
-line_end: 65049
+line_start: 65976
+line_end: 65995
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -70,6 +70,6 @@ A.18 governs operation admissibility by Scale type; CG-frame admissibility profi
 - G‑2 (Differences). On interval or ratio, **Δ** is meaningful; on ordinal or nominal, it is undefined.
 - G‑3 (Ratios). Ratios of raw values require a ratio Scale and a nonzero divisor. Ratios of derived differences require their own quantity interpretation and model conditions.
 - G‑4 (Unit coherence). Interval or ratio arithmetic presumes compatible units (or a declared conversion).
-- G‑5 (Target polarity). If polarity is targeted, comparisons use distance‑from‑target semantics as declared by the relevant subject pattern, template, and cited method or mechanism.
+- G‑5 (Target polarity). To rank values against a target or range, use the declared preference rule. Rank by distance only when the Scale and that rule warrant it (A.17 §4, A17-R6 and A17-R7).
 
 

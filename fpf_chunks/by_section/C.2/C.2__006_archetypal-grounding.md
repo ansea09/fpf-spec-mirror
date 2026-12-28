@@ -6,12 +6,12 @@ section_id: "C.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:5 — Archetypal Grounding"
-line_start: 56922
-line_end: 56937
+line_start: 57868
+line_end: 57883
 dependencies:
   - "A.1"
   - "A.10"
@@ -44,7 +44,7 @@ keywords:
 
 *What claim must hold here? Which premises do we need together? Which share a source? Where does each apply? Who established the connection, and on what grounds? What can we infer without a common measure of support? Which argument can I still make if a premise changes?*
 
-**System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. Can it keep the cells within the specified temperature range during fast charge? “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” The installed flow path and operating conditions govern how much of that flow reaches the cells, and the heat-flow model connects heat removal to cell temperature over the fast-charge operating envelope. A validated bound for these conditions could settle the question directly. The model describes the pack. When the installed loop operates, coolant carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource balance and C.16 its measurements.
+**System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. Can it keep the cells within the specified temperature range during fast charge? “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” The installed flow path and operating conditions govern how much of that flow reaches the cells, and the heat-flow model connects heat removal to cell temperature over the fast-charge operating envelope. A validated bound for these conditions could settle the question directly. The model describes the pack. When the installed loop operates, coolant carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource totals and C.16 its measurements. Use C.29.BB with the physical law for a heat balance.
 
 **Which reports will the next team need?** Suppose five reports establish the bound directly for particular charging settings. The next team can retrieve only the ones we keep. Initially at most one report can be withdrawn. The team learns of any withdrawal before choosing. They must then present one valid report for whichever setting is requested.
 

@@ -6,12 +6,12 @@ section_id: "D.7:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:7 — Conformance Checklist"
-line_start: 113723
-line_end: 113730
+line_start: 114673
+line_end: 114680
 dependencies:
   - "C.32.LCA"
   - "C.43"

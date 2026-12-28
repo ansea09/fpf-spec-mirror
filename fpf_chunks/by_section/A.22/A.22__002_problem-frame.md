@@ -6,12 +6,12 @@ section_id: "A.22:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:1 — Problem frame"
-line_start: 44571
-line_end: 44619
+line_start: 45515
+line_end: 45563
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -71,11 +71,11 @@ keywords:
 
 Use this pattern to choose which organization of constituents and relations someone needs to understand a situation, make a decision or design an arrangement. When that organization is claimed as a `U.Structure`, it can be the `EntityOfConcern` in its own right. Its constituents and selected relation occurrences must have independent grounds.
 
-Start from the use that calls for a structural account. Which change of arrangement could change the recipient’s action or the reason for it?
+Start from the use that calls for a structural account. Which change of arrangement could change what the recipient can conclude or do, or on what grounds?
 
-1. Identify the subject and the relations on which the recipient’s decision depends. Two independent organizations can authorize a handover through a relation between them. When composition matters, trace a part to the whole whose use it affects, or trace a whole result to the parts whose arrangement can change it. Another System may use a part's output without containing that part. Where several kinds matter, distinguish, for example, the operations of a Method from the performers or performances it calls for.
+1. Identify the subject and the relations on which the required conclusion or decision depends. Two independent organizations can authorize a handover through a relation between them. When composition matters, trace a part to the whole whose use it affects, or trace a whole result to the parts whose arrangement can change it. Another System may use a part's output without containing that part. Where several kinds matter, distinguish, for example, the operations of a Method from the performers or performances it calls for.
 2. Choose the relations and constraints that account for that difference. Does the answer depend on a property of each participant, on what one supplies to another or on a condition they must meet together? Identify the participants in each selected relation. Establish each claimed occurrence under its own predicate, including any membership in a whole used in the argument.
-3. At the scales the question uses, decide what the description must distinguish. Try an allowed change of arrangement that leaves the proposed description the same. If it changes the required action or its justification, that pair defeats sufficiency. Restore the distinction or limit what you claim. To rely on it, show how the distinctions it retains determine the required answer across the stated range.
+3. At the scales the question uses, decide what the description must distinguish. Try an allowed change of arrangement that leaves the proposed description the same. If it changes the answer, the required action or its justification, that pair defeats sufficiency. Restore the distinction or limit what you claim. To rely on it, show how the distinctions it retains determine the required answer across the stated range.
 4. State the selection-use frame, the constraints applied, the selected organization and the conclusion it warrants. A design can describe how proposed relations would meet the requirement. Establish that they obtain before using them as the actual structure of an installation.
 
 When the account asserts dated selection Work, establish its independent grounds under §4.1. The act of selecting an organization gives the selector no automatic place in it. If the judgment must persist, identify a separate C.2.1 result episteme whose claim content designates the selected structure.
@@ -91,7 +91,7 @@ StructureQuestionCard@Project:
   selected structure:
   preserved structure:
   lost, hidden, or excluded structure:
-  admissible action:
+  admissible conclusion or action:
   stop or non-admissible overread: stop or return condition
   grounded non-admissible overread, optional:
   selecting participant and grounds, when the claim concerns who chose the arrangement:
@@ -110,7 +110,7 @@ Stop when the organization is established as required for that use and the disti
 
 What goes wrong if A.22 is missed: the practitioner reasons from the visible diagram, source publication, source-use record, lens output, generated representation, project record, or architecture description instead of asking which organization is selected and what loss or reliance boundary matters for action.
 
-A practitioner can choose the relations an action depends on, explain which arrangements can be treated alike for that action and identify the resulting structure. Use a `StructureUseReturnCondition` when a later decision needs a distinction left out of its description.
+A practitioner can choose the relations a conclusion or action depends on, explain which arrangements can be treated alike for that use and identify the resulting structure. Use a `StructureUseReturnCondition` when a later use needs a distinction left out of its description.
 
 Not this pattern when the question under repair is grounded architecture adequacy, architecture structural-view adequacy, or mathematical-lens use. Use `C.30`, `C.30.ASV`, or `C.29` respectively. For any other claim, use the pattern that defines or tests that claim and keep A.22 only to the selected-structure portion.
 

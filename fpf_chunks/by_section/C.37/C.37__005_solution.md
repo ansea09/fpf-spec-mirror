@@ -6,12 +6,12 @@ section_id: "C.37:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:4 — Solution"
-line_start: 93551
-line_end: 93700
+line_start: 94501
+line_end: 94650
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -47,7 +47,7 @@ Work back from one action, then apply what the representations tell you.
 5. Combine the claims needed for the action. Check that their subjects and conditions fit. What can the receiver now establish?
 6. For each proposed use, decide whether to `select`, `decline` or leave it `unresolved`. Say what would reopen that judgement.
 
-**Local mantra.** *Who must act? What could change the decision? What would show it? What do the sources establish together? What remains open? When should we decide again?*
+**Local mantra.** *Who must act? What could change the decision or its required grounds? What would show it? What do the sources establish together? What remains open? When should we decide again?*
 
 Use the questions to recall what to check. The governing decision or authorization rule determines the receiving result.
 
@@ -65,7 +65,7 @@ Use the rule in force at the time of the decision. Which alternatives meet its m
 
 **Which sources would suffice?** If no action on a complete finite list works throughout, take each action in turn and keep one situation in which it fails. What could distinguish the situations behind those objections? Follow the production of the account back to where that difference was still visible. Look for another record of it or an independent way to establish it. Check what can be matched across records and what the receiver can actually read.
 
-To choose what to provide in advance, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action. If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. One situation in which nothing works defeats any improvement in information alone.
+To choose what to provide in advance, ask what success requires. For a promised share or chance of success, test one feasible rule against that condition and any individual guarantees ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). To guarantee success in every case, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action. If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. If nothing works in one possible situation, better information alone cannot secure that guarantee.
 
 Try dropping a source and merging the situations that the receiver could then confuse. Test proposed omissions **together**. Retain independent corroboration or specific authority when the rule requires it. If obtaining a report can change what the receiver can still do, [include that change](https://fpf.tools/C.39:4.3.4.12).
 
@@ -139,7 +139,7 @@ When retention is needed:
 2. Otherwise retain that basis as one ordinary C.2.1 episteme.
 3. Create no embedded and standalone duplicate for the same use.
 
-**What would a successor need?** Try §4.1 with only what will remain accessible. For a fact, could two histories leave that same record and give different answers? For a fresh decision, does any one action work across **all** the possibilities the record leaves open?
+**What would a successor need?** Try §4.1 with only what will remain accessible. For a fact, could two histories leave that same record and give different answers? For a fresh decision, can the receiver meet the actual promise with what the record leaves open (§4.1)? Test every case individually guaranteed as well as any promised proportion or risk limit.
 
 * To recover **what was eligible**, apply the rule then in force to the alternatives and conditions at that point. Which proposals were still open? A draft may already have been withdrawn.
 * To recover **what was chosen and why**, find the [choice that took effect](https://fpf.tools/A.15:4). Trace the premise from the source available then into the comparison the chooser [actually made](https://fpf.tools/A.10:4.6). Recomputing the same answer from another source can justify it today while leaving that history open.

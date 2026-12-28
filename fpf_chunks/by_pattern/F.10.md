@@ -6,17 +6,18 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.10.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
-line_start: 147395
-line_end: 147737
+line_start: 148345
+line_end: 148687
 dependencies:
   - "A.10"
   - "A.15.1"
   - "A.2.4"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "C.28"
   - "C.29"
@@ -62,7 +63,7 @@ Recover the rule application and result when they are used. Identify dated evalu
 
 **What this buys.** You can say how well the evidence supports a claim, which edition a body endorses and whether a particular clause applies or has been met. Each conclusion can change while the others stand. When two groups use the same label differently, you can explain what carries over.
 
-**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `G.11` for currentness; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, clause, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
+**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `B.3.4` for currentness and `G.11` for refresh; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, clause, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
 
 ### F.10:2 - Problem
 
@@ -91,13 +92,13 @@ A compact status label is useful and easy to misread. The same label often hides
 
 ### F.10:4 - Solution
 
-**Start with the decision the status will inform.** Check whether the rule already specifies the subject, the cases to include, the period and the result to use. Where a choice remains, ask what could change the decision while the displayed value stayed the same. Find the rule that connects the result for that subject to the status the recipient wants to use.
+**What must the recipient establish or decide?** Check whether the rule already specifies the subject, the cases to include, the period and the result to use. What could change the answer or its grounds while the displayed value stayed the same? Find the rule that connects the result for that subject to the status the recipient wants to use.
 
 **Find out how the condition entered the work.** What does the requester hope to do? What would prevent that use without the requested feature? What else could serve the purpose? When designing behaviour, [express the intended use in a test programme](https://fpf.tools/SYSE.2:4). The test says what to expect under given conditions. Whether it captures the use is a hypothesis. Check it again as the use changes (E.10:0.2b.1).
 
 **What follows if the condition fails?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
 
-**Choose evidence at the scope of the claim.** Use a result about the whole if it settles the question under the rule. To draw that conclusion from results about the constituents, first establish how they jointly produce the outcome. Could changing their arrangement while keeping each reported result fixed change the verdict? If so, obtain the missing information about their interaction or observe the whole directly. For a claim about one constituent its own result may suffice. Distinguish the result, the status assigned under the rule, the assertion and its display.
+**Choose evidence at the scope of the claim.** Use a result about the whole if it settles the question under the rule. To draw that conclusion from results about the constituents, first establish how they jointly produce the outcome. Could changing their arrangement while keeping each reported result fixed change the verdict? If so, establish the missing connection or obtain a direct result for the whole. Leave the dependent verdict open if neither is possible. Check separately for any required observation or record (§4.2). For a claim about one constituent its own result may suffice. Distinguish the result, the status assigned under the rule, the assertion and its display.
 
 #### F.10:4.1 - Three status families
 
@@ -163,7 +164,7 @@ A distinct C.2.1 status-assertion episteme states affirmative or negative polari
 
 Use this order:
 
-1. identify what the recipient must decide and use the governing clause or question to select the target and the scope of the assertion;
+1. identify what the recipient must establish or decide and use the governing clause or question to select the target and the scope of the assertion;
 2. recover the target's identity and direct governor;
 3. recover any measurement, formal, causal, conformance, diagnostic, comparison, acceptance, clause evaluation, gate, assurance, permission, or decision result under its own pattern;
 4. identify the C.2.1 episteme that states that result;
@@ -180,7 +181,7 @@ When an A.2.4 first-use classification is current, retain its positions by value
 
 | Position | F.10 use |
 | --- | --- |
-| `StatusBearerSlot` | Bearer from which the status is asserted or read. This is not a system-role-holder position and does not by itself make the bearer an assignment holder. The same bearer may separately be admitted as a `U.System` and be the holder in an occurrence of a declared assignment species. |
+| `StatusBearerSlot` | The object whose status is asserted or read. Identify it separately from the display (§4.2). This is not a system-role-holder position and does not by itself make the bearer an assignment holder. The same bearer may separately be admitted as a `U.System` and be the holder in an occurrence of a declared assignment species. |
 | `StatusTargetSlot` | Exact governed target; required when different from the bearer. |
 | `StatusScopeSlot` | Claim, clause, admission, or use scope; not a generic context object. |
 | `StatusValueSlot` | Exact local status-value cell or value governed here or by another direct status pattern. |
@@ -199,7 +200,7 @@ These are relation positions, not system-role-kind qualifier slots, a record sch
 3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Trace each conclusion back to the observations it uses. Establish independence at the point where the claim needs it (§5.2).
 4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence.
 5. `Refuted` — counter-evidence defeats positive evidential standing inside the same scope and window.
-6. `Inconclusive` — available input results and evidence-use relations are insufficient or mixed for the target claim.
+6. `Inconclusive` — available input results and evidence-use relations are insufficient to settle the claim under the applicable rule. Conflicting findings can still be conclusive when the rule resolves the conflict.
 
 These values classify evidential standing; they do not replace the observation, measurement, proof, causal, or other direct result, and `Inconclusive` is not target falsity.
 
@@ -208,7 +209,7 @@ These values classify evidential standing; they do not replace the observation, 
 1. `Candidate` — proposed and not yet normative for the named scheme/use.
 2. `Draft` — worked text or profile, not yet the governing edition.
 3. `Approved` — sanctioned by the exact governing source for the named scheme, edition, scope, window, and use.
-4. `Deprecated` — discouraged, conditionally allowed, or being phased out.
+4. `Deprecated` — discouraged, being phased out or conditionally allowed under a rule that treats the restriction as deprecation.
 5. `Superseded` — replaced by another named edition, profile, or governing source.
 
 To report that someone approved the edition, identify the act and its authority under the applicable rule. Another rule may permit use of every edition that holds `Approved` in its scope. The established status and that rule can settle permission while actual enactment and runtime satisfaction have their own grounds.
@@ -228,7 +229,7 @@ Use the local rule to determine which statuses can coexist and what follows from
 
 Status meanings do not travel by label. When a comparison needs semantic correspondence between different `<ReferenceScheme, LocalSenseClaim>` projections, resolve the exact F.17 cells and test the F.9 predicate. Cite an obtaining Bridge as the semantic premise alongside the separate bounded-use claim and current A.10 or B.3 reliance needed by that use.
 
-A Bridge Card or description is separate and optional. F.9 `CL` is optional evidence-strength shorthand, not a use threshold. The Bridge makes no status-use occurrence obtain and produces no target result.
+A Bridge Card or description is separate and optional. F.9 offers `CL` as shorthand for evidence strength and sets no use threshold. Check any minimum imposed by the receiving policy (G.7 §4.2.1). The Bridge makes no status-use occurrence obtain and produces no target result.
 
 When one status-use occurrence is used to explain or evaluate a status question of another family, scheme, or modality, recover an exact `StatusInterpretationRelation`:
 
@@ -260,7 +261,7 @@ A standard-approved method description may be admissible for selection under tha
 
 Check which input the evaluation rule calls for. Use runtime measurements directly when they meet the rule. If the evaluator relies on a status, check its interpretation under §4.6.
 
-**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. Keep only combinations compatible with each other and with the evidence of how the rule was applied. If none fit, resolve the conflict. Otherwise report what follows in every remaining case. Where the answers differ, seek the evidence that would distinguish them. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
+**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. For a claim about what happened, include departures from the rule that the evidence leaves possible. Keep only combinations consistent with each other and the evidence. If none fit, investigate the conflict. Otherwise report what follows in every remaining case. Where a required answer or its grounds still depend on the difference, identify the evidence that would distinguish the cases and secure it while available and permitted. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
 
 ### F.10:5 - Archetypal grounding
 
@@ -276,7 +277,7 @@ For the agreed clause, report `ClauseStatus=Satisfied` for July if the status ru
 
 If the comparison relies on a semantic correspondence between the monitoring and service-management senses, test the F.9 Bridge and the bounded use. If the evaluation draws on the `Measured` status itself, use `StatusInterpretationRelation` to check whether the rule admits that status for the clause question. The measurement, evidence status, bridge, interpretation, evaluation work/result, clause status, dashboard display, gate, assurance, and release decision remain distinct.
 
-For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If those hours coincided the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
+For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If the outages overlapped even for part of the hour, the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
 
 #### F.10:5.2 - Approved method description
 
@@ -319,12 +320,12 @@ None of those use facts establishes System admission, a local system-role classi
 | `CC-F10-01` Target and direct result | Do the chosen target and scope answer the recipient’s question? Are the identity, governing rule and any domain result used as a premise established for that target? Where a conclusion about the whole depends on the arrangement of parts, do the inputs or a direct result establish what the rule requires? |
 | `CC-F10-02` Local value | Does the status expression resolve to an exact F.17 SchemeSenseCell under an effective ReferenceScheme and to one family/direct status pattern? |
 | `CC-F10-03` Use occurrence | Are bearer, target, value, scheme, scope, window, intended use, and direct obtaining basis explicit? |
-| `CC-F10-04` Source | Are source assertion/register, edition/order rule, provenance path, and G.11 currentness result recovered when they decide use? |
+| `CC-F10-04` Source | Are source assertion/register, edition/order rule, provenance path, and B.3.4 currentness result recovered when they decide use? |
 | `CC-F10-05` Assessment | Are the required evaluation results and rule applications identified? For independent judgements, distinct observations or a new run, do the actual Works and their conditions establish the particular claim? |
 | `CC-F10-06` Assertion/display | Is the C.2.1 status-assertion episteme distinct from publication occurrence, form, rendering, carrier, row, and dashboard cell? |
 | `CC-F10-07` Grounds | Which claim does the evidence support? Which source establishes the standing of the standard? For a clause, which rule makes it applicable and which result or authorized act supports the status? If you report a failure to fulfil a duty, who owed what under which rule or agreement? |
 | `CC-F10-08` Bridge | When the use needs semantic correspondence between different local-sense projections, are the exact F.9 occurrence, separate bounded-use claim and required reliance recoverable, while Card/description remains separate? |
-| `CC-F10-09` Interpretation | Does cross-family or cross-modality explanation name the exact `StatusInterpretationRelation`, direction, rule, scope/window and use? What warrants the conclusion under that rule? |
+| `CC-F10-09` Interpretation | Does interpretation across families, schemes or modalities name the exact `StatusInterpretationRelation`, direction, rule, scope/window and use? What warrants the conclusion under that rule? |
 | `CC-F10-10` Design-run | Are standard approval, runtime evidence, clause evaluation, and runtime satisfaction separate? |
 | `CC-F10-11` Receiving use | Is each actual premise/gate/assurance/permission/release/decision use grounded under its direct governor, with dated Work separately admitted only when that occurrence is claimed, rather than inferred from intended use or display? |
 | `CC-F10-12` No creation | Does status neither define/create its target nor turn evidence absence into target falsity? |
@@ -377,7 +378,7 @@ F.17/F.18 govern local sense and designation; F.9 governs cross-local sense brid
 
 **Builds on:** `F.17` for exact SchemeSenseCells and local-sense rows; `F.18` for designation NameCards; `F.9` for actual cross-local Bridge occurrences; `A.2.4` for first status-use positions; `C.2.1` for target-result and status-assertion epistemes; `A.15.1`/`A.6.1` for evaluation work and applications; and the exact subject pattern of every target/result used.
 
-**Coordinates with:** `A.10`/`G.6` for provenance and bounded reliance; `G.11` for currentness; `B.3` for assurance-result claims; `C.28` for causal use; `E.17`/`E.24.PUB` and C.29 for publication/representation; and the direct standard, clause, acceptance, gate, permission, commitment, release, and decision patterns for their own results and uses.
+**Coordinates with:** `A.10`/`G.6` for provenance and bounded reliance; `B.3.4` for currentness and `G.11` for refresh; `B.3` for assurance-result claims; `C.28` for causal use; `E.17`/`E.24.PUB` and C.29 for publication/representation; and the direct standard, clause, acceptance, gate, permission, commitment, release, and decision patterns for their own results and uses.
 
 **Precision-restoration exit.** When wording such as *status role*, *approved role*, *validated means compliant*, *green means ready*, or a family arrow hides target, result, value, scheme, window, source, interpretation rule, or actual use, recover those exact objects here and apply the pattern that defines each neighboring claim. Do not repair the phrase by minting a generic status, evidence, or result relation.
 

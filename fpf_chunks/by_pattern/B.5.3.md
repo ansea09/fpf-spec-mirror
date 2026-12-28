@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.3.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
-line_start: 56161
-line_end: 56254
+line_start: 57107
+line_end: 57200
 dependencies:
   - "A.13"
   - "A.15"
@@ -47,9 +47,9 @@ keywords:
 
 ### B.5.3:1 - **Problem Frame**
 
-Working domains use their vocabulary, while an FPF claim must preserve the kind and relations its meaning requires. A thermodynamicist uses terms such as "system", "macrostate", "control volume" and "free energy".
+**Use this when** a familiar word could change which object or relation an FPF claim concerns. Does “system” include the piston in this energy balance? Which events start and end “service delay”?
 
-The problem starts when the familiar word substitutes for identifying what the local claim denotes or asserts. The same expression can require different FPF interpretations in different claims.
+If the source meaning already settles the question, use it directly.
 
 ### B.5.3:2 - **Problem**
 
@@ -68,10 +68,10 @@ How can teams keep their vocabulary and still say which FPF kind or relation a c
 
 1. Start from the expression, source, edition and passage. Recover the source-local claim (F.0.1). What did the author include? For an exchange, locate both ends relative to the chosen boundary. An exchange crossing one boundary can be internal to a larger whole. For a duration, recover the events that start and end it. Would the proposed reading change what the investigator would need to explain?
 
-   Hold the observation fixed and vary the contribution in question. Where a total is the sum of that contribution and the rest, subtract the change in the rest from the change in the total. A rise in the total establishes a rise in the contribution if every compatible increase in the rest falls short of the total rise. If the rest could account for the whole rise, the term used for the total cannot settle the issue. Seek the missing distinction ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Recover the investigator’s own question before crediting them with that choice.
+   Find a possible account of the observation. Can you vary the contribution in question while keeping that observation fixed? Where a total is the sum of that contribution and the rest, subtract the change in the rest from the change in the total. A rise in the total establishes a rise in the contribution if every compatible increase in the rest falls short of the total rise. If the rest could account for the whole rise, the term used for the total cannot settle the issue. Seek the missing distinction ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Recover the investigator’s own question before crediting them with that choice.
 2. If the local claim suffices, stop. For an FPF claim, identify the value or relation needed and use the pattern that defines it. For example, “sensor” might lead to a claim about a System, measurement capability, publication or system-role assignment.
 3. For a kind, recover the candidate domain and membership distinction (C.3). Use E.24.UK for another durable public FPF U-kind. When *role* matters, distinguish a local system-role kind, classification, assignment, participation, responsibility or ordinary language (E.10.ROLE, A.2).
-4. Recover any F.17 cell the claim needs and test its basis relation. To relate two distinct local meanings, test the proposed Bridge between their cells (F.9). Check the named use separately under F.9:4.2, including direction, rule of correspondence, tolerated loss, polarity and what change would reopen it. Evidence reliance needs the A.10 path, obtaining relations and local RelianceDisposition for that use. Apply B.3 for a named assurance claim.
+4. Recover any F.17 cell the claim needs and test its basis relation. For two expressions of one local meaning under the same scheme, check designation and scope. To relate distinct local meanings, test the proposed Bridge between their cells ([F.9 §4](https://fpf.tools/F.9:4)). Check the named use separately under F.9:4.2, including direction, rule of correspondence, tolerated loss, polarity and what change would reopen it. Evidence reliance needs the A.10 path, obtaining relations and local RelianceDisposition for that use. Apply B.3 for a named assurance claim.
 
 The result can be one sentence. A note, card or durable term row (F.17) can help a later user recover it. Neither the packaging nor the semantic relation authorizes or performs the use.
 
@@ -96,7 +96,7 @@ The reports may concern the same engine. The gas and the gas with the piston are
 * Processing stays at 6 ms and the rest grows from 2 to 34 ms.
 * Processing grows from 6 to 38 ms and the rest stays at 2 ms.
 
-Here the increase is 32 ms. An upper bound below 32 ms on the increase in the rest would establish slower processing. A bound of 32 ms still allows the first account.
+Here the increase is 32 ms. An upper bound below 32 ms on the increase in the rest would establish slower processing. A limit of “at most 32 ms” on that increase still allows the first account here.
 
 **Conformance Checklist**
 

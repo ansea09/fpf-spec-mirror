@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.4.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
-line_start: 49185
-line_end: 49355
+line_start: 50129
+line_end: 50299
 dependencies:
   - "A.10"
   - "A.15"
@@ -123,7 +123,7 @@ Who diagnosed the failure, chose the revision and put it to work? To test the te
 
 Work back to the time and means needed by the remaining contributions. If even their least joint demand exceeds the available capacity in a required interval, that arrangement fails. A total below capacity may still hide a conflict. Show how the contributions fit the actual windows, dependencies and commitments ([B.1.6](https://fpf.tools/B.1.6)). If future requests determine what can be shared, find a preparation possible before those requests are known that will support one rule for responding to all allowed combinations on the information available at each decision ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Report incompatible demands as soon as the proposals reveal them, while the participants can still change what they promise.
 
-If a different allocation or better coordination lets the same holder meet the requirement within its identity rule, finish the comparison here. Better measurement, a clearer account of the flow or a new MethodDescription may leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. For a promise without that help, [go back to the first contribution that would be missing](https://fpf.tools/C.46:4.2).
+If a different allocation or better coordination lets the same holder meet the requirement within its identity rule, that can settle whether the same holder could do the job. To establish what happened, recover who actually supplied each required contribution and check continuity under that rule (B.2 §4.2). Better measurement, a clearer account of the flow or a new MethodDescription may leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. For a promise without that help, [go back to the first contribution that would be missing](https://fpf.tools/C.46:4.2).
 
 #### B.2.4:4.4 - When B.2.4 Requires B.2
 
@@ -147,7 +147,7 @@ Suppose each of two teams can obtain a whole shift on a shared test bench when t
 
 #### B.2.4:5.3 - Theory Explains New Phenomena
 
-A new theory may explain phenomena that the source portfolio did not explain. Use B.2.4 to bring the explanatory-use facts into B.2's ordinary existing-whole comparison, while evidence separately supports or challenges the claim about that use.
+A new theory may explain phenomena that the source portfolio did not explain. If the portfolio was already an established whole, bring the facts about explanatory use into B.2’s comparison. For first constitution use A.1 and C.2.1. Check the grounds for the explanation separately.
 
 This does not assign an A.2.2 capability to the episteme. B.2.3 tests the candidate under `U.Episteme`; C.2.1 defines its constitution; use C.29 for an unresolved representation-choice, transfer or reliance question.
 

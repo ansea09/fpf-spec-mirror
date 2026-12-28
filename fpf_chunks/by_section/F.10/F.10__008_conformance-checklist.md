@@ -6,18 +6,19 @@ section_id: "F.10:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:7 — Conformance checklist"
-line_start: 147667
-line_end: 147685
+line_start: 148617
+line_end: 148635
 dependencies:
   - "A.10"
   - "A.15.1"
   - "A.2.4"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "C.28"
   - "C.29"
@@ -48,12 +49,12 @@ keywords:
 | `CC-F10-01` Target and direct result | Do the chosen target and scope answer the recipient’s question? Are the identity, governing rule and any domain result used as a premise established for that target? Where a conclusion about the whole depends on the arrangement of parts, do the inputs or a direct result establish what the rule requires? |
 | `CC-F10-02` Local value | Does the status expression resolve to an exact F.17 SchemeSenseCell under an effective ReferenceScheme and to one family/direct status pattern? |
 | `CC-F10-03` Use occurrence | Are bearer, target, value, scheme, scope, window, intended use, and direct obtaining basis explicit? |
-| `CC-F10-04` Source | Are source assertion/register, edition/order rule, provenance path, and G.11 currentness result recovered when they decide use? |
+| `CC-F10-04` Source | Are source assertion/register, edition/order rule, provenance path, and B.3.4 currentness result recovered when they decide use? |
 | `CC-F10-05` Assessment | Are the required evaluation results and rule applications identified? For independent judgements, distinct observations or a new run, do the actual Works and their conditions establish the particular claim? |
 | `CC-F10-06` Assertion/display | Is the C.2.1 status-assertion episteme distinct from publication occurrence, form, rendering, carrier, row, and dashboard cell? |
 | `CC-F10-07` Grounds | Which claim does the evidence support? Which source establishes the standing of the standard? For a clause, which rule makes it applicable and which result or authorized act supports the status? If you report a failure to fulfil a duty, who owed what under which rule or agreement? |
 | `CC-F10-08` Bridge | When the use needs semantic correspondence between different local-sense projections, are the exact F.9 occurrence, separate bounded-use claim and required reliance recoverable, while Card/description remains separate? |
-| `CC-F10-09` Interpretation | Does cross-family or cross-modality explanation name the exact `StatusInterpretationRelation`, direction, rule, scope/window and use? What warrants the conclusion under that rule? |
+| `CC-F10-09` Interpretation | Does interpretation across families, schemes or modalities name the exact `StatusInterpretationRelation`, direction, rule, scope/window and use? What warrants the conclusion under that rule? |
 | `CC-F10-10` Design-run | Are standard approval, runtime evidence, clause evaluation, and runtime satisfaction separate? |
 | `CC-F10-11` Receiving use | Is each actual premise/gate/assurance/permission/release/decision use grounded under its direct governor, with dated Work separately admitted only when that occurrence is claimed, rather than inferred from intended use or display? |
 | `CC-F10-12` No creation | Does status neither define/create its target nor turn evidence absence into target falsity? |

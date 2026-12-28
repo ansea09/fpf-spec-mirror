@@ -6,12 +6,12 @@ section_id: "C.22.PFR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:1 — Problem frame"
-line_start: 70539
-line_end: 70562
+line_start: 71485
+line_end: 71508
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -46,7 +46,7 @@ Once such a governor exists, the applicability relation can connect its selected
 
 **Use another pattern when.** Use `C.22.2` when the current object is a problem-side card, signal, hypothesis, forecast, scenario, anticipated-condition claim, or reviewable formulation rather than an actual PFR.
 
-Use `C.27` when a rate, rhythm, recovery, or regime claim is being used to change action, `C.28` when causal support is at issue, or the direct forecast, scenario, counterfactual, or anticipated-condition governor when that claim is current.
+Use `C.27` when a rate, rhythm, recovery, or regime claim matters to an explanation or a choice, `C.28` when causal support is at issue, or the direct forecast, scenario, counterfactual, or anticipated-condition governor when that claim is current.
 
 Use the selected A.19 comparison, `G.4` acceptance, state, gate, or measurement pattern when the current question is how to evaluate or support the adverse predicate.
 

@@ -6,12 +6,12 @@ section_id: "C.2.2a:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:4 — Solution"
-line_start: 58890
-line_end: 58954
+line_start: 59836
+line_end: 59900
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -59,14 +59,14 @@ Start with the next use. Select the slots and their interpretation, establish th
 #### C.2.2a:4.2 - Position reading under `A.19`
 A language-state position is a partial, slot-explicit coordinate claim in the declared language-state `U.CharacteristicSpace`.
 
-`ValueSet(Scale)` in A.19 is the full Scale domain. Publish each selected slot's reading as one value or as a supported set of remaining possible values within that domain. This set describes incomplete information about the slot's value. Use an interval only where the Scale admits it; state a decision-relevant `unknown` separately when the available information does not determine the needed reading. For closure, `{CD1, CD2}` can report two remaining possible values while the assessment is incomplete. Separate source and use claims follow C.2.6:4.3: two unresolved possible sources differ from an established contribution by both.
+`ValueSet(Scale)` in A.19 is the full Scale domain. Publish each selected slot's reading as one value or as a supported set of remaining possible values within that domain. This set describes incomplete information about the slot's value. Use an interval only where the Scale admits it; state a consequential `unknown` separately when the available information does not determine the needed reading. For closure, `{CD1, CD2}` can report two remaining possible values while the assessment is incomplete. Separate source and use claims follow C.2.6:4.3: two unresolved possible sources differ from an established contribution by both.
 
-When a decision depends on several slots together, retain the dependencies that can change it. A constraint or bound can already decide the question while some joint readings remain unknown. Suppose the grounds leave only `(AE4, CD1)` and `(AE2, CD3)` possible. A rule requiring both `AE4` and `CD3` fails in every remaining case, although each required reading is individually possible. Establish that at least one combination fits. If all remaining combinations give the same decision, the exact position can remain open.
+When several readings matter together, retain the dependencies that can change the answer or its grounds. Establish that at least one combination fits the evidence. A constraint or bound can settle the question without the exact position. Suppose the grounds leave only `(AE4, CD1)` and `(AE2, CD3)` possible. A rule requiring both `AE4` and `CD3` fails in every remaining case, although each required reading is individually possible. This settles that test. To report the exact closure level you still need to distinguish the two cases.
 
 `position` here abbreviates these slot-explicit `A.19` coordinate claims.
 
 #### C.2.2a:4.3 - Facet basis
-The language-state chart is coordinated by explicit facet subject patterns rather than by an informal master progression. Select the Characteristics and Scales needed for the next action from:
+The language-state chart is coordinated by explicit facet subject patterns rather than by an informal master progression. Select the Characteristics and Scales needed for the assessment or action from:
 
 - `C.2.3` for the selected expression properties in a formality assessment, or an explicitly justified local summary;
 - `C.2.4` for articulation explicitness;
@@ -103,7 +103,7 @@ If no Bridge obtains, preserve both local positions. Name the comparison or tran
 
 Apply the receiving rule. Does the position meet the threshold, fail it or leave the answer open? Retain, route or investigate accordingly. An unknown reading blocks only conclusions that need it.
 
-**If all I have is “ready”, what can I still decide?** Recover the old rule and its scope. Did it report the chart test alone, a decision also requiring permission, or a default when information was missing? Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, try to justify the same action throughout that range (C.39 §4.3.4).
+**If all I have is “ready”, what can I still decide?** Recover the old rule and its scope. Did it report the chart test alone, a decision also requiring permission, or a default when information was missing? Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, see whether one answer or action, with the required grounds, works throughout that range (C.39 §4.3.4).
 
 Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? For example, suppose a check required the note to state which asset showed which discrepancy. One passing note leaves the cause open. Another names a selected cause. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
 

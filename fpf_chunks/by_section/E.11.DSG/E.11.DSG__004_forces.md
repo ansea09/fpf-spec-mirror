@@ -6,12 +6,12 @@ section_id: "E.11.DSG:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:3 — Forces"
-line_start: 128328
-line_end: 128340
+line_start: 129278
+line_end: 129290
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -42,7 +42,7 @@ keywords:
 | Public architectural account | Shared rationale, alternatives, sources and whole conditions must remain available without making the reader traverse them before every known pattern. |
 | Different subjects | The composite discipline, its Suite description, constituent frameworks, external suppliers, Reference and publication or access arrangement are not interchangeable. |
 | Basis for combining resources | Several resources may be necessary, alternatives, or merely plausible; the Reference must state the actual relation or uncertainty. |
-| Current action | Date, status, warning, availability, and source return matter only when they change what the reader should do. |
+| Current use | Keep the date, status, warning, availability or return to a source when it affects what the reader can establish, rely on or do. |
 | Low record burden | Ordinary lookup may remain conversation; addressable answers are justified only by later review, reuse, publication, or reliance. |
 | Language reach | Translation and language-specific maintenance may change the episteme or the product boundary. |
 

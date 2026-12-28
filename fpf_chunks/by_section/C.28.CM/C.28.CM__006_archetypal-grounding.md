@@ -6,12 +6,12 @@ section_id: "C.28.CM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:5 — Archetypal Grounding"
-line_start: 76662
-line_end: 76761
+line_start: 77612
+line_end: 77711
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -44,7 +44,7 @@ Now recover the observing process. Let R be a log saying the identifier is missi
 
 **Did the two investigations find the same omission (§4.3)?** The incident analyst used “missing” for a warning in the log. The engineer inspected the input at the join. The warning can follow the omission. It cannot have caused the earlier omission. Even with a correct input it might prompt manual work if staff read it before attempting the join. Establish who saw the log and when. If staff could act on it, test R → Y as well. Supplying the identifier and suppressing the warning can now have different consequences.
 
-Let S=1 mean a report entered the incident sample, either because R=1 or because manual matching took too long. Let T be the time spent matching, zero if no matching was needed. Now Y → T → S. Analysing only incidents conditions on the collider in R → S ← T (§4.4). We still need grounds for the number and composition of the reports outside the incident sample, including those without an incident. The four tickets cannot by themselves establish the population association or the effect of correcting identifiers. Obtain the needed comparison cases if they could change the decision; retaining a qualified unresolved answer is also possible.
+Let S=1 mean a report entered the incident sample, either because R=1 or because manual matching took too long. Let T be the time spent matching, zero if no matching was needed. Now Y → T → S. Analysing only incidents conditions on the collider in R → S ← T (§4.4). We still need grounds for the number and composition of the reports outside the incident sample, including those without an incident. The four tickets cannot by themselves establish the population association or the effect of correcting identifiers. Obtain any comparison required. For a further study, weigh its possible contribution to the explanation or decision against its cost (§4.6). The cause may remain open.
 
 Check which inputs were actually wrong, who saw the warning and how the join was made. Compare the explanations on that evidence. If all still support an affordable temporary manual check, we can protect the work without settling which mechanism operated earlier.
 
@@ -89,7 +89,7 @@ A team reports more successes on tasks using AI assistance A. Would using A impr
 
 Selection for a showcase S by both use and success opens A → S ← Y. Recover the eligible population and inclusion process. Randomizing an offer while leaving use voluntary addresses the effect of the offer. If the offer itself teaches a technique, it can improve success even without use. That breaks the exclusion needed to use the offer as an instrument for A. More selected cases cannot fix either defect.
 
-**Does asking for the first choice change it (§4.6.2)?** Look for a draft already produced in ordinary work before advice. Check whether the performer could still revise it, whether the draft governed ordinary action and whether anticipation of review changed its production. The analyst may have a trace that the adviser could never obtain in time. Where help can wait and advice is optional, randomize the offer of advice after an ordinary choice, without advance clues. This tests the offer only for tasks with a choice by then. To evaluate a rule for all tasks, include what it does when no choice has yet been made. Check receipt, use and actual action separately (C.26.2:4.3.1). An on-time message can coincide with a scheduled action. To compare sending early and late, randomize among permissible dispatch times where feasible, keep other conditions comparable and follow all assigned tasks. Comparing only messages read in time selects on the response.
+**Does asking for the first choice change it (§4.6.2)?** Look for a draft already produced in ordinary work before advice. Check whether the performer could still revise it, whether the draft governed ordinary action and whether anticipation of review changed its production. The analyst may have a trace that the adviser could never obtain in time. Where help can wait, advice is optional and random assignment is permitted, you can randomize the offer of advice after an ordinary choice, without advance clues. This tests the offer only for tasks with a choice by then. To evaluate a rule for all tasks, include what it does when no choice has yet been made. Check receipt, use and actual action separately (C.26.2:4.3.1). An on-time message can coincide with a scheduled action. To compare sending early and late, randomize among permissible dispatch times where feasible, keep other conditions comparable and follow all assigned tasks. Comparing only messages read in time selects on the response.
 
 If you must ask, compare ordinary work with asking and carrying out the reported choice. To evaluate reversing the **reported** choice, use :4.10.1 of C.28 with that second mean and both fixed-action means under the same request. Hold the request fixed and settle the report before the routing rule can affect it. If routing itself affects performance beyond the action, compare the complete procedures.
 

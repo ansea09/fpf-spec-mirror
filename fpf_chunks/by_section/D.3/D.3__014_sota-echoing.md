@@ -6,12 +6,12 @@ section_id: "D.3:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__014_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:10 — SoTA-Echoing"
-line_start: 112687
-line_end: 112722
+line_start: 113637
+line_end: 113672
 dependencies:
   - "A.1"
   - "A.10"
@@ -55,7 +55,7 @@ The comparison below selects contributions from the named sources and editions f
 
 **Source and status.** ISO/IEC/IEEE 24748-7000:2022, Edition 1, published 2022-11, *Standard model process for addressing ethical concerns during system design* (`https://www.iso.org/standard/84893.html`; IEEE 7000-2021 remains the earlier lineage edition).
 
-**Selected contribution and limit.** The standard traces elicited values through operational concepts, value propositions, requirements, and ethical risk-based design. Its full life-cycle process and organizational apparatus are much heavier than one D.3 map, and official status does not make it the default method.
+**Selected contribution and limit.** The standard traces elicited values through operational concepts, value propositions, requirements, and ethical risk-based design. For a single conflict, an existing link between a value and the design choice it affects can suffice. Establish separately which processes the project must follow.
 
 **Decision, receiving locus, and reopen.** **Adapt** traceability from each value-frame claim to the affected design move and receiving decision in D.3:2.2-2.3; **reject** compulsory transfer of the full process. Reopen on a new edition or evidence that a lighter method gives better traceability.
 
@@ -63,7 +63,7 @@ The comparison below selects contributions from the named sources and editions f
 
 **Source and status.** Atay Kozlovski, “Parity and the Resolution of Value Conflicts in Design,” *Science and Engineering Ethics* 28, 22 (2022), DOI `10.1007/s11948-022-00375-4`.
 
-**Selected contribution and limit.** The paper compares three VSD conflict approaches and argues that incommensurable values may stand in parity rather than in a better, worse, or equal ordering. It is a proposed repair, not a universal conflict-resolution procedure.
+**Selected contribution and limit.** The paper compares three VSD approaches to conflict and considers how qualitatively different designs favoured on different grounds can be on a par. Treat this as a proposal whose applicability needs an argument in the case at hand.
 
 **Decision, receiving locus, and reopen.** **Adapt** the explicit tension branch and the rule against forcing all values onto one scale of evaluation in D.3:2.1-2.2; send mediation to D.4. Reopen when stronger applied evidence changes how parity helps design decisions.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.RSA.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
-line_start: 85071
-line_end: 85503
+line_start: 86021
+line_end: 86453
 dependencies:
   - "A.10"
   - "A.19"
@@ -130,7 +130,7 @@ For one version across a nonempty family look for a version known to serve every
 2. **Explain the differences that matter.** Which obligation, input, environment or local arrangement accounts for each difference? When the reason is unclear, choose a contrasting delivery, a work record, the provider’s account or a trial that can distinguish the plausible explanations. Preserve independently established reuse while investigating a difference.
 3. **State the reusable rule and its permitted variation.** Identify what can remain the same, which values or steps change, and under which conditions the resulting instance still supplies the required result. A necessary customer-specific approval or local adaptation may remain bespoke. A repeated workaround may instead expose a missing parameter, interface condition or Method step. Actual substitution, evidence validity and assurance claims retain their subject rules; resemblance between instances does not establish those claims.
 4. **Choose the next sufficient result.** The shared rule, its permitted changes and the remaining local work may finish the account. When considering a repair under :4.5, trace its consequences through an affected delivery, including who would take on the work moved elsewhere. C.32 can use the proposed change as a candidate. Record a relocation as accomplished when it has taken effect.
-5. **Count when a count or share matters.** Select the population, unit and reuse test from the question (§§4.1–4.4). For a threshold, bound the result across the possible classifications. If both bounds settle the comparison in the same way, you can stop (§5.2). Otherwise tighten the bounds or resolve the cases that could change the decision. Counted uses, valid evidence reuse and the ability to share a Method across deliveries require different grounds.
+5. **Count when a count or share matters.** Select the population, unit and reuse test from the question (§§4.1–4.4). For a threshold, bound the result across the possible classifications. If both bounds settle the comparison in the same way, that answers the threshold question (§5.2). Keep any separate requirement to document the cases. If the comparison remains open, tighten the bounds or resolve the cases that could change it. Counted uses, valid evidence reuse and the ability to share a Method across deliveries require different grounds.
 
 #### C.31.RSA:4.1 - Typed accounting description
 
@@ -220,7 +220,7 @@ RSA is useful because it points to relocation and repair actions:
 | Evidence is recreated for each instance. | Identify which claim, configuration and conditions the earlier evidence covers. Reuse the result where it still answers the question. For an uncovered condition, the same procedure may generate new evidence. |
 | Regulatory or safety-case residue remains one-off. | Split reusable argument structure from context-specific exception; apply B.3 to the assurance claim, including a claim about safety-case support, and G.6 when a citable provenance path is needed. |
 | Compression hides needed distinctions. | Recover the omitted distinctions or reduce compression. Use C.29 when choosing or transferring the mathematical representation, or relying on its result, leaves an unresolved question. |
-| Bespoke residue protects necessary local variation. | Keep it as a bounded exception with its use conditions and any action-changing limit. |
+| Bespoke residue protects necessary local variation. | Keep it as a bounded exception with its use conditions and the limits on relying on it. |
 
 Where would the work of accommodating a variation move, who would do it and what would that change for the recipient?
 
@@ -388,7 +388,7 @@ Admissible move: record which recovered structural locus was reused, what change
 | ID | Check |
 | --- | --- |
 | `CC-C31.RSA-1` | The account identifies reusable and bespoke loci and the intended use. Reuse an adequate account; triage and full-description forms are optional. |
-| `CC-C31.RSA-2` | An accounting description identifies its structures, aspects, accounting rule, reuse, residue and relevant uncertainty. It states the bounded use and any action-changing restriction. Numeric shares retain the counting and scale basis in section 4.3. |
+| `CC-C31.RSA-2` | An accounting description identifies its structures, aspects, accounting rule, reuse, residue and relevant uncertainty. It states the bounded use and what the figures or other evidence leave open. Numeric shares retain the counting and scale basis in section 4.3. |
 | `CC-C31.RSA-3` | Report-only shares are marked report-only unless every outside-RSA use being made and named in the claim-use boundary meets the conditions defined by its applicable pattern. |
 | `CC-C31.RSA-4` | No text treats RSA as proof of modularity, quality, or any outside-RSA use named in the claim-use boundary. |
 | `CC-C31.RSA-5` | Heterogeneous slot labels are not summed unless a declared accounting basis and aggregation rule make the operation admissible. |
@@ -424,7 +424,7 @@ Costs:
 
 - Some reuse reports remain report-only.
 - Numeric shares require an explicit counting and scale basis. Comparison needs aligned bases and its comparator; each further claim adds only its own required grounds.
-- The pattern raises a source-return question whenever accounting hides distinctions needed by downstream action.
+- The pattern raises a source-return question whenever accounting hides distinctions needed for the requested conclusion or action.
 
 ### C.31.RSA:10 - Rationale
 

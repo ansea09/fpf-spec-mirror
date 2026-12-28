@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:5 — Archetypal Grounding"
-line_start: 143741
-line_end: 143770
+line_start: 144691
+line_end: 144720
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -32,7 +32,7 @@ A candidate language has a “Reuse review” entry and cites H and L, but its b
 
 The map locates the topic, and the reader can recover the review action. The entry gives no test for matching the reviewed claims, question, grounds and qualification window, or for stopping a source-dependent recheck when its argument is unavailable. Return those missing conditions to the body that promises the decision.
 
-Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck any judgement whose basis changed.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. If a required argument is unavailable when the decision is due, limit the conclusion. This is a constructed comparison. Actual review performance remains to be established.
+Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck judgements still needed where their basis changed. Honour any required checks.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. If a required argument is unavailable when the decision is due, limit the conclusion. This is a constructed comparison. Actual review performance remains to be established.
 
 #### F.0.2.RC:5.2 - Change one source without rewriting the repertoire
 

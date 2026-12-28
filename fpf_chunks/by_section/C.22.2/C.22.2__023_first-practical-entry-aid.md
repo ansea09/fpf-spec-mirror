@@ -6,12 +6,12 @@ section_id: "C.22.2:22"
 section_title: "First Practical Entry Aid"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__023_first-practical-entry-aid.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:22 — First Practical Entry Aid"
-line_start: 71502
-line_end: 71525
+line_start: 72448
+line_end: 72471
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,10 +72,10 @@ These likely practitioner entry phrases point to `C.22.2`:
 
 Direct-entry cues that are not `C.22.2`:
 
-- accepted method or work planning: use `A.15`;
+- To relate an accepted method to the work or to plan the work, use `A.15`.
 - Use A.2.4 for evidence or status use of an episteme. For proof, provenance, reliability or assurance apply the rule for the particular claim. Add A.10 for a replayable account, G.6 for a graph and B.3 for an assurance claim where required.
 - local choice among explicit options: use `C.11`; use `G.5` when selector-facing set-result declaration is current; when that result already exists and actual audience availability is current, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability;
-- For a tool call use C.24, for a gate decision A.21 and for autonomy E.16. Keep only the relevant cue or reference.
+- If the performer still needs to decide what to do in ongoing work, use A.15.7. For planning tool or service calls to carry out a chosen action use C.24, for a gate decision A.21 and for autonomy E.16. Keep only the relevant cue or reference.
 - ordinary discussion with no downstream receiving use: no `C.22.2` use.
 
 For a first card, try the six questions in §2.1 on one page. Which of the listed next uses can you support? If the recipient needs to know who could change the result even after a successful delivery, start with §2.2.

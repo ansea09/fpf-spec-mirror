@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.EA.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
-line_start: 51565
-line_end: 51742
+line_start: 52509
+line_end: 52686
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -72,7 +72,7 @@ When the participant is developing their own thought, hold back your suggestions
 
 Record a phrase when it prevents losing the developing point or helps someone use it. An ordinary conversation need not produce a separate record.
 
-**Does an interpretation fit the episode?** Follow the episode as you recall it. What would the proposed reading lead you to expect at the moment that matters? Let the participant correct the first point of disagreement. Use the available dialogue, document or work before asking for a missing fact that could change the next move.
+**Does an interpretation fit the episode?** Follow the episode as you recall it. What would the proposed reading lead you to expect at the moment that matters? Let the participant correct the first point of disagreement. Use the available dialogue, document or work before asking for a missing fact that could change the interpretation or the next move.
 
 **Would the suggested remedy help?** Where would it first change what happened? What must the participant already have noticed, decided or obtained to use it? If the difficulty prevents that very step, improving what follows leaves it in place. Check both your reading of the concern and how the remedy is supposed to work. Either can fail. A correction can reveal the limit of a reading while leaving the explanation open. [B.5.PI §4.3](https://fpf.tools/B.5.PI:4.3) shows how to use that limit to begin an inquiry.
 
@@ -120,7 +120,7 @@ The designer's request to explain what “no room” meant can end with that dis
 
 #### B.5.EA:5.2 - A teacher's “they do not understand”
 
-A teacher says, “They do not understand.” Asked when this became apparent, the teacher recalls that some learners waited for the name of a method and then followed it correctly. “What would help them choose?” Then the teacher remembers that only those who began immediately had a diagram.
+A teacher says, “They do not understand.” Asked when this became apparent, the teacher recalls that some learners waited for the name of a method and then followed it correctly. The teacher tries again. “They can follow the method. What were they looking at when they had to choose it?” The teacher recalls that only those who began immediately had a diagram. “I still don’t know what the others would have done with it.”
 
 Suppose the class was revising the two-session allocation in C.39.RO:5.2. A and C shared one session, B and D the other. The new conflict AC means that A and C have to be apart. What work did the diagram do? If it supplied conflicts missing from the assignment, make those facts available to everyone. If it also outlined which activities had to move together, someone had already worked that out for the learners.
 

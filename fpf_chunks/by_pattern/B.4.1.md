@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.4.1.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
-line_start: 50833
-line_end: 51086
+line_start: 51777
+line_end: 52030
 dependencies:
   - "A.15"
   - "A.16"
@@ -63,7 +63,7 @@ Choose how far to follow the cue. Hold the local observation fixed and vary its 
 
 **Which questions can one warning open?** For action, find a response the recipient can carry out in time under the conditions still possible. For an explanation, find an observation on which the competing accounts could differ. For a duty, identify the applicable rule or undertaking. [What made it binding on this party](https://fpf.tools/A.2.8:4.2)? Establish whether the trigger occurred and the duty still holds. Where action could destroy evidence for a second inquiry, locate what can be observed or preserved before intervening without delaying a required response. Distinguish a predicted breach from a trigger that has already occurred. The terms may require action on the forecast itself.
 
-**When the warning concerns elapsed time**, identify the start and end each report actually uses. For the same occurrence and end on a common time scale, subtract the shorter elapsed time from the longer. The common end cancels, leaving the interval between their starts. To attribute it to a particular activity, establish that its boundaries match those starts. To intervene during the interval, work back from [when an intervention could still help](https://fpf.tools/C.27.RTA:4.4.1). Which signal could the recipient recognise and act on in time?
+**When the warning concerns elapsed time**, identify the start and end each report actually uses. For the same occurrence and end on a common time scale, subtract the shorter elapsed time from the longer. The common end cancels, leaving the interval between their starts. To attribute the whole interval to an activity, establish that it occupied the interval, accounting for any gaps. To count several periods of waiting, establish when the request was waiting and count each such period once. To intervene during the interval, work back from [when an intervention could still help](https://fpf.tools/C.27.RTA:4.4.1). Which signal could the recipient recognise and act on in time?
 
 **What would make the recipient choose differently next time?** If the recipient will have to choose again, vary a ground for today's choice while keeping the published result fixed. What would tell them it had changed? Check that following the proposed route leaves them a way to learn that in time (§20.2).
 
@@ -210,7 +210,7 @@ The investigator would need grounds for explaining the delay. The duty manager w
 Suppose the only question now is whom to notify. The record establishes that the trigger was reached at one of two service desks during the covered window, but leaves the desk unidentified. If the current rule sends alerts from both desks to the same manager, the operator can notify that manager now. If the rules require different recipients and restrict disclosure to the responsible one, the same record leaves the choice open until the desk can be identified or an authorized disposition valid in both cases is found. A commission to publish the continuations for later shifts still requires an available publication. Neither a route choice nor its publication establishes that the notification was sent.
 
 #### B.4.1:13.2 - Inquiry case
-Two reports measure “latency” from submission to reply and from worker start to reply. Match the same attempt and reply on a common time base. The difference is worker start minus submission time. To isolate time in a queue, measure from entry to exit. Check whether submission coincides with entry and worker start with exit. Recover missing times for this attempt where possible. Otherwise capture them on the next test and leave the old interval open. The editor can label the intervals as soon as their definitions are known.
+Two reports measure “latency” from submission to reply and from worker start to reply. Match the same attempt and reply on a common time base. The difference is worker start minus submission time. If the request waited in one queue from submission until worker start, that difference gives its waiting time. If it left for a check and came back, exclude the time away. A counter of time spent waiting may suffice. Recover missing evidence for this attempt where possible. If another test is needed, arrange to capture what matters and leave any unresolved part of the earlier wait open. The editor can label the intervals as soon as their definitions are known.
 
 Suppose a queue warning prompted the team to move waiting requests to another service. The next shift inherits the change and its rationale. If the new service records only worker start and reply, a long wait and no wait can now look alike. Match starts to original submissions to recover the full delays to start. To intervene within five minutes, the shift could use a warning from the submission service while the request is still waiting. Allow time for action after the warning. The recipient may never need the timestamp. To establish excessive **total** delay afterwards, submission and reply times alone may suffice.
 
@@ -225,7 +225,7 @@ For a new task family, `ProblemAbductionRoute`, `TaskFamilySpecializationRoute` 
 State the grounds for the live route or routes, the selection status, and the basis for any current-use or retirement claim. Preserve the alternatives that still matter to the recipient.
 
 #### B.4.1:14.1 - Minimal route package
-Use the minimal route package in §4 (Solution).
+Can the next recipient recover the cue, the live alternatives, what supports each, any choice already made and what could still change it (§4)?
 
 #### B.4.1:14.2 - Selected route is not endpoint governance
 Publishing the choice can complete the commission. For a further result apply the receiving pattern under its own conditions (§15.4).
@@ -251,7 +251,7 @@ An operator-facing disturbance may support both:
 - an immediate intervention-oriented route,
 - and a slower explanatory route.
 
-For both needs publish both continuations with their grounds and selection conditions. An authorized operator can act on sufficient grounds while the explanation remains open.
+When the publication must cover both needs, give both continuations with their grounds and selection conditions. An authorized operator can act on sufficient grounds while the explanation remains open.
 
 #### B.4.1:15.3 - From a request to a question about commitment
 A request for a faster response can prompt several inquiries. What would earlier notice let the recipient do? Investigate that use to establish the need. What causes the delay? Investigate the work. Has anyone promised a faster response? Take `CommitmentInquiryRoute` to check the terms and parties. The inquiry can establish that the parties have yet to agree on a deadline.
@@ -271,10 +271,10 @@ For a selected further question or task, continue under the subject pattern when
 ### B.4.1:20 - Route Evidence and Discrimination Package
 
 #### B.4.1:20.1 - Evidence-per-route rule
-Each live route should cite the cue and other grounds supporting it. Supply any missing grounds so readers can assess them.
+Each live route should cite the cue and other grounds supporting it. Where a needed fact is unknown, explain what warrants keeping the route open and what would justify taking it.
 
 #### B.4.1:20.2 - Discriminator publication
-Name the missing fact and the question it would resolve. For a recurring choice, carry the proposed response through to what the next recipient can observe before deciding. Among all situations with that evidence, which continuations work in each? A continuation common to all suffices for action. If there is none, even agreement on a response for each pair may leave the recipient unable to choose. [Work back to a source of the missing distinction](https://fpf.tools/B.4:4.4) or find who could act earlier. A signal that a limit is about to be reached may suffice where reconstructing the elapsed time would require several readings (§13.2).
+Name the missing fact and the question it would resolve. For a recurring choice, carry the proposed response through to what the next recipient can observe before deciding. Among all situations with that evidence, which continuations work in each? One feasible, authorized response that meets the need in all those situations can settle the action question. If there is none, even agreement on a response for each pair may leave the recipient unable to choose. [Work back to a source of the missing distinction](https://fpf.tools/B.4:4.4) or find who could act earlier. A signal that a limit is about to be reached may suffice where reconstructing the elapsed time would require several readings (§13.2).
 
 #### B.4.1:20.3 - Multi-route state is not yet a lineage fork
 One routed cue set may keep several candidate routes live without forking lineage. A fork claim requires distinct successor epistemes or project records and the lineage relation under their identity and lineage rules. State the preserved and lost content needed for that claim. Publication availability and any responsibility or authority handoff remain separate claims.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MWA.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
-line_start: 89376
-line_end: 89643
+line_start: 90326
+line_end: 90593
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -44,9 +44,9 @@ keywords:
 
 ### C.32.MWA:1 - Problem frame
 
-Use this pattern when a decision about related methods and their use depends on several structures that do not line up one-for-one: how methods are composed, how work is performed, what supports it, and how methods are developed or retained. The question may involve different wholes and relations even when one source shows them in aligned rows.
+Use this pattern when a question about related methods and their use depends on several structures that do not line up one-for-one: how methods are composed, how work is performed, what supports it, and how methods are developed or retained. The question may involve different wholes and relations even when one source shows them in aligned rows.
 
-The subject is one or several related Methods considered together with their performance, support and development. Identify the relevant Methods, performed or planned Work, participating or supporting Systems, descriptions and models, capabilities and providers, and cultural relations separately. Select only what can change the decision. The account can include relations beyond a Method's constituents: using a platform to perform a Method does not make that platform part of the Method. Each precise C.30 architecture claim names its own holon and selected structure.
+The subject is one or several related Methods considered together with their performance, support and development. Identify the relevant Methods, performed or planned Work, participating or supporting Systems, descriptions and models, capabilities and providers, and cultural relations separately. Select what can affect the answer or its grounds. The account can include relations beyond a Method's constituents: using a platform to perform a Method does not make that platform part of the Method. Each precise C.30 architecture claim names its own holon and selected structure.
 
 Here **method** is the main name for a reusable way of doing. **Practice** can name the same way, often emphasizing its established use, as E.10:0.2c.21a explains. A claim about performed Work, a community or a description requires those separately identified objects; the wording itself introduces no broader Practice whole.
 
@@ -54,7 +54,7 @@ The primary working reader is an architect, methodologist, practice designer, or
 
 **What has to change together?** If you are deciding how to divide a method, which changes to introduce together or how large a release to make, start with [the choices to leave to practitioners](https://fpf.tools/C.32.MWA:4.3.1). To choose what to offer first and what can wait, [compare the possible releases and their continuations](https://fpf.tools/C.32.MWA.RL:4).
 
-**First useful move.** Decide what you need to establish about the arrangement. What provision is already secured, and on what terms? To describe how a job was actually done, recover that performance. For a proposed arrangement, establish what would make its contributions available together. Different parts of one account can have different status. Select the structures that can change the decision.
+**First useful move.** Decide what you need to establish about the arrangement. What provision is already secured, and on what terms? To describe how a job was actually done, recover that performance. For a proposed arrangement, establish what would make its contributions available together. Different parts of one account can have different status. Select the structures that matter to the finding or decision.
 
 **What goes wrong if missed.** A source layout is mistaken for the arrangement it describes. A list becomes levels, a procedure becomes a hierarchy, overlapping activities become a sequence, a model becomes the thing modeled, or a future design acquires fictitious performed Work. A local repair may also look successful only because its unresolved burden moved to another structure or scope.
 
@@ -116,7 +116,7 @@ A description or demonstration may give the performer what is needed to try it. 
 
 1. **Choose an entry.** For a claim about performed Work, start with an identified occurrence and recover its A.13 and A.15.1 grounds. For a claim about what can already be obtained, check the applicable agreement, qualification, access and availability. For a proposed organization of Method use, start with the intended use or WorkPlan and identify what must become effective. An approval can settle a design obligation before the first use. To establish performance or its effect, recover evidence for that claim.
 2. **Name the subject and participants.** State the subject under discussion (`EntityOfConcern`) and the kinds of the participants before classifying rows or positions. A source word such as *practice*, *layer*, *role*, *model*, or *provider* does not settle those kinds.
-3. **Build alternatives for the question.** State whether the alternatives are competing architecture accounts of the same arrangement, proposed changes to that arrangement, or both. Competing accounts can reveal a relation that a sequence-only description misses; proposed changes alter how the Methods would be used or supported. Keep those comparisons distinct. Develop or reuse alternatives that can change the decision or fail on different cases. When NQD is the current generation test, retain NQD-distinct candidates: their novelty is not a relabeling, their use-value preserves the declared constraints, and their diversity exposes different failure modes. A first layout needs examination against the question; retain it when it supplies an adequate answer. Do not turn NQD into one scalar score.
+3. **Build alternatives for the question.** State whether the alternatives are competing architecture accounts of the same arrangement, proposed changes to that arrangement, or both. Competing accounts can reveal a relation that a sequence-only description misses; proposed changes alter how the Methods would be used or supported. Keep those comparisons distinct. For a comparison, develop or reuse alternatives that can change the finding or decision or fail on different cases. When NQD is the current generation test, retain NQD-distinct candidates: their novelty is not a relabeling, their use-value preserves the declared constraints, and their diversity exposes different failure modes. A first layout needs examination against the question; retain it when it supplies an adequate answer. Do not turn NQD into one scalar score.
 4. **Recover each relation used.** In the practitioner’s terms, state whether the source claim concerns Method composition or order, Work parthood or overlap, a subject relation, description or model use, a capability or provider dependency, cultural dynamics, or another admitted relation. Use the pattern that defines or constrains that relation when the claim matters to the answer. For structures of a Method and its uses, C.30.ASV:4.5a helps select the question before drawing its representation. If the same instructions lead to different work in two places, what could the participants express or challenge, what means could they bring together and whose cooperation could they secure? Which difference could open or close a choice before anyone tries the method? For the effect of organizing the design work itself, see [C.32.CONWAY §4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1). See the terminology check in [§5](https://fpf.tools/C.32.MWA:5).
 5. **Separate the described objects from their descriptions.** Keep identified Methods, Work, Systems and their relations distinct from the descriptions, models, views and coarse-grained accounts about them. A description can itself be used in Work; name that use separately from what it describes. State the correspondence and the distinctions each description preserves or loses.
 6. **Resolve a whole-identity question when needed.** Use `B.2` when the current claim raises a consequential question about retaining the identified Method, Work, System or Discipline whole or identifying a new one. Keep the existing whole when a supported explanation is sufficient, and retain uncertainty when the needed basis is missing. Reidentify a selected structure under `A.22`'s four identity discriminators when the claim requires a different selected structure.
@@ -129,14 +129,14 @@ Write the first result as a short account that another practitioner can use with
 
 ```text
 Current architecture question:
-Entry: obtaining / possible-future organization of Method use; status of each relied-on claim
+Entry: how the work was done, what is available or what is proposed. Which claims are supported?
 Grounds for actual performance, effective provision or proposed use:
 Useful result at stake:
 Selected structures and the relations used:
 Correspondences between described objects and descriptions, with losses:
 Alternatives: competing accounts / proposed arrangements / both
 Main conflict and any moved residual or burden:
-Alternative that changes the current decision:
+If comparing, what difference affects the answer or decision?
 Source-return or later-test condition:
 ```
 
@@ -185,7 +185,7 @@ With a fixed order and additive costs, does reaching the same point always leave
 
 #### C.32.MWA:4.4 - Stop, lower, and reopen
 
-Stop when the short synthesis identifies the entry, selected structures and relations, consequential correspondences and losses, any conflict or moved burden, and the next useful action. Include different alternatives when the receiving question needs a comparison; an adequate account or retained arrangement can finish without inventing another option. Add a view only when it can change the answer.
+Stop when the short synthesis identifies the entry, selected structures and relations, consequential correspondences and losses, any conflict or moved burden, and the supported conclusion or next useful action. Include different alternatives when the receiving question needs a comparison; an adequate account or retained arrangement can finish without inventing another option. Add a view only when it can change the answer.
 
 Limit the conclusion that lacks its grounds. For performed work, identify the occurrence. For a right, booking or other effective provision, check its terms and availability. For a proposed arrangement, recover the intended use and what is still needed for it to work. Keep the other supported conclusions and obtain the particular missing source when the decision depends on it.
 

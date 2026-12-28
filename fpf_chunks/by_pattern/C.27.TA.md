@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.TA.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
-line_start: 75039
-line_end: 75294
+line_start: 75989
+line_end: 76244
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -80,7 +80,7 @@ The same word can call for a simple calendar reference in one task and a measure
 
 #### C.27.TA:4.1 - Definition
 
-A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Recover its temporal reference and extent. For relative order, identify the corresponding occurrences. For duration, identify the events that start and end the interval and the basis for comparing their times. For recurrence, specify what recurs, the rule and when it applies. A calendar window is needed only if it affects the claim ([§5.4](https://fpf.tools/C.27.TA:5.4)). Use C.27 for a separate adequacy judgement when its answer could change the receiving use.
+A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Recover its temporal reference and extent. For relative order, say which events correspond. For a rule specify which occurrences count. For a history match the actual occurrences. For duration, identify the events that start and end the interval and the basis for comparing their times. For recurrence, specify what recurs, the rule and when it applies. A calendar window is needed only if it affects the claim ([§5.4](https://fpf.tools/C.27.TA:5.4)). Use C.27 for a separate adequacy judgement when its answer could change the receiving use.
 
 Typical predicates and qualifiers include `timeWindow`, `duration`, `latency`, `freshness`, `currentness`, `validityWindow`, `cadence`, `rhythm`, `synchronization`, `trajectory`, `recoveryTiming`, `stabilizationTiming`, `effortOverTime`, `inertiaOrResidue` and `refreshOrReopenCondition`.
 
@@ -113,7 +113,7 @@ TemporalAspectStatementClaimContent:
 
 When the statement is materialized, its claim content belongs to a `C.2.1` episteme. `entityOfConcernRef` resolves the bearer or claim being qualified; `aspectPredicate` states the property; `temporalReference` supplies the clock, event order or other timing basis. Include `windowOrInterval` when the claim is restricted to that extent or its interpretation requires one. Preserve any interval already asserted by the claim.
 
-Add the remaining fields only when their values change the claim or receiving action. PatternID citations identify applicable rules. A claim about another direct relation needs that relation's declaration; an assertion of an obtaining occurrence also needs its actual participants and conditions. Scheme, scope, Structure, source and use references retain the identity and conditions defined by their respective patterns.
+Add the remaining fields only when their values matter to the claim, its grounds or its use. PatternID citations identify applicable rules. A claim about another direct relation needs that relation's declaration; an assertion of an obtaining occurrence also needs its actual participants and conditions. Scheme, scope, Structure, source and use references retain the identity and conditions defined by their respective patterns.
 
 #### C.27.TA:4.3 - Direct Use and Rule Citation
 
@@ -140,7 +140,7 @@ Choose the timing rule by what the recipient needs. An average rate can leave al
 
 For synchronization, pair the events that belong together and state which times of one allow the other. Equal rates allow different offsets. For a promise from request to receipt, follow the same request through its waits, transfers and processing. Add delays along a sequence. When the parallel results are all required, each remains usable and nothing else is missing, the last arrival determines readiness. Include resource conflicts and count a common delay only once along each path. Separate upper bounds may secure the deadline even if they cannot all occur together. One permitted late outcome refutes a guarantee for that plan. To rule out even a possible timely completion, exclude a timely finish on every feasible course (C.43 §4.5). Compare [two ways of timing the same work](https://fpf.tools/C.27.TA:5.4).
 
-**Was it available before the choice?** Identify the event that made the result usable by this participant. A chain of established dependencies can tell you the order without dates. Connect each sending to the receipt of that very message. Follow the order within each process and the transfers between them. Would a link still hold if the recipient used an earlier copy? Try the other [possible matches](https://fpf.tools/A.6.REL:4.2.1). For order alone, see [B.1.4 §4](https://fpf.tools/B.1.4:4).
+**Was it available before the choice?** Identify the event that made the result usable by this participant. A chain of established dependencies can tell you the order without dates. Connect each sending to the receipt of that very message. Follow the order within each process and the transfers between them. Would a link still hold if the recipient used an earlier copy? Try the other [possible matches](https://fpf.tools/A.6.REL:4.2.1). For what the order alone settles, see [B.1.4 §2.1](https://fpf.tools/B.1.4:2.1).
 
 **Must the clocks agree?** With calibrated rates in one time unit and an unknown fixed origin per clock, add each reading to its clock’s origin to obtain the event time. The origin cancels in a difference on the same clock. Take events A and B with exact readings a and b on different clocks. Subtract the two event times. The delay from A to B is `b − a` plus the second origin minus the first. Subtract `b − a` from both limits on the delay to bound that difference of origins. For a single event observed by both clocks, set the delay to zero. With rounded readings, bound each event time relative to its origin by the interval the reading represents. Give a clock a new origin after a reset.
 
@@ -223,7 +223,7 @@ TemporalAspectStatementClaimContent:
   entityRulePatternCitation: A.22 plus the applicable C.30 architecture-structure pattern.
   sourceOrUseBoundaryRef?: the C.30 architecture claim supplying this expected recovery-timing assertion.
   claimOrWorkScopeRef?: A.2.6 claim scope for the pump-station operations service in the two comparison cycles.
-  aspectPredicate: recoveryTiming. Fewer hours below required capacity during overlapping outages in R15 than in the last full cycle under the old rule.
+  aspectPredicate: recoveryTiming. Total time below capacity during overlaps. Fewer hours below required capacity during overlapping outages in R15 than in the last full cycle under the old rule.
   temporalReference: release train cycle.
   windowOrInterval: all of R15 and the last full cycle under the old rule. Record separately when the new rule first applied to outage decisions.
   measuredReadingRef?: hours below required capacity during overlapping outages in each cycle, including the last full cycle under the old rule, if measured under C.16.
@@ -232,14 +232,14 @@ TemporalAspectStatementClaimContent:
   receivingUseRulePatternCitation: A.3.4 for bounded transformation, C.30 for selected architecture structure, and the evidence/result pattern for an observed effect.
   validityOrCurrentnessCondition?: valid only while the same selected structure, release train, and conflict indicator remain in force.
   refreshOrReopenCondition?: reopen if the conflict indicator worsens, the release train changes, or the selected structure changes before R15 close.
-  blockedLocalOverread: to assess the effect, compare actual shortfalls under comparable demand and identify which outages the rule changed.
+  blockedLocalOverread: compare shortfalls under comparable demand. To attribute a difference to the rule, establish which decisions it could affect and what would have happened under the alternative (C.28).
 ```
 
 #### C.27.TA:5.4 - Work Rhythm
 
 “Each approval follows its corresponding review” states relative order even without a calendar date ([§4.1](https://fpf.tools/C.27.TA:4.1)). A deadline adds a different constraint.
 
-A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same submission from receipt through the handoff to the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first stage starts at submission, each stage takes at most one elapsed day, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the agreed submission and delivery times can give the duration directly.
+A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same request from submission through receipt, handoff and delivery of the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first reviewer receives the request at submission, each reviewer finishes within one elapsed day of receiving it, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the agreed submission and delivery times can give the duration directly.
 
 A turnaround commitment allows irregular arrivals and deliveries. If the question concerns the rhythm of the work, identify the events meant to recur and the relation their timing must preserve. For example, a second review scheduled before the next publication depends on the phase of the first handoff within each publication cycle. Check that relation over the cycles covered by the claim.
 
@@ -254,7 +254,7 @@ If the agreement instead gives each reviewer two days from receipt, assess the t
 | Check | Requirement |
 | --- | --- |
 | `CC-C27TA-1` | The result identifies the bearer or claim, temporal property, and reference and extent needed to interpret it. A window is required when the asserted claim depends on that window. A materialized result has claim content in a `C.2.1` episteme. |
-| `CC-C27TA-1a` | No generic context value is required. Measurement, effective scheme or scope, selected Structure, source or use boundary, local-use condition, currentness, reopen, coupling, direct relation, PatternID citation, and blocked overread appear only when changing that value could change the claim or receiving action. |
+| `CC-C27TA-1a` | No generic context value is required. Measurement, effective scheme or scope, selected Structure, source or use boundary, local-use condition, currentness, reopen, coupling, direct relation, PatternID citation, and blocked overread appear only when that value matters to the claim, its grounds or its use. |
 | `CC-C27TA-2` | The aspect label is a predicate or qualifier in claim content, not an identified temporal-aspect object, and the statement distinguishes the positive claim from C.27 adequacy. |
 | `CC-C27TA-3` | When present, PatternID citations are ordinary rule locators. Any direct relation uses a separate declaration reference and cites an obtaining occurrence only after its own predicate passes. |
 | `CC-C27TA-4` | Rhythm or cadence claims identify recurrence or order and its timing basis. Observational claims retain their observation window; general or planned rules retain their applicability. Cross-bearer fields are needed when the receiving use depends on that relation. |

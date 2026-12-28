@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.0.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
-line_start: 55676
-line_end: 55914
+line_start: 56622
+line_end: 56860
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,15 +42,15 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**Plain-name.** Question form for entering abduction.
 
-**Use this when.** A stabilized cue, opportunity, probe-related observation or anomaly raises an explanatory question for B.5.2. Make the question, its scope and its motivating grounds available to the intended investigator through a permitted channel while rival explanations remain open.
+
+**Use this when.** A stabilized cue, opportunity, probe-related observation or anomaly raises an explanatory question for B.5.2. Give the investigator the kind of question, what needs explaining, its scope and the grounds for asking, using a permitted channel. Can they compare rival answers without assuming one?
 
 **What goes wrong if missed.** A cue is forced into anomaly form, an opportunity is treated as a hypothesis, or a prompt-like sentence smuggles in the preferred answer before rival hypotheses can be compared.
 
-**What this buys.** A common entry criterion for abduction: prompt species, open question, scope and motivating grounds remain recoverable while candidate explanations stay open.
 
-**Not this pattern when.** When the object is a cue that still needs preservation or stabilization (`A.16.1`), a language-state threshold claim (`C.2.4`, `C.2.5`), a chosen hypothesis (`B.5.2`), or a selector decision about methods, substrates, or portfolios.
+
+**Other questions.** Preserve or clarify a cue with `A.16.1`. For a language-state threshold use `C.2.4` or `C.2.5`. Compare explanations in `B.5.2`. For a choice among options see §4.3.
 
 ### B.5.2.0:0 - Question, account and publication form
 
@@ -137,7 +137,7 @@ When returning to an earlier abductive inquiry, determine what changed and what 
 | Changed explanatory demand, subject or relevant scope | State the new question and its relation to the earlier one. If it would replace an assigned question, establish whether the change is authorized or remains a proposal. Check entry grounds for any question taken into B.5.2. |
 | Several distinct questions were bundled | Distinguish their accounts. Use B.5.2's split return when separate explanatory comparisons are needed; continue the needed questions under their entry conditions. |
 | An expression lost a condition needed to recover the question | Restore the expression before reusing the account or its answers. |
-| The initiating ground fails or an adequate answer is already available | Abort or retire the current attempt as appropriate; preserve the earlier account and the reason for stopping. |
+| The question loses its remaining grounds or an adequate answer is already available | Abort or retire the current attempt as appropriate; preserve the earlier account and the reason for stopping. |
 
 #### B.5.2.0:4.3 - Boundary rule
 An account enters B.5.2 only when its question and declared prompt species meet the entry conditions in §4.1–4.2 and §17. For a choice among available probes, actions or specialist options, use C.11. Use C.38 to develop incomplete alternatives for the same intended result, C.11.DUA to examine an unclear evidence demand, and C.19 when the question is policy over a still-live candidate pool. C.18 records generation and comparison results; C.22.1 describes an adaptation signature. Neither performs the missing choice. An explanatory subquestion arising during planning can still enter B.5.2 on its grounds.
@@ -193,7 +193,7 @@ In a constructed service case, latency rises from 8 ms to 40 ms under the same d
 An opportunity cue may raise an explanatory question about an indicated advantage without a failure. For example, an unexpectedly stable response in one operating range invites rival explanations of that stability. Whether to exploit the opportunity is a separate action choice.
 
 #### B.5.2.0:13.3 - Probe-style prompt
-A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? If the question is instead which available probe is cheapest or most discriminating for the purpose, use C.11. The probe choice does not require an abductive prompt merely to acquire that input form.
+A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? A comparison of costs or discriminating power can stand on its own. For a decision among available probes use C.11. Neither question requires an abductive prompt.
 
 #### B.5.2.0:13.4 - Specialization-sensitive prompt set
 Use a specialization-sensitive species for its explanatory question in §4.1.1. For example, a measured performance contrast can prompt rival explanations tied to a declared task family and budget. Acquiring a specialist Method or competence bundle instead requires the applicable option or alternative-development decision. Retain task family, threshold, budget and cue provenance in whichever receiving use needs them; prompt publication does not select the acquisition.
@@ -235,10 +235,10 @@ A prompt account states what is being asked and why, while leaving the answer op
 
 #### B.5.2.0:14.3 - Prompt provenance remains load-bearing
 
-The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If neither makes those grounds available to that investigator, qualify that use.
+The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If the investigator cannot obtain the necessary grounds, state what this prevents. Keep the original account distinct from what the investigator can use now.
 
 #### B.5.2.0:14.4 - Check prompt against silent promotion
-An assurance reader should watch for the common mistake where authors silently upgrade a prompt into a hypothesis merely because the prose sounds explanatory. If the text already leans on one preferred answer as settled, either rewrite it back into an open question or explicitly apply the governing pattern that carries the asserted answer.
+What conclusion would a reader take as settled? Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
 
 ### B.5.2.0:15 - Species boundary reminders
 

@@ -6,12 +6,12 @@ section_id: "C.16:8"
 section_title: "Measurement-result boundaries (Normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__009_measurement-result-boundaries-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:8 — Measurement-result boundaries (Normative)"
-line_start: 65060
-line_end: 65076
+line_start: 66006
+line_end: 66022
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -63,10 +63,10 @@ Keep the following objects distinct even when one carrier displays several of th
 | Indication | What displayed or decoded value did the instrument provide under its indication semantics? |
 | Actual subject state | What obtains for the physical, social, architectural, or epistemic subject independently of the record? |
 | Measurement result | What value or values are attributed to the measurand, with relevant method, model, calibration, uncertainty, and time information? |
-| Measurement-result episteme | What durable C.2.1 claim states that result and its interpretation basis? |
+| Measurement-result episteme | Which C.2.1 episteme states that result and its interpretation basis? |
 | Diagnosis or causal conclusion | What later domain interpretation is supported under its own method and result algebra? |
-| Criterion or acceptance verdict | Did the criterion application return pass, fail, or unknown? |
-| Decision result | What did separate C.11 decision work decide? |
+| Criterion or acceptance verdict | What did applying the criterion establish? Does that settle acceptance under the rule, or must someone also accept the item (§11)? |
+| Decision result | If a choice was needed, who decided what, on what grounds (C.11)? |
 
 The carrier, dashboard, ledger, criterion clause, and evidence path may represent or cite several rows. None collapses their identities or establishes another row by presence alone.
 

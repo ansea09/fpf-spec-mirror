@@ -6,12 +6,12 @@ section_id: "C.40.OD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:4 — Solution"
-line_start: 106109
-line_end: 106286
+line_start: 107059
+line_end: 107236
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -196,7 +196,7 @@ Which inputs could replace one we assumed had to come first? Work back from its 
 
 An alternative discarded for failing the old criterion can supply the missing variation. Recover [what earlier selection excluded](https://fpf.tools/C.40:4.2.10). Which rival predictions must [survive selection](https://fpf.tools/B.5.2.1:4) for the proposed trial? Could the successor obtain them again? Work back from the comparison to the material, operations and observations the successor needs together. To recover a discarded means of producing a variation, try [other starting points](https://fpf.tools/C.40:4.12.1) and check the resulting work. Reconsider what to keep, what to try and what to teach (C.40 §§4.2, 4.7, 4.11, [B.5.2.1 §10.1](https://fpf.tools/B.5.2.1:10.1)).
 
-**Who gained the ability to improve?** Which judgements did a supplied representation make for the reader? Which could they recover from what remains available (C.2.8 §4.6)? Compare on shared questions, then on a changed task from an unfamiliar source. Which new question can the successor [devise and try](https://fpf.tools/Library.Reference:9.1.1.1)? A change of task mix can favour old skills. Compare what arrives next, the help available, the means to vary what was retained and the cost of learning, recognising the occasion and acting (E.23.CDI §4.2.2, E.10.INT §5.2). Measure shortening separately.
+**Who gained the ability to improve?** Which judgements did a supplied representation make for the reader? Which could they recover from what remains available (C.2.8 §§4.3–4.5)? If they can inspect only certain fields together, check which answers these determine (C.2.8 §4.6). Compare on shared questions, then on a changed task from an unfamiliar source. Which new question can the successor [devise and try](https://fpf.tools/Library.Reference:9.1.1.1)? A change of task mix can favour old skills. Compare what arrives next, the help available, the means to vary what was retained and the cost of learning, recognising the occasion and acting (E.23.CDI §4.2.2, E.10.INT §5.2). Measure shortening separately.
 
 Trace [who contributed what to the next generation](https://fpf.tools/C.40.EV:4.3). Improvement becomes recursive when an improved way of improving contributes to a later improvement (C.40.NP §4.4). Compare attainable changes with comparable means including evaluation. Look for a new class of problems or a change in how improvements arise. One continuation establishes no indefinite trend. A recipient can continue after a provider leaves. Stop an exhausted or harmful branch and preserve useful knowledge.
 

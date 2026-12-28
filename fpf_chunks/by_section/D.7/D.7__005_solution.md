@@ -6,12 +6,12 @@ section_id: "D.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:4 — Solution"
-line_start: 113556
-line_end: 113678
+line_start: 114506
+line_end: 114628
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -71,7 +71,7 @@ Test what happens to anyone who never reaches this step. Find another way in or 
 
 #### D.7:4.3 - What would the first approach tell someone?
 
-**What would change hands?** Compare the original service with the proposed protection. At each transfer, in what capacity is each party acting? Who sends what information about whom to whom? On what condition may it pass, and what may the recipient do with it? Is anyone’s consent necessary? Would it suffice for each use or further transfer? Compare both arrangements with the terms justified for this activity. A change of role or terms can change what is permitted even if the same people exchange the same words. If the terms are disputed, [return them to the parties](https://fpf.tools/D.4:2.1).
+**What would change hands?** Compare the original service with the proposed protection. At each transfer, in what capacity is each party acting? Who sends what information about whom to whom? On what condition may it pass, and what may the recipient do with it? Is anyone’s consent necessary? Would it suffice for each use or further transfer? Compare both arrangements with the terms justified for this activity. A change of role or terms can change what is permitted even if the same people exchange the same words. [What does someone who has left the role still know?](https://fpf.tools/CONF.2:4.3) If the terms are disputed, [return them to the parties](https://fpf.tools/D.4:2.1).
 
 Before asking anyone for evidence, name the people who would learn that the request had been made. Who could find out what about whom, through which part of the work and on what terms? Include what an observer already knows about the service and the rule for making contact. A request addressed only to people who suffered a particular loss can identify them even if its wording says nothing about the loss. [Follow a first contact through to delivery](https://fpf.tools/D.7:5.1).
 
@@ -111,7 +111,7 @@ The people entitled to take up an offer may be fewer than those who have to rece
 
 **What must the decision maker be able to tell apart?** For each situation still possible, find the actions that could still secure the result in time and respect the protections in force. Group situations by what this participant can tell when the decision falls due. If no report has arrived, include both the situations in which none was sent and those in which it is still on its way, whenever both are possible. Look for one action that works throughout each group. Without such an action, no rule based on that information can guarantee the result: the rule must give the same answer throughout a group and every answer would fail somewhere. Where an action works throughout, choosing it requires no further distinction within the group. Check separately any right to know, choose or object.
 
-Suppose the terms require two situations to look alike to this participant at the time of choice. Join them and follow chains of such requirements. The same view at each link means the same view throughout. If this participant must decide on that view, find one action they can choose across the whole set. Checking each pair can give a different action for each pair. [Try changing who receives the reason](https://fpf.tools/D.4:4.1).
+Suppose the terms require two situations to look alike to this participant at the time of choice. Join them and follow chains of such requirements. Check that what the participant can already see respects each requirement. The same view at each link means the same view throughout. If this participant must decide on that view, find one action they can choose across the whole set. Checking each pair can give a different action for each pair. [Try changing who receives the reason](https://fpf.tools/D.4:4.1).
 
 **Could another person make the decision?** A service provider may be entitled to know something that must stay private from an observer. Given what the observer already knows, what could they learn over the whole period of protection? Include visible preparations even if nobody asks for help. Who does the work? What could the observer learn from a delay, from the outcome itself or from what they see afterwards? Different ways of providing the service can look alike. Even the same action can reveal the difference if its effects are visible.
 

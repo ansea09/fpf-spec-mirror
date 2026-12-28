@@ -6,12 +6,12 @@ section_id: "C.2.P:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__009_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:7 — Conformance Checklist"
-line_start: 58348
-line_end: 58371
+line_start: 59294
+line_end: 59317
 dependencies:
   - "A.10"
   - "A.15"
@@ -70,9 +70,9 @@ keywords:
 | `CC-C2P-12` | Source expression, source episteme, publication availability, source-to-use relation, any reverse source-return edge, work-side relation, and physical raw material remain separate. `A.6.P.WMR` or `A.15.4` opens only while its relation or reliance question remains unresolved. |
 
 #### C.2.P:7.1 - Current Scan Boundary
-For FPF-governed wording, use `E.10:0.2`, `E.10:0.2a`, `E.10:0.2b`, `E.10:0.2c`, and `E.10:0.2d` for lexical cues within the connected `F.19` reading.
+Within the connected `F.19` reading, follow §4.2.2 for `E.10` wording cues and selection of the applicable pattern.
 
 The entry condition in §0 also covers unpacking a source before possible FPF transfer.
 
-Do not copy the `E.10` trigger list into this pattern as a second registry. Keep any `E.10` cue or routing result as input and recover source-expression unpacking mode, FPF-governed use mode, current episteme-publication relation set, use disposition, and remaining reader use. Use `A.6.P` only while the remaining direct predicate or participant question is unresolved.
+Do not copy the `E.10` trigger list into this pattern as a second registry. Check that the restored distinctions still let the reader proceed or see why the use is blocked (§4.6). Use `A.6.P` only while the remaining direct predicate or participant question is unresolved.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.LS.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
-line_start: 59387
-line_end: 59632
+line_start: 60333
+line_end: 60578
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -51,7 +51,7 @@ keywords:
 
 **Technical alias.** `LanguageStateFacetProfile` names the optional record form below. A filled profile is an assessment account governed by C.2.1.
 
-**Use this pattern when.** You need to interpret, compare or reuse several language-state readings together. Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
+**Use this pattern when.** You need to interpret, compare or reuse language-state readings and the conditions for using them. If a rule changed, does the old report distinguish the cases that matter now, including cases it omitted (§4.3)? Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
 
 **When to stop.** Reuse an adequate description, reading or profile. Cite existing assessments. Include only what the receiving use needs.
 
@@ -105,7 +105,7 @@ Can a reviewer find the assessed edition, scope, facet selection, readings, any 
 #### C.2.LS:4.3 - Composite readings
 Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what each explanation requires, then identify which requirements conflict with the observations. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
 
-**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? With the recipient’s other information fixed, could two inputs give the same report but call for different decisions now ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10))? If so, look for the distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))?
+**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? With the recipient’s other information fixed, could two inputs give the same report but call for different findings or decisions now ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10))? If so, look for the distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))?
 
 #### C.2.LS:4.4 - Corridor map note
 For a map of the related language-state patterns, see `C.2.2a:15`.
@@ -214,7 +214,7 @@ When publishing a language-state facet profile:
 
 1. identify the decision or operation for which the recipient will use the profile;
 2. choose the facet readings and any conditions that could change that result, and cite the assessments that supply them;
-3. add threshold refs only when a threshold changes routing, repair, or another operative decision;
+3. state or cite any threshold the recipient must apply or needs to check the finding or decision;
 4. when a label such as "mature", "raw", or "ready" carries an operational claim, make the relevant facet readings and conditions visible.
 
 #### C.2.LS:14.2 - For assurance readers
@@ -244,7 +244,7 @@ To turn a selection into an assessment, retain its definition references. Add or
 A publishable `LanguageStateFacetProfile` carries what its receiving use needs:
 
 - the selected refs from :4, with the relevant readings or relation claims, stated here or cited;
-- any threshold refs that substantively affect routing, repair, bridge interpretation, or review load;
+- the thresholds required for the assessment or relied on in routing, repair, bridge interpretation or setting the review effort;
 - the relation to `F` when readers might otherwise treat `F` as a surrogate;
 - any missing or unknown reading or unresolved source or use condition that could change the receiving judgement.
 

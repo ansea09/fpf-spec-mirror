@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.P.DR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
-line_start: 60760
-line_end: 61114
+line_start: 61706
+line_end: 62060
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -72,7 +72,7 @@ Use this pattern especially when:
 
 **Not this pattern when.**
 
-- If the graph path, `PathSlice`, or flow valuation is already current as graph structure, use `E.18` directly.
+- For a path, `PathSlice` or valuation in a transformation-flow structure, use `E.18` directly. For a question about the graph alone, use the applicable graph rules.
 - If the evidence-use or status-use classification of an episteme is already the question, use `A.2.4`. Use `A.10` when source recovery, provenance, currentness or bounded reliance must remain replayable.
 - If the publication face or source-use relation is already current, use `E.17`, `E.17.EFP`, `C.2.P`, or the direct publication pattern.
 - If the current claim concerns a semantic way of doing, use `A.3.1`; if it concerns the description of that way, use `A.3.2`.
@@ -86,7 +86,7 @@ A graph can itself be the object under inspection, or a drawing can represent a 
 
 The recurring failure is an unsupported shift from appearance to operational effect. For example, an arrow in a graph can represent a relation without prescribing an action or proving that it occurred.
 
-This pattern repairs that shift. It does not build a general theory of representation. It only restores the exact FPF-governed object, relation, or claim and its subject pattern when declarative-looking wording is overread as imperative or operational.
+This pattern repairs that shift. It does not build a general theory of representation. It only restores the exact FPF-governed object, relation, or claim and its subject pattern when someone infers a classification or operational effect from form alone.
 
 ### C.2.P.DR:2 - Problem
 
@@ -111,16 +111,16 @@ Without this repair:
 
 ### C.2.P.DR:4 - Solution
 
-**What are you looking at? What does it say? What, if anything, does it represent? What conclusion would someone act on?** For example, reading a query plan and establishing what ran are different jobs (§5.3).
+**What are you looking at? What does it say? What, if anything, does it represent? What conclusion is being drawn?** For example, reading a query plan and establishing what ran are different jobs (§5.3).
 
-1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings would lead to different actions, find the deciding convention or keep the question open.
+1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings could change the conclusion, its grounds or the action, find the deciding convention or keep the question open.
 2. Identify the object or relation at issue, such as a graph path, an evidence relation or a reported value. Where that object itself answers the question, use it directly. For a separate representation claim, identify the relation and its target. Recover any source or publication relation and its participants when they matter.
 3. Work back from the proposed conclusion. Which relations would have to hold, between whom or what, and when? Apply the rule for that claim (§4.2). Hold fixed what the expression and its sources establish. Can the conclusion still change? Two admissible answers with the same evidence locate a missing distinction. Look for a record or observation of the relation on which they differ. An applicable prohibition settles a different question from lack of evidence.
 4. Stop when the repaired statement suffices or you have located the remaining question in its subject pattern. Reopen an inference if the source, correspondence or intended use changes in a way that can invalidate it.
 
 **What did issuing the statement do?** Identify the act, its author, the recipients and the rule or practice in force at the time. Under what conditions does issuing or accepting it create an undertaking, confer permission or start work? Establish which conditions held. Separately trace what anyone had already done in reliance on the message. A proposal can be withdrawn while a commitment made in response still binds. To revise the plan, return those consequences to whoever can still change it ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)).
 
-**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Hold the task and input fixed when comparing ways of doing the same work. Find the earliest choice the developer must be able to vary. Can they still generate an alternative, select it and check what follows? A decision to exclude alternatives can depend both on a limit on what they could achieve and on the continued availability of something at least as good. Recheck both grounds under the proposed change ([C.18 §4.4.4](https://fpf.tools/C.18:4.4.4), §5.6).
+**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Hold the task and input fixed when comparing ways of doing the same work. Find the earliest choice the developer must be able to vary. Can they still generate an alternative, select it and check what follows? A decision to exclude alternatives can depend both on a limit on what they could achieve and on the continued availability of something at least as good. Recheck both grounds under the proposed change. To find any one optimum, a retained option matching the bound can let you skip that branch. To keep all optima, check for ties ([C.18 §4.4.4](https://fpf.tools/C.18:4.4.4), §5.6).
 
 #### C.2.P.DR:4.1 - DeclarativeRepresentationRepair note
 
@@ -155,7 +155,7 @@ For a question about format, inspect the formation rules used for the constraint
 
 | If recovery shows... | Use this subject pattern | Keep this boundary |
 | --- | --- | --- |
-| graph object, graph path, `PathSlice`, crossing, flow valuation, transformation-flow structure relation, or graph expression over that structure | Use `E.18` for the structure or path and `E.18.2` for its mathematical description. Use `E.18.1` when an accepted claim about the problem affects how a linked record is used. | To infer a work sequence, method, evidence result or choice of pattern, identify the additional grounds for that claim. |
+| a transformation-flow structure, its graph, path, `PathSlice`, crossing, valuation or constituent relation, or a graph expression over that structure | Use `E.18` for the structure or path and `E.18.2` for its mathematical description. Use `E.18.1` when an accepted claim about the problem affects how a linked record is used. | To infer a work sequence, method, evidence result or choice of pattern, identify the additional grounds for that claim. |
 | evidence use or provenance for a claim, effect, or reliance use | `A.2.4` for an episteme's evidence use; the direct pattern for the claim or relation; `A.10` when the source-to-use account must remain replayable | Evidence path is not approval, permission, gate passage, release, safety, work occurrence, or assurance by itself. |
 | state, status value, readiness, validity, or predicate-like value whose bearer and value frame is hidden | `A.19.SPR` or the direct status-value or state-value pattern | A predicate or state-like value is not a workflow, gate, or proof unless the subject pattern says so. |
 | publication face, source expression, generated explanation, dashboard face, publication unit, or source-chain relation | `E.17`, `E.17.EFP`, `C.2.P`, `A.15.4`, or source-use pattern named by value | Publication and source visibility do not create work, evidence, authority, release, or gate passage. |
@@ -174,9 +174,9 @@ For a question about format, inspect the formation rules used for the constraint
 
 **Dated Work: admission, representation and attribution.**
 
-Recover every actual performer and its obtaining A.2.1 system-role assignment through A.13, then let `A.15.1 U.Work` independently identify the dated occurrence, enacted Method, time, and containing System.
+For every System credited at the scale of the performance claim, establish its contribution and the applicable A.2.1 system-role assignment through A.13, then let `A.15.1 U.Work` independently identify the dated occurrence, enacted Method, time, and containing System.
 
-A representation claiming the exact Work keeps every actual performer named or recoverable. Keep the underlying assignment facts recoverable; include an assignment identifier in the representation only when the receiving use needs it.
+A representation claiming the exact Work keeps each performer at that scale named or recoverable (A.15.1 §4.0). Keep the underlying assignment facts recoverable; include an assignment identifier in the representation only when the receiving use needs it.
 
 Add an F.6 relation through that same obtaining assignment only when the representation or receiving use expressly represents precise assignment-bound attribution. Missing or failed F.6 attribution alone leaves the Work intact while its independent A.13/A.15.1 grounds still hold and blocks only that attribution.
 
@@ -262,7 +262,7 @@ DeclarativeRepresentationRepair:
   RecoveredGoverningPattern: E.18 for the path. Use E.18.1 to examine how an accepted claim about the problem affects the use of a linked record. Use A.15.2 for planned work and A.15.1 for dated work.
   RetainedUse: inspect the selected graph path and what each link connects
   ConclusionAndGrounds: no work route or prescribed workflow by path shape alone
-  StopOrReopenCondition: stop at inspection of the selected path and its links. Use A.15.2 for a prescribed work sequence. If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
+  StopOrReopenCondition: stop there for a question about the links alone. For an order of work, check the instruction or plan that would prescribe it (A.15.2 for the plan). If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
 ```
 
 #### C.2.P.DR:5.2 - Evidence path near release

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.QC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
-line_start: 108087
-line_end: 108279
+line_start: 109037
+line_end: 109229
 dependencies:
   - "A.10"
   - "C.41"
@@ -111,7 +111,7 @@ Keep the qualification separate from subject answers. C.41.UA establishes what i
 
 Reopen qualification when a material criterion, model, tool, observation route or operating condition changes, or when a new counterexample defeats its scope. Changed evidence, instructions, criterion grouping or verdict combination can trigger this even with the same model and criterion.
 
-Retain qualification for the unaffected observations and inferences. Stop when further investigation cannot improve the intended reliance at worthwhile cost, and preserve the limit rather than extending the claim.
+Retain qualification for the unaffected observations and inferences. Complete any required checks. Stop optional investigation when no attainable improvement in the intended reliance justifies the cost. State the limit on the claim.
 
 ### C.41.QC:5 - Archetypal Grounding
 

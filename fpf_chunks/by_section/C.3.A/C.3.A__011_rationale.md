@@ -6,12 +6,12 @@ section_id: "C.3.A:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__011_rationale.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:10 — Rationale"
-line_start: 62559
-line_end: 62837
+line_start: 63505
+line_end: 63783
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -63,7 +63,7 @@ Regulations name categories such as Adult person, Class II medical device, Perso
 
 **C-REG-7 (Editioning).** A changed criterion requires a new declaration episteme (C.3.2 §5). Compare kind continuity under C.3.1. Reassess Scope for changed claim applicability. Pin editions and time under E-02.
 
-**C-REG-8 (Local adaptation).** A local nuance MAY use a RoleMask. Apply C.3.4 KUA-07 to a stable distinction. Establish any new local kind and subkind relation independently.
+**C-REG-8 (Local adaptation).** To specify a local constraint or binding for the same kind, you MAY use a local use declaration (C.3.4 and §4.4). Apply C.3.4 KUA-07 to a stable distinction. Establish any new local kind and subkind relation independently.
 
 
 
@@ -82,7 +82,7 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 4. Reassess required correspondences under C-REG-2, including any change to loss or permitted use.
 5. Apply the declaration in force in the receiving slice. Preserve earlier judgments under their own editions and slices. For a change only to policy coverage reuse classification results whose grounds still hold. Return to §7 D5 for reopened refusals.
 
-**Guard_RegXContextUse(P, candidate, sourceKind, targetKind, targetSignatureEdition, S_target).** Recover the source signature edition from P or its exact declaration reference. Apply §4.6 with those inputs. A bridge cannot supply a missing candidate fact. Preserve `not-applicable` without judgment or an unsettled admissible result as `unknown`.
+**Guard_RegXContextUse(P, candidate, sourceKind, targetKind, targetSignatureEdition, S_target).** Recover the source signature edition from P or its exact declaration reference. Apply §4.6 with those inputs. A bridge cannot supply a missing candidate fact. Preserve the target result under §3, including an open applicability question. Only an admissible case whose criterion remains unsettled gives `unknown`.
 
 
 
@@ -112,7 +112,7 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 
 - **Where and when?** Claim scope over exact context slices.
 - **About what?** Exact local kind and signature declaration; KindBridge relation/assertion for a required correspondence between distinct kinds.
-- **Which exact thing?** The supported target judgment `J(candidate, kind, signatureEdition, slice)`.
+- **Which exact thing?** Check admissibility first. For an admissible candidate recover the target judgement `J(candidate, kind, signatureEdition, slice)`.
 - **Can we act?** A separate guard disposition after scope, judgment, bridge, freshness, and policy checks.
 
 #### C.3.A:Annex B - Assurance lanes and evidence design [A/I]
@@ -131,7 +131,7 @@ Verification (VA) can establish a consequence for all members of the declared ki
 
 **EA-1 (Declaration and candidate binding).** Every VA/LA artifact SHALL identify the claim, quantified kind, signature edition and assumed Scope. Candidate-specific evidence also binds each candidate and its §3 result, with the four-input judgment when admissible.
 
-**EA-2 (Subkind coverage).** Justify coverage of relevant subkinds under their paired signature editions. RoleMask rows cover procedures and cannot stand in for subkinds.
+**EA-2 (Subkind coverage).** Justify coverage of relevant subkinds under their paired signature editions. Local use declarations cover procedures and cannot stand in for subkinds.
 
 **EA-3 (Three values in evidence use).** Evidence may support a classification assertion. Failed retrieval alone cannot establish failure. Preserve a settled result, including a known false conjunct (C.3.4). Otherwise retain `unknown` for an unsettled admissible case. To refute “all K meet P”, establish an in-scope member of K that fails P. Non-membership alone leaves that claim open. Preserve the counterexample even when refusing a proposed use.
 
@@ -143,7 +143,7 @@ Verification (VA) can establish a consequence for all members of the declared ki
 
 **EA-7 (Tool qualification).** Distinguish [qualification for the intended use](https://fpf.tools/C.3.A:B.6), checking inference types and meanings, proving the claim, establishing facts, judging the candidate and deciding reliance.
 
-**EA-8 (No scope-by-wording).** Broader wording, more candidates or extra matrix rows cannot widen G. For `ΔG+` supply new support or a sufficiently congruent bridge under A.2.6. Otherwise retain or narrow Scope.
+**EA-8 (No scope-by-wording).** Broader wording, more candidates or extra matrix rows cannot widen G. For `ΔG+` justify every added slice directly for the receiving use (A.2.6 §§7.5–6). Even a justified translation alone supplies no such support. Otherwise retain or narrow Scope.
 
 
 
@@ -153,7 +153,7 @@ A matrix can make declarations and slices jointly inspectable. A sufficient ordi
 
 | Rows | Columns | Cell content |
 | --- | --- | --- |
-| exact signature editions of kinds or subkinds, or RoleMask editions | exact slices with all declared selectors, including versions and any `Gamma_time` | actual candidates and §3 results where relevant, evidence units, support relations, freshness, bridge and assertion references, receiving use |
+| exact signature editions of kinds or subkinds, or local use declaration editions | exact slices with all declared selectors, including versions and any `Gamma_time` | actual candidates and §3 results where relevant, evidence units, support relations, freshness, bridge and assertion references, receiving use |
 
 A proof of a universal claim may stay at declaration level. For tests and monitoring identify the candidates actually exercised. Work back from a possible in-scope failure. Would selection include that case, would the observation reveal the failure and would it reach the recipient assessing the claim? If the failure could go unnoticed at any stage, check whether the same set of passing reports could still reach that recipient. If so, those reports cannot rule out the failure. To extend a result to unexamined cases, establish why the relevant property must carry over or limit the conclusion. For a statistical estimate justify the population and sampling assumptions separately. An empty cell alone tells you neither what was tested nor the outcome.
 
@@ -234,8 +234,8 @@ For Plant B check the meanings of the measured quantities separately. Apply EA-5
 For a state transition publishing or using a quantified claim, the ESG guard SHALL:
 
 1. apply §4.1 steps 1–3 with both declarations, the required direction of compatibility and exact slice including any required `Gamma_time`;
-2. apply §4.2 steps 3–6 for each actual candidate, retaining `not-applicable` without a judgment or the four-input result if admissible;
-3. also recover each required RoleMask and apply §4.4 for candidate use;
+2. apply §4.2 steps 3–6 for each actual candidate, distinguishing `not-applicable` from unsettled applicability and retaining the four-input result only if admissible;
+3. also recover each required local use declaration and apply §4.4 for candidate use;
 4. follow E-01, including R effects, required expression properties and freshness on their proper owners, then return the separate transition disposition.
 
 ESG MUST NOT widen G to hide incompatibility, substitute a label for a judgment or turn `unknown` into `false`.
@@ -263,7 +263,7 @@ A conforming Method–Work check SHALL:
 2. for cross-context candidates, compare kind identity and recover target declarations and any required bridges;
 3. require the capability's governed Work scope to cover exact JobSlice with explicit time;
 4. for every actual input candidate and, after execution, every actual output candidate relied on, check admissibility and evaluate the four-input judgment under its pinned expected declaration only when admissible, preserving all three values;
-5. use exact RoleMask declarations and masked judgments when procedural tailoring is used;
+5. use exact local use declarations and, where applicable, judgements under them (§4.4) when procedural tailoring is used;
 6. apply any justified bridge consequence to R, then check capability measures, qualification/currentness, and fit as separately governed predicates before deciding entry or acceptance;
 7. for prospective entry, return only the entry disposition for the proposed execution and keep W absent. Account separately for the forecast and any work already done.
 8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to all obligations in step 1, including any required input-to-result relation. A check confined to submitted outputs can pass even when a required result is absent (§4.3);
@@ -275,7 +275,7 @@ A conforming Method–Work check SHALL:
 ##### C.3.A:C.3 - Ready-to-use skeletons
 
 
-**ESG_TypedGate(Claim, claimKind, claimSignatureEdition, receiveKind, receiveSignatureEdition, TargetSlice, candidates?).** Apply the [ESG obligations](https://fpf.tools/C.3.A:C.1), recovering any required RoleMask from the transition rule. Use the applicable declaration, Scope, reliance and policy checks without a judgment where no candidate is involved. Reuse shared checks under E-01.
+**ESG_TypedGate(Claim, claimKind, claimSignatureEdition, receiveKind, receiveSignatureEdition, TargetSlice, candidates?).** Apply the [ESG obligations](https://fpf.tools/C.3.A:C.1), recovering any required local use declaration from the transition rule. Use the applicable declaration, Scope, reliance and policy checks without a judgment where no candidate is involved. Reuse shared checks under E-01.
 
 **MethodWork_EntryGate(Capability, WorkPlanRef, JobSlice, inputCandidates, inputDeclarations).** Recover the method, holder and promised output declarations from the referenced plan and capability. Check [prospective entry](https://fpf.tools/C.3.A:C.2) and freshness in E-01 order. Return entry allowed or refused. Leave W absent.
 
@@ -303,10 +303,10 @@ After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is ind
 
 | Anti-pattern | Remedy |
 | --- | --- |
-| widening Work scope to hide an input mismatch | repair declaration compatibility, adapter, mask, or bridge; otherwise refuse |
+| widening Work scope to hide an input mismatch | repair declaration compatibility, adapter, local use declaration, or bridge; otherwise refuse |
 | calling JobSlice or WorkPlan the work | before execution keep W absent; after execution identify the independently grounded dated W |
 | treating a log or result row as W | keep it distinct from W; when it is a claim-bearing episteme, its content designates W |
-| omitting the exact candidate or signature edition | pin all four judgment inputs |
+| omitting the exact candidate or signature edition | pin all four classification inputs and, for a tailored use, the local use declaration edition (§4.4) |
 | converting unavailable support to `false` | preserve any independently settled result (EA-3). Decide admission separately. |
 | treating bridge or adapter records as target truth | use the target declarations and establish any required candidate judgments on their applicable grounds |
 

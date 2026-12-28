@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.P.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
-line_start: 66025
-line_end: 66232
+line_start: 66971
+line_end: 67178
 dependencies:
   - "A.17"
   - "A.18"
@@ -131,7 +131,7 @@ A local rewrite is sufficient when the sentence conveys the needed meaning and c
 | `robust` | Robust to what perturbation, under which scale, comparison, loss, or preserved-structure and lost-structure? | Robust as general praise. |
 | `level` | Which entities or values are ordered, and by what relation? Use C.29.PO when the comparison relation remains to be established. For a rating, recover the category and measurement scale. For a part and its encompassing whole, recover their kind and the constituent relation (C.39.SA:4). For membership in a control layer, identify the organizing function. When an ordering, exchange or influence across layers matters, establish that particular relation. When its Methods are claimed as constituents of one Method, establish that composition. For model refinement, hold the inquiry and interpretation fixed. Under B.5.MR:4.2–4.3 a strict refinement admits at least one answer, preserves the broader requirements in all admitted cases and excludes a previously possible answer. | A new rating, a move to a constituent or a deeper place in a hierarchy used as proof of model refinement. |
 | `indicator` | Indicator of what characteristic or claim, through which direct relation? If it is a proxy, what is the proxy relation and distortion risk? | Indicator as the indicated property. |
-| `threshold` | What predicate is applied to which characteristic space coordinates? Identify the applicable comparison operator, cut value, band, region or dominance condition; any scalarization policy; the comparison reference or comparator set; any gate or acceptance relation used by the claim; and necessary applicability or stop conditions. Add an explanatory non-use guard only under F.19:4. | Threshold as characteristic, measure, scalar score, decision, or proof by itself. |
+| `threshold` | What condition must which values satisfy? Does it apply to each reading or to a summary (§4.1)? Identify the applicable comparison operator, cut value, band, region or dominance condition; any scalarization policy; the comparison reference or comparator set; any gate or acceptance relation used by the claim; and necessary applicability or stop conditions. Add an explanatory non-use guard only under F.19:4. | Threshold as characteristic, measure, scalar score, decision, or proof by itself. |
 | `benchmark` | Benchmark for which characteristic, comparison set, front, archive, or harness? | Benchmark result as proof or release. |
 
 ### C.16.P:6 - Adjacent Claim Governance Named by Value
@@ -139,9 +139,9 @@ A local rewrite is sufficient when the sentence conveys the needed meaning and c
 | Recovered construction, claim kind, or admissible-use boundary | Subject pattern |
 | --- | --- |
 | `Characteristic` | `A.17` |
-| `Scale`, value set, value, coordinate, unit, scoring method, measurement use | `A.18`, `C.16` |
+| `Scale`, value set, value, coordinate, unit, scoring method, measurement use | `A.18` for the Scale and admissible operations, `C.16` for measurement and `A.19.USCM` for a declared scoring mechanism |
 | `CharacteristicSpace` | `A.19` or `A.19.ECS` when the question concerns evaluation-characteristic-space construction |
-| Q-bundle or quality-family decomposition into differently typed contributors | `C.25` |
+| Q-bundle or quality-family decomposition into contributors with distinct roles | `C.25` |
 | Quality-term or evaluative characterization wording | `C.16.Q` after any needed characteristic and scale repair |
 | Pattern-quality coordinate or pattern-quality evaluation | `E.21` |
 | Mathematical function, mathematical lens, preserved-structure and lost-structure, model adequacy or lens-use result | `C.29` for the mathematical-lens-use part; direct model or domain pattern for a non-lens adequacy claim; ordinary mathematics when no FPF-governed use is claimed. |
@@ -159,12 +159,12 @@ A local rewrite is sufficient when the sentence conveys the needed meaning and c
 
 | Wording | Repair |
 | --- | --- |
-| "This pattern is stronger." | Recover which claim is meant, including any characteristic and scale it uses. If the sentence means pattern-quality evaluation, use `E.21`; if it means relation strength, use `A.6.P`; if the claimed degree has no basis, state the supported narrower gain or leave that degree unresolved. |
+| "This pattern is stronger." | Recover which claim is meant, including any characteristic and scale it uses. If the sentence means pattern-quality evaluation, use `E.21`; if a relation is still unclear, use `A.6.P` before assessing its strength; if the claimed degree has no basis, state the supported narrower gain or leave that degree unresolved. |
 | "Architecture score improved." | Recover whether this is a score on a declared scale, pattern-quality coordinate, grounded architecture adequacy value, selected-structure characteristic value, Q-bundle value, benchmark result, gate threshold, or ordinary comparison. Repair the wording only while the intended comparison remains unclear; use the recovered score construction directly. |
-| "The metric supports launch." | Which launch condition could this measurement settle? Recover what was measured and how, its scale, scoring rule, applicable limit or reference and the remaining launch conditions. To explain an actual launch, check how the measurement was obtained and what part, if any, it played in the decision. |
+| "The metric supports launch." | Which launch condition could the value settle? What was measured, computed or assigned and how? Recover the scale, any scoring rule, the applicable limit or reference and the remaining launch conditions. For an actual launch, establish what part, if any, the result played in the decision. |
 | "The model has robust quality." | Recover robustness perturbation and scale, quality-term or evaluative characterization under `C.16.Q`, Q-bundle under `C.25`, or mathematical-lens use under `C.29`. |
 | "Latent axis explains behavior." | Recover the coordinate, factor, characteristic or local meaning of `axis`. Which behaviours does it separate or help predict, under what comparison? Establish any causal role separately (C.28). Use C.29 where the mathematical representation remains in question. |
-| "The benchmark proves the method is better." | Recover benchmark harness, characteristic space, comparison set, scale, statistical or evidential claim, and decision use. Use the patterns governing the evidence, decision and work claims as needed. |
+| "The benchmark proves the method is better." | Recover the benchmark, conditions of testing, comparison set, characteristic and scale. What does the evidence support? Check any statistical inference and use in a decision. Use the patterns governing the evidence, decision and work claims as needed. |
 
 **Worked comparison.** A report calls a new implementation “stronger.” The receiving question is how typical response time changed across four specified, matched workloads. The agreed summary is the median, here the mean of the two middle ordered times. Response time is elapsed duration on a ratio Scale. The earlier times are 80, 100, 120 and 140 ms. The corresponding new times are 70, 90, 110 and 130 ms. For these four cases, median response time fell from 110 to 100 ms.
 

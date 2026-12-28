@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.JF.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
-line_start: 105324
-line_end: 105546
+line_start: 106274
+line_end: 106496
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -91,7 +91,7 @@ If specialist work is needed, decide who will devise it, who can perform and int
 
 With separate decision makers, find a rule for each on the information available to that decision maker. Where the information is the same, prescribe the same action or leave the same choice open. Check the rules together for every combination they allow ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). A later participant may never see which choice another made. Pooling their observations on paper can give the planner a choice nobody has at work. Use common causes consistently throughout. The dependency structure alone gives no probability of success.
 
-**Whose firm commitment would suffice?** Establish who has the right to decline, what a commitment secures and when the others would know. A person who agrees can still lack access or be unable to finish. Include those possibilities. For an assignment that must stand before access is known, see [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1). For teams that decide separately whether to ask, use [§4.7.3](https://fpf.tools/C.32.MWA.PP:4.7.3).
+**Whose firm commitment would suffice?** Establish who has the right to decline, what a commitment secures and when the others would know. A person who agrees can still lack access or be unable to finish. Include those possibilities. For an assignment that must stand before access is known, see [C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1). For teams that decide separately whether to ask, use [C.32.MWA.PP §4.7.3](https://fpf.tools/C.32.MWA.PP:4.7.3).
 
 Suppose the possibilities are finite. We can obtain commitments before choosing how to act. Each commitment only excludes a specified refusal or combination of refusals. Together they exclude exactly the courses of events that at least one of them excludes. All other terms stay fixed. Admit only agreements the participants can keep together. At each reachable decision, check that the agreement leaves a possible response for every circumstance and every action that must still be allowed. An impossible promise could otherwise exclude every failure simply by excluding every response. Which commitments do we need to secure in advance (§5.1)?
 
@@ -105,7 +105,7 @@ Each agreement must work with **one** set of rules. Combining a success obtained
 
 Check what must happen to move from the starting configuration to the candidate, not just what could hold after arrival. Include material setup, learning, migration, evaluation, coordination, temporary loss of service, and continuing support. Distinguish the resources needed to find out whether a transition is possible from those needed to realize it.
 
-When comparing the finite change's contribution, use [C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md): actual or relied-on starting configuration, finite change, candidate configuration, common horizon and scenarios, and the complete relevant result, resource, affected-System/distributional, and protected coordinates. Each coordinate keeps its declared scale and polarity. A gain in the intended result does not cancel a protected loss or establish Pareto improvement.
+When comparing the finite change's contribution, use [C.11.CRC](https://fpf.tools/C.11.CRC:4): actual or relied-on starting configuration, finite change, candidate configuration, common horizon and scenarios, and the complete relevant result, resource, affected-System/distributional, and protected coordinates. Each coordinate keeps its declared scale and polarity. A gain in the intended result does not cancel a protected loss or establish Pareto improvement.
 
 **Could we still recover?** Identify what has to be available again and by when. From each point where recovery may be required, work back to the information, authority and means it would need. Reserve them against other demands. Returning to the old arrangement may leave time spent, information disclosed and opportunities lost.
 

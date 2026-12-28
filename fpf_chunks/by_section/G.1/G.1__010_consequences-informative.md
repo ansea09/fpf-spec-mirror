@@ -6,12 +6,12 @@ section_id: "G.1:9"
 section_title: "Consequences (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__010_consequences-informative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:9 — Consequences (informative)"
-line_start: 153893
-line_end: 153899
+line_start: 154843
+line_end: 154849
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -56,6 +56,6 @@ keywords:
 
 * **Repeatable authoring:** CG‑Frame work becomes reconstructible: what exists, what it depends on, and how it is refreshed.
 * **Method pluralism with discipline:** multiple generator/selector families can coexist without turning the chassis into a shadow method spec.
-* **Better reuse:** outputs land directly in published artefacts (UTS/Name/RSCR‑ready) rather than remaining local notes.
+* **Better reuse:** the kit identifies which outputs are ready for publication. Check actual availability separately under E.24.PUB.
 * **Lower refactor cost:** method-wiring changes localise to Extensions; core invariants remain stable under their governing definitions.
 

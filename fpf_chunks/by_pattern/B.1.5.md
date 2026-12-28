@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
-line_start: 46741
-line_end: 47175
+line_start: 47685
+line_end: 48119
 dependencies:
   - "A.1"
   - "A.15"
@@ -38,7 +38,6 @@ dependencies:
   - "E.24.PUB"
   - "E.24.UK"
   - "F.6"
-  - "G.5"
   - "U.Signature"
   - "U.Work"
 keywords:
@@ -83,7 +82,7 @@ A change of order can invalidate a protocol. A caller can depend on an interacti
 - If the claim is intended work, use `A.15.2`.
 - If the claim is a dated occurrence, use `A.15.1`.
 - If the claim is structural component parthood, use `A.14`; use `C.13` for a needed construction account and `B.3.5` only when its additional assurance profile is elected.
-- If the claim is only a method-family registry, selector, fallback relation, or useful organization of already identified methods without one whole-method construction, use `G.5` or select a `U.Structure` under `A.22`.
+- For a local selector or fallback, check which methods it admits under which conditions ([§4.6](https://fpf.tools/B.1.5:4.6)). Use `G.5` to register a Method family or establish which candidates to pass on. Use `A.22` when the organization of the Methods itself needs explaining.
 
 #### B.1.5:1.1 - Composition Question And Object Boundaries
 
@@ -154,9 +153,9 @@ The same part Method may also stand in `methodPartOf` relations to several whole
 
 For one pair, its construction rule can settle inclusion. For all applicable wholes, bound the population by the commission. Establish coverage by accounting for the members of that population individually or by a rule that covers them. Check the coverage of any registry you use. With partial coverage report the inclusions and what remains unexamined, even if you found none.
 
-For each encompassing Method, what must the operation preserve? Include the requirements of outside users and proposed designs. Which differences in its output, timing or conditions would change the caller’s next action? Try one operation under those requirements together. If it fails, trace the conflict back to the uses that impose it. Can the performer distinguish those uses in time to choose a variant? Would changing a caller remove the conflict? B.1.5.CM develops the combination and B.1.5.RS compares a replacement across its affected uses.
+For each encompassing Method, what must the operation preserve? Include the requirements of outside users and proposed designs. Which differences in its output, timing or conditions could change what the caller can do, deliver or justify? Try one operation under those requirements together. If it fails, trace the conflict back to the uses that impose it. Can the performer distinguish those uses in time to choose a variant? Would changing a caller remove the conflict? B.1.5.CM develops the combination and B.1.5.RS compares a replacement across its affected uses.
 
-**What if we lack a way to make the contribution?** If a temporary substitute is available, follow what the next operation uses from it. Otherwise compare situations that call for different next actions. What would the contribution have to change or let the performer distinguish? Can an available operation already produce that effect, perhaps in another practice (C.39 §§4.1–4.3)? If one attempt produces what another needs but loses it before use, locate the interfering step. Try moving it, separating its effects or restoring the lost result after it (C.39.INV §§4.1–4.4). Return any new condition to each affected use. For a known Method, find out whether the next performer needs its description, access to a suitable implement or coordination with another participant (C.32.MWA.PP).
+**What if we lack a way to make the contribution?** If a temporary substitute is available, follow what the next operation uses from it. Otherwise compare situations that require different results, grounds or next actions. What would the contribution have to change or let the performer distinguish? Can an available operation already produce that effect, perhaps in another practice (C.39 §§4.1–4.3)? If one attempt produces what another needs but loses it before use, locate the interfering step. Try moving it, separating its effects or restoring the lost result after it (C.39.INV §§4.1–4.4). Return any new condition to each affected use. For a known Method, find out whether the next performer needs its description, access to a suitable implement or coordination with another participant (C.32.MWA.PP).
 
 **What must the successor be able to repeat?** Which inputs should change the answer and which should leave it alone? Derive this from the requirements of the receiving Method. Vary the requirement while holding performance fixed, then vary performance under the same requirement. When the task is to check performance against that requirement, a successor who copies the observed answer can conceal a failure under either change. With reusable inputs, can the successor produce each required result from the operation’s inputs and the supplies still available (B.1.1 §4.4)? Trace the first missing contribution to the rule for the whole.
 
@@ -310,7 +309,7 @@ An asserted dated selection Work needs its A.13/A.15.1 grounds; add an operation
 
 Where labels recur under different effective reference schemes, resolve their local senses. An F.9 Bridge between senses can explain a correspondence. Establish Method identity independently under A.3.1.
 
-The selected structure is a dependent organization for its named use. It does not create its constituents or relations, become a Method, or supply holonhood. Conversely, the internal construction of one Method whose composite qualification has been established does not become a second generic structure merely because a diagram can display it. Select a `U.Structure` only when that organization itself changes the next question or action.
+The selected structure is a dependent organization for its named use. It does not create its constituents or relations, become a Method, or supply holonhood. Conversely, the internal construction of one Method whose composite qualification has been established does not become a second generic structure merely because a diagram can display it. Select a `U.Structure` when the organization itself is needed to answer the question or guide the work.
 
 A selected structure is useful when the question concerns relation organization and does not require a composite Method.
 
@@ -434,7 +433,7 @@ Construction and boundary accounts are useful when a join or outside reliance de
 | "Step A is part of the Method because it is a box." | Recover whether the box denotes a `U.Method`, description node, plan item, Work occurrence, claim, or lens expression; test `methodPartOf` only for an independently identified Method. |
 | "Parallel branches can join because the picture rejoins." | State which branches may proceed in either order, what the receiver needs from them and which combinations satisfy that need. If the Method requires a join, specify its condition, any necessary correspondence and what becomes possible or remains blocked when it fails. Use A.6.RCD's lightest sufficient disposition. |
 | "The production plan lists five Methods, so the practice has five stages." | Preserve any setup, handoff, or continuation order. Recover any required joint contribution from the arrangement. Use the occurrence evidence when the question concerns a performed case. The plan's row order establishes neither a total sequence nor a subject level. |
-| "The selector table is the Method." | Use `G.5` for the selector. Select an A.22 structure when the receiving use needs that organization and all four discriminators are established; otherwise retain the sufficient local comparison. A composite Method needs its construction and commitments for the whole. |
+| "The selector table is the Method." | What does the table let the user decide? A local comparison can suffice (§4.6). For a registry or a set of candidates to pass on, use `G.5`. Select an A.22 structure when the receiving use needs that organization and all four discriminators are established; otherwise retain the sufficient local comparison. A composite Method needs its construction and commitments for the whole. |
 | "The run proved the method structure." | Record the run as `U.Work`; relate it to the method through `enactsMethod` and use evidence only through its governing relation. A successful run neither creates method parts nor settles reidentification. |
 | "The phase is a method step." | Recover the subject: use the carrier's identity rule plus proper A.14 `PhaseOf` for one unchanged non-Work individual, C.2.1 for distinct MethodDescription epistemes and any obtaining edition relation, or A.15.1 for Work temporal parts and occurrences. None is a Method part unless a `U.Method` and `methodPartOf` independently obtain; use B.2 only for a separately current whole-reidentification, supervision, or closure claim. |
 | "The join improves throughput, so the method has emergence." | Identify the characteristic and the dependencies that govern the claimed gain, such as a bottleneck when one is decisive. Then open B.2 only when a separate claim about reidentifying the whole remains. |
@@ -482,7 +481,7 @@ B.1.5.CM constructs the prospective whole, constituent contributions, joins and 
 - Uses `C.13` only after B.1.5 supplies Method parts, whole-forming facts and constraints, and the whole reidentification rule; C.13 consumes those facts but does not create them or require one relation kind per fact.
 - Keeps A.14 structural-component parthood distinct from Method composition; uses `B.3.5` only when its additional assurance profile is elected for the structural claim.
 - Uses `B.2` when a separate reidentification of the whole or emergence-family explanation is current; ordinary composite-Method identity still needs its B.1.5 rule.
-- Uses `G.5` when a Method-family registry, selector, fallback, or candidate-set decision is current but no whole construction is claimed.
+- Use `G.5` to register a Method family or establish which candidates to pass on. A local fallback rule can suffice (§4.6). For a choice entrusted to one decision maker, see `C.11`.
 - Use `C.29` for an unresolved mathematical representation, correspondence or transfer question; an adequate local calculation can suffice. Use `A.6.1` for a needed law-governed operation declaration or application binding, and `E.20` when a proposed change affects mechanism meaning, suite semantics, wiring, governing-definition assignment or citeable-token meaning.
 - Uses `E.10` for method, step, process, workflow, ownership/stewardship, requirement, and source wording precision recovery.
 - Stops before any positive transformation-composition or transformation-part claim until a governor supplies participants, obtaining semantics, and occurrence identity.

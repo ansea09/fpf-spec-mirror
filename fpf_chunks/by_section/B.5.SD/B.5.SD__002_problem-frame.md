@@ -6,12 +6,12 @@ section_id: "B.5.SD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:1 — Problem frame"
-line_start: 56628
-line_end: 56635
+line_start: 57574
+line_end: 57581
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -26,5 +26,5 @@ Use this pattern when a discussion is meant to produce an explanation, model, pr
 
 For example, individual module tests have passed, but a reviewer needs grounds for the assembled configuration. Collecting the test reports or asking each participant for an opinion does not yet explain whether their results compose.
 
-A competent expert's answer, an already adequate model or a short clarification may settle the question. Use it. This method does not require a workshop and does not replace engineering, research, strategy or another practice that supplies the subject reasoning.
+A competent expert's answer, an already adequate model or a short clarification may settle the question. Use it, including in any discussion still owed (§4.1). This method does not require a workshop and does not replace engineering, research, strategy or another practice that supplies the subject reasoning.
 

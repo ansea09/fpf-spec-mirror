@@ -6,12 +6,12 @@ section_id: "B.1.6:2"
 section_title: "Solution — separate measurement from aggregation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__005_solution-separate-measurement-from-aggregation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:2 — Solution — separate measurement from aggregation"
-line_start: 47871
-line_end: 47934
+line_start: 48815
+line_end: 48878
 dependencies:
   - "A.1"
   - "A.10"
@@ -43,11 +43,11 @@ keywords:
 
 ### B.1.6:2 - Solution — separate measurement from aggregation
 
-First identify whose resource, which use or availability, and what period the decision concerns. A reading for the entire agreed boundary or a warranted bound can answer directly. If the answer depends on combining contributions, use the following form.
+First identify whose resource, which use or availability, and what period the question concerns. A reading for the entire agreed boundary or a warranted bound can answer directly. If the answer depends on combining contributions, use the following form.
 
 > Under rule `P`, the resource values attributed to the included subjects `S` within accounting boundary `B` and time window `T` yield typed result `R`, with the stated qualifications. The result statement identifies those inputs and grounds.
 
-When the boundary and units are yours to choose, work back from the action. What expenditure, stock, peak demand or right to draw would change it? Follow that quantity through the relevant Work, participants and transfers. Select a smaller unit only where its attribution, timing or interaction with another use can change the answer. Try shifting the same total between two users or two periods. If a limit can be met in one arrangement and missed in the other, retain that distinction and any restriction on which demands can occur together. An existing rule for the whole class of jobs can establish coverage without a separate entry for each job.
+When the boundary and units are yours to choose, work back from the question. Which expenditure, stock, peak demand or right to draw matters to the requested account or action? Follow that quantity through the relevant Work, participants and transfers. Select a smaller unit only where its attribution, timing or interaction with another use can change the answer. Try shifting the same total between two users or two periods. If a limit can be met in one arrangement and missed in the other, retain that distinction and any restriction on which demands can occur together. An existing rule for the whole class of jobs can establish coverage without a separate entry for each job.
 
 **What can we still promise?** Begin when a proposal could first affect someone’s plans (C.43 §4.1.1). For each affected use, find who can draw on the resource, how much and when. Follow the proposed and existing uses together. For which periods would they compete? Bring the predicted shortage, the commitments that cause it and the assumptions about sharing back to the people who can still revise the proposal. If a request itself commits capacity, carry that change into the next comparison even if the proposal is later withdrawn.
 

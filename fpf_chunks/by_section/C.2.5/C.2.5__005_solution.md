@@ -6,12 +6,12 @@ section_id: "C.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:4 — Solution"
-line_start: 59889
-line_end: 59937
+line_start: 60835
+line_end: 60883
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -63,7 +63,7 @@ C.2.4 assesses how explicit this content is. Writing out the alternatives and th
 | `CD1` | weakly stabilized | some contrasts are present, but rival routes remain normal |
 | `CD2` | narrowed candidate space | explicit rivals remain, but the field is meaningfully reduced |
 | `CD3` | selected route or framing | one route is chosen, though reopening remains routine |
-| `CD4` | publication- or operation-fixed under guard | changes require named justification |
+| `CD4` | publication- or operation-fixed under guard | changing the selected answer, route or framing requires named justification. A rule restricting who may choose can still leave the choice open |
 | `CD5` | strongly fixed under an explicit retreat rule | the applicable rule requires an explicit `A.16.2` move to relax the fixation; make its governance basis, reason and changed commitments recoverable, adding a note only when the existing publication content is insufficient |
 
 #### C.2.5:4.3 - Non-collapse rules

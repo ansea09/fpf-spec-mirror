@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
-line_start: 101069
-line_end: 103253
+line_start: 102019
+line_end: 104203
 dependencies:
   - "C.11"
   - "C.18"
@@ -133,7 +133,7 @@ Distinguish the Pareto front of undominated contenders, the diversity archive, t
 
 ##### C.40:4.2.7 - Which contrasts can we still show?
 
-Group usable variants by what the comparison holds fixed ([C.39.SMS §4.2](https://fpf.tools/C.39.SMS:4.2)). Take one finite group. Suppose a variant qualifies if its score meets or exceeds a threshold chosen later. Scores can tie. To preserve every value of a feature above every threshold keep one representative of each maximal score **within each value** ([C.29.PO §4.2](https://fpf.tools/C.29.PO:4.2)). Every qualifying variant then has a substitute at least as good with that value. The same argument works for test results in [A.15.9 §4.3](https://fpf.tools/A.15.9:4.3). Fewer failures in the sense of set inclusion give a higher score.
+Group usable variants by what the comparison holds fixed ([C.39.SMS §4.2](https://fpf.tools/C.39.SMS:4.2)). Take one finite group. Suppose a variant qualifies if its score meets or exceeds a threshold chosen later. Scores can tie. To preserve every value of a feature at or above every threshold keep one representative of each maximal score **within each value** ([C.29.PO §4.2.1](https://fpf.tools/C.29.PO:4.2.1)). Every qualifying variant then has a substitute at least as good with that value. The same argument works for test results in [A.15.9 §4.3](https://fpf.tools/A.15.9:4.3). Fewer failures in the sense of set inclusion give a higher score.
 
 **What if any contrast will do?** With totally ordered scores keep a winner and the best variant with a different feature value, if any. The two highest scorers could agree. Whenever two values qualify, at least one differs from the winner’s. The retained alternative scores at least that high.
 
@@ -615,7 +615,7 @@ Assume a fixed repertoire of plans and stable judgements. Dropping a demand only
 
 **One target, many exercises.** A difficulty in the target work suggests an exercise that exposes it sooner or more often. Even after success, [change the task to develop a different way of doing the original work](https://fpf.tools/C.40.CD:4.6). Can the learner complete the exercise by collecting other rewards while bypassing the operation you want to develop? Repair the exercise or the feedback before relying on it. Divide practice among new exercises, earlier ones and the target itself. Return to the target to decide what to vary next. Compare with spending the same effort there directly, including the cost of generating and checking the exercises. Use fresh target trials where the proposed benefit is transfer beyond training (§5.5).
 
-Keep the materials, outcomes, grounds and means of adaptation needed to continue. Use the differences to propose the next tasks. Separate retention cost (C.18) from funding active work (C.19). Unless further trials are owed (§4), stop developing tasks for this purpose when the result suffices, a fixed suite or curriculum serves, or the next gain no longer warrants development and upkeep.
+Keep the materials, outcomes, grounds and means of adaptation needed to continue. Use the differences to propose the next tasks. What must we keep in the archive (C.18)? What would it cost to keep a line open without another trial? Compare that with funding active work or retiring the line (C.19 §4.0). Unless further trials are owed (§4), stop developing tasks for this purpose when the result suffices, a fixed suite or curriculum serves, or the next gain no longer warrants development and upkeep.
 
 Use C.40.CD when the question changes, §4.5 when a challenger must respond during interaction and E.23 §4.1a with A.19.ECS §4.5 to revise evaluation.
 
@@ -639,7 +639,7 @@ The argument changes if the selection itself tells the solver what to do. [What 
 
 #### C.40:4.7 - Develop a way by what its use produces
 
-**Which should I keep, the result, the way of obtaining it or the means to vary that way?** A search for a product can end as soon as one design works. A search for a method must account for its performance on further inputs (§5.6). Stop with a known solution, deduction or small comparison when sufficient.
+**Which should I keep, the result, the way of obtaining it or the means to vary that way?** If one workable design is all you need, you can stop once it meets the requirements. A request for the best design calls for [a comparison or a sufficient bound](https://fpf.tools/C.35:4) across the alternatives. A search for a method must account for its performance on further inputs (§5.6). Stop with a known solution, deduction or small comparison when sufficient.
 
 **Connect generation to use.** Vary a heuristic, learning rule, loss, setting or program. How will you represent and change it (§4.11)? Tuning works within a form. A different formula, operation or connection can open another family. Start with consequential changes you can afford to make and examine. Include the current method if usable. For a missing operation [work back from its required effect](https://fpf.tools/C.39.INV:4.1) and [combine the contributions](https://fpf.tools/C.39:4.3.4). For comparison use C.38.
 
@@ -659,18 +659,18 @@ flowchart LR
   F[Cheap forecast or reduced trial] -->|chooses what to examine| B
 ```
 
-A forecast helps select trials. Judge proposals by what they produce. For prediction alone use C.29.
+A forecast helps select trials. Judge proposals by what they produce. For prediction alone use a suitable domain method. If the mathematical representation or its limits are in question, use C.29 (§4.5a for validation).
 
 **What should change together?** If the form determines what can be tuned, evaluate each form with the adjustment it could actually receive. Which choices must be made before the adjustment and which can depend on its outcome? Compare fixed, tuned and redesigned methods where it matters. More settings can cost more than they save. Include tuning, initialisation, data preparation and support on both sides. Pass on what the method depends on.
 
 A training loss guides updates. The intended use supplies the criterion. A higher loss or slower early learning can still yield a better model. Hold the receiving criterion fixed across candidates and judge the resulting behaviours on it (§5.7). Repair faulty assessment (A.19.ECS, E.23) before optimising against it. If the requirement changed, revisit the task (C.40.CD).
 
-**Which training leaves room for a later change?** If internal responses are accessible, compare learning from the task alone with learning that also favours particular relations among those responses. Learn those relations from earlier constructions or update a model of them alongside the task. Try to reconstruct a component’s responses across inputs or the responses of several components to one input. With many inputs, the latter limits the size of each record to the number of components.
+**Which training leaves room for a later change?** If internal responses are accessible, compare learning from the task alone with learning that also favours particular relations among those responses. Learn those relations from earlier constructions or update a model of them alongside the task. Try to reconstruct a component’s responses across inputs or the responses of several components to one input. With many inputs, the latter limits the size of each record to the number of components. For a component tracked across a fixed set of inputs, keep each input in the same position across batches. If a batch omits some inputs, exclude their positions from normalization, reconstruction loss and error selection ([CMP.7 §4.9](https://fpf.tools/CMP.7:4.9)).
 
 **Which should adapt to which?** To encourage regularity, ask an auxiliary model to reconstruct each record through a compressed description. For each component, subtract its mean across inputs and divide by its standard deviation where positive. Treat a constant response separately. Shrinking all responses by a positive factor then gives no advantage.
 
 * First hold the auxiliary model fixed. Train the primary model on the task, adding a penalty for reconstruction errors across the whole record. Too strong a penalty at the outset can prevent learning the task. Try increasing its weight from zero as task learning gets under way.
-* Then hold the primary model fixed. If the auxiliary model learns chiefly to fit the largest errors, it can remove the very pressure to change those responses. Give it the complete records but train it on a share of the inputs it handles best. Start with broad coverage and try narrowing it as regularities emerge.
+* Then hold the primary model fixed. If the auxiliary model learns chiefly to fit the largest errors, it can remove the very pressure to change those responses. Pass the complete records, with any missing positions marked, but base the update on a share of the present inputs it handles best. Start with broad coverage and try narrowing it as regularities emerge.
 
 Which errors count in that second update? For one component across inputs, take the chosen number of inputs with the smallest squared errors for that component. Do this separately for each component. For a group of components responding together, choose inputs for the whole group by the smallest sums of squared errors. Include all components of each selected record. Picking just the best components could let even the worst input teach the model. In either case minimise the mean of the included squared errors. Keep at least one input per selection. Compare with training on all inputs and with omitting the penalty. Count the added work.
 
@@ -1012,7 +1012,7 @@ Start with little structure when further structure can be introduced as needed. 
 
 **Can I prepare a variation without sacrificing what works?** In [refactoring](https://martinfowler.com/bliki/DefinitionOfRefactoring.html) preserve observable behaviour while changing the reach or cost of edits. A new choice for callers goes further. In [genetic programming](https://www.cs.mun.ca/~banzhaf/papers/GPTP_2016_Hu_2017.pdf#page=5) a neutral change can preserve a phenotype while altering what a later mutation can produce. Equal fitness need not preserve that phenotype. Can we obtain the change, keep it and actually [reach a useful descendant](https://fpf.tools/C.40:4.12.1) within budget?
 
-**Where did I lose the variation?** [Construct a design the rule excludes](https://fpf.tools/C.39.SMS:4.4). If free to lift the restriction, try again with the rest in force. Can you recover the start, parts, inputs and observations (C.29.PO §4.2.3)? Try a known edit on a copy. Vary access, activation (E.23.CAE), step or partners. Protect required behaviour. Recovery shows availability there. Changing several things can hide the cause.
+**Where did I lose the variation?** [Construct a design the rule excludes](https://fpf.tools/C.39.SMS:4.4). If free to lift the restriction, try again with the rest in force. Can you recover the start, parts, inputs and observations? If a grade hides a contrast, can the generator still produce a pair that shows it (C.29.PO §4.2.3)? Try a known edit on a copy. Vary access, activation (E.23.CAE), step or partners. Protect required behaviour. Recovery shows availability there. Changing several things can hide the cause.
 
 **Do I discard the parents I need?** [Distinguish making from accepting](https://fpf.tools/C.39:4.3.4.5). In feasible–infeasible search we can breed from a design we cannot deliver. Which of these parents should we try? For an immediate usable child, compare like operations, partners and costs. For each parent count all attempts, how often the child qualified and the quality of those that did. If a failure contributes zero on the chosen scale, multiply the fraction qualifying by the mean quality among those qualifying. This divides their total contribution by **all** attempts. When none qualified in a nonempty sample, the observed return is zero. With no trials we lack that estimate. Neither proves impossibility. If failures have their own costs or uses, include them too.
 

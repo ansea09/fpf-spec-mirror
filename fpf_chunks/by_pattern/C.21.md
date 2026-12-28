@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.21.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
-line_start: 69552
-line_end: 69835
+line_start: 70498
+line_end: 70781
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -54,13 +54,13 @@ keywords:
 
 ### C.21:0 - Use This When
 
-Use this pattern when you need to characterize the health, maturity, or structure of an already identified discipline for a practical decision. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
+Use this pattern when you need to characterize the health, maturity, or structure of an already identified discipline for an assessment or decision. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
 
 **What goes wrong if missed.** Field-health claims become labels: incompatible readings are compared, ordinals are averaged, formal approval is treated as adoption, one reads entropy as concentration, stale evidence looks current, and a dashboard or standards list is treated as the discipline or as proof of health.
 
 **What this buys.** The practitioner can state and interpret a bounded health claim, compare compatible readings and identify what additional measurement or correspondence a proposed use needs.
 
-**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which difference in practice would change that answer or its explanation? Choose a Characteristic that can reveal it, the population or corpus it concerns and the relevant period. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can finish the work when it decides the question.
+**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which difference in practice would change that answer or its explanation? Choose a Characteristic that can reveal it, the population or corpus it concerns and the relevant period. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
 
 **Not this pattern when.** Use C.20 to decide whether the candidate is a discipline, C.16 to construct a measurement, A.19 for comparison or aggregation work, F.9 only when the use relates distinct local senses, E.24.PUB for audience availability, G.12 for a reusable dashboard view, and G.4 for a selected formal acceptance interface. C.21 supplies none of those results merely by naming a health Characteristic.
 
@@ -131,9 +131,9 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 2. **FormalRecognitionStatus** — nominal by default. Values such as `none`, `draft`, `approved`, `withdrawn`, or another lifecycle vocabulary belong to one named standards body and exact status scheme. Use an ordinal only when that scheme itself supplies a lawful order. There is no general `de facto < de jure` ladder and no default health polarity.
 
-3. **PracticeAdoptionRate** — ratio in `[0,1]`, Unit `adopting_units/eligible_units`, for a nonempty eligible population. Identify the eligible units and state which units enter each reported denominator. Give the adoption criterion, window and treatment of partial adoption. With incomplete observations, distinguish confirmed adopters, confirmed non-adopters and units whose status is unknown. A rate calculated over respondents answers a question about those respondents. To estimate adoption across the eligible population, account for how units were observed and what is known about the others. For a threshold of `t` adopters, count confirmed adopters `a` and unresolved units `u`. The threshold holds if `a ≥ t` and fails if `a + u < t`. Otherwise both answers remain possible if the unresolved statuses are unrestricted. Where status can be recovered, update both bounds after each inquiry and stop when either settles the question. Shared constraints can settle it earlier.
+3. **PracticeAdoptionRate** — ratio in `[0,1]`, Unit `adopting_units/eligible_units`, for a nonempty eligible population. Identify the eligible units and state which units enter each reported denominator. Give the adoption criterion, window and treatment of partial adoption. With incomplete observations, distinguish confirmed adopters, confirmed non-adopters and units whose status is unknown. A rate calculated over respondents answers a question about those respondents. To estimate adoption across the eligible population, account for how units were observed and what is known about the others. For a threshold of `t` adopters, count confirmed adopters `a` and unresolved units `u`. The threshold holds if `a ≥ t` and fails if `a + u < t`. Otherwise both answers remain possible if the unresolved statuses are unrestricted. When recovering statuses, update both bounds after each inquiry. A bound or a shared constraint can settle the threshold before all statuses are known. If that was the whole request, stop. Check any other required conclusion or observation separately.
 
-4. **AlignmentDensity** — ratio; Unit `obtaining_relations/100_compared_cells`. For `c > 0` compared F.17 cells and `r` distinct obtaining directed F.9 relations in that set use `100r/c`. For each counted relation, state its orientation and admitted-use qualifier; keep observed loss in its evidence account, separate from any bounded-use claim under section 4.2. A higher value means denser declared alignment for that set; any preferred health band needs a receiving criterion, using G.4 when formal acceptance is selected.
+4. **AlignmentDensity** — ratio; Unit `obtaining_relations/100_compared_cells`. For `c > 0` compared F.17 cells and `r` distinct obtaining directed F.9 relations in that set use `100r/c`. For each counted relation, state its orientation and admitted-use qualifier; keep observed loss in its evidence account, separate from any bounded-use claim under section 4.2. Count the directed relations themselves, not directions of use (F.9 §4). A higher value means more such relations per 100 cells. A receiving policy can select a subset for a particular use (G.7). Report that selection separately. Any preferred health band needs a receiving criterion, using G.4 when formal acceptance is selected.
 
 5. **DisruptionBalance** — interval reading over one exact disruption/consolidation method and corpus. A receiving use may select target-is-best polarity with an explicit target band and distance rule. The raw reading supplies no preferred band; use G.4 when formal acceptance is required.
 
@@ -161,14 +161,14 @@ When either extension is active, explain the claim kind or use boundary and the 
 
 #### C.21:4.2 - Comparison and legality rules
 
-1. **Direct same-semantics comparison.** Compare readings under the same Characteristic and compatible Scale semantics and scope. Measured readings also retain C.16's applicable measurement-definition, model, calibration, Unit and time or population conditions. State the basis used; different source labels or editions alone require no Bridge. For a claim about the whole field based on part of it, give the sampling or measurement assumptions that support the extension, or report what holds for every admissible status of the unobserved units. Restricting a report to the observed population changes the population it describes. A new observation may settle an answer under the existing model. For strict model refinement under B.5.MR, the new model must preserve the earlier assertions under the shared interpretation, admit at least one possible case and exclude an answer the earlier model allowed for the same inquiry.
-2. **Cross-local comparison.** When a comparison relies on a semantic relation between distinct F.17 local senses, cite the exact obtaining F.9 Bridge only after its predicate and dependencies hold. Keep its separate C.2.1 bounded-use claim, with the use, direction, correspondence rule, permitted-loss tolerance, and polarity, distinct from observed loss and current reliance. Follow F.9's A.10 reliance branch or, for a named assurance claim, its B.3 branch for the same bounded use. If the assurance use requires an R adjustment, cite the applicable domain model and keep the adjustment in that use's AssuranceResult. The relation supplies none of ClaimScope, measurement, comparison, or acceptance semantics.
+1. **Direct same-semantics comparison.** Compare readings under the same Characteristic and compatible Scale semantics and scope. Measured readings also retain C.16's applicable measurement-definition, model, calibration, Unit and time or population conditions. State the basis used; different source labels or editions alone require no Bridge. For a claim about the whole field based on part of it, give the sampling or measurement assumptions that support the extension, or show that at least one account of the population fits the records and report what holds for every such account. Vary eligibility and outcome together when they depend on the same facts (G.12 §4.2). Restricting a report to the observed population changes the population it describes. A new observation may settle an answer under the existing model. For strict model refinement under B.5.MR, the new model must preserve the earlier assertions under the shared interpretation, admit at least one possible case and exclude an answer the earlier model allowed for the same inquiry.
+2. **Cross-local comparison.** When a comparison relies on a semantic relation between distinct F.17 local senses, cite the exact obtaining F.9 Bridge only after its predicate and dependencies hold. Keep its separate C.2.1 bounded-use claim, with the use, direction, correspondence rule, permitted-loss tolerance, and polarity, distinct from observed loss and current reliance. To rely on this relation for the comparison, establish an affirmative claim for that use. Follow F.9's A.10 reliance branch or, for a named assurance claim, its B.3 branch for the same bounded use. If the assurance use requires an R adjustment, cite the applicable domain model and keep the adjustment in that use's AssuranceResult. The relation supplies none of ClaimScope, measurement, comparison, or acceptance semantics.
 3. **Reference-plane crossing.** When a reading is used across distinct world, concept, or episteme planes, cite the exact crossing basis. Any R adjustment follows the named assurance-use and domain-model condition in rule 2. A dashboard row or source label does not establish the crossing.
 4. **Cross-scale transformation.** A conversion, normalization, distance, or aggregate names its exact Method, Scale, legal operation, and loss or uncertainty. No common scale is inferred from similar labels.
 5. **Freshness.** A persisted or reused coordinate carries its observation window and applicable currentness rule. Staleness leads to the receiving pattern's degrade, abstain, or reopen result; it does not rewrite the historical measurement.
 6. **Target bands.** “Target-is-best” is not “higher-is-better.” A comparison to a band uses an explicit distance-to-band rule and keeps the receiving acceptance criterion separate from the raw reading.
 
-**Did practice change within the field?** A pooled rate can rise when work shifts toward traditions with higher rates. Split the eligible work into disjoint groups covering the field under the same definitions in both periods. Write the pooled rate in each period as the sum of the group rates multiplied by their shares of the denominator. To ask how the later rates would fare on the earlier mix, weight both sets of rates by the earlier shares. The difference is the contribution of changing rates on that mix. The remaining difference comes from changing the shares at the later rates. A group with a positive reference share and no later observation leaves the first comparison open unless other evidence or a bound suffices.
+**Did practice change within the field?** A pooled rate can rise when work shifts toward traditions with higher rates. Split the eligible work into disjoint groups covering the field under the same definitions in both periods. Write the pooled rate in each period as the sum of the group rates multiplied by their shares of the denominator. To ask how the later rates would fare on the earlier mix, weight both sets of rates by the earlier shares. The difference is the contribution of changing rates on that mix. The remaining difference comes from changing the shares at the later rates. To establish a change in the practice of the same units, follow them across the two periods or bound the change despite membership differences. A group with a positive reference share and no later observation leaves the first comparison open unless other evidence or a bound suffices.
 
 If the decision concerns the field as it now operates, retain the effect of the changed mix. If it concerns where the exchange between knowledge and practice broke down, locate which work stopped drawing on a claim or stopped returning evidence for its revision ([C.20 §4.5](https://fpf.tools/C.20:4.5)). Neither rate comparison identifies a cause.
 
@@ -188,7 +188,7 @@ State the discipline, intended use, one Characteristic, the ClaimScope, comparis
 
 #### C.21:5.2 - Measurement, comparison, or aggregation
 
-Open C.16 when an actual measurement is claimed. Make the DHC replay basis recoverable, identify measurement Work and result separately, and apply A.18 legality. For direct comparison use the same-semantics branch in section 4.2. For a comparison that relies on a cross-local semantic relation, add the exact F.9 branch. Open G.0, A.19, normalization, distance, evidence-reliance, or assurance only when the operation or receiver consumes it.
+Apply A.18 to the operations on each Scale. For measured readings use C.16, make the DHC replay basis recoverable and identify measurement Work and result separately. For direct comparison use the same-semantics branch in section 4.2. For a comparison that relies on a cross-local semantic relation, add the exact F.9 branch. Open G.0, A.19, normalization, distance, evidence-reliance, or assurance only when the operation or receiver consumes it.
 
 #### C.21:5.3 - Reusable series, dashboard, or publication
 
@@ -237,7 +237,7 @@ For two independent selections of work, the chance of encountering different tra
 3. State the ClaimScope, observation or comparison basis and period for each reading. If several conditions must hold for the same cases, identify the relation among the observations or a bound sufficient for that conclusion. Counts over separate groups can be accurate while leaving their overlap open.
 4. For an ordinary claim, give the answer with its grounds (§5.1). Stop when it answers the question.
 5. For a measurement, comparison or aggregate, apply §5.2 before using that result. Give the claim with these grounds. Continue only for further uses requested.
-6. If repeated windows matter, construct a series episteme from exact result refs.
+6. If the recipient needs an ordered account across windows, construct a series episteme from exact result refs. A local comparison or view can use the refs directly (§§5.2–5.3, G.12 §4.2).
 7. Use G.12 when the needed dashboard represents measured DHC coordinate results.
 8. If audience availability matters, establish E.24.PUB publication separately.
 
@@ -313,12 +313,12 @@ Minimal DHC claim
   Characteristic(s) and Scale(s): <definitions needed for this question>
   For a joint claim: <what connects the observations for the relevant units and period, or a sufficient bound>
   Comparison or observation basis: <population/corpus/cohort/window>
-  Ordinary result: <what is supported; what is not>
+  Ordinary result: <answer, grounds and limits>
 
 Only if measurement, comparison, or aggregation is current
   DHC replay basis: <for measured inputs, active exact refs and editions from C.21:4.0a>
   TargetSlice: <optional; only if consumed, with relation to ClaimScope>
-  Comparison branch: <direct compatible semantics | exact F.9 relation + separate use/direction/rule/tolerance claim + loss evidence + current reliance>
+  Comparison branch: <direct compatible semantics | exact F.9 relation + separate affirmative claim for this use, direction, rule and tolerance + loss evidence + current reliance>
   Legal operation or target-distance rule: <exact ref>
 
 Only if a reusable series, dashboard, or publication is current

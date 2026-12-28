@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__008_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:4 — Solution"
-line_start: 40320
-line_end: 40490
+line_start: 41181
+line_end: 41351
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -190,7 +190,7 @@ Read the boundary this way:
 
 - this pattern defines the substrate that later publication must preserve;
 - `G.5` publishes selector-facing outcome metadata;
-- `G.10` ships publication metadata and pins;
+- `G.10` ships a Part-G pack with its publication metadata and pins;
 - neither one redefines the search-side reference, the outcome-side reference, or the source-to-outcome relation.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:4.11 - Ordinary and heavier use

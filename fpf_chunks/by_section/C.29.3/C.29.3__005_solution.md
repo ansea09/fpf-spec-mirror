@@ -6,12 +6,12 @@ section_id: "C.29.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:4 — Solution"
-line_start: 79638
-line_end: 79732
+line_start: 80588
+line_end: 80682
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -47,7 +47,7 @@ Which inputs are admitted? What must the receiver obtain from them?
 * For continued interaction, which property must hold across histories? Check whether the requirement applies at completion or at every intermediate state (§5.3).
 * For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. In learning or control, what accuracy does the next decision need?
 
-Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Choose additional tests by what they could change (C.11.DUA).
+Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Carry out any required checks. For an optional test, compare what it could add to the finding, its grounds or the decision with its cost and delay (C.11.DUA §4.2).
 
 #### C.29.3:4.2 - Construct input preparation
 
@@ -70,19 +70,19 @@ Which circuit, interaction or procedure leaves the state needed next (A.3.3, A.6
 
 Issue increment `x` from A, learn the exact sum `r` required from the two increments (one of the targets in R), then add an increment from B. Suppose the sets are finite, R nonempty and each target possible after any first command and every pair of commands executable (C.29.2 §4.3.1 for optional increments). The last step turns “can I hit r?” into “is `r − x` in B?” Keep x only if the answer is yes throughout R. A refusal gives a missed target. A survivor works by commanding the remainder. No survivor means no guarantee. If the first action affects B, use the B that x actually leaves.
 
-Allow one indexed lookup per pair. With integers and fixed B the full interval L through U, intersect A with `[max(R) − U, min(R) − L]`. The bounds come from the largest and smallest targets (§5.1).
+With a membership index for B, allow one lookup per first command and target tested together. Include the cost of building the index if needed. With integers and fixed B the full interval L through U, intersect A with `[max(R) − U, min(R) − L]`. The bounds come from the largest and smallest targets (§5.1).
 
 **What must reach the participant issuing the second command?** Suppose the final sum must be exact. The effect of the first command may still be uncertain. In each case find what it will have contributed by the required finish, even if some of it comes after the second command. Assume that contribution is independent of the second choice, the effects add and the second increment is applied exactly once. Subtract the contribution from the required sum **in that case**. Cases requiring different remainders need to be distinguishable in time. If the remainder is the same, and the performer can issue and complete it in every case, that one increment gives the required sum. We can therefore sometimes leave **both** the total requested and the first contribution uncertain. For a tolerance, [look for a common increment](https://fpf.tools/B.5.MPC.IC:4.4) in the ranges of remainders. If one command sets a value, check which earlier effects it replaces. If the device can do either, [who selects the command, and what must the signal carry](https://fpf.tools/B.5.MPC.IC:4.3)?
 
 **Does the order matter?** If you can change the order, repeat the test with the commands available at each decision in the new order. Even when completed additions commute, an early commitment must leave every required remainder attainable. If the report identifies the required remainder, issue that one. Otherwise check for a single feasible command that works in every case still possible on that report. If no first command leaves every required remainder attainable, could you learn the target earlier or change the operations available at either step (§5.1)?
 
-**Who can issue the command?** Does an instruction name an amount or commit specific units? For indivisible lots, find who can identify and reserve the actual lots in time. If someone else could act on a request for the amount, check what they can tell apart then and their authority to choose. Delegating the same choice leaves an impossibility intact if it changes neither the available information nor what can be done in time. To credit execution, trace what actually moved (§5.4).
+**Who can issue the command?** Does an instruction name an amount or commit specific units? For indivisible lots, find who can identify and reserve the actual lots in time. If someone else could act on a request for the amount, check what they can tell apart then and their authority to choose (§5.4). Delegating the same choice leaves an impossibility intact if it changes neither the available information nor what can be done in time. To credit execution, trace what actually moved (§4.7).
 
 #### C.29.3:4.4 - Construct result interpretation
 
 **Construct the readout.** Express the available indication in terms of the prepared inputs, the system’s operation and the time of observation. Now express the requested answer through that indication. If the indication equals a known nonzero multiple of the answer plus a known offset, subtract the offset and divide by the multiplier. Divide the indication’s absolute error bound by the multiplier’s magnitude too. An uncertain multiplier or offset requires the range of answers compatible with them together ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)).
 
-If several outcomes still look alike, keep what follows across them all. With one claim per unit in use, subtract the number of claims reserved or awaiting release from all outstanding claims to obtain current usage. Without that adjustment, the total gives an upper bound. Receipt of a command leaves completion open unless the mechanism connects the two. Account for loading, resolution, disturbance and dependence among readings (C.16).
+If several outcomes still look alike, keep what follows across them all. Suppose each unit in use has one distinct claim and every other outstanding claim is reserved or awaiting release. Subtract those other claims from all outstanding claims at the same instant to obtain current usage. Without that adjustment, the total gives an upper bound. Receipt of a command leaves completion open unless the mechanism connects the two. Account for loading, resolution, disturbance and dependence among readings (C.16).
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 

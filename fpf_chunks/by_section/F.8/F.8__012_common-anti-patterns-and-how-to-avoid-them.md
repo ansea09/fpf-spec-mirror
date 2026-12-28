@@ -6,12 +6,12 @@ section_id: "F.8:9"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__012_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:9 — Common Anti-Patterns and How to Avoid Them"
-line_start: 146440
-line_end: 146455
+line_start: 147390
+line_end: 147405
 dependencies:
   - "A.11"
   - "A.15"
@@ -68,8 +68,8 @@ keywords:
 | Evidence-role revival | `EvidenceRole` becomes a system-role-kind name family. | Recover the evidence-use relation; name it only through its subject pattern. |
 | Status-system-role fusion | `ReadyReviewerRole` or `ApprovedRole` names a local system-role kind plus state. | Separate the system-role kind from the assignment-state or status-use relation. |
 | Row overuse | A public naming row justifies equivalence, system-role assignment, or structural inference. | Use §4.4 for naming. Establish correspondence, assignment or structure under the rule for that relation. |
-| Alias with payload | An alias changes kind, scope, occurrence identity, use, or authority. | Treat it as a different decision; use `F.5`, `F.13`, and `F.18`. |
-| Source prestige minting | A standard or framework term becomes the selected FPF name by prestige. | Keep it as source wording, evidence for a local sense, or an alias until the subject and naming use are recovered and a designation is selected. |
+| Alias with payload | An alias changes kind, scope, occurrence identity, use, or authority. | Recover the changed subject or use and decide afresh (§4.2). |
+| Source prestige minting | A standard or framework term becomes the selected FPF name by prestige. | Keep it as source wording or evidence for a local sense. Before treating it as an alias, establish which designation it varies and what stays the same (§4.2). |
 | Review label as context | `PatternReview_2026` is used as context, Work, system-role assignment, evidence, or authority. | Recover the dated Work, plan or edition, decision-use claim, or naming ReferenceScheme needed by the assertion. |
 | Decision identifier or record as decision | An identifier or filled record is treated as the decision occurrence or as creating its result. | Recover the occurrence through the decision or choice pattern, predicate, actual participants, applicability, and identity rule that establish it. If the occurrence cannot be established, give the applicable outcome under §4.5. Constitute a separate C.2.1 result episteme only when needed. |
 | Naming-object cascade | One expression automatically gets a cell, NameCard, row, identifier, and publication. | Use an already justified treatment. When the choice is unsettled, compare alternatives under F.14 and create a further naming object only if its use warrants it. |

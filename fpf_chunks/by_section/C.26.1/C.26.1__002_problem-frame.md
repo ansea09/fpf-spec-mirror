@@ -6,12 +6,12 @@ section_id: "C.26.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:1 — Problem frame"
-line_start: 73326
-line_end: 73347
+line_start: 74272
+line_end: 74293
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -40,7 +40,7 @@ keywords:
 
 ### C.26.1:1 - Problem frame
 
-Use this pattern when a boundary read, meeting, metric, API read, dashboard, workshop, survey or message is used as evidence of state, and a possible effect of that interaction on the reported state could change the decision. Recover which state the output supports before deciding whether the read is passive, probe-coupled, or unresolved.
+Use this pattern when a boundary read, meeting, metric, API read, dashboard, workshop, survey or message is used as evidence of state, and a possible effect of that interaction on the reported state could affect what you can conclude or decide. Recover which state the output supports before deciding whether the read is passive, probe-coupled, or unresolved.
 
 The useful move is to recover what the interaction read, what it changed and which state its output can support. That ordinary result can finish the use. Add QL only under the separate C.26 activation test.
 
@@ -56,7 +56,7 @@ If reversing two checks seems to change the result, begin with the cases that ac
 
 Plain glosses:
 - `passive read`: treating a workshop, metric, dashboard, API read, survey, or message as if it only reports state.
-- `probe-coupled`: the read/export/intervention participates in the represented state enough to change the lawful decision.
+- `probe-coupled`: the interaction affects the state or meaning of the output in a way that matters to the intended reading.
 - `coupling channel`: the concrete workshop, metric, message, API, dashboard, meeting, bridge, or event stream through which the effect travels.
 - `export loss`: what the carried output cannot faithfully carry into another context or decision.
 

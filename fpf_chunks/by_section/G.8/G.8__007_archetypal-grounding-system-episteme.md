@@ -6,12 +6,12 @@ section_id: "G.8:6"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__007_archetypal-grounding-system-episteme.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:6 — Archetypal Grounding (System / Episteme)"
-line_start: 157338
-line_end: 157356
+line_start: 158288
+line_end: 158306
 dependencies:
   - "A.10"
   - "A.21"
@@ -45,7 +45,7 @@ keywords:
 ### G.8:6 - Archetypal Grounding (System / Episteme)
 
 **Which alternatives survive when two criteria favour different choices?**
-Suppose two admitted policy families pass the required safety test on the same workload. One misses four designated cases and runs in ten minutes; the other misses six and runs in five. Suppose these are the only eligible alternatives and the rule retains all non-dominated families on missed cases and running time, both to be minimized. Neither dominates the other. A receiving team that needs one family must add its actual decision criterion. A CG‑Frame carries multiple offline/robust decision families (for example, conservative offline RL and transformer-based policy models). The bundle cites `SoSLogRuleId[]` (SoS‑LOG semantics in `C.23`) and cites `AcceptanceClauseId[]` for any floors (governed by `G.4`). The run‑time `AdmissibilityLedger` cites `PathSliceId` (for path-addressable evidence) for each `pass/degrade/abstain`. `G.5` uses the ledger to return a **selected set** under the declared partial order. A scalar winner would discard alternatives that order leaves unresolved.
+Suppose two admitted policy families pass the required safety test on the same workload. One misses four designated cases and runs in ten minutes; the other misses six and runs in five. Suppose these are the only eligible alternatives and the rule retains all non-dominated families on missed cases and running time, both to be minimized. Neither dominates the other. A receiving team that needs one family must add its actual decision criterion. A CG‑Frame carries multiple offline/robust decision families (for example, conservative offline RL and transformer-based policy models). The bundle cites `SoSLogRuleId[]` (SoS‑LOG semantics in `C.23`) and cites `AcceptanceClauseId[]` for any floors (governed by `G.4`). The run‑time `AdmissibilityLedger` cites `PathId` for an applicable whole path or `PathSliceId` for the relevant slice (for path-addressable evidence) for each `pass/degrade/abstain`. `G.5` uses the ledger to return a **selected set** under the declared partial order. A scalar winner would discard alternatives that order leaves unresolved.
 
 **Which archive supplies a qualifying design?**
 A workshop admits a run if it produced a handle meeting both the dimensional and load requirements. Production records link one handle to run B. Both passing results concern that handle. Admit B. A’s archive fills more shape cells. An inherited entry could account for a cell. To admit A, establish that A produced at least one handle meeting both requirements.
@@ -59,5 +59,5 @@ For an open-ended generator, including POET-style or PAIRED-style regimes, recor
 
 If the evidence profile is missing at R0, report that missing prerequisite. Record the later Acceptance judgement as not reached; assigning it `false` would invent a result. Retain any previously established finding that is applicable and was actually reused. Coverage/regret telemetry remains report-only unless its governing policy promotes it into dominance.
 
-Suppose the rule for using a tune-up method at press P4 requires a profile of trials on that press. The run can use Tuesday's signed trial sheet as the required profile if it identifies P4, the settings tested, the measured results and the applicable tolerance limits. If the sheet is missing, an admissible trial log with the same required grounds can still supply the profile. Acceptance remains unassessed at R0 when no admissible profile is available. If those prerequisites were met and the trials show an out-of-tolerance result at the proposed setting, the declared test can return a failure for that use. A supported setting within a narrower range is available for selection only if the rule permits the branch and the proposed use meets its combined limits, R0, any applicable R0.QD and the branch conditions.
+Suppose the rule for using a tune-up method at press P4 requires trials on that press. Suppose the cited G.4 evidence profile accepts current signed records that identify P4, the settings tested, the measured results and the applicable tolerance limits. Tuesday’s signed sheet can supply those observations while current. If it is missing, an admissible trial log with the same required grounds can do so. If the profile itself cannot be resolved, abstain at R0 and report Acceptance as unassessed. If those prerequisites were met and the trials show an out-of-tolerance result at the proposed setting, the declared test can return a failure for that use. A supported setting within a narrower range is available for selection only if the rule permits the branch and the proposed use meets its combined limits, R0, any applicable R0.QD and the branch conditions.
 

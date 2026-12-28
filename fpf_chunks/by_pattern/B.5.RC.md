@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RC.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
-line_start: 53024
-line_end: 53264
+line_start: 53968
+line_end: 54210
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -120,7 +120,9 @@ If you can choose how to ask, fix one way to form the request from what the send
 * **Before asking**, what permits an unsuitable answer? Change the request to exclude the whole family that fails for that reason. Check authority, feasibility and every remaining answer against the original task.
 * **After receiving**, what does even an unsuitable answer give you? Look for an operation that preserves the required properties while changing the choice the service made. Can you reach a suitable result from **each** possible starting point? You can change both the request and the conversion.
 
-**Can we recover all the results from one?** Look for a change that preserves the defining conditions and takes one permitted result to another. Can the recipient perform it with what remains? For two results, retaining the reply and applying a known operation that exchanges them gives both from either. For a finite family of reusable results with decidable equality and a finite list of single-input transformations with decidable applicability and definite outputs, start with the reply. Apply each transformation to each newly obtained result, retaining only new results. This stops because each result needs processing once. A first missing result along any sequence would have been obtained when we processed its predecessor. The collection therefore contains everything reachable by these transformations. Does it exhaust the required family from every permitted start? Where operations consume their inputs, check that one execution can supply the required collection (§4.3).
+**Can we recover all the results from one?** Look for a change that preserves the defining conditions and takes one permitted result to another. Can the recipient perform it with what remains? For two results, retaining the reply and applying a known operation that exchanges them gives both from either. For a finite family of reusable results with decidable equality and a finite list of single-input transformations with decidable applicability and definite outputs, start with the reply. Apply each transformation to each newly obtained result where it applies, retaining only new results. This stops because each result needs processing once. A first missing result along any sequence would have been obtained when we processed its predecessor. The collection therefore contains everything reachable by these transformations. Does it exhaust the required family from every permitted start? Where operations consume their inputs, check that one execution can supply the required collection (§4.3).
+
+**When may we discard a duplicate?** Before treating two results as the same, check that each transformation is available on both or neither and gives equal results where available (MATH.2 §4.3). Two reports can agree even when only one of the underlying objects allows the next step. In that case keep the objects distinct.
 
 **What must we prepare before the reply?** Suppose one choice of extra inputs has to serve a finite list of possible replies, all distinguishable in time to choose how to finish. The preparation leaves the possible replies unchanged. Under the conditions in §4.3, find the alternative sets of additions for each reply. If one reply has no sets, that reply defeats the guarantee. Otherwise take one set for each reply and form the union, trying every combination. Again drop duplicates and strict supersets. Any preparation that works must contain one sufficient set for each reply, hence one of these unions. Covering a union suffices because the recipient can choose the corresponding construction on receiving the reply (§5.2).
 
@@ -145,7 +147,7 @@ The stopping point can be:
 - a conditional construction whose unresolved condition matters to the next decision;
 - an identified missing input or operation, with enough context to obtain it.
 
-Select the support needed for that next use under C.11.DUA and the relevant subject method. A design calculation, mathematical proof and trial assembly answer different questions. If an existing result supplies the needed support, use it.
+Select the support needed for that next use under C.11.DUA and the relevant subject method. A design calculation, mathematical proof and trial assembly answer different questions. Use an existing result where it supplies the needed support. Carry out any demonstration or delivery still owed.
 
 An explanation to a collaborator should let them continue from the recovered result or address the localized gap. Use the drawing, expression or conversation when it carries that information.
 
@@ -246,7 +248,7 @@ B.5 coordinates these contributions within inquiry. C.39.INV develops a missing 
 
 **What could go wrong on repetition?** In [*Guarded commands, non-determinacy and formal derivation of programs*, §3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html), Edsger W. Dijkstra derives requirements for proper termination with the desired result under any enabled choice. Adapt the bound on repetitions in §3.3. In §4.4.1 the performer may also choose the step before the service chooses an outcome. A successful trial can conceal an endless series of failures. Examining the possible outcomes takes additional work when a guarantee matters.
 
-**Recovering a construction.** For a compressed account, work back from what the recipient must construct to the prerequisites that must hold together. Work forward through the permitted results of the operations (§§4.3–4.4). A supplier may settle a prerequisite yet leave the recipient unable to continue with some replies. Use the later operation to decide how to narrow the request or transform the reply (§4.4.1). If the source already supplies an executable construction the reader understands, use it directly.
+**Recovering a construction.** Suppose we find a way of producing an object and establish that some object of this kind will do. Can the supplier produce one of the suitable ones on request? If we need a guarantee and the supplier can choose, work back from the receiving step to what must hold for **every** reply. Try narrowing the request or converting the reply (§4.4.1). Use a known construction directly when it already meets these conditions.
 
 Reconsider this method when another supplies the missing operation more reliably at comparable effort for the same unfamiliar construction and reader preparation.
 

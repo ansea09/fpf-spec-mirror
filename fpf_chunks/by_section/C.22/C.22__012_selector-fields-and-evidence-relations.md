@@ -6,12 +6,12 @@ section_id: "C.22:10"
 section_title: "Selector Fields And Evidence Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__012_selector-fields-and-evidence-relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:10 — Selector Fields And Evidence Relations"
-line_start: 70248
-line_end: 70264
+line_start: 71194
+line_end: 71210
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -37,7 +37,7 @@ keywords:
 - One stabilized problem-side episteme and CG-Spec ids;
 - a `ProblemProfile` (...Description) only when C.22:5.0b's replay need is current;
 - the supporting evidence-use or provenance relation when relied on, with an A.10 account only when replay of that basis needs it;
-- D.CTX only when that separate context relation is current;
+- any separately required relation to the conditions of use, with the rule establishing that relation;
 - the QD values or references named by CharacteristicSpaceRef, ArchiveConfig, and EmitterPolicyRef only when QD is live;
 - GeneratorIntent only when OEE is live.
 

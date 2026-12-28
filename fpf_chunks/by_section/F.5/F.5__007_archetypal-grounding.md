@@ -6,12 +6,12 @@ section_id: "F.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__007_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:5 — Archetypal Grounding"
-line_start: 145300
-line_end: 145337
+line_start: 146250
+line_end: 146287
 dependencies:
   - "A.10"
   - "A.15"
@@ -59,7 +59,7 @@ What could readers safely call a “reading” across several practices? First i
 
 Keep the objects with the rules that establish them. Pump 14 was measured before the reading was recorded, but this naming example does not identify a dated Work occurrence. If a use needs that occurrence, recover its exact actual performer through A.13 and admit it independently under A.15.1. Attribute it under F.6 only when that use also consumes precise assignment-bound attribution.
 
-C.16 constitutes the measurement result: a value attributed to the measurand together with the Characteristic, Scale, applicable unit, uncertainty, method, model, calibration basis, time stance, and measurement Work needed to interpret it. `Pump14PressureReading_2026-07-14T10-42Z` is one C.2.1 episteme that states that result; F.5 does not repeat either pattern's schema.
+C.16 constitutes the measurement result: a value attributed to the measurand together with the Characteristic, Scale, applicable unit, uncertainty, method, model, calibration basis, time stance, and measurement Work needed to interpret it. The dated locator `Pump14PressureReading_2026-07-14T10-42Z` points to one C.2.1 episteme that states that result; F.5 does not repeat either pattern's schema.
 
 The result and its episteme are distinct from raw output, indication, Pump 14's actual state, a later diagnosis, a criterion verdict, evidence, or a dashboard display. `Pump14CalibrationTrace_2026-07-14` is a provenance record. G.6 and A.10 make its calibration and source path recoverable by representing independently established direct relations. A dashboard publication may cite the reading, and the Concept-Set row may cite the reading and trace; neither is the result, its episteme, provenance, or a generic relation that establishes them.
 
@@ -67,7 +67,7 @@ To name a value attributed to the pump, keep the Characteristic, Scale, applicab
 
 #### F.5:5.2 - Local System-Role Kind and Its Description
 
-Under `Plant-A-Maintenance-Scheme`, `PumpInspectorSystemRole` designates one exact local kind; it is not that kind. `PumpInspectorSystemRoleKindDescription-v3` is a separate C.2.1 episteme whose EntityOfConcern is the kind. Its ClaimGraph states which systems are candidates, the reading-and-judgment condition that distinguishes members, useful member and non-member probes, the continuity rule, current `KindSignature`, and effective scheme. Plant-A maintenance provenance locates that definition; it does not identify the kind. The Tech designation is `PumpInspectorSystemRole`; the Plain designation is “pump inspector”.
+Under `Plant-A-Maintenance-Scheme`, `PumpInspectorSystemRole` designates one exact local kind; it is not that kind. `PumpInspectorSystemRoleKindDescription-v3` is a separate C.2.1 episteme whose EntityOfConcern is the kind. Its ClaimGraph states which systems are candidates, the reading-and-judgment condition that distinguishes members, useful member and non-member probes, the continuity rule, current `KindSignature`, and effective scheme. Plant-A maintenance provenance locates that definition; it does not identify the kind. Introduce the name as “**Pump inspector (system role)** \[`PumpInspectorSystemRole`] — a system eligible under the plant’s reading and judgement criterion.”
 
 The foreman also asks which appointment the July work list means by “Robot-7 as pump inspector”. The two names above already answer the naming question. Resolve the July entry against appointments effective for the listed inspection. Check their intervals and interruptions. If several fit, leave the reference open. Suppose this identifies `Robot7-PumpInspector-Assignment-2026Q3`, one occurrence of the directly declared `PlantAPumpInspectionAssignment` species under `U.SystemRoleAssignment`. The species' holder slot admits a `U.System`; its declaration-local assigned-kind slot uses the exact `PlantAMaintenanceSystemRoleKindDomain`; and its predicate applies within the Plant A maintenance scheme and obtains while the fixed holder is assigned under `PumpInspectorSystemRole` to supply the pump-inspection contribution.
 

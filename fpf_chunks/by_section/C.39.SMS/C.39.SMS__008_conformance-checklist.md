@@ -6,12 +6,12 @@ section_id: "C.39.SMS:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:7 — Conformance Checklist"
-line_start: 97721
-line_end: 97731
+line_start: 98671
+line_end: 98681
 dependencies:
   - "B.5.MR"
   - "C.36"

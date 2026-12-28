@@ -6,12 +6,12 @@ section_id: "F.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:4 — Solution"
-line_start: 149091
-line_end: 149105
+line_start: 150041
+line_end: 150055
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -26,6 +26,7 @@ dependencies:
   - "A.6.1"
   - "A.6.5"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "E.10.D2"
   - "E.17"
@@ -68,5 +69,5 @@ If the result or example reports dated assessment `U.Work`, establish the A.13 b
 
 A short record may omit an assignment identifier unused by its receiving claim only when every relation it consumes remains recoverable. Name the A.6.1 application and bindings when that application is also asserted.
 
-C.2.1 separately constitutes the result claims and optional conformance-record episteme. A.10 and B.3 supply evidence-reliance and assurance rules. E.24.PUB governs publication, and G.11 governs currentness.
+C.2.1 separately constitutes the result claims and optional conformance-record episteme. A.10 and B.3 supply evidence-reliance and assurance rules. Use E.24.PUB for publication, B.3.4 for currentness and G.11 for refresh.
 

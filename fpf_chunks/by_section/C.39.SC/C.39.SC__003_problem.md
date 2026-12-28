@@ -6,12 +6,12 @@ section_id: "C.39.SC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__003_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:2 — Problem"
-line_start: 96952
-line_end: 96955
+line_start: 97902
+line_end: 97905
 dependencies:
   - "A.17"
   - "A.18"

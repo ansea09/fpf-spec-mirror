@@ -6,12 +6,12 @@ section_id: "B.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:4 — Solution"
-line_start: 50651
-line_end: 50735
+line_start: 51595
+line_end: 51679
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -56,9 +56,9 @@ State authority, responsibility, permission, acceptance, or admission through it
 
 #### B.4:4.3 - Keep the four phase claims distinct
 
-**What should we change before committing to the next use?** Trace a proposed course of work to the first consequence that could defeat it. Which demands can coincide? Compare what they jointly require with what the participants can deliver in the same intervals ([B.1.6 §5](https://fpf.tools/B.1.6:5)). A shortfall even under the most favourable feasible allocation rules out the promise. To support it, construct a way of responding that respects what each participant will know and can do when the choice falls due.
+**What should we change before committing to the next use?** Trace a proposed course of work to the first consequence that could defeat it. Which demands can coincide? Compare what they jointly require with what the participants can deliver in the same intervals ([B.1.6 §5](https://fpf.tools/B.1.6:5)). What exactly was promised? A shortfall even under the most favourable feasible allocation rules out guaranteeing all those responses together. For a promised proportion or risk limit, test that condition over the cases it covers, preserving any individual guarantees. To support it, construct a way of responding that respects what each participant will know and can do when the choice falls due.
 
-When could a response still affect the result? Work back to the decisions that would leave enough time for it. For each situation identify the actions that leave a feasible continuation. If a situation admits none, find the first unmet condition. Could an earlier operation supply it, or could a change in the work remove that need? For a missing operation, [match the effect needed to effects of available means](https://fpf.tools/C.39.INV:4.3). For each observation available to a chooser, retain actions that work in every situation consistent with it. For several choosers select their rules together. Do their actions fit in every jointly possible situation, with the authority and resources available? Failing that, try an earlier observation or a preparation that keeps the necessary responses open ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Return the forecast while the affected commitments can still change and project the consequences again. If the promise must change, establish who can revise it. Deliver any commissioned recommendation with its grounds. Obtain a decision or notify another party when required.
+When could a response still affect the result? Work back to the decisions that would leave enough time for it. For each situation identify the actions that leave a feasible continuation. If a situation admits none, find the first unmet condition. Could an earlier operation supply it, or could a change in the work remove that need? For a missing operation, [match the effect needed to effects of available means](https://fpf.tools/C.39.INV:4.3). For a guarantee in every situation, retain an action only if it allows a joint continuation that works wherever the chooser has the same information at that point. For several choosers select their rules together. Do their actions fit in every jointly possible situation, with the authority and resources available? Failing that, try an earlier observation or a preparation that keeps the necessary responses open ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Return the forecast while the affected commitments can still change and project the consequences again. If the promise must change, establish who can revise it. Deliver any commissioned recommendation with its grounds. Obtain a decision or notify another party when required.
 
 To explain an actual adaptation, trace the observation or instruction used, the response chosen and its effect. Compare the relevant property or relation before and after on a common basis. A new indicator or recording practice can change the account alone. Attributing a difference to the response requires grounds for what would otherwise have happened. A new run alone cannot recover a lost fact about an earlier one.
 
@@ -92,11 +92,11 @@ For a cue worth publishing while its interpretation remains open, use `A.16.1` (
 
 **Will the change hide the next reason to revise it?** Compare two ways of preventing the same failure. What observation would tell the next developer to revisit either one? Follow its source through each change. For an exclusion, vary the condition that justified it until the excluded option can be useful again. Trace the first operation that suppresses it. What could the developer observe by then that would differ if the exclusion still held good? If the two situations call for different decisions but leave exactly the same observations, no decision based on those observations alone can distinguish them.
 
-Follow the ground for exclusion back to where it can change. Obtain notice there, or preserve a way to submit the excluded option directly for reconsideration before the decision. Ask for the finding on the disputed condition if another failure could mask it. Who can use that finding to change the rule in time? A single response adequate under both conditions can remove the need to distinguish them.
+Follow the ground for exclusion back to where it can change. Obtain notice there, or preserve a way to submit the excluded option directly for reconsideration before the decision. Ask for the finding on the disputed condition if another failure could mask it. Who can use that finding to change the rule in time? A response adequate under both conditions can settle the choice. If the recipient also needs to know which condition held, secure the relevant observation while it is available.
 
 For example, a drawing checker rejects a joint pending approval. A generator that omits exactly the drawings using that joint gives the same accepted set today if all other verdicts stay fixed. After approval, the checker receives no such drawing even if demand returns. The developers can subscribe to approval changes or arrange for a saved drawing to reach the checker before generation resumes. They need the verdict on that joint even if another fails.
 
-**Back to development.** Compare the cost of obtaining the observation with that of enabling a different response (C.40 §4.2.4). For a claim that the revised service helped improve its own successor, trace a finding from that service to the participant who used it to change the next version. For a gain in capability compare what changes the developer can now devise, implement and test with the assistance that remains (C.43 §4.8).
+**Back to development.** Compare the cost of obtaining the observation with that of enabling a different response (C.40 §4.2.4). For a claim that the revised service helped improve its own successor, establish the improvement on a common basis and trace a finding from that service to the participant who used it and establish how that use contributed to the improvement (§4.3). For a gain in capability compare what changes the developer can now devise, implement and test with the assistance that remains (C.43 §4.8).
 
 Supply a full trace when commissioned or needed for a decision, assurance, audit or replay. Keep missing phases visible. One observation may settle a question of fact. A proposed rule can be justified across the specified situations before anyone uses it.
 

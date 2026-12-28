@@ -6,12 +6,12 @@ section_id: "C.38:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:4 — Solution"
-line_start: 94716
-line_end: 94788
+line_start: 95666
+line_end: 95738
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -55,9 +55,9 @@ Apply the same receiving conditions to each proposed way. Continuing the present
 
 #### C.38:4.2 - Use a proportional parity view
 
-There is no universal arrangement schema. For the current decision, a small table or a few parallel paragraphs are enough if another reader can answer these questions for every way:
+There is no universal arrangement schema. For an appraisal or choice, a small table or a few parallel paragraphs are enough if another reader can answer these questions for every way:
 
-| Current decision question | What to make visible |
+| Question for the comparison | What to make visible |
 | --- | --- |
 | Same result | What result becomes available, to whom, under which acceptance condition? |
 | How it could happen | Which proposed or available Agents, Work, Methods, Systems, values, and direct relations matter? |
@@ -99,6 +99,6 @@ The episteme, table, document, or diagram that carries the claims does not, mere
 
 #### C.38:4.5 - Separate recognition from assurance
 
-- **Recognition.** Start with the receiving use. If the ordered result is already available, establish whether anyone still has a choice to make. When several ways remain and their labels conceal differences that matter to that choice, two parallel descriptions can suffice for a reversible decision.
-- **Assurance.** Consequential use checks that every row seeks the same result on the same basis, every actual premise has direct support, modal premises remain modal, protected conditions remain visible, and no omitted burden can plausibly reverse the choice unnoticed. Domain acceptance, assurance, authority, realization, and release stay with their direct Methods.
+- **Recognition.** Start with the receiving use. If the ordered result is already available, check whether the commission also calls for another way, an appraisal or a choice. When several ways remain and their labels conceal differences that matter to a choice, two parallel descriptions can suffice for a reversible decision.
+- **Assurance.** Consequential use checks that every row seeks the same result on the same basis, every actual premise has direct support, modal premises remain modal, protected conditions remain visible, and no overlooked burden could plausibly change the appraisal, the choice or its grounds. Domain acceptance, assurance, authority, realization, and release stay with their direct Methods.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
-line_start: 68241
-line_end: 68716
+line_start: 69187
+line_end: 69662
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -131,9 +131,9 @@ Use an adequate policy, analysis or professional subject Method directly. When t
 4. **Compare the commitment with the contribution.** Apply C.11.DUA:4.2 and 4.2.1 to active inquiry, continuing on the present basis, lower-burden retention and other available continuations. Include the work of obtaining and adapting the Method, the execution and retention demands recovered above, and consequential waiting or checking. Use qualitative or ordinal comparison when it suffices. An exploratory attempt can earn a bounded allocation through the understanding or possibility it could develop, before a particular discovery is known.
 5. **Return to the treatment decision.** Bring the supported contribution, its conditions, the feasible commitment and the comparison back to the pool policy. Use them to justify a treatment or to preserve the dependent judgement still open. When an unknown condition matters, identify the observation, source, agreement or construction that could settle it and whether obtaining it is worthwhile. When no useful continuation can yet be described, identify the missing relation or subject contribution and compare a bounded attempt to obtain it with retention, deferral or ending the live commitment.
 
-**How much can go to exploration?** Work back from the choice the result could change. Allow for interpreting it and carrying out the response. When could the probe still finish usefully? What would have to start before the next review to meet that condition? If waiting would lose the opportunity, consider the commitment now, including setup or access needed merely to keep the choice open. Apply the same reasoning to what it would displace.
+**How much can go to exploration?** Work back from the finding or choice the investigation could inform and any test or report already owed. Allow for interpretation, delivery and any response. When could the probe still finish usefully? What would have to start before the next review to meet that condition? If waiting would lose the opportunity, consider the commitment now, including setup or access needed merely to keep the choice open. Apply the same reasoning to what it would displace.
 
-For one freely divisible budget `B > 0` over one window, reserve `R` for other obligations. Suppose a proposed investigation needs at least `P` from this budget to produce a usable result. An allocation covering both must have `P/B ≤ explore_share ≤ (B − R)/B` since the shares must supply at least `P` and `R` respectively. If these are sufficient amounts and this is the only constraint, every allocation in that range works. An empty range rules out this combination. Compare another investigation or a different way to meet the obligations. With separate time windows, indivisible trials, shared setup or responses contingent on the findings, build a feasible schedule first (§4.0 step 3, C.18 §4.4.3). A spending share and a probability of sampling an exploratory line imply different commitments.
+For one freely divisible budget `B > 0` over one window, reserve `R` for other obligations. Suppose a proposed investigation needs at least `P` from the remaining budget to produce a usable result. An allocation covering both must have `P/B ≤ explore_share ≤ (B − R)/B` since the shares must supply at least `P` and `R` respectively. If these are sufficient amounts and this is the only constraint, every allocation in that range works. An empty range rules out this combination. Compare another investigation or a different way to meet the obligations. With separate time windows, indivisible trials, shared setup or responses contingent on the findings, build a feasible schedule first (§4.0 step 3, C.18 §4.4.3). A spending share and a probability of sampling an exploratory line imply different commitments.
 
 **What if the next question could call for several different lines?** Establish what freedom the policy is meant to preserve. To support any one of several later requests, work back from each to alternative ways of meeting it. Which lines must be in use already, which need only be recoverable and when? Include the work of keeping access and the ability to use it. A line can be worth retaining solely because it would let a successor [construct a rival](https://fpf.tools/B.5.2.1:4) or compare a proposed change with what it replaces.
 
@@ -153,7 +153,7 @@ What would we save by coordinating the choices of **who** stays ([§5.4](https:/
 
 #### C.19:4.1a - Causal data and causal-policy exploration hook
 
-When exploration collects data for a causal claim, learns or evaluates a causal policy, or uses counterfactual replay as a reason to treat a live line, the pool-policy result stays within C.19 and cites C.28 for the causal-support conclusion.
+Use C.19 to decide how to treat the live lines of work. When the search collects data for a causal claim, learns or evaluates a causal policy, or relies on counterfactual replay, use C.28 to check the causal grounds. Cite that finding in the policy result.
 
 Optional `PoolPolicyResult.causalUseSpec?`:
 
@@ -217,7 +217,7 @@ Use the ordinary default tokens defined in `G.Core` and `G.5`. The rules below e
 1) Identify the live pool. Read any C.18 archive/front account on which the treatment depends and retain its replay boundary; front or archive recomputation remains a C.18 question.
 2) Recover the governing lens and the continuation basis; use §4.0 when that basis still needs construction. Record the policy values used, such as `explore_share`, emitter-profile preference, `wild_bet_quota`, or an admitted heterogeneity constraint.
 3) For exploitation or wider use check eligibility and `graduationConditionRef`, with the bounded B.3 result when required. For exploration or retention compare the gains from continuing against the work displaced. Decide whether to pay for active probing, keep a line available more cheaply or retire it. If the grounds leave this open, identify the missing premise.
-4) If that judgement requires fresh candidates, a changed emitter mix or temperature, archive insertion, or front recomputation, set `nextQuestionPatternLocator = C.18` and pass on only the applicable policy values (emitter profile, quota or constraint) and the reason for the request. For fresh candidates, see §4.4 for how to obtain them and establish what the generator did.
+4) Pass on the relevant settings or constraints and the reason for the request (§4.4). When the question changes, use `nextQuestionPatternLocator` to identify the applicable pattern. For new variants use the generation method or develop one (C.40). For the generation account, archive insertion or front recomputation use C.18. Deciding whether to change the emitter mix or temperature under the pool policy still belongs here.
 5) If carrying out the treatment requires dated implementation, planning, staffing, or budget use, pass the policy record to the A.15 family; the policy record itself grants none of them.
 6) State how membership and commitments change. Replacing a line can retire one and admit another. Confirm that the decisions can hold together under the policy and shared limits. For reuse record each supported treatment on the affected part separately, with its grounds and condition for reconsideration. Keep unresolved choices open.
 
@@ -273,7 +273,7 @@ The smallest useful `C.19` record usually states:
 - `assuranceResultRef? = ...` when graduation, scaling, or widening relies on one exact B.3 assurance result and its bounded supported scope
 - `whyNotLocalChoice = ...` when the result might otherwise be mistaken for `C.11`
 
-For `keep_frontier`, explain why several regions should remain live and what could change the decision (§4.3a).
+For `keep_frontier`, explain why the identified lines or regions should remain live and what could change the decision (§4.3a).
 
 When `currentTreatment = narrow_to_subset`, `livePool` still names one internal retained subset or one live pool subset. Retaining the subset does not declare a public `Shortlist` or `RankedShortlist` or assign a `ShortlistId`. If selector-facing result declaration is now required, the `C.19` record leaves `currentTreatment` as the last pool treatment and fills `nextQuestionPatternLocator = G.5`, with the reason that the next question concerns result declaration rather than pool policy.
 
@@ -349,7 +349,7 @@ A regional or stakeholder-diverse pool may have to sunset one line while keeping
 
 The following **lens profiles** are **illustrative heuristics, not norms**. Practitioners MAY reuse or modify them.
 - **Frontier‑sweeper** — maintain attention on the full front; promote only when the direct graduation condition holds.
-- **Barbell** — enforce `explore_share ≥ θ` with a `wild_bet_quota`; otherwise exploit top‑trust region.
+- **Barbell** — enforce `explore_share ≥ θ` with a `wild_bet_quota`; use the balance in the most trusted region eligible and qualified for that use (§4.1a), if any.
 - **Spike‑first** — pick highest **Use‑Value** subject to `ConstraintFit=pass` and a small **Cost‑to‑Probe** cap.
 - **Safety‑first** — minimize **SafetyRisk** subject to `Use‑Value ≥ θ` and `ConstraintFit=pass`.
 - **Platform‑option** — maximize **Option‑Value** under probe cost bounds.
@@ -369,7 +369,7 @@ When the point is to keep several lines active under one declared lens, the pool
 livePool = frontier_F
 governingLens = frontier_sweeper_v3
 currentTreatment = keep_frontier
-changeTrigger = one retained line satisfies graduation_condition_v3
+changeTrigger = one retained line satisfies graduation_condition_v3 or the cost or prospective contribution no longer warrants retention
 whyNotLocalChoice = three family regions remain live
 ```
 
@@ -445,8 +445,8 @@ whyNotLocalChoice = the next use needs declaration of the retained set, not a ch
 Keep partial orders unless the applicable policy justifies scalarization. Apply only operations supported by each Scale; an ordinal value supplies no interval or ratio arithmetic. Preserve lens and policy identity for selections, independently of notation or tool.
 
 ### C.19:7 - Conformance Checklist
-- **C19-1** When a C.18 generation or archive record relies on a named C.19 `EmitterPolicy`, it **SHALL** cite that profile in `emitterPolicyRef?`. If the active insertion policy is not inherited, record it in `insertionPolicyRef?`. If the deduplication threshold is not inherited, record scalar `dedupThreshold?` together with its `deduplicationBasisRef?` and `deduplicationUnit?`; never encode that scalar as a reference. These fields are not required without that policy dependence.
-- **C19-2** The characteristic set and indicators used for dominance **MUST** be declared and eligibility conditions applied first. If use-value participates in current `Q`, the record cites the C.16.Q `QS.UseValue` objective head in that Q; otherwise it states that the criterion remains outside Q. *(References to C.18 generator operators are descriptive only; LOG exports no Γ.)*
+- **C19-1** When a C.18 generation or archive record relies on a named C.19 `EmitterPolicy`, it **SHALL** cite that profile in `emitterPolicyRef?`. If the active insertion policy is not inherited, record it in `insertionPolicyRef?`. If a deduplication threshold applies and is not inherited, record scalar `dedupThreshold?` together with its `deduplicationBasisRef?` and `deduplicationUnit?`; never encode that scalar as a reference. These fields are not required without that policy dependence.
+- **C19-2** The characteristic set and indicators used for dominance **MUST** be declared and eligibility conditions applied first. If use-value participates in current `Q`, the record cites the C.16.Q `QS.UseValue` objective head in that Q; otherwise it states that the criterion remains outside Q. *(References to generator operations recorded under C.18 are descriptive only; LOG exports no Γ.)*
 - **C19-3** If a lens is used, its id MUST be recorded; do not label scalarized top-1 as "frontier".
 - **C19-4** Promotion of `Surprise` or `Illumination` into dominance MUST be explicit in policy.
 - **C19-5** A pool-policy record creates no `SystemRoleAssignmentStateRelation`, system-role assignment, permission, plan, budget or Work occurrence. For each such claim needed when implementation follows, establish its context, scope and independent basis under the applicable subject rule. Precise role, assignment or assignment-state claims need their respective grounds; ordinary implementation wording does not require asserting all of them.

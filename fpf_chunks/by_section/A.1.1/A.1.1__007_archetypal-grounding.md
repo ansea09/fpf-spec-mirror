@@ -6,12 +6,12 @@ section_id: "A.1.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__007_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:5 — Archetypal Grounding"
-line_start: 4005
-line_end: 4119
+line_start: 4014
+line_end: 4128
 dependencies:
   - "A.1"
   - "A.14"
@@ -150,5 +150,5 @@ This replay selects no `BoundedModelUseStructure` unless one exact model's appli
 | Use | Direct result | Stop |
 |---|---|---|
 | Special relativity | Can an engineer use Newtonian momentum for a particle moving at `0.01c` if the relative error must stay below `0.1%`? Compare Newtonian `mv` with relativistic `γmv` for the same rest mass, speed and reference frame. Relative to `γmv`, the error is `1 − √(1 − v²/c²)`, about `0.005%` at `0.01c`, so `mv` meets the requirement. Conversely a strict relative error limit `ε`, with `0 < ε < 1` and positive speed, requires `√(1 − v²/c²) > 1 − ε`, hence `v/c < √(2ε − ε²)`. At `0.1c` the error is about `0.50%`, so `mv` fails. A different approximation can still qualify. For example, at that speed `mv(1 + v²/(2c²))` differs from `γmv` by about `0.0038%`. F.9 identifies which readings correspond. The C.2.1 bounded-use claim adds the approximation rule, direction and error budget, which A.10 can use to judge reliance. | Apply the bound to momentum in that frame. A calculation of kinetic energy calls for the error of its own approximation. |
-| FPF pattern quality | Start with the bearer and evaluation frame under C.16.Q. For example, *first-use affordability* of this exact pattern edition for a named practitioner and task is the E.21 `UseAffordabilityAndApparatusProportionality` coordinate, not a free quality label. C.2.1 identifies the pattern edition and any separately authored `PatternQualityEvaluation` result episteme; E.21 governs that evaluation record, its coordinates, and declared use; A.2.4/A.10 governs evidence use and F.10 any status use. If bare *quality* is still ambiguous, C.16.Q first distinguishes pattern quality from a product-reliability characteristic or C.25 bundle, a C.16 manufacturing-yield characteristic and measurement, B.3 safety assurance, a service-satisfaction characteristic or bundle, and ordinary praise. Resolve exact senses before any F.17/F.9 cross-scheme relation. | The word *quality* supplies neither a bearer, evaluation frame, shared characteristic, evaluation result, assurance claim, manufacturing-yield reading, nor cross-setting substitution. |
+| FPF pattern quality | Identify the pattern edition, the intended use and the question you are evaluating. For example, E.21’s `UseAffordabilityAndApparatusProportionality` asks whether the practitioner can afford the first use of this edition for the task and when further work is justified. C.2.1 identifies the pattern edition and any separately authored `PatternQualityEvaluation` result episteme; E.21 governs that evaluation record, its coordinates, and declared use; A.2.4/A.10 governs evidence use and F.10 any status use. If bare *quality* is still ambiguous, C.16.Q first distinguishes pattern quality from a product-reliability characteristic or C.25 bundle, a manufacturing-yield characteristic (A.17) or its measurement (C.16), B.3 safety assurance, a service-satisfaction characteristic or bundle, and ordinary praise. Resolve exact senses before any F.17/F.9 cross-scheme relation. | The word *quality* supplies neither a bearer, evaluation frame, shared characteristic, evaluation result, assurance claim, manufacturing-yield reading, nor cross-setting substitution. |
 

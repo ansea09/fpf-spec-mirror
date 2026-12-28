@@ -6,12 +6,12 @@ section_id: "A.7.1:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:0 — Use this when"
-line_start: 29548
-line_end: 29561
+line_start: 30298
+line_end: 30311
 dependencies:
   - "A.11"
   - "A.7"
@@ -35,9 +35,9 @@ keywords:
 
 Use this pattern when a clear or apparently clear engineering claim produces the wrong action, identity, dependence, obtaining, responsibility, or projection consequence, and a typed or constructive distinction may repair it. One grounded counterexample or one subject-pattern invariant can trigger the work; you do not need two alternative ontologies before starting.
 
-Name the engineering result and the disputed claim. Start where resolving a difference could change that result. Follow the remaining differences that matter until the next action is warranted or you can identify what blocks it.
+Name the engineering result and the disputed claim. Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
 
-**Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
+**Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same claim or decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
 
 The primary reader is a domain engineer or ontology analyst responsible for the affected use. The procedural content describes the consequence-guided ontology-analysis Method developed in §4. To assert `U.MethodDescription` membership for a pattern episteme, identify that admitted Method as its EntityOfConcern and satisfy A.3.2.
 

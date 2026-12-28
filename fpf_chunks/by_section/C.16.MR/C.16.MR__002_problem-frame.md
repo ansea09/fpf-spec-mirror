@@ -6,12 +6,12 @@ section_id: "C.16.MR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:1 — Problem frame"
-line_start: 65238
-line_end: 65249
+line_start: 66184
+line_end: 66195
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -33,5 +33,5 @@ The Method constructs a measurement relation: how sought values, the measuring a
 
 The worked constructions concern quantities and event counts; they require elementary algebra and, in the assessment case, conditional probabilities. Subject Methods supply the physical laws, instrument response, assessment meaning or computational operations. C.16 supplies the Characteristic, Scale and performed-measurement account. This construction can return a conditional relation before any measurement is performed.
 
-When a usable relation already supplies the needed answer under the current procedure and conditions, use it. If the relation is available but several sought values fit the indication, the next work is to determine what that indication can resolve. If an existing measurement disagrees with a prediction, compare possible changes to the models and arrangements.
+If the available relation settles the question under the current procedure and conditions, use it. If you need to know what the indication can resolve, use C.16.IR. If the measurement disagrees with a prediction or cannot answer the question, compare possible repairs to the models and arrangements (C.16.RM).
 

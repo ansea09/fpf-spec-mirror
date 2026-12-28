@@ -6,12 +6,12 @@ section_id: "C.39.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:4 — Solution"
-line_start: 100474
-line_end: 100589
+line_start: 101424
+line_end: 101539
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -25,7 +25,7 @@ keywords:
 
 **What will the recipient do with the result?** Follow it through the decisions that depend on it, even where nobody has asked for a change. What would become impossible, late or unreliable without it? Check this with the participants. Where other contributions suffice, work out when each does.
 
-**Derive the criterion from the use.** For a guarantee, group situations by what whoever decides can tell in time, including what they can recall or look up. Which actions work throughout a group (§4.1.1)? If none do, [derive the needed observation or change in the action](https://fpf.tools/C.39.INV:4.3.1), or prevent the conflict earlier. Where even full knowledge leaves no way to act, change the means or prevent the situation. Regroup after the change and check every job promised (C.39:4.3.4).
+**Derive the criterion from the use.** For a promised chance of success, [test one feasible rule against the promised chances](https://fpf.tools/C.11:4.2.2) and any individual guarantees. For a guarantee in every case, group situations by what whoever decides can tell in time, including what they can recall or look up. Which actions work throughout a group (§4.1.1)? If none do, [derive the needed observation or change in the action](https://fpf.tools/C.39.INV:4.3.1), or prevent the conflict earlier. Where even full knowledge leaves no way to act, change the means or prevent the situation. Regroup after the change and check every job promised (C.39:4.3.4).
 
 **Is a familiar step indispensable?** Hold the outcome and binding limits fixed. Do all known methods share a tool, starting state or agreement? Could someone supply the result earlier? Could a different design remove the need? To require the step itself, find the rule prescribing it or explain why the alternatives fail across the claimed range. If the reason applies only to methods already examined, leave other routes open. A project may choose a step for coordination. Who decided and where does that apply?
 
@@ -36,7 +36,7 @@ keywords:
 1. **Bound the use.** Identify the intended or actual Work, result, affected parties and decision time. For reuse, include the variations that could change a criterion. Resolve ambiguous accounts of a project, process or case with A.15.6. Check that different accounts really concern the same Work. Apply each criterion to its subject (§0.1). If you must first decide which work to examine, compare what is at stake, how much could improve and whether the change is feasible. Check the promising cases in detail before concluding that any method will suit them.
 2. **Recover the contribution before naming a candidate.** From a plan, instructions or an observed or anticipated case, work back to the inputs and intermediate results needed, when and for how long. Follow a possible performance forward. Remove a step. What would first go wrong? Trace later effects. Can another step or a helper take its place? Will that help last? Remove substitutes together. Can we change the operation that needed them? Use C.39:4.2–4.3 to recover or construct the connection.
 
-   Check binding commitments, rules and allocations against actual means. Work back from the times at which the result can still be used, through the time and conditions needed for delivery. Check whether a limiting time itself is allowed. Compare the available intervals with the durations the work can take. Identify what fact, agreement or judgement could settle each open condition and who is responsible for meeting it. Reporting a missing condition and obtaining it can be separate assignments. Reuse adequate criteria. Seek further evidence where the likely gain warrants it.
+   Check binding commitments, rules and allocations against actual means. Work back from the times at which the result can still be used, through the time and conditions needed for delivery. Check whether a limiting time itself is allowed. Compare the available intervals with the durations the work can take. Identify what fact, agreement or judgement could settle each open condition and who is responsible for meeting it. Reporting a missing condition and obtaining it can be separate assignments. Reuse adequate criteria. Obtain any required evidence. For optional inquiry compare the likely gain with its full cost and delay.
 3. **Would following the procedure serve its stated purpose here?** Work through the prompts in §1 together. What change is each step meant to bring about? Why should it work in the circumstances the author assumes? Which assumptions would someone need to share to interpret the instructions that way? Check them here. A description of a mindset leaves both the performer’s ability and any shared cultural practice to be established.
 
    One requirement can call for several results, constrain how to obtain them or do both. For each result, where could we start and by what means could we reach it? Keep the constraints in force along each route. Which parts can a practitioner adapt without losing the grounds for the result? Which features must stay fixed to comply with the applicable rules?
@@ -44,7 +44,7 @@ keywords:
    **Try passing the result on.** What can the first performer supply with the proposed tools and representations? Work back from what the next performer needs to recognise and do. Who chooses on each side, and when?
 
    * If both may adapt their methods independently, check every combination they are free to make. Two adaptations that work separately with the original methods can fail together.
-   * If the recipient must choose a suitable response on receipt, take each possible combination of what they can tell in time. Find one response that works for every possible delivery still consistent with it (§4.1.1). A separate response for each format helps only if the recipient can tell when to use it.
+   * If the recipient must be able to respond successfully to every delivery on receipt, take each possible combination of what they can tell in time. Find one response that works for every possible delivery still consistent with it (§4.1.1). A separate response for each format helps only if the recipient can tell when to use it.
    * If the parties may agree a form in advance, find one they can both use throughout the promised range. Who can commit to it? Does it preserve all the choices each party is entitled to keep?
 
    A conversion can help if someone can and may do it in time and it preserves the distinctions needed for use. [Section 5.1](https://fpf.tools/C.39.RQ:5.1) shows how losing access changes the criterion.

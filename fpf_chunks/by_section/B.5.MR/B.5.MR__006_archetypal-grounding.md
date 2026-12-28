@@ -6,12 +6,12 @@ section_id: "B.5.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:5 — Archetypal Grounding"
-line_start: 54265
-line_end: 54308
+line_start: 55211
+line_end: 55254
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -23,7 +23,7 @@ keywords:
 
 ### B.5.MR:5 - Archetypal Grounding
 
-**What can a stricter recorder specification still guarantee?** A temperature recorder specification allows a reading every one or two minutes. Requiring one minute preserves the units, clock and operating conditions. It retains the one-minute design and excludes two minutes. This is strict refinement for the question about permitted intervals. Conversely the earlier specification is an abstraction that still guarantees a reading in every hour of continuous operation. Did the recorder comply last night? Examine its operation.
+**What can a stricter recorder specification still guarantee?** A temperature recorder specification requires regular readings at a fixed interval of either one or two minutes. Requiring one minute preserves the units, clock and operating conditions. It retains the one-minute design and excludes two minutes. This is strict refinement for the question about permitted intervals. Conversely the earlier specification is an abstraction that still guarantees a reading in every hour of continuous operation. Did the recorder comply last night? Examine its operation.
 
 Two recorders must use the same interval. Specifying their ranges independently retains (1,1) and (2,2) and adds (1,2) and (2,1). This strict abstraction preserves hourly coverage but loses agreement. To guarantee agreement, retain the shared setting and leave its value open. What if two designers separately fix the first interval at one minute and the second at two? Each restriction refines a separate specification, but together they leave no design satisfying the agreement clause. Return to [§4.2](https://fpf.tools/B.5.MR:4.2) for the comparison and [§4.2.2](https://fpf.tools/B.5.MR:4.2.2) for what to retain.
 
@@ -53,7 +53,7 @@ Can we switch from (1,1) to (2,2) under the agreement clause? If we may alter on
 
 #### B.5.MR:5.3 - Which transfer does the total determine?
 
-“I am using the two buffers’ **combined stock as an abstraction of their separate stocks** to find how much room a receiver needs for both.” Assume nonnegative stocks in the same additive units as the receiver’s usable capacity. Both transfers are lossless and finish before anything leaves. Nothing else enters or uses that capacity. Adding the two amounts identifies all distributions with the same sum. Every split of 6.4 units then requires the same 6.4 units of free capacity. For a transfer from the first buffer alone, that total supplies only an upper bound when any split is possible. Adding the quantities in the model leaves the material where it is. See MMP.Reference:4.1 for the transfer conditions. To apply [§4.3](https://fpf.tools/B.5.MR:4.3), identify what turns equal sums into equal requirements for the receiver. A common additive measure, full delivery and absence of intervening outflow are what make the sum answer the first capacity question.
+“I am using the two buffers’ **combined stock as an abstraction of their separate stocks** to find how much room a receiver needs for both.” Assume nonnegative stocks in the same additive units as the receiver’s usable capacity. Both transfers are lossless and finish before anything leaves. Nothing else enters or uses that capacity. Adding the two amounts identifies all distributions with the same sum. Every split of 6.4 units then requires the same 6.4 units of free capacity. Leaving the split open admits no new answer to this capacity question. For a transfer from the first buffer alone, that total supplies only an upper bound when any split is possible. Adding the quantities in the model leaves the material where it is. See MMP.Reference:4.1 for the transfer conditions. To apply [§4.3](https://fpf.tools/B.5.MR:4.3), identify what turns equal sums into equal requirements for the receiver. A common additive measure, full delivery and absence of intervening outflow are what make the sum answer the first capacity question.
 
 #### B.5.MR:5.4 - Which claim does a delivery record settle?
 

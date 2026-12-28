@@ -6,12 +6,12 @@ section_id: "C.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:4 — Solution"
-line_start: 62897
-line_end: 63269
+line_start: 63843
+line_end: 64215
 dependencies:
   - "A.10"
   - "A.13"
@@ -71,7 +71,7 @@ ChoiceResult.causalUseSpec?:
   unsupportedUse
 ```
 
-Omit the tail when causal support changes neither the comparison nor the chosen result. If causal wording changes the result, include the tail or downgrade the wording. A C.28 result does not choose, permit, or deploy an option; C.11 uses it with the other decision premises and may still select, defer, or abstain.
+Omit the tail when neither the comparison nor the result or its stated grounds rely on a causal claim. Otherwise supply the support (§7, CC-C11.15) or narrow the claim and reconsider what follows. A C.28 result does not choose, permit, or deploy an option; C.11 uses it with the other decision premises and may still select, defer, or abstain.
 
 #### C.11:4.1 - Primary EntityOfConcern and admissible choice result
 
@@ -104,7 +104,7 @@ Apply the `ChoiceRule` to the available `OptionSet`. A completed comparison yiel
 
 5. **Compare a live inquiry alternative before commitment.**
    Could a plausible finding change the choice, the claim supporting it or its permitted use? If so, compare feasible inquiries with deciding now (§4.2.2). Identify whose resources it consumes. A mandatory check governs eligibility or use on its own terms. If a prerequisite remains unmet, keep the affected choice or use open, narrow it where permitted or select an eligible alternative.
-   After a probe, update the comparison with what actually happened. If the choice is fixed and only execution order, budget or checkpoints remain, use `C.24`.
+   After a probe, update the comparison with what actually happened. With the action fixed, use A.15.2 to coordinate intended work or `C.24` to plan tool or service calls.
 
 6. **Apply the `ChoiceRule` and report what it supports.**
    Give the grounds, conditions and result (§§4.2.3–4.2.4). For a retained set, which choice, if any, remains before acting? When another party must decide, send the supported comparison even if the choice remains open.
@@ -130,7 +130,7 @@ Well-formedness constraint: a live `C.11` comparison state is usable only when t
 - dependencies modelled together within each comparison, with grounds for any change between comparisons;
 - when an inquiry alternative is live, an account of its feasibility, cost and possible contribution to the choice; when a decision or later use needs a retained inquiry limitation or reason, that minimum content in the same decision result.
 
-The absence of an inquiry requires no entry or waiver.
+C.11 requires no entry or waiver solely because no inquiry took place. Keep any explanation or record required by the applicable procedure.
 
 The comparison is unfinished when:
 
@@ -214,7 +214,7 @@ For a given grouping one scan of the table suffices to exclude unavailable respo
 
 Check that the messages can actually be used and sent in time. A shared draw available to both parties, a need to justify each action or a requirement on several actions together can change the comparison. In that case work from what each party can tell and what the complete arrangement must preserve.
 
-This test concerns one further inquiry. For a sequence of observations and actions, preparation across several decisions or separate choosers, construct and compare whole continuations (C.43). Use C.24 when the answer affects only how to enact an existing choice.
+This test concerns one further inquiry. For a sequence of observations and actions, preparation across several decisions or separate choosers, construct and compare whole continuations (C.43). Use C.24 when the answer affects only how to plan tool or service calls for an action already chosen.
 
 ##### C.11:4.2.3 - `ChoiceRule` versus `ChoiceResult`
 
@@ -306,7 +306,7 @@ Consider active inference when what the chooser does changes what they can sense
 
 Work forward from a possible action to the observations and responses it makes available. Work back from the next choice. Would a different observation, a changed expectation about a role or another participant’s response alter the action to take now? Allow for opportunities lost during the delay. Where the answer depends on a full model of role expectations (`ROE` or `SocialExpectationRegime`), supply that model separately.
 
-`C.11` keeps the choice question visible there, but `A.13` still governs the narrower question of what kind of agent or agential system is in play. For measured characteristic and evidence claims, use `A.17` for Characteristic identity and arity, `A.18` for Scale and Coordinate bindings, `A.19` for the declared space and reusable predicate, `C.16` for the measurement account, and `A.10` for bounded reliance on the evidence. `C.24` still governs sequencing and enactment once a choice result has already been fixed.
+`C.11` keeps the choice question visible there, but `A.13` still governs the narrower question of what kind of agent or agential system is in play. For measured characteristic and evidence claims, use `A.17` for Characteristic identity and arity, `A.18` for Scale and Coordinate bindings, `A.19` for the declared space and reusable predicate, `C.16` for the measurement account, and `A.10` for bounded reliance on the evidence. Use `C.24` to plan tool or service calls for the chosen action.
 
 Do not invoke this line only because one agent is acting in the world. Invoke it when embodied coupling, online updating, or explicit social-expectation pressure changes what the chooser should do now from the current `OptionSet`.
 
@@ -333,13 +333,13 @@ Reroute immediately when the question changes:
 
 - If the current rows are labels or fragments and the question is how several complete ways could obtain the same result, leave this pattern and work in `C.38` first.
 - If a way to obtain the result still needs explanation, use `C.39`. If usable material needs feasible variation and examination, use `C.40`. Use `C.18` when the question concerns the generation account or archive/front stewardship.
-- If the options already exist but the question is how broadly to keep exploring or exploiting the candidate pool, leave this pattern and work in `C.19`, where the next useful output is one explicit pool-policy result rather than one local `ChoiceResult`.
-- If one option is already chosen and the question is how to sequence, budget, or enact that choice, leave this pattern and work in `C.24`, where the next useful output is one enactment-facing call plan or `CheckpointReturn`.
+- If the options already exist but the question is how broadly to keep exploring or exploiting the candidate pool, leave this pattern and work in `C.19`, to establish what to do with each affected part and whether the commitments fit together. A local `ChoiceResult` answers a different question.
+- Once the action is fixed, use A.15.2 to coordinate intended work. For the order, budget or checkpoints of tool or service calls use `C.24` for a call plan or `CheckpointReturn`.
 - If the question has shifted from deciding to declaring or naming selector-facing selected-set content, leave this pattern and work in `G.5`. Its next useful output may be a `Shortlist` or `RankedShortlist` when alternatives remain for later choice, a `JointUseSet` when every named member is included for one bounded use, a narrowed handoff, abstain, or escalation. None is one more local `ChoiceResult`.
 
   If that result already exists and the current question is presentation or availability to an audience, use `E.17` for the source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability.
 
-`ProbeBudget` covers observation and deliberation while the choice or reliance on it can still change. To decide whether to inquire, compare the whole course with acting now (§4.2.2). C.19 and C.24 can use the same comparison. Budgeting the execution of a settled choice belongs to C.24.
+`ProbeBudget` covers observation and deliberation while the choice or reliance on it can still change. To decide whether to inquire, compare the whole course with acting now (§4.2.2). C.19 and C.24 can use the same comparison. C.24 budgets the tool or service calls needed for a settled choice.
 
 Outside this pattern remain candidate generation, pool-wide exploration policy, selector-facing set-result declaration, publication availability, and execution planning.
 

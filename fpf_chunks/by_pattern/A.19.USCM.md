@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.USCM.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
-line_start: 42744
-line_end: 43052
+line_start: 43605
+line_end: 43913
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

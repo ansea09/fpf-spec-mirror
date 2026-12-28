@@ -6,12 +6,12 @@ section_id: "B.4.1:13"
 section_title: "Worked Route Sets"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__014_worked-route-sets.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:13 — Worked Route Sets"
-line_start: 50995
-line_end: 51020
+line_start: 51939
+line_end: 51964
 dependencies:
   - "A.15"
   - "A.16"
@@ -49,7 +49,7 @@ The investigator would need grounds for explaining the delay. The duty manager w
 Suppose the only question now is whom to notify. The record establishes that the trigger was reached at one of two service desks during the covered window, but leaves the desk unidentified. If the current rule sends alerts from both desks to the same manager, the operator can notify that manager now. If the rules require different recipients and restrict disclosure to the responsible one, the same record leaves the choice open until the desk can be identified or an authorized disposition valid in both cases is found. A commission to publish the continuations for later shifts still requires an available publication. Neither a route choice nor its publication establishes that the notification was sent.
 
 #### B.4.1:13.2 - Inquiry case
-Two reports measure “latency” from submission to reply and from worker start to reply. Match the same attempt and reply on a common time base. The difference is worker start minus submission time. To isolate time in a queue, measure from entry to exit. Check whether submission coincides with entry and worker start with exit. Recover missing times for this attempt where possible. Otherwise capture them on the next test and leave the old interval open. The editor can label the intervals as soon as their definitions are known.
+Two reports measure “latency” from submission to reply and from worker start to reply. Match the same attempt and reply on a common time base. The difference is worker start minus submission time. If the request waited in one queue from submission until worker start, that difference gives its waiting time. If it left for a check and came back, exclude the time away. A counter of time spent waiting may suffice. Recover missing evidence for this attempt where possible. If another test is needed, arrange to capture what matters and leave any unresolved part of the earlier wait open. The editor can label the intervals as soon as their definitions are known.
 
 Suppose a queue warning prompted the team to move waiting requests to another service. The next shift inherits the change and its rationale. If the new service records only worker start and reply, a long wait and no wait can now look alike. Match starts to original submissions to recover the full delays to start. To intervene within five minutes, the shift could use a warning from the submission service while the request is still waiting. Allow time for action after the warning. The recipient may never need the timestamp. To establish excessive **total** delay afterwards, submission and reply times alone may suffice.
 

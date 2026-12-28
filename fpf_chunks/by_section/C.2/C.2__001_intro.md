@@ -6,12 +6,12 @@ section_id: "C.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:intro — Intro"
-line_start: 56828
-line_end: 56847
+line_start: 57774
+line_end: 57793
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,7 +46,7 @@ keywords:
 
 **Use this when** you need to combine epistemes for a claim and intended use, or determine what an epistemic change or proposed substitution preserves.
 
-**First useful result.** Start with the conclusion the recipient needs. Work back to the premises and connections that could warrant it (B.1.3:4.4). A claim about what parts do together can need grounds missing from every separate account. If you must choose the parts or models, use C.39.SA:4. For a change, compare the source and proposed result. What must the change preserve? Return the conclusion, its scope, support and unresolved conditions. Use F–G–R or the CL substitution test where the receiving operation needs it. Identification alone may stop at C.2.1.
+**First useful result.** Start with the conclusion the recipient needs. Work back to the premises and connections that could warrant it (B.1.3 §§4.3–4.4). Must the recipient also produce a particular kind of evidence (§4.3)? A claim about what parts do together can need grounds missing from every separate account. If you must choose the parts or models, use C.39.SA:4. For a change, compare the source and proposed result. What must the change preserve? Return the conclusion, its scope, support and unresolved conditions. Use F–G–R or the CL substitution test where the receiving operation needs it. Identification alone may stop at C.2.1.
 
 **Scope & exports.** A substrate-neutral calculus for composing **epistemic holons** (`U.Episteme`) and reasoning about their change and equivalence.
 

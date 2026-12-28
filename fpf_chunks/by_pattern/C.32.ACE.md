@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ACE.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
-line_start: 88337
-line_end: 88580
+line_start: 89287
+line_end: 89530
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -58,7 +58,7 @@ keywords:
 
 Use this pattern to test an architectural characteristic, compare designs or detect deterioration. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
 
-**First move.** Which architectural characteristic could change your decision? What difference would matter? Can an existing result settle it? To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4). Could it detect a loss while the system still performs the required operation?
+**First move.** Which characteristic of the design do you need to check, and why? What difference would matter? Can an existing result settle it? To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4). Could it detect a loss while the system still performs the required operation?
 
 Typical entry phrases:
 
@@ -166,7 +166,7 @@ Use these steps for the question still open.
 3. Identify the candidates, bearers and structures. Which claims concern the chosen arrangement and which concern what it achieves in use?
 4. Identify the `U.ClaimScope`, relevant A.2.6 `U.ContextSlice` membership and effective reference scheme. Preserve each declared selector. Include any plane, time stance, observation window, input projection, budget, units, admissible inputs and treatment of missing data that the answer depends on. Establish comparability for the inference required. For an atemporal structural judgement a window may be irrelevant. Actual work still has an extent in time.
 5. **What has to work together?** For a configuration you can commit to, establish the [required combination](https://fpf.tools/C.25:4.4) there. For a guarantee across operating modes or choices left to others, cover the entire promised range. If the same readings permit both success and failure, establish the missing relation or use a sufficient result for the whole. For a required share with a known positive total, [bound the failures](https://fpf.tools/C.25:19.3). The share falls short if failures must exceed the allowance. It meets the target if they cannot exceed it. Otherwise narrow the bounds.
-6. **Derive the evaluation operation from the unresolved difference.** Reuse a sufficient result within its conditions. Otherwise look for two arrangements or performances that fit the evidence so far but would require different judgements. Even with the same design, which uses might turn out differently? Trace the difference to the first observation or argument that could distinguish them. If failure could prevent recording, obtain the starting events from a source that would still register them.
+6. **Derive the evaluation operation from the unresolved difference.** Account for any required test or independent assessment. Reuse sufficient results where allowed. For an unresolved question, look for two arrangements or performances that fit the evidence so far but would require different judgements. Even with the same design, which uses might turn out differently? Trace the difference to the first observation or argument that could distinguish them. If failure could prevent recording, obtain the starting events from a source that would still register them.
 
    * For a consequence of the structure, trace the action through it. A walkthrough can reveal an obstruction. If the architecture must exclude an interaction, check whether any permitted configuration enables it, even if no run has used it. For a calculated bound give the derivation and premises. To transfer a model or simulation result to an installation, establish the correspondence the conclusion needs.
    * For actual performance, obtain evidence of that performance. For a comparison, exercise the alternatives under conditions that expose the difference and meet the parity conditions. If the scope of the evidence is doubtful, audit how it was obtained.
@@ -284,7 +284,7 @@ The pattern is architecture-specific because it evaluates selected structures an
 
 - **Builds on:** `C.32.HCS`, `C.32.ACS`, `C.16`, `C.16.P`, `C.25`, `A.2.6`, `A.19`, `E.13`, `E.22`, `E.23`, and `A.19.CPM`; coordinates with A.3.1, A.3.2, A.15.2, A.15.1, and A.6.1 only for separately current Method, MethodDescription, planned Work, dated Work, or operation-application claims.
 - **Receiving uses:** `C.32.P2S` actual-structure feedback and next-synthesis repair, `C.32` candidate synthesis, `C.32.MLAO` residual optimization, `C.32.CONWAY` correspondence frames, `C.32.FAIL` repair, `A.19.CPM` comparison, `A.19.SelectorMechanism` selection, `C.11` local choice, selected-set result declaration under `G.5`, source-backed publication-face and source-return work under `E.17`, publication-occurrence and audience-availability work under `E.24.PUB`, and architecture-decision work for `C.32.PAD`.
-- **Measurement boundary:** Use `C.16` when a reading, coordinate, unit, threshold, score, uncertainty, or cross-case comparability claim is made.
+- **Measurement boundary:** Use `C.16` for measured values, units, uncertainty and direct comparability, `C.16` §5.5.1 for the meaning of a reading. Return to `C.32.ACS` for the criterion and `A.19.USCM` for scoring.
 - **Structural-information boundary:** Define the criterion with `C.32.ACS` or the relevant Q-Bundle before selecting measurements under `C.16`. Use `C.33` and `C.34` for captured structure, lost structure, and preservation adequacy, and `C.35` for recovering the kind of a generated or discovered result and assessing its adequacy for that architecture use. Use C.32.ACE for the eval-program frame, and accept each typed result under its own measurement, comparison, evaluation, or assertion definition and test. `C.33`, `C.34`, and `C.35` do not define eval programs.
 - **Q-Bundle boundary:** Use `C.25` when the evaluated item is a composite quality family.
 - **Test boundary:** Use `test` only as an eval operation for a declared expectation or hard constraint. Error recognition and architecture-synthesis repair use `C.32.FAIL`; non-architecture defects use the local defect-subject pattern.

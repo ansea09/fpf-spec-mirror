@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
-line_start: 107147
-line_end: 107380
+line_start: 108097
+line_end: 108330
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -119,7 +119,7 @@ What decision about the result needs an answer? Recover intended use, acceptance
 
 Begin with the proposal itself. [Return its expected effects to the person choosing the plan](https://fpf.tools/C.41.OF:4.1). What could they prevent now that a later inspection could only reveal?
 
-Work back from what the recipient must do. Which condition would change the decision? When could an omission still be corrected in time for the recipient to use the result? Find where that condition was established or could have been lost. Compare reports of failures with the work from which they were drawn. Who could recognise a failure there? Which ones would reach the record? Ask earlier if a timely answer could save work.
+Work back from what the recipient must do. Which condition could change the finding, the decision or its grounds? When could an omission still be corrected in time for the recipient to use the result? Find where that condition was established or could have been lost. Compare reports of failures with the work from which they were drawn. Who could recognise a failure there? Which ones would reach the record? Ask earlier if a timely answer could save work.
 
 Before relying on a supplier’s checks for independent judgement, return to the commission, rules and agreements. Could work that answers a different question pass? Use a sufficient list. Otherwise address the missing question or tell the decision maker what remains open.
 
@@ -152,14 +152,14 @@ Distinguish an inquiry that generates an answer from a check on whether the inqu
 
 #### C.41:4.3 - Select coverage and a useful stopping point
 
-**What can we remove together?** Fix the decision the answers must support and what else the user will know at that point. Set aside all the proposed cuts. Which situations can now give the same remaining answers to the same user? Include unavailable answers and what can go wrong in obtaining them.
+**What can we remove together?** Establish what the user must determine, explain or do, which checks are required and what else the user will know at that point. Set aside all the proposed cuts. Which situations can now give the same remaining answers to the same user? Include unavailable answers and what can go wrong in obtaining them.
 
 * For an exact verdict, keep apart every pair requiring different verdicts. A user with the same information in both situations cannot tell which verdict to give. Where such a pair remains, find a question or combination of questions that would reliably distinguish it in time. The relation between two answers may do this even if each answer alone is possible in both situations. If the full list fails, recover a missing observation or keep the decision open. If every group has just one warranted verdict, the remaining information determines the verdict. Show the user how to obtain it. Where the next question depends on the reply, [choose a sequence](https://fpf.tools/C.39.RQ:4.1.1) that can finish on every answer the work allows.
 * Where several actions can serve, keep the actions that work throughout each group ([C.39.RQ §4.1.1](https://fpf.tools/C.39.RQ:4.1.1)). An empty intersection rules out a guaranteed choice on those answers. Check joint constraints where decisions interact. If the list must prompt the work, also ask whether removing a question removes the occasion to notice or correct an omission.
 
 Two questions may substitute for one another, so removing either alone can succeed while removing both fails. A question may also supply only one side of a comparison. Keep such questions together where users need both. For an unanswered question, would knowing of the gap itself warrant action? If even the gap makes no difference to the work or any obligation, the user can dispense with that question. Can users still reach the instruction they will need after the cuts? Compare the burden of obtaining and interpreting the answers with their contribution.
 
-State coverage and significant limits. [Check the whole](https://fpf.tools/B.1.5:4) where someone can supply the grounds. Give C.41.TF the questions and meanings for a reusable form. Stop when further gain no longer warrants the cost.
+State coverage and significant limits. [Check the whole](https://fpf.tools/B.1.5:4) where someone can supply the grounds. Give C.41.TF the questions and meanings for a reusable form. Stop adding optional questions when further gain no longer warrants the cost.
 
 Reopen selection after a missed difference, changed purpose or description, or repeated burden without benefit. Ask again about feasibility or usefulness when the reason to continue can disappear. Seek competent judgement. When carrying a question and its source to related work, recheck applicability, observation and answer. Several implementations can share one misreading.
 
@@ -236,7 +236,7 @@ The selected set gives template authors and users a shared account of what answe
 
 Selection is independently useful because a well-presented, faithfully completed list can ask the wrong questions. Construction cannot repair absent coverage merely by adding fields, and checking cannot validate a criterion merely by applying it.
 
-Use direct skilled attention without a maintained list for an isolated simple question or where the list's cost exceeds its contribution. A recurring, consequential omission justifies a retained question only when the aid improves that use.
+Where a checklist is optional, use direct skilled attention without one for an isolated simple question or where the list's cost exceeds its contribution. A recurring, consequential omission justifies a retained question only when the aid improves that use.
 
 ### C.41:11 - SoTA-Echoing
 

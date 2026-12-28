@@ -6,12 +6,12 @@ section_id: "F.17:12"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__014_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:12 — Archetypal Grounding - worked cases"
-line_start: 150127
-line_end: 150902
+line_start: 151077
+line_end: 151852
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ The handbook can cite the two naming decisions independently. If a named use nee
 
 #### F.17:12.2 - Status label looks like a system-role-kind name
 
-A team proposes `BlockedReviewer` as a public label. In its local UI the label combines the kind `ReviewerSystemRole` with a status that can change while the role assignment continues. A reader who needs the role-kind name can use its row. A reader who needs the status uses the status-family or status-window value. The sheet may cite both settled names with a note about their joint display. If another practice independently governs a status for a particular reviewer assignment, a row can name that status when reuse calls for it. To tell whether the assignment was blocked yesterday, consult the applicable status rule and evidence for that assignment and time. Use E.24.PUB when an exact row edition must be made available.
+A team proposes `BlockedReviewer` as a public label. In its local UI the label combines the kind `ReviewerSystemRole` with a status that can change while the role assignment continues. A reader who needs the role-kind name can use its row. For the name of the status, recover the family and the value it defines. The sheet may cite both settled names with a note about their joint display. If another practice independently governs a status for a particular reviewer assignment, a row can name that status when reuse calls for it. To tell whether the assignment was blocked yesterday, consult the applicable status rule and evidence for that assignment and time. Use E.24.PUB when an exact row edition must be made available.
 
 #### F.17:12.2a - *Learning* is an anti-row and split prompt
 
@@ -75,7 +75,7 @@ F.17 therefore creates no umbrella `Learning` or `LearningProgress` row. If one 
 
 #### F.17:12.3 - Relation and slot names become reusable
 
-An architecture pattern needs names for `interfaceSlot`, `providedPort` and `requiredPort`. Recover each governed meaning: the slot in the relation signature and what makes a port provided or required in this interface. Use an existing designation when it serves the receiving work. A name used once can stay local. When F.14 establishes a separate need for repeat public use, give the governed value its own row with the F.18 technical designation and a plain designation when useful. Keep other aliases with their source in the NameCard or lexicon. Cite A.6.5 for slot discipline, A.6.RSIR for the relation-signature-interface boundary and F.18:5.6 for the naming decision. A project may use `port` differently. Test any proposed cross-source Bridge under F.9 and justify its intended use separately.
+An architecture pattern needs names for `interfaceSlot`, `providedPort` and `requiredPort`. Recover each governed meaning: the slot in the relation signature and what makes a port provided or required in this interface. Use an existing designation when it serves the receiving work. A name used once can stay local. When a later public citation needs a separate row (§6 and F.14), give the governed value its own row with the F.18 technical designation and a plain designation when useful. Keep other aliases with their source in the NameCard or lexicon. Use A.6.5 for slot discipline, A.6.RSIR to distinguish the relation, signature and interface and F.18 §5.6 to recover what to name. Use F.18 §4 for the naming decision. A project may use `port` differently. Test any proposed cross-source Bridge under F.9 and justify its intended use separately.
 
 #### F.17:12.4 - Misleading evidence-role row
 
@@ -87,7 +87,7 @@ The UTS may expose selected names for these distinct values; it does not admit a
 
 #### F.17:12.4a - Manufacturing batch across material and planning contexts
 
-A furnace team uses `batch` for one physically handled set of shafts that shares a heat-treatment run and traceability basis. A planning dashboard uses `batch` for a grouping of intended PlanItems. Spelling does not make these one governed value. Recover the physical batch under the material or production DPF pattern that supplies its identity and part-whole rules when the proposed comparison relies on either; recover the planning grouping and its relation to intended PlanItems under A.15.2.
+A furnace team uses `batch` for one physically handled set of shafts that shares a heat-treatment run and traceability basis. A planning dashboard uses `batch` for a grouping of intended PlanItems. Spelling does not make these one governed value. If the comparison depends on physical identity or membership, obtain the production rule for tracing shafts through a run. Could a substitution leave the plan unchanged? Use A.15.2 for the planning group and its relation to the intended PlanItems. If only the plan is available, leave the actual membership open.
 
 When the row gate is met, record separate rows for the distinct governed values. A needed semantic comparison may cite an obtaining F.9 Bridge and a separate affirmative C.2.1 claim stating direction, correspondence rule and tolerated loss with current reliance; those facts do not combine the values into one row.
 
@@ -95,7 +95,7 @@ If either selected row edition must be made available, apply E.24.PUB separately
 
 #### F.17:12.4b - Clinical discharge wording
 
-A clinical publication proposes one row for `discharge` and `discharge-ready`. First separate the governed values. A patient-state classification uses A.19.SPR plus the clinical DPF pattern for its bearer, state frame, evidence, qualification window, and use. An accountable discharge decision remains a decision relation under the pattern that defines or tests that decision. A completed discharge is dated Work under A.15.1.
+A clinical publication proposes one row for `discharge` and `discharge-ready`. First separate the governed values. For the patient-state classification, use A.19.SPR with the applicable clinical rule identifying the subject, state, evidence, time window and intended use. This example supplies no clinical rule. An accountable discharge decision remains a decision relation under the pattern that defines or tests that decision. A completed discharge is dated Work under A.15.1.
 
 If the naming use needs a row for a patient state, discharge decision or completed discharge, record that value separately. Connect rows only through relations established for the clinical use. For an audience that needs access, establish how it can obtain the selected row edition under E.24.PUB. An authorized entry in the audience’s register may supply that access upon admission. One familiar label does not make state, decision, and Work interchangeable.
 

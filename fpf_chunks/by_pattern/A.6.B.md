@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.B.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
-line_start: 16703
-line_end: 17600
+line_start: 16789
+line_end: 17686
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -937,9 +937,9 @@ Action classification:
 4. Apply `A.6.P` when a relation or its participants remain unclear; use `F.18` only when recovered terms
    need durable names. Use §5.4's evidence-use route for needed support, `B.3` for a named
    assurance question, `C.16` for measurement, and `F.9` for a Bridge question.
-   Use `C.26.1` for the residual probe-coupled question only when the interaction
-   participates in the represented state and its output is being used as a
-   passive read or export despite that decision-relevant effect.
+   Use `C.26.1` when the interaction could change the state
+   or what the output conveys and its interpretation remains in question.
+   Check the effect before accepting or rejecting a passive reading.
 5. Use a Claim Register when the claim set needs persistent reuse, dispute resolution or cross-face citation; otherwise keep the atomic prose.
 
 For a local working note, atomize the sentence mentally and write one or more

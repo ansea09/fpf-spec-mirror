@@ -6,12 +6,12 @@ section_id: "B.3.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:4 — Solution"
-line_start: 50101
-line_end: 50170
+line_start: 51045
+line_end: 51114
 dependencies:
   - "A.10"
   - "B.3"
@@ -26,7 +26,7 @@ keywords:
 
 *Who still needs this finding, and for what? What could make it cease to apply? What other grounds might still suffice? How would we notice the change while we can still act? What is due even if the finding stands?*
 
-Qualify currentness at the claim and receiving use. Reconsider only the dependency reach for which a changed premise or an applicable review rule can alter the conclusion.
+Qualify currentness at the claim and receiving use. Trace changes to the conclusions or grounds they can affect. Carry out reviews that remain due even where the conclusion stands.
 
 #### B.3.4:4.1 - Locate the condition that can change reliance
 
@@ -36,7 +36,7 @@ Use time-based review when a deterioration model or review policy warrants it. U
 
 **When could the old result cease to help?** Start with a decision that could become unsound. Hold the assessed component fixed and vary its use in the assembly. Trace the first premise that could fail to what would reveal the change. A proposed use can already exceed the assessed range. Return that fact [while planning](https://fpf.tools/C.41.OF:4.1). For a change during use, work back from when a response could still take effect. Who could distinguish the change in time? Follow [detection through to its effect](https://fpf.tools/C.43:4.5). If a change could come and go unnoticed, consider a record made when it occurs or a restriction that remains effective throughout the gap. A dated observation can still settle a question confined to that date.
 
-Distinguish three judgements. Does the evidence apply? Does it suffice for this claim? May the recipient act on it now? Establish separately which review rule applies, when a further check falls due and what the recipient can do pending that check (§4.6).
+Distinguish three judgements. Does the evidence apply? Does it suffice for this claim? May the recipient act on it now? Establish separately which review rule applies, when a further check falls due and what the recipient can do pending that check (§4.4, examples in §10).
 
 #### B.3.4:4.2 - State what each date bounds
 
@@ -48,9 +48,9 @@ For a retrospective question, locate the change and the time it was discovered s
 
 **How long can we rely on the claim?** Take one use with a fixed interpretation. Suppose we know all the alternative arguments that could establish it. For each, find when each required premise holds and when the inference applies. Intersect those periods to find when the whole argument works. Take the union across sufficient arguments. At every time in that union at least one whole argument works. Outside it none supplies all the required grounds. If new evidence can defeat an inference, first establish over which times it survives that evidence.
 
-For a finite list of intervals, check each endpoint separately and each stretch between successive endpoints, including the limits of the intended use. Within an open stretch membership cannot change. Does the union cover every time support is required? If relying on the claim from now on, look for the first gap. Support may resume later. A requirement to name one argument valid throughout needs a single argument covering the entire period. If a change of basis requires action, establish who can recognize the need and make the change in time (§4.6).
+For a finite list of intervals, check each endpoint separately and each stretch between successive endpoints, including the limits of the intended use. Within an open stretch membership cannot change. Does the union cover every time support is required? If relying on the claim from now on, look for the first gap. Support may resume later. A requirement to name one argument valid throughout needs a single argument covering the entire period. If a change of basis requires action, establish who can recognize the need and make the change in time (§4.1, example in §10).
 
-**When must we start the review?** [Work back from the limit of continuous support](https://fpf.tools/C.27.RTA:4.4.1) by the time required to obtain, interpret and act on the next observation. If the response takes effect just as the earlier support ends, which one covers that instant? When the limit and the time to respond vary together, check them on each possible course of events. An early limit from one course and a long delay from another may never coincide. If even an immediate check could return too late, reconsider the response or restrict the use now. A later observation may still [settle what happened between reviews](https://fpf.tools/C.27:3.5). An average rate of change over the whole period can hide an earlier crossing.
+**When must we start the review?** [Work back from the limit of continuous support](https://fpf.tools/C.27.RTA:4.4.1) by the time required to obtain, interpret and act on the next observation. If the response takes effect just as the earlier support ends, which one covers that instant? When the limit and the time to respond vary together, check them on each possible course of events. An early limit from one course and a long delay from another may never coincide. Until the reviewer can distinguish courses, test a common start against the promised coverage. If even an immediate check could return too late, reconsider the response or restrict the use now. A later observation may still [settle what happened between reviews](https://fpf.tools/C.27:3.5). An average rate of change over the whole period can hide an earlier crossing.
 
 For a review period set by rule or agreement, establish which cases it covers and when review falls due. To propose a different interval, compare the resulting protection with the work another check would displace. Apply the current terms until an authorized change takes effect.
 
@@ -69,12 +69,12 @@ Establish what the evidence supports and what the applicable rule allows. A deci
 | Response | When useful | Result for the receiving use |
 | --- | --- | --- |
 | Continue on applicable support | Existing evidence suffices for the intended use and the applicable terms permit it. | Retain the qualified result. Continued use alone calls for no new experiment, waiver or certificate explaining why no update was made. |
-| Narrow or restrict the use | Support remains sufficient for a smaller envelope or less demanding claim. | State the usable boundary and the limitation that changes the recipient's action. |
-| Refresh or inspect | A check can settle a question that matters to the decision, or a rule or undertaking calls for that check. | For discretionary work, compare the attainable benefit with cost, delay and displaced work. For a check already due, establish how to complete it in time or which authorized alternative applies. Assess the result when available. |
+| Narrow or restrict the use | Support remains sufficient for a smaller envelope or less demanding claim. | State the usable boundary and which conclusions or actions the evidence no longer supports. |
+| Refresh or inspect | A check can settle a question that matters to the conclusion or decision, or a rule or undertaking calls for that check. | For discretionary work, compare the attainable benefit with cost, delay and displaced work. For a check already due, establish how to complete it in time or which authorized alternative applies. Assess the result when available. |
 | Suspend reliance or deprecate the affected result | The necessary support is absent or defeated and no permitted continuation carries the requested use. | Remove or qualify that reliance and communicate the affected reach. A status downgrade does not accept the underlying harm. |
 | Apply an exception | The rule directly permits the exception in this case, or a valid grant covers this party, use and period (A.2.8.PER). | Apply the terms of that exception. When a separate grant is needed, establish that it was issued and is in effect. Until then, follow the existing rule. |
 
-Use C.11 and C.19.2 for the value of more evidence. A commission to design a review policy can end with a justified account of what change to detect, how to notice it and how to respond in time. For an agreement, establish who promised to inspect what and when. Compare the inspection performed with those terms. If a record is missing, when could you still secure an opportunity to inspect again in time? If permitted, secure that option while investigating. Evidence of the earlier inspection can save a repeat. A repeat may still leave the earlier event in doubt. If a deadline cannot be met, identify the outstanding duty and available responses (§4.6).
+Use C.11 and C.19.2 for the value of more evidence. A commission to design a review policy can end with a justified account of what change to detect, how to notice it and how to respond in time. For an agreement, establish who promised to inspect what and when. Compare the inspection performed with those terms. If a record is missing, when could you still secure an opportunity to inspect again in time? If permitted, secure that option while investigating. Evidence of the earlier inspection can save a repeat. A repeat may still leave the earlier event in doubt. If a deadline cannot be met, identify the outstanding duty and available responses (§10).
 
 Close a settled question about present use. Keep independent review commitments. Give later recipients the limits relevant to their use. Issue a `DeprecationNotice` only for an actual deprecation.
 
@@ -86,7 +86,7 @@ Trace a changed premise to the conclusions that use it. Check their subjects, co
 
 If access will end, can an authorized participant secure the needed records and rights before the supplier leaves? For a new trial, who can specify the input, when will the result reach the chooser, and can the old support expire first (B.1.2 §4.3, B.1.4 §2.1)? If the required configuration is no longer available, can another supply the evidence? When the choice of configuration depends on what each participant can distinguish, price access and that information together (C.40 §4.11.3).
 
-Distinguish a review due, a defeated premise and a restricted use. Assess adverse findings now. Establish what a displayed status records before using it to decide any of these questions (§4.6).
+Distinguish a review due, a defeated premise and a restricted use. Assess adverse findings now. Establish what a displayed status records before using it to decide any of these questions (B.3 §4.6).
 
 #### B.3.4:4.6 - Worked cases: the same age, different decisions
 

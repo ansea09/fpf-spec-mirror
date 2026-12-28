@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.RS.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
-line_start: 47382
-line_end: 47633
+line_start: 48326
+line_end: 48577
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -144,7 +144,7 @@ Check shared and individual requirements for the permitted combinations over tim
 | Preservation holds only under a narrower condition. | Identify the condition of compatibility and the uses requiring another solution. |
 | An adapter or changed combination can restore the needed contribution. | Treat that adaptation as part of the candidate and check its burden and behavior. |
 | A required contribution is lost. | Reject the replacement for that whole, change the requirement through the relevant decision, or choose another candidate. |
-| Information does not distinguish compatibility from failure. | State what the supplied evidence establishes and which condition would decide compatibility. Seek further evidence when the decision warrants that inquiry or when obtaining the evidence is itself commissioned. |
+| Information does not distinguish compatibility from failure. | State what the supplied evidence establishes and which condition would decide compatibility. Obtain any evidence required. Weigh further inquiry by what it could add to the finding or decision and what it would cost (C.11.DUA §4.2). |
 
 This is a directed conclusion. Replacing A by B in one use does not show that A can replace B, that they are the same Method, or that B is preferable in all uses.
 
@@ -152,7 +152,7 @@ This is a directed conclusion. Replacing A by B in one use does not show that A 
 
 If you are commissioned to recommend or choose an alternative, compare the compatible options at the supported scope, including adaptation, learning, operation and maintenance costs. Separate variants can be worthwhile when their different strengths justify their cost. Return a commissioned recommendation to its intended recipient. For adoption, establish who may decide and whether an existing authorization already covers the replacement. A service acting under that authorization can introduce the change when its conditions hold.
 
-For an ongoing operation, use its ordinary rules for introducing change and retaining continuity. State the condition that would require reconsideration: changed inputs, another receiving whole, a tighter timing limit, lost support or a newly relevant result property.
+For an ongoing operation, use its ordinary rules for introducing change and retaining continuity. If users may switch at different times, can the old and new parts work together in every combination that could arise? If an order or a temporary connection is necessary, who can secure it (C.32 §4)? State the condition that would require reconsideration: changed inputs, another receiving whole, a tighter timing limit, lost support or a newly relevant result property.
 
 Return the decision in the form its receiver needs. Where the conclusion is only recognition of a plausible substitute, say so. A claim of guaranteed preservation needs an argument appropriate to that claim. Use B.3 when a named assurance claim about its support is current; a local decision under uncertainty uses C.11 and C.11.DUA.
 

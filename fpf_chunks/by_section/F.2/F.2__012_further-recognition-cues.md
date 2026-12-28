@@ -6,12 +6,12 @@ section_id: "F.2:11"
 section_title: "Further recognition cues"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__012_further-recognition-cues.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:11 — Further recognition cues"
-line_start: 144440
-line_end: 144464
+line_start: 145390
+line_end: 145414
 dependencies:
   - "A.11"
   - "A.7"
@@ -45,7 +45,7 @@ Use the completed PROV-O note as one source-backed input. The BPMN, SOSA/SSN and
 * **IEC 61131-3.** For `task` check which invocations the applicable runtime clause covers (§8).
 * **ITIL Foundation: ITIL 4 Edition (AXELOS, 2019), §5.2.5, Incident management** — `incident`. The source defines it as “An unplanned interruption to a service or reduction in the quality of a service.” A qualifying interruption may be unreported. If a contract starts its response clock at notification, establish that event separately.
 
-For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, use the schedule or another record that establishes it. For a contractual question about the response clock, apply its agreed start condition.
+For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, establish whether this outage was the scheduled stop. An unrelated failure can coincide with a scheduled stop. For a contractual question about the response clock, apply its agreed start condition.
 
 #### F.2:11.3 - Kind, method, and knowledge sources
 

@@ -6,12 +6,12 @@ section_id: "B.1.3:4"
 section_title: "Solution — Terms, operator family, invariant Standard, core rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__005_solution-terms-operator-family-invariant-standard-core-rules.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:4 — Solution — Terms, operator family, invariant Standard, core rules"
-line_start: 46131
-line_end: 46310
+line_start: 47075
+line_end: 47254
 dependencies:
   - "A.1"
   - "A.10"
@@ -30,6 +30,7 @@ dependencies:
   - "B.2"
   - "B.3"
   - "C.11"
+  - "C.11.DUA"
   - "C.19.2"
   - "C.2"
   - "C.2.1"
@@ -110,7 +111,7 @@ If the knowledge fold depends on **argument order**, the internal fold uses **Γ
 
 * **IDEM (singleton identity and source-repetition discipline).** Folding a single episteme while preserving its claim content, EntityOfConcern and effective ReferenceScheme returns that same episteme. Repeating the same source or data creates no additional evidence or accidental assurance upgrade.
 * **COMM/LOC (Local commutativity / locality).** Reordering independent contributions does not change a result under its declared model. A derivation or other order-dependent argument uses **Γ_ctx**; source order does not establish statistical independence.
-* **WLNK (Weakest-link bound).** An unsupported indispensable premise limits the conclusion that needs it. A numerical minimum is appropriate only when the named quantity and dependency model justify a bottleneck or lower-bound interpretation. WLNK does not impose minimum over every cited source or every argument.
+* **WLNK (Weakest-link bound).** An unsupported indispensable premise limits the conclusion that needs it. Before using a numerical minimum, establish from the quantity and dependency model whether it gives the value, an upper bound or a lower bound. For the probabilities of necessary conditions below it gives an upper bound. WLNK does not impose minimum over every cited source or every argument.
 * **MONO (Monotonicity).** A monotonicity claim names the support change and the model under which it holds. Duplicate data, a contrary result, a changed target population, or the failure of a necessary assumption is not simply “more support”.
 
 **How likely are two conditions to hold together?** Establish probabilities `p` and `q` for the two conditions over the same population of occasions (B.3 §4.4). Every occasion on which both hold counts towards each. Their joint probability `j` therefore cannot exceed `min(p, q)`. Adding the two probabilities counts their overlap twice. Hence `p + q − j` is the probability of at least one and cannot exceed one. This gives
@@ -211,11 +212,11 @@ When computing **Γ_epist^{compile,S}(E_synth)**, retain the fixed rules `S` and
 
 Could the sender report just the number withdrawn in each of several classes of records? Each record belongs to one class. Try exchanging two records in the same class **everywhere** in the list of minimal losses. Do we get the same family of sets, possibly in a different order?
 
-* If every such exchange preserves the family, the counts suffice. Any two withdrawals with the same counts can be matched by exchanges within the classes. Each preserves whether the withdrawal contains a minimal loss. To answer, try any withdrawal matching the counts.
+* If every such exchange preserves the family, the counts suffice. Any two withdrawals with the same counts can be matched by exchanges within the classes. Each preserves whether the withdrawal contains a minimal loss. Find a withdrawal matching the counts and use its answer. If none fits, resolve or report the discrepancy.
 * Conversely, if the counts suffice, exchanging two records in a class preserves the answer on every withdrawal. It must also take a minimal loss to a minimal loss. If a proper subset of the exchanged withdrawal defeated support, exchanging back would give a proper subset of the original withdrawal that also defeated support. A change in the family thus exposes a distinction the counts must retain.
 * To find the largest possible classes, put together records that pass the pair test. If the first exchanges with the second and the second with the third, perform those two exchanges followed by the first again. That exchanges the first and third and preserves the family. Thus the classes fit together. No admissible class can cross them.
 
 This shortens the notice for that question only (§5.3). Retain the source account. [Identifying the evidence that still warrants the claim](https://fpf.tools/B.3:4.8) may require names. For restricted withdrawals compare feasible withdrawals with the same counts directly. Intermediate exchanges need no longer be possible. For other sufficient arguments, [find the minimal losses](https://fpf.tools/B.5.RR:4.3.1) when support survives additions, or test the answers themselves under the applicable inference rules.
 
-Compare groups directly even when many arguments can support the claim (C.39.SMS §4.4). If you have a complete list of **alternative sufficient arguments**, take the premises of each original argument alone. Can the recipient still justify the conclusion? If every such combination is allowed and support survives additions in both accounts, this test suffices. Every adequate collection contains the premises of at least one of those arguments. A recipient who can use them can still reach the conclusion with the other material present. Otherwise compare conclusions on allowed combinations, including counterevidence. Check both directions for equivalence. When the losses are known, set aside every argument that used a lost premise. Return a surviving argument with its mappings and grounds when you can identify one. With partial information, distinguish knowing that some argument survives from knowing which one to present. For the latter, find one that survives every withdrawal still compatible with the report. If none survives in a particular case, work back from the missing points to what the recipient could still establish (§4.4). A correction can also introduce counterevidence or change a rule. Reassess the affected inferences under that change.
+Compare groups directly even when many arguments can support the claim (C.39.SMS §4.4). If you have a complete list of **alternative sufficient arguments**, take the premises of each original argument alone. Can the recipient still justify the conclusion? If every such combination is allowed and support survives additions in both accounts, this test suffices. Every adequate collection contains the premises of at least one of those arguments. A recipient who can use them can still reach the conclusion with the other material present. Otherwise compare conclusions on allowed combinations, including counterevidence. Check both directions for equivalence. When the losses are known, set aside every argument that used a lost premise. Return a surviving argument with its mappings and grounds when you can identify one. With partial information, first establish that at least one withdrawal fits the report (A.10.1 §4.4). Distinguish knowing that some argument survives from knowing which one to present. For the latter, find one that survives every withdrawal still compatible with the report. If none survives in a particular case, work back from the missing points to what the recipient could still establish (§4.4). A correction can also introduce counterevidence or change a rule. Reassess the affected inferences under that change.
 

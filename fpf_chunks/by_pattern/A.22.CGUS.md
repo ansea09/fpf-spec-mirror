@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.22.CGUS.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
-line_start: 45074
-line_end: 45441
+line_start: 46018
+line_end: 46385
 dependencies:
   - "A.10"
   - "A.15"
@@ -124,7 +124,7 @@ Use the four A.22 discriminators to identify one `U.Structure`:
 - its constituent references;
 - the obtaining relation occurrences it selects;
 - the applied constraint claims;
-- the named selection-use frame: the question, admissible action, and stop or return condition. Any optional explanatory overread follows F.19:4 and remains outside the identity basis.
+- the named selection-use frame: the question, admissible conclusion or action, and stop or return condition. Any optional explanatory overread follows F.19:4 and remains outside the identity basis.
 
 CGUS membership adds locally declared loci and bindings that expose how those constituents matter to the unfolding question. The selected relations and constraints must define at least two potential continuation candidates across allowed cases. The current continuation result, a description, or a publication field adds no structure-identity discriminator.
 

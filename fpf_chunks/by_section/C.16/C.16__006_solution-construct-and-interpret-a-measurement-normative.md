@@ -6,12 +6,12 @@ section_id: "C.16:5"
 section_title: "Solution - Construct and interpret a measurement (Normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__006_solution-construct-and-interpret-a-measurement-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:5 — Solution - Construct and interpret a measurement (Normative)"
-line_start: 64908
-line_end: 65029
+line_start: 65854
+line_end: 65975
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -67,7 +67,7 @@ If a fact needed for that interpretation is unavailable, state which conclusion 
 
 **M‑SUB‑1.** What must the recipient establish, explain or do? Identify the subject, the quantity or other Characteristic sought and the conditions it must describe. Which places, times and participants does the question cover? If the question leaves a choice of composition scales or levels of model abstraction, use [C.39.SA §4](https://fpf.tools/C.39.SA:4).
 
-**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). An upper bound at or below a permitted maximum settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. For a result about a maximum, how would you obtain both an upper and a lower bound (§8.3)?
+**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). Check that the readings and conditions admit at least one case ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). An upper bound at or below a permitted maximum then settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. For a result about a maximum, how would you obtain both an upper and a lower bound (§8.3)?
 
 **M‑SUB‑2.** Preserve arity. An entity Characteristic has one subject; a relation Characteristic has the exact ordered tuple required by A.17. A relation reading is not silently rewritten as a unary property of one participant.
 

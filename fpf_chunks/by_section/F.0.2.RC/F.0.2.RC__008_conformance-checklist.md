@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:7 — Conformance Checklist"
-line_start: 143777
-line_end: 143786
+line_start: 144727
+line_end: 144736
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -28,7 +28,7 @@ keywords:
 - The reconstruction tests actionable meaning, conditions, stops and source qualifications, not just the presence of a topic.
 - Unsupported additions and deliberate omissions are distinguished from missing promised content.
 - The result states its tested scope and evidence limits.
-- Every changed premise has an affected claim or an unresolved impact boundary.
+- For each change, identify what depends on it, justify a finding of no effect or say where the extent remains unknown.
 - Preserved results retain their own supporting basis.
 - The repaired or narrowed use receives an affected reconstruction before closure.
 

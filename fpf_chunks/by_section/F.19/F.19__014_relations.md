@@ -6,12 +6,12 @@ section_id: "F.19:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__014_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:12 — Relations"
-line_start: 152605
-line_end: 152623
+line_start: 153555
+line_end: 153573
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -42,7 +42,7 @@ For a rewrite of an FPF claim, use the relevant definitions and checks below in 
 | `E.10` | Use its compact cues to find wording to examine. If an FPF use remains unresolved, follow the row for that use. The final ordinary semantic disposition belongs to `F.19` or the subject pattern. |
 | `E.10.ARCH` | Use the shared wording-use architecture only when subject, predicate, relation, representation, or another ontological value remains unresolved after ordinary reading. |
 | `E.10.ROLE` and `A.6.F` | Route an unresolved role- or function-shaped claim once; `F.19` keeps the capable-subject and metonymy boundary without copying either taxonomy. |
-| `F.18` | Use it for durable reusable names after kind and use are known. |
+| `F.18` | Use §4.3.2 of F.18 when accurate wording still suggests the wrong operation. For a durable name establish the kind and use first. |
 | `A.6.P` | Use it when the remaining content hides relation kind, endpoint, basedness, anchoring, slot, relation position, or use relation. |
 | `A.19.SPR`, `C.2.P`, `C.16.P`, `C.30.P` | Use the applicable pattern for unresolved state-family, source or publication, characteristic or scale, and architecture or structure claims. |
 | `E.17.EFP` | Reuse its reader-fit boundary only when a reader distinction changes explanation use; `F.19` does not require a persona record. |

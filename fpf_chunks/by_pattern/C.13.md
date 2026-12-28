@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.13.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
-line_start: 64571
-line_end: 64855
+line_start: 65517
+line_end: 65801
 dependencies:
   - "A.1"
   - "A.14"
@@ -32,7 +32,7 @@ keywords:
 
 **At a glance.** Use C.13 when a practitioner must show how entities and relations that obtain form one whole, collection, aspect, or measured portion. The account names the relations and conditions on which that construction or delimitation depends.
 
-**Use this when.** Use this pattern after the direct relation patterns have identified the participants and relations that obtain, when you need a compact, inspectable account of how they assemble a whole, form a collection, distinguish an aspect, or delimit a measured portion. Reuse an existing ordinary account when it already supplies those facts and their construction rule; the notation is optional.
+**Use this when.** Use this pattern after the direct relation patterns have identified the participants and relations that obtain, when you need a compact, inspectable account of how they assemble a whole, form a collection, distinguish an aspect, or delimit a measured portion. Reuse an existing ordinary account when it already supplies those facts and their construction rule; the notation is optional. To assess what measurements of parts establish about a whole, see §4.1.1.
 
 **First useful move.** Start with the construction or delimitation the recipient needs explained. When its extent needs choosing, use the relation the question concerns. In an assembly, vary how the same parts are arranged or how a part is used in its enclosing whole. For a collection or a measured portion, consider how a change in membership or boundary would affect the answer. Follow the relevant relation as far as the conclusion or its required grounds depend on it (C.39.SA:4). Once the relevant participants and relations are established, state the construction or delimitation rule. Use `sum`, `set`, or `slice` where the notation helps.
 
@@ -101,7 +101,7 @@ Use the portion profile of `slice` when the receiving work needs to inspect a `P
 
 `Γ_m.slice(y, portionBoundary)` is optional shorthand for that account. Its second argument identifies the delimiting rule; it is not the aspect profile's facet argument. The result describes x and its already established PortionOf relation. For `ProperPortionOf`, also check `0 < μ(x) < μ(y)` under A.14:5.1; additivity alone does not establish it. For a joined portion, apply A.14's disjointness and admitted-join conditions before adding measures. A boundary, unit or measure change reopens the affected account; the direct identity rule decides whether the portion or whole continues.
 
-**What can measurements of the parts establish about the whole?** First recover how the characteristic of the whole depends on its construction (C.16).
+**What can measurements of the parts establish about the whole?** First recover how the characteristic of the whole depends on its construction (C.16). Measurements can constrain it even when no PortionOf claim is needed.
 
 * For an additive total, put measurements on a common basis and match the portion boundaries. Each contribution must enter once. For two overlapping portions their sum counts the intersection twice. Where the portions and their intersection and union admit the same additive measure, subtract the intersection once to obtain the measure of the union. Account for any remainder before claiming the total.
 * For a limit that must hold everywhere throughout an interval, one established violation in scope rules out compliance. To establish compliance, bound the characteristic throughout the uncovered region and times as well. Include measurement uncertainty in both inferences.

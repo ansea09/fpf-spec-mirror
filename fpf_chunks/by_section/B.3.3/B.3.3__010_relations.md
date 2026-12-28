@@ -6,12 +6,12 @@ section_id: "B.3.3:8"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.3/B.3.3__010_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.3.3 — Assurance Subtypes & Levels"
   - "B.3.3:8 — Relations"
-line_start: 50061
-line_end: 50069
+line_start: 51005
+line_end: 51013
 dependencies:
   - "A.10"
   - "B.3"
@@ -27,6 +27,6 @@ keywords:
 - **B.5.3 and B.3.5/C.13:** supply needed concept correspondence and the elected, relation-specific construction account.
 - **C.2.1 and E.14:** keep the identified Working-Model claim distinct from its assurance publication. A.4 supplies a System design/operation comparison only when that is the claim being assured.
 - **B.3.4 and C.27.TA:** qualify currentness by the relied-on use, conditions and temporal reference.
-- **C.11 and C.19.2:** support the choice of worthwhile additional evidence when that decision is live.
+- **C.11.DUA, C.19.2 and C.11:** appraise a proposed check, determine how much work the method warrants or choose among available options, respectively.
 - **B.4 and Part D:** may consume a qualified assurance result in their transition or decision rules; this pattern supplies neither an automatic evolution gate nor risk-acceptance authority.
 

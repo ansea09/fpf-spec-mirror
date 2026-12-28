@@ -6,12 +6,12 @@ section_id: "C.39.SMS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:4 — Solution"
-line_start: 97111
-line_end: 97602
+line_start: 98061
+line_end: 98552
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -50,7 +50,7 @@ An author can combine improvements. Successive users can discover how to choose 
 
 **Who supplied the choice?** A practitioner may recognise when a technique applies or receive only suitable cases. Task and method may have changed together. A fit can arise without anyone choosing it. Seek evidence where the explanations diverge, while the choice was open. Reconstruct the sequence from each rival explanation. Where did an alternative first become possible, who could have adopted it, and what evidence would each account leave there? Include proposals never tried and opportunities declined. Seek evidence both for and against the account that suggested the search. If the same technique could have spread either way, follow how the task came to suit it as well as how the technique came to suit the task (§5.1).
 
-Recover a documented method with [A.3.1.DR](https://fpf.tools/A.3.1.DR:4), a tacit one from practice with [A.3.1.MR](https://fpf.tools/A.3.1.MR:4). What did the practitioner know then? What would have changed the decision? A recollection can suggest a cue to seek in contemporary records. For a study of practice see [RMP.10](https://fpf.tools/RMP.10:4).
+Recover a documented method with [A.3.1.DR](https://fpf.tools/A.3.1.DR:4), a tacit one from practice with [A.3.1.MR](https://fpf.tools/A.3.1.MR:4). What did the practitioner know then? What could have changed the conclusion, its grounds or the decision? A recollection can suggest a cue to seek in contemporary records. For a study of practice see [RMP.10](https://fpf.tools/RMP.10:4).
 
 Change who must choose. Was anyone choosing before? If so, what did that participant use, and when? If the choice itself is new, work back from the effect to the operations and evidence it will require. Follow that evidence back to the operation that produced it. If the new chooser cannot repeat it, try the substitution in §4.3. A workable design can leave the history open.
 
@@ -194,7 +194,7 @@ A move that allows a pair from one situation but not the other gives us a new qu
 
 **Borrow the point of observation.** To attribute a choice, work back to the proposal and the information available to its author before intervention or commitment. To find missed opportunities as well, [start before anyone selected the work for attention](https://fpf.tools/C.44:4.6). Establish where a choice was warranted independently of anyone responding. Include occasions that drew no advice. An earlier proposal can settle attribution on a selected job while leaving missed jobs invisible. Where a trace is missing, leave its conclusion open. For future work, [preserve the evidence](https://fpf.tools/C.40:4.2.1) where permitted without delaying help.
 
-These inquiries can lead into one another. To propose a principle, state how changing one of the things practitioners can influence changes what they can achieve under stated conditions. Explain the dependence from the subject. If several principles fit, can they give different advice? Derive where it differs or why it agrees throughout the tasks in view. The same action may still rest on different grounds. Give the best supported choice for the present decision and the grounds on which it would change. Where the evidence does not settle the issue, preserve the alternatives and say how each would guide the work.
+These inquiries can lead into one another. To propose a principle, state how changing one of the things practitioners can influence changes what they can achieve under stated conditions. Explain the dependence from the subject. If several principles fit, can they give different advice? Derive where it differs or why it agrees throughout the tasks in view. The same action may still rest on different grounds. When a choice is needed, give the best supported one and the grounds on which it would change. Where the evidence does not settle the issue, preserve the alternatives and say how each would guide the work.
 
 ##### C.39.SMS:4.3.1 - Which cases must the specialists distinguish together?
 
@@ -350,7 +350,7 @@ This settles what we could build. Check time, cost and who could notice the oppo
 
 Two minimal submissions can use opposite sources throughout, so their intersection fails. We can still **derive a verdict**. Start with just the submitted sources. Either source in a pair establishes the same point. All points together establish admission. This takes `2n + 1` rules with fresh marks for the points and verdict. Read the verdict from the closure. A submitter cannot supply it.
 
-**Restore a choice.** If a source loses standing, disable its rule. Restoring it brings back `2ⁿ⁻¹` minimal choices, one per combination on the other pairs. Can the next author find that source and use it? A shared origin (C.2.8 §4.3) cannot supply missing evidence or permission.
+**Restore a choice.** If a source loses standing, disable its rule. Restoring it brings back `2ⁿ⁻¹` minimal choices, one per combination on the other pairs. Can the next author find the source, recover the needed relation (C.2.8 §4.3) and use it? A shared origin alone supplies neither the missing evidence nor permission to use it (C.2.6 §4.1.1).
 
 **What should successors learn to generate?** Selecting proof sources and then adding material can produce one submission by many routes. For equal chances [allow for all paths to each submission](https://fpf.tools/C.40:4.11.4). To observe invention, ask how to generate submissions before suggesting a split. After demonstration look for transfer to unfamiliar material.
 

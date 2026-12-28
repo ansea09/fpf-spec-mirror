@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.34.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
-line_start: 92450
-line_end: 92668
+line_start: 93400
+line_end: 93618
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -51,7 +51,7 @@ keywords:
 
 ### C.34:1 - Problem frame
 
-Use this pattern when two descriptions, views, models, generated outputs, or realized observations that carry or describe selected structure are being treated as same enough for architecture work and the practitioner must say what selected structure is preserved, what is lost, and which use the correspondence licenses.
+Use this pattern when you need to establish for architecture work which conclusions about one structure hold for another. Two diagrams can show the same links even though only one shows who can authorize a change. What does the match preserve, what does it lose and which uses does it support?
 
 Use this comparison when relating views, descriptions, source models, generated graphs, candidate architectures, realized structures, abstraction levels, coarsened models, or transformed models.
 
@@ -122,13 +122,13 @@ C.34 makes the preservation claim explicit before the result is used.
 
 ### C.34:4 - Solution
 
-State the decision that will use the correspondence. Identify the entities being matched and the relation on which the decision depends. A conclusion about the source carries over in the direction for which the mapping preserves the facts needed to reach it. To infer absence in the target from absence in the source, also show why any relevant target occurrence would have a source counterpart. Extra target connections can change the answer.
+What do you need to infer or decide from the match? Identify the entities being matched and the relation the answer depends on. A conclusion about the source carries over in the direction for which the mapping preserves the facts needed to reach it. To infer absence in the target from absence in the source, also show why any relevant target occurrence would have a source counterpart. Extra target connections can change the answer.
 
 **Can we make the changes in the order shown?** A view can group several configurations together. One change may leave a configuration from which the next change is impossible, even though another member of the group permits it. Start with the allowed initial configurations in the first group. At each step follow the proposed change from every remaining configuration. Keep all results in the next group shown. At the end keep only acceptable finishes. Carry forward anything that constrains later changes, including outstanding commitments and authority. You can keep exact conditions in place of lists. Each retained result comes from a configuration already reachable. Trace one predecessor at a time back from a qualifying finish to recover a possible sequence. One such sequence can settle possibility without exploring the rest.
 
 If nothing survives, check coverage. Did you allow every possible start and every permitted way of making each change? Only then does the empty result exclude this sequence. At the first failure compare the configurations reached by all the preceding steps with those from which the next step can succeed. If the view grouped them together, [refine the grouping](https://fpf.tools/CMP.13:4.5) so the search can tell them apart. To change the design, work back from the required finish as well. Which attainable configuration could you [connect to one from which the rest works](https://fpf.tools/C.39.INV:4.4.1)? Check other sequences separately. If the team must succeed despite uncertainty, [check what each participant can decide in time](https://fpf.tools/C.43:4.3).
 
-For a grouping, ask how membership is determined. If both models define membership by the same rule and the correspondence preserves everything that rule uses, derive the target grouping. If membership is assigned independently, inspect the assignments or an applicable allocation rule and the facts it uses. For an assignment whose preservation is in doubt, keep the matched entities and links fixed. Could two different assignments fit them? When this changes who may act, the correspondence alone leaves that decision open. Correspondence between two disciplinary models can matter even when both are at L2. A claim of model refinement has its own test in `B.5.MR:4.3`.
+For a grouping, ask how membership is determined. If both models define membership by the same rule and the correspondence preserves everything that rule uses, derive the target grouping. If membership is assigned independently, inspect the assignments or an applicable allocation rule and the facts it uses. For an assignment whose preservation is in doubt, keep the matched entities and links fixed. Could two different assignments fit them? The match alone cannot settle a question the assignments answer differently. If authority depends on the assignment, check who may act. Correspondence between two disciplinary models can matter even when both are at L2. A claim of model refinement has its own test in `B.5.MR:4.3`.
 
 To review a correspondence, establish what the commission supplied and which choices it left open. A registry may fix the entities and the meaning of its fields while leaving the matching rule to a service or team. Inspect how the contributors justified that rule and where it can be used again. An earlier work record can show who chose it and what help was available. Running a supplied match can establish the comparison requested. To credit independent construction, establish the consequential choices the performer made under the stated conditions. Use `C.39.QR:4.3` when that attribution changes what work you can entrust to them.
 
@@ -201,7 +201,7 @@ The narrative order is not exact equivalence and does not license implementation
 | --- | --- |
 | `CC-C34-1` | Source and target structures are named before the mapping claim. |
 | `CC-C34-2` | The selected mapping is warranted and sufficient for the declared use; no stronger result is required merely to complete the assessment. |
-| `CC-C34-3` | The account identifies the facts that support the intended inference in the target and the direction in which they carry over. Where independently assigned relations could change the decision, the account establishes them or identifies the decision that remains open. |
+| `CC-C34-3` | The account identifies the facts that support the intended inference in the target and the direction in which they carry over. Where independently assigned relations could change the answer, its grounds or the decision, the account establishes them or identifies what remains open. |
 | `CC-C34-4` | Relation-type semantics, observation class, directionality, and scope are present when they affect use. |
 | `CC-C34-5` | Each current mathematical-lens, view, description, Bridge, conformance, candidate-synthesis, measurement, eval, decision, evidence, assurance, gate, release, or work-authorization claim uses the pattern that defines or tests it. |
 | `CC-C34-6` | The supported use and its grounds are clear, with any material limitation, recovery condition and rule required by the next reliance. |

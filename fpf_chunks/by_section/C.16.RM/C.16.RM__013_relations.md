@@ -6,12 +6,12 @@ section_id: "C.16.RM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:12 — Relations"
-line_start: 66012
-line_end: 66022
+line_start: 66958
+line_end: 66968
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -32,6 +32,6 @@ keywords:
 - **B.5.MPC.R** coordinates repair across the wider physical, mathematical and computational connection.
 - **B.5.RR** carries a changed premise through affected reasoning.
 - **C.29.2** constructs or repairs a needed computational formulation and its accuracy conditions.
-- **C.28** supplies a causal account when identifying the cause is the required result.
+- **C.28** tests the grounds for a causal attribution. Use **C.28.CM** to construct or challenge the causal model when needed.
 - **C.11.DUA** compares further inquiry and its attainable contribution to the receiving use.
 

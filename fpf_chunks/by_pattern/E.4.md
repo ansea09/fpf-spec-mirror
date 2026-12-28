@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4 — FPF Ecosystem Architecture: Framework Families, Products and DPF Suites"
-line_start: 114484
-line_end: 114890
+line_start: 115434
+line_end: 115840
 dependencies:
   - "C.20"
   - "C.33"
@@ -56,7 +56,7 @@ This pattern helps FPF users, framework authors and stewards answer any of these
 
 Primary `EntityOfConcern`: the FPF-grounded pattern ecosystem for one named ecosystem question. For a first answer, name the question and classify the likely case. Point to the pattern that addresses it, or state which distinction is missing. Open a complete ecosystem-architecture record only when the answer must settle durable architecture or support later reliance.
 
-The distinction determines the next contribution: `E.4.FPF` handles the form of FPF itself; `E.11` and `E.17` handle first entry and publication; `E.4.DPF` handles domain or local framework authorship. Use §4.2 for a proposed Suite and §4.1 for support units and adjacent products.
+For the form of FPF itself use `E.4.FPF`. Use `E.11` for first entry, `E.17` for a presentation derived from a source and `E.24.PUB` to establish what is available to the reader. For domain or local framework authorship use `E.4.DPF`. Use §4.2 for a proposed Suite and §4.1 for support units and adjacent products.
 
 ### E.4:2 - Problem
 
@@ -147,7 +147,7 @@ A domain or local framework identifies the Core content and edition on which it 
 | Tooling Reference | Optional tools, schemas, scripts, machine checks, or helper publications that inspect or support FPF use. | Use `E.17` for a source-backed publication face and return to source, `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability, and relevant tool patterns for their declared tool functions; use `G.5` only for a selector-facing selected-tool-set result declaration. |
 | Pedagogical Companion | Tutorials, playbooks and other learning material that teach FPF. The companion selects what to explain, demonstrate or leave for the learner to do. Core remains the source for the meaning it teaches. | `E.8:4.2.1.1` and `E.8:4.2.1.3` for teaching, `E.17` for a publication face |
 | Foundational principle pattern set | Foundational threshold material or principle patterns that may support FPF-grounded use but need settled names and dependency boundaries. | `F.18`, `E.4.PFR` |
-| First Principles Framework edition | The scoped FPF framework edition as a transdisciplinary first-principles framework with Core pattern set, publication and access-facing presentation carriers, access routes, relation records, and whole-FPF adequacy route. | `E.4.FPF`, `E.2.DA`, `E.4.PFR`, `E.11`, `E.17`, `G.11` |
+| First Principles Framework edition | The scoped FPF framework edition as a transdisciplinary first-principles framework with Core pattern set, publication and access-facing presentation carriers, access routes, relation records, and whole-FPF adequacy route. | `E.4.FPF`, `E.2.DA`, `E.4.PFR`, `E.11`, `E.17`, `E.24.PUB`, `G.11` |
 | FPF Core pattern set | The selected Core subject patterns in a named FPF edition. Framework dependencies identify that FPF edition and the relied-on Core claims. | `E.4.FPF:4`, `E.4.PFR:3.4`, `E.5.3`, and the cited Core subject-pattern claims |
 | Domain principle framework | A framework grounded in FPF and domain SoTA; a DPF Suite describes a composite discipline through constituent DPFs and justified patterns for the whole. | `C.20`, `E.4.DPF`, `G.2`, `E.4.PFAD`, `E.4.PFR` |
 | Local practice framework | A framework for one bounded local practice setting—for example a project, organization, workflow, tool, practitioner position, or audience—grounded in FPF and often in a domain framework. Add a local system-role kind, a separate System-classification judgment, or an assignment occurrence only when the framework claim independently uses it; recover ambiguous *role* wording through `E.10.ROLE`. | `E.4.DPF`, `E.4.PFAD`, `E.4.PFR`, `G.11` |
@@ -293,7 +293,7 @@ For a durable ecosystem-architecture answer, use the following operations as the
 3. Name only the fields from `FPFEcosystemArchitectureRecord@Context` that this architecture claim uses. For PF work, the pattern-language publication carrier exposes a reader-facing expression of the selected problem-and-solution architecture.
 4. If the family member is FPF itself as a framework edition, open `E.4.FPF` for form, presentation carriers, access routes, and whole-FPF adequacy routing.
 5. Identify the content another edition supplies and the work that needs it. For Conceptual Core, Tooling and Pedagogy, check the permitted import directions in `E.5.3`. For framework editions, apply `E.4.PFR:3.4`. An LPF may rely on a DPF, and either may rely directly on Core. Core must supply its transdisciplinary rule and grounds independently of those domain and local frameworks.
-6. State publication and first-entry claims using `E.11` and `E.17`; state framework-carrier structure-account assertions using `E.4.FPF` for FPF itself or `E.4.DPF`/`E.4.DPF.DA` for domain and local frameworks.
+6. Use `E.11` for first entry and `E.17` to relate a presentation to its source. Establish what was published and who can obtain it under `E.24.PUB`. Describe the structure of a framework carrier using `E.4.FPF` for FPF itself or `E.4.DPF`/`E.4.DPF.DA` for domain and local frameworks.
 7. State pattern-use recommendation claims using `E.11.PUR`.
 8. When a framework-architecture question is open, record the selected answer in one `E.9` DRR and use `E.4.PFAD` to profile its framework-specific content. Use `C.32.PAD` only for a project architecture decision and `C.32.ADR` only to project such a decision into an ADR-like publication.
 9. State relation, dependency, compatibility, deprecation, and edition claims directly. When two passages appear to define the same relation, compare what each settles for the intended use (`E.4.PFR` §3.1). Add a record under `E.4.PFR` only when a named maintenance task needs one.
@@ -400,7 +400,7 @@ A useful local rule may suggest a Core amendment. Identify what makes the rule h
 | --- | --- | --- |
 | Placement decided from usefulness alone | Useful domain Methods are absorbed into Core, or general Methods are left in an arbitrary DPF because their applications have familiar domain names. | Test the premises and construction: domain-specific contributions belong in the relevant DPF; transdisciplinary distinctions and Methods can belong in Core. Broad usefulness alone settles neither choice. |
 | File tree or package manifest as architecture | A folder layout, package descriptor, or manifest is read as the ecosystem architecture. | Use the file or manifest as a carrier and recover the direct architecture, relation, dependency, source-return, publication, access, quality, and currentness claims needed for the question. |
-| Publication-only architecture | A table of contents or all-in-one carrier is used as the architecture description. | State the selected structures and source return directly; open an ecosystem-architecture record only for durable architecture or later reliance, and use `E.11` and `E.17` for the practical-entry and publication assertions. |
+| Publication-only architecture | A table of contents or all-in-one carrier is used as the architecture description. | State the selected structures and source return directly; open an ecosystem-architecture record only for durable architecture or later reliance, and use `E.11` for entry, `E.17` for presentation and `E.24.PUB` for availability. |
 | Ontology or talk guide as framework | A framework names domain entities, terms, or conversation moves but does not identify recurring domain problems, known failure modes, SoTA solution moves or how to correct the failures. | Keep the ontology, glossary, or communication guide as support material; create or repair the framework around problem situations, solution moves, grounds for choosing them and quality routes. |
 | Relation flattening | Every cross-reference is treated as the same relation. | State the predicate and the pattern that defines it. If two patterns appear to define it, use `E.4.PFR` §3.1 to decide which would govern a correction. Add a record only when a named maintenance task needs one. |
 | Outside the pattern set means another product | A Preface, coverage account, or refresh note is given a separate product identity although it shares the framework edition's readers, access, and change rule. | Keep it as a named support publication unit unless an independent use or change rule justifies another product. Maintenance may distinguish the products only when it separately obtains and changes use. |

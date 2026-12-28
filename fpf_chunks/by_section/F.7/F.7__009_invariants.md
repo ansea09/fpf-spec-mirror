@@ -6,12 +6,12 @@ section_id: "F.7:8"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__009_invariants.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:8 — Invariants"
-line_start: 145916
-line_end: 145927
+line_start: 146866
+line_end: 146877
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -39,7 +39,7 @@ keywords:
 
 ### F.7:8 - Invariants
 
-1. **Exact entries.** Every filled source-local cell identifies the particular source, edition and claim, or the particular F.17 cell.
+1. **Exact entries.** Every filled source-local cell identifies its source, edition, scheme, expression and claim, directly or through a reference to the exact F.17 cell and its source basis.
 2. **No row-created relation.** Co-placement, matching labels, or a shared FPF designation establishes nothing about the entries.
 3. **Direct relation basis.** Every stated relation cites its direct pattern and available evidence; F.9 is conditional, not universal.
 4. **Separate receiving use.** Any conclusion about comparison, substitution, reporting, or reuse is stated and supported separately.

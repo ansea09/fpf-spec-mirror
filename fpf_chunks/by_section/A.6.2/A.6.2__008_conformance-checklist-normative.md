@@ -6,12 +6,12 @@ section_id: "A.6.2:7"
 section_title: "Conformance Checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.2/A.6.2__008_conformance-checklist-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
   - "A.6.2:7 — Conformance Checklist (normative)"
-line_start: 20466
-line_end: 20478
+line_start: 21216
+line_end: 21228
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -21,6 +21,7 @@ dependencies:
   - "C.2.1"
   - "C.29"
   - "C.3"
+  - "C.6"
   - "E.10.D2"
   - "E.17"
   - "E.17.0"

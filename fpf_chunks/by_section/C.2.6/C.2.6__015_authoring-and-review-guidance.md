@@ -6,12 +6,12 @@ section_id: "C.2.6:14"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__015_authoring-and-review-guidance.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:14 — Authoring and Review Guidance"
-line_start: 60210
-line_end: 60220
+line_start: 61156
+line_end: 61166
 dependencies:
   - "A.10"
   - "A.16"
@@ -51,5 +51,5 @@ Start from the receiving judgement or action. Identify the particular claim, sou
 Check that each relation attributed to a published account has the needed participants and grounds. Then change one condition in the case and determine which claim or continuation changes. If the wording cannot distinguish the changed relation from the retained ones, recover the objects through C.2.P and the relation through A.6.6 or A.6.P as applicable.
 
 #### C.2.6:14.3 - Bridge note
-If a changed source, access or interaction raises a semantic-correspondence question between local senses from different contexts, use F.9 for the Bridge, bounded-use claim and its evidence and loss account. Use F.9.1 only when a separate stance note helps explain that claim.
+If a changed source, access or interaction raises a semantic-correspondence question between local senses from different contexts, test the proposed Bridge under F.9. For an established Bridge, assess the proposed use separately (§4.4). Use F.9.1 only when a separate stance note helps explain that claim.
 

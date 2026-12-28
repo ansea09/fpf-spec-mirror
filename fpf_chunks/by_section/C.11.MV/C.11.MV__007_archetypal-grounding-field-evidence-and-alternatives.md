@@ -6,12 +6,12 @@ section_id: "C.11.MV:5"
 section_title: "Archetypal Grounding - Field Evidence and Alternatives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__007_archetypal-grounding-field-evidence-and-alternatives.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:5 — Archetypal Grounding - Field Evidence and Alternatives"
-line_start: 64411
-line_end: 64495
+line_start: 65357
+line_end: 65441
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -53,11 +53,11 @@ The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md
 
 Compared with B, B2 cuts the safety engineer’s planned load on `D-8` by `1.60 h`. About `1.20 h` of that reduction covers the shortfall. Check the supplier’s ability, agreement, time and access to both editions. Include displaced work, handovers, repository, PLM and CI effort. Charge rework and further verification to the people and days affected. One extra safety hour on that day would defeat B2 too.
 
-The WorkPlan covers up to three trials. `C-EC-Release-v2` remains a candidate account. Use the observed results of the three support tasks within their scope (§16.9.9.3). The support arrangement remains a proposal. If a decision calls for a selected structure, check its basis under A.22 for that use. The observed tasks leave AI-provider use and feedback untested. The proposed effect of the timing change, `CUR-EC417-CadenceEffect-1`, remains `unsupported`.
+The WorkPlan covers up to three trials. `C-EC-Release-v2` remains a candidate account. Use the observed results of the three support tasks within their scope ([FPF.Reference §16.9.9.3](https://fpf.tools/FPF.Reference:16.9.9.3)). The support arrangement remains a proposal. If a decision calls for a selected structure, check its basis under A.22 for that use. The observed tasks leave AI-provider use and feedback untested. The proposed effect of the timing change, `CUR-EC417-CadenceEffect-1`, remains `unsupported`.
 
 A misses the slot on the expected evidence date. B exceeds capacity. Can B2 justify its cost against deferral? After early integration A is gone. A missing signature at the agreed `D-8` checkpoint forces recovery R. Compare the gain from keeping the slot against the risk of delay and cost of the work R would still require (FPF.Reference §16.9.8). Recommend a trial only if that comparison warrants it, the supplier can contribute, the full peak fits and the other entry criteria hold. Reconsider A if the evidence can be checked in time for the scheduled start. If neither route works, stop or seek an authorized later slot.
 
-For EC-417, `SafetyReviewer-17` judges the entry evidence. `ReleaseDecider-17` decides whether to enter B2 under `AUTH-ReleaseDecision-17` and later whether to release, withhold or move to the next slot. Check the scope, window and recorded decision for each exercise of authority (§16.9.5). `AD-EC417-B2-Trial-1` allows selection of up to three trials. Establish coverage for each subsequent release.
+For EC-417, `SafetyReviewer-17` judges the entry evidence. `ReleaseDecider-17` decides whether to enter B2 under `AUTH-ReleaseDecision-17` and later whether to release, withhold or move to the next slot. Check the scope, window and recorded decision for each exercise of authority ([FPF.Reference §16.9.5](https://fpf.tools/FPF.Reference:16.9.5)). `AD-EC417-B2-Trial-1` allows selection of up to three trials. Establish coverage for each subsequent release.
 
 Apply the capability, assignment, permission and authority checks at entry and release. The comparison above can guide a trial decision. Judging what the project actually gained from release still calls for evidence about the release and the alternatives. Even for the narrower support question, the tailoring task still lacks its full definition and a test of the stop for missing permission or authority.
 
@@ -103,7 +103,7 @@ This result covers the stated conditions through D30. To rely on it later, [chec
 
 If the release stop itself is disputed, appraise it under §4.5.
 
-**Should we repeat the comparison today (§4.4.1)?** The reviewer can verify that today’s reports carry the source guarantee. Over the whole period the team still expects to save reviewer time after allowing for screening, switching and keeping both procedures available. The reviewer and support remain qualified and the comparison covers the present question. Keep ALT-L here and the ALT-M branch for variable units. A forty-minute replay would displace review of a changed report without changing this choice.
+**Should we repeat the comparison today (§4.4.1)?** The reviewer can verify that today’s reports carry the source guarantee. Over the whole period the team still expects to save reviewer time after allowing for screening, switching and keeping both procedures available. The reviewer and support remain qualified and the comparison covers the present question. Keep ALT-L on reports known to be covered and ALT-M on all others. A forty-minute replay would displace review of a changed report without changing this choice. Suppose it serves no further purpose and no separate check is due. Omit it.
 
 **Should we automate it (§4.4.2)?** A proposed automated conversion route might reduce later review effort, but the attainable saving is unknown and no permitted test access is available before the current decision. The team requires evidence of an advantage before switching to automation. This proposal concerns reports without the source guarantee. The existing ALT-M route still supplies the required review under its stated conditions. Retain the automation proposal for a later comparison, stop the unsupported present change, and continue the qualified ALT-M course. That decision leaves the automation comparison unresolved. Further investigation can be chosen when its obtainable answer is worth the full burden. Retaining the proposal creates no trial commitment.
 

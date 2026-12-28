@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.EW.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
-line_start: 47176
-line_end: 47381
+line_start: 48120
+line_end: 48325
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -34,7 +34,7 @@ Start from the work the recipient needs to explain, carry out or change. If the 
 
 To locate the change, identify what the whole needs from the action, what the participants can do together and what they actually do (§§4.2–4.5). Keep an account of the connection when someone must use it again.
 
-Reuse understood connections. Stop where further detail would leave performance, learning, division of work and correction unchanged. Use B.1.5 to decide whether several Methods form one composite Method and C.32.MWA to synthesize several structures into a practice architecture.
+Reuse understood connections. Stop when no further detail is needed for the requested explanation or work. Complete any separately required observation (§4.5). Use B.1.5 to decide whether several Methods form one composite Method and C.32.MWA to synthesize several structures into a practice architecture.
 
 ### B.1.5.EW:2 - Problem
 
@@ -221,7 +221,7 @@ Where the controller, reference and plant are identified, §4.4 lets a designer 
 - B.1.5.RS tests a proposed constituent replacement in its receiving wholes.
 - C.30.LCA and C.30.ILC address control-specific interpretation and cross-scope architecture conflict.
 - C.32.MWA handles synthesis when several practice structures must be considered together.
-- C.11.DUA bounds further investigation by what it can change.
+- C.11.DUA helps weigh discretionary investigation against its burden (§4.5).
 
 ### B.1.5.EW:End
 

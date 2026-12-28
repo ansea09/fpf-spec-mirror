@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:4 — Solution"
-line_start: 11187
-line_end: 11261
+line_start: 11273
+line_end: 11347
 dependencies:
   - "A.10"
   - "A.13"
@@ -30,7 +30,7 @@ keywords:
 
 ### A.3.1.MR:4 - Solution
 
-Start with the alternatives suggested by the work, sources or commission. Which differences would change the next decision? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
+Start with the alternatives suggested by the work, sources or commission. Which differences could change the account the recipient needs, its grounds or what the recipient can do with it? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
 
 #### A.3.1.MR:4.1 - Identify each candidate account truthfully
 
@@ -46,7 +46,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 
 #### A.3.1.MR:4.2 - Run the nine-step recovery Method
 
-1. **State the receiving use and useful grain.** Say why a reusable Method is being sought and which later action or decision would change. Do not reconstruct a fine sequence when the use needs one broad way, or a broad routine when a safety-critical branch must remain explicit.
+1. **State the receiving use and useful grain.** Say what the recipient needs to establish about the way of working and why. Which details could change that finding, its grounds or a decision it informs? A broad routine may suffice for one question. Keep a safety-critical branch explicit when the answer depends on it.
 2. **Select the evidence that can distinguish the claimed way.** Identify the performance or performances, evidence of what governed the action, and any additional direct source the recovery needs. For every claimed Work occurrence, recover each precise performer's A.13 core, at least one independently admitted Method enacted, and the other A.15.1 admission conditions. The recovered whole may remain a candidate while those enacted Methods are established, as in A.3.1.WT:0.1. If that admission basis is unavailable, retain the observations and sources as direct evidence without claiming Work membership.
 
    Add F.6 only when the candidate account also needs precise assignment-bound attribution. Keep sources such as videos, logs, notebooks, interviews, artifacts, measurements, and assertions as separate entities or epistemes with their actual evidence relations. For example, a record of the operator acting on a displayed signal can distinguish that rule from a fixed delay if the times differ and the record establishes what guided the choice. That can identify the rule followed in this job. Its domain of valid use requires grounds for that domain.
@@ -59,7 +59,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. Frequency alone establishes neither a Method part nor its value.
 8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When the evidence begins with an instruction or a selected case, check which choices it leaves open (§4.2.1). When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
 
-   Separately select investigation only when its attainable contribution warrants its whole design, acquisition, interpretation and displaced-Work burden.
+   For a required investigation, check who must do what and on what terms. Choose an optional inquiry only if what it can establish justifies the cost of designing it, obtaining and interpreting the evidence and the work it displaces.
 9. **Return the result warranted for the receiving use.** Return one or more candidate accounts ready for `A.3.1` identification or specialist work, with a separate comparison only when needed; or lower to a Work-related record, local regularity, performer-specific habit, observed sequence, or unresolved cue. Prepare MethodDescription-authoring input separately. The same account can qualify as `U.MethodDescription` only after its `EntityOfConcern` is admitted as one `U.Method` and its claims pass `A.3.2`.
 
 **When the source is a live demonstration.** Identify what the observer can see and what is already known about the proposed method. A performance of a known method can show a visible feature directly. If a signal arrives just as a fixed waiting time expires in the recorded or observed episode, acting on the signal and acting after a fixed delay can both explain the timing. For example, suppose the signal can arrive after the fixed delay. If each rule calls for immediate action at its own cue, look for a record that places the action relative to the end of the delay and the arrival of the signal, with enough precision to resolve the gap. A single completion date could be the same for both rules. If either rule allows deferral, check whether both would permit the observed time. Retain the evidence at its actual scope when the methods remain indistinguishable. Admission of the observed episode as `U.Work` uses independently established enactment grounds from step 2.

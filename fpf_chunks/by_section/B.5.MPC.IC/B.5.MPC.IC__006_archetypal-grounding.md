@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:5 — Archetypal Grounding"
-line_start: 52938
-line_end: 52975
+line_start: 53882
+line_end: 53919
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -44,7 +44,7 @@ A report of the current position alone can fail. Reading 2 can mean the end of t
 * **Let the signal determine the mode.** Send “set 10” for the first preparation and “add 10” for the second. Either works in their common cell. The two cells giving current position 2 have neither row nor column in common, so one signal cannot suffice. The technician need only report the preparation.
 * **Leave both modes open to the operator.** All five cells give different pairs of settings. The technician can identify the cell from the preparation and the reading. Send its index.
 
-Suppose the technician knows only the preparation. Two signals still solve the middle job. No increase in the number of signals will let the operator demand either mode: the technician would have to supply three different increments on the same information in the first preparation, or three different targets in the second.
+Suppose the technician knows only the preparation and the operator still gets only the signal. Two signals still solve the middle job. No increase in the number of signals will let the operator demand either mode: the technician would have to supply three different increments on the same information in the first preparation, or three different targets in the second.
 
 **Would one signal suffice for a less exact move?** Keep the two preparations. The operator still gets only the agreed signal. Allow nine to eleven divisions, inclusive, and let the signal specify the mode and setting. Setting 11 gives a move of 11, 10 or 9 as the original position on the current scale runs from 0 to 2. One signal suffices. It cannot give a positive margin: with whole divisions only a move of ten would do, and we have shown why one instruction cannot always give ten. The two signals selecting the mode restore a full division of margin, the most the tolerance allows (§4.3).
 

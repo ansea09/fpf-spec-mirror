@@ -6,12 +6,12 @@ section_id: "C.40.RQ:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:7 — Conformance Checklist"
-line_start: 106014
-line_end: 106027
+line_start: 106964
+line_end: 106977
 dependencies:
   - "A.10"
   - "A.10.1"

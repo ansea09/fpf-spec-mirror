@@ -6,12 +6,12 @@ section_id: "A.15:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:intro — Intro"
-line_start: 32678
-line_end: 32728
+line_start: 33539
+line_end: 33589
 dependencies:
   - "A.10"
   - "A.13"
@@ -85,7 +85,7 @@ keywords:
 
 **Ordinary use.** “The museum needs a readable copy by noon. The archive can supply its approved copy by ten, and the museum can open that edition.” That can settle how to supply the copy. If the order calls for a fresh transcription, identify who can make it and when the archive can release its source. For an actual inspection, “Robot-7 performed InspectionWork-17 under InspectionAssignment-17, and the Work enacted TurbineInspectionMethod” can be enough when the A.13 core, same obtaining assignment, F.6 link, and `enactsMethod` relation remain recoverable and the receiving use needs no additional identifiers. A Grade or autonomy profile is not implied.
 
-**Reliance-bearing use.** Use the fuller frame when assignment identity, assignment state, Method edition, capability fit, plan baseline, approval, evidence, release, or disputed responsibility changes the decision. Responsibility and authority remain separate direct relations; neither follows from a system-role kind or assignment.
+**Reliance-bearing use.** Use the fuller frame when assignment identity, assignment state, Method edition, capability fit, plan baseline, approval, evidence, release, or disputed responsibility could change the finding, its grounds or the decision. Responsibility and authority remain separate direct relations; neither follows from a system-role kind or assignment.
 
 **Stop condition.** Stop when the needed values and relations are clear enough for the supported next use and further separation would not change that use.
 

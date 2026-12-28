@@ -6,12 +6,12 @@ section_id: "G.8:12"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__013_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:12 — SoTA-Echoing"
-line_start: 157432
-line_end: 157437
+line_start: 158382
+line_end: 158387
 dependencies:
   - "A.10"
   - "A.21"
@@ -44,7 +44,7 @@ keywords:
 
 ### G.8:12 - SoTA-Echoing
 
-What should accompany a decision so that another buyer can reconsider it? A verdict alone may leave open whether two tests concerned the same handle (§6). Retain the linked findings (§§4.4–4.5) when that distinction can change admission. This costs more than keeping the verdict alone. Compare any cheaper record that preserves the required decision. The argument establishes the information needed here. It leaves open which storage method best supports this comparison across purchases.
+What should accompany a decision so that another buyer can reconsider it? A verdict alone may leave open whether two tests concerned the same handle (§6). Retain the linked findings (§§4.4–4.5) when the distinction matters to admission or to the grounds the buyer must establish. A reference to an accessible record can preserve both. Compare any cheaper means of retaining what the recipient will need. The argument establishes the information needed here. It leaves open which storage method best supports this comparison across purchases.
 
 
 

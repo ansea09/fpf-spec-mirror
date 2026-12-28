@@ -6,12 +6,12 @@ section_id: "C.37.CF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:4 — Solution"
-line_start: 94097
-line_end: 94175
+line_start: 95047
+line_end: 95125
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -37,7 +37,7 @@ Use A.6.3.RT when a change of representation language or reasoning medium affect
 
 When only content changed in a fixed form, compare those two versions. When only form changed and the relevant content is preserved, compare those two forms.
 
-When both changed and the receiving decision needs their separate contributions, use:
+When both changed and you need to distinguish their contributions, use:
 
 | Variant | Content | Form | What its comparison can address |
 | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ In AI probes, keep the model, supplied context and available tools recoverable w
 
 #### C.37.CF:4.4 - When testing a changed-condition return
 
-**Which change would reveal what the reader can revise?** Take a condition one version makes easier to miss. Apply the rule with that condition and again omitting it. If both give the initial answer, look for a permissible change that defeats the condition while the other requirements still hold ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Follow its effects through the work. If the actions still agree, do the grounds or the need to return to a source differ? A reader can keep the right answer for a reason that has just failed. If the two readings agree throughout on everything the user needs, this difference warrants no further trial.
+**Which change would reveal what the reader can revise?** Take a condition one version makes easier to miss. Apply the rule with that condition and again omitting it. If both give the initial answer, look for a permissible change that defeats the condition while the other requirements still hold ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Follow its effects through the work. If the actions still agree, do the grounds or the need to return to a source differ? A reader can keep the right answer for a reason that has just failed. If the two readings agree throughout on everything the user needs, this difference alone gives no reason to add a trial. Carry out any trial the agreement requires.
 
 Keep the initial response before disclosing the change. To see how the reader **handles a warning**, give it and follow the revision to the next use. To see whether they **notice the need**, let them encounter the changed material in the course of the work. [Asking what to revise can supply the warning](https://fpf.tools/C.28.CM:4.6.2). To assess who **devised the comparison**, trace who proposed the alternatives and chose the premise to vary, including any earlier help.
 
@@ -90,7 +90,7 @@ Compare the responses with what each version warrants, including any stop and an
 
 #### C.37.CF:4.5 - Return a bounded revision result
 
-State the inspected variants, the content/form contrasts they support, observations, losses, uncertainty and next decision. Distinguish a demonstrated local difference, no distinguishing result in this probe, an unavailable contrast and a confounded comparison.
+State the inspected variants, the content/form contrasts they support, observations, losses, uncertainty and any decision the findings support. Distinguish a demonstrated local difference, no distinguishing result in this probe, an unavailable contrast and a confounded comparison.
 
 Compare extraction effort and receiving value separately from structural amount through C.11.CRC and C.11. Retain the sufficient incumbent when the proposed change supplies no worthwhile gain.
 

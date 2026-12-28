@@ -6,12 +6,12 @@ section_id: "C.3.A:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:intro — Intro"
-line_start: 62321
-line_end: 62341
+line_start: 63267
+line_end: 63287
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -47,7 +47,7 @@ keywords:
 - **C.3/C.3.1:** local kinds and obtaining `U.SubkindOf` relations.
 - **C.3.2:** `KindSignature`, admissibility and the four-input judgment.
 - **C.3.3:** the directional `KindBridge`, its separate assertion and any justified `CL^k` consequence.
-- **C.3.4:** here `RoleMask`, `MaskAdapter` and `J_mask` abbreviate `KindUseAdaptationDeclaration`, `KindUseAdaptationCorrespondenceDeclaration` and `J_kindUse`. The five inputs are candidate, kind, signature edition, adaptation edition (`roleMaskEdition`) and slice.
+- **C.3.4:** for a local use, recover the `KindUseAdaptationDeclaration` and any required `KindUseAdaptationCorrespondenceDeclaration`. The judgement `J_kindUse` takes five inputs (§4.4).
 - **C.3.5:** KindAT is a planning facet, never used in guards.
 - **C.2.2/C.2.3 and Part B:** F–G–R, formality on the owning episteme, bridge consequences, and scope congruence.
 - **A.15/A.15.1:** the separation of capability, plan, actual Work occurrence, and every episteme about it.

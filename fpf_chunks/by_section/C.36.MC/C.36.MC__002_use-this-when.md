@@ -6,12 +6,12 @@ section_id: "C.36.MC:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:0 — Use This When"
-line_start: 111671
-line_end: 111699
+line_start: 112621
+line_end: 112649
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -28,7 +28,7 @@ How did this group come to work this way? Where practitioners use a similar meth
 
 Start with the feature you recognise in the work. Trace it back to the choices that produced it and forward to the next occasion for learning it ([§4.6](https://fpf.tools/C.36.MC:4.6)). Receipt can settle a question about passing on material. For a claim of capability, find out which decisions the recipient can make and adapt with the help that will remain. To test independent choice, leave that choice open (§4.4). To make a practice recoverable by others, use §4.5.
 
-Stop when you can answer the question at the scale it concerns. One finding about transmission, selection or retention may suffice. To explain continuity through a change of membership, establish how successive participants could acquire, use and pass on the way of working. Use an existing test when it answers the question. Derive a missing one in §4.1.
+Stop when you can answer the question at the scale it concerns. One finding about transmission, selection or retention may suffice. To explain continuity through a change of membership, establish how successive participants could acquire, use and pass on the way of working. Reuse a test result when it answers the question. Carry out any separately required test. Derive a missing test in §4.1.
 
 When preserving or sharing the account, name the practice, participants, period, evidence and limits of the finding. Preserve the difference between an admitted Method and a candidate or observed practice (§0.1). Identify the particular material, Work, System or relation where it matters. Keep the grounds for any decision with it. Use §§4.1–4.2 for the distinctions a further claim needs.
 
@@ -40,13 +40,13 @@ For introducing a method into a particular setting and tracing the changes, late
 
 | Item | Working meaning here | Boundary |
 | --- | --- | --- |
-| Discipline or practice boundary | A C.20-recognized Discipline when that result exists; otherwise a named bounded practice, collective, or population under C.36 with the Discipline claim unresolved. | A field name, school label, package, organization, or edition does not establish a Discipline. |
+| Discipline or practice boundary | A C.20-recognized Discipline when that result exists; otherwise a named bounded practice, collective, or population under C.36 without assuming it is a Discipline. Preserve any negative finding. | A field name, school label, package, organization, or edition does not establish a Discipline. |
 | admitted-Method branch | One independently A.3.1-admitted Method or variant; add a particular dated Work occurrence and its independently grounded A.15.1 `enactsMethod` relation when the cultural claim relies on that enactment. | Presence, teaching, a candidate account, or a source label establishes neither Method admission nor enactment. |
 | candidate or observed-practice branch | A status-preserved candidate lineage or source-described observed practice, its candidate account or source claim, identified card, template, description episteme, or other claim-bearing material, and any independently supported Work facts on which the cultural claim relies. A claim-bearing item is a `U.MethodDescription` only when A.3.2 establishes that it has an already admitted Method as its exact `EntityOfConcern` and makes at least one substantive claim about that Method as a way of doing. | A Method claim needs A.3.1 admission; an enactment claim additionally needs its own A.15.1 basis; use alone establishes no content defect. A needed correction to a candidate Method account can use A.3.2.DE without changing its candidate status. |
 | bounded population | Identified transmitting, receiving, recognizing, selecting, remembering, retaining, generating, or losing participants for the named predicate, place, and period. | “The organization”, “the community”, or “users” is insufficient without participant meanings and a boundary. |
 | cultural predicate and disposition | The transmitted, selected, recognized, remembered, retained, generated, or lost value; participant meanings; applicability; an existing direct predicate and its test, or a needed A.6.RCD construction with its positive and discriminating failed cases. | A convenient relation label does not create a direct relation kind or obtaining occurrence. |
-| claim, evidence, and occurrence | The world-side direct relation or bounded relation-bearing claim; a separate claim episteme; evidence and reliance; and observations at named intervals. Use A.6.REL occurrence identity only when later work must distinguish occurrences. | A claim episteme, identifier, evidence item, or later report neither creates nor reidentifies a world-side occurrence. |
-| participating subjects | Identified cards, descriptions with their recorded kind and status, publication occurrences, repositories or other Systems, teaching/tutoring/event Work, decision-rule epistemes, fields, forums, assignments, permissions, authority, and other direct relations relied on. | A bundle word does not establish selected structure; A.22 applies only to one selected organization whose constituents and obtaining relations change the decision, and C.30 only to a current architecture question. |
+| claim, evidence, and occurrence | The world-side direct relation or bounded relation-bearing claim; a separate claim episteme; evidence and reliance; and observations at named intervals. For a count of occurrences or to distinguish one, apply the relation’s identity rule (A.6.REL §4.2). | A claim episteme, identifier, evidence item, or later report neither creates nor reidentifies a world-side occurrence. |
+| participating subjects | Identified cards, descriptions with their recorded kind and status, publication occurrences, repositories or other Systems, teaching/tutoring/event Work, decision-rule epistemes, fields, forums, assignments, permissions, authority, and other direct relations relied on. | A bundle word does not establish selected structure; A.22 applies only to one selected organization whose constituents and obtaining relations matter to the claim or decision, and C.30 only to a current architecture question. |
 | bounded authorization | One named assignment, permission, or authority predicate with Agent, action or changed subject, scope, and positive basis that permits the intervention. | Ownership, project position, assignment, permission, authority, and expertise are not interchangeable. |
 | development hypotheses and inquiry | Credible explanations that differ on the history in question or the choice ahead; a new observation only when its attainable contribution warrants its whole burden. | Unresolved explanation does not erase a bounded supported account. Neither a second hypothesis nor a proposed study is a universal completion field; a causal or tested-change claim keeps its own evidence conditions. |
 | practitioner or constructed-Method consequence | A separately observed change in practitioner Work, understanding, burden, result, or a constructed Method. | It is not the cultural claim and does not prove that claim caused the consequence. |

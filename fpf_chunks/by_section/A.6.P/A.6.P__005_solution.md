@@ -6,12 +6,12 @@ section_id: "A.6.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:4 — Solution"
-line_start: 23561
-line_end: 23868
+line_start: 24311
+line_end: 24618
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -83,7 +83,7 @@ Then name the pattern that defines or constrains the direct relation and recover
 - the occurrence-identity rule when settling the relation kind or when the receiving use needs to distinguish, reidentify, refer to, or use an obtaining occurrence;
 - when the direct ontology makes construction constitutive and the current question needs that construction or its identity contribution, the constructor, inputs, construction work or process, and the identity contribution required by that question.
 
-An ordinary positive or governed-negative assertion can use an accepted domain relation name without introducing a new token. When the receiving use needs an explicit `RelationKind` token and no suitable token exists, first settle the relation value and any required relation-kind admission using the pattern that defines them, `A.6.RCD`, and `E.24`; then apply `F.8` and, for durable naming, `F.18` and `F.17`. Naming does not admit a kind or occurrence. An `A.6.1` operation-application binding, local `A.15.PROD` or `A.6.RCD` claim, or non-assertability result keeps the semantics defined for that operation, production, or missing-relation claim and is not coerced into this relation-kind family.
+An ordinary positive or governed-negative assertion can use an accepted domain relation name without introducing a new token. When the receiving use needs an explicit `RelationKind` token and no suitable token exists, first settle the relation value and any required relation-kind admission using the pattern that defines them, `A.6.RCD`, and `E.24`; then apply `F.8`. Use `F.18` for a durable name and `F.17` when the citation needs a term row. Naming does not admit a kind or occurrence. An `A.6.1` operation-application binding, local `A.15.PROD` or `A.6.RCD` claim, or non-assertability result keeps the semantics defined for that operation, production, or missing-relation claim and is not coerced into this relation-kind family.
 
 An ordinary assertion may name the actual participants directly. When reusable typed use is current, a compatible `RelationSignature` declaration can restate the participant meanings, obtaining predicate, applicability, and identity rule and contain only the declaration-local `SlotSpec`s needed by the receiving typed uses. The declaration remains an episteme; it neither makes the relation obtain nor supplies occurrence identity.
 
@@ -160,7 +160,7 @@ readable statement of the relation and its participant meanings (with the entiti
 
 The diagram shows independently optional additions. A `RelationSignature` is not a prerequisite for explicit occurrence identity, and an assertion may name participants directly. A relation can obtain without a local occurrence designator. A stored row, graph edge, tuple or identifier may carry a claim or its grounds; its presence alone establishes no relation.
 
-Apply A.6.REL when a receiving use needs to identify or reidentify the occurrence, compare its history, refer to it, or use it as a participant in another relation. A direct assertion can stop without explicit occurrence identity when that identity adds nothing to the receiving use. Repeated occurrences may have the same participants; their direct identity rule supplies the discriminator.
+To establish a count or bound, [check which occurrences could account for the reports](https://fpf.tools/A.6.REL:4.2.1). Apply A.6.REL when you need to identify or reidentify a particular occurrence, compare its history, refer to it, or use it as a participant in another relation. A direct assertion can stop without explicit occurrence identity when that identity adds nothing to the receiving use. Repeated occurrences may have the same participants; their direct identity rule supplies the discriminator.
 
 #### A.6.P:4.6 - Resolve relation-dependent wording by the actual object
 

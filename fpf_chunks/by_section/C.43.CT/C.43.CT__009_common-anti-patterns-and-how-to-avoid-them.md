@@ -6,12 +6,12 @@ section_id: "C.43.CT:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 109934
-line_end: 109941
+line_start: 110884
+line_end: 110891
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"

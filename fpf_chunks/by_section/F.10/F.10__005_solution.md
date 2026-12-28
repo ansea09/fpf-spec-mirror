@@ -6,18 +6,19 @@ section_id: "F.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:4 — Solution"
-line_start: 147444
-line_end: 147616
+line_start: 148394
+line_end: 148566
 dependencies:
   - "A.10"
   - "A.15.1"
   - "A.2.4"
   - "A.6.1"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "C.28"
   - "C.29"
@@ -43,13 +44,13 @@ keywords:
 
 ### F.10:4 - Solution
 
-**Start with the decision the status will inform.** Check whether the rule already specifies the subject, the cases to include, the period and the result to use. Where a choice remains, ask what could change the decision while the displayed value stayed the same. Find the rule that connects the result for that subject to the status the recipient wants to use.
+**What must the recipient establish or decide?** Check whether the rule already specifies the subject, the cases to include, the period and the result to use. What could change the answer or its grounds while the displayed value stayed the same? Find the rule that connects the result for that subject to the status the recipient wants to use.
 
 **Find out how the condition entered the work.** What does the requester hope to do? What would prevent that use without the requested feature? What else could serve the purpose? When designing behaviour, [express the intended use in a test programme](https://fpf.tools/SYSE.2:4). The test says what to expect under given conditions. Whether it captures the use is a hypothesis. Check it again as the use changes (E.10:0.2b.1).
 
 **What follows if the condition fails?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
 
-**Choose evidence at the scope of the claim.** Use a result about the whole if it settles the question under the rule. To draw that conclusion from results about the constituents, first establish how they jointly produce the outcome. Could changing their arrangement while keeping each reported result fixed change the verdict? If so, obtain the missing information about their interaction or observe the whole directly. For a claim about one constituent its own result may suffice. Distinguish the result, the status assigned under the rule, the assertion and its display.
+**Choose evidence at the scope of the claim.** Use a result about the whole if it settles the question under the rule. To draw that conclusion from results about the constituents, first establish how they jointly produce the outcome. Could changing their arrangement while keeping each reported result fixed change the verdict? If so, establish the missing connection or obtain a direct result for the whole. Leave the dependent verdict open if neither is possible. Check separately for any required observation or record (§4.2). For a claim about one constituent its own result may suffice. Distinguish the result, the status assigned under the rule, the assertion and its display.
 
 #### F.10:4.1 - Three status families
 
@@ -115,7 +116,7 @@ A distinct C.2.1 status-assertion episteme states affirmative or negative polari
 
 Use this order:
 
-1. identify what the recipient must decide and use the governing clause or question to select the target and the scope of the assertion;
+1. identify what the recipient must establish or decide and use the governing clause or question to select the target and the scope of the assertion;
 2. recover the target's identity and direct governor;
 3. recover any measurement, formal, causal, conformance, diagnostic, comparison, acceptance, clause evaluation, gate, assurance, permission, or decision result under its own pattern;
 4. identify the C.2.1 episteme that states that result;
@@ -132,7 +133,7 @@ When an A.2.4 first-use classification is current, retain its positions by value
 
 | Position | F.10 use |
 | --- | --- |
-| `StatusBearerSlot` | Bearer from which the status is asserted or read. This is not a system-role-holder position and does not by itself make the bearer an assignment holder. The same bearer may separately be admitted as a `U.System` and be the holder in an occurrence of a declared assignment species. |
+| `StatusBearerSlot` | The object whose status is asserted or read. Identify it separately from the display (§4.2). This is not a system-role-holder position and does not by itself make the bearer an assignment holder. The same bearer may separately be admitted as a `U.System` and be the holder in an occurrence of a declared assignment species. |
 | `StatusTargetSlot` | Exact governed target; required when different from the bearer. |
 | `StatusScopeSlot` | Claim, clause, admission, or use scope; not a generic context object. |
 | `StatusValueSlot` | Exact local status-value cell or value governed here or by another direct status pattern. |
@@ -151,7 +152,7 @@ These are relation positions, not system-role-kind qualifier slots, a record sch
 3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Trace each conclusion back to the observations it uses. Establish independence at the point where the claim needs it (§5.2).
 4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence.
 5. `Refuted` — counter-evidence defeats positive evidential standing inside the same scope and window.
-6. `Inconclusive` — available input results and evidence-use relations are insufficient or mixed for the target claim.
+6. `Inconclusive` — available input results and evidence-use relations are insufficient to settle the claim under the applicable rule. Conflicting findings can still be conclusive when the rule resolves the conflict.
 
 These values classify evidential standing; they do not replace the observation, measurement, proof, causal, or other direct result, and `Inconclusive` is not target falsity.
 
@@ -160,7 +161,7 @@ These values classify evidential standing; they do not replace the observation, 
 1. `Candidate` — proposed and not yet normative for the named scheme/use.
 2. `Draft` — worked text or profile, not yet the governing edition.
 3. `Approved` — sanctioned by the exact governing source for the named scheme, edition, scope, window, and use.
-4. `Deprecated` — discouraged, conditionally allowed, or being phased out.
+4. `Deprecated` — discouraged, being phased out or conditionally allowed under a rule that treats the restriction as deprecation.
 5. `Superseded` — replaced by another named edition, profile, or governing source.
 
 To report that someone approved the edition, identify the act and its authority under the applicable rule. Another rule may permit use of every edition that holds `Approved` in its scope. The established status and that rule can settle permission while actual enactment and runtime satisfaction have their own grounds.
@@ -180,7 +181,7 @@ Use the local rule to determine which statuses can coexist and what follows from
 
 Status meanings do not travel by label. When a comparison needs semantic correspondence between different `<ReferenceScheme, LocalSenseClaim>` projections, resolve the exact F.17 cells and test the F.9 predicate. Cite an obtaining Bridge as the semantic premise alongside the separate bounded-use claim and current A.10 or B.3 reliance needed by that use.
 
-A Bridge Card or description is separate and optional. F.9 `CL` is optional evidence-strength shorthand, not a use threshold. The Bridge makes no status-use occurrence obtain and produces no target result.
+A Bridge Card or description is separate and optional. F.9 offers `CL` as shorthand for evidence strength and sets no use threshold. Check any minimum imposed by the receiving policy (G.7 §4.2.1). The Bridge makes no status-use occurrence obtain and produces no target result.
 
 When one status-use occurrence is used to explain or evaluate a status question of another family, scheme, or modality, recover an exact `StatusInterpretationRelation`:
 
@@ -212,5 +213,5 @@ A standard-approved method description may be admissible for selection under tha
 
 Check which input the evaluation rule calls for. Use runtime measurements directly when they meet the rule. If the evaluator relies on a status, check its interpretation under §4.6.
 
-**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. Keep only combinations compatible with each other and with the evidence of how the rule was applied. If none fit, resolve the conflict. Otherwise report what follows in every remaining case. Where the answers differ, seek the evidence that would distinguish them. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
+**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. For a claim about what happened, include departures from the rule that the evidence leaves possible. Keep only combinations consistent with each other and the evidence. If none fit, investigate the conflict. Otherwise report what follows in every remaining case. Where a required answer or its grounds still depend on the difference, identify the evidence that would distinguish the cases and secure it while available and permitted. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
 

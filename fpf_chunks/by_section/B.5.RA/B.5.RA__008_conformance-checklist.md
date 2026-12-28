@@ -6,12 +6,12 @@ section_id: "B.5.RA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:7 — Conformance Checklist"
-line_start: 53564
-line_end: 53581
+line_start: 54510
+line_end: 54527
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -33,7 +33,7 @@ For the argument and use being recovered:
 4. Joint premises, sufficient alternatives, shared assumptions and temporary assumptions retain their different roles.
 5. The reader can perform the intended use or identify the missing transition or premise that prevents it.
 6. A general conclusion has grounds covering its stated domain. Any instance used supports the claim made on its basis.
-7. Further checking is selected for an unresolved question, and adequately supported parts remain reusable.
+7. Prescribed checks stand. Additional checks address an unresolved question. Adequately supported parts remain reusable where their conditions hold.
 
 For an argument using :4.4a, also inspect whether the claims preserve the source's scope, conditions and attribution; a consequential competing reading has been resolved or retained; and the selected scheme fits the offered reasoning. Intermediate conclusions and joint reasons must expose the dependency.
 

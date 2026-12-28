@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:1 — Problem frame"
-line_start: 97806
-line_end: 97813
+line_start: 98756
+line_end: 98763
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -27,5 +27,5 @@ Use this when **several groups need models for their work and you can arrange bo
 
 Start with the work the groups have undertaken. Finish with a preparation you can carry out, the service you must maintain and the conditions under which you can withdraw it. If a change makes that impossible, identify what someone must still learn, provide or renegotiate.
 
-If the difficulty is [how to build the method itself](https://fpf.tools/C.39.SMS:4), start there. For [one performer's choice of help or development](https://fpf.tools/E.23.CDI:4.2.1) start with the capability they need. If the effects of every lesson and delivery are settled and you only need to find a cheapest cover of a fixed table, go straight to [C.3.3 §7.2](https://fpf.tools/C.3.3:7.2).
+If the difficulty is [how to build the method itself](https://fpf.tools/C.39.SMS:4), start there. For [one performer's choice of help or development](https://fpf.tools/E.23.CDI:4.2.1) start with the capability they need. If each outstanding need can be met by its row lesson or its column service, all choices fit together and costs are fixed, additive and nonnegative (§4.3), find a cheapest cover using [C.3.3 §7.2](https://fpf.tools/C.3.3:7.2).
 

@@ -6,12 +6,12 @@ section_id: "C.20:4"
 section_title: "Solution - recover the whole from direct construction"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.20/C.20__006_solution-recover-the-whole-from-direct-construction.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
   - "C.20:4 — Solution - recover the whole from direct construction"
-line_start: 69187
-line_end: 69365
+line_start: 70133
+line_end: 70311
 dependencies:
   - "A.1"
   - "A.14"
@@ -50,7 +50,7 @@ Recover six constructive components for the same candidate:
 5. **Composition-grounded whole characteristic.** State at least one exact A.17-governed Characteristic whose value or state is produced or sustained by the practice-and-knowledge composition and is not attributable to one constituent alone. Use A.18 for Scale legality. Apply C.16 when the work calls for designing a measurement or interpreting a measured value.
 6. **Larger-assembly compatibility.** State the candidate boundary, exposed practice-and-knowledge interfaces, relevant whole characteristics, and identity-preservation conditions that make it admissible as a possible constituent under at least one governed larger field assembly. This establishes possibility, not an actual larger-discipline part relation.
 
-The candidate is recognized as `U.Discipline` only when all six components and the C.20-specific practice-and-knowledge condition hold. A materialized classification assertion is a separate C.2.1 episteme about the candidate. Evidence can support that assertion and receiving work can rely on it, but neither creates the discipline.
+The candidate is recognized as `U.Discipline` only when all six components and the C.20-specific practice-and-knowledge condition hold. Check the conditions together on each account consistent with the evidence (A.1 §§4.2–4.2.1). Resolve conflicting premises first. If no remaining account meets them all, the answer is negative. For condition 6, each account may admit a different larger assembly. A materialized classification assertion is a separate C.2.1 episteme about the candidate. Evidence can support that assertion and receiving work can rely on it, but neither creates the discipline.
 
 #### C.20:4.2 - Direct `DisciplinePartOfRelation`
 
@@ -99,7 +99,7 @@ To maintain a discipline, start with the work its practitioners must continue to
 
 Use what the receiving practice needs to choose the next work. If the existing explanation cannot distinguish outcomes that matter in that practice, formulate the unanswered question and determine how it could be investigated. If the explanation holds but the practice loses a needed distinction, compare what observation, recording, expression and interpretation each receive and supply. Restore the distinction where the loss occurs or choose an available Method that preserves it. Including an omitted field in an export can suffice when practitioners already interpret that field correctly. If the explanation and the Method already preserve what the practitioners need, the missing contribution may be access to observations, equipment, a capable practitioner or a way for another practitioner to learn. C.40.OD connects these contributions when their results depend on one another. C.32.MWA.PP and C.36.RP help arrange their joint performance and continued availability. Return the result to the work that needed it. What can its practitioners now establish, produce or keep operating, and under what conditions? A trial may support continued use, require a narrower claim or reopen the original question. An error confined to the account of the discipline calls for correcting that account.
 
-A change outside those conditions identifies another candidate or leaves the stronger claim unresolved. When a receiving use asks whether the old whole can still explain the case, run B.2's existing-whole explanation check after the direct C.20 facts are recovered. Loss of evidence, another description edition, a renamed field, or a stale registry entry does not itself end or create a discipline.
+A change the rule excludes defeats continuity. Failing one sufficient test can still leave continuity open (A.1.RI §4). When a receiving use asks whether the old whole can still explain the case, run B.2's existing-whole explanation check after the direct C.20 facts are recovered. Loss of evidence, another description edition, a renamed field, or a stale registry entry does not itself end or create a discipline.
 
 "Discipline edition" can concern different objects. Recover the changed subject:
 
@@ -112,7 +112,7 @@ Identify a reusable publication form and its conformance separately when the cur
 
 When historical continuation is asserted, the assertion about the exact `EpistemeEditionRelation` cites the exact source use, applicable continuity policy or rule, and the preserved and deliberately changed claim, EntityOfConcern, and scheme features that the rule consumes. Revision Work, Method, provenance, change facts, and evidence are case facts; no label establishes continuity.
 
-When availability changes, trace the publication transition through the ending and beginning E.24.PUB occurrences with their selected edition, audience, bounded use, particular expression, carrier, and availability intervals.
+When availability changes, trace the publication transition through the E.24.PUB occurrences that start, continue or end with their selected edition, audience, bounded use, particular expression, carrier, and availability intervals.
 
 The rationale, edition-relation assertion, publication occurrences, and discipline reidentification result remain distinct; none decides another merely by being recorded.
 
@@ -194,7 +194,7 @@ For ordinary evidence reliance, recover the descriptive A.10 evidence-provenance
 
 For lane purity, inspect the current B.3 result by value: every characteristic keeps its bearer and scale, and any aggregation cites its domain model and assumptions; there is no universal F-G-R-CL fold. Apply E.10 lexical checks to the published labels, keep normative prose notation-neutral, and treat every discipline column as didactic only.
 
-**Comparison or aggregation.** Identify the exact Characteristics under A.17 and their Scales, applicable Units and legal operations under A.18; C.16 supplies measurement results when the inputs are measured. A mean over an ordinal Scale and an aggregation that mixes unconverted or incommensurable Units are inadmissible: stop that operation, establish a lawful transformation or comparison scheme, or retain the separate values. When using A.19.CPM, bind its required profile pair, comparator, claim scope and selected slices, predicate when used, reference scheme and plane, evaluation point or interval, and evidence policy; retain its set-valued result. CPM does not aggregate. A numeric or profile aggregation uses its own justified combining rule and recoverable inputs and contributors; a selected A.19.ULSAM or B.1 `Γ-fold` retains that interface's arguments and result binding.
+**Comparison or aggregation.** Identify the exact Characteristics under A.17 and their Scales, applicable Units and legal operations under A.18; C.16 supplies measurement results when the inputs are measured. A mean over an ordinal Scale and an aggregation that mixes unconverted or incommensurable Units are inadmissible: stop that operation, establish a lawful transformation or comparison scheme, or retain the separate values. When using A.19.CPM, bind its required profile pair, comparator, claim scope and selected slices, predicate when used, reference scheme and plane, evaluation point or interval, and evidence policy; check eligibility for that use, narrow the comparison or withhold it when required and retain the set-valued result of an admitted comparison. CPM does not aggregate. A numeric or profile aggregation uses its own justified combining rule and recoverable inputs and contributors; a selected A.19.ULSAM or B.1 `Γ-fold` retains that interface's arguments and result binding.
 
 Ordinary comparison or folding mathematics needs no asserted dated `U.Work`. When the account asserts dated comparison or aggregation Work, or the receiving use consumes it, recover its A.13 core and independent A.15.1 admission; use F.6 only for precise assignment-bound attribution. A calculation application and its qualification window do not by themselves establish a dated Work occurrence.
 

@@ -6,12 +6,12 @@ section_id: "D.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.1/D.1__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)"
   - "D.1:intro — Intro"
-line_start: 112082
-line_end: 112097
+line_start: 113032
+line_end: 113047
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -39,7 +39,7 @@ keywords:
 > **Type:** D-family ethical boundary pattern
 > **Status:** Stable
 
-**Use this when.** The value basis of an ethical claim or proposed action is unclear.
+**Use this when.** You need to identify the value behind an ethical claim or explain what would justify an action, such as requiring someone’s participation.
 
 Use `A.1.CSD` when the judgement depends on who could bear a consequence and the affected systems are still unclear. A conditional value premise can be examined for a class of participants. To apply it to a proposed action, establish whom the action reaches and which conditions of the premise hold. Retain a missing participant or consequence as an open question when it could change the judgement.
 

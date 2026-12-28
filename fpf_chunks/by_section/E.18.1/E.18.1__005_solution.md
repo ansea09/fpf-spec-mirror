@@ -6,12 +6,12 @@ section_id: "E.18.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:4 — Solution"
-line_start: 135290
-line_end: 135598
+line_start: 136240
+line_end: 136548
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -56,17 +56,17 @@ keywords:
 
 **Local P2W mantra.** Use this wording to recall the question behind one working decision. *Which P2W continuation, if any, is justified now?*
 
-> **What work does the accepted problem require? Choose the next question by what its answer could establish for that work. Use what already holds. Obtain what is missing. Bring the results together for the decision and revisit the uses of any changed premise.**
+> **What work does the accepted problem require? Choose the next question by what its answer could establish for that work. Use what already holds. Obtain what is missing. Bring the results together for the required conclusion or decision and revisit the uses of any changed premise.**
 
 For each phrase of the mantra, find what would change in the work if the distinction disappeared. Use the row that answers your question.
 
 | Question | What to do and when | What you can take back to the work |
 |---|---|---|
-| What work does the problem require? | From the accepted problem, take a distinction that changes someone’s decision or use. Identify the recipient. | The claim, its source and the choice that depends on it. |
-| Which question can advance that work? | When a diagram, phrase or familiar name leaves a choice open, name the participants and the relation in question. Locate a source or method that could settle it. | A question about that relation whose answer could change the choice or its grounds. |
+| What work does the problem require? | From the accepted problem, take a distinction that changes someone’s decision or use. Identify the recipient. | The claim, its source and the conclusion or choice that depends on it. |
+| Which question can advance that work? | When a diagram, phrase or familiar name leaves a question open, name the participants and the relation in question. Locate a source or method that could settle it. | A question about that relation whose answer could change the conclusion, the choice or its grounds. |
 | What already settles it? | Check any available result for this use. [Work out what is missing](https://fpf.tools/E.18.1:4.2) and obtain it under the conditions required by the subject method. | A supported answer, including one that rules something out, or the reason the question remains open. |
-| What follows for the original problem? | Keep each answer with its question. If several bear on one decision, check that their conditions can hold together in the same case. | What they jointly justify, any restriction on use and what still needs an answer. Stop where the answer suffices or a missing basis prevents that step. |
-| What needs reconsideration? | When a claim, measurement, source, result or condition of use changes, [follow its effects](https://fpf.tools/E.18.1:4.5) to every decision that relied on it. Include decisions where the answers meet. | Which conclusions still hold under the applicable rule and why, and which need new grounds. |
+| What follows for the original problem? | Keep each answer with its question. If several bear on one conclusion or decision, check that their conditions can hold together in the same case. | What they jointly justify, any restriction on use and what still needs an answer. Stop where the answer suffices or a missing basis prevents that step. |
+| What needs reconsideration? | When a claim, measurement, source, result or condition of use changes, [follow its effects](https://fpf.tools/E.18.1:4.5) to each conclusion and decision that relied on it, including those that needed several answers together. | Which conclusions still hold under the applicable rule and why, and which need new grounds. |
 
 If a selected CGUS already exists, an A.22 demonstrative slice may include this display in its ClaimContent for a declared use. The table itself admits no structure, continuation-row kind, relation occurrence, MethodDescription, plan or Work.
 
@@ -103,15 +103,15 @@ For practitioner guidance or conformance, verify that a practitioner applying th
 
 #### E.18.1:4.0 - P2W result without a new relation species
 
-An ordinary P2W application is a practitioner move: preserve one accepted problem-side claim, name the receiving decision or use, ask one concrete question per independent relation, and return each answer or justified stop to the work that required it. When several answers bear on one decision, establish what they warrant together under compatible conditions.
+An ordinary P2W application is a practitioner move: preserve one accepted problem-side claim, name the receiving decision or use, ask one concrete question per independent relation, and return each answer or justified stop to the work that required it. When a finding or decision depends on several answers, establish what they warrant together under compatible conditions.
 
-Start with the part of the accepted ProblemCard that can change the answer needed for the next decision or action. State what the reader must preserve and why it matters there. Retain the claim's status and the scope and conditions on which its use depends. Accepting a problem formulation can leave its proposed cause open.
+Start with the part of the accepted ProblemCard that matters to the requested finding, decision or action. State what the reader must preserve and why it matters there. Retain the claim's status and the scope and conditions on which its use depends. Accepting a problem formulation can leave its proposed cause open.
 
-Choose the next question from the work that needs the answer. Start with the alternatives the recipient still faces. Which fact about a participant, its arrangement with other participants or the use of a result could change the decision or its grounds? If the practitioner must design that arrangement, leave the choices entrusted to that practitioner open in the task they receive. If a returned result changes the subject or the question, use C.39.QR:4.1 to establish its contribution to the original work. An explained choice of guidance can finish a request for that choice.
+Choose the next question from the work that needs the answer. What might the answer be? What alternatives does the recipient still face? Which fact about a participant, its arrangement with other participants or the use of a result could change the finding, the decision or its grounds? If the practitioner must design that arrangement, leave the choices entrusted to that practitioner open in the task they receive. If a returned result changes the subject or the question, use C.39.QR:4.1 to establish its contribution to the original work. An explained choice of guidance can finish a request for that choice.
 
 Reuse an accessible result when its subject, conditions and grounds answer the commission. If the result is missing, or the commission calls for a new measurement, plan or particular performer’s own choice, obtain it on those terms or identify the gap. Apply a suitable method. If the way itself is missing, use C.39 to find or develop it and E.4.CM for a maintained framework account. Use C.32.MWA:4 when the choice turns jointly on the method, the performer’s capability or access and the provision of the job. To decide what must be secured before starting, [derive the entry rule](https://fpf.tools/A.15.5:4.2) from the intended use. To judge a given job under an existing rule, [apply it to that plan item](https://fpf.tools/A.15.5:4.1).
 
-**Return to the decision.** Show how the accepted claim shaped the question, choice or interpretation. What can the recipient do now? What still prevents action? A limit can rule out a proposed way of working while leaving the cause and the remedy open. Where does the limit apply? What must hold there, and what must hold where the result is used? Could a different method meet both conditions? Check what each proposed change would do to the result, including when it becomes usable. Preserve what still matters from the accepted problem in any further commission. If a creator must change, [which capability could we test now](https://fpf.tools/A.1.STM:4.1.1)? After the change, check the original choice again with what is actually available (§5.4).
+**Return to the work.** Show how the accepted claim shaped the question, choice or interpretation. What can the recipient establish or do now? What remains open? A limit can rule out a proposed way of working while leaving the cause and the remedy open. Where does the limit apply? What must hold there, and what must hold where the result is used? Could a different method meet both conditions? Check what each proposed change would do to the result, including when it becomes usable. Preserve what still matters from the accepted problem in any further commission. If a creator must change, [which capability could we test now](https://fpf.tools/A.1.STM:4.1.1)? After the change, revisit the original question or choice with what is actually available (§5.4).
 
 When participants use the same word for different events, recover the rule for the particular action in question. It may already decide it. Ask who can settle an unresolved choice. What effect the wording had on past action is a further question ([§5.2](https://fpf.tools/E.18.1:5.2)).
 
@@ -133,7 +133,7 @@ A positive carry-through means the question is answered on the applicable ground
 
 #### E.18.1:4.0a - P2W Declarative Carry-Through Structure
 
-P2W connects a claim in an accepted `ProblemCard@Context` to the answers a decision needs. In the [five questions of §4](https://fpf.tools/E.18.1:4), carry only the relevant part of the ClaimGraph from that edition of the card. Ask about the relation without presupposing the answer or a new kind of relation. Keep each answer with its question, the participants and its grounds. The contributing methods define their results. A claim about a Method, MethodDescription, plan, dated Work, Transformation, CGUS or relation requires its own grounds. When a premise changes, retain independent grounds and check what the answers still justify together.
+P2W connects a claim in an accepted `ProblemCard@Context` to the answers the work needs. In the [five questions of §4](https://fpf.tools/E.18.1:4), carry only the relevant part of the ClaimGraph from that edition of the card. Ask about the relation without presupposing the answer or a new kind of relation. Keep each answer with its question, the participants and its grounds. The contributing methods define their results. A claim about a Method, MethodDescription, plan, dated Work, Transformation, CGUS or relation requires its own grounds. When a premise changes, retain independent grounds and check what the answers still justify together.
 
 When the conditional structure extension opens, recover one admitted A.22-selected CGUS and, under E.18.3, the independently identified E.18 substrate positions, bindings, already-obtaining occurrences, and any relation-reference epistemes needed for replay.
 
@@ -195,7 +195,7 @@ For an answered question give the result, including a finding against the propos
 
 When the claim uses a separately identified `U.Viewpoint` episteme or `BoundedModelUseStructure` and that object's organization changes how the receiving claim is interpreted, the ClaimContent designates it; otherwise no surrogate field is filled. Citing a PatternID does not by itself admit a `U.MethodDescription`. The episteme, its claim and its predecessor pointer are neither a reusable predicate definition nor a P2W relation kind or occurrence.
 
-Check the result kind against the contribution cited, the relevance of the carried ClaimGraph content to the decision and the grounds for combining any answers. When the result is a relation occurrence, assertion, or description, cite that exact object; keep its obtaining or claim basis, occurrence-identity rule, and any receiver-conditioned reusable declaration or typed SlotSpecs with that returned object under the pattern content that defined or tested it. A predecessor pointer supports replay only and establishes neither episteme continuity nor another occurrence.
+Check the result kind against the contribution cited, the relevance of the carried ClaimGraph content to the receiving use and the grounds for combining any answers. When the result is a relation occurrence, assertion, or description, cite that exact object; keep its obtaining or claim basis, occurrence-identity rule, and any receiver-conditioned reusable declaration or typed SlotSpecs with that returned object under the pattern content that defined or tested it. A predecessor pointer supports replay only and establishes neither episteme continuity nor another occurrence.
 
 For conversational use, go directly to §4.0. Record the path only when someone needs to recover it.
 
@@ -205,7 +205,7 @@ Read the note from the proposed use back to what the answer actually covers. Whi
 
 #### E.18.1:4.1a - Conditional development-loop relation-selection extension
 
-When rapid generation, open-ended search or evolutionary engineering yields many variants, what still needs settling about retaining, comparing or using them? For a claim about [open-ended development](https://fpf.tools/C.40.OD:4.1), what problem can the performer now tackle and which further attempt will the outcome enable? An increase in the number of variants can leave that answer unchanged. Identify the decision that needs a result.
+When rapid generation, open-ended search or evolutionary engineering yields many variants, what still needs settling about retaining, comparing or using them? For a claim about [open-ended development](https://fpf.tools/C.40.OD:4.1), what problem can the performer now tackle and which further attempt will the outcome enable? An increase in the number of variants can leave that answer unchanged. Identify the finding or decision that needs a result.
 
 If the current question is still **problem formulation or opportunity**, return first to `C.22.2` to accept or revise the `ProblemCard@Context` and its carried claim. That is an upstream return, not another downstream P2W result.
 
@@ -256,13 +256,13 @@ Reopen only what the change affects: a changed practice or practitioner use reop
 
 #### E.18.1:4.2 - Positive carry-through: one executable first use
 
-**What would we have to find out to act?** For a direct question, start with the decision at hand. In P2W take it and the conditions that matter from [§4.0](https://fpf.tools/E.18.1:4.0). Identify a difference that would change the answer, the permitted action or the grounds we owe. For a proposed system express its intended behaviour in use as a [test programme](https://fpf.tools/A.1.STM:4.1). If one exists, check that it still covers this use. What could it settle for this decision? A model, a trial and a measurement can each answer part of that question. Where a choice depends on a characteristic, establish how to observe or bound it and how precise the answer must be before choosing the method.
+**What must we find out?** Start with the finding or decision the work calls for. In P2W take it and the conditions that matter from [§4.0](https://fpf.tools/E.18.1:4.0). Identify a difference that would change the answer, the permitted action or the grounds we owe. For a proposed system express its intended behaviour in use as a [test programme](https://fpf.tools/A.1.STM:4.1). If one exists, check that it still covers this use. What part of the question could it settle? A model, a trial and a measurement can each answer part of that question. Where a choice depends on a characteristic, establish how to observe or bound it and how precise the answer must be before choosing the method.
 
 Hold the available result fixed. What situations still fit it and the other evidence? For a total, try increasing one contribution while another offsets it. Check that both changes can occur together. If nothing fits, investigate the conflict. For an exact answer, establish that it is defined and the same throughout. Group the possibilities by what the chooser can tell in time. For a guarantee, find one action in each group that works throughout it. The grounds may differ. For a [choice under risk](https://fpf.tools/C.11:4.2.2), compare feasible responses under the agreed criterion. A risk worth taking may still leave a possibility of failure. [Check what has to hold in common](https://fpf.tools/A.1.STM:4.3.1).
 
-If the result leaves the decision open, what could be observed or tried while there is time? Include any possibility of a late or missing report. Allow for the effects of making the observation. Try one preparation across the cases still indistinguishable when it must start. At each later choice, ask again what that participant can tell and do. Check the choices together, including every later choice that must remain open. Select work that can settle the question in time. Where doubt could remain, plan a further inquiry or a response justified on the remaining evidence. If neither is possible, state which decision must wait or change.
+If the question remains open, what could be observed or tried while there is time? Include any possibility of a late or missing report. Allow for the effects of making the observation. Try one preparation across the cases still indistinguishable when it must start. At each later choice, ask again what that participant can tell and do. Check the choices together, including every later choice that must remain open. Select work that can settle the question in time. Where doubt could remain, plan a further inquiry or a response justified on the remaining evidence. If neither is possible, state what remains unresolved and which decisions, if any, must wait or change.
 
-Use the appropriate subject method to obtain the result. State what the agent can now do with it. A calculation can settle one comparison while leaving the original decision dependent on another ([§5.1](https://fpf.tools/E.18.1:5.1)). When the decision needs both, apply [§4.6](https://fpf.tools/E.18.1:4.6) to the connection too.
+Use the appropriate subject method to obtain the result. State what the agent can now establish or do with it. A calculation can settle one comparison while leaving the original decision dependent on another ([§5.1](https://fpf.tools/E.18.1:5.1)). When the conclusion or decision needs both, apply [§4.6](https://fpf.tools/E.18.1:4.6) to the connection too.
 
 #### E.18.1:4.3 - Direct-relation distinctions that change the branch
 
@@ -290,12 +290,12 @@ A wider P2W carry-through slice remains current only while a named downstream re
 
 #### E.18.1:4.5 - Return and refresh rule
 
-Trace the changed premise to every answer or suspension that relied on it and on through the decisions they supported together. An unchanged number can lose its warrant. A new rule can resolve a question previously left open. For historical replay use the rule and evidence of that time. For a present decision check the rule now in force and the grounds now available. Stop tracing a branch when the change can no longer affect its use. If a trial changes, which earlier observations still answer the revised question? Reinterpret them where their conditions and precision allow. Obtain a new observation where needed for the present choice. A new trial alone leaves what happened on an earlier run open.
+Trace the changed premise to every answer or suspension that relied on it and on through any conclusions or decisions they supported together. An unchanged number can lose its warrant. A new rule can resolve a question previously left open. For historical replay use the rule and evidence of that time. For a present use check the rule now in force and the grounds now available. Stop tracing a branch when the change can no longer affect its use. If a trial changes, which earlier observations still answer the revised question? Reinterpret them where their conditions and precision allow. Obtain a new observation where needed for the current question. A new trial alone leaves what happened on an earlier run open.
 
 | What changed | First return | Affected uses |
 |---|---|---|
-| A measurement, unit, reference plane, normalization, comparator, selected set or criterion | Reassess the result for the identified subject under the relevant conditions. | All decisions that depend on the affected result or its grounds. |
-| A source publication, its use or its currency | Check what the source now supports for this use. | Revisit every answer or suspension whose grounds may change, including when the source now supplies missing information. Follow the consequences through dependent decisions. |
+| A measurement, unit, reference plane, normalization, comparator, selected set or criterion | Reassess the result for the identified subject under the relevant conditions. | Every conclusion, suspension or decision that depends on the affected result or its grounds. |
+| A source publication, its use or its currency | Check what the source now supports for this use. | Revisit every answer or suspension whose grounds may change, including when the source now supplies missing information. Follow the consequences through dependent conclusions and decisions. |
 | A result artifact, telemetry line, acceptance label, done-state, or similar record | First state the relation that the record is claimed to report; the record's appearance alone is not a changed world fact. | Revisit conclusions and suspensions the record may affect, including confidence in the result. |
 | The accepted ProblemCard claim itself | Amend or replace the problem-side result under its direct problem pattern. | The answers, suspensions and further choices the changed distinction can affect. |
 
@@ -308,7 +308,7 @@ Ask in one sentence what remains to be established, about which participants and
 | What you can truthfully state | Do next | Close this P2W move with |
 |---|---|---|
 | One relation-specific question and its participants. | Reuse an adequate answer. If needed, locate the relevant guidance in Relations and obtain the missing contribution. | The answer under the accepted problem distinction, or a reason it remains open. |
-| Two or more relation-specific questions. | Obtain each answer under its own rule. If the decision depends on several answers together, check their participants, conditions and the relation by which they support that decision. | The separate results and the conclusion they warrant together, or the particular connection still open. |
+| Two or more relation-specific questions. | Obtain each answer under its own rule. If the result depends on several answers together, check their participants, conditions and the relation by which they support that result. | The separate results and the conclusion they warrant together, or the particular connection still open. |
 | Only a cue such as `result`, `approved`, `ready`, a diagram arrow, or a familiar noun. | State the stronger claim the cue seems to suggest. If its relation and participants still cannot be named, preserve the cue and stop. | The cue plus the unanswered relation-specific question; no guessed answer. |
 | The cited pattern returns a lower-use result or blocker. | Keep that result intact. | The returned stop or bounded continuation, not a P2W substitute. |
 | A premise changes or missing grounds become available. | Follow §4.5. | What still holds, what needs new grounds and which decisions to revisit. |

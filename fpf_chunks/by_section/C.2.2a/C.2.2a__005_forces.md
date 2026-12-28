@@ -6,12 +6,12 @@ section_id: "C.2.2a:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__005_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:3 — Forces"
-line_start: 58881
-line_end: 58889
+line_start: 59827
+line_end: 59835
 dependencies:
   - "A.16"
   - "A.16.0"

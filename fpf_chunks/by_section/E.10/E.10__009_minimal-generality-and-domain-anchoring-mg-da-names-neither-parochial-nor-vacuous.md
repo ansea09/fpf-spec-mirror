@@ -6,12 +6,12 @@ section_id: "E.10:7"
 section_title: "Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__009_minimal-generality-and-domain-anchoring-mg-da-names-neither-parochial-nor-vacuous.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:7 — Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
-line_start: 122643
-line_end: 122771
+line_start: 123593
+line_end: 123721
 dependencies:
   - "A.10"
   - "A.15"
@@ -185,5 +185,5 @@ Do **not** mint *ETLService* at kernel level. Recover the ETL claim first: the w
 
 **RSCR‑LEX‑E02 (Metaphor hygiene).** If a metaphor is used, show the pattern that defines it; otherwise rename.
 
-**RSCR‑LEX‑E03 (Strategy token minting).** Reject new Kernel tokens named **Strategy** or **Policy** as kinds. Recover the subject first: use a **lens**, **flow**, or **composition** inside **G.5** when that is the construction, or use a subject-specific **…Description** or **…Spec** under the exact project profile and effective scheme when that construction's admission gate passes. (Prevents kernel overloading; aligns with C.22 “no minted Strategy head”.)
+**RSCR‑LEX‑E03 (Strategy token minting).** Reject new Kernel tokens named **Strategy** or **Policy** as kinds. Recover the subject first: use a **lens**, **flow**, or **composition** inside **G.5** when that is the construction, or use a subject-specific **…Description** or **…Spec** under the exact project profile and effective scheme when that construction's admission gate passes. For a selection strategy recover the actual selector and policy (C.22 §7).
 

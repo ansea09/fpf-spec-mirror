@@ -6,12 +6,12 @@ section_id: "B.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:4 — Solution"
-line_start: 49233
-line_end: 49283
+line_start: 50177
+line_end: 50227
 dependencies:
   - "A.10"
   - "A.15"
@@ -76,7 +76,7 @@ Who diagnosed the failure, chose the revision and put it to work? To test the te
 
 Work back to the time and means needed by the remaining contributions. If even their least joint demand exceeds the available capacity in a required interval, that arrangement fails. A total below capacity may still hide a conflict. Show how the contributions fit the actual windows, dependencies and commitments ([B.1.6](https://fpf.tools/B.1.6)). If future requests determine what can be shared, find a preparation possible before those requests are known that will support one rule for responding to all allowed combinations on the information available at each decision ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Report incompatible demands as soon as the proposals reveal them, while the participants can still change what they promise.
 
-If a different allocation or better coordination lets the same holder meet the requirement within its identity rule, finish the comparison here. Better measurement, a clearer account of the flow or a new MethodDescription may leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. For a promise without that help, [go back to the first contribution that would be missing](https://fpf.tools/C.46:4.2).
+If a different allocation or better coordination lets the same holder meet the requirement within its identity rule, that can settle whether the same holder could do the job. To establish what happened, recover who actually supplied each required contribution and check continuity under that rule (B.2 §4.2). Better measurement, a clearer account of the flow or a new MethodDescription may leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. For a promise without that help, [go back to the first contribution that would be missing](https://fpf.tools/C.46:4.2).
 
 #### B.2.4:4.4 - When B.2.4 Requires B.2
 

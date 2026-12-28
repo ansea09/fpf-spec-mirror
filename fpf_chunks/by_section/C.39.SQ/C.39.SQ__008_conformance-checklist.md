@@ -6,12 +6,12 @@ section_id: "C.39.SQ:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:7 — Conformance Checklist"
-line_start: 98248
-line_end: 98255
+line_start: 99198
+line_end: 99205
 dependencies:
   - "A.19.ECS"
   - "C.16"

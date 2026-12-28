@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.7.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
-line_start: 113529
-line_end: 113769
+line_start: 114479
+line_end: 114719
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -36,7 +36,7 @@ Use this when you can say what someone is owed, yet the very way they would obta
 
 As a service designer, work back from what each person must actually receive. Change the service, the way to challenge it or both. You may be able to deliver the same benefit without anyone having to report a loss. You may find two promises you cannot keep together with the people, time and powers available.
 
-If an agreed arrangement already works, use it. To decide whether to pursue the end or take part, start with [D.6](https://fpf.tools/D.6:4). To compare responses to a conflict, including a proposed change to the service, use [D.4](https://fpf.tools/D.4:2.1). You can start here even when everyone agrees on what to protect.
+Reuse a working arrangement where it meets the present terms. If you owe a comparison or test, check it against that request. To decide whether to pursue the end or take part, start with [D.6](https://fpf.tools/D.6:4). To compare responses to a conflict, including a proposed change to the service, use [D.4](https://fpf.tools/D.4:2.1). You can start here even when everyone agrees on what to protect.
 
 ### D.7:2 - Problem
 
@@ -97,7 +97,7 @@ Test what happens to anyone who never reaches this step. Find another way in or 
 
 #### D.7:4.3 - What would the first approach tell someone?
 
-**What would change hands?** Compare the original service with the proposed protection. At each transfer, in what capacity is each party acting? Who sends what information about whom to whom? On what condition may it pass, and what may the recipient do with it? Is anyone’s consent necessary? Would it suffice for each use or further transfer? Compare both arrangements with the terms justified for this activity. A change of role or terms can change what is permitted even if the same people exchange the same words. If the terms are disputed, [return them to the parties](https://fpf.tools/D.4:2.1).
+**What would change hands?** Compare the original service with the proposed protection. At each transfer, in what capacity is each party acting? Who sends what information about whom to whom? On what condition may it pass, and what may the recipient do with it? Is anyone’s consent necessary? Would it suffice for each use or further transfer? Compare both arrangements with the terms justified for this activity. A change of role or terms can change what is permitted even if the same people exchange the same words. [What does someone who has left the role still know?](https://fpf.tools/CONF.2:4.3) If the terms are disputed, [return them to the parties](https://fpf.tools/D.4:2.1).
 
 Before asking anyone for evidence, name the people who would learn that the request had been made. Who could find out what about whom, through which part of the work and on what terms? Include what an observer already knows about the service and the rule for making contact. A request addressed only to people who suffered a particular loss can identify them even if its wording says nothing about the loss. [Follow a first contact through to delivery](https://fpf.tools/D.7:5.1).
 
@@ -137,7 +137,7 @@ The people entitled to take up an offer may be fewer than those who have to rece
 
 **What must the decision maker be able to tell apart?** For each situation still possible, find the actions that could still secure the result in time and respect the protections in force. Group situations by what this participant can tell when the decision falls due. If no report has arrived, include both the situations in which none was sent and those in which it is still on its way, whenever both are possible. Look for one action that works throughout each group. Without such an action, no rule based on that information can guarantee the result: the rule must give the same answer throughout a group and every answer would fail somewhere. Where an action works throughout, choosing it requires no further distinction within the group. Check separately any right to know, choose or object.
 
-Suppose the terms require two situations to look alike to this participant at the time of choice. Join them and follow chains of such requirements. The same view at each link means the same view throughout. If this participant must decide on that view, find one action they can choose across the whole set. Checking each pair can give a different action for each pair. [Try changing who receives the reason](https://fpf.tools/D.4:4.1).
+Suppose the terms require two situations to look alike to this participant at the time of choice. Join them and follow chains of such requirements. Check that what the participant can already see respects each requirement. The same view at each link means the same view throughout. If this participant must decide on that view, find one action they can choose across the whole set. Checking each pair can give a different action for each pair. [Try changing who receives the reason](https://fpf.tools/D.4:4.1).
 
 **Could another person make the decision?** A service provider may be entitled to know something that must stay private from an observer. Given what the observer already knows, what could they learn over the whole period of protection? Include visible preparations even if nobody asks for help. Who does the work? What could the observer learn from a delay, from the outcome itself or from what they see afterwards? Different ways of providing the service can look alike. Even the same action can reveal the difference if its effects are visible.
 
@@ -202,7 +202,7 @@ Could the workplace give everyone a paid hour for personal business on the exist
 
 A dispatcher allowed to know the pair learns it in time to give each assistant a different slot. Two suffice. Without dispatch or consultation, suppose each assistant must choose a slot knowing only whether they must call, before seeing any other assignment or call. Each therefore needs one assignment whenever called upon. Any two assignments conflict by §4.3, so no two can share a slot even though all three calls will never be needed together. Giving each assistant a different slot works.
 
-Now suppose the two possible pairings must look alike to each assistant who has to call. Each sees their own time and nothing about the other call. Even a private instruction could give away the partner: a different time for each pairing would distinguish the two. Under the fixed rule in §4.5 the dispatcher must give each assistant the same slot with either partner. Again all three assignments must differ. Keeping those three times fixed protects the pairing if nothing else reveals it. Before paying for a dispatcher, whose knowledge would the change actually let us use?
+Now suppose the two possible pairings must look alike to each assistant who has to call. Each sees their own time and nothing about the other call. Even a private instruction could give away the partner: a different time for each pairing would distinguish the two. Under the fixed rule in §4.5 the dispatcher must give each assistant the same slot with either partner. Again all three assignments must differ. With those three times fixed, neither caller can tell from their own slot who the other caller is. The assistant with no call can still identify the pair if they know exactly two must call. Before paying for a dispatcher, whose knowledge would the change actually let us use?
 
 #### D.7:5.2 - Episteme: which recommendation can the committee publish?
 
@@ -228,18 +228,18 @@ The people who made it as far as an appeal are often the easiest to consult. Loo
 
 ### D.7:8 - Common Anti-Patterns and How to Avoid Them
 
-| Temptation | What it misses | What to try |
+| Proposed protection | What it can miss | What to try |
 |---|---|---|
-| Give everyone on the list the right to appeal. | Some losses occur before entry. | Keep evidence from before selection and compare it with the resulting list (§4.2). |
-| Ask only the people who need help. | The invitation itself may identify them. | Work out whom else to invite or change the channel (§4.3). |
-| Have a trusted colleague take the decision. | The roster can still reveal it. | Compare what others will see after each permissible act (§4.4). |
-| Find a way to protect each person. | The ways may demand incompatible actions by the same worker. | Try to deliver the protections together (§4.5). |
+| Would a right of appeal for everyone on the list suffice? | Someone may have been missed before entry. | Where permitted, compare independent evidence from before selection with the resulting list. Who could be missing from both? Could you protect them before selection (§4.2)? |
+| Should we ask only the people who need help? | The invitation itself may identify them. | Check what the invitation would reveal. If necessary, consider other permitted recipients or a different channel (§4.3). |
+| If a trusted colleague decides, could the outcome still reveal a protected fact? | Even a change to the roster can give it away. | Compare what others will see after each permissible act (§4.4). |
+| Is it enough to find a way to protect each person separately? | The ways may demand incompatible actions by the same worker. | Try to deliver the protections together (§4.5). |
 
 ### D.7:9 - Consequences
 
 The result can be a change to ordinary service, a remedy available on request, an independent check or a reason to renegotiate the promise. A standing provision can save someone the cost of asking and make the service more expensive even on days when nothing goes wrong. Compare these costs with a narrower change that would also work.
 
-For a single design, stop with one justified arrangement and its conditions of use. A single unavoidable disclosure can rule out a proposal. Look for such a conflict in the design before listing every possible course of work. Excluding every alternative can be much more expensive. State which choices and circumstances your conclusion covers.
+If asked for one workable design, give one justified arrangement and its conditions of use. A single unavoidable disclosure can rule out a proposal. Look for such a conflict in the design before listing every possible course of work. Excluding every alternative can be much more expensive. State which choices and circumstances your conclusion covers.
 
 ### D.7:10 - Architectural Rationale
 

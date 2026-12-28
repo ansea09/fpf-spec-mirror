@@ -6,12 +6,12 @@ section_id: "C.22:5"
 section_title: "Solution — Problem CHR, TaskSignature, and assignment relation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__007_solution-problem-chr-tasksignature-and-assignment-relation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:5 — Solution — Problem CHR, TaskSignature, and assignment relation"
-line_start: 69931
-line_end: 70144
+line_start: 70877
+line_end: 71090
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -32,13 +32,13 @@ keywords:
 
 ### C.22:5 - Solution — Problem CHR, `TaskSignature`, and assignment relation
 
-**Local TaskSignature mantra.** *Stabilize the problem; name the receiving selection question and task kind; keep only traits that can change eligibility, acceptance, or selection; type each live trait; preserve unknowns, scope, and any basis or currentness relation the use relies on; declare the TaskSignature, assign it to the problem-side episteme for that use, and stop before selecting a method.*
+**Local TaskSignature mantra.** *Stabilize the problem; name the receiving selection question and task kind; keep the traits needed for eligibility, acceptance, comparison, selection or the required grounds; type each live trait; preserve unknowns, scope, and any basis or currentness relation the use relies on; declare the TaskSignature, assign it to the problem-side episteme for that use, and stop before selecting a method.*
 
 Apply that formula as follows:
 
 1. Confirm that the problem-side representation is stable enough for selector-facing use; otherwise use `C.22.2`.
 2. Name the work for which a method is needed and the decision that will use its description. Use the kind of that work as `TaskKind`. When the practitioner needs a method for making a comparison, the comparison itself is the work to type. Identify the particular target or task family when the receiving decision depends on it.
-3. Read the eligibility conditions, acceptance clauses or comparison criteria of the receiving use. For each condition, identify the task-side fact or characteristic whose value the condition consumes, and recover it from the problem-side account or its source. Include that trait and its interpretation; leave unrelated optional extensions absent. If two feasible tasks fit the same description but require different eligibility or acceptance decisions, identify the characteristic that accounts for the difference. When a method must be chosen before work starts, establish what the chooser can learn by then. A supported conditional choice or a declared rule for an unknown value can suffice. Keep an unresolved interpretation visible.
+3. Read the eligibility conditions, acceptance clauses or comparison criteria of the receiving use. Include the grounds the recipient must provide. For each condition, identify the task-side fact or characteristic whose value the condition consumes, and recover it from the problem-side account or its source. Include that trait and its interpretation; leave unrelated optional extensions absent. If two feasible tasks fit the same description but require different eligibility or acceptance decisions, identify the characteristic that accounts for the difference. When a method must be chosen before work starts, establish what the chooser can learn by then. A supported conditional choice or a declared rule for an unknown value can suffice. Keep an unresolved interpretation visible.
 4. Identify each live Characteristic and Scale, its Unit and polarity when applicable, and the admitted comparison relation. Declare ReferencePlane when interpretation or the receiving comparison contract requires it. Apply these conditions before aggregation or comparison.
 5. Use `unknown` only when the value rule admits it and the receiving policy interprets it. Otherwise identify the missing value and leave dependent completion open. Include or reference the exact scope, evidence relation, freshness or edition condition on which later use relies. When cross-semantic reuse is current, resolve the two local senses and test the F.9 Bridge separately; a shared label, scheme, or plane does not establish it.
 6. Check that the remaining declaration is sufficient and remove dispensable positions (§5.2). Pass later eligibility and acceptance claims to `C.23` and `G.4`, and method-family selection to `G.5`; do not put their outcomes back into the signature as if they were problem traits.
@@ -47,7 +47,7 @@ Apply that formula as follows:
 
 Close the C.22 use positively when the direct TaskSignature fields, Vocabulary, Laws, and Applicability are complete and the assignment obtains under C.22:5.2. Its assertion identifies the exact problem-side episteme, TaskSignature, receiving-use episteme, effective ReferenceScheme, ClaimScope, and current qualification conditions.
 
-Each live characteristic has its Scale, applicable Unit and polarity, required ReferencePlane, admitted comparison relation, and value or admitted `unknown`; every relied-on evidence, freshness or edition relation is named. When cross-semantic reuse is current, its exact local senses, obtaining F.9 Bridge, and separate bounded-use claim are recoverable.
+Each live characteristic has its Scale, applicable Unit and polarity, required ReferencePlane, admitted comparison relation, and value or admitted `unknown`; every relied-on evidence, freshness or edition relation is named. When cross-semantic reuse is current, its exact local senses, obtaining F.9 Bridge, and separate bounded-use claim are recoverable. Rely on the correspondence only for a use with an affirmative claim and adequate current support (§5.3).
 
 A downstream selector can now consume the assigned signature without guessing, but no eligibility verdict, acceptance result, method recommendation, selector outcome, WorkPlan, or dated Work is claimed.
 
@@ -81,10 +81,10 @@ If no selector-facing receiving use needs a TaskSignature, finish without creati
 * **Evidence and assurance (conditional).** Cite the direct evidence-use, provenance or subject relation that supports the receiving claim. Use **A.2.4** when an episteme's evidence-use or status-use relation needs classification, and **A.10** when evidence, provenance or bounded reliance needs a replayable account. State source edition, currentness, or freshness only to the degree that reliance requires.
 
   Open **B.3** only for a named assurance claim about an exact target claim and receiving use, including when a material-reliance rule requires it, and use only the assurance lanes and fold that its declared policy requires. A TaskSignature by itself requires neither all TA/VA/LA lanes nor a Gamma-fold.
-* `ScopeSlice(G)` — the A.2.6 **`U.ClaimScope` value** that bounds this declaration's claims about **`EntityOfConcernRef`** (discipline governance in **CG‑Spec**; Domain is a catalog mark only).
+* `ScopeSlice(G)` — the A.2.6 **`U.ClaimScope` value** that bounds this declaration's claims about the target identified by **`EntityOfConcernRef`** (discipline governance in **CG‑Spec**; Domain is a catalog mark only).
 * `SizeAndConditionProfile` — size and condition proxies (**n, m, kappa, sparsity**) with units declared where applicable; a unit mismatch makes the current comparison unsupported until the direct acceptance or selector policy supplies its governed result.
 * **`Freshness` (conditional)** — the validity window for a descriptor only when the receiving use relies on its currentness.
-* `Missingness` — **MCAR, MAR, or MNAR** (or mapped equivalents) per **CHR.Missingness**; Acceptance and flow use preserve the declared missingness semantics.
+* `Missingness` — identify what can be missing and how the receiving rules treat it (G.3 §4.3). Where a model of missing data matters, state and support the assumed mechanism, such as MCAR, MAR or MNAR. An unknown value alone establishes none of these.
 * `KindSet` — selected C.3 `U.Kind` values for the entities addressed by the TaskKind; separates **EntityOfConcern kind** from **Scope (USM)**.
 
 **QD and Illumination extensions (normative; ties to C.18 and C.19).**
@@ -100,7 +100,7 @@ Select these fields from the receiving use. A QD search constructs and maintains
 * **`PortfolioMode`** — resolve its values and default under G.5 `CC-G5.23`. `Archive` preserves exploration evidence. It neither activates a QD search nor names the emitted selector result; G.5:4.4e distinguishes retention, source set and outcome.
 * **`Budgeting`** — evaluation, time, and batch **budgets**, including **E/E‑LOG exploration budget** id; units declared (CG‑Spec).
 * **`TelemetryHooks`** — `PathSliceId` only when an E.18 path-slice reference is current, plus **decay and refresh policy ids**, **edition counters**, descriptor-map updates, and **policy-id** updates upon illumination gains.
-* **`GeneratorIntent`** (OEE) — optional intent to use a registered **`GeneratorFamily`** (G.5), with pointers to **`EnvironmentValidityRegion`**, **`TransferRulesRef`**, and **coverage and regret** reporting expectations.
+* **`GeneratorIntent`** (OEE) — required for open-ended generation (§5.7). Identify the intent to use a registered **`GeneratorFamily`** (G.5), with pointers to **`EnvironmentValidityRegion`**, **`TransferRulesRef`**, and **coverage and regret** reporting expectations.
 
 **Admissibility.** Before any numeric comparison or aggregation, establish CSLC admissibility for Scale and the applicable Unit and polarity, and cite **CG-Spec.Characteristics**. Record **ReferencePlane** when its interpretation or the receiving contract requires it. Preserve `unknown` for the downstream policy; do not coerce it to `0` or `false`, and do not invent a C.22-local disposition.
 
@@ -111,7 +111,7 @@ Select these fields from the receiving use. A QD search constructs and maintains
 ```text
 TaskSignature <: U.Signature
 
-EntityOfConcernRef = exact task or work target declared for the named receiving use
+EntityOfConcernRef = reference to the exact task or work target declared for the named receiving use
 effectiveReferenceScheme = exact scheme in which TaskKind, TaskFamilyRef?, KindSet, and characteristic values are interpreted
 SubjectKind = TaskKind, one exact C.3 U.Kind value
 RangedValueKind = U.Entity
@@ -128,7 +128,7 @@ Vocabulary:
   optional QD, OEE, archive, generator, parity, budget, telemetry, and specialization vocabulary only when current
 
 Laws:
-  include only positions that can change eligibility, acceptance, or selection for the declared use
+  include only positions that are needed for eligibility, acceptance, comparison, selection or their required grounds for the declared use
   preserve admitted unknown and distinguish it from absent non-current vocabulary
   apply CHR scale, unit, polarity, ReferencePlane, and comparison legality before aggregation
   keep acceptance verdicts, selector outcomes, selected methods, plans, Work, and performed results outside the signature
@@ -138,7 +138,7 @@ Applicability:
   exact U.ClaimScope and any required A.2.6 membership
   declared qualification or use window when current
   qualification, freshness, edition, and evidence-use conditions on which use relies
-  exact F.17 local senses, an obtaining F.9 Bridge, and a separate bounded-use claim only when cross-semantic reuse is current
+  exact F.17 local senses, an obtaining F.9 Bridge, and a separately supported affirmative bounded-use claim for any cross-semantic reuse relied on
 ```
 
 The field families in C.22:5.1 are projections of Vocabulary and Applicability. They are not extra conceptual rows and do not redefine A.6.0.
@@ -156,7 +156,7 @@ The relation obtains while that exact TaskSignature is adopted as the task-typin
 
 One occurrence is identified by the three participants plus its maximal continuous actual assignment extent. A participant change yields another occurrence; actual withdrawal and later readoption yield distinct occurrences even when the same three participants return.
 
-**TaskSignature identity and publication.** The tuple `<declaration content, EntityOfConcernRef, effectiveReferenceScheme>` determines TaskSignature episteme identity under A.6.0 and C.2.1. `SignatureId` and edition designate and track that episteme. A semantic change to direct declaration fields, Vocabulary, Laws, Applicability, the exact target, or the effective scheme identifies another episteme. Admit it as a TaskSignature only if it satisfies A.6.0; relate it as a revised signature edition only when C.2.1:4.5's source-use and continuation conditions obtain.
+**TaskSignature identity and publication.** Resolve `EntityOfConcernRef` to its target. The tuple `<declaration content, EntityOfConcern, effectiveReferenceScheme>` determines TaskSignature episteme identity under A.6.0 and C.2.1. `SignatureId` and edition designate and track that episteme. A semantic change to direct declaration fields, Vocabulary, Laws, Applicability, the exact target, or the effective scheme identifies another episteme. Admit it as a TaskSignature only if it satisfies A.6.0; relate it as a revised signature edition only when C.2.1:4.5's source-use and continuation conditions obtain.
 
 Two E.17 publications, database rows, cards, or files may present the same edition when they resolve to the same tuple and add no new claim. A `ProblemProfile` may cite the signature and assignment or include the declaration content. Test TaskSignature membership and C.2.1 identity from that content; the assignment relation remains separate.
 
@@ -179,13 +179,13 @@ Values are CHR-typed and tied to the exact measurement, evidence-use, source-use
 
 Stop relying on the assignment for the current use when its problem-side episteme, TaskSignature, receiving-use episteme, scheme, scope or qualification conditions cannot be recovered. Actual withdrawal of adoption or failure of an obtaining condition ends the occurrence under §5.2; missing access to its account does not by itself rewrite the assignment history. The TaskSignature may remain valid for another assignment. Use C.22.2 only when the problem-side representation itself is no longer stable enough.
 
-Identify the resulting episteme and apply C.22:5.2's signature-membership and edition-continuity checks when a direct declaration field, Vocabulary, Law, Applicability claim, `EntityOfConcernRef`, or effective reference scheme changes. Lower or remove one vocabulary position when its filler kind, scale, unit, polarity, reference plane, direct basis relation, or subject pattern cannot support the claimed use. Preserve `unknown` only when the position remains live and admitted. Split any selected method, selector outcome, acceptance result, plan, or Work occurrence into its subject pattern.
+Identify the resulting episteme and apply C.22:5.2's signature-membership and edition-continuity checks when a direct declaration field, Vocabulary, Law, Applicability claim, `EntityOfConcernRef`, or effective reference scheme changes. If a position’s kind, scale, unit, polarity, reference plane or grounds fail, recheck sufficiency (§5.2). Remove it only if dispensable. Otherwise repair the gap, justify a narrower use or leave the dependent answer open. Preserve `unknown` only when the position remains live and admitted. Split any selected method, selector outcome, acceptance result, plan, or Work occurrence into its subject pattern.
 
 On a change, revisit any downstream result whose grounds could change, including reliance on an earlier exclusion or on the sufficiency of the remaining traits. Can the tasks with the same description still be served together under §5.2? A new method can make a previously omitted distinction matter. The downstream pattern repairs its own result. Earlier Work and the history of the Problem retain their own grounds.
 
 ##### C.22:5.2b - Evolution and currentness boundaries
 
-Use C.22 to revise the smallest affected identity or declaration-content component; identify the resulting episteme and claim a new TaskSignature edition only under the identity, membership, and continuity conditions in C.22:5.2. A changed problem formulation requires C.22.2 before a replacement assignment is made.
+Use C.22 to revise the smallest affected identity or declaration-content component; identify the resulting episteme and claim a new TaskSignature edition only under the identity, membership, and continuity conditions in C.22:5.2. If the change reopens the problem formulation, use C.22.2 before making a replacement assignment.
 
 - `G.11` governs relied-on source edition, freshness, decay, telemetry, and currentness relations; its result may trigger signature review but does not rewrite the signature by itself.
 - `C.18` and `C.19` govern archive, front, lineage, and live-pool evolution.
@@ -203,9 +203,9 @@ A specialization claim identifies the holder, dyad, team, or scoped portfolio, t
 
 Low-human-overlap or newly discovered task families remain admissible when those task-family or signature references are explicit by value.
 
-When a low-human-overlap comparison matters to the receiving use, identify the target task family and a bounded reference set of documented human practice. Define the task correspondence through the inputs, objectives, constraints and conditions relevant to that use. State the direction, weighting or coverage rule and the local threshold meant by "low". These choices make the comparison reproducible; an ordinary task-family declaration needs no such comparison. For coverage by matches, divide the weight of matched target classes by total target weight. Use nonnegative weights with a positive total. Add the weight of unresolved classes to the numerator for an upper bound. To establish coverage strictly below a threshold, even the greatest feasible coverage must fall below it. If the bounds straddle the threshold, seek the missing matches or restrictions on their joint occurrence.
+When a low-human-overlap comparison matters to the receiving use, identify the target task family and a bounded reference set of documented human practice. Define the task correspondence through the inputs, objectives, constraints and conditions relevant to that use. State the direction, weighting or coverage rule and the local threshold meant by "low". These choices make the comparison reproducible; an ordinary task-family declaration needs no such comparison. For coverage by matches, divide the weight of matched target classes by total target weight. Use nonnegative weights with a finite positive total. Add the weight of unresolved classes to the numerator for an upper bound. Check that at least one pattern of matches fits the evidence. To establish coverage strictly below a threshold, rule out every pattern reaching it. If the bounds leave both answers open, check which combinations can occur or report what remains unknown.
 
-For example, suppose one of five equally weighted target task classes has a match in a completely examined finite reference set. Directional coverage is 1/5, below a declared threshold of 1/4. If one class is matched, two are known not to match and two remain unclassified, possible coverage instead ranges from 1/5 to 3/5, so that evidence cannot settle the same low-coverage claim. The result concerns this reference set and task correspondence. Task admissibility and the holder's specialization retain their own tests.
+For example, suppose one of five equally weighted target task classes has a match in a completely examined finite reference set. Directional coverage is 1/5, below a declared threshold of 1/4. If one class is matched, two are known not to match and two remain unclassified with every combination of matches for those two still possible, coverage instead ranges from 1/5 to 3/5, so that evidence cannot settle the same low-coverage claim. The result concerns this reference set and task correspondence. Task admissibility and the holder's specialization retain their own tests.
 #### C.22:5.3 - Provenance, schemes, and planes
 
 Record the effective reference scheme, `U.ClaimScope`, and any `ReferencePlane` needed to interpret a relied-on value. A difference in scheme or plane opens a comparison question; it does not by itself establish a Bridge, forbid use, or impose a penalty.
@@ -214,7 +214,7 @@ For cross-semantic reuse, recover the two exact F.17 local senses and test the d
 
 Keep the grounds required for that bounded use, and open A.10 when its evidence, provenance or reliance needs a replayable account.
 
-Open B.3 only for a named assurance claim about an exact target claim and bounded use, including when a material-reliance rule requires it; only that B.3 result may use edge-scoped `CL` and the policy it declares. An optional local F.9 `CL` note is evidence shorthand, not a use threshold or automatic penalty.
+Use B.3 for a named assurance claim about an exact target claim and bounded use, including when a material-reliance rule requires it. Apply any assurance adjustment under its declared model and policy. F.9 sets no use threshold. Its optional `CL` note summarizes evidence for a correspondence. Check any additional minimum under the receiving policy for this use (G.7 §4.2.1). Meeting that minimum alone establishes neither suitability nor permission.
 
 A card, gate check, reusable package, or publication is required only when its own receiving pattern independently needs it. The assignment receives no generic setting participant, and a domain, organization, location label, or shared carrier supplies none of these relations.
 

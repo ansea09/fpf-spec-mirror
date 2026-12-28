@@ -6,12 +6,12 @@ section_id: "A.6.RSIR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIR/A.6.RSIR__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.RSIR — Relation, Signature, Interface, Role, and Slot Precision Restoration"
   - "A.6.RSIR:4 — Solution"
-line_start: 25237
-line_end: 25323
+line_start: 25987
+line_end: 26073
 dependencies:
   - "A.10"
   - "A.15"
@@ -76,7 +76,7 @@ Use Tech `position` for a place in a selected representation, such as a tuple co
 
 | Recovered object or claim kind | Apply this rule or pattern family | RSIR boundary |
 |---|---|---|
-| direct relation wording | `A.6.P` for recovery, then the rule that defines or tests the direct relation; use `A.6.REL` only when a receiving claim needs explicit occurrence identity or reference | RSIR stops when that direct rule is selected. An ordinary readable assertion may stop before explicit occurrence individuation or identifier assignment. |
+| direct relation wording | `A.6.P` for recovery, then the rule that defines or tests the direct relation. Use `A.6.REL` §4.2 for a count, bound or reference to a particular occurrence | RSIR stops when that direct rule is selected. An ordinary readable assertion may stop before explicit occurrence individuation or identifier assignment. |
 | direct relation-participant meaning or actual participant | the direct relation pattern, with `A.6.5` when a receiving use needs a reusable typed declaration | For a proposed rule, state who or what would qualify under each meaning and the condition connecting them. Where an act counts by authority, identify whose authority it requires and what it covers. For an occurrence claim, establish the participant facts needed under the rule. A status that only an authorized signer could confer may establish acceptance. Identifying which authorized signer acted requires evidence of its identity. If the rule requires a particular person’s signature, establish that person’s act. A `SlotSpec` belongs to a declaration and a representation position belongs to an expression. |
 | reusable relation-declaration slot, field, parameter, argument, or endpoint | `A.6.5` for one complete `SlotSpec` inside one `RelationSignature`, with `A.6.0` for the containing signature | The `SlotKind` is declaration-local and corresponds to one already recovered participant meaning; the declaration does not make the relation obtain. |
 | assertion- or description-side participant designation | `C.2.1` for episteme identity and content; the direct assertion, evaluation, evidence-use, or description family for predicate, polarity, and use; `A.6.5` only when a compatible current `SlotSpec` types the designation | An ordinary assertion may name actual participants directly. A typed designation remains episteme content, distinct from the participant. Its presence alone does not establish obtaining; assess any asserted claim and grounds under the direct rule. |
@@ -97,7 +97,7 @@ Use Tech `position` for a place in a selected representation, such as a tuple co
 | affordance or action invitation | `A.6.A` | Do not rename affordance as role, interface, or capability until its predicate and current subject assertion establish that value. |
 | method, method description, work plan, or dated work | `A.3.1`, `A.3.2`, `A.15`, `A.15.1`, `A.15.2` | Method, description, plan, and work are distinct even when source wording says process. |
 | function or functional wording | `A.6.F` | Function-like wording can point to several patterns; `A.6.F` governs that recovery. |
-| concern, interest, viewpoint, problem, or characteristic-space selection | `A.7` for EntityOfConcern and description distinction; `C.22` or `C.22.2` for problem-card claims; `E.17.0` or `E.17.2` for viewpoint or view claims; `F.4` or `F.18` for system-role-kind-description or naming cases; `A.19` or `E.21` for characteristic-space cases | Do not mint generic `U.Concern` or `U.Interest` by wording alone. |
+| concern, interest, viewpoint, problem, or characteristic-space selection | `A.7` for EntityOfConcern and description distinction; `C.22.2` for problem-card claims, `C.22` for task typing and signature assignment; `E.17.0` or `E.17.2` for viewpoint or view claims; `F.4` or `F.18` for system-role-kind-description or naming cases; `A.19` or `E.21` for characteristic-space cases | Do not mint generic `U.Concern` or `U.Interest` by wording alone. |
 | publication, description, declarative representation, source wording | `C.2.1` for episteme identity and content; `E.24.PUB` for publication availability and occurrence identity; `E.17` for a needed reader-facing form; `C.2.P.DR`, `E.10` and `E.10.ARCH` for the remaining description or wording question | Do not let description or publication use displace the EntityOfConcern selected by the project concern. |
 
 ##### A.6.RSIR:4.2.1 - Relation-defined wording dispatch
@@ -107,7 +107,7 @@ When wording derives a qualification, status, or category from participation in 
 1. When explaining a rule, state the direct relation and what qualifies an entity to participate under the relevant meaning. For a claim about actual participation, apply the obtaining condition to the participant facts the question requires. Evidence that an authorized observer participated can suffice to establish participation. A claim about who that observer was requires identification. The participant retains its direct kind.
 2. If reusable typed declaration is current, use `A.6.5` for the corresponding `SlotSpec` inside one `RelationSignature`. Its `SlotKind` is declaration-local and neither is the participant nor makes the relation obtain.
 3. If an episteme asserts, evaluates, or describes the participation, `C.2.1` governs the episteme's identity and content, while the direct assertion, evaluation, evidence-use, or description family governs the predicate, polarity, or use relation. When a compatible `SlotSpec` is current, `A.6.5` governs the participant designation's `ValueKind` and `refMode` discipline; without reusable declaration, the assertion may designate the actual participants directly.
-4. If the receiving use needs a local classification or quantification over such actual participants, use `C.3` and `C.3.1` for the local `U.Kind`, membership rule, and extent rule. Neither the participant-meaning label nor the declaration-local `SlotKind` admits that kind.
+4. If the receiving use needs a local classification or quantification over such actual participants, use C.3.1 to recover the local kind and C.3.2 §§5–7 for the membership rule, candidate judgements and extension. Neither the participant-meaning label nor the declaration-local `SlotKind` admits that kind.
 5. If the source exposes a tuple component, argument, edge endpoint, schema field or another representation position, interpret it under the selected scheme and recover the correspondence needed by the claim. A displayed value can state a participant or binding claim; its presence alone does not establish that claim.
 
 For parameter, argument or result wording, ask what the recipient needs to identify. A declaration gives the A.6.1 argument or result meaning. To identify a value bound in actual use, recover the application and its binding. To interpret a position in a call or formula, recover its correspondence to the meaning or binding it represents. A declaration can be understood before an application takes place. Production, a produced entity, a result episteme, evidence and Work each retain their own conditions.

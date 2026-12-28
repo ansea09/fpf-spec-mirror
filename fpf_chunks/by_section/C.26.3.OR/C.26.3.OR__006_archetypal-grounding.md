@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:5 — Archetypal Grounding"
-line_start: 74566
-line_end: 74608
+line_start: 75516
+line_end: 75558
 dependencies:
   - "C.26.3"
   - "C.27.RTA"
@@ -29,7 +29,7 @@ keywords:
 
 **Which response can we afford to identify?** On another switch both routes are ready. Each fault needs its own two-channel route. Only a three-channel fallback works for both. There are three spares. A diagnostic holds one of them until rerouting finishes. If it distinguishes the faults reliably, the remaining two suffice. So would using the fallback without the check.
 
-Now either fault can leave the diagnostic silent. We can recognise silence by the decision time. The silent group requires three channels. By [§4.3](https://fpf.tools/C.26.3.OR:4.3) we may spend at most three minus three on a check that leaves those faults together. Skip it or verify that we can release its channel before rerouting, even on silence. In the latter case both uses can fit in time if rerouting can still finish. Recheck the transition, including the service while we wait.
+Now allow two cases for each fault, a correct indication and silence. Treat each combination of fault and diagnostic behaviour as one possible situation. We can recognise silence by the decision time. The silent group requires three channels. By [§4.3](https://fpf.tools/C.26.3.OR:4.3) we may spend at most three minus three on a check that leaves those faults together. Skip it or verify that we can release its channel before rerouting, even on silence. In the latter case both uses can fit in time if rerouting can still finish. Recheck the transition, including the service while we wait.
 
 #### C.26.3.OR:5.2 - Must the dispatcher know which line to use?
 
@@ -56,7 +56,7 @@ There are three hours to share across the two desks, and enough time at each des
 
 If both operators can wait for the agreed decision time and any call will have been heard by then, call for the two-channel fault. Agree to take the other route on silence. Three channels suffice and the three-channel fault requires them all. Calling for that fault instead would require four. [Counting the two messages](https://fpf.tools/C.32.LCA:4.4.1) gave us no way to choose between these agreements. Now suppose a call can go missing for either fault. The receiver cannot see the channel occupancy or any other trace of the attempt before choosing. Silence is then possible under either fault. More channels alone cannot settle which route to take ([§4.6](https://fpf.tools/C.26.3.OR:4.6)).
 
-**What can we still learn?** Keep the agreement to call for the two-channel fault, but that call can now be lost. Suppose a third fault requires a different warning on a separate line. It is always sent and always arrives in time when that fault occurs. No warning and no call rule out the third fault. They still leave the operator unable to choose a route for the other two. Under [§4.6](https://fpf.tools/C.26.3.OR:4.6) we need a further distinction or a response that can protect both routes until we learn more.
+**What can we still learn?** Keep the agreement to call for the two-channel fault, but that call can now be lost. Suppose a third fault requires a different warning on a separate line. It is always sent and always arrives in time when that fault occurs. If neither signal has arrived by the decision, the missing warning rules out the third fault. The missing call still leaves the operator unable to choose a route for the other two. Under [§4.6](https://fpf.tools/C.26.3.OR:4.6) we need a further distinction or a response that can protect both routes until we learn more.
 
 #### C.26.3.OR:5.5 - Can we use the label after the trial?
 

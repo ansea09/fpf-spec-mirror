@@ -6,12 +6,12 @@ section_id: "B.5.WN:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:5 — Archetypal Grounding"
-line_start: 51874
-line_end: 51961
+line_start: 52818
+line_end: 52905
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -82,7 +82,7 @@ This answers the purchase question. Suppose the customer also asks whether the m
 
 For the transfer question, the current manual distinguishes protocol v1, which requires manual receipt reconciliation, from v2, which permits idempotent resend after absence of a receipt has been confirmed. The installed protocol is unknown. The engineer can ask the authorized local service for that fact. The answer will determine which transfer rule applies. To recommend a change to the morning check, the engineer still needs grounds connecting the duplicates the analyst handles to that rule.
 
-A signed configuration report identifies v2. At the next permitted handover, the engineer applies the manual to that configuration. It requires confirmation that the relevant receipt is absent before the proposed resend. The configuration report settles which rule applies. Evidence of what produced the duplicate and which checks the receiving arrangement requires would bear on the separate proposal to reduce manual work. The recipient can rule out the faster-worker purchase for 08:45 while those questions remain open.
+Suppose the local service’s signed configuration report establishes that the installation in question uses v2 for this transfer. At the next permitted handover, the engineer applies the manual to that configuration. It requires confirmation that the relevant receipt is absent before the proposed resend. The configuration report settles which rule applies. Evidence of what produced the duplicate and which checks the receiving arrangement requires would bear on the separate proposal to reduce manual work. The recipient can rule out the faster-worker purchase for 08:45 while those questions remain open.
 
 In the bench study the practitioner could follow several attempts at the same job. Could the service do the same here (§4.3)? For a row the analyst saw twice, the local service needs to tell two deliveries of one row from two copies already in one delivery. Suppose the only possible causes are the two we identified. Give each delivery its own number and attach that same number to all its rows. Compare the numbers on the two copies. Different numbers indicate separate deliveries. Equal numbers locate the duplication inside the delivery (§4.3). If the service kept only a total and both accounts still fit, arrange to retain those numbers on the next occasion where permitted. That observation can explain a new correction while the cause of this morning’s remains open.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RA.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
-line_start: 53265
-line_end: 53653
+line_start: 54211
+line_end: 54599
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -30,11 +30,11 @@ keywords:
 
 ### B.5.RA:1 - Problem frame
 
-Use this pattern when you have an argument or a reported result but cannot understand why it supports the conclusion you want to use. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and which conclusion they are offered to support. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
+Use this pattern when you need to recover or challenge the reasoning behind a reported result or conclusion. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and which conclusion they are offered to support. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
 
 The **argument** is the reasoning that connects premises to a conclusion. It may use a mathematical construction, a calculation or a subject inference from observations. The relevant practice supplies the permitted inference and the grounds for its premises.
 
-**First useful move:** state what you want to do with the conclusion, then recover the main reason offered for it. Follow the needed intermediate claims until you can explain the decisive transition and its conditions.
+**First useful move:** state what you want to do with the conclusion, then identify the main reason offered for it. If the reasoning is already clear and you need to challenge it, start with a question that could alter its support (§4.4a.5). Where the reasoning is unclear, follow the needed intermediate claims until you can explain the decisive transition and its conditions.
 
 The reader needs the subject preparation assumed by the source, or access to the missing explanation. Use an adequately understood result when its conditions fit the task. A request to understand the argument can stop before re-proving every established result it uses. A separate obligation to validate the entire proof or underlying observations selects the corresponding checking work.
 
@@ -178,7 +178,7 @@ Learning to do this reliably can require practice with feedback; a completed map
 
 Perform the intended use. Apply the result, explain the decisive step, raise a consequential objection or locate the missing premise and show how it limits the conclusion. Another sufficient argument can settle the question while that premise remains open.
 
-When a premise or the question changes, follow the affected dependencies and reuse the grounds that still hold (B.5.RR). Understanding an argument, verifying it and establishing its real-world premises may call for different work. Use C.11.DUA to decide which further inquiry could change the decision.
+When a premise or the question changes, follow the affected dependencies and reuse the grounds that still hold (B.5.RR). Understanding an argument, verifying it and establishing its real-world premises may call for different work. Carry out the checks required for that use. Weigh further optional inquiry against what it could contribute to the conclusion, its grounds or the decision (C.11.DUA).
 
 If another agent takes up a missing inference, supply its premises and intended use. On return, try using the inference in the argument. When assessing who found a way to reason, distinguish receiving the data, receiving the decisive comparison already made and using it to draw a further conclusion.
 
@@ -331,7 +331,7 @@ For the argument and use being recovered:
 4. Joint premises, sufficient alternatives, shared assumptions and temporary assumptions retain their different roles.
 5. The reader can perform the intended use or identify the missing transition or premise that prevents it.
 6. A general conclusion has grounds covering its stated domain. Any instance used supports the claim made on its basis.
-7. Further checking is selected for an unresolved question, and adequately supported parts remain reusable.
+7. Prescribed checks stand. Additional checks address an unresolved question. Adequately supported parts remain reusable where their conditions hold.
 
 For an argument using :4.4a, also inspect whether the claims preserve the source's scope, conditions and attribution; a consequential competing reading has been resolved or retained; and the selected scheme fits the offered reasoning. Intermediate conclusions and joint reasons must expose the dependency.
 
@@ -344,7 +344,7 @@ These are questions about the recovered reasoning. Their answers may be evident 
 | Failure in the situation | Repair |
 | --- | --- |
 | Choosing a scheme from a keyword or title and supplying its absent premises | Match the claims; recover contextual evidence for an implicit premise or revise the scheme. |
-| Splitting a conditional into two asserted facts | Keep the conditional relation intact and obtain a separate ground for its antecedent before using it. |
+| Splitting a conditional into two asserted facts | Keep the conditional intact. To infer its consequent by applying it here, establish its antecedent separately. |
 | Making a charitable repair indistinguishable from the source's argument | State which additions have contextual support and which are your new grounds or proposed revision. |
 | Paraphrasing successive claims while the inference remains missing | Apply the relevant definition, rule or earlier result to the transition's premises. |
 | Checking local steps while failing to explain why a lemma or construction appears | Recover the difficulty that contribution resolves and connect it to the conclusion. |
@@ -395,7 +395,7 @@ Treat their term-matching and layout rules as search aids, not universal inferen
 
 **Bounded method choice.** If a reader can restate the conclusion but cannot use it under a changed condition, recover the inference that consumes that condition and what relies on it. Open a supporting lemma when its meaning, conditions or justification matter to this use. A separate request to validate the proof can require checking the lemma even when its application is clear.
 
-Select it when that is the unresolved task; retain full validation when correctness of the complete argument is the required conclusion. The drawing-recovery case extends the dependency method to a practical inference without treating mathematical proof as the sole form of reasoning. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
+Check the entire argument when its correctness is the question. The drawing-recovery case extends the dependency method to a practical inference without treating mathematical proof as the sole form of reasoning. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
 
 [Baumtrog's *Designing Critical Questions for Argumentation Schemes* (2021)](https://doi.org/10.1007/s10503-021-09549-z) contributes paired inquiry into support and possible failure. This pattern adopts that practical move without requiring his complete scheme design.
 
@@ -405,7 +405,7 @@ Select it when that is the unresolved task; retain full validation when correctn
 - **B.5.RC:** obtains an auxiliary construction that a decisive transition requires.
 - **B.5.MPC:** connects arguments and constructions across physical, mathematical and computational contributions.
 - **B.3 and B.3.3:** govern confidence and assurance questions when the intended reliance requires them.
-- **C.11.DUA:** selects additional checking and information for the decision at hand.
+- **C.11.DUA:** weighs additional inquiry against the grounds needed for the answer or decision.
 - **C.2.8 and C.37:** characterize recipient-accessible structure and support selection of representations.
 
 

@@ -6,12 +6,12 @@ section_id: "E.11.DSG:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:9 — Consequences"
-line_start: 128605
-line_end: 128610
+line_start: 129555
+line_end: 129560
 dependencies:
   - "C.2.1"
   - "C.2.P"

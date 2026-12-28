@@ -6,12 +6,12 @@ section_id: "E.10.INT:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.INT/E.10.INT__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
   - "E.10.INT:9 — Consequences"
-line_start: 123757
-line_end: 123762
+line_start: 124707
+line_end: 124712
 dependencies:
   - "C.11"
   - "C.16"
@@ -29,5 +29,5 @@ keywords:
 
 A clarified interest claim can guide an experiment, an exploration policy, a practice choice or a discussion of stakes. A project can combine these contributions while preserving what each one explains.
 
-Recovery sometimes reveals that the needed information is absent. Keep that uncertainty attached to the claim. Obtain more information only when its possible contribution warrants the work, using C.11.DUA when the advice or demand itself needs examination.
+Recovery sometimes reveals that the needed information is absent. Keep that uncertainty attached to the claim. Make any required checks. For further inquiry, weigh what an obtainable answer would add to the finding or decision against the work it would take. Use C.11.DUA §4.2 when the advice or demand itself needs examination.
 

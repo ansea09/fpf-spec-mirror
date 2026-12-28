@@ -6,12 +6,12 @@ section_id: "F.7:15"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__016_acceptance-tests.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:15 — Acceptance tests"
-line_start: 146046
-line_end: 146063
+line_start: 146996
+line_end: 147013
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -43,7 +43,7 @@ keywords:
 
 * **SCR-F7-S01 (exact entries).** Every local entry identifies an exact claim or F.17 cell and its source and edition.
 * **SCR-F7-S02 (no row-created fact).** No relation or permission is inferred from co-placement, label similarity, or layout.
-* **SCR-F7-S03 (relation basis).** Every positive relation cites the pattern that defines, constrains, or tests it, states direction where relevant, and cites its evidence.
+* **SCR-F7-S03 (relation basis).** Every finding that a relation holds or fails cites its governing rule and evidence, with direction where relevant.
 * **SCR-F7-S04 (receiving use).** The row states the practical use conclusion separately from the relation between the entries and gives the grounds for that use.
 * **SCR-F7-S05 (loss disclosure).** Material limitations and counterexamples remain visible.
 * **SCR-F7-S06 (parsimony).** Every extra entry changes the current comparison or use.

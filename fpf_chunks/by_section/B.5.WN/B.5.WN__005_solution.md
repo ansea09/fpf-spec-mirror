@@ -6,12 +6,12 @@ section_id: "B.5.WN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:4 — Solution"
-line_start: 51778
-line_end: 51873
+line_start: 52722
+line_end: 52817
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -32,7 +32,7 @@ Revisit any of these operations as a gap appears.
 
 #### B.5.WN:4.1 - Enter through available material
 
-Begin where something is available: an observed episode, a passage, an objection to a draft, an existing question or a rough phrase. Recover enough of its context to tell what the thought concerns and why it attracted attention. If a cue no longer permits that recovery, return to the episode or source when available. Otherwise retain the uncertainty or discard the cue when no needed use depends on it.
+Begin where something is available: an observed episode, a passage, an objection to a draft, an existing question or a rough phrase. Recover enough of its context to tell what the thought concerns and why it attracted attention. If a cue no longer permits that recovery, return to the episode or source when available. Otherwise retain the uncertainty or discard the cue when permitted and no needed use depends on it (§4.7).
 
 A short capture can carry you through an interruption. If the thought matters beyond it, develop the cue while you can still recover its meaning. What might the next user confuse? Which observation or relation would settle the difference? Add that much context (§5.1).
 
@@ -86,7 +86,7 @@ Use a journal for sequence, a network of notes for relations across episodes or 
 
 **What should I keep before I know what to ask?** Start with a difference I could still recover now. If I exchanged the grounds of two claims or changed which observation went with which occasion, what would that change in my reasoning? Look for a decision that still worked despite the exchange. What further report, objection or change of purpose could bring the difference out? This gives me possible questions and a reason to keep the connection (§5.5).
 
-**Can I shorten the note?** Try two earlier accounts that would leave me the same shorter note. For each later report I could receive with either account, include everything else I could learn by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together.
+**Can I shorten the note?** Try two earlier accounts that would leave me the same shorter note. If I have to request a report, could I still choose the right request in time using the shorter note? For each report that could arrive, keep the accounts consistent with it and include what else I could learn by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together.
 
 If I want to ask **any** question about which histories remain possible, try each history in turn. Could it still have happened? Losing even one such distinction loses that question. Keeping the same possible histories suffices for every question settled by them. I still need a way to work out the answer in time. This test offers no guarantee for questions that require something I never observed. To notice such a gap, follow the contribution into the work where it would be used (§4.3).
 

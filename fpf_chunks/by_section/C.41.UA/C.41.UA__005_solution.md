@@ -6,12 +6,12 @@ section_id: "C.41.UA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:4 — Solution"
-line_start: 107763
-line_end: 107815
+line_start: 108713
+line_end: 108765
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -73,5 +73,5 @@ If a change is selected, compare the ways it could produce the intended result. 
 
 Distinguish the selected work from checking and recording it. What evidence would establish that the chosen change took effect? After the change, check each question whose grounds it could have affected (§5). An operating-case continuation Method separates continuation, performance, records and resulting state when an operating case needs another action; an applicable operating-control Method addresses the quality and reliability question in continuing operation.
 
-Keep historical answers and unaffected grounds. Reopen other questions only where the change can defeat their basis. Stop when the selected questions are sufficiently answered for the intended use, or report which observation, interpretation, capability or decision is missing. Use C.41.SR when a decision depends on how several answers fit together or a changed premise can affect a conclusion drawn from them. One recipient can need several answers reconciled. Several recipients can also use a single sufficient answer directly.
+Keep historical answers and unaffected grounds. Repeat any required checks. To assess the effect of the change, reopen questions whose grounds it could defeat. Stop when the selected questions are sufficiently answered for the intended use, or report which observation, interpretation, capability or decision is missing. Use [C.41.SR](https://fpf.tools/C.41.SR) when a finding or decision depends on how several answers fit together or a changed premise can affect a conclusion drawn from them. One recipient can need several answers reconciled. Several recipients can also use a single sufficient answer directly.
 

@@ -6,12 +6,12 @@ section_id: "F.0.2:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__008_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:7 — Conformance Checklist"
-line_start: 143414
-line_end: 143426
+line_start: 144364
+line_end: 144376
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -36,7 +36,7 @@ keywords:
 
 - `CC-F0.2-1` Before the comparison, state the receiving question, who needs the answer and which possible distinction or connection could affect it. Report the agreement, complementary grounds, difference or remaining limit that the comparison actually establishes.
 - `CC-F0.2-2` Every load-bearing source claim has a recoverable EntityOfConcern, effective ReferenceScheme, edition, and source role; locators are not treated as source-use relations.
-- `CC-F0.2-3` The source cut covers the intended use, known rival explanations, action-changing counterexamples, transfer limits, and material non-fit by relevance rather than by a universal count or distance threshold.
+- `CC-F0.2-3` The source cut covers the intended use, known rival explanations, counterexamples that could change the answer, its grounds or the action, transfer limits, and material non-fit by relevance rather than by a universal count or distance threshold.
 - `CC-F0.2-4` Similarity, correspondence, Bridge, framework fit, or `G.2` pack conformance is used as input and not as synthesis truth or permission to merge.
 - `CC-F0.2-5` For each conclusion recover its content, subject, interpretation basis and sources. The same decision can use a provisional synthesis on one point, a contrast on another and an unresolved inquiry on a third. Add a stable local locator when later citation or replay needs it.
 - `CC-F0.2-6` What can the recipient now infer or do? For a synthesis, which distinctions and operations can readers recover in each school's terms from the common vocabulary and its grounds? What remains open? Keep any decision record required for this use.

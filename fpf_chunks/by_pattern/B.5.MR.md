@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MR.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
-line_start: 54158
-line_end: 54348
+line_start: 55104
+line_end: 55294
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -29,7 +29,7 @@ keywords:
 
 **Use this when** you need a model to determine something left open by another model, or need an abstraction that leaves some determinations open while retaining a useful conclusion. The practical question is which answers remain admissible and which conclusions can still be used. Two specifications of a design, two accounts of a method or two editions of the rules for constructing a model can each raise that question.
 
-A useful first result identifies the inquiry, the assertions preserved and the answers admitted by each model. For refinement establish a surviving completion and preservation of the earlier assertions (§4.2). A strict refinement for this inquiry also excludes an earlier admissible answer. A strict abstraction admits an answer excluded before, so a conclusion that depended on that exclusion needs reconsideration. When deciding between theories that answer different questions, B.5.TC helps identify a comparable use. When the change is in the actual system, examine the changed system directly.
+A useful first result identifies the inquiry, the assertions preserved and the answers admitted by each model. For refinement establish a surviving completion and preservation of the earlier assertions (§4.2). A strict refinement for this inquiry also excludes an earlier admissible answer. For abstraction run the preservation test in reverse. A strict abstraction also admits an answer excluded before, so reconsider any conclusion that depended on that exclusion. When deciding between theories that answer different questions, B.5.TC helps identify a comparable use. When the change is in the actual system, examine the changed system directly.
 
 ### B.5.MR:2 - Problem
 
@@ -81,7 +81,7 @@ To support one specified range T, try a method you have. Seek a case in T where 
 
 ##### B.5.MR:4.2.2 - Construct or select an abstraction
 
-Which conclusion, choice and grounds must remain available? Hold the proposed summary fixed and vary everything it leaves open, including how the parts fit together. If two completions require different answers, find what the summary concealed. An exact answer can be recovered from the summary alone only if it is constant throughout each such group. If it is, assign that answer to the group. To choose an action it can suffice that the group admits one action that works throughout. To justify the choice, preserve the premises from which that guarantee follows.
+Which conclusion, choice and grounds must remain available? Hold the proposed summary fixed and vary everything it leaves open, including how the parts fit together. If two completions require different answers, find what the summary concealed. An exact answer can be recovered from the summary alone only if it is constant throughout each such group. If it is, assign that answer to the group. For actual use, how can the recipient obtain it from the summary in time? To choose an action it can suffice that the group admits one action that works throughout. To justify the choice, preserve the premises from which that guarantee follows.
 
 **Could I still make the change?** A design can remain admissible while the only way to reach it has disappeared. Compare the permitted changes from the same starting model. [Trace the updates](https://fpf.tools/C.37.MM:4.4) to see which alternatives you can still reach. If you must be free to revise again in any order, [compare what the editor must leave possible after every further revision](https://fpf.tools/C.37.MM.IE:4.1).
 
@@ -111,7 +111,7 @@ To go back, release the local choices together. Try to derive the same conclusio
 | L1, local | Conditions shared by a particular setting or recurrent local population. |
 | L0, individual | The identity of the particular entity or occurrence being modeled. Its unobserved characteristics can remain open. |
 
-**Use the levels when deciding what a result establishes.** Identifying an occurrence at L0 leaves open which assertions about it have evidence. Separate what was required or intended from what could be expected on the evidence available then. To establish what happened, obtain evidence of the event in relation to the requirement in force. Even a bound can settle compliance. To assess a rule at L2, derive the promised result for every permitted application or exhibit one that defeats that guarantee. A claim about how often the result was achieved calls for evidence about the eligible population and period. An argument about what follows from the rule also leaves its authorship open. C.39.QR:4.2–4.3 connects each claim to its grounds. See [§5.4](https://fpf.tools/B.5.MR:5.4).
+**Use the levels when deciding what a result establishes.** Identifying an occurrence at L0 leaves open which assertions about it have evidence. Separate what was required or intended from what could be expected on the evidence available then. To establish what happened, obtain evidence of the event in relation to the requirement in force. Even a bound can settle compliance. To assess a guarantee for every application of an L2 rule, derive the result throughout its range or exhibit a permitted application that defeats it. For a probability claim test the promised probability (§4.1). A claim about how often the result was achieved calls for evidence about the eligible population and period. An argument about what follows from the rule also leaves its authorship open. C.39.QR:4.2–4.3 connects each claim to its grounds. See [§5.4](https://fpf.tools/B.5.MR:5.4).
 
 Check each pair for one inquiry under §4.2. Establish which earlier assertions every remaining design or permitted performance satisfies. Show that at least one remains. If the step is strict, name an answer that can no longer be obtained. The same test applies to two models of one design or method, including when both are disciplinary models.
 
@@ -129,7 +129,7 @@ A metamodel states conditions on admissible models, such as which field or relat
 
 ### B.5.MR:5 - Archetypal Grounding
 
-**What can a stricter recorder specification still guarantee?** A temperature recorder specification allows a reading every one or two minutes. Requiring one minute preserves the units, clock and operating conditions. It retains the one-minute design and excludes two minutes. This is strict refinement for the question about permitted intervals. Conversely the earlier specification is an abstraction that still guarantees a reading in every hour of continuous operation. Did the recorder comply last night? Examine its operation.
+**What can a stricter recorder specification still guarantee?** A temperature recorder specification requires regular readings at a fixed interval of either one or two minutes. Requiring one minute preserves the units, clock and operating conditions. It retains the one-minute design and excludes two minutes. This is strict refinement for the question about permitted intervals. Conversely the earlier specification is an abstraction that still guarantees a reading in every hour of continuous operation. Did the recorder comply last night? Examine its operation.
 
 Two recorders must use the same interval. Specifying their ranges independently retains (1,1) and (2,2) and adds (1,2) and (2,1). This strict abstraction preserves hourly coverage but loses agreement. To guarantee agreement, retain the shared setting and leave its value open. What if two designers separately fix the first interval at one minute and the second at two? Each restriction refines a separate specification, but together they leave no design satisfying the agreement clause. Return to [§4.2](https://fpf.tools/B.5.MR:4.2) for the comparison and [§4.2.2](https://fpf.tools/B.5.MR:4.2.2) for what to retain.
 
@@ -159,7 +159,7 @@ Can we switch from (1,1) to (2,2) under the agreement clause? If we may alter on
 
 #### B.5.MR:5.3 - Which transfer does the total determine?
 
-“I am using the two buffers’ **combined stock as an abstraction of their separate stocks** to find how much room a receiver needs for both.” Assume nonnegative stocks in the same additive units as the receiver’s usable capacity. Both transfers are lossless and finish before anything leaves. Nothing else enters or uses that capacity. Adding the two amounts identifies all distributions with the same sum. Every split of 6.4 units then requires the same 6.4 units of free capacity. For a transfer from the first buffer alone, that total supplies only an upper bound when any split is possible. Adding the quantities in the model leaves the material where it is. See MMP.Reference:4.1 for the transfer conditions. To apply [§4.3](https://fpf.tools/B.5.MR:4.3), identify what turns equal sums into equal requirements for the receiver. A common additive measure, full delivery and absence of intervening outflow are what make the sum answer the first capacity question.
+“I am using the two buffers’ **combined stock as an abstraction of their separate stocks** to find how much room a receiver needs for both.” Assume nonnegative stocks in the same additive units as the receiver’s usable capacity. Both transfers are lossless and finish before anything leaves. Nothing else enters or uses that capacity. Adding the two amounts identifies all distributions with the same sum. Every split of 6.4 units then requires the same 6.4 units of free capacity. Leaving the split open admits no new answer to this capacity question. For a transfer from the first buffer alone, that total supplies only an upper bound when any split is possible. Adding the quantities in the model leaves the material where it is. See MMP.Reference:4.1 for the transfer conditions. To apply [§4.3](https://fpf.tools/B.5.MR:4.3), identify what turns equal sums into equal requirements for the receiver. A common additive measure, full delivery and absence of intervening outflow are what make the sum answer the first capacity question.
 
 #### B.5.MR:5.4 - Which claim does a delivery record settle?
 

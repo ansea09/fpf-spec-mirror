@@ -6,12 +6,12 @@ section_id: "B.5.2:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:12 — Relations"
-line_start: 55552
-line_end: 55565
+line_start: 56498
+line_end: 56511
 dependencies:
   - "A.10"
   - "A.16"
@@ -37,5 +37,5 @@ keywords:
 
 #### B.5.2:12.1 - Prompt-entry broadening via `U.AbductivePrompt`
 
-`B.5.2` accepts `U.AbductivePrompt`. `AnomalyStatement` is one species alongside cue-derived prompt species such as `ProblemCuePrompt`, `OpportunityCuePrompt`, and `ProbeCuePrompt`.
+For the available kinds of question see [B.5.2.0 §4.1](https://fpf.tools/B.5.2.0:4.1). An opportunity can invite an explanation of a benefit even if nothing went wrong.
 

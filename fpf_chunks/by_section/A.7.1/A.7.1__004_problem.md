@@ -6,12 +6,12 @@ section_id: "A.7.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__004_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:2 — Problem"
-line_start: 29568
-line_end: 29573
+line_start: 30318
+line_end: 30323
 dependencies:
   - "A.11"
   - "A.7"
@@ -35,5 +35,5 @@ keywords:
 
 Ontology work often starts from available vocabulary rather than a failed consequence. That encourages blanket constructive replay, premature kind admission, and durable records even when direct kinds and relations already decide the next action. The opposite failure treats clear words as sufficient and leaves a category error inside Work, evidence, system-role-kind, assignment, state, capability, relation, responsibility, or representation claims.
 
-Which distinction could change the engineering decision? Stop when the grounds suffice for that decision. A claim of least effort needs a comparison with the other feasible ways to obtain those grounds (C.19.2).
+Which distinction could change the engineering conclusion, the action or its grounds? Stop when the evidence and applicable rules suffice for the result you owe. A claim of least effort needs a comparison with the other feasible ways to obtain those grounds (C.19.2).
 

@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:6 — Bias-Annotation"
-line_start: 22705
-line_end: 22708
+line_start: 23455
+line_end: 23458
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"

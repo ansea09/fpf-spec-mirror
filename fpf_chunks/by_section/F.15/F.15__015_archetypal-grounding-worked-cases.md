@@ -6,12 +6,12 @@ section_id: "F.15:13"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__015_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:13 — Archetypal Grounding - worked cases"
-line_start: 149358
-line_end: 149423
+line_start: 150308
+line_end: 150373
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -26,6 +26,7 @@ dependencies:
   - "A.6.1"
   - "A.6.5"
   - "B.3"
+  - "B.3.4"
   - "C.2.1"
   - "E.10.D2"
   - "E.17"
@@ -119,5 +120,5 @@ F.15 result:
 
 * SCR-F15-S14 fails if F.10 or the applicable status rule shows only a changed window or use.
 * RSCR-F15-E11 compares the exact family/value, target, scope, window, source condition, and use rather than the suffix.
-* Use F.10 or the applicable status pattern for the status claim; F.14/F.8/F.18 block a new durable name until a distinct governed value is independently recovered.
+* Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, state it with the existing status. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
 

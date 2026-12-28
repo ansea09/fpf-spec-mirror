@@ -6,12 +6,12 @@ section_id: "C.25:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:11 — SoTA-Echoing"
-line_start: 72513
-line_end: 72533
+line_start: 73459
+line_end: 73479
 dependencies:
   - "A.15"
   - "A.18"
@@ -47,7 +47,7 @@ Which properties must we keep distinct when deciding whether the quality has bee
 | [NIST SP 800-160 Vol. 2 Rev. 1](https://doi.org/10.6028/NIST.SP.800-160v2r1), cyber resilience | Separates the outcomes sought from the techniques used. | The presence of a technique can leave recovery under a particular disruption untested. | Adapt that separation in §§4.3 and 15.2. Keep a mechanism as a condition when the promise requires it. |
 | [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Distinguishes claims, arguments and evidence for interchange. | Their separation leaves the rule for joint success open. | Keep the distinction in §4.3. Use A.10 or B.3 for reliance or assurance when needed. |
 
-**What we derive here.** Identify the unit on which the properties have to coincide. For a given summary, vary the overlap it leaves open. Pay for distinctions that can change the recipient’s answer.
+**What we derive here.** Identify the unit on which the properties have to coincide. For a given summary, vary the overlap it leaves open. Make any required checks. For extra work, weigh what it can add to the answer or its grounds against its cost (C.11.DUA §4.2).
 
 **Defeating and reopen conditions.** Prefer a direct domain pattern when it already supplies a clearer composite-quality identity, aggregation law, and practitioner route. Reopen C.25 when:
 

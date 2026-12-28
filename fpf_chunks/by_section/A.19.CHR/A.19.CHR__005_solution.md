@@ -6,12 +6,12 @@ section_id: "A.19.CHR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:4 — Solution"
-line_start: 41448
-line_end: 41810
+line_start: 42309
+line_end: 42671
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -215,7 +215,7 @@ Use A.6.7:4.2 to state which conditions apply when the mechanisms work together.
 
 ##### A.19.CHR:4.3.5 - Thresholds and defaults
 
-* **`no_thresholds_in_suite_core`:** acceptance thresholds live in AcceptanceClauses / TaskSignature / GateProfile, not in CHR suite core.
+* **`no_thresholds_in_suite_core`:** keep acceptance thresholds outside the CHR suite core. Use the governing AcceptanceClauses or GateProfile. A TaskSignature may cite G.4 clauses (§5.1 of C.22).
 * **Default discipline (no competing defaults):** the suite MUST NOT introduce competing defaults. If a default is used (e.g., `PortfolioMode`), it MUST be cited from its single declared source (typically a TaskSignature or a policy-id), and all other mentions are citations.
 
 ##### A.19.CHR:4.3.6 - Implementation export discipline (when cited)

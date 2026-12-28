@@ -6,12 +6,12 @@ section_id: "C.16.P:6"
 section_title: "Adjacent Claim Governance Named by Value"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.P/C.16.P__008_adjacent-claim-governance-named-by-value.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
   - "C.16.P:6 — Adjacent Claim Governance Named by Value"
-line_start: 66131
-line_end: 66151
+line_start: 67077
+line_end: 67097
 dependencies:
   - "A.17"
   - "A.18"
@@ -34,9 +34,9 @@ keywords:
 | Recovered construction, claim kind, or admissible-use boundary | Subject pattern |
 | --- | --- |
 | `Characteristic` | `A.17` |
-| `Scale`, value set, value, coordinate, unit, scoring method, measurement use | `A.18`, `C.16` |
+| `Scale`, value set, value, coordinate, unit, scoring method, measurement use | `A.18` for the Scale and admissible operations, `C.16` for measurement and `A.19.USCM` for a declared scoring mechanism |
 | `CharacteristicSpace` | `A.19` or `A.19.ECS` when the question concerns evaluation-characteristic-space construction |
-| Q-bundle or quality-family decomposition into differently typed contributors | `C.25` |
+| Q-bundle or quality-family decomposition into contributors with distinct roles | `C.25` |
 | Quality-term or evaluative characterization wording | `C.16.Q` after any needed characteristic and scale repair |
 | Pattern-quality coordinate or pattern-quality evaluation | `E.21` |
 | Mathematical function, mathematical lens, preserved-structure and lost-structure, model adequacy or lens-use result | `C.29` for the mathematical-lens-use part; direct model or domain pattern for a non-lens adequacy claim; ordinary mathematics when no FPF-governed use is claimed. |

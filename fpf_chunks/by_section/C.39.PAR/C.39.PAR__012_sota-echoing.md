@@ -6,12 +6,12 @@ section_id: "C.39.PAR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:11 — SoTA-Echoing"
-line_start: 96919
-line_end: 96930
+line_start: 97869
+line_end: 97880
 dependencies:
   - "B.5.QD"
   - "C.39"

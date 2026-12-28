@@ -6,12 +6,12 @@ section_id: "B.5.TU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:4 — Solution"
-line_start: 54383
-line_end: 54440
+line_start: 55329
+line_end: 55386
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -49,7 +49,7 @@ Connect each consequential object and condition to the selected case. Some are s
 
 Work back from what the recipient must do. Which proposals are eligible? Which interactions, permissions and limits determine that? For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish the correspondence.
 
-Follow the operations forward. For every input find what supplies it, when and in what form. Where two operations draw on one input, follow what remains after the first use and what both would require together. A rule for combining operations can require separately supplied inputs (§5.1).
+Follow the operations forward. For every input find what supplies it, when and in what form. Where two operations draw on one input, follow what remains after the first use and what both would require together. A rule for combining operations can require separately supplied inputs. If both operations must be performed, obtaining their answers another way still leaves that work due (§5.1).
 
 **Does the theory rule out the result or just this construction?** Find what the missing operation would change. If the starting materials have a property that each allowed construction rule preserves, every finite construction from them has it. To exclude a result by this argument, show why every acceptable realization would lack that property. Include all permitted ways to combine the materials.
 
@@ -71,7 +71,7 @@ Read the answer back in the terms of the intended use. For a construction, estab
 
 For a maximum, a valid upper bound over a wider range still holds for all eligible choices. If the allowed values are discrete, tighten the bound to the greatest allowed value at or below it when one exists. A feasible choice reaching the bound proves optimality. A target above it is excluded even if the calculation produced no usable choice (§5.3).
 
-Examine the correspondence at the point where it could change the action. Does a feasible mathematical answer violate a receiving condition? Could two cases treated alike by the formulation require different actions? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
+Examine the correspondence where it matters to the required answer or action. Does a feasible mathematical answer violate a receiving condition? Could the formulation merge cases that need different answers or admit no single workable action across the group? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
 
 For a new physical reliance, address the model assumptions whose failure could change that use. Reuse adequate knowledge and observations. Choose further checking or acquisition under C.11.DUA when their benefit and burden are the live decision; an unresolved stronger claim need not displace a sufficient conditional answer.
 

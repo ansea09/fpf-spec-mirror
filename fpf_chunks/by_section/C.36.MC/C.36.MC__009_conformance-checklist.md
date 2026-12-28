@@ -6,12 +6,12 @@ section_id: "C.36.MC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__009_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:7 — Conformance Checklist"
-line_start: 111993
-line_end: 112011
+line_start: 112943
+line_end: 112961
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -24,15 +24,15 @@ keywords:
 
 ### C.36.MC:7 - Conformance Checklist
 
-- [ ] A C.20 Discipline result is used, or a smaller C.36 practice and population boundary is named with the Discipline claim unresolved.
+- [ ] A C.20 Discipline result is used, or a smaller C.36 practice and population boundary is named without assuming Discipline status or discarding a negative finding.
 - [ ] The subject's status is preserved: admitted Method, with independently grounded enactment when the cultural claim relies on it, or candidate/observed practice plus identified candidate accounts, source claims, cards, templates, description epistemes, and any relied-on Work facts without Method, `U.MethodDescription`, or enactment inflation.
 - [ ] The tests address the question about the practice, its history or a proposed change. A conclusion that depends on connected relations has grounds for those connections in the same practice.
-- [ ] An existing direct predicate is used when sufficient; otherwise A.6.RCD returns the lightest disposition. A.6.REL occurrence identity is opened only when later use must distinguish occurrences.
+- [ ] An existing direct predicate is used when sufficient; otherwise A.6.RCD returns the lightest disposition. Counts and references to particular occurrences use the identity rule of that relation (A.6.REL §4.2).
 - [ ] The world-side claim, claim episteme, evidence and reliance, and named-interval observations remain separate.
 - [ ] The account distinguishes the subjects and relations on which the cultural claim or receiving decision relies. It gives the grounds for any decision, teaching act or authorization attributed to a particular participant.
 - [ ] A.22 is used only for one selected structure and C.30 only for a current architecture question.
 - [ ] When the intended action requires authorization, its assignment, permission, or authority predicate, participants, permitted action, scope, positive basis, and protected conditions are explicit.
-- [ ] The supported current account or continuation can finish without a fixed hypothesis count or new intervention. Credible rivals bearing on the requested explanation or decision and the relevant uncertainty remain; a selected inquiry has an attainable contribution worth its whole burden, including design effort, and feasible participants, access, resources, and window.
+- [ ] The supported current account or continuation can finish without a fixed hypothesis count or new intervention. Credible rivals bearing on the requested explanation or decision and the relevant uncertainty remain; an optional inquiry has an attainable contribution worth its whole burden, including design effort, and feasible participants, access, resources, and window.
 - [ ] C.27 is used only for a temporal adequacy claim, A.3.3 only for a transition law, C.28 only for causal reliance, A.15.7 only during ongoing Work, and C.11 only after a chooser and OptionSet exist.
 - [ ] A claim of tested change or later retention uses the Work and interval observations it asserts, without automatically reidentifying one occurrence across intervals. Missing later evidence withholds only the dependent claim.
 - [ ] Practitioner or constructed-Method consequences, non-use, burden, adaptation, and rejection remain separate from the cultural predicate.

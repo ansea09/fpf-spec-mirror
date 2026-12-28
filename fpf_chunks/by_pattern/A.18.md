@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.18.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
-line_start: 39108
-line_end: 39282
+line_start: 39969
+line_end: 40143
 dependencies:
   - "A.17"
   - "A.19"
@@ -74,7 +74,7 @@ A practitioner needs the measured aspect, its Scale and the rule for the propose
 
 - **F4 — Optional named Levels.** A Scale can provide named tiers, such as Technology Readiness Levels or bond credit ratings. A continuous measurement needs no Level labels unless a categorization is introduced.
 
-- **F5 — Method agnosticism.** CSLC defines the Characteristic, Scale and value structure. The applicable domain patterns (e.g. Sys-CAL or KD-CAL) govern how values are obtained through sensing, simulation or expert judgement. C.16 and the receiving use supply the further measurement and comparability conditions.
+- **F5 — Method agnosticism.** CSLC defines the Characteristic, Scale and value structure. Use the method for the subject to obtain values through sensing, simulation or expert judgement. C.16 and the receiving use supply the further measurement and comparability conditions.
 
 ### A.18:4 - Solution
 
@@ -122,7 +122,7 @@ A measurement unit is an adopted reference for expressing quantities of the appl
 
 For a proposed replacement, establish the required correspondence of Characteristics and Scales, then apply the conversion or evaluation rule used by the receiver. Being a Coordinate on some Scale is insufficient for filling a position on another Scale. Where no classification decision is needed, this declaration and correspondence suffice; recurring typed receivers can use the content and space ranges in C.16:5.5.1 and A.19:5.1.1.1. Membership in those ranges does not establish comparability or authorize arithmetic.
 
-**Which boundaries must stay?** For an ordered report, try merging adjacent bands. Could the merged values require different answers with the same other evidence? If so, retain that distinction. For several uses, [derive the fewest consecutive bands](https://fpf.tools/C.29.1:4.4) from what each recipient must still decide. Check which band the actual measurement can establish. A reading that straddles a boundary can leave the action settled even when the Level is uncertain.
+**Which boundaries must stay?** For an ordered report, try merging adjacent bands. Could the merged values require different answers with the same other evidence? If so, retain that distinction. For several uses, [derive the fewest consecutive bands](https://fpf.tools/C.29.1:4.4) from what each recipient must establish or decide. Check which band the actual measurement can establish. A reading that straddles a boundary can leave the action settled even when the Level is uncertain.
 
 ### A.18:5 - Archetypal Grounding (System & Episteme Examples)
 

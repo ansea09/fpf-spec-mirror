@@ -6,12 +6,12 @@ section_id: "B.3.4:10"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:10 — Archetypal Grounding"
-line_start: 50171
-line_end: 50186
+line_start: 51115
+line_end: 51130
 dependencies:
   - "A.10"
   - "B.3"

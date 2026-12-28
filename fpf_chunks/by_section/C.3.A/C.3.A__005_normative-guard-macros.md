@@ -6,12 +6,12 @@ section_id: "C.3.A:4"
 section_title: "Normative guard macros"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__005_normative-guard-macros.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:4 — Normative guard macros"
-line_start: 62366
-line_end: 62467
+line_start: 63312
+line_end: 63413
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -77,7 +77,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 `Guard_TypedJoin(A, k_A, edition_A; B, k_B, edition_B; TargetSlice)` SHALL:
 
 1. Pin both declaration editions.
-2. Establish output-to-input compatibility in the covariant direction. Use identity or `SubkindOfObtains(k_A, k_B; effectiveReferenceScheme)`. For a bridged flow, establish the §4.1 correspondence from `k_A` to a distinct receiving `k_A'` with its own declaration. Require identity of `k_A'` with `k_B` or `SubkindOfObtains(k_A', k_B; targetReferenceScheme)`.
+2. Establish output-to-input compatibility in the covariant direction. Use identity or `SubkindOfObtains(k_A, k_B; effectiveReferenceScheme)`. For a bridged flow, establish the §4.1 correspondence from `k_A` to a distinct receiving `k_A'` with its own declaration. Show that the correspondence covers the promised outputs and preserves what B requires of them. Require identity of `k_A'` with `k_B` or `SubkindOfObtains(k_A', k_B; targetReferenceScheme)`.
 3. Require coverage of `TargetSlice`. Intersect essential conditions expressed on that same slice. For successive stages trace what A can deliver from it and check B's conditions on those outcomes ([A.2.6 §7.2](https://fpf.tools/A.2.6:7.2)).
 4. For each actual output entering B check receiving admissibility. Only if admissible evaluate `J(candidate, k_B, edition_B, receivingSlice)`, using the slice reached at B. Continue only on `true`. Retain the exact refusal ground (§3).
 5. Apply justified bridge consequences to R and check freshness and required policy conditions before allowing use.
@@ -86,21 +86,21 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **Could the join lose a result?** A filter can make every forwarded output acceptable by [forwarding nothing](https://fpf.tools/C.3.A:9) (E3). Start with what is due for each required input. Work back from that result through B to what A must supply and by when. Include rejection, delay and rework. For feasibility exhibit a permitted execution that gets there. For a guarantee, consider each possible outcome at each choice. Which responses can still secure delivery? Where the participant making that choice cannot yet distinguish the outcomes, retain a response available to them that works across those cases. Include the time, authority and means to use it. For several decision makers, check their rules together on the information each will have in time. For simultaneous results, check the joint use of resources ([C.43 §4.3](https://fpf.tools/C.43:4.3)). At the first unmet condition return to the choice that could still change it. For acceptance match what was due to what was actually produced (Annex C §C.2).
 
-#### C.3.A:4.4 - Guard_MaskedUse — exact RoleMask use
+#### C.3.A:4.4 - “Guard_MaskedUse” — exact “RoleMask” use?
 
-**Intent.** Use exact candidate `candidate` under a named RoleMask declaration in `TargetSlice`.
+Use `Guard_KindUseAdaptation` to check a local use of a kind. Earlier accounts called this check `Guard_MaskedUse` and its declaration a `RoleMask`. Check `candidate` under the stated `KindUseAdaptationDeclaration` in `TargetSlice` (C.3.4 §8.4).
 
-`Guard_MaskedUse(artifact, candidate, kind, kindSignatureEdition, roleMaskEdition, TargetSlice)` SHALL:
+`Guard_KindUseAdaptation(artifact, candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, TargetSlice)` SHALL:
 
-1. recover the exact C.3.4 RoleMask declaration episteme, its base kind, pinned base signature edition, intended use, candidate-feature constraints, bindings, dependencies, and definedness;
-2. for cross-context use, compare base-kind identity and recover target declarations; when this use requires a correspondence between distinct kinds, establish the KindBridge relation and assertion under C.3.3 and recover any needed `MaskAdapter` declaration;
+1. recover the exact C.3.4 declaration for this use, its base kind, pinned base signature edition, intended use, candidate-feature constraints, bindings, dependencies, and definedness;
+2. for cross-context use, compare base-kind identity and recover the target declarations. For distinct kinds establish any required KindBridge and assertion (C.3.3). In either case recover any required `KindUseAdaptationCorrespondenceDeclaration`;
 3. check artifact scope separately through USM;
-4. check receiving admissibility and refuse use without forming a judgement if outside applicability or if admissibility remains open. Distinguish `not-applicable` from unresolved admissibility. Only when admissible evaluate `J_mask(candidate, kind, kindSignatureEdition, roleMaskEdition, TargetSlice)`;
+4. check receiving admissibility and refuse use without forming a judgement if outside applicability or if admissibility remains open. Distinguish `not-applicable` from unresolved admissibility. Only when admissible evaluate `J_kindUse(candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, TargetSlice)`;
 5. continue only on `true`, refuse while preserving known `false`, and fail closed while preserving `unknown`;
 6. keep context predicates out of the candidate-feature criterion; and
 7. apply any justified bridge consequence to R and complete required freshness and policy checks before allowing use.
 
-A mask name is not a kind synonym. Repeated mask use can trigger review for a separately identified local kind and independently obtaining `U.SubkindOf` relation; no guard or catalog action performs that admission.
+Keep the declaration name distinct from the kind name. Repeated use of the declaration can trigger review for a separately identified local kind and independently obtaining `U.SubkindOf` relation; no guard or catalog action performs that admission.
 
 #### C.3.A:4.5 - Guard_SpanUnion_Typed — parallel support lines
 
@@ -125,7 +125,7 @@ If lines quantify over different kinds, normalize through separately justified k
 
 1. compare kinds and apply §4.1 steps 1–2 from source to target, including any required KindBridge and assertion.
 2. Retain the independently identified target declaration.
-3. when the receiving claim requires Scope translation, recover the obtaining Scope Bridge and its applicable congruence assessment, the separate affirmative translation-use claim, and the current reliance branch under A.2.6;
+3. when the receiving claim requires Scope translation, recover the obtaining Scope Bridge, any required congruence assessment, the separate affirmative translation-use claim and its current reliance basis (A.2.6 §7.5);
 4. require Claim scope, translated when needed, to cover the exact `TargetSlice` with all its declared selectors, including any `Gamma_time` required by A.2.6;
 5. for a named candidate, apply §4.2 steps 3–6 with `targetKind` and `targetSignatureEdition`.
 6. apply only justified scope- and kind-bridge consequences to R and complete required freshness and policy checks; and

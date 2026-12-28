@@ -6,12 +6,12 @@ section_id: "C.39.INV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:4 — Solution"
-line_start: 96537
-line_end: 96703
+line_start: 97487
+line_end: 97653
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -97,11 +97,11 @@ With several solutions, sort them twice, by the obstacle each overcomes and by t
 
 A response can also disappear at a later step. Work back from what the observer receives. At which step could two distinguishable responses first become alike? Keep the distinction there, let it affect the decision there or change what reaches that step. Include delay, noise and failure to reply.
 
-**Which trial should I build?** Leave a setting open, such as what to supply or when. Suppose one final decision follows, with finitely many alternatives. Include acting without a trial if that is still an option. For each setting establish that at least one course is possible and that the trial is permitted and practicable throughout every possible course. Take as a reply everything the decision maker can tell by the time of choice, including silence.
+**Which trial would let me guarantee the result?** Leave a setting open, such as what to supply or when. Suppose one final decision follows, with finitely many alternatives. Include acting without a trial if that is still an option. For each setting establish that at least one course is possible and that the trial is permitted and practicable throughout every possible course. Take as a reply everything the decision maker can tell by the time of choice, including silence.
 
 * Take a reply and a possible next action. Which settings could give that reply and still leave the action unavailable or unable to meet a requirement? The trial itself may use up what the action needs.
 * Rule out a setting for that reply when **every action** has such an objection. The objections can come from different situations. Whatever you decide on that reply, you could fail.
-* Drop the settings ruled out by any possible reply. With a remaining setting, choose for each possible reply an action with no objection. This suffices for a guarantee if the possibilities cover the work and you can implement the rule. [For successive choices, work back through them first](https://fpf.tools/C.43:4.3).
+* For an agreed chance of success, [test a rule across replies](https://fpf.tools/C.11:4.2.2). For a guarantee, drop the settings ruled out by any possible reply. With a remaining setting, choose for each possible reply an action with no objection. This suffices for a guarantee if the possibilities cover the work and you can implement the rule. [For successive choices, work back through them first](https://fpf.tools/C.43:4.3).
 
 **Can I avoid listing all the objections?** Start with a failed setting. For one reply that defeats the design, take one possible failure for each action. Which other settings would still let all those failures give a common reply? Cross out that range. Try a remaining setting against the full requirements. Keep the exclusions from previous failures. With finite settings and decisive tests, each failure removes at least one setting, so you can find a workable design or rule out the list. You can also stop with a sufficient design or an open search.
 

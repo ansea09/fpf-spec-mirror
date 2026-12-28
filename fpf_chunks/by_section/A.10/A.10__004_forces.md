@@ -6,12 +6,12 @@ section_id: "A.10:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:3 — Forces"
-line_start: 30535
-line_end: 30543
+line_start: 31285
+line_end: 31293
 dependencies:
   - "A.10"
   - "A.13"
@@ -52,7 +52,7 @@ keywords:
 
 ### A.10:3 - Forces
 
-- **Minimality vs consequence.** Orientation needs a small path; material reliance needs the fields that change the decision.
+- **Minimality vs consequence.** Orientation needs a small path; for material reliance, keep what could change the conclusion, decision or required grounds.
 - **Carrier identity vs claim content.** The same content can appear in several carriers and editions; a carrier can be authentic while the claim is false or stale.
 - **Reusable method vs performed work.** A method is a repeatable way of doing. Ordinary reading, orientation, or reliance can remain ordinary; a claim about performed `U.Work` requires the dated occurrence and bindings consumed by the claim.
 - **Provenance vs result establishment.** A.10 must make a result traceable without establishing the result itself.

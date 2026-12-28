@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.10.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
-line_start: 30496
-line_end: 30927
+line_start: 31246
+line_end: 31677
 dependencies:
   - "A.10"
   - "A.13"
@@ -90,7 +90,7 @@ The practical effect is false authority and unreplayable decisions: a badge look
 
 ### A.10:3 - Forces
 
-- **Minimality vs consequence.** Orientation needs a small path; material reliance needs the fields that change the decision.
+- **Minimality vs consequence.** Orientation needs a small path; for material reliance, keep what could change the conclusion, decision or required grounds.
 - **Carrier identity vs claim content.** The same content can appear in several carriers and editions; a carrier can be authentic while the claim is false or stale.
 - **Reusable method vs performed work.** A method is a repeatable way of doing. Ordinary reading, orientation, or reliance can remain ordinary; a claim about performed `U.Work` requires the dated occurrence and bindings consumed by the claim.
 - **Provenance vs result establishment.** A.10 must make a result traceable without establishing the result itself.
@@ -103,11 +103,11 @@ The practical effect is false authority and unreplayable decisions: a badge look
 
 Name the C.2.1 episteme and select the claim or proposition being relied on from its ClaimGraph. Recover that claim's subject, interpretation basis, polarity or status when current, and uncertainty or qualification when relevant. If the claim is used as evidence for another target claim, name that target separately under A.2.4.
 
-When the selected claim states a local result, use the pattern that defines or tests that result: C.16 for measurement, C.28 for causal support, A.19 for comparison or selection, G.4 for an acceptance-clause application, A.21 for a gate decision, C.11 for an option-set choice, and the applicable formal, diagnostic, conformance, identity, permission, or commitment pattern.
+When the selected claim states a local result, use the pattern that defines or tests that result: C.16 for measurement, C.28 for causal support, A.18 for ordering comparable values, A.19.CPM for comparing profiles, A.19.SelectorMechanism for selection, G.4 for an acceptance-clause application, A.21 for a gate decision, C.11 for an option-set choice, and the applicable formal, diagnostic, conformance, identity, permission, or commitment pattern.
 
 When *role* leaves the intended claim unresolved in a technical result, use E.10.ROLE to select the local system-role-kind classification, `U.SystemRoleAssignment` occurrence or state, relation among system-role kinds, declaration, participation, interface, or representation claim before citing its governor.
 
-A source episteme may contain several claims. Keep an ordinary source citation ordinary; use C.2.1:4.2.5 `ClaimAddress` only when an intrinsic claim reference is needed and resolves uniquely. If that needed address does not resolve uniquely, follow C.2.1's whole-episteme or separately identified claim-episteme alternative.
+A source episteme may contain several claims. Keep an ordinary source citation ordinary; use C.2.1:4.2.5 `ClaimAddress` only when an intrinsic claim reference is needed and resolves uniquely. If the address does not resolve uniquely, say so. Use C.2.1’s whole-episteme or separately identified claim-episteme alternative only where the receiving use allows it.
 
 A carrier, citation, provenance entry, or A.10 classification does not constitute the result episteme or the domain result. When their identity is live, use C.2.1 for the result episteme and the subject pattern for the domain result; use A.15.PROD when inception through Work is claimed.
 
@@ -167,7 +167,7 @@ When an observation, objective, former cue, novelty characterization, or similar
 
 | Incoming item | Source/result recovery | A.10 use | Receiving choice |
 | --- | --- | --- | --- |
-| Evidence-bearing measurement, assessment, experiment, inference, or capability result | The selected claim in an identified C.2.1 episteme and the measurement, capability, experiment, inference or other rule that defines or tests its result. | State the relied-on claim, evidence-provenance path, bounded premise use, and existing `RelianceDisposition`; exclude a locally plausible unsupported use when that distinction changes reliance. | When an option or probe comparison is current, `C.11` compares the available alternatives and emits its `ChoiceResult`. |
+| Evidence-bearing measurement, assessment, experiment, inference, or capability result | The selected claim in an identified C.2.1 episteme and the measurement, capability, experiment, inference or other rule that defines or tests its result. | State the relied-on claim, evidence-provenance path, bounded premise use, and existing `RelianceDisposition`; exclude a locally plausible unsupported use when that distinction changes reliance. | When a chooser needs to select among available options, which may include a probe, use `C.11` for that comparison and its `ChoiceResult`. |
 | Objective, reward, utility term, loss, preference, or heuristic that is not evidence | The objective, evaluation, preference, Method, or source-local construction. | Apply A.10 only to a separate evidence or source-reliance claim about that construction or its bounded transfer; the numeric objective is not self-authenticating evidence. | Enter the term as the declared `EvaluativeMeasure`, `PreferenceOrder`, or `ChoiceRule` input that it supplies, with assumptions and limits visible. |
 | A former pre-articulation cue that has now been articulated | `A.16.1` no longer owns the articulated result. Use `B.4.1`, `B.5.2`, or the endpoint claim owner selected by the articulation. | Qualify reliance only when that articulated claim is used as a premise. | `C.11` owns any current option/probe comparison; the earlier cue pack neither selects nor evidences the move. |
 | A non-evidential `C.17` novelty, surprise, use, or creativity characterization | `C.17` owns the characteristic claim, its scale/basis, and its limitations. | Apply A.10 only when evidence or source reliance for that characteristic claim is current; characterization is not evidence merely by being decision-relevant. | `C.11` may consume the bounded characteristic together with other premises and still choose, reject, probe, or reroute. |
@@ -299,7 +299,7 @@ The `RelianceDisposition` table below gives the seven dispositions. Check what t
 | Source-looking evidence use or attempted use | First A.10 action | Escalation trigger | Forbidden overread |
 | --- | --- | --- | --- |
 | Ordinary source-backed report, record, citation, observation, model card, datasheet, data card, or publication excerpt | Name the claim, carrier, producer or Method trace when relied on, evidence-provenance path, and bounded evidence use. Add currentness, a locally plausible unsupported use, and a stop or reopen condition when they change reliance. | Open B.3 only when a named assurance claim is current; open A.21 for a required or relied-on gate decision, A.15 or A.15.1 for Work, or another pattern only when that relation is claimed. | Evidence presence as approval, gate passage, assurance, release permission, Work authority, control authority, or safety acceptance. |
-| Confidence, calibration, prediction interval, abstention reason, or selective-action cue | Name the act and the assumptions of the selected inference or calibration method. Retain its calibration population and exchangeability when that method requires them, and the window, shift, applicability, and stop condition that bound this evidence use. Use `pass` or `degrade` only for that use; exclude a locally plausible unsupported wider use when the distinction matters. | Open C.27 or G.11 when timing, expiry, refresh, distribution shift, monitoring, or applicability changes the act; open B.3 only for a named assurance claim. | Confidence as global permission, trust, readiness, safety, release reliance, or engineering justification. |
+| Confidence, calibration, prediction interval, abstention reason, or selective-action cue | Name the act and the assumptions of the selected inference or calibration method. Retain its calibration population and exchangeability when that method requires them, and the window, shift, applicability, and stop condition that bound this evidence use. Use `pass` or `degrade` only for that use; exclude a locally plausible unsupported wider use when the distinction matters. | For timing or expiry state the relevant interval (C.27.TA) and what it warrants (C.27). Use G.11 for refresh when distribution shift, monitoring or a change in applicability matters; open B.3 only for a named assurance claim. | Confidence as global permission, trust, readiness, safety, release reliance, or engineering justification. |
 | Generated explanation, generated summary, or didactic reconstruction | Recover the source or source-to-target relation claimed; use E.17.EFP only when explanation-use ambiguity still changes the interpretation or use. For a claim used beyond source-finding, recover its source basis or independently established inference/result and its A.10 evidence-provenance path. | Apply the rule defining or testing that operative claim; B.3, A.21 or A.15 applies only to its own current question. | Treating fluent wording alone as evidence, assurance, approval, gate passage, Work or permission. |
 | Conformance label, `CV.Status`, benchmark result, score, semantic-fidelity marker, or CV-looking publication near release | Recover the declared relation: measurement or marker relation, `A.20` step-local CV status, `A.21` gate check, `E.19` admission/refresh review result, `E.21` pattern-quality evaluation result, `C.16` characterization, or external-rule source named by value. A score label alone selects neither E.19 nor E.21. | Use `A.21` to obtain a required decision from a named gate or to check a relied-on `GateDecisionResult` against its profile and effective checks. Use `B.3` for a named assurance claim. | Conformance or a score as an unrestricted value, adequacy, release, safety, trust or gate conclusion outside the declared relation. |
 | Provenance, authenticity, C2PA-like credential, SLSA-like attestation, build record, or status-register display | State the bounded origin, history, build, or currentness claim being evidenced and the source relation carrying it. Retain the method/production trace, holder, status, verifier rule, and relying-context facts required by that claim or verification regime. | Open the record or relation that carries truth, permission, safety, release, gate passage, work occurrence, or assurance only when that relation is being claimed by value. | Provenance, authenticity, or status-currentness as truth, safety, approval, permission, release, gate passage, or assurance. |
@@ -311,7 +311,7 @@ Observed-effect or consequence evidence supports what happened or is credibly re
 
 If a proxy marker, benchmark, confidence value, dashboard metric, or score becomes the primary driver for action, release, resource allocation, a participant's status, or P2W priority, check whether the claim being made also raises an `E.13` proxy-to-objective question. Do not open `E.13` for every metric; open it only when the proxy is being used as the target or decision driver.
 
-Use `C.26.1` when publication, observation, or another interaction changes the represented state while its output is being used as if it were a passive read, export, comparison, or decision input. First identify what the interaction changed and which use of the output must change. This is the probe-coupled question for a dashboard, warning, label, or public status display; ordinary influence without the false passive-read use does not activate it.
+Use `C.26.1` if publishing a dashboard, issuing a warning or another interaction may have affected the state or how the output represents it. Which reading do the timing and evidence support? Check the effect before accepting or rejecting a passive reading. Where the output already has an adequate interpretation, use it directly.
 
 | `RelianceDisposition` | A.10 classification | Minimum A.10 statement |
 | --- | --- | --- |

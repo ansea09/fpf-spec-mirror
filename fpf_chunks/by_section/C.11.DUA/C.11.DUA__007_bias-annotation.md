@@ -6,14 +6,15 @@ section_id: "C.11.DUA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:6 — Bias-Annotation"
-line_start: 64203
-line_end: 64208
+line_start: 65149
+line_end: 65154
 dependencies:
   - "A.10"
+  - "B.5.2"
   - "C.11"
   - "C.11.CRC"
   - "C.18"
@@ -21,6 +22,8 @@ dependencies:
   - "C.28"
   - "C.28.CM"
   - "C.28.IE"
+  - "C.38"
+  - "C.40"
   - "C.43"
   - "C.46"
   - "D.4"

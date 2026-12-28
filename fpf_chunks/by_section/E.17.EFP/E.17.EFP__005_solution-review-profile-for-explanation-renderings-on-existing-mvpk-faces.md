@@ -6,12 +6,12 @@ section_id: "E.17.EFP:4"
 section_title: "Solution — review profile for explanation renderings on existing MVPK faces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__005_solution-review-profile-for-explanation-renderings-on-existing-mvpk-faces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:4 — Solution — review profile for explanation renderings on existing MVPK faces"
-line_start: 132198
-line_end: 132463
+line_start: 133148
+line_end: 133413
 dependencies:
   - "A.10"
   - "A.15"
@@ -160,7 +160,7 @@ A publication-side reviewer starts with five questions:
 1. Which source edition is intended: what ClaimGraph, EntityOfConcern and effective ReferenceScheme identify it?
 2. What explanation did the reader ask for? Can the reader recover the relation and its grounds over the requested range from this expression and the sources they can use in time? Retain the qualifications, source references and omission disclosures that affect this use.
 3. Does the text assert changed content or concern another entity or effective scheme? If so, which exact target and independently obtaining source-to-target relation support its expression?
-4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and which explanation class changes the reader's next action?
+4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and what, if anything, does its class change for the reader’s conclusion or action?
 5. Has the expression begun carrying another unsupported claim, relation, reliance or deliberately coarsened use that must return to its direct pattern?
 
 **How do I find a missing condition?** Start where the source gives a reason for a choice. Hold the other grounds fixed where possible and ask what the source warrants if that reason fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the explanation for this choice fails? Recover what distinguishes those situations and show the reader where to establish it.
@@ -194,7 +194,7 @@ In field form, the local assignment is `explanationClass = SourcePinnedExplanati
 
 Class assignment follows, and never replaces, the ontic first screen.
 
-- `SourcePinnedExplanation` qualifies an expression or representation that expresses enough of the exact source edition for the declared use, with action-changing qualifications, source return and use-relevant omissions recoverable. It claims no whole-source coverage.
+- `SourcePinnedExplanation` qualifies an expression or representation that expresses enough of the exact source edition for the declared use, with qualifications needed for the reader’s conclusion or action, source return and use-relevant omissions recoverable. It claims no whole-source coverage.
 - `SourceLinkedExplanationReconstruction` qualifies a non-obvious connective only when it remains in the same source ClaimGraph. Either a stated derivation from the exact source claims recovers it, or the source ClaimGraph already reports an exact relation occurrence shown independently to obtain under its defining pattern. An independently true relation that the source does not claim belongs to another target ClaimGraph.
 - `DidacticRetelling` qualifies teaching or onboarding use of a sufficient source expression, including a partial expression, or of an exact target connected under `A.6.3.CR`, `A.6.3.CSC` or another applicable pattern when pedagogy changes claims, concern or effective scheme.
 - `SpeculativeRetelling` qualifies only the bounded exploratory use of an expression of a separately constituted hypothesis episteme, normally produced under `B.5.2`. It is not a speculative expression of the original source ClaimGraph.
@@ -210,7 +210,7 @@ A practical order is:
 1. identify the source's ClaimGraph, exact concern and effective scheme;
 2. test sufficiency of the text for the declared use, including qualifications and omissions;
 3. identify any changed target and independently obtaining source-to-target relation;
-4. identify the expression or representation and assign an EFP class only if that explanation-use distinction changes the reader's next action.
+4. identify the expression or representation and assign an EFP class only if that explanation-use distinction changes what the reader can conclude or do.
 
 Use `SourcePinnedExplanation` for a sufficient source expression, `SourceLinkedExplanationReconstruction` for an already justified connective explanation, `DidacticRetelling` for bounded teaching use of the identified source or target, and `SpeculativeRetelling` only for a separately constituted hypothesis episteme. A missing prerequisite returns its exact gap. Any narrower reader-help use must itself satisfy the source-expression test.
 
@@ -267,7 +267,7 @@ When a reader-fit difference changes the bounded or blocked use, state only the 
 
 ##### E.17.EFP:4.5.a. - Preservation rule
 
-Every published explanation expression under this profile expresses enough of one exact episteme edition for the declared use. Source identity rests on ClaimGraph, exact EntityOfConcern and effective ReferenceScheme. Sufficiency rests on retained action-changing qualifications, source return and disclosure of use-relevant omissions. A partial expression may satisfy both.
+Every published explanation expression under this profile expresses enough of one exact episteme edition for the declared use. Source identity rests on ClaimGraph, exact EntityOfConcern and effective ReferenceScheme. Sufficiency rests on keeping the qualifications needed for the reader’s conclusion or action, source return and disclosure of use-relevant omissions. A partial expression may satisfy both.
 
 Insufficiency does not constitute a target. Changed content, concern or effective scheme requires its own identity decision and any claimed source-to-target relation. E.24.PUB publication occurrence remains separate, and the EFP class changes neither identity nor relation.
 

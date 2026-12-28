@@ -6,12 +6,12 @@ section_id: "D.7:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:5 — Archetypal Grounding"
-line_start: 113679
-line_end: 113718
+line_start: 114629
+line_end: 114668
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -53,7 +53,7 @@ Could the workplace give everyone a paid hour for personal business on the exist
 
 A dispatcher allowed to know the pair learns it in time to give each assistant a different slot. Two suffice. Without dispatch or consultation, suppose each assistant must choose a slot knowing only whether they must call, before seeing any other assignment or call. Each therefore needs one assignment whenever called upon. Any two assignments conflict by §4.3, so no two can share a slot even though all three calls will never be needed together. Giving each assistant a different slot works.
 
-Now suppose the two possible pairings must look alike to each assistant who has to call. Each sees their own time and nothing about the other call. Even a private instruction could give away the partner: a different time for each pairing would distinguish the two. Under the fixed rule in §4.5 the dispatcher must give each assistant the same slot with either partner. Again all three assignments must differ. Keeping those three times fixed protects the pairing if nothing else reveals it. Before paying for a dispatcher, whose knowledge would the change actually let us use?
+Now suppose the two possible pairings must look alike to each assistant who has to call. Each sees their own time and nothing about the other call. Even a private instruction could give away the partner: a different time for each pairing would distinguish the two. Under the fixed rule in §4.5 the dispatcher must give each assistant the same slot with either partner. Again all three assignments must differ. With those three times fixed, neither caller can tell from their own slot who the other caller is. The assistant with no call can still identify the pair if they know exactly two must call. Before paying for a dispatcher, whose knowledge would the change actually let us use?
 
 #### D.7:5.2 - Episteme: which recommendation can the committee publish?
 

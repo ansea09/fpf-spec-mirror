@@ -6,12 +6,12 @@ section_id: "B.4.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:4 — Solution"
-line_start: 50857
-line_end: 50954
+line_start: 51801
+line_end: 51898
 dependencies:
   - "A.15"
   - "A.16"
@@ -40,7 +40,7 @@ Choose how far to follow the cue. Hold the local observation fixed and vary its 
 
 **Which questions can one warning open?** For action, find a response the recipient can carry out in time under the conditions still possible. For an explanation, find an observation on which the competing accounts could differ. For a duty, identify the applicable rule or undertaking. [What made it binding on this party](https://fpf.tools/A.2.8:4.2)? Establish whether the trigger occurred and the duty still holds. Where action could destroy evidence for a second inquiry, locate what can be observed or preserved before intervening without delaying a required response. Distinguish a predicted breach from a trigger that has already occurred. The terms may require action on the forecast itself.
 
-**When the warning concerns elapsed time**, identify the start and end each report actually uses. For the same occurrence and end on a common time scale, subtract the shorter elapsed time from the longer. The common end cancels, leaving the interval between their starts. To attribute it to a particular activity, establish that its boundaries match those starts. To intervene during the interval, work back from [when an intervention could still help](https://fpf.tools/C.27.RTA:4.4.1). Which signal could the recipient recognise and act on in time?
+**When the warning concerns elapsed time**, identify the start and end each report actually uses. For the same occurrence and end on a common time scale, subtract the shorter elapsed time from the longer. The common end cancels, leaving the interval between their starts. To attribute the whole interval to an activity, establish that it occupied the interval, accounting for any gaps. To count several periods of waiting, establish when the request was waiting and count each such period once. To intervene during the interval, work back from [when an intervention could still help](https://fpf.tools/C.27.RTA:4.4.1). Which signal could the recipient recognise and act on in time?
 
 **What would make the recipient choose differently next time?** If the recipient will have to choose again, vary a ground for today's choice while keeping the published result fixed. What would tell them it had changed? Check that following the proposed route leaves them a way to learn that in time (§20.2).
 

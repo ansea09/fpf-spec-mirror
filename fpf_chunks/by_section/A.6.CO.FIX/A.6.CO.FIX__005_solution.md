@@ -1,0 +1,69 @@
+---
+chunk_kind: "child"
+pattern_id: "A.6.CO.FIX"
+pattern_title: "Make Local Corrections Work Together"
+section_id: "A.6.CO.FIX:4"
+section_title: "Solution"
+source_path: "FPF-Spec.md"
+output_path: "by_section/A.6.CO.FIX/A.6.CO.FIX__005_solution.md"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+heading_path:
+  - "A.6.CO.FIX — Make Local Corrections Work Together"
+  - "A.6.CO.FIX:4 — Solution"
+line_start: 18697
+line_end: 18737
+dependencies:
+  - "A.3.3.TR"
+  - "A.6.CO"
+  - "C.31"
+  - "C.39"
+  - "C.43"
+keywords:
+  - "convergence"
+  - "fairness"
+  - "idempotence"
+  - "potential games"
+  - "self-stabilisation"
+---
+
+### A.6.CO.FIX:4 - Solution
+
+Find out **what each agent would set right** and what would prompt it to act. Would a result that satisfied them all be usable? Try the repairs on one another’s results. Where a reason to intervene returns, follow the whole sequence. Which intervention must actually take effect, and while which conditions still hold?
+
+#### A.6.CO.FIX:4.1 - What would count as recovery?
+
+From the use of the shared result, establish which conditions must hold together, what must never be interrupted and what may wait. Must the agents reach a usable condition once, stay within a usable range, stop making changes or agree on a particular outcome? Check each requested property. Stable service can require continuing changes.
+
+For each agent find what it examines, when it reads it, what would satisfy it, and what it can actually change. Get the effect from the procedure, permissions and observed work. A rule may merely report a deviation. Include any effect on service during a change. Keep pending changes and the readings that prompted them whenever they affect what can happen next. Include any new disturbance that must be tolerated during recovery. State when you may assume the disturbance has ceased.
+
+If all local conditions have to hold together, try to meet them together with the conditions of use. Where they conflict, isolate the incompatible contributions. Change the local targets, separate what each may alter or renegotiate the result. Merely changing turn order cannot make incompatible conditions hold together.
+
+#### A.6.CO.FIX:4.2 - Which correction can undo which?
+
+Start wherever an agent can change something another uses, including the sign by which the other recognises success. Apply the first change. What will the next agent now see and do? Can a decision taken before the change still take effect? Compare the opposite order and any actual overlap. If reading and writing can be separated, [treat them as separate steps](https://fpf.tools/A.3.3.TR:4.1). Follow the changes until the agents can stop, the promised recovery occurs or an earlier situation recurs. Look also for an unusable result nobody will correct.
+
+Two shortcuts can justify a design. Use the one for which you can establish the premises.
+
+* **Repetition and order.** On a range the actions cannot leave, let each act determine the next state from the current one. Check over that range that doing each twice gives the same state as doing it once, and that exchanging any two consecutive acts leaves their joint result unchanged. With finitely many such rules and no other changes, once every rule has run, none can change the result. Move a new application next to its earlier occurrence and drop the repetition. The same argument gives the same result for all covering orders **from the same start**. Check that result against the use and check intermediate effects separately.
+* **Progress even when order matters.** In a finite range, try to rank situations so every permitted change moves strictly forward. To find such a ranking, repeatedly remove the situations with no remaining incoming change, putting each batch before the next. If any remain, following predecessors among them must repeat a situation. There is a cycle of changes. If none remain, the ordering bounds the number of changes. Check what can happen without a change and where the work can come to rest. When agents choose what improves their own position, use the improvements they can actually make. A move chosen from an old reading may no longer improve anything.
+
+These are sufficient arguments under their conditions. Failure to exchange two acts need not prevent recovery. Even a cycle need not be sustainable under the actual rules for taking turns.
+
+#### A.6.CO.FIX:4.3 - Can the corrections keep missing their opportunity?
+
+Start with the [possible changes and stops](https://fpf.tools/C.31:4.1.1) from §4.2. A sequence that restores the result tells you what to arrange. To rely on autonomous restoration, ask **which failures to restore are still permitted**. A constraint on turn order counts only if it is secured. A limit on waiting needs its own grounds.
+
+For this test take a finite set of states and rules. Include enough of the past in each state to determine all possible next steps. Suppose every rule can be called at any time, even when it does nothing. Each call makes one step. Every rule must be called infinitely often on an endless run and there are no other restrictions on order. Include all outcomes of the calls and keep the rule name on every step. Assume every infinite path of such steps that meets the call rule is possible. A separate assurance that failures stop after some finite but unknown number of calls would change this assumption.
+
+1. From the allowed starts follow all paths until they reach the required condition. Keep the states reached **without** meeting it and the steps between them. Exclude any permitted final stop there before claiming recovery.
+2. Group these states by mutual reachability along the retained steps. In any one such group, can you find a step staying inside for **each** rule? Count a call that leaves the state unchanged.
+3. If so, take one such step for each rule and connect them within the group into a round trip. Repeating it gives every rule a turn and never restores the result. Conversely, an endless failure eventually visits only states it visits infinitely often. They can reach one another, and each rule takes a step among them. Thus finding no such group rules out endless failure on these terms.
+
+If instead only continuously enabled rules must eventually run, look for a group containing a cycle. For each rule require either an internal step or a state in the group where the rule is disabled **in the original work**. Having only steps out to success is not being disabled. Connect the steps and visits, including the cycle, as before. Repeated disablement excuses an omitted rule under this weaker condition. This test does not apply if even a fleeting but recurring opportunity must be taken.
+
+#### A.6.CO.FIX:4.4 - Change the interaction that sustained the failure
+
+Use the failed run. Where does a repair create another fault, or where is a useful opportunity lost? Try keeping one agent from overwriting the other’s contribution, requiring a current reading before acting, or letting the necessary repair finish before another can remove its occasion. Establish who can recognise that occasion and secure that order. If no one can, change the information, combine the changes or redesign the contributions.
+
+Recheck the new stops and returns, including work already in progress at the switch. To stay within a range, check every permitted next step from each reachable state in it. To agree on an outcome, compare the possible outcomes on the distinctions that matter to the recipient. To promise a time, include delays between calls as well as the [duration of the changes](https://fpf.tools/C.39:4.3.4.17).
+

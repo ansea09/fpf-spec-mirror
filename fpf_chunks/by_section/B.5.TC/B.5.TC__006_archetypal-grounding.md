@@ -6,12 +6,12 @@ section_id: "B.5.TC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:5 — Archetypal Grounding"
-line_start: 54664
-line_end: 54709
+line_start: 55610
+line_end: 55655
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -57,7 +57,7 @@ Make the terms cancel. Use the average of the two velocities instead of just the
 
 `V = ((1 − s²)v − 2sq)/(1 + s²)`
 
-**What if my tool allows only a fixed sequence of additions, subtractions and multiplications?** From q = 1 and v = 0, with h the only variable input, these operations keep both outputs polynomial in h. Exact conservation on an interval would give `Q² + V² = 1` throughout it. If either polynomial varies, the leading coefficient of `Q² + V² − 1` is a sum of positive squares. Such a polynomial cannot vanish on an interval. But constant outputs cannot give the initial rate `dV/dh = −1` at zero required by the equation of motion.
+**What if my tool allows only a fixed sequence of additions, subtractions and multiplications?** From q = 1 and v = 0, with h the only variable input, these operations keep both outputs polynomial in h. Exact conservation on an interval of positive length would give `Q² + V² = 1` throughout it. If either polynomial varies, the leading coefficient of `Q² + V² − 1` is a sum of positive squares. Such a polynomial cannot vanish on an interval. But constant outputs cannot give the initial rate `dV/dh = −1` at zero required by the equation of motion.
 
 If a supplier gives us the reciprocal of `1 + s²` for each chosen h, those same operations now suffice. To vary h independently we need a way to obtain the new factor. The theories agreed all along. The restriction concerned the construction.
 

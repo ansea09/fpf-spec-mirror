@@ -6,16 +6,18 @@ section_id: "G.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__007_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:5 — Archetypal Grounding"
-line_start: 155989
-line_end: 156041
+line_start: 156939
+line_end: 156991
 dependencies:
+  - "A.19.SelectorMechanism"
   - "C.11"
   - "C.18"
   - "C.19"
+  - "C.22"
   - "C.23"
   - "C.24"
   - "C.32.P2S"
@@ -26,7 +28,7 @@ dependencies:
   - "G.0"
   - "G.11"
   - "G.2"
-  - "G.2-G.4"
+  - "G.4"
   - "G.5"
   - "G.6"
   - "G.9-G.11"
@@ -73,7 +75,7 @@ keywords:
 | Receiving situation | Complete result and changed action |
 | --- | --- |
 | The pump decision in §0.5 retains both Methods, with no admitted ordering. | Emit its unordered `Shortlist`; the receiver still has a choice to make. |
-| A declared comparator orders family_B before family_A for the specialist handoff. | Emit a `RankedShortlist` with `[family_B, family_A]`, the comparator and supporting basis pins, and the handoff use. A request for an order alone supplies no comparator. |
+| The team retains family_B and family_A for a later choice and its declared comparator orders B before A for the handoff. | Emit a `RankedShortlist` with `[family_B, family_A]`, the comparator and supporting basis pins, and the handoff use. A request for an order alone supplies no comparator. |
 | The cohort decision includes `FPF@C`, `Domain@D` and `Local@L` together. | Emit the §4.4b `JointUseSet` with all three editions and the conditions under which the cohort is to use them. |
 | Required selection grounds are missing, or the established gates exclude every candidate and prevent selection. | Emit `AbstainOutcome` with the respective unknown or failed condition and its basis. Use `EscalationOutcome` only for a justified further inquiry or action. If an admitted Select application instead returns an empty set under its declared criteria, preserve that actual result and explain its scope. |
 
@@ -99,7 +101,7 @@ A training cohort needs `FPF@C`, `Domain@D`, and `Local@L` together. The edition
 
 Keep the exact admitted Methods, row editions, and grouping basis from §0.5. In a gated variant, the matching G.4 task map makes `AC_InputConditionGate-E1` from G.4 §5 applicable to `ThresholdTrendReviewMethod-E2`. Consume that clause's value and threshold rather than define either in G.5. For the two-condition case there, the returned `fail` excludes that row from the assurance-gated set. Replacing its joint probability with minimum would wrongly retain it. Suppose triage keeps all rows with positive eligibility findings and requires at least one. Retain any others that qualify. If none do, report the stop as in §4.4b.
 
-If the dependence model is missing, use the clause's `unknown` branch rather than pass by a high F. In the ordinary, non-assurance question of §0.5, both grounded rows still form the unordered `Shortlist`. A formal proof, a limited complementary study, and an overlapping contrary result can remain separate support with their limitations; neither weak additional evidence nor the absence of an unjustified common score automatically removes a Method. A defeated necessary premise still changes the eligibility that actually relies on it.
+At the same 0.85 threshold with only the two marginals, both outcomes are possible. Apply the clause's `unknown` rule. The lower bound already suffices to establish P(A ∩ B) ≥ 0.8 (G.4 §5). High F supplies no missing dependence premise. In the ordinary, non-assurance question of §0.5, both grounded rows still form the unordered `Shortlist`. A formal proof, a limited complementary study, and an overlapping contrary result can remain separate support with their limitations; neither weak additional evidence nor the absence of an unjustified common score automatically removes a Method. A defeated necessary premise still changes the eligibility that actually relies on it.
 
 **Why the same correspondence can serve one use and fail another.**
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:5 — Archetypal Grounding"
-line_start: 11262
-line_end: 11295
+line_start: 11348
+line_end: 11381
 dependencies:
   - "A.10"
   - "A.13"
@@ -52,7 +52,7 @@ Verify the source window, correlation key and preparation settings (§4.2). Can 
 
 #### A.3.1.MR:5.3 - Record-only lowering
 
-Three timestamped records show that one operator checked A before B on three shifts, but the performer assignments, applicability, source window, and purpose of the sequence cannot be grounded. The useful result is an observed sequence in those records and a list of missing facts. It is not a candidate Method account, Method, or MethodDescription.
+Three shift records establish that the same operator checked A before B on all three occasions. They leave the assignment, purpose, conditions of use and extent of observation unknown. Report the observed regularity and those gaps. The records alone establish neither what guided the order nor when the operator would follow it again. They do not establish a Method or a MethodDescription.
 
 #### A.3.1.MR:5.4 - A useful account without another investigation
 
@@ -60,5 +60,5 @@ In a constructed continuation of the pump-inspection case, the supervisor needs 
 
 If the receiving use changes to deciding whether to retain the fixed inspection order when a vibration cue is present, the cue response becomes a load-bearing distinction. State the question and preserve the unresolved boundary even when a fifth visit is unavailable.
 
-Select an investigation only if a suitable performer, source access, permission and window make useful discrimination worth its whole burden. Neither the useful question nor an available plan admits a Method or supplies an observed answer.
+Choose an optional investigation only if a suitable performer, source access, permission and time make useful discrimination worth the whole burden. Neither the useful question nor an available plan admits a Method or supplies an observed answer.
 

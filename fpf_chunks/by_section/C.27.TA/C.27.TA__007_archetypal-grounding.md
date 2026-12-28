@@ -6,12 +6,12 @@ section_id: "C.27.TA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__007_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:5 — Archetypal Grounding"
-line_start: 75188
-line_end: 75241
+line_start: 76138
+line_end: 76191
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -75,7 +75,7 @@ TemporalAspectStatementClaimContent:
   entityRulePatternCitation: A.22 plus the applicable C.30 architecture-structure pattern.
   sourceOrUseBoundaryRef?: the C.30 architecture claim supplying this expected recovery-timing assertion.
   claimOrWorkScopeRef?: A.2.6 claim scope for the pump-station operations service in the two comparison cycles.
-  aspectPredicate: recoveryTiming. Fewer hours below required capacity during overlapping outages in R15 than in the last full cycle under the old rule.
+  aspectPredicate: recoveryTiming. Total time below capacity during overlaps. Fewer hours below required capacity during overlapping outages in R15 than in the last full cycle under the old rule.
   temporalReference: release train cycle.
   windowOrInterval: all of R15 and the last full cycle under the old rule. Record separately when the new rule first applied to outage decisions.
   measuredReadingRef?: hours below required capacity during overlapping outages in each cycle, including the last full cycle under the old rule, if measured under C.16.
@@ -84,14 +84,14 @@ TemporalAspectStatementClaimContent:
   receivingUseRulePatternCitation: A.3.4 for bounded transformation, C.30 for selected architecture structure, and the evidence/result pattern for an observed effect.
   validityOrCurrentnessCondition?: valid only while the same selected structure, release train, and conflict indicator remain in force.
   refreshOrReopenCondition?: reopen if the conflict indicator worsens, the release train changes, or the selected structure changes before R15 close.
-  blockedLocalOverread: to assess the effect, compare actual shortfalls under comparable demand and identify which outages the rule changed.
+  blockedLocalOverread: compare shortfalls under comparable demand. To attribute a difference to the rule, establish which decisions it could affect and what would have happened under the alternative (C.28).
 ```
 
 #### C.27.TA:5.4 - Work Rhythm
 
 “Each approval follows its corresponding review” states relative order even without a calendar date ([§4.1](https://fpf.tools/C.27.TA:4.1)). A deadline adds a different constraint.
 
-A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same submission from receipt through the handoff to the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first stage starts at submission, each stage takes at most one elapsed day, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the agreed submission and delivery times can give the duration directly.
+A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same request from submission through receipt, handoff and delivery of the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first reviewer receives the request at submission, each reviewer finishes within one elapsed day of receiving it, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the agreed submission and delivery times can give the duration directly.
 
 A turnaround commitment allows irregular arrivals and deliveries. If the question concerns the rhythm of the work, identify the events meant to recur and the relation their timing must preserve. For example, a second review scheduled before the next publication depends on the phase of the first handoff within each publication cycle. Check that relation over the cycles covered by the claim.
 

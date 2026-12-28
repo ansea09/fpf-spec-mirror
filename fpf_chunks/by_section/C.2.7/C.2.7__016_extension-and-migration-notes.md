@@ -6,12 +6,12 @@ section_id: "C.2.7:15"
 section_title: "Extension and Migration Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__016_extension-and-migration-notes.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:15 — Extension and Migration Notes"
-line_start: 60412
-line_end: 60421
+line_start: 61358
+line_end: 61367
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -41,7 +41,7 @@ keywords:
 A new factor needs its own question. Test it under §18.2.
 
 #### C.2.7:15.2 - Migration from alias-heavy prose
-Expand aliases before comparisons, Bridge claims or later use (§16.3).
+Recover the factors behind an alias when the comparison, Bridge claim or later use depends on them (§16.3, §18.3).
 
 #### C.2.7:15.3 - Boundary reminder
 A change of code can leave the permitted use unchanged. Check its conditions (§17.2).

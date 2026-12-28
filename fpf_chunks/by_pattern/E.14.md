@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.14.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
-line_start: 129051
-line_end: 129506
+line_start: 130001
+line_end: 130456
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -327,8 +327,8 @@ The **Working-Model layer remains the canonical publication face** for authors a
 
 | Bias | Symptom in drafts | Response | Where to check this |
 | --------------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| **Formalism capture**             | Treating a constructive narrative as “the real thing,” with **ut:\*Of** reduced to a label. | Re‑assert Working‑Model primacy: publish in **ut:\*Of**; attach assurance **downwards** only when needed.                                      | E.8 template; Notational‑Independence guard‑rail.                    |
-| **Canonical inversion**           | Demanding constructive grounding for epistemic links by default.                            | Keep the **progressive** stance: prefer Logical/Mapping assurance for knowledge claims; raise to Constructive only when structure is at issue. | Authoring template; Working‑Model pattern family.                    |
+| **Formalism capture**             | Treating a constructive narrative as “the real thing,” with **ut:\*Of** reduced to a label. | State the claim in the reader’s terms or use the corresponding **ut:\*Of** relation. Give the assurance that use requires beneath it.                                      | E.8 template; Notational‑Independence guard‑rail.                    |
+| **Canonical inversion**           | Demanding constructive grounding for epistemic links by default.                            | Supply the logical, mapping or empirical support the claim needs. Give a construction account when the profile or use requires it for a structural claim (§5.4). | Authoring template; Working‑Model pattern family.                    |
 | **Layer leakage (order and time)** | Inferring parthood from sequence, phase labels, or temporal coverage alone. | Establish a Work-part claim under A.15.1 or a proper-phase claim under A.14; keep order and temporal claims separate. | A.15.1, A.14, and the applicable temporal or ordering pattern. |
 | **Collection and composition swap** | Using a collection's belongs-to claim as if it implied **ComponentOf**, or treating a `set` narrative as the source of belonging. | Keep collection identity and belonging separate from integrated assembly; a C.13 account reports those facts and creates none of them. | Working-Model mereology guidance in Parts B and C. |
 | **Notation lock‑in**              | Letting a diagram or syntax define meaning.                                                 | Apply **Notational Independence**: explain interpretation and any operative use; mark illustrative renderings informative, and retain reasoning or construction steps under E.5.2.                               | Notational‑Independence guard‑rail.                                  |

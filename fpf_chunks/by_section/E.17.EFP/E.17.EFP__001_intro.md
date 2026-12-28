@@ -6,12 +6,12 @@ section_id: "E.17.EFP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:intro — Intro"
-line_start: 132095
-line_end: 132169
+line_start: 133045
+line_end: 133119
 dependencies:
   - "A.10"
   - "A.15"
@@ -73,7 +73,7 @@ Omitting other source content neither claims whole-source coverage nor by itself
 
 The note names a source-to-target relation when the text expresses a separately identified target, including a changed concern or effective scheme. MVPK face, pins, provenance, and other source fields are inherited by reference unless ambiguity or a load-bearing use makes them relevant.
 
-**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop expanding the reader’s note. Check [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) separately for any required record of the source and reasoning. If a class distinction still changes what to do, use the compact EFP result.
+**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop expanding the reader’s note. Check [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) separately for any required record of the source and reasoning. If a class distinction still affects what the reader can conclude or do, use the compact EFP result.
 
 **Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect the status of a participant covered by the decision, or be cited as evidence, approval, engineering justification, gate, or release reliance.
 

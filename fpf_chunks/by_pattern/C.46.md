@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.46.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
-line_start: 110919
-line_end: 111127
+line_start: 111869
+line_end: 112077
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"
@@ -117,7 +117,7 @@ What could explain that loss? Look at what the invitation tells people, which al
 
 #### C.46:4.5 - Change what people can decide before they commit
 
-Put the plausible accounts side by side. Which would have you do different work? Start where the answers part. Whose evidence could tell you in time whether the contribution was unnecessary, inaccessible, refused on good grounds or supplied another way? Look there, including outside the service. Compare requests with the work that gave rise to them. A recipient can show what was missing, a provider what it could supply and another participant what it displaced. Seek only the information the decision warrants, with the necessary permission. If asking draws attention to the problem or opens access, [include that inquiry in the offer you compare](https://fpf.tools/C.28.CM:4.6.2).
+Put the plausible accounts side by side. Which could change your conclusion or call for different work? Start where the answers part. Whose evidence could tell you in time whether the contribution was unnecessary, inaccessible, refused on good grounds or supplied another way? Look there, including outside the service. Compare requests with the work that gave rise to them. A recipient can show what was missing, a provider what it could supply and another participant what it displaced. With the necessary permission, seek only what the decision or a required finding calls for. If asking draws attention to the problem or opens access, [include that inquiry in the offer you compare](https://fpf.tools/C.28.CM:4.6.2).
 
 For a required gain in the number of successes on a common basis, start from the difference between the known counts (§4.4). How many further successes on either side could move it across the decision boundary? Locate the unobserved work that could supply them. If even the most favourable answer from one group could not settle the choice, look for what else you would need. Do not seek identities for a decision that needs only totals. For a guarantee to a particular recipient, recover their own alternatives. For the withdrawal in §4.4, how many of the `b` successes would fall **outside** the group of `r`? If that count is `c`, then `b − c` of the original `r` still succeed. The loss is `r − (b − c)`. An authorised comparison can return just `c` if it establishes this overlap. Even random assignment to one of the two offers leaves open which of those succeeding without the option would belong to the `r` under the other offer. A person who makes no request under one arrangement might ask under another.
 

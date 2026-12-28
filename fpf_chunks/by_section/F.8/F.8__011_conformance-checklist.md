@@ -6,12 +6,12 @@ section_id: "F.8:8"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__011_conformance-checklist.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:8 — Conformance Checklist"
-line_start: 146421
-line_end: 146439
+line_start: 147371
+line_end: 147389
 dependencies:
   - "A.11"
   - "A.15"
@@ -64,10 +64,10 @@ keywords:
 
 | Check | Pass condition |
 | --- | --- |
-| `CC-F8-01` | The expression, governed value or relation, subject pattern, and proposed use are named before the disposition. |
+| `CC-F8-01` | The expression, governed value or relation, subject pattern, and proposed use are named before selecting a name. If blocked, identify what still needs to be established. |
 | `CC-F8-02` | The designation identifies the intended object or relation. When an expression carries several distinct designation claims, each needed claim is recoverable. |
 | `CC-F8-03` | The naming ReferenceScheme and local-sense claim are stated. A cell, basis relation, or selected Structure appears only when the naming use needs that object. |
-| `CC-F8-04` | The selected naming treatment is sufficient for the proposed use; a stronger object has a receiving need that adequate ordinary wording or an existing designation does not meet. |
+| `CC-F8-04` | The treatment meets the need. For a stronger treatment show where simpler wording or an existing name falls short or costs more over the expected uses (§4). |
 | `CC-F8-05` | Reuse preserves kind, scope, occurrence identity, local-sense claim, admitted use, authority, and lineage. |
 | `CC-F8-06` | A system-role-kind designation follows A.2 and C.3 recovery of the kind and does not require an F.4 description. If the description is separately needed, its label remains distinct from the kind designation. |
 | `CC-F8-07` | Classification and assignment remain under C.3 and A.2.1. For a name referring to performed Work, establish the A.13 performer basis at the claimed scale and the A.15.1 occurrence. An assignment-specific attribution needs its own F.6 grounds. A name alone supplies none of these. |

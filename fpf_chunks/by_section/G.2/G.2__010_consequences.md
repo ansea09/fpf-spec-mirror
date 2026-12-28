@@ -6,12 +6,12 @@ section_id: "G.2:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:9 — Consequences"
-line_start: 154390
-line_end: 154397
+line_start: 155340
+line_end: 155347
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -52,8 +52,8 @@ keywords:
 
 ### G.2:9 - Consequences
 
-* **Positive:** Downstream CHR/CAL/dispatch work becomes faster and less ambiguous because the pack is citable and structured.
-* **Positive:** Plural claims remain available, with the correspondences and comparison basis needed for any joint use.
+* **Positive:** Downstream authors can cite the source claim and inspect why it was included without repeating the search.
+* **Positive:** Plural claims remain available, along with the grounds and limits of each justified comparison or joint use.
 * **Positive:** Refresh becomes tractable because pins and typed causes exist.
 * **Negative:** Adds authoring overhead (ledger, flow record, micro‑examples, explicit pins).
 * **Negative:** Requires governance discipline to prevent the pack from becoming an uncontrolled “everything bucket”.

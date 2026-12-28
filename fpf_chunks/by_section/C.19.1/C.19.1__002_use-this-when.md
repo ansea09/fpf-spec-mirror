@@ -6,12 +6,12 @@ section_id: "C.19.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.1/C.19.1__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.19.1 — Bitter‑Lesson Preference (BLP)"
   - "C.19.1:0 — Use This When"
-line_start: 68727
-line_end: 68756
+line_start: 69673
+line_end: 69702
 dependencies:
   - "A.0"
   - "A.10"
@@ -43,9 +43,9 @@ keywords:
 ---
 
 ### C.19.1:0 - Use This When
-Use `C.19.1` when a current choice or policy makes a scale claim or invokes a declared generality preference: a narrower special-purpose approach is preferred over a general alternative, or a general approach is preferred because its measured performance is expected to improve across a declared scale window. For search, learning, planning, and agent substrates, the empirical Bitter Lesson can supply the motivating line. For a module relation, platform, organization design, evidence-bearing episteme or work arrangement, or selected structure, state that the move is a local analogy or policy rather than an empirical Bitter-Lesson result.
+Use `C.19.1` to compare performance across a range of resources or to apply a declared generality preference. Could a larger budget improve selection from a fixed list? Could it also change what reaches the chooser or how often a check accepts an error (§2)? For search, learning, planning, and agent substrates, the empirical Bitter Lesson can supply the motivating line. For a module relation, platform, organization design, evidence-bearing episteme or work arrangement, or selected structure, state that the move is a local analogy or policy rather than an empirical Bitter-Lesson result.
 
-The pattern governs only that scale-based comparison, preference, or waiver. It neither proves architecture adequacy nor turns a bearer label into a holon kind. For a bounded specialization, stop here under the direct pattern only when use requires neither a scale conclusion nor departure from an applicable generality preference.
+You can use the selection and error bounds in §2 on their own. The policy governs the scale comparison, preference or waiver. It neither proves architecture adequacy nor turns a bearer label into a holon kind. For a bounded specialization, stop here under the direct pattern only when use requires neither a scale conclusion nor departure from an applicable generality preference.
 
 When comparing a general adaptive loop with a specialized cycle or direct repair for an `E.23` use, use `C.19.1` only if the decision relies on scale advantage or a declared generality policy. The `E.23` loop still names the object under improvement, evaluation, cost and risk account, protected trade-offs, and stop or switch condition.
 

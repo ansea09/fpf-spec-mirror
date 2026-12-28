@@ -6,12 +6,12 @@ section_id: "G.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:4 — Solution"
-line_start: 159020
-line_end: 159187
+line_start: 159970
+line_end: 160137
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -131,7 +131,7 @@ DashboardSlice := <
 3. Apply A.18 and the A.19/G.0 rules used for comparison, normalization, distance or aggregation. Nominal and ordinal values remain non-arithmetic unless an explicit lawful transformation creates another Scale.
 4. Construct the `DHCRow` and `DashboardSlice` representations. Link each displayed claim to its result and replay basis. Label a reported rate with the population it describes. A filter can change the question the panel answers (§11).
 
-   **Can the view settle a question about a wider population?** Use the basis for extending the result in C.21:4.2. Show the range or estimate and whether it settles the decision. Retain the assumptions and uncertainty of an estimate. For a definite verdict from incomplete counts, establish that at least one account of the population fits the records. With that account in hand, keep the displayed facts fixed and seek an admissible account that reverses the verdict (C.29.1:4.4). Vary eligibility and outcomes together where the same fact affects both. Two such accounts establish that the view leaves the decision open. To settle it, rule out the opposite verdict. A bound wholly on one side of the threshold can do that. A bound spanning both sides may be too loose. If no account fits, report the conflict. If consistency is still in doubt, say which facts a reader can use independently.
+   **Can the view settle a question about a wider population?** Use the basis for extending the result in C.21:4.2. Give the range, estimate or supported bound needed for the question. State which conclusions it settles and what else the reader would need. Retain the assumptions and uncertainty of an estimate. For a definite verdict from incomplete counts, establish that at least one account of the population fits the records. With that account in hand, keep the displayed facts fixed and seek an admissible account that reverses the verdict (C.29.1:4.4). Vary eligibility and outcomes together where the same fact affects both. Two such accounts establish that the view leaves the decision open. To settle it, rule out the opposite verdict. A bound wholly on one side of the threshold can do that. A bound spanning both sides may be too loose. If no account fits, report the conflict. If consistency is still in doubt, say which facts a reader can use independently.
 
 **Stage C — Publish or refresh only when required**
 
@@ -162,8 +162,8 @@ DashboardSlice := <
 * `PatternScopeId`: `G.12:Ext.PortfolioTelemetry`
 * `GPatternExtensionKind`: `MethodSpecific`
 * `GoverningPatternId`: `G.5`
-* Conditional values: `TaskSignatureRef?`, resolved `DominanceRegime`, resolved `PortfolioMode`, and exact selector result and basis refs.
-* Set-returning semantics remain visible. A scalar headline is only a view annotation unless a separate policy lawfully constructs it.
+* Conditional values: `TaskSignatureRef?`, exact selector result and basis refs, and the resolved `DominanceRegime` and `PortfolioMode` where used.
+* Show which members were retained and on what terms, or the actual handoff, abstention or escalation. A scalar headline is only a view annotation unless a separate policy lawfully constructs it.
 
 
 
@@ -197,7 +197,7 @@ DashboardSlice := <
 * `GPatternExtensionKind`: `DisciplineSpecific`
 * `GoverningPatternId`: `G.8`
 * Conditional values: the finding, its scope, the decision that uses it, and its source or evidence path. Cite `AdmissionEvidenceRef[]?` when the findings have been published as separate descriptions.
-* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a change can affect the decision. A change of display alone leaves the decision in force.
+* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a changed finding can affect the decision or its grounds. A display edit alone supplies no new decision. Check that readers can still recover what the finding supports.
 
 
 

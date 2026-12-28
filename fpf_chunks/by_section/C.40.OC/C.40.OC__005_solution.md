@@ -6,12 +6,12 @@ section_id: "C.40.OC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:4 — Solution"
-line_start: 104411
-line_end: 104560
+line_start: 105361
+line_end: 105510
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.40.OC:4 - Solution
 
-*Which decision could change? → What could go differently under the same description? → Which reading would reveal that difference in time? → What follows when the readings are taken together? → Which distinction might the next user need?*
+*Which conclusion, grounds or decision could change? → What could go differently under the same description? → Which reading would reveal that difference in time? → What follows when the readings are taken together? → Which distinction might the next user need?*
 
 #### C.40.OC:4.1 - Bind the characterization to one subject, use, and horizon
 
@@ -38,7 +38,7 @@ If those boundaries are missing, use `C.40.OI` and return only after they are ad
 
 Start with required measurements. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace a result to the first step that uses it. Hold the recorded success fixed and vary when it arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
 
-**Which readings would suffice?** Work with the situations that can actually arise. Include relations between parts where their separate readings leave the whole undetermined. Count what the recipient already knows and what else they can learn by the decision. For each possible report, including missing readings, which situations could still look alike to that recipient?
+**Which readings would suffice?** Work with the situations that can actually arise. Include relations between parts where their separate readings leave the whole undetermined. Count what the recipient already knows and what else they can learn in time for the required answer or decision. For each possible report, including missing readings, which situations could still look alike to that recipient?
 
 * For a definite answer, look for two such situations requiring different answers. Which readings would separate them? With a finite list of situations and fixed exact readings, list the possible separators for each conflicting pair. Keep at least one from every list. This suffices because any situations still reported alike now require the same answer. An empty list exposes a missing distinction.
 * When several actions could work, group the situations consistent with **each** report. Does at least one action work throughout that group ([C.43 §4.2](https://fpf.tools/C.43:4.2))? [A choice for each pair](https://fpf.tools/C.45:5.3) can leave the full group without a common choice ([C.29.1 §4.4.3](https://fpf.tools/C.29.1:4.4.3)). With uncertain readings use all situations compatible with the joint report, retaining shared sources of error.
@@ -56,7 +56,7 @@ Where might a change matter?
 - conditions that must not worsen;
 - the subject's current limitations or enabling strengths;
 - prerequisites, complements, constraints, interactions, and transition conditions; and
-- uncertainty or information whose resolution could change the next action.
+- uncertainty or information whose resolution could change a finding, its grounds or the next action.
 
 Use a catalogue to suggest other questions. A difference earns its place through what it can change or an independent requirement to report it.
 
@@ -75,11 +75,11 @@ For each selected characteristic, make the applicable points clear to the practi
 9. source, method, and qualification needed for reliance; and
 10. the requirement this reading fulfils or what it could change, alone or with other readings.
 
-Use [`C.16`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when a value, score, sensor indication, rating, or comparison must be made interpretable as a measurement. A display or source link can report or locate a result; reliance needs its measurement basis and supported relation to the subject. A MethodDescription explains a way of obtaining a result without establishing that the result was obtained.
+Use [`C.16`](https://fpf.tools/C.16:5) when a value, score, sensor indication, rating, or comparison must be made interpretable as a measurement. A display or source link can report or locate a result; reliance needs its measurement basis and supported relation to the subject. A MethodDescription explains a way of obtaining a result without establishing that the result was obtained.
 
 #### C.40.OC:4.4 - Orient the complete comparison coordinate set
 
-When a finite candidate change is current, use [`C.11.CRC`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) to compare an actual or relied-on configuration `S0`, finite change `Δ`, and realizable candidate configuration `S1` under the same boundary, horizon, scenarios, constraints, interactions, transition basis, evidence window, and receiving decision.
+When a finite candidate change is current, use [`C.11.CRC`](https://fpf.tools/C.11.CRC:4) to compare an actual or relied-on configuration `S0`, finite change `Δ`, and realizable candidate configuration `S1` under the same boundary, horizon, scenarios, constraints, interactions, transition basis, evidence window, and receiving decision.
 
 Keep four coordinate families visible:
 

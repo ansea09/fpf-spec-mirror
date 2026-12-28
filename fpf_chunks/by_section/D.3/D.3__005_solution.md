@@ -6,12 +6,12 @@ section_id: "D.3:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:2 — Solution"
-line_start: 112510
-line_end: 112595
+line_start: 113460
+line_end: 113545
 dependencies:
   - "A.1"
   - "A.10"
@@ -68,7 +68,7 @@ Apply the C.2.1 identity test:
 - **ClaimGraph:** the claims about the affected entities, the conflicting sides and their tension, and the question for the next use. Where the description limits the cases to which those claims apply, identify its ClaimScope.
 - **effective ReferenceScheme:** the designation, interpretation, measurement, comparison, and evaluation rules needed to read those claims.
 
-Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies another episteme. Say that a later description revises or supersedes an earlier one only when a C.2.1 `EpistemeEditionRelation` is asserted. A changed narrative, table layout, publication form, carrier, or publication occurrence does not by itself change the episteme.
+Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies another episteme. Use `EpistemeEditionRelation` (C.2.1 §4.5) to establish that a later description continues the earlier one as an edition. To establish which description now governs a particular use, check the applicable rule or decision. A changed narrative, table layout, publication form, carrier, or publication occurrence does not by itself change the episteme.
 
 Use this content shape when a reusable record helps:
 
@@ -104,7 +104,7 @@ When a restriction on the whole description matters, `descriptionClaimScopeRef` 
 
 For another setting, carry over the reasoning that connects the action to a consequence under a value premise. Check whether the same dependency, value premise and relevant constraints apply there. One affected party may belong to several groups. Count distinct people once for a headcount. For a claim about burdens, establish whether the same party bears one burden reported twice or several distinct burdens. State what can be concluded about the whole under the relevant counting or composition rule.
 
-The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. Give positive grounds for parity if you claim it. An unsettled preference can leave the ordering unknown. In an ordinary case the description carries the claim. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
+The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. If you claim two options are on a par, explain what gives sufficient reason for each, why they bear comparison on the matter at hand and why neither superiority nor equal worth describes their relation. Missing information alone leaves the comparison open. In an ordinary case the description carries the claim. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
 
 #### D.3:2.3 - Add detail only when it changes the conflict or its next use
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.17.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.17 — Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured"
-line_start: 38964
-line_end: 39107
+line_start: 39825
+line_end: 39968
 dependencies:
   - "A.17"
   - "A.18"
@@ -46,7 +46,7 @@ keywords:
 
 ### A.17:1 - Context
 
-A measurement needs a recognizable aspect, its bearer or participants, and a way to express the result. C.16 supplies the CSLC discipline: define a **Characteristic**, choose a **Scale** and any applicable **Unit**, and report a **Level/Value** as a **Coordinate** on that Scale. A **ScoringMethod** may then map Coordinates to a **Score** for a declared evaluation. A.17 fixes the vocabulary and arity of the measured aspect so that terms such as axis, dimension, feature or metric do not hide these different meanings.
+A measurement needs a recognizable aspect, its bearer or participants, and a way to express the result. Under A.18, identify the **Characteristic**, choose a **Scale** and any applicable **Unit**, and report the supported **Coordinate** or set of values, with a named **Level** where applicable. C.16 explains what the measurement supports. A **ScoringMethod** may then map Coordinates to a **Score** for a declared evaluation. A.17 fixes the vocabulary and arity of the measured aspect so that terms such as axis, dimension, feature or metric do not hide these different meanings.
 
 ### A.17:2 - Problem
 
@@ -76,7 +76,7 @@ When measurement concepts are not kept distinct, several issues arise:
 
 **Establish “Characteristic” as the one canonical construct for “what is measured.”** In every FPF context, the _aspect or trait_ being measured MUST be referred to as a **Characteristic**. This term replaces “axis” or “dimension” when they are used as names for the measured aspect; Plain aliases must keep that mapping clear. By fixing a single name and schema, we separate a **Characteristic** from its **Scale** (and **Unit**), and from any observed **Value/Level** on that scale. The solution also differentiates single-entity vs multi-entity cases and binds all measurements to the standard CSLC sequence.
 
-**Which aspect matters?** Work back from the act that could fail. What would count as enough, for whom and under which conditions? Vary the counterpart while leaving the proposed bearer unchanged. If the answer changes, a reading about that bearer alone leaves something out. You may need the relation, or separate readings and a rule connecting them.
+**Which aspect matters?** What finding or action will rely on the measurement? What would count as enough, for whom and under which conditions? Vary the counterpart while leaving the proposed bearer unchanged. If the answer changes, a reading about that bearer alone leaves something out. You may need the relation, or separate readings and a rule connecting them.
 
 Suppose the available amount must meet the requirement on each occasion. Match them on the **same** occasion. If the least supply covers the greatest requirement, all matches work. If it falls short, can those extremes occur together? To rule out a guarantee, find a possible match in which supply falls short. Where subtraction is meaningful, subtract the requirement from the supply in each allowed match. A nonnegative lower bound on these margins suffices. If someone must also decide which amount to change, check whether the margin alone still suffices.
 
@@ -172,9 +172,9 @@ The question determines the required state description. A model may need repeate
 
 ### A.17:10 - Relations
 
-- **Builds on:** C.16 for measurement construction and A.7 for the distinctions among a Characteristic, its description and its result.
+- **Builds on:** A.7 for the distinctions among a Characteristic, its description and its result. Use C.16 to construct a measurement.
 
-- **Constrains:** measurement claims in other patterns. A.3.3 state variables, A.2.3 promise acceptance conditions and B.3/D.3 assurance calculations retain the Characteristic, Scale, participants and applicable calculation rule required for their use.
+- **Constrains:** measurement claims in other patterns. A.3.3 state variables, A.2.3 promise acceptance conditions, measurements in B.3 assurance arguments and measurements used to describe a conflict in D.3 retain the Characteristic, Scale, participants and applicable calculation rule required for their use.
 
 -   **Coordinates with:** **A.18 (CSLC-KERNEL)**, which defines the minimal **Characteristic/Scale/Level/Coordinate** Standard in detail. A.17 provides the vocabulary and basic distinctions (what is a Characteristic, and its arity), while A.18 applies this to ensure each measurement template is well-formed. Also coordinates with **C.2 KD-CAL** and the **A.19/C.16 characterization stack**; those patterns use the Characteristic/Scale constructs to build domain-specific metrics (e.g. knowledge quality scores) and rely on A.17’s canon for consistency.
 

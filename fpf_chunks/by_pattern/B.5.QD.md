@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.QD.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
-line_start: 54771
-line_end: 55080
+line_start: 55717
+line_end: 56026
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -30,7 +30,7 @@ keywords:
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result opens an inquiry but you cannot yet say what to ask. Where did the argument fail? Can you recover part of it? A triangle refutes the claim that every connected graph admits a division into two groups with every edge crossing between groups. Could we return either a division or an obstruction?
+**Use this when** a result opens an inquiry but you cannot yet say what to ask. If a claim fails, could the failed step help you find either a construction or an obstruction ([§5.1](https://fpf.tools/B.5.QD:5.1))?
 
 **On success**, what can you do now? Even before you know what to look for, combine an operation with a question you can already answer ([§4.2.2](https://fpf.tools/B.5.QD:4.2.2)).
 
@@ -78,7 +78,7 @@ If an inference lacks a step, ask for it. If an operation succeeds, where else w
 
 **What choice could have escaped every check?** Compare what practitioners can vary in their work with what the method lets them vary. Start where one practice can change a contribution the other takes as given. Who decided to hold it fixed?
 
-* **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, where would the two accounts call for different action? Can you still make an observation there?
+* **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, what would the two accounts explain or predict differently? Would that affect an answer or action? Can you still observe the difference?
 * **Looking for another way to build something?** What does every available alteration preserve? Try changing that feature directly under the actual requirements. If you succeed, find the operation that imposed the restriction. Could you replace it? A feature shared by the examples might vary in the very next proposal. Check the generating rules.
 
 **Can a hidden change reveal a missing operation?** Suppose the reports give totals for specified groups of quantities. For each quantity introduce one unknown change. Set the sum of changes within each reported group to zero. To investigate a particular missing total over unrestricted real quantities, set the sum over its group to one. Solve these simultaneous linear equations. Any change affecting that total could be scaled to give one, so inconsistency rules out all such changes under these assumptions. With restrictions on values, seek a nonzero difference allowed by the restrictions. Two possible arrangements with identical reports and different required totals establish that the reports cannot settle the question.
@@ -108,7 +108,7 @@ Take two methods, each known to serve its own task. The first cannot do the seco
 * **Matching.** If eligibility means that method and task carry the same label, the answer must be no. Each successful pair shares a label. The two pairs must carry different labels since the first method cannot do the second job.
 * **Ranking.** If eligibility means reaching a minimum rating for each task on one common scale, the answer must be yes. The second method reaches a minimum the first misses, so it also clears the minimum for the first task.
 
-Look for the missing answer in the work. A failure to find a method tells us little if the selection rule itself excluded it. A change of deadline can change eligibility. To refute a single ranking, find two tasks that require opposite strict rankings of the same methods. To refute matching, find a shared task and a task on which those methods differ. Either result can leave other rules in contention. To test a proposed ranking, distinguish [three tasks](https://fpf.tools/B.5.QD:5). For the first task, exclude some impossible candidates while retaining every feasible one. A complete decision must classify each candidate correctly. When there are impossible candidates it also supplies the first result if it finishes in time. Tighten the deadline for the preliminary check. Can a faster test now do something the complete procedure cannot? If combining the tests, allow for the time spent on both when the first excludes nothing.
+Look for the missing answer in the work. A failure to find a method tells us little if the selection rule itself excluded it. A change of deadline can change eligibility. To refute a single ranking, find two tasks that require opposite strict rankings of the same methods. To refute matching, find a shared task and a task on which those methods differ. Either result can leave other rules in contention. Compare [three tasks](https://fpf.tools/B.5.QD:5). At review, screen out some impossible candidates while retaining every feasible one, or decide every case correctly. Suppose there are impossible candidates and the complete procedure finishes in time for review. It can do both jobs. Now require the screen earlier. If only the quick test can perform that screen correctly by the earlier deadline and only the complete procedure can decide every case, the two tasks require opposite rankings. If combining the tests, allow for the time spent on both when the first excludes nothing.
 
 ##### B.5.QD:4.2.1 - Which substitution should we investigate?
 
@@ -183,7 +183,7 @@ Use a general argument directly when it settles the issue. One counterexample ca
 
 #### B.5.QD:4.5 - Choose an attainable inquiry
 
-Which answer would change how you proceed? A bound, conditional result, witness or lemma may suffice. Weigh its contribution to the larger question against the cost of obtaining it, including any learning or help (C.11.DUA).
+Which answer would settle an outstanding question or change how you proceed? A bound, conditional result, witness or lemma may suffice. Weigh its contribution to the larger question against the cost of obtaining it, including any learning or help (C.11.DUA).
 
 A question can open other inquiries before its eventual use is known. E.10.INT distinguishes this interest from novelty and local scores. [C.40 §4.6](https://fpf.tools/C.40:4.6) develops tasks and solutions together. Keep promising alternatives.
 
@@ -287,7 +287,7 @@ Mathematical search often favors statements that can be proved. Question develop
 
 A failed argument can expose a tractable premise. A successful construction can serve another practice. A dependency shows contributors where to divide the work.
 
-Opening alternatives costs effort. Try a few consequential changes. Retain a question awaiting an operation, collaborator or use if that prospect warrants it. Drop one with little promise.
+Opening alternatives costs effort. Try a few consequential changes. Retain a question awaiting an operation, collaborator or use if that prospect warrants it. If free to choose, drop one with little promise.
 
 ### B.5.QD:10 - Architectural Rationale
 

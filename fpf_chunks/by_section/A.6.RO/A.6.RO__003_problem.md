@@ -6,12 +6,12 @@ section_id: "A.6.RO:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RO/A.6.RO__003_problem.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
   - "A.6.RO:2 — Problem"
-line_start: 18151
-line_end: 18154
+line_start: 18901
+line_end: 18904
 dependencies:
   - "A.4"
   - "A.6"

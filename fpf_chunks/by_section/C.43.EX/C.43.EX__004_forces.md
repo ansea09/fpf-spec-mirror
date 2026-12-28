@@ -6,12 +6,12 @@ section_id: "C.43.EX:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__004_forces.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:3 — Forces"
-line_start: 109603
-line_end: 109608
+line_start: 110553
+line_end: 110558
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

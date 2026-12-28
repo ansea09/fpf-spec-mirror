@@ -6,12 +6,12 @@ section_id: "A.6.6:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__012_sota-echoing.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:11 — SoTA-Echoing"
-line_start: 27636
-line_end: 27657
+line_start: 28386
+line_end: 28407
 dependencies:
   - "A.10"
   - "A.14"
@@ -35,7 +35,6 @@ dependencies:
   - "F.17"
   - "F.18"
   - "F.9"
-  - "U.KindBridge"
 keywords:
 ---
 

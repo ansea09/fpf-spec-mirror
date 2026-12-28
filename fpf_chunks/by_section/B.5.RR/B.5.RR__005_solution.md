@@ -6,12 +6,12 @@ section_id: "B.5.RR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:4 — Solution"
-line_start: 53687
-line_end: 53788
+line_start: 54633
+line_end: 54734
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -55,13 +55,13 @@ Follow the change through each needed use of a shared prerequisite. Keep the pre
 
 Work backward from a changed result too. A quantity held fixed in the old derivation may be the new unknown. A fresh calculation can be cheaper than maintaining all the dependencies.
 
-**Did the old method make failure impossible?** If the requirement still holds, find the operation that secured it. After relaxing it, [derive what the remaining tests specify](https://fpf.tools/C.39.RQ:4.1.1). Use the revised method to construct a failure of that requirement that still passes every test. Other unchecked requirements may fail too. If you find one, restore checks or restrict generation to exclude the failure throughout the range. Otherwise seek a proof that the remaining conditions suffice. An unsuccessful search leaves this open.
+**Did the old method make failure impossible?** For a requirement that still holds, find the restriction on the old operation that secured it. After relaxing that restriction, [derive what the remaining tests specify](https://fpf.tools/C.39.RQ:4.1.1). Use the revised method to construct a failure of that requirement that still passes every test. Other unchecked requirements may fail too. If you find one, restore checks or restrict generation to exclude the failure throughout the range. Otherwise seek a proof that the remaining conditions suffice. An unsuccessful search leaves this open.
 
-**Which observations are indispensable?** Take a result the examiner must accept. For each admissible result that must be rejected, find which permitted observations would give different answers. With reliable answers about an unchanged result, we must obtain at least one difference for each possible rejection. Otherwise the very same replies would lead us to accept it too. This holds even if we select each question from earlier replies. Conversely, if no result requiring rejection is consistent with the replies and the verdict must be either acceptance or rejection, the evidence suffices for that verdict under those rules.
+**Which observations are indispensable?** Take a result the examiner must accept. For each admissible result that must be rejected, find which permitted observations would give different answers. For an exact verdict based only on reliable answers about an unchanged result, we must obtain at least one difference for each possible rejection. Otherwise the very same replies would lead us to accept it too. This holds even if we select each question from earlier replies. Conversely, if no result requiring rejection is consistent with the replies and the verdict must be either acceptance or rejection, the evidence suffices for that verdict under those rules.
 
 To show that a particular observation is necessary on the accepted result, find an admissible failure that changes only that answer. To require several observations on one occasion, keep the same accepted result throughout the argument. The failures can differ. A minimum sufficient set for a known result need not be a way of selecting the right observations before we know it. Use the [possible observations at each decision](https://fpf.tools/C.39.RQ:4.1.1) to select a first test (§5.1).
 
-**What must survive in a report?** If the sender can establish a single fixed yes or no verdict and the recipient needs just that verdict, one bit suffices. When the recipient can choose the question later, group the possible results by how they answer all permitted questions. Two groups must have different reports. Otherwise the question on which they differ would receive the same answer. Conversely, with an agreed interpretation, naming the group suffices.
+**What must survive in a report?** If the sender can establish a single fixed yes or no verdict and the recipient needs just that verdict, one bit suffices. Suppose the report will be the only clue and any of the same questions can be asked later about every result. Group the possible results by their answers to all those questions. Two groups must have different reports. Otherwise the question on which they differ would receive the same answer. Conversely, with an agreed interpretation, naming the group suffices.
 
 For a finite number `N ≥ 1` of attainable groups, a fixed length of `b` bits gives `2ᵇ` messages. Take the least `b` with `2ᵇ ≥ N` if the report is the only clue, communication is reliable, and the sender can determine the group and use any message. With `m` yes or no questions, proving a need for `m` bits by showing all `2ᵐ` answer combinations are possible requires a construction for an arbitrary combination (§5.1). Count only attainable combinations. A shorter report can cost the same observations. If a question or message itself changes the work, [reconstruct the histories](https://fpf.tools/B.5.MPC.R:4.3) before combining any answers.
 
@@ -111,7 +111,7 @@ Here is why this works. A rival must depart from every group that rules it out. 
 
 Give the answer, condition, bound or obstruction in the terms of §4.1. Carry the mathematical domain and assumptions into the conclusion. For empirical use, establish how the revised model applies to the physical situation.
 
-Impossibility can settle feasibility. If an object is still needed, say what the obstruction excludes under the original terms. Direct a proposed change to whoever can authorize it through the agreed channel. Obtain further evidence when its possible outcomes could change the decision enough to warrant the cost (C.11.DUA).
+Impossibility can settle feasibility. If an object is still needed, say what the obstruction excludes under the original terms. Direct a proposed change to whoever can authorize it through the agreed channel. Obtain the evidence required. Weigh any additional inquiry against what it could change in the warranted conclusion, its grounds or the decision (C.11.DUA).
 
 #### B.5.RR:4.5 - Apply the result and carry the change to its users
 

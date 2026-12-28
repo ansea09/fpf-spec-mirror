@@ -6,12 +6,12 @@ section_id: "C.29.BB:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:4 — Solution"
-line_start: 80000
-line_end: 80077
+line_start: 80950
+line_end: 81027
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -87,9 +87,9 @@ Substitute the available amounts and compute the requested consequence. If some 
 
 For observations, subtract the change predicted by the recorded transfers and internal terms from the observed change in storage. Propagate their uncertainties and shared constraints into a range for this discrepancy. If the range excludes zero, the records and balance cannot agree under those assumptions. If it contains zero, establish whether jointly admissible values actually give zero before claiming agreement is possible. Equal unrecorded inflow and outflow can cancel even when the discrepancy is exactly zero.
 
-**What could settle the discrepancy?** Keep the reported balance fixed. Vary one uncertain contribution and derive the compensating change the other terms would have to supply. Can they supply it together? Eliminate impossible explanations. If two remaining explanations call for different actions, try a boundary or an interval that includes one of the compensating changes and excludes the other. If the two always occur together, seek a separate reading of one contribution. Derive the readings each explanation now permits, including measurement errors. Where the ranges are disjoint, a reliable reading can distinguish the two. Where they overlap, work out which actions remain justified for a reading in the overlap ([B.5.MPC.R §4.3](https://fpf.tools/B.5.MPC.R:4.3)).
+**What could settle the discrepancy?** Keep the reported balance fixed. Vary one uncertain contribution and derive the compensating change the other terms would have to supply. Can they supply it together? Eliminate impossible explanations. If the finding, its grounds or the action depends on distinguishing two remaining explanations, try a boundary or an interval that includes one of the compensating changes and excludes the other. If the two always occur together, seek a separate reading of one contribution. Derive the readings each explanation now permits, including measurement errors. Where the ranges are disjoint, a reliable reading can distinguish the two. Where they overlap, work out which conclusions and actions remain justified for a reading in the overlap ([B.5.MPC.R §4.3](https://fpf.tools/B.5.MPC.R:4.3)).
 
-Resolve a remaining term when the commission requires it or when it could change the answer enough to justify the work. A bound that settles the decision is a usable result. An unresolved cause can remain open when the decision tolerates the resulting uncertainty.
+Resolve a remaining term when the commission requires it or when it could change the answer enough to justify the work. A bound that settles the decision is a usable result. If only the decision is due and it tolerates the remaining uncertainty, you can leave the cause open. If an explanation is also due, return to the evidence it needs.
 
 #### C.29.BB:4.6 - Preserve the balance in a computation and return its result
 

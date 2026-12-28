@@ -6,12 +6,12 @@ section_id: "E.18:7"
 section_title: "Conformance Checklist — Unified checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__009_conformance-checklist-unified-checklist-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:7 — Conformance Checklist — Unified checklist (normative)"
-line_start: 134995
-line_end: 135065
+line_start: 135945
+line_end: 136015
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -89,7 +89,7 @@ The whole table remains available when a use combines many branches. Where one C
 **Glossary (additions)**
 * *Open-world locus uses* - positions for independently identified values with their own kinds, defining sources and identity rules, including domain-specific specializations. The common markers in 5.1 are examples, not required parent kinds. An A.6.1 application or result binding retains its declaration-local kind and identity.
 * *Signature locus* - structure-positioned use of **A.6.0** `U.Signature` (universal block). It is an independently defined value bound into the selected structure, not a local kind and not a `C.3.2 KindSignature`.
-* *KindSignature (C.3.2)* - definition of a `U.Kind` by intent, extent, and formality; **unrelated** to E.18 locus kinds; never a `genus`.
+* *KindSignature (C.3.2)* - declaration of a kind’s membership criterion and applicability, with an optional rule for listing members. Formality characterizes the declaration. A KindSignature is neither an E.18 locus kind nor a `genus`.
 * *Species (domain-scoped)* — typed specialisations `speciesOf(kind=...)` that declare `KindDefinition=<pattern id for the current definition>` (e.g., `kind=Mechanism; KindDefinition=A.6.1`).
 * *Semantic Bridge boundary* — F.9 defines and tests an obtaining semantic relation between two identified F.17 cells. A structural crossing or A.6.4 retargeting does not imply that relation; a Bridge Card and `CL` are optional episteme/evidence apparatus.
 * *Eulerian interpretation* - a use assigns typed values on the connection/cut domain of 5.2 and applies the assurance operations of 5.4. Actual transport or receipt episodes retain their own direct predicates; valuation does not supply token-passing semantics.

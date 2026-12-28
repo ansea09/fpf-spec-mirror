@@ -6,12 +6,12 @@ section_id: "C.26.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:4 — Solution"
-line_start: 73365
-line_end: 73532
+line_start: 74311
+line_end: 74478
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -48,9 +48,9 @@ A probe-coupled interaction may be useful and intentionally state-shaping. Its o
 
 Start from the ordinary boundary, bridge, work, measurement or viability account. Identify the boundary or interface and any direct relation crossed or queried under its own pattern. Use §4.6 for the observable, procedure, instrument, channel, output and evidence carrier.
 
-When it matters to the decision, distinguish a change to the system or its work from a change in interpretation, carrier, emitted result, formal model or update law. Recover the pre-probe hypothesis, state at sampling and subsequent effects (§4.4). Look for changes in traces, labels, timing, priorities, decisions or exported meanings that would distinguish the live accounts. Include memory, hysteresis or frame dependence where they affect the reading. State what remains inferred, approximate or disputed.
+Where the interpretation depends on it, distinguish a change to the system or its work from a change in interpretation, carrier, emitted result, formal model or update law. Recover the pre-probe hypothesis, state at sampling and subsequent effects (§4.4). Look for changes in traces, labels, timing, priorities, decisions or exported meanings that would distinguish the live accounts. Include memory, hysteresis or frame dependence where they affect the reading. State what remains inferred, approximate or disputed.
 
-This can be a short explanation. For a further use add the support it needs (§4.9). Consider a less disruptive probe or a more faithful transfer if that could change the decision (§4.2). A QL claim also needs the particular obstruction under C.26 §4.
+This can be a short explanation. For a further use add the support it needs (§4.9). Consider a less disruptive probe or a more faithful transfer where that could improve the finding or decision (§4.2). A QL claim also needs the particular obstruction under C.26 §4.
 
 #### C.26.1:4.1 - Activation boundary
 
@@ -69,7 +69,7 @@ Give the supported interpretation or the gap. A change of procedure or further i
 | Supported passive or time-qualified read | The procedure and evidence support the stated quantity at the stated time, including when a later probe effect leaves that reading intact. |
 | Unresolved interpretation | Name the missing operation, timing or effect premise and restrict only the conclusion that depends on it. |
 | Keep boundary, mark probe-coupled | The boundary remains, but the output is interpreted with its supported probe effect. |
-| Redesign probe/order/frame | Change the workshop, dashboard, API read, survey, metric or question order when that would supply the needed reading with less distortion. |
+| Redesign probe/order/frame | If a change could supply the reading with less distortion, compare it with using existing evidence under §4.4, step 5. |
 | Redesign bridge/export | Preserve the state, timing and use conditions lost by the attempted export; state confidence or a return-to-source condition when the receiving use needs it. |
 | Reconsider the boundary arrangement | When a corrected reading changes the requirement or what is known about how the arrangements meet it, compare the affected arrangements under those conditions. Establish any change actually made from the work that put it into effect. |
 | Apply `F.9` | Only bridge and loss remain live. |
@@ -95,7 +95,7 @@ The useful result is a supported reading of that output, a corrected use, or the
 
 Operational sequence:
 
-1. State the quantity or condition the receiving decision needs, its bearer and relevant time. Locate the output in the procedure, interface description, question sequence or available trace.
+1. State the quantity or condition needed for the finding or decision, its bearer and relevant time. Locate the output in the procedure, interface description, question sequence or available trace.
 2. Reconstruct the order of operations that can affect that quantity: notice of the proposed check, preparation, sampling or questioning, state changes, output construction and later use. Read interface contracts, query definitions, timestamps, question wording or observed actions for those steps. Keep an unavailable step explicit rather than filling it with an assumed passive read.
 3. Trace how the operation could affect the reported quantity, including changes to the subject, the participants’ actions and the production or selection of records. Establish the effect with evidence about the mechanism or a supported causal comparison (C.28.CM). Sequence alone leaves the cause open.
 4. Determine whether the output concerns the state before, during or after that effect. Compare the intended interpretation with the procedure and observations. An operation that changes later state does not automatically invalidate an earlier reading. Distinguish an actual change in the subject from a changed label, carrier or interpretation. If the performer could anticipate the check, work back to the first difference in what they expected. A record made before questioning can already reflect an announced review. For the effect of asking, compare procedures from that earlier point ([C.28.CM §4.6.2](https://fpf.tools/C.28.CM:4.6.2)).
@@ -130,7 +130,7 @@ Pair as many double passes as possible. They agree only with double passes, givi
 
 If some links survive, this remains a lower bound. Where only permitted pairs and one-to-one matching constrain the links, give a conflicting pair cost one and any other allowed pair cost zero. Minimize the total over complete matches ([SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1)). Include any constraints on combinations before claiming the minimum is attainable. If no complete match is possible, revisit coverage, identities and recording assumptions.
 
-**What would distinguish two accounts?** With totals alone, the pairing that explains them may differ from the one that occurred. Before discarding links, compute the overlap of the two first-pass sets. Equality of its size with both double-pass counts can still leave open whether the same cases passed. A second-pass set could exchange a member of the overlap for another first passer in that order. If the next decision needs that identity, compare membership while the links remain available. To test the account against actual work, use the observed links and establish which procedure produced the results. A possible matching alone cannot supply those facts.
+**What would distinguish two accounts?** With totals alone, the pairing that explains them may differ from the one that occurred. Before discarding links, compute the overlap of the two first-pass sets. Equality of its size with both double-pass counts can still leave open whether the same cases passed. A second-pass set could exchange a member of the overlap for another first passer in that order. If the finding, its required grounds or the next decision needs that identity, compare membership while the links remain available. To test the account against actual work, use the observed links and establish which procedure produced the results. A possible matching alone cannot supply those facts.
 
 If the two counts agree, test whether the observations you can still retain would differ between a selection account and a change in what the second test finds. Preserve enough detail to resolve the intended question. A count may distinguish two specified accounts while leaving open which individual to retest (§5.2).
 
@@ -152,7 +152,7 @@ A positive probe-coupled claim identifies the interaction, the relevant state or
 
 A useful result remains incomplete when the receiving use still depends on an unexplained output-producing step, an unsupported effect or a lost condition. State that specific gap. Evidence, command, measurement and semantic correspondence retain their distinct relations when more than one is used.
 
-State which observation still bears on which decision and under what operating conditions. Give the time of the state it describes and the change that restricts later use. Mark any further application that needs its own evidence. For a question about prior practice, return to §4.3. For a reversal or a different stopping rule, return to §4.4.1.
+State which observation still bears on which conclusion or decision and under what operating conditions. Give the time of the state it describes and the change that restricts later use. Mark any further application that needs its own evidence. For a question about prior practice, return to §4.3. For a reversal or a different stopping rule, return to §4.4.1.
 
 #### C.26.1:4.6 - Probe, observable, output, and carrier split
 
@@ -177,7 +177,7 @@ Use this guide when a draft says that a boundary, system, team, or service is "c
 | --- | --- | --- | --- |
 | Assess readiness | Did publishing or using the score change the behavior that this output is taken to report? | Qualify the readiness claim using the supported effect and timing. | Use an adequate reporting or measurement account; if the effect remains material and unknown, retain that uncertainty. |
 | Recover an earlier boundary | Did discussion change the local meaning, ownership or agreement described by the final map? | Distinguish the resulting arrangement from the pre-workshop arrangement; add `F.9` only for an actual cross-context sense correspondence. | Use the supported domain account, or state which step or effect remains unknown. |
-| Read a state through an interface | What value is sampled relative to cache updates, mutations and response construction? | Interpret the output at that point in the sequence; redesign if the needed state is not recoverable. | Use adequate interface semantics, measurement or freshness grounds; do not infer a pre-state or post-state value from the verb "read" alone. |
+| Read a state through an interface | What value is sampled relative to cache updates, mutations and response construction? | Interpret the output at that point in the sequence; if the needed state cannot be recovered, limit the claim and consider a different way to observe it next time. | Use adequate interface semantics, measurement or freshness grounds; do not infer a pre-state or post-state value from the verb "read" alone. |
 | Act on a transmitted decision | Did transmission or reception change the authority, trust, timing or meaning needed by this use? | Qualify the carried claim and use the applicable work or authority method. | Keep the supported transfer; identify any unresolved relation needed by the receiving use. |
 | Evaluate a proposed split | Does the evaluation depend on a change caused by the split or by the observation procedure? | Use `C.26.3` for the envelope and the probe account for the affected observation. | Use an adequate boundary or quality account, retaining a material unknown where necessary. |
 
@@ -201,7 +201,7 @@ Use the least-committing evidence posture that still supports the intended use.
 | --- | --- | --- |
 | `QLP-0` recognition | Flag a likely probe-coupled situation for local discussion. | Meeting note, dashboard screenshot, issue comment, context-map draft. |
 | `QLP-1` local working use | Change a local probe/order/frame, bridge note, or boundary decision in a team setting. | Before/after labels, changed tickets, changed dashboard query, changed escalation path, changed architecture note. |
-| `QLP-2` decision-bearing use | Use a probe-coupled reading for a named boundary, probe, export, or other decision whose answer needs more than the current local account. | The action-changing rival explanations, declared loss and receiving-use limits, and observations or comparisons that this decision consumes; reuse adequate existing contributions. |
+| `QLP-2` decision-bearing use | Use a probe-coupled reading for a named boundary, probe, export, or other decision whose answer needs more than the current local account. | The rival explanations that could change the finding, its grounds or the action, declared loss and receiving-use limits, and observations or comparisons that this decision consumes; reuse adequate existing contributions. |
 | `QLP-3` assurance use | Answer a named assurance question about the probe-coupled claim, its empirical adequacy, or comparative advantage. | The applicable A.10 and B.3 support for that conclusion, with C.16 measurement or a Bridge/loss account only where the conclusion relies on it; retain adequate existing support and its limits. |
 
 Recognition or local working use may remain at `QLP-0` or `QLP-1` when its account is sufficient. Select additional support from the receiving conclusion under C.26:12b; publication, reuse, or formal wording alone does not require escalation or recollection of adequate evidence.

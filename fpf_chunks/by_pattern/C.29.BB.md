@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.BB.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
-line_start: 79966
-line_end: 80207
+line_start: 80916
+line_end: 81157
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -120,9 +120,9 @@ Substitute the available amounts and compute the requested consequence. If some 
 
 For observations, subtract the change predicted by the recorded transfers and internal terms from the observed change in storage. Propagate their uncertainties and shared constraints into a range for this discrepancy. If the range excludes zero, the records and balance cannot agree under those assumptions. If it contains zero, establish whether jointly admissible values actually give zero before claiming agreement is possible. Equal unrecorded inflow and outflow can cancel even when the discrepancy is exactly zero.
 
-**What could settle the discrepancy?** Keep the reported balance fixed. Vary one uncertain contribution and derive the compensating change the other terms would have to supply. Can they supply it together? Eliminate impossible explanations. If two remaining explanations call for different actions, try a boundary or an interval that includes one of the compensating changes and excludes the other. If the two always occur together, seek a separate reading of one contribution. Derive the readings each explanation now permits, including measurement errors. Where the ranges are disjoint, a reliable reading can distinguish the two. Where they overlap, work out which actions remain justified for a reading in the overlap ([B.5.MPC.R §4.3](https://fpf.tools/B.5.MPC.R:4.3)).
+**What could settle the discrepancy?** Keep the reported balance fixed. Vary one uncertain contribution and derive the compensating change the other terms would have to supply. Can they supply it together? Eliminate impossible explanations. If the finding, its grounds or the action depends on distinguishing two remaining explanations, try a boundary or an interval that includes one of the compensating changes and excludes the other. If the two always occur together, seek a separate reading of one contribution. Derive the readings each explanation now permits, including measurement errors. Where the ranges are disjoint, a reliable reading can distinguish the two. Where they overlap, work out which conclusions and actions remain justified for a reading in the overlap ([B.5.MPC.R §4.3](https://fpf.tools/B.5.MPC.R:4.3)).
 
-Resolve a remaining term when the commission requires it or when it could change the answer enough to justify the work. A bound that settles the decision is a usable result. An unresolved cause can remain open when the decision tolerates the resulting uncertainty.
+Resolve a remaining term when the commission requires it or when it could change the answer enough to justify the work. A bound that settles the decision is a usable result. If only the decision is due and it tolerates the remaining uncertainty, you can leave the cause open. If an explanation is also due, return to the evidence it needs.
 
 #### C.29.BB:4.6 - Preserve the balance in a computation and return its result
 
@@ -217,7 +217,7 @@ The job example is a pathwise counting account. It introduces no arrival distrib
 
 | Failure | Repair |
 | --- | --- |
-| **The connector disappears.** The tanks are combined while the line's changing content is omitted. | Include the line or retain its two crossings and storage difference. |
+| **The connector disappears.** The tanks are combined while the line's changing content is omitted. | Keep the two crossings distinct, or include the line and subtract its contents at the required time to recover the tank total (§4.4). |
 | **Similar numbers are added.** Temperatures or overlapping job populations are summed as a stored amount. | Construct an additive quantity or retain the local values required by the question. |
 | **A discrepancy is named a leak.** Incompatible endpoints or transfer observations are never examined. | Compare the accounts and choose a discriminating check when its result matters. |
 | **Local updates disagree.** The two sides of a computational interface use different transferred amounts. | Share the amount or provide a compatible conversion, then derive the aggregate update again. |
@@ -258,7 +258,7 @@ Reconsider the quantity, boundary or balance form when membership changes, neede
 - **C.29.2 - Computational Formulation:** constructs the computation and its approximation conditions; the balance test here checks its aggregate update.
 - **B.5.MPC.R:** coordinates a changed question across physical, mathematical and computational accounts when revising the balance requires more than an arithmetic update.
 - **E.18.2 - Transformation Flow Mathematical Description:** applies when the balance mathematically describes a transformation-flow structure or network.
-- **C.11.DUA:** helps decide whether resolving a remaining discrepancy or term can improve the available action enough to justify the effort.
+- **C.11.DUA:** distinguishes required investigation from further work justified by what it could add to the explanation or decision (§4.2).
 
 ### C.29.BB:End
 

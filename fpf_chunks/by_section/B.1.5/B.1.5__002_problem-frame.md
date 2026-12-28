@@ -6,12 +6,12 @@ section_id: "B.1.5:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:1 — Problem Frame"
-line_start: 46747
-line_end: 46779
+line_start: 47691
+line_end: 47723
 dependencies:
   - "A.1"
   - "A.15"
@@ -39,7 +39,6 @@ dependencies:
   - "E.24.PUB"
   - "E.24.UK"
   - "F.6"
-  - "G.5"
   - "U.Signature"
   - "U.Work"
 keywords:
@@ -78,7 +77,7 @@ A change of order can invalidate a protocol. A caller can depend on an interacti
 - If the claim is intended work, use `A.15.2`.
 - If the claim is a dated occurrence, use `A.15.1`.
 - If the claim is structural component parthood, use `A.14`; use `C.13` for a needed construction account and `B.3.5` only when its additional assurance profile is elected.
-- If the claim is only a method-family registry, selector, fallback relation, or useful organization of already identified methods without one whole-method construction, use `G.5` or select a `U.Structure` under `A.22`.
+- For a local selector or fallback, check which methods it admits under which conditions ([§4.6](https://fpf.tools/B.1.5:4.6)). Use `G.5` to register a Method family or establish which candidates to pass on. Use `A.22` when the organization of the Methods itself needs explaining.
 
 #### B.1.5:1.1 - Composition Question And Object Boundaries
 

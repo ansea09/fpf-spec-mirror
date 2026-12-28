@@ -6,12 +6,12 @@ section_id: "B.5.QD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:1 — Problem frame"
-line_start: 54777
-line_end: 54786
+line_start: 55723
+line_end: 55732
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -25,7 +25,7 @@ keywords:
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result opens an inquiry but you cannot yet say what to ask. Where did the argument fail? Can you recover part of it? A triangle refutes the claim that every connected graph admits a division into two groups with every edge crossing between groups. Could we return either a division or an obstruction?
+**Use this when** a result opens an inquiry but you cannot yet say what to ask. If a claim fails, could the failed step help you find either a construction or an obstruction ([§5.1](https://fpf.tools/B.5.QD:5.1))?
 
 **On success**, what can you do now? Even before you know what to look for, combine an operation with a question you can already answer ([§4.2.2](https://fpf.tools/B.5.QD:4.2.2)).
 

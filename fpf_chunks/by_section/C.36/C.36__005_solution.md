@@ -6,12 +6,12 @@ section_id: "C.36:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:4 — Solution"
-line_start: 93066
-line_end: 93301
+line_start: 94016
+line_end: 94251
 dependencies:
   - "A.1"
   - "A.10"
@@ -128,9 +128,9 @@ If a proposal fails, did anyone get to consider it? Separate a restriction on wh
 
 Confirmed uses can meet a minimum. To rule it out, show that even including unreported and still possible uses we must fall short. Can the uses we promise take place together with one shared teacher or session? Where undecided, report the confirmed count and what could change the answer.
 
-**Should we investigate further?** Those empowered to act locally may have enough grounds to do so. A forecast may suffice while the explanation remains open. Keep plausible alternatives that could change the action, forecast or use, with the uncertainty that matters (B.5, B.5.2). For a state space and transition law use A.3.3. For causal claims distinguish rival causes (C.28). Take evidence to A.10, measurement to C.16 and time to C.27.
+**Should we investigate further?** Those empowered to act locally may have enough grounds to do so. A forecast may suffice while the explanation remains open. Keep plausible alternatives that could change the explanation, forecast, action or grounds for relying on them, with the uncertainty that matters (B.5, B.5.2). For a state space and transition law use A.3.3. For causal claims distinguish rival causes (C.28). Take evidence to A.10, measurement to C.16 and timing to C.27.TA. Use C.27 to judge what the temporal claim supports.
 
-What attainable finding could justify the cost of inquiry, including design, description, delay, burdens and displaced work (C.11.DUA)? For a deciding System with a bounded choice use C.11. For the next action during Work use A.15.7. Design and conduct the inquiry by the relevant field Method or DPF. An unavailable or unhelpful inquiry leaves independently supported claims intact.
+Meet any requirement to investigate. What attainable finding could justify the cost of further inquiry, including design, description, delay, burdens and displaced work (C.11.DUA)? For a deciding System with a bounded choice use C.11. For the next action during Work use A.15.7. Design and conduct the inquiry by the relevant field Method or DPF. An unavailable or unhelpful inquiry leaves independently supported claims intact.
 
 Use the smallest form needed to keep existing FPF meanings together.
 
@@ -287,7 +287,7 @@ An engineering development loop may use C.36, but it does not automatically beco
 
 #### C.36:4.4 - Platform, Regime, And Attractor Wording
 
-Use clear domain meanings. Recover the object or relation when platform, regime or attractor wording leaves an action-changing ambiguity.
+Use clear domain meanings. Recover the object or relation when platform, regime or attractor wording leaves an ambiguity that affects the claim or action.
 
 - Platform, recommendation environment, visibility infrastructure, algorithmic mediator, or platform-regime wording may name a System, a System classified under a local system-role kind, another relation participant, a system or product architecture, recognition or selection relation, measurement or visibility relation, publication relation, model-use boundary, project scope, or source-currentness relation.
 - Measurement regime wording may name a characteristic space, measurement relation, visibility relation, publication relation, dashboard relation, source-currentness relation, or comparison setup.

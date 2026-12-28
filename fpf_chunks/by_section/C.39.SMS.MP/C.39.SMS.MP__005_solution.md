@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:4 — Solution"
-line_start: 97824
-line_end: 97909
+line_start: 98774
+line_end: 98859
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -27,7 +27,7 @@ keywords:
 
 #### C.39.SMS.MP:4.1 - Who could start before anyone asks?
 
-For each group, find an occasion on which a decision depends on a model. Include changes that invalidate an earlier answer. What must the group decide, justify or discover? By when? Work back through checking, adaptation, construction or retrieval to the first sign that a different model might be needed. Who has access to that sign, who could recognise it and who could act in time?
+For each group, find an occasion when it needs a model to establish something or decide what to do. Include changes that invalidate an earlier answer. What must the group decide, justify or discover? By when? Work back through checking, adaptation, construction or retrieval to the first sign that a different model might be needed. Who has access to that sign, who could recognise it and who could act in time?
 
 A supplier who can see the sign may offer the comparison without waiting for a request. If only the group can see it, the group must at least know when to ask, or be able and entitled to pass on enough for someone else to notice. If the sign emerges only in making the comparison, arrange for someone to start that much of the work without it. A service that starts on request cannot by itself supply the grounds for making its own first request.
 
@@ -35,11 +35,11 @@ Look for omissions in the work itself. Have someone who knows what to look for e
 
 #### C.39.SMS.MP:4.2 - Will either contribution do?
 
-[Follow a revision through](https://fpf.tools/C.22.1:7.1) to the new decision. Try it with neither contribution, with each alone and with both. Can the group recognise when the supplied model applies, obtain the right version, adapt it and check what follows? What can the group now build and revise for itself? What can it learn **from** the supplied model only after preparation? To test this last effect, vary access to the resource as well as preparation, on comparable work. Success after help alone cannot settle which preparation made the help useful (§5.1).
+[Follow a revision through](https://fpf.tools/C.22.1:7.1) to the finding or decision it could affect. Try it with neither contribution, with each alone and with both. Can the group recognise when the supplied model applies, obtain the right version, adapt it and check what follows? What can the group now build and revise for itself? What can it learn **from** the supplied model only after preparation? To test this last effect, vary access to the resource as well as preparation, on comparable work. Success after help alone cannot settle which preparation made the help useful (§5.1).
 
 **Revise the offer too.** Once the group can supply a step, try leaving it out. Restore what the shorter account must still give them to perform it. If only local inputs differ, try one explanation with different sources. If the same input calls for different operations, teach how to choose or keep different versions. Try [withdrawing the older explanations together](https://fpf.tools/C.39.SMS:4.4).
 
-If we must prepare before needs are known, mark **every possible need** within the promise against its group and model. Even mutually exclusive needs require provision. Only needs that can arise together must be met at once. When these are the only two contributions and adding one cannot hurt:
+If we must prepare in advance to meet every covered need, mark **each possible need** against its group and model. For a promised proportion or chance of success, [test the agreed condition and any individual guarantees](https://fpf.tools/B.1.2:4.3). For full coverage, proceed as follows. Even mutually exclusive needs require provision. Only needs that can arise together must be met at once. When these are the only two contributions and adding one cannot hurt:
 
 * Set aside needs the group can already meet without either contribution. They require no purchase.
 * If both together fail, revise the offer or the method.
@@ -50,7 +50,7 @@ If we must prepare before needs are known, mark **every possible need** within t
 
 Where such effects matter, compare [complete preparations](https://fpf.tools/C.40.LG:4.2). For work with fixed durations, count back from each due time to the latest start. Fit in its prerequisites. Try the available times and orders for shared people, allowing time for handovers. Reject overlaps that cannot be staffed. Return to earlier placements when nothing fits. A schedule feasible on each course separately can still demand different starts before the courses can be told apart.
 
-For finite alternatives and decision occasions, start each plan with what is known at commitment. At each next choice retain an action only if it leaves a way to finish under every permitted response. Use the same action wherever the choice must be made on the same information, including across schedules still possible. Keep these agreements together through the last choice. A successful procedure supplies just such actions. Conversely, carrying them out covers each course checked. For separate actors, [check their rules together](https://fpf.tools/C.32.LCA:4.4). If no procedure survives, show for each remaining proposal which commitments conflict or which course defeats it. See §5.2.
+To guarantee full coverage with finite alternatives and decision occasions, start each plan with what is known at commitment. At each next choice retain an action only if it leaves a way to finish under every permitted response. Use the same action wherever the choice must be made on the same information, including across schedules still possible. Keep these agreements together through the last choice. A successful procedure supplies just such actions. Conversely, carrying them out covers each course checked. For separate actors, [check their rules together](https://fpf.tools/C.32.LCA:4.4). If no procedure survives, show for each remaining proposal which commitments conflict or which course defeats it. See §5.2.
 
 #### C.39.SMS.MP:4.3 - Which groups have to learn together?
 

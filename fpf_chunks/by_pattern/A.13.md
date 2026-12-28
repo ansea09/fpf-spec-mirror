@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.13.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
-line_start: 32067
-line_end: 32291
+line_start: 32817
+line_end: 33041
 dependencies:
   - "A.10"
   - "A.12"
@@ -98,7 +98,7 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 
 **What can we leave to that participant?** When the job requires a guarantee, name the result, deadline and conditions. For each action available at a given observation, find what could follow in every situation the participant cannot distinguish in time. Allow for others’ responses, default actions and disturbances. Include failure to finish. For a single decision, retain the actions that work throughout. Can the participant select one in time at each possible observation? For repeated decisions, [construct a course of action](https://fpf.tools/C.43:4.3) with a response for each observation history it can encounter. To show a choice between incompatible results, find a course securing each from the same starting conditions. A result that follows whatever the participant does gives no evidence of that choice.
 
-**Who has to join in?** [Derive the decisions participants can take together](https://fpf.tools/C.32.LCA:4.4). If they can secure the result together, can the others still secure it when one participant is free to choose any response consistent with existing commitments? Include ways of achieving it that bypass the original arrangement. Who *may* change the Method or the assignment depends on the [terms in force](https://fpf.tools/C.32.LCA:4.2). For corporate decisions, [check the rights and routes to adoption](https://fpf.tools/CGOV.2:4.3).
+**Whose participation is needed for a guarantee?** [Derive the decisions participants can take together](https://fpf.tools/C.32.LCA:4.4). If they can secure the result together, can the others still secure it when one participant is free to choose any response consistent with existing commitments? Include ways of achieving it that bypass the original arrangement. Say what counts as support. Without a guarantee, there may still be a way to succeed without that participant’s support. To establish that support is indispensable, exclude every such way. To show that the participant can prevent an otherwise attainable result, find one course open to that participant that defeats every permitted response under the stated conditions. Who *may* change the Method or the assignment depends on the [terms in force](https://fpf.tools/C.32.LCA:4.2). For corporate decisions, [check the rights and routes to adoption](https://fpf.tools/CGOV.2:4.3).
 
 **Will a successor keep every such guarantee?** Check known undertakings directly. For a wider comparison, suppose the requirement can be any set of acceptable outcomes, known before choosing how to act. Keep the same starting conditions and outcome descriptions. Include the initial situation in each outcome if requirements can depend on it.
 

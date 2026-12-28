@@ -6,12 +6,12 @@ section_id: "E.5.2.L:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:4 — Solution"
-line_start: 118725
-line_end: 118772
+line_start: 119675
+line_end: 119722
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"
@@ -32,7 +32,7 @@ A **representation language** (`RepresentationLanguage`) is a language whose con
 | --- | --- |
 | Can this expression be formed? | Use the identified language, the candidate structure and the applicable formation convention. For a composite, establish that the parts are admissible in the positions they occupy. |
 | Which reading does it admit here? | Use the expression or construction, its representation language and the conditions on which interpretation depends. More than one reading can be admissible. A rule restricted to one document belongs with that document's effective interpretation under C.2.1. |
-| Which entity does this expression pick out here? | Use the expression with its surrounding words, a gesture or the other available indication. When two entities still fit, keep both candidates open. If the choice affects the work, obtain a further indication or ask the speaker. For an issued code, use the language of designations and the binding that applies to this issuer, domain and interval. |
+| Which entity does this expression pick out here? | Use the expression with its surrounding words, a gesture or the other available indication. Keep every candidate that still fits. If the required answer depends on which one was meant, seek a distinguishing indication or ask the speaker. If the evidence falls short, say what remains open. For an issued code, use the language of designations and the binding that applies to this issuer, domain and interval. |
 
 For a rule about admissibility or interpretation, fix the convention, participants and conditions. When an expression refers to an individual, establish what selects it in this use. A pointing gesture or a previous mention can identify it in ordinary conversation. An issued code requires the applicable assignment. A reader's act of interpretation, the act of issuing a code, and a physical change in the object each have their own evidence. Express the needed rule or fact in a claim. A separate relation occurrence needs its own identity and a practical use that depends on referring to it (A.6.RCD, E.24).
 

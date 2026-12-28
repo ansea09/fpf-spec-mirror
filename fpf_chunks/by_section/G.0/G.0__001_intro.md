@@ -6,12 +6,12 @@ section_id: "G.0:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.0/G.0__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.0 — Define Admissible Comparison and Aggregation for a Frame (CG-Spec)"
   - "G.0:intro — Intro"
-line_start: 153065
-line_end: 153074
+line_start: 154015
+line_end: 154024
 dependencies:
   - "A.10"
   - "A.17"
@@ -57,7 +57,7 @@ keywords:
 > **Status:** Stable
 
 **Tag.** Architectural pattern (foundational Standard; constrains G.1–G.5)
-**Stage.** *Design time.* Define the admissible comparisons and evidence minima that run-time checks will use.
+**Stage.** *Design time.* Which comparisons can the recipient justify, about what and with which evidence? Use §4.5.1 to derive the basis if it is open. To use an established one, check the subjects, conditions and permitted operations in §§4.2–4.3.
 **Primary output.** `CG‑Spec` specifies which comparisons and aggregations a `CG‑Frame` permits, independently of notation. Publish the specification and its edition pins in UTS for downstream reproducibility and RSCR.
 **Primary hooks.** `U.ClaimScope` (G), admitted task and object kinds, `entityOfConcern`, `SCP`, `MinimalEvidence`, `CNSpecRef`, `Γ‑fold`, `Φ(CL)` / `Φ_plane` policy pins, `UTS` publication (Name Cards + edition pins).
 

@@ -6,12 +6,12 @@ section_id: "C.3:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__007_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:5 — Solution"
-line_start: 61175
-line_end: 61198
+line_start: 62121
+line_end: 62144
 dependencies:
   - "A.1"
   - "A.11"
@@ -52,9 +52,9 @@ Use the lightest object that answers the current typed-reasoning question.
 
 **Does the claim concern a kind or each of its members?** To resolve an unfamiliar claim, ask what the speaker or the form classifies. If it classifies the kind itself, apply the receiving criterion to that kind. If it classifies the members, look for the rule that covers them, or check all the relevant members when the question concerns a closed inventory. One member that fits can make the reading intelligible. A member of the narrower kind that fails the broader criterion can rule out inclusion within the claimed scope. The recipient’s question tells you which claim needs support. To establish what the speaker meant, consult the source’s rule, an example that distinguishes the readings, or the speaker. If the reading stays open, carry forward only the conclusions the supported readings share.
 
-**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Hold that information and the proposed classification result fixed. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, no finer distinction is needed for that guarantee.
+**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Hold that information and the proposed classification result fixed. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, the information suffices for that choice. Check that the recipient can find and carry it out in time (C.43 §4.2).
 
-If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Which condition makes it fail here? Trace that condition to a feature the recipient can learn before acting. Try the resulting distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
+If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Which condition makes it fail here? What would let the recipient recognise that difference in time? If no timely distinction is possible, state what has to change in the information supplied, the possible actions or the requirement. Try the resulting distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
 
 **Can I work from the old list?** Start with the new requirement at the time of use. Could something qualify without appearing on the list? Look for a case outside the old criterion, an omission despite meeting it or a change since the list was made. If every qualifying item had to appear, restrict the search to the list. Now ask whether every listed item still qualifies. If so, each of those entries is usable even if the list is incomplete. For one suitable candidate you may be able to stop at the first confirmed match. For all of them you still need coverage. With both directions established, the list gives exactly the membership needed. To count by rows also check for repetitions and grouped entries.
 
@@ -62,7 +62,7 @@ If none works and the group is finite, remove cases one at a time whenever the r
 2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
 3. **Use the right declaration (C.3.2).** For repeated use consider a `KindSignature`. Check candidate `ValueKind` and applicability first.
 4. **Check the condition itself.** A quality, relation, construction, episteme, registration, certification, publication occurrence or legal status can decide membership. Apply its own pattern. Serving as evidence alone does not make it a condition.
-5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. If applicability is unresolved, withhold classification. Within applicability report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
+5. **Separate applicability from the three membership judgements.** Outside applicability, report `not-applicable`. If applicability is unresolved, withhold classification. Within applicability report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
 6. **Materialize an extension only for use.** A query, quantification, comparison or review may need the confirmed set (§4). Its rows create neither a collection nor a classification relation.
 7. **Keep the subjects distinct.** Formality characterizes the declaration. Scope belongs to claims or capabilities. `U.Work` is a kind. Establish each dated `W : U.Work` independently of the plan, log, card, fields or carrier describing it.
 

@@ -6,12 +6,12 @@ section_id: "B.5.2.1:6"
 section_title: "Conformance Checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__007_conformance-checklist-normative.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:6 — Conformance Checklist (normative)"
-line_start: 56036
-line_end: 56068
+line_start: 56982
+line_end: 57014
 dependencies:
   - "A.17"
   - "A.18"
@@ -39,7 +39,7 @@ keywords:
 
 **CC‑B.5.2.1‑4 (Non‑dominated candidate front).** The *CandidateSet* **MUST** include the front for the identified eligible comparison population under the declared `DominanceSet`. A claim of completeness for a wider domain SHALL account for that domain at the requested distinction between candidate identities and objective values (C.18:4.4). If the Context consumes the ordinary default, cite that consumed `DefaultId.DominanceRegime` rather than restating one local default doctrine. Every exclusion SHALL retain its reason.
 
-For a dominance exclusion, identify the eligible rival and decisive coordinates when known. Under uncertainty establish that at least one joint account fits. It suffices that whenever the candidate is eligible, some eligible rival dominates it in that joint account. The rival can change. Cite the rule for deduplication, archive retention or thinning when used. Preserve the complete computed front for its stated population before thinning and label the thinned result separately.
+For a dominance exclusion, identify the eligible rival and decisive coordinates when known. Under uncertainty establish that at least one joint account fits. For exclusion, show that whenever the candidate is eligible, some eligible rival dominates it in that account. The rival can change. To guarantee membership show eligibility and absence of any dominating eligible rival in every account. If the verdict varies, report the uncertainty (C.18 §4.4). Cite the rule for deduplication, archive retention or thinning when used. Preserve the complete computed front for its stated population before thinning and label the thinned result separately.
 
 `N`, `D=ΔDiversity_P`, `Surprise`, `IlluminationSummary`, and similar signals enter dominance only under an explicit recorded promotion policy; otherwise they remain archive, tie-break, or telemetry signals.
 

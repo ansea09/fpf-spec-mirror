@@ -6,12 +6,12 @@ section_id: "D.3:5"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__008_archetypal-grounding-worked-slices.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:5 — Archetypal Grounding (Worked Slices)"
-line_start: 112613
-line_end: 112643
+line_start: 113563
+line_end: 113593
 dependencies:
   - "A.1"
   - "A.10"
@@ -41,18 +41,18 @@ keywords:
 
 ### D.3:5 - Archetypal Grounding (Worked Slices)
 
-**First engineering description.** A consultant is asked to improve a surveillance project's effectiveness.
+**First engineering description.** A consultant is asked to improve a surveillance project's effectiveness. Suppose the client has undertaken to reach people who request help.
 
 ```text
 Case: whether to accept the named consulting plan
 Scope: the proposed consulting work and the intended deployment it would enable
-Side A: the design could help the client project locate more of the intended population
-        value frame: client delivery edition 3;
+Side A: locating more of those who requested help could enable the client to serve them.
+        value premise (client delivery edition 3): each requester has a claim to the help the client undertook to deliver.
         consequence and horizon: greater reach during operation under the proposed design.
 Side B: the same capability risks disclosing the whereabouts of people who need protection
-        affected entity: the named affected population; value frame: project ethics edition 2;
+        value premise (project ethics edition 2): people at risk have a claim against revealing their location to those who could harm them.
         consequence and horizon: risk to rights and safety over the service life.
-Tension: wider coverage helps the client find people and can expose them to others. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
+Tension: the capability that helps the client reach more requesters could also reveal protected locations. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
 Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
 ```
 
@@ -64,9 +64,9 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 
 **Joint incompatibility.** Three neighborhoods each have a claim to a separate hour-long visit from the same mobile clinic at their own site, under a stated equal-access rule. One crew has 150 minutes, including travel and setup. Each two-site itinerary needs at most 30 minutes for travel and setup, so the crew can serve any pair. The three visits alone require 180 minutes. No itinerary can provide them all within the window. Choosing which visit to defer needs an ethical and decision basis. If a common session is proposed, establish whether it would count under the rule and whether residents from the affected sites could use it.
 
-**Conditional collection record.** A fleet-wide maintenance change lowers cost but may raise failure risk for a small subfleet operating in harsh conditions. The description has a fleet-cost side and a harsh-service safety side, each with its affected entity, scope, value premise and any frame edition used, consequence, and horizon. Add the exact fleet-membership relation because it locates the subfleet. Identify the reliability evidence and its grounds for this safety claim; use A.10 if the source-to-use relation is implicit or needs a replayable account. Return the causal question to C.28 if the risk claim depends on the proposed change.
+**Conditional collection record.** A fleet-wide maintenance change lowers cost but may raise failure risk for a small subfleet operating in harsh conditions. The description has a fleet-cost side and a harsh-service safety side, each with its affected entity, scope, value premise and any frame edition used, consequence, and horizon. Identify which vehicles belong to the fleet and which operate under those conditions during the period in question. For a proposed deployment, state what use you assume. Identify the reliability evidence and its grounds for this safety claim; use A.10 if the source-to-use relation is implicit or needs a replayable account. Return the causal question to C.28 if the risk claim depends on the proposed change.
 
 
 
-**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. One side claims lower integration cost; the other claims unjust exclusion of affected suppliers under a named value-frame edition and horizon. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
+**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. Suppose the buyer must conserve a limited integration budget and give qualified suppliers a fair opportunity in this tender. A single interface could save integration work but exclude suppliers whose alternatives meet the stated need. Is the restriction necessary for that saving? Identify any value-frame edition used. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
 

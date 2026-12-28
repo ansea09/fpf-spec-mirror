@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.1.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
-line_start: 143830
-line_end: 144315
+line_start: 144780
+line_end: 145265
 dependencies:
   - "A.10"
   - "A.7"
@@ -46,9 +46,9 @@ keywords:
 
 ### F.1:1 - Problem frame
 
-**Use this when.** A current question needs source material, but you do not yet know where to find it, which words its sources use, or whether the available access reaches the needed passage. Use :4.4 to obtain inspectable candidate material with its consequential search and access limits. A catalogue reference, familiar phrase or ranked fragment may be a useful lead while still omitting the condition that changes the answer.
+**Use this when.** You need to find material for a question or justify which sources to use together. If the source, wording or access is uncertain, [start with the search](https://fpf.tools/F.1:4.4). A catalogue reference, familiar phrase or ranked fragment can point to a passage while missing the condition that changes your answer.
 
-When candidate sources are already inspectable and more than one may change the answer, use :4.2 to justify which sources to retain together. Ask how each exact source and edition can change the answer or its limits, and retain the distinct contributions that matter. Finding and source selection can be used separately: a sufficient known source can answer directly, and an applicable, justified cut can be used without a new search. A separately commissioned new search or independent selection still requires that work.
+For a choice among inspectable sources, [compare what each contributes](https://fpf.tools/F.1:4.2). Ask how each exact source and edition can change the answer or its limits, and retain the distinct contributions that matter. Finding and source selection can be used separately: a sufficient known source can answer directly, and an applicable, justified cut can be used without a new search. A separately commissioned new search or independent selection still requires that work.
 
 The source-selection branch returns one `SourceCutNote : U.Episteme`. Before treating the note as that episteme, identify the receiving question as one exact project entity. That question is the note's `EntityOfConcern`; the intended use remains in the ClaimGraph rather than becoming a second subject.
 
@@ -56,7 +56,7 @@ For that note, name the effective reference scheme: it must resolve the question
 
 **What this buys.** You can reach material under unfamiliar wording, explain what the available search could have missed, and return passages whose contribution to the current question can be inspected. Later source use can begin from an inspected reason for selecting each source.
 
-**Not this pattern when.** If one already identified source closes the question, use its claim directly or use `F.0.1` for one source-local meaning. Use `F.9` for an actual relation between recovered local senses and `F.0.2` for a bounded conceptual comparison or synthesis. Use `G.2` for a broader refreshable SoTA pack. When the receiving work requires an exhaustive, protocol-defined, or appraisal-bearing evidence review, use its domain method; F.1 does not replace that search, appraisal, or reporting discipline. Building or maintaining an access system is a separate engineering question; this pattern uses the finding means already available.
+**Not this pattern when.** If one identified source settles an ordinary question and no search or selection is itself required, use its claim directly or use `F.0.1` for one source-local meaning. Use `F.9` for an actual relation between recovered local senses and `F.0.2` for a bounded conceptual comparison or synthesis. Use `G.2` for a broader refreshable SoTA pack. When the receiving work requires an exhaustive, protocol-defined, or appraisal-bearing evidence review, use its domain method; F.1 does not replace that search, appraisal, or reporting discipline. Building or maintaining an access system is a separate engineering question; this pattern uses the finding means already available.
 
 **Primary results.** Finding returns inspectable candidate material, why it matters, and consequential search or access limits; it may instead return the precise missing material. A passage with a short explanation can suffice; no special record is required. Source selection returns one question-relative `SourceCutNote`. Neither result establishes source truth, applicability, completeness, reliance or assurance.
 
@@ -79,7 +79,7 @@ The following problems can arise when a search lacks a guiding question or the w
 | --- | --- |
 | Relevance vs finiteness | The cut must expose answer-changing rivals and limits while remaining small enough to inspect together. |
 | Local fidelity vs cross-source use | Each source keeps its own claims and meanings while later work may compare them. |
-| Recency vs continuity | New editions matter, but only changed relied premises should reopen the result. |
+| Recency vs continuity | A new edition can change the reason to include or exclude a source while leaving other choices sound. |
 | Efficient search and justified selection | A ranking can point to material worth opening. A person, service or team with access to the passages and the ability to interpret them can also select a source and justify its contribution. |
 | Compact memory vs source analysis | A short result should keep the decision recoverable without becoming a second literature review. |
 | Wider discovery vs question fidelity | Query variants may omit a word to reach more material, while the original conditions still govern what can answer the question. |
@@ -184,7 +184,7 @@ Choose a route that could reach the needed material at acceptable effort. Use a 
 | A relevant inspected source | Follow a reference or neighbouring passage that could supply the missing contribution, rival or limit. Its references can favour its own lineage. |
 | A ranking, assistant or summarized view | Use a ranking to select passages for inspection. When a contributor also inspected the underlying claims, use its reasoned source choice within its stated coverage. A missing condition in a limited excerpt may still affect the answer. |
 
-These are alternative starting points. Choose an additional route only when a consequential gap remains and that route could recover material the first route could not reach. For example, a body search can bypass a title-only index; an older term can bypass a current-name catalogue; a referenced original can expose a condition missing from an excerpt. Repeating the same limited representation with another tool does not repair that limit.
+These are alternative starting points. Carry out any required search. For an optional next route, ask what consequential gap remains and how the route could uncover something the first attempt missed. For example, a body search can bypass a title-only index; an older term can bypass a current-name catalogue; a referenced original can expose a condition missing from an excerpt. Repeating the same limited representation with another tool does not repair that limit.
 
 Keep a material search aid's policy recoverable in ordinary wording: searched corpus and editions, route, relevant filter or model, and how its output is interpreted. Retain a score's scale or threshold when it changes what is inspected. No special record is required for an ordinary lookup.
 
@@ -217,7 +217,7 @@ Choose the continuation from the receiving need:
 - Use the relevant subject method for truth, applicability, synthesis, reliance or assurance. When the inspected contributions still leave an obtaining way unexplained, C.39 develops that connection or returns its precise gap. For proposed FPF uses, continue with E.11.PUR only when the receiving work requires that judgement.
 - Return the exact missing material or access condition when the next use cannot yet be supplied.
 
-Stop finding when the next use has the material it needs, or no affordable available route could presently change that result. Judge another search by the missing contribution it could supply, not by the availability of more terms or documents. A limited search with no useful hit returns “no useful material found by these routes in this accessible scope”, with the remaining gap. It establishes no claim of universal absence or completeness.
+End an optional search when the next use has the material it needs, or no affordable available route could presently change that result. Judge another search by the missing contribution it could supply, not by the availability of more terms or documents. A limited search with no useful hit returns “no useful material found by these routes in this accessible scope”, with the remaining gap. It establishes no claim of universal absence or completeness.
 
 Reopen the affected finding when the question, needed result, source edition or access changes. Reuse a passage whose contribution and conditions still hold. A renamed file or new edition number alone does not require repeating the whole search; a changed relied passage or newly accessible original can. If a search representation changes, check whether it now reaches or hides material needed by the question before changing the received result.
 
@@ -243,7 +243,7 @@ For finding, keep the original concern distinct from search variants, identify t
 For finding:
 
 - **Question-preservation test.** Could a changed or omitted query term change what would answer the original question? Restore that condition when inspecting candidates.
-- **Reach test.** What material could you inspect through the available route, and which consequential blind spot remains? Use a complementary route only if it could repair that gap.
+- **Reach test.** What material could you inspect through the available route, and which consequential blind spot remains? What gap could an optional extra search fill?
 - **Candidate-return test.** Can the receiver obtain the inspected passage, see why it matters and distinguish missing context or an unavailable original?
 - **Stop test.** Does the next use already have sufficient material, or is its exact missing basis returned? Do not turn a scoped no-hit result into a claim of absence.
 
@@ -251,7 +251,7 @@ For source selection:
 
 - **Answer-change test.** What needed contribution would be lost? If another source supplies it, test the remaining set after the omission.
 - **Rival-and-limit test.** Is a known rival explanation, counterexample, or transfer limit still hidden? Add the source that makes it inspectable or return the source gap.
-- **One-source test.** Does one already identified source close the ordinary question? If yes, stop without additional F.1 steps. If the cut will support a SoTA claim, take this exit only when that source is a current critical synthesis of the serious alternatives and no known action-changing rival or counterexample remains hidden.
+- **One-source test.** Does one already identified source close the ordinary question? If so, stop unless the search or selection is itself required. If the cut will support a SoTA claim, take this exit only when that source is a current critical synthesis of the serious alternatives and no known action-changing rival or counterexample remains hidden.
 - **SoTA-role test.** Has each contribution of the retained sources been assigned its comparison role among those defined in `E.8:11`? If not, classify it there before using the cut for a SoTA claim; do not recreate the role meanings in F.1.
 - **Rank test.** Did official status, popularity, maintenance state, date, or a catalogue check raise a source's SoTA role? Remove that inference; keep the check only as source identity/currentness evidence.
 - **Gap test.** If the best-known line cannot be established, does the note return the missing rival, counterexample, or synthesis need as a source gap rather than naming the newest available source?
@@ -266,7 +266,7 @@ For source selection:
 
 ##### F.1:5.1.1 - Role assignment, performed work, sensing, and execution
 
-Suppose a reviewer asks first which task the workflow design assigns to a participant, then who performed yesterday’s task. The workflow declaration can settle the first question. For the second question, establish who performed that activity from its execution record, direct observation or another suitable source. Retain a sensing or permission source only if a separate observation or authorization claim needs it. Candidate sources include BPMN 2.0 (designed workflow structures), PROV-O (performed activities and provenance), ITIL 4 (service vocabulary), ODRL 2.2 (permissions, prohibitions, and duties), SOSA/SSN (observations and results), and IEC 61131-3 (control-program execution). Retain only those whose exact claims change the receiving question.
+Suppose a reviewer asks first which task the workflow design assigns to a participant, then who performed yesterday’s task. The workflow declaration can settle the first question. For the second question, establish who performed that activity from its execution record, direct observation or another suitable source. A sensing record may identify the performer even when nobody asked for an account of the observation itself. Permission alone leaves performance open. Candidate sources include BPMN 2.0 (designed workflow structures), PROV-O (performed activities and provenance), ITIL 4 (service vocabulary), ODRL 2.2 (permissions, prohibitions, and duties), SOSA/SSN (observations and results), and IEC 61131-3 (control-program execution). Retain only those whose inspected claims can change the answer or its limits.
 
 The cut keeps false friends visible: a BPMN participant is not an RBAC role; a PROV activity is not a BPMN process; an SOSA observation is an act, not a status; an ITIL incident is not automatically a plant fault. F.1 exposes these source roles but does not settle their relations.
 
@@ -304,11 +304,11 @@ The resulting `SourceCutNote` is identified by that ClaimGraph, the stated recei
 
 “First hour” means a compact entry slice, not a deadline or completeness claim.
 
-**Receiving question.** Which current FPF sources must a Systems Engineering author use to prepare a first function-to-module allocation teaching slice without collapsing functions into modules? The project identifies this sentence as one exact question before treating the note as a C.2.1 episteme; that question is its EntityOfConcern.
+**Receiving question.** Which FPF sources in the project edition would help a Systems Engineering author to prepare a first function-to-module allocation teaching slice without collapsing functions into modules? The project identifies this sentence as one exact question before treating the note as a C.2.1 episteme; that question is its EntityOfConcern.
 
 **Receiving use.** Prepare a slice that helps a practitioner generate and compare candidate bearers, modules, allocations, interfaces, and trade-offs instead of copying functions into a component list or selecting familiar bearers first. This use stays in the note's ClaimGraph.
 
-**Effective ReferenceScheme.** `FPFCoreReferenceScheme`, applied to the FPF August 2026 edition and the exact section locators below.
+**Effective ReferenceScheme.** Suppose the project uses `FPFCoreReferenceScheme`. Its archive resolves “FPF August 2026” to one fixed copy and the following references to sections of that copy.
 
 **Retained sources and answer-changing roles.** All five are exact passages in that edition.
 
@@ -327,11 +327,11 @@ The resulting `SourceCutNote` is identified by that ClaimGraph, the stated recei
 #### F.1:5.4 - Readable reasoning moves
 
 - **Retain:** “This exact source stays because this inspected claim changes the answer in this way.”
-- **Exclude:** “No inspected claim from this source changes the stated use; record the exclusion and what would reopen it.”
+- **Exclude:** “Here is why the remaining sources suffice for this question and use, and what would reopen the choice.”
 - **Return a gap:** “This unavailable or uninspectable source may be load-bearing; the cut remains limited here.”
 - **Keep meanings local:** “Selection puts both sources in view; it does not say their terms are identical or related.”
 - **Use search assistance.** “The ranking led us to the drawing. The archive service retained it because it checked the relevant clause and its exception against our question.”
-- **Reopen:** “This question, use, relied claim, rival, counterexample, or transfer boundary changed, so select again.”
+- **Reopen:** “This question, use, relied claim, rival, counterexample, or transfer boundary changed, so revisit the affected choices.”
 
 
 
@@ -393,7 +393,7 @@ If the procedure is inaccessible, return the inspected identification passage an
 - **Gov:** Authority, popularity, international status, or sponsorship does not decide membership; the receiving question and inspected claims do.
 - **Arch:** The method keeps source roles explicit and the active cut small without claiming exhaustive coverage.
 - **Onto/Epist:** A source, edition, inspected passage, inaccessible lead, source claim, local meaning, source-cut episteme and representation remain different.
-- **Prag:** Direct use of one identified sufficient source is the cheap exit. Add a search route only when it can repair a consequential gap at acceptable effort.
+- **Prag:** Direct use of one identified sufficient source is the cheap exit. Add an optional search route only when it can repair a consequential gap at acceptable effort.
 - **Did:** A one-screen representation protects working memory; detailed analysis stays with the receiving work.
 - **Scope:** Practitioners use F.1 to find material and justify source selection. Truth, adequacy, semantic relations, synthesis, reliance and assurance remain receiving questions.
 
@@ -425,7 +425,7 @@ Checks that refer to a cut or `SourceCutNote` apply when the work calls for sour
 
 #### F.1:7.2 - Regression checks
 
-- **RSCR-F1-E01 (Edition change).** Recheck only answer-changing claims that used the changed edition.
+- **RSCR-F1-E01 (Edition change).** Check whether the change could affect the answer, including the reason for a previous exclusion. Revisit the affected choices and claims.
 - **RSCR-F1-E02 (Use change).** Recheck which sources, rivals, counterexamples, and limits matter when the question or use changes.
 - **RSCR-F1-E03 (New false friend).** Add a concise warning when recurrent wording confusion changes the receiving answer.
 - **RSCR-F1-E04 (Bounded cut).** Remove non-changing sources or split genuinely different questions when the active cut can no longer be inspected together.
@@ -436,7 +436,7 @@ Checks that refer to a cut or `SourceCutNote` apply when the work calls for sour
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| One-book domain | One influential source is treated as the whole answer despite a known rival or transfer limit. | State the question and add each source whose inspected claims change it. For a SoTA claim, the one source must itself critically compare the serious alternatives. |
+| One-book domain | One influential source is treated as the whole answer despite a known rival or transfer limit. | Restore the missing rival or limit. Test each omission against the sources that remain (§4.2). For a SoTA claim, the one source must itself critically compare the serious alternatives. |
 | Currentness laundering | A registry entry, official status, maintained label, citation count, or recent date promotes a source into the best-known line. | Record identity and currentness separately. Select rank only from the answer-changing comparison, or return the unresolved source gap. |
 | Source-role collapse | A lineage anchor, popular default, failure case, and best-known-line candidate are all reported as equivalent support. | Classify each retained contribution by its answer-changing role; official/popular-comparator, lineage-only, and identity/currentness-only roles do not supply SoTA rank. |
 | Reading-list cut | Many sources are retained without distinct roles. | Keep only answer-changing roles and record deliberate exclusions. |
@@ -486,9 +486,9 @@ This keeps the useful part of purposive and iterative sampling—selection for a
 
 | Practice question | Best-known line | Serious alternative or default | Defect overcome and F.1 mutation | Source roles and limits | Reopen condition |
 | --- | --- | --- | --- | --- | --- |
-| How should a small source cut remain question-led while exposing decisive heterogeneous rivals and limits? | Critical interpretive synthesis is the best-known-line candidate for this bounded comparison because it begins from a compass question, uses purposive iterative selection, critiques assumptions, and can synthesize heterogeneous evidence. Perlman, Ben-Sheleg, and Ellen's 2026 scoping review makes the method's recurring phases, variation, and gaps inspectable. | Protocol-first systematic-review reporting and one-canon selection are the serious defaults. PRISMA and PRISMA-S are retained only as an official/popular comparator when the work requires a protocol-defined review. | Fixed eligibility and reporting can preserve search history without deciding which conceptual claim changes the answer; one-canon selection hides rivals and transfer failure. **Adapt:** F.1 uses a stated question, inspected roles, iterative reopen, explicit gaps, and a separate `F.0.2` synthesis boundary. **Reject:** a saturation claim, health-domain appraisal rules, and an exhaustive protocol for every bounded question. | Perlman, Ben-Sheleg, and Ellen, [*Making sense of conducting a critical interpretive synthesis: A scoping review*](https://doi.org/10.1017/rsm.2025.10041) (2026), is the current critical synthesis; PRISMA/PRISMA-S are the protocol comparator; purposive-sampling studies support the variation problem but set no FPF quota. | Reopen if a stronger current source-selection synthesis offers a cheaper method that exposes the same action-changing rivals, counterexamples, limits, and gaps. |
+| How should a small source cut remain question-led while exposing decisive heterogeneous rivals and limits? | Critical interpretive synthesis is the best-known-line candidate for this bounded comparison because it begins from a compass question, uses purposive iterative selection, critiques assumptions, and can synthesize heterogeneous evidence. Perlman, Ben-Sheleg, and Ellen's 2026 scoping review makes the method's recurring phases, variation, and gaps inspectable. | Protocol-first systematic-review reporting and one-canon selection are the serious defaults. PRISMA and PRISMA-S illustrate what reporting the search can preserve. When a protocol-defined review is required, follow its own method. | Fixed eligibility and reporting can preserve search history without deciding which conceptual claim changes the answer; one-canon selection hides rivals and transfer failure. **Adapt:** F.1 uses a stated question, inspected roles, iterative reopen, explicit gaps, and a separate `F.0.2` synthesis boundary. **Reject:** a saturation claim, health-domain appraisal rules, and an exhaustive protocol for every bounded question. | Perlman, Ben-Sheleg, and Ellen, [*Making sense of conducting a critical interpretive synthesis: A scoping review*](https://doi.org/10.1017/rsm.2025.10041) (2026), is the current critical synthesis; PRISMA/PRISMA-S are the protocol comparator; purposive-sampling studies support the variation problem but set no FPF quota. | Reopen if a stronger current source-selection synthesis offers a cheaper method that exposes the same action-changing rivals, counterexamples, limits, and gaps. |
 | How may search automation direct inspection? | Use ranking to order inspection. Check the source contributions themselves. Preserve the query, corpus, model, any prior judgements and stopping rule used. | Take the top-ranked sources as the evidence. | Rank alone cannot establish what a passage contributes (§4.4). Adaptive ranking can exploit a useful distinction learned during screening. A fixed ranking saves updates and can retain alternatives the first decisions would suppress. | van de Schoot et al., [*An open source machine learning framework for efficient and transparent systematic reviews*](https://doi.org/10.1038/s42256-020-00287-7) (2021), supplies a transparent adaptive method. The comparison with fixed ranking for a given use remains open. | Compare the decisive claims recovered, omissions and total work on the same question and corpus. |
-| How should finding adapt to a revised question and stop with enough material for its next use? | Adopt exploratory, source-led search and adapt it with an explicit comparison of the material still needed by the receiving use. In :5.10 this directs the next search to the missing preparation condition and settles the handover requirements. Choosing training still needs evidence about errors. | Developed berrypicking already changes the information need, follows references and changes techniques. A sufficient direct lookup remains preferable to further exploration. | Changing terms or documents can leave a necessary contribution unrepresented. **Adopt:** evolving inquiry and varied routes. **Construct:** the connection from their results to :4.4.1's revised question, :4.4.4's remaining contribution and :4.4.5's bounded return to selection or subject work. The deliberate cost is this local comparison; no extra search is required when the material is sufficient. | Bates, [*The Design of Browsing and Berrypicking Techniques*](https://pages.gseis.ucla.edu/faculty/bates/berrypicking.html) (1989), §§II–IV, is the developed historical comparator. [BRIGHT-PRO](https://aclanthology.org/2026.acl-long.1705.pdf) (2026), §6.3, supplies contemporary failure evidence: repeated evidence, neglect of a required aspect and continued search after sufficient retrieval in its evaluated agent setting. Neither source establishes an FPF retrieval advantage or a universal stopping rule. | Reopen when the contribution comparison misses a needed aspect, imposes effort without changing the return, or a stronger method supplies the same bounded result more affordably. |
+| How should finding adapt to a revised question and stop with enough material for its next use? | Adopt exploratory, source-led search and adapt it with an explicit comparison of the material still needed by the receiving use. In :5.10 this directs the next search to the missing preparation condition and identifies two requirements for handover. Choosing training still needs evidence about errors. | Developed berrypicking already changes the information need, follows references and changes techniques. A sufficient direct lookup remains preferable to further exploration. | Changing terms or documents can leave a necessary contribution unrepresented. **Adopt:** evolving inquiry and varied routes. **Construct:** the connection from their results to :4.4.1's revised question, :4.4.4's remaining contribution and :4.4.5's bounded return to selection or subject work. The deliberate cost is this local comparison; no extra search is required when the material is sufficient. | Bates, [*The Design of Browsing and Berrypicking Techniques*](https://pages.gseis.ucla.edu/faculty/bates/berrypicking.html) (1989), §§II–IV, is the developed historical comparator. [BRIGHT-PRO](https://aclanthology.org/2026.acl-long.1705.pdf) (2026), §6.3, supplies contemporary failure evidence: repeated evidence, neglect of a required aspect and continued search after sufficient retrieval in its evaluated agent setting. Neither source establishes an FPF retrieval advantage or a universal stopping rule. | Reopen when the contribution comparison misses a needed aspect, imposes effort without changing the return, or a stronger method supplies the same bounded result more affordably. |
 
 Compare attainable routes by the work of obtaining the evidence and the consequences of omissions. Synthesis and assurance require their own grounds.
 

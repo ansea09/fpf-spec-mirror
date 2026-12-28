@@ -6,12 +6,12 @@ section_id: "G.0:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.0/G.0__010_consequences.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "G.0 — Define Admissible Comparison and Aggregation for a Frame (CG-Spec)"
   - "G.0:9 — Consequences"
-line_start: 153412
-line_end: 153418
+line_start: 154362
+line_end: 154368
 dependencies:
   - "A.10"
   - "A.17"
@@ -57,5 +57,5 @@ keywords:
 * **Lawful comparability.** The frame enumerates the comparisons and aggregations it permits and the constraints on each.
 * **Auditable selection.** Downstream selectors can justify outcomes via pinned legality surfaces and explicit evidence minima.
 * **Explicit transfer conditions.** Cross-context reuse exposes the correspondence, receiving conditions and any justified loss on which it relies.
-* **Lower drift under evolution.** Compare edition pins to detect a change in the comparison basis. Use the corresponding typed RSCR trigger to refresh the affected comparisons.
+* **Lower drift under evolution.** Identify the changed rules, evidence or edition pins and the comparisons that relied on them. Record each applicable cause (§4.1) and use G.11 to decide what needs another check.
 

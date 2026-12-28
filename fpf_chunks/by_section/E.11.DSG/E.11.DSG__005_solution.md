@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 128341
-line_end: 128519
+line_start: 129291
+line_end: 129469
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -55,7 +55,7 @@ Establish publication, availability, currentness and maintenance only to the ext
 
 ##### E.11.DSG:4.1.1 - Explain the architecture and its reasons at this level
 
-Explain the working problems served by the whole, the contributions of its constituents and the connections that make their use coherent. State shared assumptions, combination conditions and limitations that are not recoverable from one constituent alone. Give the synthesis of sources and SoTA grounds for this arrangement, including alternatives and tradeoffs that help readers choose or adapt it. Where a condition on the whole changes the next action, show how. Use a case if it helps the reader make that judgement.
+Explain the working problems served by the whole, the contributions of its constituents and the connections that make their use coherent. State shared assumptions, combination conditions and limitations that are not recoverable from one constituent alone. Give the synthesis of sources and SoTA grounds for this arrangement, including alternatives and tradeoffs that help readers choose or adapt it. Show how a condition on the whole can change what the reader can conclude or do next. Use a case if it helps the reader make that judgement.
 
 Use the substantive questions in E.11.PFP:4.7 for a framework account; for a different whole retain the questions that its promised use needs. A short entry and exact constituent returns can spare a familiar reader repetition, but a locator does not supply an unwritten shared explanation.
 
@@ -182,9 +182,9 @@ Recommendation, alternative, dependency, compatibility, and co-listing remain se
 
 #### E.11.DSG:4.4 - Test sufficiency and each item's necessity
 
-What must the reader be able to decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, check the selected resources against that result and the sufficiency rule. If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
+What must the reader be able to establish or decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, check the selected resources against that result and the sufficiency rule. If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
 
-To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. Before shortening an entry, work back from each decision a practitioner must make, including a change of course. Which difference would lead to another choice? Locate where the reader could notice it, including cues in ordinary work. Remove the proposed material together. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
+To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. Before shortening an entry, work back from each finding and decision the practitioner owes, including a change of course. Which difference would alter the conclusion, its grounds or the choice? Locate where the reader could notice it, including cues in ordinary work. Remove the proposed material together. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
 
 Call the combination **minimal under inclusion** if no proper subset suffices. Single deletions settle that question when sufficiency is monotone under adding eligible items. Then any sufficient proper subset would fit inside a sufficient set obtained by deleting just one item. Otherwise a smaller subset may work even though every single deletion fails. An engagement can accept either a trio or a solo and decline a duo. To claim the **smallest** combination, give the size criterion and establish that no smaller in-scope combination, including an alternative outside this set, suffices.
 

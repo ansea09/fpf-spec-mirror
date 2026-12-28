@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WI.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
-line_start: 99764
-line_end: 100204
+line_start: 100714
+line_end: 101154
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -153,7 +153,7 @@ Use this branch when a consequential failure survives a correction, several resu
 
 The failed use identifies what needs restoration. Evidence about how it was produced, checked and previously repaired selects the intervention. Dependence on the changed basis determines which earlier results need reconsideration.
 
-What happens after the intervention can reopen the explanation or the repair's reach. These connections let a repair finish with a usable result while retaining causal uncertainty that does not change the action.
+What happens after the intervention can reopen the explanation or the repair's reach. These connections let a repair finish with a usable result while leaving the cause uncertain. If an explanation is due, say which causes still fit and what could distinguish them. Preserve any evidence the inquiry will need and may retain.
 
 **Recover the episode and the result it had to supply.** Start with what the next participant needed to decide or do, the applicable Method and the condition that was not met. Establish that condition on the receiving practice's grounds. A useful result can be rejected by a mistaken local check; the checking criterion then needs examination.
 
@@ -181,7 +181,7 @@ When repeated authoring and checking share a disputed interpretation, obtain a s
 
 Verification of a proposed repair then uses the diagnosis and its evidence. Select the needed independence and reader preparation for the judgement being made; a second participant using the same unsupported basis supplies no independent ground.
 
-**Distinguish explanations when their difference changes the repair.** Use C.28.CM to construct or challenge an unresolved causal account: state the outcome contrast, proposed relations and serious alternatives, then derive what would differ in available evidence or an obtainable case. A missing operation, an unavailable current edition, a contrary criterion and a resource conflict can produce similar omissions while requiring different interventions. Several causes may contribute.
+**Distinguish explanations when the repair or the requested finding depends on the difference.** Use C.28.CM to construct or challenge an unresolved causal account: state the outcome contrast, proposed relations and serious alternatives, then derive what would differ in available evidence or an obtainable case. A missing operation, an unavailable current edition, a contrary criterion and a resource conflict can produce similar omissions while requiring different interventions. Several causes may contribute.
 
 Select further inquiry through C.11.DUA. Existing evidence may settle the choice. A contradiction between an operative criterion and its governing rule can be corrected on substantive grounds while its contribution to past recurrence remains uncertain.
 
@@ -328,7 +328,7 @@ An AI-assisted author repeatedly starts new source searches after it already has
 
 The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
 
-On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when its answers would leave the decision unchanged? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
+On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when no attainable answer could improve the required finding, decision or grounds enough to justify its cost? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
 This is a proposed mechanism and observation design. Actual traces and receiving results are needed before claiming reduced recurrence or a measured saving. If the failure instead arises because the agent cannot recover its instruction after a context change, retention and re-entry are different necessary remedies.
 

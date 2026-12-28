@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
-line_start: 15658
-line_end: 16348
+line_start: 15744
+line_end: 16434
 dependencies:
   - "A.10"
   - "A.15"
@@ -721,7 +721,7 @@ Action classification:
 2. Name the actual participants and any channel or carrier required by the boundary relation or operation separately.
 3. Apply the applicable ordinary FPF patterns to the ordinary boundary content: A.6, A.6.B, F.9, A.15, C.16, or C.25.
 4. If the boundary text uses a coarsened representation to claim preserved action, intervention, manipulation, explanation, or preserved structure across representation scales, state the causal-abstraction or approximate-causal-abstraction mapping before retaining QL wording.
-5. Ask whether the boundary act is being used as a passive read or unjustified lossless-transfer reading while changing the represented state, export validity, or viability decision.
+5. Could the boundary act change the state or what its output conveys in a way that affects the intended reading, including a proposed passive read or lossless transfer?
 6. If yes, apply `C.26.1` only to that remaining residual question; keep the ordinary boundary pattern active.
 7. If no, keep the text in the ordinary boundary, bridge, work, measurement, or quality pattern and remove QL wording.
 
@@ -741,7 +741,7 @@ Useful outputs:
 
 - an L/A/D/E-classified boundary claim set when ordinary A.6 is enough;
 - an F.9 Bridge and separate bounded-use claim when the export question concerns two exact local senses and the Bridge predicate obtains; add a Bridge Card only when durable packaging is useful;
-- a C.26.1 probe-coupled boundary note only when the boundary act changes the represented state in a decision-relevant way;
+- a C.26.1 note where the boundary act may affect interpretation of the result, distinguishing an established effect from an open question;
 - a relation repair using `A.6.P` when coupling words become reusable relation candidates, plus `F.18` only when the recovered relation term itself needs durable naming.
 
 ### A.6:End

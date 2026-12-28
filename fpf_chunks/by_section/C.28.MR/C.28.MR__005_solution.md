@@ -6,12 +6,12 @@ section_id: "C.28.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:4 — Solution"
-line_start: 76861
-line_end: 76924
+line_start: 77811
+line_end: 77874
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.28.MR:4 - Solution
 
-**Choose the intervention and question → recover the mechanisms and input law → replace the selected mechanisms → solve the affected relations → obtain the requested consequence → return its interpretation and useful limit.**
+**Choose the intervention and question → recover the mechanisms and the input conditions the answer needs → replace the selected mechanisms → solve the affected relations → obtain the requested consequence → return its interpretation and useful limit.**
 
 *Which rule would the action change, and for how long? What would still act in the same way? What would it act on now? Which differences must we carry through to the answer?* A few equations can carry the complete result.
 
@@ -35,7 +35,7 @@ Does the question need one value, a comparison with another intervention or a co
 
 #### C.28.MR:4.2 - Recover the model that gives the replacement meaning
 
-Write or recover each relevant mechanism in a form such as `X_i = f_i(parents, U)`. The function tells how the modeled quantity is determined by other modeled quantities and by U, the inputs left outside these mechanisms. Recover their domains and the joint distribution of U, or their given values for a deterministic calculation.
+Write or recover each relevant mechanism in a form such as `X_i = f_i(parents, U)`. The function tells how the modeled quantity is determined by other modeled quantities and by U, the inputs left outside these mechanisms. Recover their domains and what the question requires about U. Use given inputs, a joint law or constraints on the possible inputs or laws. A bound may hold for all of them (§4.5).
 
 **Which equation would the action replace?** Trace what receives the instruction and how it produces its output. Which influence would the action remove, which would it introduce, and what would still respond to the new output? Solving a relation for a different variable preserves the relation wherever the transformation is reversible. It cannot establish which mechanism determines that variable. Recover how the subject of the model works (§5.2).
 
@@ -71,7 +71,7 @@ Let `Y_g(u)` be the queried output obtained with replacement g and input u. For 
 
 `E[Y_g] = sum_u p(u) Y_g(u).`
 
-For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the choice. Separate computation or sampling error from uncertainty about model and parameters.
+For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the requested result and any choice it informs. Separate computation or sampling error from uncertainty about model and parameters.
 
 **Could the difference be better determined than either outcome?** When several accounts still fit, derive the two consequences **within each account**. Keep every shared mechanism, input condition and parameter fixed across the comparison unless the intervention changes it. If either calculation leaves several solutions, establish which pairings the question and model permit. Form the contrast for each permitted pairing before bounding it across accounts.
 

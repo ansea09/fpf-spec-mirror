@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.WN.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
-line_start: 51743
-line_end: 52030
+line_start: 52687
+line_end: 52974
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -31,7 +31,7 @@ keywords:
 
 ### B.5.WN:1 - Problem frame
 
-**Use this when** a thought keeps recurring. I can find my note, yet I have lost the grounds or still cannot see how to develop the argument.
+**Use this when** you want to develop an idea from a passage, observation or note. What could I still recover if I kept only the conclusion?
 
 **What makes a working note useful?** Take an observation, passage or rough idea. Say what it lets me claim or ask. Compare it with an earlier thought. Record the connection that matters, even an unresolved difference.
 
@@ -66,7 +66,7 @@ Revisit any of these operations as a gap appears.
 
 #### B.5.WN:4.1 - Enter through available material
 
-Begin where something is available: an observed episode, a passage, an objection to a draft, an existing question or a rough phrase. Recover enough of its context to tell what the thought concerns and why it attracted attention. If a cue no longer permits that recovery, return to the episode or source when available. Otherwise retain the uncertainty or discard the cue when no needed use depends on it.
+Begin where something is available: an observed episode, a passage, an objection to a draft, an existing question or a rough phrase. Recover enough of its context to tell what the thought concerns and why it attracted attention. If a cue no longer permits that recovery, return to the episode or source when available. Otherwise retain the uncertainty or discard the cue when permitted and no needed use depends on it (§4.7).
 
 A short capture can carry you through an interruption. If the thought matters beyond it, develop the cue while you can still recover its meaning. What might the next user confuse? Which observation or relation would settle the difference? Add that much context (§5.1).
 
@@ -120,7 +120,7 @@ Use a journal for sequence, a network of notes for relations across episodes or 
 
 **What should I keep before I know what to ask?** Start with a difference I could still recover now. If I exchanged the grounds of two claims or changed which observation went with which occasion, what would that change in my reasoning? Look for a decision that still worked despite the exchange. What further report, objection or change of purpose could bring the difference out? This gives me possible questions and a reason to keep the connection (§5.5).
 
-**Can I shorten the note?** Try two earlier accounts that would leave me the same shorter note. For each later report I could receive with either account, include everything else I could learn by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together.
+**Can I shorten the note?** Try two earlier accounts that would leave me the same shorter note. If I have to request a report, could I still choose the right request in time using the shorter note? For each report that could arrive, keep the accounts consistent with it and include what else I could learn by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together.
 
 If I want to ask **any** question about which histories remain possible, try each history in turn. Could it still have happened? Losing even one such distinction loses that question. Keeping the same possible histories suffices for every question settled by them. I still need a way to work out the answer in time. This test offers no guarantee for questions that require something I never observed. To notice such a gap, follow the contribution into the work where it would be used (§4.3).
 
@@ -212,7 +212,7 @@ This answers the purchase question. Suppose the customer also asks whether the m
 
 For the transfer question, the current manual distinguishes protocol v1, which requires manual receipt reconciliation, from v2, which permits idempotent resend after absence of a receipt has been confirmed. The installed protocol is unknown. The engineer can ask the authorized local service for that fact. The answer will determine which transfer rule applies. To recommend a change to the morning check, the engineer still needs grounds connecting the duplicates the analyst handles to that rule.
 
-A signed configuration report identifies v2. At the next permitted handover, the engineer applies the manual to that configuration. It requires confirmation that the relevant receipt is absent before the proposed resend. The configuration report settles which rule applies. Evidence of what produced the duplicate and which checks the receiving arrangement requires would bear on the separate proposal to reduce manual work. The recipient can rule out the faster-worker purchase for 08:45 while those questions remain open.
+Suppose the local service’s signed configuration report establishes that the installation in question uses v2 for this transfer. At the next permitted handover, the engineer applies the manual to that configuration. It requires confirmation that the relevant receipt is absent before the proposed resend. The configuration report settles which rule applies. Evidence of what produced the duplicate and which checks the receiving arrangement requires would bear on the separate proposal to reduce manual work. The recipient can rule out the faster-worker purchase for 08:45 while those questions remain open.
 
 In the bench study the practitioner could follow several attempts at the same job. Could the service do the same here (§4.3)? For a row the analyst saw twice, the local service needs to tell two deliveries of one row from two copies already in one delivery. Suppose the only possible causes are the two we identified. Give each delivery its own number and attach that same number to all its rows. Compare the numbers on the two copies. Different numbers indicate separate deliveries. Equal numbers locate the duplication inside the delivery (§4.3). If the service kept only a total and both accounts still fit, arrange to retain those numbers on the next occasion where permitted. That observation can explain a new correction while the cause of this morning’s remains open.
 
@@ -263,7 +263,7 @@ The stated premises and reasoning warrant the conclusions. In these constructed 
 
 | Failure in these situations | Consequence | Repair |
 | --- | --- | --- |
-| Save a phrase after its context becomes unrecoverable | A later reader cannot identify the thought or its grounds. | Recover the source or episode, retain the uncertainty, or discard a cue whose loss defeats no required use. |
+| Save a phrase after its context becomes unrecoverable | A later reader cannot identify the thought or its grounds. | Recover the source or episode, retain the uncertainty, or discard a cue when permitted and no required use depends on it (§4.7). |
 | Add links without examining the relation | Navigation grows while the argument remains missing. | Perform the comparison or inference and state its result. |
 | Force every thought into one sentence | A claim loses the condition or derivation required for another use. | Keep the needed reasoning together; split only independently usable contributions. |
 | Turn a new interpretation into an old observation | The record seems to show something never observed. | Preserve the observation and change the dependent account. |

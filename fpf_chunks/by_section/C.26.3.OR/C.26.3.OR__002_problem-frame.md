@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:1 — Problem frame"
-line_start: 74439
-line_end: 74448
+line_start: 75385
+line_end: 75394
 dependencies:
   - "C.26.3"
   - "C.27.RTA"
@@ -29,5 +29,5 @@ Start with a result you must secure, the occasions on which it matters and the w
 
 Give the participants a way to observe, communicate and act that they can carry out together. Or identify what would have to change and why. A feasible arrangement may suffice. If the decision concerns a minimum, say what we are minimising. Spending least on inspection and needing least in reserve for the whole job are different aims.
 
-Use an established affordable response directly if it covers the work and no further observation is due. To find out what a reading means, [reconstruct the measurement](https://fpf.tools/C.16.MR:4). To decide whether a possible gain warrants an enquiry, [compare the attainable courses of work](https://fpf.tools/C.11.DUA:4.2). Here the question is which of them we could actually carry through.
+Use an established affordable response directly if it covers the work, feasibility is enough and no further observation is due. To find the least provision, compare it with what a check could save (§4.3). To find out what a reading means, [reconstruct the measurement](https://fpf.tools/C.16.MR:4). To decide whether a possible gain warrants an enquiry, [compare the attainable courses of work](https://fpf.tools/C.11.DUA:4.2). Here the question is which of them we could actually carry through.
 

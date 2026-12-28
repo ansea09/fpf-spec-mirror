@@ -6,12 +6,12 @@ section_id: "C.24:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__002_use-this-when.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:0 — Use this when"
-line_start: 71907
-line_end: 71993
+line_start: 72853
+line_end: 72939
 dependencies:
   - "A.10"
   - "A.15"
@@ -81,7 +81,7 @@ Otherwise work backwards to admitted Methods and their inputs, then forwards to 
 
 #### C.24:0.4 - First output
 
-The first useful output is one of these:
+Give the plan or the result of a bounded probe below. If you cannot yet give either, state what is missing or which decision has reopened (§4.1).
 
 ```text
 CallPlan:

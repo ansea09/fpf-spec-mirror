@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
-line_start: 93498
-line_end: 93807
+line_start: 94448
+line_end: 94757
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -53,13 +53,13 @@ This is the one-use selection branch of representation work. Decide how the rece
 
 **First useful move.** Name the receiver and what they must decide or do. Try applying the rule with the information they have. At the first choice it leaves open, what could still be true that would defeat the proposed action? Which records, read together, could settle that question?
 
-**First useful result.** One complete use-bounded representation-selection account: one or more candidate claims with their material loss, basis and receiving action supported, declined or unresolved. It can be the immediate working answer; the row form and persistent record are not required when no later use needs them. Its use boundary is `<receiving System, action or decision>`.
+**First useful result.** For one receiving System and one action or decision, give a use-bounded representation-selection account. For each candidate, state the claim, its grounds, any material loss and whether you select, decline or leave its use unresolved. Say what the claims you can use together support or rule out for this action and what remains open. The account can be an immediate answer unless a later use needs a table or a record.
 
 If retained as a standalone claim-bearing object, it has ordinary C.2.1 identity, an EntityOfConcern and effective reference scheme; the use boundary does not replace episteme identity.
 
 **What goes wrong if missed.** A readable diagram is treated as a conforming view; provenance is treated as approval; an evidence classification is treated as permission; several adjacent results are treated as one coherent structure; or a choice made for one action silently travels into another action with different loss, evidence, and decision conditions.
 
-**What this buys.** The practitioner can say which candidate is selected, declined, or unresolved for one use; which claim is being carried; what remains hidden or transformed; what result supports the use; and what change requires return or reconsideration.
+**What this buys.** You can see what a representation hides or transforms and what change would make you reconsider your choice.
 
 **Not this pattern when.** Use the pattern governing the candidate and stop when it already returns the complete one-result/one-use selection and limits. Use `E.17.0` for view conformance, `C.29` for a mathematical-lens use, `A.6.3.RT` for changing representation while preserving content, `A.22` for selected structure, `C.13` for a construction or collection question, `E.24.PUB` for publication, and `C.2.P.DR` for declarative-representation overread. Use C.37 for the remaining question about relying on the result in this action, even for one candidate or two reports of the same kind.
 
@@ -99,7 +99,7 @@ Work back from one action, then apply what the representations tell you.
 5. Combine the claims needed for the action. Check that their subjects and conditions fit. What can the receiver now establish?
 6. For each proposed use, decide whether to `select`, `decline` or leave it `unresolved`. Say what would reopen that judgement.
 
-**Local mantra.** *Who must act? What could change the decision? What would show it? What do the sources establish together? What remains open? When should we decide again?*
+**Local mantra.** *Who must act? What could change the decision or its required grounds? What would show it? What do the sources establish together? What remains open? When should we decide again?*
 
 Use the questions to recall what to check. The governing decision or authorization rule determines the receiving result.
 
@@ -117,7 +117,7 @@ Use the rule in force at the time of the decision. Which alternatives meet its m
 
 **Which sources would suffice?** If no action on a complete finite list works throughout, take each action in turn and keep one situation in which it fails. What could distinguish the situations behind those objections? Follow the production of the account back to where that difference was still visible. Look for another record of it or an independent way to establish it. Check what can be matched across records and what the receiver can actually read.
 
-To choose what to provide in advance, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action. If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. One situation in which nothing works defeats any improvement in information alone.
+To choose what to provide in advance, ask what success requires. For a promised share or chance of success, test one feasible rule against that condition and any individual guarantees ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). To guarantee success in every case, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action. If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. If nothing works in one possible situation, better information alone cannot secure that guarantee.
 
 Try dropping a source and merging the situations that the receiver could then confuse. Test proposed omissions **together**. Retain independent corroboration or specific authority when the rule requires it. If obtaining a report can change what the receiver can still do, [include that change](https://fpf.tools/C.39:4.3.4.12).
 
@@ -191,7 +191,7 @@ When retention is needed:
 2. Otherwise retain that basis as one ordinary C.2.1 episteme.
 3. Create no embedded and standalone duplicate for the same use.
 
-**What would a successor need?** Try §4.1 with only what will remain accessible. For a fact, could two histories leave that same record and give different answers? For a fresh decision, does any one action work across **all** the possibilities the record leaves open?
+**What would a successor need?** Try §4.1 with only what will remain accessible. For a fact, could two histories leave that same record and give different answers? For a fresh decision, can the receiver meet the actual promise with what the record leaves open (§4.1)? Test every case individually guaranteed as well as any promised proportion or risk limit.
 
 * To recover **what was eligible**, apply the rule then in force to the alternatives and conditions at that point. Which proposals were still open? A draft may already have been withdrawn.
 * To recover **what was chosen and why**, find the [choice that took effect](https://fpf.tools/A.15:4). Trace the premise from the source available then into the comparison the chooser [actually made](https://fpf.tools/A.10:4.6). Recomputing the same answer from another source can justify it today while leaving that history open.

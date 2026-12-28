@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.LG.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
-line_start: 106618
-line_end: 106806
+line_start: 107568
+line_end: 107756
 dependencies:
   - "C.40"
   - "C.40.JD"

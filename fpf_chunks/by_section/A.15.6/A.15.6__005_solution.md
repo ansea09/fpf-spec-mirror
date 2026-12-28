@@ -6,12 +6,12 @@ section_id: "A.15.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:4 — Solution"
-line_start: 35241
-line_end: 35482
+line_start: 36102
+line_end: 36343
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -196,7 +196,7 @@ When the question is about repeatability, ordering, throughput, variation, contr
 
 Keep a measure, evaluation result, relation occurrence, event collection, or dated Work as its own subject when that is what the claim asserts.
 
-For a method-side `U.Structure`, identify the constituents, the selected obtaining relations, the applied constraints, and the use frame: selection question, admissible action and stop or return condition. These are A.22's four identity discriminators. Only then may `MethodRelationStructure` serve as a local designator. If any discriminator is absent, keep the direct relations unbundled. An explanatory warning may help a reader but is outside that identity unless it changes a constraint or the use frame.
+For a method-side `U.Structure`, identify the constituents, the selected obtaining relations, the applied constraints, and the use frame: selection question, admissible conclusion or action and stop or return condition. These are A.22's four identity discriminators. Only then may `MethodRelationStructure` serve as a local designator. If any discriminator is absent, keep the direct relations unbundled. An explanatory warning may help a reader but is outside that identity unless it changes a constraint or the use frame.
 
 A Work occurrence supports only facts grounded in its history and relations. For Method enactment, establish A.15.1 `enactsMethod` for that Work and Method. For an operation application, identify its A.6.1 declaration, application and argument/result bindings. A trace or record may supply evidence; a shared label, compatible result or record presence alone establishes neither predicate and does not retype Work as a Method or structure.
 
@@ -279,5 +279,5 @@ The coordinating or performing organization is a `U.System`. The same organizati
 
 Section 4.0 is the first pass. Sections 4.1–4.6 add only the branch detail needed by the current question. The worked cases below point back to those tests instead of restating them as new admission rules.
 
-Stop when the subject, the required relation or claim, and its basis are clear. Continue to `A.15.7` only when ongoing Work now needs a next-action choice. When observations or evidence about several performances support competing candidate ways, use `A.3.1.MR`. For a proposed way in documentary guidance, use `A.3.1.DR` when its source meaning or status needs recovery. Apply `A.3.1` directly when a candidate way is ready for the Method identity test. A later decision, publication, evidence, or assurance question opens its own pattern rather than extending this recovery indefinitely.
+Stop when the subject, the required relation or claim, and its basis are clear. Continue to `A.15.7` only when ongoing Work now needs a next-action choice. When you need to recover a possible reusable way from evidence of one or more performances, use `A.3.1.MR`. For a proposed way in documentary guidance, use `A.3.1.DR` when its source meaning or status needs recovery. Apply `A.3.1` directly when a candidate way is ready for the Method identity test. A later decision, publication, evidence, or assurance question opens its own pattern rather than extending this recovery indefinitely.
 

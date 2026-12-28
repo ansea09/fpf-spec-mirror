@@ -6,12 +6,12 @@ section_id: "C.30:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:12 — Relations"
-line_start: 81151
-line_end: 81158
+line_start: 82101
+line_end: 82108
 dependencies:
   - "A.1"
   - "A.10"

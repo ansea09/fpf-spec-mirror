@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__007_bias-annotation.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:6 — Bias-Annotation"
-line_start: 97950
-line_end: 97953
+line_start: 98900
+line_end: 98903
 dependencies:
   - "C.22.1"
   - "C.3.3"

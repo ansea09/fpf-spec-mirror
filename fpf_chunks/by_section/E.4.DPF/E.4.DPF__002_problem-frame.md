@@ -6,12 +6,12 @@ section_id: "E.4.DPF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:1 — Problem frame"
-line_start: 116296
-line_end: 116303
+line_start: 117246
+line_end: 117253
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -63,5 +63,5 @@ Use this pattern when you need to create a domain principle framework or local p
 
 This pattern explains how to author or revise an FPF-grounded framework. Start by writing one paragraph that names the intended reader, the domain or local situation, the first useful action, and the ordinary stop or wrong-turn return. Add a non-use boundary only when an independently grounded competing use is plausible for that reader and changes action. That paragraph is enough to enter the first-hour route before the framework architecture, durable names, or publication package are settled.
 
-Use this pattern when the work creates or revises the framework. Use `E.11` or `E.17` when an existing framework remains unchanged and the work only changes how readers or agents find or access it.
+If only the route changes, can readers or agents find the needed passage (`E.11`), recover its claims from the presentation (`E.17`) and obtain the right edition (`E.24.PUB`)?
 

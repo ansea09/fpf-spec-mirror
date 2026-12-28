@@ -6,14 +6,13 @@ section_id: "B.1.4:7"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__011_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:7 — Common Anti-Patterns and How to Avoid Them"
-line_start: 46701
-line_end: 46710
+line_start: 47645
+line_end: 47654
 dependencies:
-  - "A.1.1"
   - "A.14"
   - "A.15.1"
   - "A.15.2"
@@ -21,6 +20,7 @@ dependencies:
   - "A.3.2"
   - "A.3.4"
   - "B.1"
+  - "B.1.1"
   - "B.1.6"
   - "B.2"
   - "B.2.P"

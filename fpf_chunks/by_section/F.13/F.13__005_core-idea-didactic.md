@@ -6,12 +6,12 @@ section_id: "F.13:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__005_core-idea-didactic.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:4 — Core idea (didactic)"
-line_start: 148409
-line_end: 148425
+line_start: 149359
+line_end: 149375
 dependencies:
   - "F.1"
   - "F.17"
@@ -45,7 +45,7 @@ A Concept-Set row under F.7 displays established comparison content; the row doe
 
 A SystemRoleKindDescription under F.4 describes a particular system-role kind identified independently. Recover any continuity of the named value, description episteme, or F.17 UnifiedTermRow under its own rule. Changed identity-bearing claims require the corresponding later object or episteme.
 
-If meaning changes, first apply that subject rule and settle the later naming use under F.18. Split or merge only for one-to-many or many-to-one changes in senses or rows. A one-to-one revision needs its own revision or replacement decision under the subject rule. Preserve the earlier meaning and read-path; when that decision is missing, stop the dependent continuity claim.
+If meaning changes, first apply that subject rule and use F.8 to decide what naming work is needed. Use F.18 for a durable designation. Split or merge only for one-to-many or many-to-one changes in senses or rows. A one-to-one revision needs its own revision or replacement decision under the subject rule. Preserve the earlier meaning and read-path; when that decision is missing, stop the dependent continuity claim.
 
 > **Keep aliases local.** Compare the exact `<ReferenceScheme, LocalSenseClaim>` projections. A different projection opens F.9 only when a current semantic correspondence is needed. Establish the relation and any bounded-use claim separately. Decide what the receiving use may rely on. A shared name establishes none of them.
 

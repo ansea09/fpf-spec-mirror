@@ -6,17 +6,18 @@ section_id: "C.26.3:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:12 — Relations"
-line_start: 74415
-line_end: 74430
+line_start: 75361
+line_end: 75376
 dependencies:
   - "A.10"
   - "A.15"
   - "A.19"
   - "A.3"
+  - "A.3.3"
   - "A.6"
   - "B.3"
   - "C.16"
@@ -51,8 +52,8 @@ keywords:
 
 **General relations.**
 
-- Builds on: `C.26`, `C.25`, `U.Dynamics`, `A.6`, `A.15`, `C.16`, `A.10`, `B.3`, `A.3`, `A.19`, `C.18`, `C.19`.
-- Coordinates with: `C.26.1` when a state-changing probe's output is used as a passive read for the decision; `C.26.2` when the observations of parts and their connections must support a claim about the collective. For the [joint choice of observations and responses](https://fpf.tools/C.26.3.OR:4), the reserve can be the only constraint to resolve. Bring the resulting plan back to §4.5.1 whenever other conditions must hold with it.
+- Builds on: `C.26`, `C.25`, `A.3.3` (`U.Dynamics`), `A.6`, `A.15`, `C.16`, `A.10`, `B.3`, `A.3`, `A.19`, `C.18`, `C.19`.
+- Coordinates with: `C.26.1` if a possible effect of a probe matters to the interpretation; `C.26.2` when the observations of parts and their connections must support a claim about the collective. For the [joint choice of observations and responses](https://fpf.tools/C.26.3.OR:4), the reserve can be the only constraint to resolve. Bring the resulting plan back to §4.5.1 whenever other conditions must hold with it.
 - Does not replace: ordinary quality-bundle patterns, generic control theory, full FEP doctrine, or biological homeostasis claims outside FPF bridge and loss discipline.
 - Name: `Viability-Envelope Boundary Regulation` names architecture work over a viability envelope and boundary/action conditions.
 

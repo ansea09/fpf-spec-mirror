@@ -6,12 +6,12 @@ section_id: "B.5.PI:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__013_relations.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:12 — Relations"
-line_start: 56610
-line_end: 56619
+line_start: 57556
+line_end: 57565
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -33,5 +33,5 @@ keywords:
 - **A.1.STM** and **B.5.MPC** supply developed Methods and their long mantras for different receiving questions. This pattern uses a suitable reminder to initiate inquiry before a complaint; each supplying Method retains its subject knowledge, order of justification and conditions.
 - **C.22.PFR**, **C.22.2** and **E.18.1** govern problem-side distinctions, inspectable problem formulation and carrying an accepted formulation into work. They do not require every early cue to be such a formulation.
 - **C.11.DUA/.CRC** help choose a worthwhile continuation; **A.15.7** selects a next action under current conditions. **E.11.PUA** returns a selected pattern's result to its receiving use and can reopen inquiry here.
-- **B.1.5** and **B.1.5.EW** recover simultaneous constituent and encompassing methods; **E.23.CDI** frames capability development when the needed contribution cannot yet be performed.
+- **B.1.5** identifies constituent and encompassing Methods. **B.1.5.EW** asks what larger work is being done through the present action. **E.23.CDI** frames capability development when the needed contribution cannot yet be performed.
 

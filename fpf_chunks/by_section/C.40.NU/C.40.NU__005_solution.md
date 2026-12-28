@@ -6,12 +6,12 @@ section_id: "C.40.NU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__005_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:4 — Solution"
-line_start: 104702
-line_end: 104766
+line_start: 105652
+line_end: 105716
 dependencies:
   - "C.17"
   - "C.18"
@@ -84,11 +84,11 @@ Use C.40.PC to establish a worthwhile problem and proposed contribution, C.40.DC
 
 #### C.40.NU:4.6 - Use formal search machinery only for the questions it answers
 
-Use [C.17](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when novelty, creativity, or value must be characterized for a named bearer, comparison basis, and objective. A novelty result alone does not establish worth for this opportunity inquiry. Use [C.18](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when a generation archive or front needs its generator, operators, descriptors, lineage, retention, or comparison basis. Use [C.19](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when the question is how to treat a live pool under its declared policy: widen it, keep its frontier, narrow it to a subset, or sunset a line. Selecting the next local candidate or probe under an unchanged policy is not that question.
+Use [C.17](https://fpf.tools/C.17) when novelty, creativity, or value must be characterized for a named bearer, comparison basis, and objective. A novelty result alone does not establish worth for this opportunity inquiry. Use [C.18](https://fpf.tools/C.18) when a generation archive or front needs its generator, operators, descriptors, lineage, retention, or comparison basis. Use [C.19](https://fpf.tools/C.19) when the question is how to treat a live pool under its declared policy: widen it, keep its frontier, narrow it to a subset, or sunset a line. Selecting the next local candidate or probe under an unchanged policy is not that question.
 
 To claim that new possibilities have become available, show what the changed operations, access or materials allow and why the earlier ones could not supply it. Finding a previously overlooked use can suffice for the present search.
 
 Reopen only the affected search when a source, protected condition, receiving use, or generating assumption changes. `C.40.RQ` traces the effect into retained opportunities and downstream advice.
 
-An available construction can therefore be an entry before a receiver or final contribution is known. Use [C.40](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when examining a feasible variation can disclose a useful continuation. Use [C.40.CD](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when a changed question requires changing the way of answering it, and the attempted way can change the next question. Bring a suggested application back to C.40.PC for its receiving-use inquiry. Neither route requires performing a variation when an adequate lead already exists.
+An available construction can therefore be an entry before a receiver or final contribution is known. Use [C.40](https://fpf.tools/C.40) when examining a feasible variation can disclose a useful continuation. Use [C.40.CD](https://fpf.tools/C.40.CD) when a changed question requires changing the way of answering it, and the attempted way can change the next question. Bring a suggested application back to C.40.PC for its receiving-use inquiry. Neither route requires performing a variation when an adequate lead already exists.
 

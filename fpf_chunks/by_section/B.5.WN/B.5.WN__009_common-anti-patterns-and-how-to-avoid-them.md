@@ -6,12 +6,12 @@ section_id: "B.5.WN:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 51979
-line_end: 51989
+line_start: 52923
+line_end: 52933
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -28,7 +28,7 @@ keywords:
 
 | Failure in these situations | Consequence | Repair |
 | --- | --- | --- |
-| Save a phrase after its context becomes unrecoverable | A later reader cannot identify the thought or its grounds. | Recover the source or episode, retain the uncertainty, or discard a cue whose loss defeats no required use. |
+| Save a phrase after its context becomes unrecoverable | A later reader cannot identify the thought or its grounds. | Recover the source or episode, retain the uncertainty, or discard a cue when permitted and no required use depends on it (§4.7). |
 | Add links without examining the relation | Navigation grows while the argument remains missing. | Perform the comparison or inference and state its result. |
 | Force every thought into one sentence | A claim loses the condition or derivation required for another use. | Keep the needed reasoning together; split only independently usable contributions. |
 | Turn a new interpretation into an old observation | The record seems to show something never observed. | Preserve the observation and change the dependent account. |

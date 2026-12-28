@@ -6,12 +6,12 @@ section_id: "B.2.2:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__007_archetypal-grounding-worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:5 — Archetypal Grounding (Worked Cases)"
-line_start: 48846
-line_end: 48877
+line_start: 49790
+line_end: 49821
 dependencies:
   - "A.1"
   - "A.10"
@@ -62,7 +62,7 @@ For example, a platform generates questions and checks whether the answers disti
 * If the generator can express the question but withholds it, the team needs control of that restriction. Changing only the check cannot help.
 * If the generator submits it and only the service rejects it under the old limit, changing that check suffices.
 
-Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test of the replacement, under matching conditions, settles the check for that input. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, obtain a way to generate it, for instance by extending or replacing the generator (C.40:4.11).
+Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test shows that the replacement accepted that input. If the same conditions determine its response, this settles the check for that input under those conditions. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, obtain a way to generate it, for instance by extending or replacing the generator (C.40:4.11).
 
 #### B.2.2:5.3 - Production Cell
 

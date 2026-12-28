@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RSIG.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
-line_start: 16349
-line_end: 16702
+line_start: 16435
+line_end: 16788
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -172,7 +172,7 @@ Compare the recognition needed for a [boundary condition](https://fpf.tools/A.6.
 - `E.10.D2` recovers description-episteme and specification-use distinctions;
   use `E.10` cues within `F.19` for wording, `A.6.P` for under-specified direct relations, and `F.18` for durable naming and its collision checks;
 - `C.16.Q` repairs overloaded recognition or discoverability quality wording;
-  `C.25` applies when the quality-family claim depends on several differently typed contributors; a single-Characteristic claim stays with its direct Characteristic pattern;
+  `C.25` applies when the quality-family claim depends on several contributors that must be distinguished; a single-Characteristic claim stays with its direct Characteristic pattern;
 - the relevant authoritative pattern body governs pattern semantics when the
   encountered description is one pattern-local opening.
 

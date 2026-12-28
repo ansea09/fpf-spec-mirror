@@ -6,12 +6,12 @@ section_id: "B.5.PI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:5 — Archetypal Grounding"
-line_start: 56501
-line_end: 56544
+line_start: 57447
+line_end: 57490
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -39,7 +39,7 @@ The listener first says, “Make the deadline reminder clearer.” Applying that
 
 For repeated handovers, a mapping keyed by name and building may repay its upkeep. A one-off schedule can keep the manual translation. To find out who supplied the missing location, follow an entry back through that translation. The same final name could have arrived already resolved. To judge unaided recognition, look for a first attempt with the original list before anyone explained the ambiguity or asked about buildings.
 
-**Return to the inquiry.** The delivery time can settle punctuality. All twelve retypings preceded delivery. To count the entries that needed a building, start from the incoming lists, including entries that went through unchanged. Where did the building first become clear? A translated name alone may leave the original abbreviation unknown. To establish how often recipients corrected names, follow what they received and did. If they already understand both conventions and the change is typographical, ask whether the extra effort is worth removing. If neither receiving use nor the authoritative list is accessible, keep the reliance on memory as an early cue. Obtain access before recommending a replacement.
+**Return to the inquiry.** The delivery time can settle punctuality. All twelve retypings preceded delivery. To count the entries that needed a building, start from the incoming lists, including entries that went through unchanged. Where did the building first become clear? A translated name alone may leave the original abbreviation unknown. To establish how often recipients corrected names, follow what they received and did. If they already understand both conventions and the change is typographical, ask whether the extra effort is worth removing. If neither receiving use nor the authoritative list is accessible, keep the reliance on memory as an early cue. Before recommending a replacement, establish the correspondence and what the recipient needs through permitted access or a qualified contribution.
 
 #### B.5.PI:5.2 - A familiar calculation produces an unusable figure
 

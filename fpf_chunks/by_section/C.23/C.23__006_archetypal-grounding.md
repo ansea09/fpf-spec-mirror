@@ -6,12 +6,12 @@ section_id: "C.23:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__006_archetypal-grounding.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:5 — Archetypal Grounding"
-line_start: 71774
-line_end: 71832
+line_start: 72720
+line_end: 72778
 dependencies:
   - "A.10"
   - "B.3"
@@ -40,7 +40,7 @@ keywords:
 
 **Which price should appear on the bill (§4.3)?** Paying a team for favourable benchmark counts can reward repeating the same easy cases. Suppose a method processes records in timestamp order. Every trial in the report used distinct timestamps. Increasing the count by repeating those trials would still miss a choice the method must make in service. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
 
-Search for tied records before filtering. If the supplier generated only distinct times, removing a filter cannot recover a tie ([C.40 §4.2](https://fpf.tools/C.40:4.2)). For an authorised replay use different prices and bill one unit. Keep the timestamps equal. Where either record can arrive first, try both orders from the same initial state and observe which price takes effect for the bill.
+Search for tied records before filtering. If the supplier generated only distinct times, removing a filter cannot recover a tie ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). For an authorised replay use different prices and bill one unit. Keep the timestamps equal. Where either record can arrive first, try both orders from the same initial state and observe which price takes effect for the bill.
 
 An old-price bill under the stated conditions would refute the guarantee when the prices differ. Two correct bills settle those runs. To settle the ordering question for all ties, establish that the price change always takes precedence and the bill uses the resulting price throughout the stated use. A separate requirement for a service record still applies.
 

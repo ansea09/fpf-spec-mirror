@@ -6,12 +6,12 @@ section_id: "E.10:6"
 section_title: "Ontology Guards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__008_ontology-guards.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:6 — Ontology Guards"
-line_start: 122458
-line_end: 122642
+line_start: 123408
+line_end: 123592
 dependencies:
   - "A.10"
   - "A.15"
@@ -206,7 +206,7 @@ A plain twin (reader-friendly label) preserves the named value, local meaning, s
 Each Tech designation has **at most one** plain twin for one stated local meaning and didactic use; that plain twin points to at most one Tech designation in the same use.
 
 **CC‑TWIN‑2 - Sense‑equivalence proof.**
-A plain twin names the **same value under the same local meaning claim and effective scheme** as its Tech designation. When an F.17 `SchemeSenseCell` exists for that use, both expressions resolve to that cell. The registry notes include at least one counterexample showing how the twin could be misread and why the stated use still passes.
+A plain twin names the **same value under the same local meaning claim and effective scheme** as its Tech designation. If the naming decision cites an F.17 `SchemeSenseCell`, both designations must lead the reader to that sense under that scheme. When addressing each expression in its own right, retain its exact `LocalExpression` in the cell. Distinct expressions give distinct cells even for the same local meaning. The registry notes include at least one counterexample showing how the twin could be misread and why the stated use still passes.
 
 **CC‑TWIN‑3 - Head‑term discipline (HND).**
 The plain twin preserves the **head term** of the Tech name or appends an explicit bracketed head on **first use**:

@@ -6,12 +6,12 @@ section_id: "C.29.PO:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__001_intro.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:intro — Intro"
-line_start: 80208
-line_end: 80214
+line_start: 81158
+line_end: 81164
 dependencies:
   - "A.18"
   - "A.19"
@@ -39,5 +39,5 @@ keywords:
 > **Type:** Method pattern
 > **Status:** Stable
 
-**Use this when** a conclusion depends on “higher”, “at least”, “more concrete”, “the next level” or “at every scale”. Try a consequential pair in both directions (§4.1). Which cases can we omit (§4.2.1)? Which sequences remain impossible (§4.2.2)? Can we issue one grade (§4.2.3)? Which checks must we repeat (§4.2.4)? Trace an effect across scales with C.39.SA §4.1. For a method applied at different sizes or a physical law under rescaling see §4.4. Use an adequate known rule directly.
+**Use this when** a conclusion depends on “higher”, “at least”, “more concrete”, “the next level” or “at every scale”. Try a consequential pair in both directions (§4.1). Which cases can we omit (§4.2.1)? Which sequences remain impossible (§4.2.2)? Can we use one ranking for several tests (§4.2.3)? Which properties still need checking (§4.2.4)? Trace an effect across scales with C.39.SA §4.1. For a method applied at different sizes or a physical law under rescaling see §4.4. Use an adequate known rule directly.
 

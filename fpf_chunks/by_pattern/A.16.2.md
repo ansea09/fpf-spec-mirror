@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.2.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
-line_start: 38778
-line_end: 38963
+line_start: 39639
+line_end: 39824
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -45,10 +45,10 @@ keywords:
 **First useful result.** Make the source, reason, surviving content and changed use recoverable in the existing publication or an accompanying note. Apply A.16:4.3 to any episteme-identity change. Use A.16.0 only when the receiving question needs a separate account of the history.
 
 ### A.16.2:1 - Problem frame
-A governed history across the language-state chart must support admissible retreat as well as tightening. When a route, publication form, or framing scaffold over-commits, teams need a way to reopen, back off, respecify, or retire a branch while making the change visible.
+A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions can people still rely on? They may have acted on the explanation or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
 
 ### A.16.2:2 - Problem
-Without an explicit retreat pattern, teams treat reopening as failure, hide regressions, silently mutate endpoint-bound or route-bearing forms back into exploratory cue-bearing publication forms with no audit trail, or let obsolete branches disappear without any visible withdrawal note.
+Deleting the claim can hide what people relied on. Leaving it in place without qualification can prolong the error. How can the team reopen the question, return to an early observation, revise the account or end a particular use while preserving what still holds?
 
 ### A.16.2:3 - Forces
 | Force | Tension |
@@ -114,7 +114,7 @@ The pattern pushes against false linear progress narratives. The cost is that te
 - **Silent downgrade.** The publication loses closure, a selected route, a passed endpoint test, publication availability, or current use, but no one updates the affected claim.
 - **Retreat as erasure.** Earlier witnesses disappear even though they remain valid.
 - **Respecify as silent repair.** `respecify` is used to hide an epistemic precision restoration that belongs to later repair governing patterns.
-- **Silent branch disappearance.** A branch stops mattering, but no retirement or supersession note is published.
+- **Silent branch disappearance.** Users cannot tell that a branch has been retired or replaced. Make the change visible in the publication or its history. Add a separate note if needed (§21.3).
 
 ### A.16.2:9 - Consequences
 The benefit is explicit reversibility, reframing, and retirement handling. The cost is making the changed use and its affected dependencies recoverable; existing publication content may suffice.

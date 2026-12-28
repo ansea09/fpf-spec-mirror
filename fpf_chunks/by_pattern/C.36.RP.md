@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.RP.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
-line_start: 111303
-line_end: 111663
+line_start: 112253
+line_end: 112613
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -87,7 +87,7 @@ Bound the effort by this use. If the existing arrangement already supplies the n
 
 #### C.36.RP:4.2 - Locate what participants cannot obtain
 
-Follow the chosen case through its inputs, operations and receiving results. Examine the explanations, tools and capable help that participants can already obtain. Use existing work and knowledge when they settle what is available; perform a revealing attempt when an unresolved difference matters to the next action.
+Follow the chosen case through its inputs, operations and receiving results. Examine the explanations, tools and capable help that participants can already obtain. Use existing work and knowledge when they settle what is available. Carry out any agreed demonstration. If a difference still matters to the answer or action, consider what a fresh attempt could reveal and at what cost.
 
 Work back from the first use that the new arrangement must support. Which decision has to be made there, what would justify each answer and who must act on it? Reconstruct how the last successful arrangement supplied those contributions. Try the same reasoning with only what each participant will have when the decision falls due.
 
@@ -120,7 +120,7 @@ A leader may have decided which jobs to bring to the team. Ask who sees the work
 
 **Try the translation while we can still act.** What could a successor devise from the work they will see? If two revisions look alike to them, could they make and justify one change serving both? [What must agree](https://fpf.tools/C.39:4.3.5)? A successor might reproduce the effect in each case without knowing in advance which effect it will be. If the original practitioner and the successor must make the same commitment before acting, which promise could each keep? Do they also owe a particular performance, the grounds of the original choice or a way to teach someone else?
 
-* If a necessary distinction vanished in translation, restore it (C.2.8). Can the recipient now recognise the need, express the change and carry it out in time? If so, translation can suffice.
+* If a necessary distinction vanished in translation, restore it. Check whether the successor can recover it with the help that will remain (C.2.8 §4.3). Can the recipient now recognise the need, express the change and carry it out in time? If so, translation can suffice.
 * If they can act on a cue, find what would let them recognise the occasion. Practise that choice before the cue on new work. Selecting the material on which the occasion stands out can already make a choice [for the learner](https://fpf.tools/Library.Reference:9.3.2.2).
 * If even a prepared performer has no way to observe or intervene in time, arrange earlier access, change the performer or tool, or redesign the work. If the performer must act alone and still cannot make the distinction after training, what must they become able to sense, remember or do? When the missing sign depended on what a partner did in reply, [can a record replace that exchange](https://fpf.tools/Library.Reference:7.3.3.1)?
 
@@ -221,7 +221,7 @@ To attribute the loss of a choice to selection, hold fixed what else the newcome
 
 **If access depended on an introduction**, try removing just the founders’ part in it. Keep the successors' expertise, tools and examples. If a new host could welcome the proposal, how would the two sides meet? Before the host entrusts them with unfinished work, what can the successors offer that gives both sides a reason to proceed? Find a decision the host faces. On material already open to both sides, compare two ways of handling it. Offer the comparison for correction. If either the comparison or the reply suggests a useful trial, ask to try it on the relevant part of the next job ([§5.5](https://fpf.tools/C.36.RP:5.5)). A host may decline. Distinguish a way to make an offer from a way to obtain a reply or a real assignment. Compare the time and effort both sides would spend finding and supporting fresh work with those of using a continuing service. Could that service supply the same opportunities by the same deadline? If both offers meet the same requirements, ongoing help may cost less than learning to arrange access. If successors must learn to choose whom to approach, what part of that choice would the service leave them? Look for other hosts, other forms of participation or a smaller promise if needed.
 
-**Let successors prepare the next opportunity.** While the founders can still help, let the successors find work and prepare it for newcomers. If they need a partner, let them arrange the collaboration. What can they learn from a newcomer's first attempt before anyone supplies the missing move? Let them design a response while the newcomers can still use it. Can they tell whether the difficulty arose in finding the occasion, inventing the move, making contact or getting a response? Let them use that distinction to change what the next participant receives. If the founder identified the difficulty, ask what would alert the successors next time. What could a learner still discover if help arrived now? [When could they last act on it](https://fpf.tools/C.27.RTA:4.4)? What could [the timing of help or a wait for it disclose](https://fpf.tools/C.43:4.6)? Check [other calls on the same teacher](https://fpf.tools/C.32.MWA.PP:4.7.3) and any commitments to a host.
+**Let successors prepare the next opportunity.** While the founders can still help, let the successors find work and prepare it for newcomers. If they need a partner, let them arrange the collaboration. What can they learn from a newcomer's first attempt before anyone supplies the missing move? Let them design a response while the newcomers can still use it. Can they tell whether the difficulty arose in finding the occasion, inventing the move, making contact or getting a response? Let them use that distinction to change what the next participant receives. If the founder identified the difficulty, ask what would alert the successors next time. What could a learner still discover if help arrived now? [When could they still act on it](https://fpf.tools/C.27.RTA:4.4)? What could [the timing of help or a wait for it disclose](https://fpf.tools/C.43:4.6)? Check [other calls on the same teacher](https://fpf.tools/C.32.MWA.PP:4.7.3) and any commitments to a host.
 
 **What can we prepare before we see a first attempt?** Recover a move a newcomer made before receiving help, or derive a possible move from what a newcomer knows and can try. When would it work just as they expect? Where would a difference they overlook change what they should do? Work back from that consequence to something a successor could still vary, and forward from the available material to a difference the newcomer could notice. Can the successor produce that comparison after seeing the move? Reserve the unfinished work, the means to vary it and a chance to see the result. Where the newcomer only needs to interpret the contrast, [a prepared comparison can suffice](https://fpf.tools/HCD.6:4.2.2).
 

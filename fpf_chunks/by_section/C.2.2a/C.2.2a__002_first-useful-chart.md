@@ -6,12 +6,12 @@ section_id: "C.2.2a:0"
 section_title: "First useful chart"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__002_first-useful-chart.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:0 — First useful chart"
-line_start: 58853
-line_end: 58866
+line_start: 59799
+line_end: 59812
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -49,12 +49,12 @@ keywords:
 When a chart position is needed, make the following content recoverable; a row is one possible form:
 
 - the episteme publication being positioned;
-- only the facet values or supported sets of possible values relevant to the next action; use intervals where the Scale admits them and mark a decision-relevant unknown as `unknown`;
+- only the facet values or supported sets of possible values needed for the assessment or action. Use intervals where the Scale admits them and mark any consequential unknown as `unknown`;
 - the grounds for those readings, with any source, evidence, access or action conditions on which the next use depends;
 - any local threshold used by the named next action and whether the readings meet it, fail it, or leave the result undecided;
 - publication form, face, or carrier only when that distinction changes interpretation, preservation, or the next action.
 
 **Example.** Alert `Pump-alert-17` identifies the asset and discrepant reading. Under the local rule these suffice to send it for a diagnostic question. Trace T-17 and operator note N-4 show an incomplete claim, open diagnostic alternatives and a mix of text and telemetry in the operator’s acknowledgement and check procedure. This decision needs no formality grade or carrier details.
 
-**When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the decision needs them. The position informs the decision. Authority to act has its own grounds.
+**When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the assessment, decision or its justification needs them. The position informs the decision. Authority to act has its own grounds.
 

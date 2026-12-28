@@ -6,12 +6,12 @@ section_id: "C.32.ACE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:1 — Problem frame"
-line_start: 88343
-line_end: 88424
+line_start: 89293
+line_end: 89374
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -53,7 +53,7 @@ keywords:
 
 Use this pattern to test an architectural characteristic, compare designs or detect deterioration. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
 
-**First move.** Which architectural characteristic could change your decision? What difference would matter? Can an existing result settle it? To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4). Could it detect a loss while the system still performs the required operation?
+**First move.** Which characteristic of the design do you need to check, and why? What difference would matter? Can an existing result settle it? To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4). Could it detect a loss while the system still performs the required operation?
 
 Typical entry phrases:
 

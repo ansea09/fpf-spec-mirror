@@ -6,12 +6,12 @@ section_id: "F.3:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__005_core-idea-didactic.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:4 — Core idea (didactic)"
-line_start: 144565
-line_end: 144573
+line_start: 145515
+line_end: 145523
 dependencies:
   - "A.11"
   - "A.7"
@@ -37,7 +37,7 @@ keywords:
 **Cluster by source use, not by spelling.** Under one explicit interpretation basis:
 
 * **Same local meaning:** expressions are interchangeable in the relevant source passages and no source-grounded test makes them support different conclusions.
-* **Different local meanings:** their argument patterns, entailments, temporal stance, or practical consequences differ.
+* **Different local meanings:** the wording changes the required roles or kinds of participants, what is asserted about time, or what the source permits you to conclude in the same circumstances.
 
 The cluster’s outcome is a **LocalSenseClaim**, with supporting expressions, any labels needed by the receiving use, and an optional counterexample. If durable reuse needs an address, use F.17’s `SchemeSenseCell = <ReferenceScheme, LocalExpression, LocalSenseClaim>`. The address preserves the claim's local interpretation basis.
 

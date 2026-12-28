@@ -6,12 +6,12 @@ section_id: "F.7:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__005_core-idea-didactic.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:4 — Core idea (didactic)"
-line_start: 145864
-line_end: 145878
+line_start: 146814
+line_end: 146828
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -45,7 +45,7 @@ A **Concept-Set row** is a didactic grouping for one stated comparison or use. I
 * each local claim, with its F.17 SchemeSenseCell for an F.9 relation or when a durable address helps;
 * every **already obtaining** relation that matters here, with direction and declared loss;
 * the separate conclusion about the named receiving comparison or use;
-* the evidence or direct pattern that supports each substantive claim;
+* the grounds for each substantive claim, including the governing rule and evidence for a stated relation;
 * a counterexample or boundary showing where the comparison stops.
 
 The word *set* names the entries collected for display. It does not assert that they are one value. A row can show a grounded relation, such as identity, overlap, ordering, incompatibility or disjointness. When the comparison asserts no relation, say so. A claim that a particular relation does not hold needs its own grounds.

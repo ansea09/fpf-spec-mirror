@@ -6,12 +6,12 @@ section_id: "F.18:7"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__009_worked-cases.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:7 — Worked Cases"
-line_start: 151772
-line_end: 151952
+line_start: 152722
+line_end: 152902
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -115,7 +115,7 @@ NameCard:
   RefreshCondition: reopen on a changed local kind, a recurring human-only or machine-only reading unsupported by the criterion, or an inference of admission, assignment, agency, capability, participation, or Work from the name
 ```
 
-No F.17 row is created without a named public or cross-local reader use.
+This local reader can use the card directly. Try §4.4 if a later citation needs a durable route back to this decision.
 
 #### F.18:7.2 - Engineer-Roboticist and Musician
 
@@ -144,11 +144,11 @@ NameCard:
   LocalSenseRef: local expression `engineer-roboticist`; sense claim: the C.3 kind whose admitted-system candidates satisfy the current robotics-engineering condition. Boundary probes and the continuity rule concern the kind; MusicalRobotLab provenance locates this settlement but does not identify the kind
   LocalSenseBasisRelationRef: absent; no separate source-bearing basis relation is current for this use
   TechLabel: RoboticsEngineerSystemRole
-  PlainLabel: engineer-roboticist
-  CandidateSet: RoboticsEngineerSystemRole; RoboticsEngineerRole; engineer-roboticist; robotics engineer; engineer and roboticist; RobotEngineeringMethod; engineer-roboticist-musician
+  PlainLabel: engineer-roboticist (system role)
+  CandidateSet: RoboticsEngineerSystemRole; RoboticsEngineerRole; engineer-roboticist (system role); robotics engineer; engineer and roboticist; RobotEngineeringMethod; engineer-roboticist-musician
   CandidateCoverage: system-role-kind head; ambiguous role head; two ordinary expressions; method neighbour; compressed multi-kind neighbour
   RejectedCandidates: RoboticsEngineerRole; engineer and roboticist; engineer-roboticist-musician; RobotEngineeringMethod
-  SelectionRationale: the Tech label exposes one local system-role kind; the Plain label preserves recognizable lab speech; musician classification or assignment, Method, and Work remain separate
+  SelectionRationale: the Tech label exposes one local system-role kind; the Plain label retains the laboratory expression and adds the head needed for a local system-role kind (E.10 §6.2.2); musician classification or assignment, Method, and Work remain separate
   BridgeRefs: absent; the card makes no semantic-correspondence claim
   PublicRowStatus: localOnly
   UnifiedTermRowRef: absent
@@ -179,7 +179,7 @@ F.18 settlement: `RobotEngineeringMethod` names a Method or method family only w
 
 #### F.18:7.3 - Evidence-Like Source Phrase
 
-A review table contains the phrase "model card evidence role". What does the reviewer need to name? If the question is whether a reported test supports a performance claim, locate the test in the card, identify which model and conditions the claim concerns, and check what that result warrants. A card for a different model could use the same words. The outcome determines whether there is a particular evidence use to name.
+A review table contains the phrase "model card evidence role". What does the reviewer need to name? If the question is whether a reported test supports a performance claim, locate the test in the card, identify which model and conditions the claim concerns, and check what that result warrants. A card for a different model could use the same words. A test can support, refute or constrain a claim. To name an actual use, establish how the reviewer used the test. Assess the grounds for relying on it separately.
 
 Distinguish the following possible participants and relations:
 
@@ -218,7 +218,7 @@ Two teams use `component`, `module` and `unit`. Before using the terms across te
 
 F.18 settlement: first keep the three recovered values and their local labels separate. If only local speech is needed, stop there; do not name a claim merely because one team wants to explain the difference.
 
-If a public term use is proposed between different `<ReferenceScheme, LocalSenseClaim>` projections, identify the exact source and receiving F.17 cells and test the F.9 Bridge predicate between them. The same scheme with different `LocalSenseClaim` values qualifies; a different scheme only opens the question and never establishes the relation.
+If a public term use relies on direct correspondence between different `<ReferenceScheme, LocalSenseClaim>` projections, identify the exact source and receiving F.17 cells and test the F.9 Bridge predicate between them. The same scheme with different `LocalSenseClaim` values qualifies; a different scheme only opens the question and never establishes the relation.
 
 When the Bridge obtains, state in ordinary C.2.1 wording whether it is suitable for this naming use, naming the direction, label-correspondence rule, tolerated loss, and polarity, and establish the current A.10 or B.3 reliance required by section 4.4.1. The Bridge does not choose the Tech label, the claim does not identify the governed value, and neither authorizes or performs publication.
 

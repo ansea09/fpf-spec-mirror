@@ -6,12 +6,12 @@ section_id: "E.11:4"
 section_title: "Solution - Give Each Entry Publication Unit One Job"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__005_solution-give-each-entry-publication-unit-one-job.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:4 — Solution - Give Each Entry Publication Unit One Job"
-line_start: 125741
-line_end: 126279
+line_start: 126691
+line_end: 127229
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -112,7 +112,7 @@ Before selecting a card, compare the proposed entry with the same truthful conte
 
 Decide what readers need to recover, with what aids and after what delay. Seeing the answer on the first attempt can teach it for the second. Use comparable unfamiliar tasks, or compare readers whose prior preparation and assignment to conditions allow the mnemonic's effect to be distinguished. Faster initial learning, a correct first choice and successful return after an interruption answer different questions. One reader can show the route that reader took. A claim about repeated use across the intended audience needs grounds covering those readers and tasks.
 
-Select a card only when, without the repeatable formula, the reader is materially more likely to lose a choice-changing question, intermediate result, check, branch, or return, and repeating the mantra restores that reasoning.
+Select a card only when, without the repeatable formula, the reader is materially more likely to lose a question, intermediate result, check, branch or return needed for a sound conclusion or choice, and repeating the mantra restores that reasoning.
 
 Immediate recognition, repeated exposure, fluent recitation, pattern count, heading depth, an existing label, a quota, or a wish to avoid validation is not evidence.
 
@@ -180,7 +180,7 @@ Use `demonstrativeSliceRef` only when the example independently passes A.22.CGUS
 
 ##### E.11:4.1.1 - Cold-reader recognition and grounded public value
 
-Read the public entry as someone in its intended practice who has the stated prerequisites and has never used this route. For an entry to an engineering decision this might be a practising engineer or an assisting agent. The heading and opening sentence should let the recipient recognize their own question. The next sentence should identify an attainable result or blocker and the distinction that changes the next action. Introduce PatternIDs, FPF kind names and assurance fields where the reader needs them.
+Read the public entry as someone in its intended practice who has the stated prerequisites and has never used this route. For an entry to an engineering decision this might be a practising engineer or an assisting agent. The heading and opening sentence should let the recipient recognize their own question. The next sentence should identify an attainable result or blocker and the distinction that changes what the reader can conclude or do next. Introduce PatternIDs, FPF kind names and assurance fields where the reader needs them.
 
 A public value claim is grounded when the reader can recover the project need, first useful result or blocker, why one direct pattern can help, and the ordinary boundary. Add the exact potential-result kind, identity or obtaining basis, result-relative object, or conditional receiver only when omitting it would change the truth, the starting choice, the stop, or a named later reliance. The entry may stay readable prose; the reader never has to fill a card before opening the direct pattern.
 
@@ -535,7 +535,7 @@ For publication, expand an ambiguity only when compact guidance cannot resolve i
 
 You can remove every clue to forming a query without changing what it retrieves. You can also find a useful passage without typing a word. Start with the reader’s work **before the query**. If noticing a need is part of the job, start before anyone points it out (B.5.PI:4.1).
 
-Before watching the search, decide from the work what a useful passage must let the reader distinguish. Where confusion matters, identify a plausible neighbour and the difference that would favour it. Keep that judgement out of the prompt. Preserve the reader’s actual materials, language, preparation, tools and ordinary help. Set a limit on effort, including help and false starts. Even asking someone to record a search can suggest starting one. Prefer an existing account of the work when it shows those choices. Keep the edition and what the interface can expose identifiable. For an unfamiliar task use material independent of the examples and queries used to tune the entry.
+Before watching the search, decide from the work what a useful passage must let the reader distinguish. Where confusion matters, identify a plausible neighbour and the difference that would favour it. Keep that judgement out of the prompt. Preserve the reader’s actual materials, language, preparation, tools and ordinary help. Set a limit on effort, including help and false starts. Even asking someone to record a search can suggest starting one. Prefer an existing account of the work when it shows those choices. Keep the edition and what the reader could open. For a query, keep the words as entered and the search settings. A supplied query tests retrieval. To study discovery, observe how readers choose their own words or find a route without a query. For an unfamiliar task use material independent of the examples and queries used to tune the entry.
 
 **1. Can the reader get and use the recommended search method?** From the ordinary starting place, how would someone meet the advice before needing the words it helps them find (A.15.11:4.3)? In this Library the README question “What if I don’t know what to search for?” leads to *Choose what to read* in *Using FPF Library* and to E.11.FIND, *Find a Pattern for Your Work*. F.1:4.4 helps locate the sources. Look separately for the encounter and the work the advice enables. Can readers turn the difficulty into a first move, tell when a hit answers a neighbouring question, change course for a reason or justify stopping? Match the choices to what the advice supplies.
 

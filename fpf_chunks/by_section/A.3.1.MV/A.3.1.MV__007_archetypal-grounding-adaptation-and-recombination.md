@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:5"
 section_title: "Archetypal Grounding - Adaptation and Recombination"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__007_archetypal-grounding-adaptation-and-recombination.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:5 — Archetypal Grounding - Adaptation and Recombination"
-line_start: 12695
-line_end: 12740
+line_start: 12781
+line_end: 12826
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -61,7 +61,7 @@ For example, take a reading of 30 with the unit missing and a reference of 293.1
 
 The early verdict for the original reference is exact under the stated alternatives. The inferred unit remains a lead for enquiry. By §4.4 the release decision stays on hold while the required unit is unresolved. Mark the verdict as a comparison only and keep the means to recover the unit. In candidate `C-M-Unit-Review-Approx-1`, derived from `M-Unit-Review-1`, retain identification and normalization for labelled readings, tolerance comparison and the release stop. The new operation and the condition for reporting a verdict before identification change the reusable procedure. If another unit is possible, check whether the verdict also holds for that unit.
 
-Keep the proposed account `CA-M-Unit-Review-Approx-Content-1`, its proposed representation `C-REP-Approx-1` and the conversion table as material supporting the candidate. None qualifies as a `U.MethodDescription` of the candidate whole. The catalogue can retain the untested proposal with its origin in `M-Unit-Review-1`, the condition for reporting a verdict and the separate release stop. Mark performance on missing-unit reports as unknown. Keep the requirements on the reviewer’s capability and the comparison with stopping or recovering the unit where they matter for selection. Commission a trial only if what it could establish warrants the work and delay. Until independent admission, the repertoire contains admitted `M-Unit-Review-1` and candidate `C-M-Unit-Review-Approx-1`. Attribute no enactment to the candidate whole. [What would a second team have to establish for its own use of the admitted method?](https://fpf.tools/A.3.1.MI:4.4)
+Keep the proposed account `CA-M-Unit-Review-Approx-Content-1`, its proposed representation `C-REP-Approx-1` and the conversion table as material supporting the candidate. None qualifies as a `U.MethodDescription` of the candidate whole. The catalogue can retain the untested proposal with its origin in `M-Unit-Review-1`, the condition for reporting a verdict and the separate release stop. Mark performance on missing-unit reports as unknown. Keep the requirements on the reviewer’s capability and the comparison with stopping or recovering the unit where they matter for selection. Arrange any required trial. Commission an additional one if what it could establish warrants the work and delay. Until independent admission, the repertoire contains admitted `M-Unit-Review-1` and candidate `C-M-Unit-Review-Approx-1`. Attribute no enactment to the candidate whole. [What would a second team have to establish for its own use of the admitted method?](https://fpf.tools/A.3.1.MI:4.4)
 
 Two other changes leave the procedure intact. First, the team might [repair the diagram](https://fpf.tools/A.3.1.CC:5.2) to show the required normalization step. Identify the action it serves. For one action, maintain the diagram and the affected result under their own patterns. Use C.37 if the selection remains in question. That single use requires no C.37.MP profile. When the result also serves several unlike actions in a C.37.MP profile, revisit the correspondences, conflicting omissions, edition relations, separation decisions and conditions for reconsidering selections that depend on the change.
 

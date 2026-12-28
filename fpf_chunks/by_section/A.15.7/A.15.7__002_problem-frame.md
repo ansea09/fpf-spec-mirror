@@ -6,12 +6,12 @@ section_id: "A.15.7:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__002_problem-frame.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:1 — Problem frame"
-line_start: 35658
-line_end: 35693
+line_start: 36519
+line_end: 36554
 dependencies:
   - "A.10"
   - "A.13"
@@ -51,7 +51,7 @@ For a reversible local choice, ordinary project language is enough. When a use n
 
 **What goes wrong if missed.** A plan, policy, score, case file, recommender output, dashboard, trace, or pattern body is treated as the chooser. Every cue is forced into a heavy decision record, or every adjustment is called improvisation. The team may also invent an option set after the real issue has become stale information, missing authority, missing capability, or no current Work at all.
 
-**What this buys.** The user gets a supported continuation or a named blocker, with the domain Method, current Work, deciding System, intended performer when one is needed, and applicable authority, stop and feedback conditions clear. Familiar recognition, quick adaptation, explicit comparison, candidate generation, and tool-call planning remain different branches rather than one universal procedure.
+**What this buys.** You can tell who decides how to continue the current Work, what authority they have and what the domain Method allows. A familiar response or a quick adaptation may suffice. Compare actions, develop candidates or plan tool calls as the situation requires (§4.3).
 
 **Not this pattern when.** Use the nearest applicable pattern instead:
 
@@ -60,7 +60,7 @@ For a reversible local choice, ordinary project language is enough. When a use n
 - When ongoing Work is blocked because a performer, support, or continuation-state relation is missing or unsupported—not because known candidates need choosing—use the actual-Work branch of `A.15.8` to repair that configuration or stop, then return here.
 - For a settled short procedure with no material branch, use the applicable domain Method; consult its `A.3.2` MethodDescription when a description is needed.
 - For a choice outside current Work when the chooser and `OptionSet` are already known, use `C.11`.
-- For missing action candidates, use a subject-specific generation Method; use `C.18` only for an open-ended candidate archive and front.
+- For missing action candidates, use a subject-specific generation Method; use `C.18` for the account of what was tried or retained, or for a front.
 - After the action is fixed, use `C.24` if calls to tools or services must be planned. An already prescribed action can enter C.24 before Work begins; it needs no A.15.7 decision.
 - For intended-work content or plan revision before or during Work, use `A.15.2`; return here when current facts require a next-action choice.
 - For retrospective Method recovery, use `A.3.1.MR`.

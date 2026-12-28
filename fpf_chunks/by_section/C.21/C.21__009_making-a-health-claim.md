@@ -6,12 +6,12 @@ section_id: "C.21:7"
 section_title: "Making a health claim"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__009_making-a-health-claim.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:7 — Making a health claim"
-line_start: 69737
-line_end: 69747
+line_start: 70683
+line_end: 70693
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -53,7 +53,7 @@ keywords:
 3. State the ClaimScope, observation or comparison basis and period for each reading. If several conditions must hold for the same cases, identify the relation among the observations or a bound sufficient for that conclusion. Counts over separate groups can be accurate while leaving their overlap open.
 4. For an ordinary claim, give the answer with its grounds (§5.1). Stop when it answers the question.
 5. For a measurement, comparison or aggregate, apply §5.2 before using that result. Give the claim with these grounds. Continue only for further uses requested.
-6. If repeated windows matter, construct a series episteme from exact result refs.
+6. If the recipient needs an ordered account across windows, construct a series episteme from exact result refs. A local comparison or view can use the refs directly (§§5.2–5.3, G.12 §4.2).
 7. Use G.12 when the needed dashboard represents measured DHC coordinate results.
 8. If audience availability matters, establish E.24.PUB publication separately.
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__006_solution.md"
-commit_sha: "b3afa1ddf451abe2dcc66e17bc6af88a787ced43"
+commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:4 — Solution"
-line_start: 11654
-line_end: 11706
+line_start: 11740
+line_end: 11792
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -59,7 +59,7 @@ For example, two qualified workers have three hours each and separate stations. 
 
 **How can the performer obtain that realization?** Start just before the first commitment. For a guarantee, find one move that works across the cases the performer cannot yet distinguish. What can the performer learn after that move? Check the continuation for each possible report, including silence where possible (C.27.RTA:4.4). Can the performer secure the means together (C.40.JF:4)? An algorithm for an unavailable processor may suggest a simulation. Establish its operations, precision and cost on the actual machine (C.29.3:4). The original resource estimate need not carry over.
 
-Include finding the answer, recognizing when to stop and delivering enough of it to act (C.29.2:4.5–4.7). For a proposed guarantee over a range, try to bound the worst effect of one available procedure throughout that range. If optimizing, compare an attainable result with a bound on possible improvement. Stop when the gap cannot affect the choice. If the work stops earlier, what is already supported? Failure to find an action leaves feasibility open unless the argument excludes every permitted action.
+Include finding the answer, recognizing when to stop and delivering enough of it to act (C.29.2:4.5–4.7). For a proposed guarantee over a range, try to bound the worst effect of one available procedure throughout that range. If optimizing, compare an attainable result with a bound on possible improvement. A bound can settle the choice while leaving the exact optimum open. Stop when you can give the result and grounds requested. Carry out any test still due. If the work stops earlier, what is already supported? Failure to find an action leaves feasibility open unless the argument excludes every permitted action.
 
 #### A.3.1.QM:4.2 - Record the Result
 
