@@ -6,12 +6,12 @@ section_id: "C.32.ACE:End"
 section_title: "C.32.ACE:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__014_c-32-ace-end.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:End — C.32.ACE:End"
-line_start: 89529
-line_end: 89530
+line_start: 89643
+line_end: 89644
 dependencies:
   - "A.10"
   - "A.15.1"

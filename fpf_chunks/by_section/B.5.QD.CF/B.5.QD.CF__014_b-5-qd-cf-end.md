@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:End"
 section_title: "B.5.QD.CF:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__014_b-5-qd-cf-end.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:End — B.5.QD.CF:End"
-line_start: 56260
-line_end: 56261
+line_start: 56360
+line_end: 56361
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"

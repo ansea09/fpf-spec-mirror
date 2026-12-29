@@ -6,12 +6,12 @@ section_id: "A.11:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:2 — Solution"
-line_start: 32087
-line_end: 32129
+line_start: 32166
+line_end: 32208
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -27,7 +27,7 @@ keywords:
 
 ### A.11:2 - Solution
 
-Work back from the required claim or action to the distinctions the expression must carry. Use the strongest applicable combination of existing terms and rules you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
+Work back from the required claim or action to the distinctions the expression must carry. To build a first expression, state the conditions that would warrant the claim or action without using the proposed term. Look up how the subject patterns identify the things involved and test those conditions. Try a direct expression first. Where several rules contribute, match the subjects, scope and time their joint use requires. Vary a fact the proposed distinction turns on. Can the reader still tell which claim or action is warranted? Where a difference disappears, look for an existing rule or value that carries it. Use the strongest applicable combination you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
 
 For a positive parsimony finding or a complete assessment, apply all four tests to the same candidate, use and facts. Take any admission question to E.24/E.24.UK or the subject-kind governor.
 

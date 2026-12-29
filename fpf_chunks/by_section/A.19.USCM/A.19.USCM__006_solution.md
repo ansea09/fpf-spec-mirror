@@ -6,12 +6,12 @@ section_id: "A.19.USCM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:4 — Solution"
-line_start: 43653
-line_end: 43767
+line_start: 43732
+line_end: 43846
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -129,7 +129,7 @@ For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0)
 
 #### A.19.USCM:4.2 - Interpretation notes — informative
 
-* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing a score, ask which differences the new judgement needs. [Find where those differences were lost](https://fpf.tools/A.19.CN:4.1) if equal old scores can now lead to different choices. For CS7 in A.19.UINDM §5.4, the Celsius policy selects i1 and the declared Celsius scoring rule reads 20, giving 0.5. It cannot read the kelvin position's 293.15 under that rule. After a basis change, resolve the selected positions and the scoring method's input requirements again; keep any projection in the original basis order.
+* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing scores, identify the comparison or choice now required and the evidence it calls for. Hold the scores fixed. Work back through the scoring rule and any earlier selection or conversion. Which sets of original observations could have produced those scores? If none fit, recheck the inputs and rules. If the required comparison can differ or no single choice meets the requirement in every case, [look for the missing distinction](https://fpf.tools/A.19.CN:4.1). Obtain any missing evidence the use requires even when the result is unchanged. For CS7 in A.19.UINDM §5.4, the Celsius policy selects i1 and the declared Celsius scoring rule reads 20, giving 0.5. It cannot read the kelvin position's 293.15 under that rule. After a basis change, resolve the selected positions and the scoring method's input requirements again; keep any projection in the original basis order.
 
 * **A score profile retains its component meanings.** `ScoreProfileSlot` is a declared profile of `ReadingContent` components, with each component's score Characteristic and Scale recoverable. An ordered vector rendering retains the correspondence between positions and those components. Several score dimensions are different from uncertainty expressed by an interval or set for one component. A scalar score, or an interval-valued result, requires its own declared meaning and admissible operations.
 

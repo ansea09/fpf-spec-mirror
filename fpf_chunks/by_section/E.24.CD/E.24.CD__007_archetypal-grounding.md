@@ -6,12 +6,12 @@ section_id: "E.24.CD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.CD/E.24.CD__007_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.24.CD — Ontic Candidate Detection and First-Use Disposition"
   - "E.24.CD:5 — Archetypal Grounding"
-line_start: 142737
-line_end: 142855
+line_start: 142972
+line_end: 143090
 dependencies:
   - "A.1"
   - "A.14"

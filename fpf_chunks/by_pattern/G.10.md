@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.10.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
-line_start: 159005
-line_end: 159420
+line_start: 159242
+line_end: 159657
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -251,7 +251,7 @@ The `selectorOutcomeKind`, `setResultFamily`, `handoffKind`, `sourceSetFamily`, 
 
 #### G.10:4.3 - Shipping procedure (normative)
 
-Work backwards from what the recipient has to do with the shipment. To replay a selection, the recipient needs the records that governed that selection. To decide a new case using the same method, the recipient needs the rule, its conditions and a way to obtain the inputs that can change in the new case. A past shortlist with every entry traceable can meet the first commission while leaving the second open. Reuse one source for both when it supplies both. If several users rely on a joint result, carry the relation that allows their contributions to be used together. Deliver a separate source directly when that is all the recipient needs. For a pack, preserve the cited definitions as follows:
+Work backwards from what the recipient has to do with the shipment. To replay a selection, the recipient needs the records that governed that selection. To decide a new case using the same method, the recipient needs the rule, its conditions and a way to obtain the inputs that can change in the new case. A past shortlist with the records needed to reconstruct its selection can meet the first commission while leaving the second open. Reuse one source for both when it supplies both. When the result depends on several contributions, trace how the recipient needs to combine them. Include the relations and grounds that allow that combination (§8). Deliver a separate source directly when that is all the recipient needs. For a pack, preserve the cited definitions as follows:
 
 1. **S‑1 — Gather & pin.** Collect upstream artefact ids and verify the **required pins** implied by the linkage manifest (edition pins, policy pins, UTS/Path pins).
 2. **S‑2 — Compose `SoTA‑Pack(Core)` + MOO disclosure.** Assemble the pack object. For shipped outcomes intended for downstream use, attach a **`MOOManifest`** with the applicable method, mechanism and policy ids and editions supported by the record. For an agreed set, cite the basis on which its members were included. A decision can establish the membership even when its proposer is unknown. Identify any missing execution or policy evidence that the recipient needs for a requested replay. Keep semantics with the governing definitions.

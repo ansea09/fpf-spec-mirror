@@ -6,12 +6,12 @@ section_id: "C.19.2:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 70021
-line_end: 70031
+line_start: 70133
+line_end: 70143
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -38,7 +38,7 @@ keywords:
 
 | Anti-pattern | Repair |
 |---|---|
-| Configure everything because the apparatus is available. | Identify the conclusion or performance still needed and the setup that could supply it at worthwhile cost. |
+| Configure everything because the apparatus is available. | Identify the conclusion or performance still needed. If the current setup falls short, find the first operation it cannot support (§4.2). Compare the cost of supplying it with the benefit over the expected uses (§4.3). |
 | Invent a rival to make the method look comparative. | Use the one-apparatus path until candidate or choice work is current. |
 | Call candidate generation a choice. | Use `C.39` to explain a missing way or `C.40` to vary and examine usable material; let `C.11` operate on the existing eligible set. Add `C.18` when the generation account or archive/front claim matters. |
 | Treat the apparatus-choice `ChoiceResult` as an application plan or the problem-facing result. | Keep selected object, plan, dated work, application note, and domain result separate. |

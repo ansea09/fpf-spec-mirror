@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.7.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
-line_start: 157493
-line_end: 157903
+line_start: 157730
+line_end: 158140
 dependencies:
   - "A.21"
   - "B.3"
@@ -58,10 +58,10 @@ keywords:
 
 **Tag.** Architectural pattern
 **Stage.** design‑time (calibration + publication) + run‑time (sentinel‑driven telemetry emission; orchestration governed by **G.11**)
-**Start here.** Name the correspondence to be calibrated and the question of the receiving use, if one is already known. Recover its exact endpoints and governing relation, then state the evidence, preserved distinctions and losses. The first useful result is a bounded calibration statement; its suitability for a receiving use requires that use’s own rule, loss tolerance and reliance. Add the kit fields below when calibrated values or published, refreshable calibration records are needed. For a bounded reuse needing neither, follow the correspondence’s direct rule instead (F.9 for senses, C.3.3 for kinds, or the named plane rule).
+**Start here.** State the receiving question if you have one. Start with the given correspondence or choose one for the comparison you need (§4.3). Recover the exact endpoints and the rule for that correspondence, then state the evidence, preserved distinctions and losses. The first useful result is a bounded calibration statement; its suitability for a receiving use requires that use’s own rule, loss tolerance and reliance. Add the kit fields below when calibrated values or published, refreshable calibration records are needed. For a bounded reuse needing neither, follow the correspondence’s direct rule instead (F.9 for senses, C.3.3 for kinds, or the named plane rule).
 **Primary output.** A calibration kit with a `BridgeCalibrationTable (BCT)`, `CalibrationLedger`, `RegressionSet` and `SentinelSet`. Each row cites the exact sense, kind or plane comparison and its status. F.9 rows carry BridgeCards; public naming and real flow/gate crossings add their required UTS or bundle anchors. Sentinel triggers carry the affected references and live scope.
 
-**Working model.** Start with the distinction the receiving question needs. Determine how each tradition expresses it and what a change of terms or measurement might lose. An illustrative calibration row can show the reasoning. For a claim about an actual correspondence, use the evidence and tests its intended use requires. A commissioning agreement may also require a particular test (E.8).
+**Working model.** For a particular use, look at what the recipient must establish. Could two cases described alike in one tradition require different answers in the other? Check which words or measurements distinguish them and what the correspondence would lose. An illustrative calibration row can show the reasoning. To establish an actual correspondence, apply its own rule (§4.2.1). For a proposed use, check the evidence and tests that use requires. A commissioning agreement may also require a particular test (E.8).
 
 
 ### G.7:1 - Problem frame
@@ -223,7 +223,7 @@ For each selected correspondence, grouped by Tradition pair and comparable const
 3. **Resolve any plane claim.** If the row or receiving use consumes a plane relation, record its exact reference, source and target planes, governing rule and any plane policy applied. A kind-only or sense-only row creates no plane claim.
 4. **Identify the policies used.** Record policy and model references for a named threshold, exception, numerical loss or assurance calculation. Calibration without such a receiving use needs no invented Φ/Ψ/Φ_plane policy. Apply the loss and model-qualified assurance conditions of `CC‑GCORE‑PEN‑1` to the actual use.
 5. **Summarize only a common calibration basis.** Use the minimum only under §4.2.1's conditions for a non-empty cell set, shared scale, shared calibration question and a report that needs the weakest level. If those conditions do not hold, report the separate cell results or the unresolved basis. In either case retain each loss and counterexample.
-6. **Regression and sentinel wiring.** For the `RegressionSet`, take a conclusion the correspondence must preserve. What difference could matter to a recipient yet disappear in the mapping? Where possible, pair a use that can proceed without that difference with one that needs it. Derive the expected answer for each from the source and the receiving rule (§4.2.1). For the `SentinelSet`, vary one basis of the calibration or one condition of use at a time, and consider changes that can matter only together. Which conclusions, grounds for reliance, required checks or decisions could change? Link those uses to the changes that warrant reassessment. Any calibration change that can affect downstream audit (CL/CL^k/plane pins, relevant policy ids, edition pins for involved telemetry surfaces, freshness window) emits typed RSCR triggers (canonical ids; scope + payload pins).
+6. **Regression and sentinel wiring.** For the `RegressionSet`, start with the calibration question (§4.2.1). Try changing a condition in a source case. Derive from the definitions and evidence what should still follow and what remains open. For a proposed use, what must the correspondence preserve? What difference could matter to the recipient yet disappear in the mapping? Where possible, pair a use that can proceed without that difference with one that needs it. Derive the expected answer for each from the source and the receiving rule. For the `SentinelSet`, vary one basis of the calibration or one condition of use at a time, and consider changes that can matter only together. Which conclusions, grounds for reliance, required checks or decisions could change? Link those uses to the changes that warrant reassessment. Any calibration change that can affect downstream audit (CL/CL^k/plane pins, relevant policy ids, edition pins for involved telemetry surfaces, freshness window) emits typed RSCR triggers (canonical ids; scope + payload pins).
    If the regression harness is run, record a citable `RegressionRunRef` (or equivalent run/delta reference) and attach it to the relevant ledger entries (pin‑first; no narrative-only deltas).
 
 #### G.7:4.4 - Publication surfaces (UTS + GateCrossing harness)

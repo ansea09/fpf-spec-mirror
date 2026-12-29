@@ -6,12 +6,12 @@ section_id: "C.16.Q:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 67879
-line_end: 67894
+line_start: 67991
+line_end: 68006
 dependencies:
   - "A.10"
   - "A.16"
@@ -44,7 +44,7 @@ keywords:
 | Anti-pattern | Symptom | Why it fails | How to avoid or repair |
 | --- | --- | --- | --- |
 | **Magic scalar quality** | one number silently stands for several evaluative families | conflates senses and bearers and ignores scoring legality | publish the known endpoint or an explicit transitional `QualitySense` with an admissible normal form |
-| **Preconceptual-as-metric** | felt fit is presented as if it were already a measured characteristic | erases articulation stage and overstates evidence | report the felt mismatch when that answers the question. If a measured indicator is needed, formulate its criterion, justify the proxy and obtain the observation |
+| **Preconceptual-as-metric** | felt fit is presented as if it were already a measured characteristic | erases articulation stage and overstates evidence | report the felt fit or mismatch when that answers the question. For a measurement, derive the criterion from the intended use (§4.7) and obtain the observation (C.16 §5). Justify any use of the indicator as a proxy |
 | **Engineering adjective drift** | an engineering quality family such as reliability or maintainability is assessed without an explicit Characteristic or Bundle | hides measurement shape and scope | state the `U.Characteristic` or `Bundle` under §4.5 |
 | **Selector ambiguity** | *quality in QD and NQD* is left undefined | confuses candidate value with claims about the search | default to `QS.UseValue` only for the evaluative Q head unless a different sense is declared |
 | **Model-quality collapse** | latent fit, explanatory merit, and control adequacy are merged under one phrase | destroys bearer and frame distinctions | state the distinct claims under their endpoints; use separate transitional ascriptions only while the meanings remain unresolved |

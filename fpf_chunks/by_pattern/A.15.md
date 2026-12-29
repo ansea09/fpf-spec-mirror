@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
-line_start: 33539
-line_end: 33962
+line_start: 33618
+line_end: 34041
 dependencies:
   - "A.10"
   - "A.13"
@@ -70,7 +70,7 @@ keywords:
 
 **At a glance.** Use this pattern to coordinate future work or to establish who did what. For a future undertaking, start with what someone needs to receive and choose the contributions, Methods, intended performers and conditions that make it possible. For an occurrence, identify the performer and the Method enacted. When one system acts through another, §4 shows how to establish each contribution. A precise actual-performer claim reuses the A.13 core and A.15.1 independently admits the dated Work. F.6 uses that same obtaining assignment when precise assignment-bound attribution is required. An agency characteristic profile remains conditional on its receiving use.
 
-**Use this when.** Use A.15 when a receiving decision needs to connect classification or assignment, Method, capability, planning and performed Work while keeping the claims distinct. Recover only the values and relations that decision consumes.
+**Use this when.** Use A.15 when you need to connect classification or assignment, Method, capability, planning and performed Work while keeping the claims distinct. For planning, work back from what someone needs to receive and by when. At each handoff, what must the next performer be able to use? For past work, start with the claim to be checked. What would the operation have left behind, and who could have observed it? Consider which accounts fit the evidence (§4).
 
 **Start here when.** An account mixes system classification or assignment with recipe, schedule, capability, or performed Work, often under an ambiguous source word such as *role*, *process*, *workflow*, or *activity*.
 
@@ -86,7 +86,7 @@ keywords:
 
 **Reliance-bearing use.** Use the fuller frame when assignment identity, assignment state, Method edition, capability fit, plan baseline, approval, evidence, release, or disputed responsibility could change the finding, its grounds or the decision. Responsibility and authority remain separate direct relations; neither follows from a system-role kind or assignment.
 
-**Stop condition.** Stop when the needed values and relations are clear enough for the supported next use and further separation would not change that use.
+**Stop condition.** Stop once you can support the requested conclusion or plan without settling the remaining differences. One clear statement can suffice for orientation. For past work, check that at least one account fits the evidence and the finding holds on the required grounds across all accounts that fit. In planning, leave details open once the participants can meet the commitment on its terms with what they will know in time and retain any choice they were promised (§4).
 
 **Admissible-use examples.**
 

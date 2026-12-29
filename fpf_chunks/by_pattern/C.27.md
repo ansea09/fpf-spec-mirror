@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
-line_start: 75607
-line_end: 75988
+line_start: 75721
+line_end: 76102
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -75,7 +75,7 @@ Dyn0, Dyn1, and Dyn2 classify authored claims. They do not classify Systems, tea
 
 **Not this pattern when.**
 
-- Stop if the temporal wording changes no practical use. To state a temporal property use C.27.TA. To recover what someone could know or prepare in time use [C.27.RTA](https://fpf.tools/C.27.RTA:4).
+- Would the same observations or totals allow a different order, delay or course of events that changes what you can explain or do (§§3.1, 3.5)? Stop if the timing makes no difference to the required finding or action. To state a temporal property use C.27.TA. To recover what someone could know or prepare in time use [C.27.RTA](https://fpf.tools/C.27.RTA:4).
 - For measurement or comparability use C.16. A.3.3 handles dynamics, prediction, simulation and control models, A.3.4 bounded transformations, A.15.2 and A.15.1 planned and performed Work, F.6 attribution.
 - For a different question use §5 to find its method. Keep any remaining question about temporal adequacy here. If all you have is a cue such as braking difficulty, mismatched rhythms, queue growth, divergent traces or more activity with no apparent gain, use A.16, A.16.1, B.4.1 or B.5.2.0 until you can state the claim.
 

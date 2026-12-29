@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.18 — Transformation Flow Structure"
-line_start: 135357
-line_end: 136164
+line_start: 135592
+line_end: 136399
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -142,7 +142,7 @@ Use a GateCrossing for a governed change of binding and a LaunchGate for a gover
 
 #### E.18:5.1 - S1 - Selected Structure (conceptual)
 
-Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. Distinguish a required operation, an actual performance and a report of the result. Which performance produced the result used here? To design a repeatable arrangement, specify how the operation can be performed under the allowed conditions. A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
+Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. Distinguish a required operation, an actual performance and a report of the result. Which performance produced the result used here? To design a repeatable arrangement, work back from what the next performer needs and when. What can the available people or equipment supply? Try moving an operation to where its input is still available, or carrying the result to where it is needed (C.39.INV §4). Check whether the performers can complete the work together under the allowed conditions, using what they can know at each choice (A.3.2.DE §4.1.1). A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
 
 When a result from one independently identified flow is used in another, [E.18.NET:4.7](https://fpf.tools/E.18.NET:4.7) shows how to follow that connection through the performers and the methods they use.
 

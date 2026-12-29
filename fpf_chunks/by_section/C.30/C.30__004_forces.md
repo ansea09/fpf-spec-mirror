@@ -6,12 +6,12 @@ section_id: "C.30:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__004_forces.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:3 — Forces"
-line_start: 81484
-line_end: 81494
+line_start: 81598
+line_end: 81608
 dependencies:
   - "A.1"
   - "A.10"

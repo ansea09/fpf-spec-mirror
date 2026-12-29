@@ -6,12 +6,12 @@ section_id: "C.40.OC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 105573
-line_end: 105586
+line_start: 105784
+line_end: 105797
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -26,7 +26,7 @@ keywords:
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| One maturity score | Meanings, weights, scales, protections, and uncertainty disappear. | Select the characteristics that can change this inquiry and preserve their distinct scales. |
+| One maturity score | Meanings, weights, scales, protections, and uncertainty disappear. | Keep the score fixed. Vary who gets the result and when. Could someone lose the ability to act or to justify a claim (§4.2)? Keep the measurements needed to tell such cases apart, each on its own scale. |
 | Method or tool inventory as characterization | Possession or use alone does not establish the needed capability or result. | Ask which result or protected condition each item changes and obtain the evidence. |
 | Target without baseline | The proposed delta cannot be interpreted. | State the current reading or an explicit unknown under the same subject, scale, and horizon. |
 | Measurement by dashboard | A display is treated as subject state, result, evidence, and verdict. | Recover the measurement grounds this claim needs (C.16 §5). Check the later interpretation separately. |

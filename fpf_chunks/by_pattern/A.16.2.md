@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.2.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
-line_start: 39639
-line_end: 39824
+line_start: 39718
+line_end: 39903
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -154,7 +154,7 @@ Retire the old branch for a specified use when its replacement now carries the r
 Older language often talks about "going backwards" or "regressing". The preferred migration is to name whether the change is reopen, sketch-backoff, respecify, or retire, and which route, endpoint, publication, current-use, or actual relation claim changes.
 
 #### A.16.2:15.2 - Integration reminder
-When a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes, which action claim, question, evaluation, Work target or current use depended on it? If another party needs the correction, send it through the applicable channel. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](https://fpf.tools/A.15.10:4.5)). Keep the earlier act and any new decision distinct.
+Which action claim, question, evaluation, Work target or current use depended on the result you are revising (§20)? Ask this also when a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes. When another party needs the correction, find out when they can still act on it. Send the correction through the applicable channel, allowing time to use it where possible. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](https://fpf.tools/A.15.10:4.5)). Keep the earlier act and any new decision distinct.
 
 ### A.16.2:17 - What each retreat preserves and withdraws
 
@@ -197,7 +197,7 @@ A reviewer can test retreat integrity with five questions:
 ### A.16.2:20 - Required Downstream Repairs
 
 #### A.16.2:20.1 - Stale downstream publication/work-target rule
-Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, candidate requirements and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
+When you need to find who relied on the earlier claim, trace it through its distribution and use. Within the scope of the inquiry, also work back from the choices and conclusions of possible recipients to the grounds they used, even where there is no citation. Check each dependence and state what the search could have missed (A.10.1 §§4.1–4.6). Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, candidate requirements and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
 
 #### A.16.2:20.2 - Narrow retreat propagation
 If only one framing failed, follow the uses that depended on it. Include choices that the framing kept out. On reopening an alternative, can the next developer actually get it considered? For a proposal subject to successive checks, see what the generator can produce and what later checks would admit ([C.40:4.2.1](https://fpf.tools/C.40:4.2.1)).

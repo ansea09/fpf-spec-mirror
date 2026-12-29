@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WA.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
-line_start: 99614
-line_end: 99921
+line_start: 99823
+line_end: 100130
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -282,7 +282,7 @@ Arrange these questions at the work occasions in section 4.6. Preserve an unreso
 
 | Observed form of failure | Constructive return |
 | --- | --- |
-| A correct example is accepted as the requested field account. | Restore the original subject, develop the missing general construction and keep the illustration where it helps the reader. |
+| A correct example is accepted as the requested field account. | Return to the question about the field. Which other problems must the account explain? Try varying how the parts fit together. Develop the missing explanation across the required range (§§4.1–4.2, 4.5). Keep the illustration where it helps the reader. |
 | Author, reviewer and coordinator use the same reduced question. | Independently recover the expected subject before relying on the candidate's outline or verdict. |
 | A relation is inferred from a shared word such as “level” or “part.” | Recover the participants, direction and governing relation. |
 | The checklist is complete but its detected repair remains only proposed. | Perform the content repair and reconsider the affected conclusion. |

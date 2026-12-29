@@ -6,12 +6,12 @@ section_id: "E.22:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:4 — Solution"
-line_start: 140088
-line_end: 140376
+line_start: 140323
+line_end: 140611
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -38,10 +38,10 @@ Start from the result the recipient needs. The recipient may need a document to 
 
 **Where does the evaluation question come from?** Identify who requested the evaluation, whose work or decision will use it, and who may set or change its terms. A producer asking for a diagnostic can choose a narrow question. For a judgement of fitness for a wider commission, read the initiating request, its authorized changes and the applicable subject requirements. Derive the needed judgement from that material independently of the producer’s selection. Use C.39.QR:4.1 if a restatement has changed the work. A title or public promise may already expose a change of subject. Obtain the missing terms if they affect the verdict.
 
-Test the rubric against that use. Could a work which answers a different question earn the same marks on every criterion while omitting a consequence its recipient needs? Compare what the criteria cover with the promised kinds of things, ranges of part–whole composition and levels of model abstraction where they matter. Retain the criteria that distinguish the promised result, whoever wrote them. Add or revise a question when the reviewer is empowered to do so. If the terms prescribe the test, report its finding and identify the further judgement the recipient needs. When an interested party can control the questions, access to sources or communication of findings, apply B.3:4.1 to the independence needed for that judgement.
+Test any existing or proposed rubric against that use. Could a work which answers a different question earn the same marks on every criterion while omitting a consequence its recipient needs? Compare what the criteria cover with the promised kinds of things, ranges of part–whole composition and levels of model abstraction where they matter. Retain the criteria that distinguish the promised result, whoever wrote them. Add or revise a question when the reviewer is empowered to do so. If the terms prescribe the test, report its finding and identify the further judgement the recipient needs. When an interested party can control the questions, access to sources or communication of findings, apply B.3:4.1 to the independence needed for that judgement.
 
 1. **Choose the object and its extent from the intended use.** Say who needs the answer and what work or decision it will inform. Which part, whole or connection could make the difference under evaluation? Follow that relation until you can identify the version to examine and the conditions a judgement about it must distinguish. An instruction, the Method it describes and the result of performing it can call for different evaluations. If the requested use is unclear, recover it with the recipient or the applicable problem-formulation method.
-2. **Choose the question and criterion.** Say whether the recipient needs floor adequacy, further improvement, a comparison of trade-offs or the effect of applied findings. Use the characteristic space and predicate or comparator supplied by an adequate evaluation. State the floor or improvement aim and the qualities a proposed repair must preserve.
+2. **Choose the question and criterion.** Say whether the recipient needs floor adequacy, further improvement, a comparison of trade-offs or the effect of applied findings. Reuse the characteristic space and predicate or comparator of an adequate evaluation. If you must devise a criterion, start with what the recipient must do. What would they need from the object being evaluated, and where could their work fail without it? Compare a result they could use there with one that falls short. Turn the difference into a test and try it on both. State the floor or improvement aim and the qualities a proposed repair must preserve.
 3. **Connect the criterion to attainable grounds.** Identify the content, observations or reasoning needed to answer it. Tracing a source contribution into an instruction can establish a coherent construction. Trying the instruction on material can reveal a missing action. An observed application can support a performance claim under the conditions observed. State which answer is required, what the intended reader or performer can supply, and what the candidate must supply. If indispensable grounds are absent, ask for the exact unresolved condition rather than an unsupported pass.
 4. **Specify the useful return.** Name the evaluation's result form and the conclusion it can support. A floor answer identifies sufficiency or the first needed repair; an improvement answer also describes the proposed change, expected gain, protected trade-offs and closure test. State evaluator conditions only when they change the question or admissibility of the answer.
 

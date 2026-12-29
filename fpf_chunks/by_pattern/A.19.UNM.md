@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.UNM.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
-line_start: 42857
-line_end: 43314
+line_start: 42936
+line_end: 43393
 dependencies:
 keywords:
   - "CV→NCV"
@@ -329,7 +329,7 @@ C.16 governs the measurement and calibration, when used. Check the method's doma
 
 #### A.19.UNM:4.4 - Select the result needed by the receiver
 
-For a value comparison, first use the transformed values and their declared preservation/loss basis. Ask whether that basis retains every distinction the comparison requires. Keep original values, refine the normalization, or return the missing distinction when it does not.
+For a value comparison, first use the transformed values and their declared preservation/loss basis. Ask whether that basis retains every distinction the comparison requires. If it does not, keep the original values, refine the normalization or return the missing distinction. To refine a function that merges inputs, fix one output and compare the answers required for inputs that yield it. Where the answers differ, apply the permitted alternatives to those inputs and keep as candidates the ones that distinguish them. Check input availability, the declared invariants and the required distinctions across the intended domain (§§4.0–4.2).
 
 Form classes only when their set-level result is useful. For an operation on classes, check output compatibility and partial-operation availability. For a query, check class constancy. Name a `NormalizationFix` only when an already justified class use needs a representative. A representative-selection policy and additional evidence cannot repair a false compatibility theorem.
 

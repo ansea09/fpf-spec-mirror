@@ -6,12 +6,12 @@ section_id: "C.41.OF:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__013_relations.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:12 — Relations"
-line_start: 108675
-line_end: 108680
+line_start: 108886
+line_end: 108891
 dependencies:
   - "A.15.8"
   - "C.41"

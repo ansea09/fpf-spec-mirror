@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.SR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
-line_start: 108849
-line_end: 109036
+line_start: 109060
+line_end: 109247
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -177,7 +177,7 @@ For the shared conclusion being used, inspect:
 | Everyone uses “ready” with a different meaning. | Recover the local claims before summarizing. |
 | A missing assignment and an unknown result share one status. | Name whether the next contribution is enabling work or an observation. |
 | Every change restarts every checklist. | Follow the changed premise through reliance and retain sufficient unaffected grounds. |
-| A master form displaces local views that participants need. | Connect the needed claims at the smallest worthwhile granularity. |
+| A master form displaces local views that participants need. | Keep the local views people need. Try sharing fewer details. Could each participant still draw the required conclusions and act in time, even after others act (§§4.1–2)? |
 
 ### C.41.SR:9 - Consequences
 

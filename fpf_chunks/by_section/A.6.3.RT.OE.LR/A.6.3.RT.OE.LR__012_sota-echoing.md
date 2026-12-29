@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:11 — SoTA-Echoing"
-line_start: 23482
-line_end: 23493
+line_start: 23553
+line_end: 23570
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -26,6 +26,12 @@ keywords:
 **What does a successful return establish?** Adopt the [RDF distinction between the graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) for §4.4. The order of statements in the document need not change the graph. Adapt the two directions of [Rendel and Ostermann’s syntax descriptions, §3](https://doi.org/10.1145/1863523.1863525). Prepare the expression and work back to what a reading must recover. Ordinary discourse can admit several readings even under a shared convention.
 
 [Zeinalipour and colleagues, §3.1](https://aclanthology.org/2026.acl-industry.140.pdf#page=3) compare a reconstruction from generated text with the input using a similarity score. Adapt reconstruction for checking stated relations. Reject a high score as a sufficient test of an argument. Even exact recovery of those relations could omit the rule for using them. In §§4.2–3 keep the structure fixed and try a different operation or a changed premise. The extra comparison earns its cost where the operations or the answers after revision matter (§5.2). If the source explicitly encodes the steps and their grounds, check which of these tests its interpretation already settles.
+
+**What if the rule comes back intact?** [Amrollahi, Lopez and Barrett, §3, preprint](https://arxiv.org/pdf/2604.25031#page=3) formalize, translate back into natural language and formalize again. Agreement can recur after the same misreading. Compare [Yu and colleagues, §2, preprint](https://arxiv.org/pdf/2610.25018#page=3), who distinguish premises from conclusions when comparing formal statements. Adapt both tests in §4.4.1. Put the explanation back into formal terms. Compare what you started from and what you concluded separately. Then try the original work from the explanation with the means available to the reader. Even exact recovery of a requirement can leave the reader without the method of constructing an answer.
+
+**What should I try after an apparent match?** [Mendoza and colleagues, ARTEMIS](https://cs.stanford.edu/people/trippel/pubs/mendoza_ICSE26.pdf#page=4) present traces on which candidate formal requirements disagree. Adapt the search for a distinguishing sequence. When practitioners need a later choice, use [van Glabbeek’s counterexample, p. 2](https://cgi.cse.unsw.edu.au/~rvg/pub/Bisimulation.pdf#page=2) to see where comparing sequences must stop. In §5.5 we give the branches a practical interpretation and ask who can still select a finish. Use [C.40 §4.12.1](https://fpf.tools/C.40:4.12.1) for successive moves, including outcomes outside the practitioner's control.
+
+**What work did the expression save?** [Larkin and Simon, §1.1.1](https://www.khreda.com/teaching/cs526/papers/larkin-simon.pdf#page=3) compare information with the operations and effort needed for inference. Adapt the comparison to §4.4.1. To claim a gain in a practice, establish how its users can obtain the inputs and perform those operations with the means they have. An equivalent expression in another language may take longer to learn than the task allows.
 
 **Can the account support revision?** Adopt [B.5.RR §4.3.1](https://fpf.tools/B.5.RR:4.3.1) for recovering minimal sufficient grounds. The further step in §4.3 here is to use each account’s minimal grounds to question the other. That avoids trying every withdrawal once the lists are available. If obtaining the lists would cost more than answering the permitted questions directly, compare those answers instead.
 

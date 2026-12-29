@@ -6,12 +6,12 @@ section_id: "B.2.2:7"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:7 — Common Anti-Patterns and How to Avoid Them"
-line_start: 49845
-line_end: 49854
+line_start: 49924
+line_end: 49933
 dependencies:
   - "A.1"
   - "A.10"

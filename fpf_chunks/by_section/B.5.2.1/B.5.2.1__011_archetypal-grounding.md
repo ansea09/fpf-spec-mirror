@@ -6,12 +6,12 @@ section_id: "B.5.2.1:10"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__011_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:10 — Archetypal Grounding"
-line_start: 57037
-line_end: 57090
+line_start: 57137
+line_end: 57190
 dependencies:
   - "A.17"
   - "A.18"

@@ -6,12 +6,12 @@ section_id: "A.1.CSD:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__004_problem.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:2 — Problem"
-line_start: 4552
-line_end: 4564
+line_start: 4554
+line_end: 4566
 dependencies:
   - "A.1"
   - "A.1.SCR"

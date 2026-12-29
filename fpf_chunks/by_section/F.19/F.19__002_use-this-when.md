@@ -6,12 +6,12 @@ section_id: "F.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__002_use-this-when.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:0 — Use this when"
-line_start: 153005
-line_end: 153044
+line_start: 153240
+line_end: 153279
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -65,7 +65,7 @@ Apply the same method to FPF pattern prose and to other technical prose whose ac
 
 - If only one already-visible FPF word or head has an unresolved technical use, follow the `E.10` entry for that use.
 - If the question is a durable reusable name, use `F.18`. When accurate words still suggest the wrong operation, use `F.18:4.3.2` to decide whether the reader needs another expression, another way to follow the subject or a distinction missing from the account.
-- If the advice is clear but you still cannot tell what the proposed work contributes, whether the recipient can do it or what warrants asking for it, use `C.11.DUA` to examine the advice. Return here for any wording repair it needs.
+- If the advice is clear but you still cannot tell what the proposed work contributes, whether the recipient can do it or what warrants asking for it, start with [C.11.DUA §4.1](https://fpf.tools/C.11.DUA:4.1) to find the work it requires and [C.11.DUA §4.2](https://fpf.tools/C.11.DUA:4.2) to weigh what it could accomplish against the burden. Return here for any wording repair it needs.
 - If source prose is only being observed and not admitted into governed technical prose, keep the observation source-side.
 - If evocation, rhythm, ambiguity, or parallelism is the declared work of a poem, quotation, ceremonial passage, or other expressive genre, do not flatten it into technical instruction. Apply `F.19` only to the technical claim or action that must remain recoverable.
 - If a language-specific grammar or idiom remains after the common semantic repair, use the applicable language profile.

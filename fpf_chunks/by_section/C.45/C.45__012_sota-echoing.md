@@ -6,12 +6,12 @@ section_id: "C.45:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:11 — SoTA-Echoing"
-line_start: 111825
-line_end: 111858
+line_start: 112042
+line_end: 112077
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -48,6 +48,8 @@ keywords:
 #### C.45:11.2 - What to recover before supplying words
 
 In neuro-linguistic programming, [Bandler and Grinder, *The Structure of Magic I*, chapter 3, pp. 47–48](https://mind-congruence.com/wp-content/uploads/2025/05/Richard-Bandler-John-Grinder-The-Structure-Of-Magic-Vol-I.pdf#page=66) distinguish leaving a referent unnamed from not yet having one. **Adapt** the enquiry in §4.5. [Levenchuk's comparison of the meta model and the Milton model](https://ailev.ru/1677946.html) contrasts making a message specific with prompting the recipient to carry out a process. We use that contrast to ask what specifying the answer would take away from the recipient. Return the omission to the person who can resolve it. When discovering the referent is the very skill wanted, ask instead what would settle it (§4.5). [Grinder and Bostic St Clair](https://nlp.edu.au/proposed_distinction_modeling_nlp/) require postponing deliberate analysis during assimilation and demonstrating comparable performance before coding. **Adopt** those conditions for that claim (§4.7). A reconstruction from records can work without establishing that the modeller acquired the skill in that way. [OpenMeta's discussion of modelling, coding and programming](https://openmeta.org/discussion/8056) distinguishes reproducing an operation from making a model another performer can use. **Adapt** that distinction. The three commissions in §4.7 are our division by who must be able to do what next. None of these uses depends on accepting therapeutic claims.
+
+[Zezin and Mizutani, *Jinni Engineering Field Manual*, §8, steps 4–5](https://github.com/vzezin/jinni/blob/856e8b20144ebab10f47eedce6239dead216f955/jinni-engineering-field-manual.md#L156-L160) propose challenging prescribed means, trying a minimal and an expansive reading and reading the instructions together for conflicts. **Adapt** the questions in §4.3. In their [revised request](https://github.com/vzezin/jinni/blob/856e8b20144ebab10f47eedce6239dead216f955/jinni-engineering-field-manual.md#L187-L215) both the instruction and the access rights protect the original register. We vary the example, keep even an excellent answer fixed while looking for other acts the message might invite and compare combinations of permissions. These are ways of finding possibilities. To establish what a recipient actually understood or did, seek evidence from that occasion.
 
 [Pirsig on Dynamic Quality and static patterns, pp. 15–16](https://www.psybertron.org/wp-content/uploads/2023/05/PirsigCompleteSODV.pdf#page=15) gives a philosophical reason to suspect losses in a settled description. It does not identify a bodily cue. [Gendlin's Focusing](https://focusing.org/gendlin/docs/gol_2234.html) supplies the particular human practice of trying a form against a felt sense. [His account of a gesture](https://focusing.org/gendlin/docs/gol_2232.html) gives a way to continue when a word eludes you. [Thinking at the Edge, steps 6–8 and 10–12](https://focusing.org/sites/default/files/legacy/pdf/TAE-Steps-From-The-Folio-2000-2004-crp.R6.pdf#page=5) shows how to find relations in the details of events, read one event through another and develop connected terms. **Adapt** the two practices in §4.4 where the corresponding experience is available. If the terms fit only the occasion on which they were coined, reopen the comparison. The need to let the participant reject an imposed account explains why to leave room for them. It does not derive the techniques or make a felt fit evidence for another agent.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
-line_start: 62061
-line_end: 62239
+line_start: 62163
+line_end: 62341
 dependencies:
   - "A.1"
   - "A.11"
@@ -111,7 +111,7 @@ Use the lightest object that answers the current typed-reasoning question.
 
 **Does the claim concern a kind or each of its members?** To resolve an unfamiliar claim, ask what the speaker or the form classifies. If it classifies the kind itself, apply the receiving criterion to that kind. If it classifies the members, look for the rule that covers them, or check all the relevant members when the question concerns a closed inventory. One member that fits can make the reading intelligible. A member of the narrower kind that fails the broader criterion can rule out inclusion within the claimed scope. The recipient’s question tells you which claim needs support. To establish what the speaker meant, consult the source’s rule, an example that distinguishes the readings, or the speaker. If the reading stays open, carry forward only the conclusions the supported readings share.
 
-**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Hold that information and the proposed classification result fixed. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, the information suffices for that choice. Check that the recipient can find and carry it out in time (C.43 §4.2).
+**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Before proposing a classification, group the cases the recipient cannot distinguish on that information. To test a proposal, also hold its reported result fixed within each group. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, the information suffices for that choice. Check that the recipient can find and carry it out in time (C.43 §4.2).
 
 If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Which condition makes it fail here? What would let the recipient recognise that difference in time? If no timely distinction is possible, state what has to change in the information supplied, the possible actions or the requirement. Try the resulting distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
 

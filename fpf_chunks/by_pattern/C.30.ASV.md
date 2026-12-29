@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.ASV.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
-line_start: 83375
-line_end: 84338
+line_start: 83489
+line_end: 84452
 dependencies:
   - "A.1"
   - "A.10"
@@ -290,7 +290,7 @@ ArchitectureStructureKindTriage@Project ::= {
 }
 ```
 
-In `usefulStructureKindRefs` retain the structure kinds sufficient for the next move. Try dropping a kind. What can the practitioner no longer decide? An earlier `smallestUsefulStructureKindRefs` can provide such a selection without showing that no smaller set will work.
+In `usefulStructureKindRefs` retain the structure kinds sufficient for the next move (§§4.2, 4.8). Try dropping a kind. After each removal, can the practitioner still obtain and justify the needed result from what remains? An earlier `smallestUsefulStructureKindRefs` can provide such a selection without showing that no smaller set will work.
 
 `architectureConcernCue?` and `sourcePhrase?` are recognition wording. `claimPatternRefs?` names only patterns that define or test separate claims; it does not assert that a pattern-application occurrence exists. `inspectedDescriptionOrViewRef?` and `candidateViewEpistemeRef?` name epistemes only when identified under C.2.1. None creates an `ArchitectureStructureKindRef`, selected structure, architecture relation, or `U.View`.
 

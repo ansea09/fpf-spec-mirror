@@ -6,12 +6,12 @@ section_id: "C.31.IA:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__011_architectural-rationale.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:10 — Architectural Rationale"
-line_start: 86639
-line_end: 86642
+line_start: 86753
+line_end: 86756
 dependencies:
   - "C.31"
   - "C.32"

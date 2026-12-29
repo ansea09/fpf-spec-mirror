@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.44.BR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
-line_start: 111352
-line_end: 111543
+line_start: 111563
+line_end: 111754
 dependencies:
   - "A.15.10"
   - "A.15.7"

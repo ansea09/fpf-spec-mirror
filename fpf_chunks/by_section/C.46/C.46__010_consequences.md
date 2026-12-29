@@ -6,12 +6,12 @@ section_id: "C.46:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__010_consequences.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:9 — Consequences"
-line_start: 112036
-line_end: 112039
+line_start: 112255
+line_end: 112258
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"

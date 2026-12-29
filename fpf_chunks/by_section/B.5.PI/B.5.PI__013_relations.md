@@ -6,12 +6,12 @@ section_id: "B.5.PI:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__013_relations.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:12 — Relations"
-line_start: 57556
-line_end: 57565
+line_start: 57656
+line_end: 57665
 dependencies:
   - "A.1.STM"
   - "A.15.11"

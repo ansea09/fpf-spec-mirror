@@ -6,12 +6,12 @@ section_id: "A.21.AU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:4 — Solution"
-line_start: 45443
-line_end: 45470
+line_start: 45522
+line_end: 45549
 dependencies:
   - "A.2.8.RT"
   - "A.21"

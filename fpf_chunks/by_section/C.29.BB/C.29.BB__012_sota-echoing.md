@@ -6,12 +6,12 @@ section_id: "C.29.BB:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:11 — SoTA-Echoing"
-line_start: 81132
-line_end: 81145
+line_start: 81246
+line_end: 81259
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"

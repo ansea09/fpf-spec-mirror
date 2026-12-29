@@ -6,12 +6,12 @@ section_id: "B.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:4 — Solution"
-line_start: 50354
-line_end: 50442
+line_start: 50433
+line_end: 50521
 dependencies:
   - "A.1"
   - "A.10"
@@ -110,9 +110,9 @@ When feedback is drawn as planner, controller, observer, plant and supervisor st
 
 **Design both directions together.** Start with the last decision that can still secure the result. Allow time for the response to reach its recipient and take effect. Which commitments could close that opportunity while the work is still being planned? [Work back through the delays](https://fpf.tools/C.43:4.5.1) from that point, then follow what each participant could know and do in time.
 
-Group the situations by what the supervisor can tell when a response is due. Include a missing or late report wherever possible and use the other evidence then available. Which responses could the recipient carry out in each? For a promised proportion or chance of success, test one policy against that promise across the cases it covers, including any guarantees to individuals ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). For a guarantee in every case, retain only responses that secure the result throughout the group. A bound on their effects can settle this without enumerating situations. If one situation admits no response even when identified, change the means, timing or authority, or limit the promise.
+Group the situations by what the supervisor can tell when a response is due. Include a missing or late report wherever possible and use the other evidence then available. What would have to change in each situation to secure the result? Work back from that change to what the supervisor can adjust or ask someone else to do. Trace the effect of each proposed response. Can those who must act bring about that change in time with the means and authority they have? For a promised proportion or chance of success, test one policy against that promise across the cases it covers, including any guarantees to individuals ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). For a guarantee in every case, retain only responses that secure the result throughout the group. A bound on their effects can settle this without enumerating situations. If one situation admits no response even when identified, change the means, timing or authority, or limit the promise.
 
-If every case requires success and each admits a response but the group has none in common, take a proposed response. In which situations would it fail? What could rule them out in time? Try the resulting distinctions on every group the revised report can leave open. A decision about the whole may need only a total. Directing a particular member may require knowing which contribution is missing. Use [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) when evidence or decisions are divided, and C.40:4.2.4 when several findings could trigger the same revision to a selection rule.
+If every case requires success and each admits a response but the group has none in common, take a proposed response. In which situations would it fail? Compare a case where the response would work with one where it would fail. Which condition does it need? Who could observe whether that condition holds and get the information to the supervisor before the response is due? Would that rule out the failures? Try the resulting distinctions on every group the revised report can leave open. A decision about the whole may need only a total. Directing a particular member may require knowing which contribution is missing. Use [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) when evidence or decisions are divided, and C.40:4.2.4 when several findings could trigger the same revision to a selection rule.
 
 Check that one policy can supply suitable responses across the groups, including any preparation or authority they must share. For repeated choices include the effect of the response on subsequent reports ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Specify the participants, observation, return and coupling for the required uses. This conditional result can complete a design commission. An assertion about an actual interval still uses :4.1.
 

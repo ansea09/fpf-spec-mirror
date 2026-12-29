@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OD.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
-line_start: 107024
-line_end: 107351
+line_start: 107235
+line_end: 107562
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

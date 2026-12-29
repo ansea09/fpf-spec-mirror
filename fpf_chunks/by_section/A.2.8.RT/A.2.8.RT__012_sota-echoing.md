@@ -6,12 +6,12 @@ section_id: "A.2.8.RT:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.RT/A.2.8.RT__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.2.8.RT — Establish Who Can Require or Change What"
   - "A.2.8.RT:11 — SoTA-Echoing"
-line_start: 10026
-line_end: 10029
+line_start: 10028
+line_end: 10031
 dependencies:
   - "A.2.8"
   - "A.2.8.PER"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NP.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
-line_start: 107952
-line_end: 108096
+line_start: 108163
+line_end: 108307
 dependencies:
   - "C.18"
   - "C.19"
@@ -73,7 +73,7 @@ Recover what made the result possible. Distinguish an operation someone can perf
 
 To find a newly possible offer, take the jobs one new way supports. For each earlier way, find one of those jobs it would fail. If you can do this for every earlier way, collect the jobs you picked. The new way covers them all and no old way does. For a finite offer, [remove jobs while that difference persists](https://fpf.tools/C.39:4.3.4.14). If each job left was already attainable on its own, find the earlier commitment that prevented keeping the choice open ([§5.3](https://fpf.tools/C.40.NP:5.3)). Which later choice would someone value? If making the offer changes the information available, the demand or the means, compare the actual offers afresh.
 
-**Why now?** Compare pursuing the problem with continuing ordinary work, retaining the opportunity or stopping. For a challenge that stretches the solver (C.22.2 §9), identify the first operation within reach and what its possible results will settle. [Check the means it will take](https://fpf.tools/C.40.JF:4.3), including when a commitment will actually release them. Weigh the prospective gain against failure, recovery and work displaced. A reversible inquiry can be worth starting while a solution remains out of reach. For several costly or newly attainable ways to work, use C.39.WI.
+**Why now?** Compare pursuing the problem with continuing ordinary work, retaining the opportunity or stopping. For a proposed inquiry, try to draw the conclusion or make the choice now. Where it still depends on an assumption, vary that assumption. Could the inquiry settle which account to rely on, what you could justify or how to proceed? For a challenge that stretches the solver (C.22.2 §9), identify the first operation within reach and what its possible results will settle. [Check the means it will take](https://fpf.tools/C.40.JF:4.3), including when a commitment will actually release them. Weigh the prospective gain against failure, recovery and work displaced. A reversible inquiry can be worth starting while a solution remains out of reach. For several costly or newly attainable ways to work, use C.39.WI.
 
 #### C.40.NP:4.3 - Enable further carriers without requiring compliance
 
@@ -101,7 +101,7 @@ Keep the original achievement in view. If the criteria change, compare on common
 
 In [the integration leads’ work with a specialist](https://fpf.tools/C.40.JD:5.1), a lead has learned to check whether source revisions could change a total. A newcomer proposes a week of replay on a source whose relevant properties are already established. Asked what result could change his commitment, he can identify none. No other obligation requires a replay.
 
-The lead sees what the adviser supplied for her. How can someone else decide when an inquiry is worthwhile and challenge her judgement? She keeps the contrasting material and access to the specialist. The newcomer must relate a possible finding to the action it would change. He can now explain why he would omit one trial and what he needs to learn from another. On the next job, who will notice the occasion to ask? A training exercise that names the doubtful premise, poses the question, specifies the comparison and supplies the verdict would leave none of those decisions to the newcomer ([§4.3](https://fpf.tools/C.40.NP:4.3)).
+The lead sees what the adviser supplied for her. How can someone else decide when an inquiry is worthwhile and challenge her judgement? She keeps the contrasting material and access to the specialist. She leaves the choice of what to investigate to the newcomer. He tries to justify each total from what is known already (§4.2). Suppose he can explain why one replay would add nothing. In the leads’ earlier case (C.40.JD §5.1), he shows how the total could depend on which records replace earlier ones. Could the specialist settle that question? What, if anything, would still call for a replay? On the next job, who will notice the occasion to ask? A training exercise that names the doubtful premise, poses the question, specifies the comparison and supplies the verdict would leave none of those decisions to the newcomer ([§4.3](https://fpf.tools/C.40.NP:4.3)).
 
 Suppose the newcomer and the lead need two hours together with the adviser. The adviser spent two hours on a joint comparison for the earlier job. Those hours can cover the new work in the next week if the comparison would have recurred, it can now cease and everyone can meet in that time. Otherwise find another arrangement.
 

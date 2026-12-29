@@ -6,12 +6,12 @@ section_id: "E.10.INT:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.INT/E.10.INT__010_consequences.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
   - "E.10.INT:9 — Consequences"
-line_start: 124707
-line_end: 124712
+line_start: 124936
+line_end: 124941
 dependencies:
   - "C.11"
   - "C.16"

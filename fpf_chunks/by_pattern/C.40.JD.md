@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.JD.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
-line_start: 107352
-line_end: 107567
+line_start: 107563
+line_end: 107778
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -213,7 +213,7 @@ An educator can overvalue retained learning, a service provider can overvalue de
 | Train everyone after a tool removed the operation | Recover whether independent mastery remains an intended result. |
 | Claim recipient capability from the adviser’s result | Examine the recipient’s consequential operation under declared support. |
 | Treat a department name as the arrangement | Recover work, capability, access and authority. |
-| Require the target judgement to acquire itself | Supply an attainable prior operation or qualified external contribution. |
+| Require the target judgement to acquire itself | Work forward from what the learner can do. At the first blocked step, what inputs could the learner obtain or a qualified helper supply while leaving the judgement to the learner (§4.2)? |
 | Treat a role or later version as an internal part | Establish part relations only when Reflexive Split is used. |
 
 ### C.40.JD:9 - Consequences

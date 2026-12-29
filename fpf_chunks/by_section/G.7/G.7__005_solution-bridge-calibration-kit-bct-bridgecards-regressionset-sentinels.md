@@ -6,12 +6,12 @@ section_id: "G.7:4"
 section_title: "Solution — Bridge calibration kit (BCT + BridgeCards + RegressionSet/Sentinels)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__005_solution-bridge-calibration-kit-bct-bridgecards-regressionset-sentinels.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:4 — Solution — Bridge calibration kit (BCT + BridgeCards + RegressionSet/Sentinels)"
-line_start: 157534
-line_end: 157775
+line_start: 157771
+line_end: 158012
 dependencies:
   - "A.21"
   - "B.3"
@@ -183,7 +183,7 @@ For each selected correspondence, grouped by Tradition pair and comparable const
 3. **Resolve any plane claim.** If the row or receiving use consumes a plane relation, record its exact reference, source and target planes, governing rule and any plane policy applied. A kind-only or sense-only row creates no plane claim.
 4. **Identify the policies used.** Record policy and model references for a named threshold, exception, numerical loss or assurance calculation. Calibration without such a receiving use needs no invented Φ/Ψ/Φ_plane policy. Apply the loss and model-qualified assurance conditions of `CC‑GCORE‑PEN‑1` to the actual use.
 5. **Summarize only a common calibration basis.** Use the minimum only under §4.2.1's conditions for a non-empty cell set, shared scale, shared calibration question and a report that needs the weakest level. If those conditions do not hold, report the separate cell results or the unresolved basis. In either case retain each loss and counterexample.
-6. **Regression and sentinel wiring.** For the `RegressionSet`, take a conclusion the correspondence must preserve. What difference could matter to a recipient yet disappear in the mapping? Where possible, pair a use that can proceed without that difference with one that needs it. Derive the expected answer for each from the source and the receiving rule (§4.2.1). For the `SentinelSet`, vary one basis of the calibration or one condition of use at a time, and consider changes that can matter only together. Which conclusions, grounds for reliance, required checks or decisions could change? Link those uses to the changes that warrant reassessment. Any calibration change that can affect downstream audit (CL/CL^k/plane pins, relevant policy ids, edition pins for involved telemetry surfaces, freshness window) emits typed RSCR triggers (canonical ids; scope + payload pins).
+6. **Regression and sentinel wiring.** For the `RegressionSet`, start with the calibration question (§4.2.1). Try changing a condition in a source case. Derive from the definitions and evidence what should still follow and what remains open. For a proposed use, what must the correspondence preserve? What difference could matter to the recipient yet disappear in the mapping? Where possible, pair a use that can proceed without that difference with one that needs it. Derive the expected answer for each from the source and the receiving rule. For the `SentinelSet`, vary one basis of the calibration or one condition of use at a time, and consider changes that can matter only together. Which conclusions, grounds for reliance, required checks or decisions could change? Link those uses to the changes that warrant reassessment. Any calibration change that can affect downstream audit (CL/CL^k/plane pins, relevant policy ids, edition pins for involved telemetry surfaces, freshness window) emits typed RSCR triggers (canonical ids; scope + payload pins).
    If the regression harness is run, record a citable `RegressionRunRef` (or equivalent run/delta reference) and attach it to the relevant ledger entries (pin‑first; no narrative-only deltas).
 
 #### G.7:4.4 - Publication surfaces (UTS + GateCrossing harness)

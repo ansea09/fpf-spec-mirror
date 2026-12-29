@@ -6,12 +6,12 @@ section_id: "C.41.UA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__004_forces.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:3 — Forces"
-line_start: 108703
-line_end: 108712
+line_start: 108914
+line_end: 108923
 dependencies:
   - "A.10"
   - "A.15.1"

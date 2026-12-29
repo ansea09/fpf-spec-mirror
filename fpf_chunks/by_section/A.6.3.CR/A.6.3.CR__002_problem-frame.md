@@ -6,12 +6,12 @@ section_id: "A.6.3.CR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__002_problem-frame.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:1 — Problem frame"
-line_start: 21941
-line_end: 21958
+line_start: 21945
+line_end: 21962
 dependencies:
   - "A.15"
   - "A.3.2.DE"
@@ -40,7 +40,7 @@ Use this pattern when available source claims about the same EntityOfConcern nee
 
 **Primary governed case.** One textual re-expression of already available source claims whose resolved EntityOfConcern remains the same. The source and receiving epistemes concern that entity; the textual rendering expresses the receiving claims.
 
-**First useful move.** For a new text, establish what its reader needs to learn or do with the source claims. Select the claims and qualifications needed under that reading, and write the restatement. For a text already provided for review, compare its meaning with the source directly. In either case, identify a loss that changes the intended use and restore the needed distinction where the source supports it. When rewriting a method for someone who may have to revise it, try a change that person may need to make (§§4.2.b, 4.4.a).
+**First useful move.** For a new text, establish what its reader needs to learn or do with the source claims. Find the claims that support that use. Which qualifications, if omitted, could change what the reader may conclude or do (§4.2.b)? Keep them in the restatement. For a text already provided for review, compare its meaning with the source directly. In either case, check for a loss that affects the intended use and restore the needed distinction where the source supports it. When rewriting a method for someone who may have to revise it, try a proposed change or trace a required result back to an operation that person may need to replace and try an alternative (§§4.2.b, 4.4.a).
 
 **What goes wrong if missed.** A summary, translation, or manager-readable rewrite is treated as harmless editing after it has started hiding explanation work, bridge work, changed authority relation, or a narrower admissible use.
 

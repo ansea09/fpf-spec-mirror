@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.RM.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
-line_start: 66672
-line_end: 66970
+line_start: 66784
+line_end: 67082
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -33,7 +33,7 @@ keywords:
 
 Use this pattern when a measurement disagrees with an expected result or cannot distinguish the cases needed for the work. A detector combines a beam with background light. A voltmeter changes the voltage it measures. A program turns correctly recorded counts and times into an incorrect rate. Each situation offers a different place to repair.
 
-**First useful move.** Put the wanted quantity beside the indication and recover the relation used to connect them. Mark the contribution that prevents the wanted answer. If a detector responds to beam plus background, repeating that reading leaves their separate contributions unknown; a reading with the beam removed can make the difference between beam-on and beam-off readings usable.
+**First useful move.** Put the wanted quantity beside the indication and recover the relation used to connect them. To locate a source of ambiguity, try another value of the sought quantity in the model. What else could vary to keep the indication the same (§4.2)? If no explanation fits, check where the calculation or the model first conflicts with the evidence. If a detector responds to beam plus background, repeating that reading leaves their separate contributions unknown; a reading with the beam removed can make the difference between beam-on and beam-off readings usable.
 
 The Method selects and carries through a change to a measurement model, its computation or the actual arrangement. The useful result is a corrected interpretation, an adequate changed measurement, a conditional design result or a remaining limitation with its effect on the work. C.16 supplies the measurement, model, performed work and obtained-result meanings.
 
@@ -277,7 +277,7 @@ The method favors a repair sufficient for the receiving use. A fault investigati
 | Failure in these situations | Consequence | Repair |
 | --- | --- | --- |
 | Repeat a mixed signal and average it | The stable background remains in the result. | Cancel, estimate or control the consequential contribution through a justified relation. |
-| Add an unknown correction without a way to bound or determine it | The formula changes while the target stays unresolved. | Obtain the missing relation or choose an arrangement that limits the influence. |
+| Add an unknown correction without a way to bound or determine it | The formula changes while the target stays unresolved. | Obtain the missing relation or change the arrangement to limit the influence. Would changing the equipment, setting, time or input reduce the remaining uncertainty enough for this use (§4.3)? |
 | Improve agreement by changing the wanted subject condition | The new reading answers a different question. | Preserve the target or derive the relation connecting the changed condition to it. |
 | Treat an implementation test as confirmation of the physical model | Correct arithmetic is used to support an untested subject premise. | Match the comparison to the contribution whose adequacy is in question. |
 | Continue fault diagnosis after a sufficient repair | The present result is delayed for an unrelated explanation. | Return the adequate result and pursue the remaining cause only for a question that needs it. |

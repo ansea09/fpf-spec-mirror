@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
-line_start: 94448
-line_end: 94757
+line_start: 94562
+line_end: 94871
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -277,7 +277,7 @@ For **eligibility**, recover the estimates, their coverage, the ceiling and the 
 | Epistemic | Selected means true, sufficient, or assured. | State the claim and its support and limits, reuse or obtain an A.10 disposition when that account is needed, and ground any B.3 assurance claim separately at issue. |
 | Decision | The account is mistaken for the receiving choice, permission, authorization, or gate result. | Name the receiving rule and obtain its result for the claim or action that requires it; use qualified inputs to construct that result. |
 | Structural | Several sources for one action appear to form an integrated account. | Establish the correspondence and inference needed for this action. Qualify any further claim about the organization of the representations on its own grounds. |
-| Didactic | A large form replaces the recognizable action. | Start with one receiver, one action, and one row; add a field only when it changes selection or return. |
+| Didactic | A large form replaces the recognizable action. | Start with one receiver and one action. Try applying the rule with what the receiver has (§4.1). If a record helps, start with one candidate row. Keep the entries needed to justify which claims the receiver can use, alone or together, and when to reconsider them (§§4.4, 4.6). |
 
 ### C.37:7 - Conformance Checklist
 

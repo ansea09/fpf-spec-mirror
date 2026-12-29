@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.QR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
-line_start: 99246
-line_end: 99613
+line_start: 99455
+line_end: 99822
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -342,7 +342,7 @@ A maintained aid uses these questions with the needed subject criteria. C.41.QC 
 | The candidate's outline becomes the original assignment. | Recover the initiating question and subject-grounded expectation, then compare the outline with them. |
 | Correctness of a fragment becomes adequacy of the requested whole. | Retain the local judgement and establish the missing adequacy relation. |
 | A model-to-subject inference is treated as complete task fulfilment. | Assess its warranted subject claim and its contribution to the required work separately. |
-| A detected gap repeatedly generates another inspection. | Select and perform the construction, support or authorized decision that can resolve it. |
+| A detected gap repeatedly generates another inspection. | Try to proceed from what you have. What does the first blocked step need (§4.4)? If you must devise a way to supply it, look for work that already produces the needed effect (C.39 §§4.2–4.3). Supply the missing contribution or put the need to whoever can provide it or authorise a change (§4.5). |
 
 ### C.39.QR:9 - Consequences
 

@@ -6,12 +6,12 @@ section_id: "A.2.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__007_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:4 — Solution"
-line_start: 10119
-line_end: 10287
+line_start: 10121
+line_end: 10289
 dependencies:
   - "A.10"
   - "A.13"
@@ -51,7 +51,7 @@ When participants use different professional languages, ask what each needs to d
 
 For example, a museum registrar can approve a loan before the conservator has cleared the object for travel. A courier asks whether the conservator has cleared an object for travel. If the registrar knows that clearance is still pending, that answers the question. If the status is unknown, ask the conservator or tell the courier which confirmation is missing. For regular exchanges between museums whose registers use “cleared” differently, show how each records those two decisions, or teach the distinction to the staff who arrange shipments. Try an approved loan still awaiting the conservator’s decision. Can each participant tell which clearance has been given and which is still due? If the partner needs to handle future cases independently, let them interpret one using the support they will actually have.
 
-**Did the recipient get the rule from this message?** First decide whether that matters. A correct instruction for one job can suffice. If the recipient must adapt the method, try to find two plausible rules that give the same instruction here. What change in the job would make those rules call for different actions? Can the recipient tell from the message which rule to use and why? Which choice did the recipient still have to make? Try the changed job with the help that will be available then.
+**Did the recipient get the rule from this message?** First decide whether that matters. A correct instruction for one job can suffice. If the recipient must adapt the method, try to find two plausible rules that give the same instruction here. Use the job requirements or the grounds for earlier instructions to identify different ways of using the same observation or different conditions that happened to coincide. Try varying the observation or separating the conditions within the intended range. What change in the job would make the rules call for different actions? Can the recipient tell from the message which rule to use and why? Which choice did the recipient still have to make? Try the changed job with the help that will be available then.
 
 To find out where the recipient got the rule, go back to the first choice it could have changed. Recover the message as it reached the recipient then, what the recipient already knew and what they used. The recipient might have applied a supplied rule, recognized a use for a familiar rule or devised one from the facts. A later success can leave all three accounts open. The same holds when you return to your own notes (A.15.8:4.2.1). If the question concerns a reusable method, use A.3.1.DR for a method proposed in documentation and A.3.1.MR for what the evidence of performance supports. C.39:4.3.4 and C.40:4.2 show how to investigate the first new proposal.
 

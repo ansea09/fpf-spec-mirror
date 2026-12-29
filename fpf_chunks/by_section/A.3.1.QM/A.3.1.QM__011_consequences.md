@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__011_consequences.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:9 — Consequences"
-line_start: 11850
-line_end: 11855
+line_start: 11852
+line_end: 11857
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"

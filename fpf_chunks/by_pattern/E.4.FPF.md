@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.FPF.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
-line_start: 116349
-line_end: 116702
+line_start: 116576
+line_end: 116929
 dependencies:
   - "C.33"
   - "C.34"
@@ -264,11 +264,11 @@ Choose the pattern for your question:
 
 #### E.4.FPF:4.1 - Which changes belong in one FPF release?
 
-**Start with the last edition the recipient can use.** Follow a question from its entry in Core, a Reference or a domain pattern to the first choice that would change. What must a reader learn together to make and justify that choice? Which earlier terms, passages and addresses can still supply it? Derive the [dependencies in the language](https://fpf.tools/E.8.ML:4.3.1) separately from the publication units.
+**What would change for the reader?** Start with the last edition the recipient can use. For a new use, start with the question and the proposed entry. Follow the question through Core, a Reference or a domain pattern to the first difference in what the reader could find, explain, choose or do. What must they learn together to reach and justify that result? Which earlier terms, passages and addresses can still supply it? Derive the [dependencies in the language](https://fpf.tools/E.8.ML:4.3.1) separately from the publication units.
 
 For instance, this pattern directs authors to a way to divide a release. A Reference can point to the same method from the question of moving an explanation. A reader with that entry and an older Core lacking the method needs a compatible Core, an accessible equivalent or a way to recover both from one identified edition. The new Core can serve an author who starts here before the Reference changes. If discovery from the Reference is part of the promise, supply that entry as well.
 
-One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. Check the combinations the access routes actually expose, including retained copies when supported. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Recheck the choice from the affected entry in the resulting edition.
+One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. Check the combinations the access routes actually expose, including retained copies when supported. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Check from each affected entry in the resulting edition that the reader can still reach and justify the intended result.
 
 Use [C.32.MWA §4.3.1](https://fpf.tools/C.32.MWA:4.3.1) to compare a staged transition with a joint release. Include the use gained before the next change and the burden of supporting each intermediate edition. Keep a correction urgent for its own readers eligible for early release. The rebuildability record identifies what an edition contains. The reason to issue that much together comes from the use it enables and the alternatives forgone.
 

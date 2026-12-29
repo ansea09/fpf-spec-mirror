@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
-line_start: 122575
-line_end: 124347
+line_start: 122804
+line_end: 124576
 dependencies:
   - "A.10"
   - "A.15"
@@ -1383,7 +1383,7 @@ forbidden_aliases (distinguish rejected cues and false friends)
 Ordinary lexical-query support should stay compact:
 
 * ordinary `Table of Contents` rows: prefer `2-5` query phrases;
-* ordinary `README` scenario or `E.11` entry-distribution cues: keep only the most discriminating domain phrases and false friends;
+* ordinary `README` scenario or `E.11` entry-distribution cues: try phrases from the work before the reader knows the pattern name. What other task might the same words suggest? Compare the visible entries with and without each cue. Keep the phrases and warnings about false friends that best help distinguish the results readers need (E.11 §§4.6.1–4.6.3).
 * fuller lexical sets belong under `F.17, F.18, and E.10` only when one
   naming, alias, bridge, or collision claim exists.
 

@@ -6,12 +6,12 @@ section_id: "E.18.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:4 — Solution"
-line_start: 136240
-line_end: 136548
+line_start: 136475
+line_end: 136783
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -62,7 +62,7 @@ For each phrase of the mantra, find what would change in the work if the distinc
 
 | Question | What to do and when | What you can take back to the work |
 |---|---|---|
-| What work does the problem require? | From the accepted problem, take a distinction that changes someone’s decision or use. Identify the recipient. | The claim, its source and the conclusion or choice that depends on it. |
+| What work does the problem require? | Who needs the result, and what does the accepted problem require of it? If you need to find a distinction, keep the stated conditions and known facts fixed and vary what they leave open (§4.2). Could the recipient have to give a different answer, justify it differently or act differently? | The claim, its source and the conclusion or choice that depends on it. |
 | Which question can advance that work? | When a diagram, phrase or familiar name leaves a question open, name the participants and the relation in question. Locate a source or method that could settle it. | A question about that relation whose answer could change the conclusion, the choice or its grounds. |
 | What already settles it? | Check any available result for this use. [Work out what is missing](https://fpf.tools/E.18.1:4.2) and obtain it under the conditions required by the subject method. | A supported answer, including one that rules something out, or the reason the question remains open. |
 | What follows for the original problem? | Keep each answer with its question. If several bear on one conclusion or decision, check that their conditions can hold together in the same case. | What they jointly justify, any restriction on use and what still needs an answer. Stop where the answer suffices or a missing basis prevents that step. |

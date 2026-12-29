@@ -6,12 +6,12 @@ section_id: "C.41.OF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:5 — Archetypal Grounding"
-line_start: 108606
-line_end: 108627
+line_start: 108817
+line_end: 108838
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -40,5 +40,5 @@ Pick 10:14 for the first two and 10:15 for the third. No one inspection can serv
 
 In the importer case, an agent is given criteria but no access to the stored catalogue after an error. Adding “verify preservation” to its prompt cannot produce that observation. The team supplies a bounded test environment and a tool that returns the before/after catalogue. If that tool fails, the agent records the unresolved question and returns it. After a restart, the agent recovers the criteria and the earlier comparison. If another import has run since, the old comparison alone cannot settle whether the catalogue is still intact. The agent checks again against the expected contents after both imports.
 
-These are constructed arrangements. In practice, judge their expected benefit and full burden on available grounds; use a representative trial when its observations can change that decision.
+These are constructed arrangements. In practice, weigh the expected benefit against the full burden using the evidence available. Arrange any required trial. For an optional trial, ask what the same entry could conceal (§4.3). What could we learn about the check or improve in its arrangement by observing representative work? Is that gain worth the effort and delay?
 

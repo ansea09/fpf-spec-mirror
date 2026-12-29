@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RO.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
-line_start: 100253
-line_end: 100523
+line_start: 100462
+line_end: 100732
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -74,7 +74,7 @@ What can the next user actually vary? Recover what each input denotes and how th
 
 **I keep making the same correction. Where should I change the method?** Start where you know what is wrong. Which result must change? What must stay right? What may change with it? Keep the reasons and the freedom to revise that the next use needs.
 
-1. Work back one operation. Try changing the inputs, the operation or both. For an input you cannot set directly, repeat at its source until you reach a choice you can make. Can you still obtain the inputs together? Keep whole combinations where choices depend on each other. A different input and a different rule can give the same improvement. [What can you work out without trial?](https://fpf.tools/Library.Reference:7.3.3.3) Where would you still want the old rule?
+1. Work back one operation. Try changing the inputs, the operation or both. For an input you cannot set directly, repeat at its source. Where could you or a supplier still change it in time? Before relying on a supplier’s change, check what they have agreed to deliver and when. If the input must stay fixed, try changing the operation that uses it. Can you still obtain the inputs together? Keep whole combinations where choices depend on each other. A different input and a different rule can give the same improvement. [What can you work out without trial?](https://fpf.tools/Library.Reference:7.3.3.3) Where would you still want the old rule?
 2. Follow each proposed change forward into **other uses of the same choice**. Bring their requirements back too. A single revision must work for them together. When you combine proposals, check what each still obtains. A later revision may have overwritten an earlier one. Try the construction from the start, including the decisions about which steps to perform. A changed condition can send it along a path you never traced.
 3. Keep the choices that meet all the requirements of each use. Intersect these sets for uses that must share the choice. If none survives, find the uses that pull it apart. Can you tell them apart when you choose? Use the difference as a new input ([C.39.INV §4.3.1](https://fpf.tools/C.39.INV:4.3.1)). Otherwise delay the choice, separate the operations or keep a local correction. If **no** permitted combination of inputs can produce what you need, [work out what a replacement must supply](https://fpf.tools/C.39.INV:4.4.1).
 
@@ -252,7 +252,7 @@ Under E.3’s Gov, Arch, Epist, Prag and Did lenses, this Method favours recover
 | --- | --- | --- |
 | Copy the successful constants | A later input receives the earlier case's answer. | Recover the relation that selected those constants and apply it to the changed input. |
 | Turn every fixed fact into a parameter | A premise needed by the operation disappears. | State the proposed variation and retain or replace the conditions that support it. |
-| Hide a missing operation behind a name | The next practitioner can request a result but cannot obtain it. | Recover or construct the step that supplies that result. |
+| Hide a missing operation behind a name | The next practitioner can request a result but cannot obtain it. | If the step worked elsewhere, trace how it produced the result there (§4.1). If a step is missing, compare what you can supply with what the next operation needs. Try adapting a step that supplies part of it (§§4.2–4.3, C.39.INV §4.1). |
 | Compose matching labels | An output reaches a step that needs a different quantity or condition. | Compare the intermediate meanings and application conditions. |
 | Extend a physical action from one successful run | A change of apparatus or operating condition defeats the claimed repeatability. | Carry the physical basis and develop the missing relation for the changed use. |
 | Discard a failure witness | The practitioner repeats a search that the result already rules out. | Use the obstruction to change the attainable result, permitted operation or next question. |

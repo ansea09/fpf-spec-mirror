@@ -6,12 +6,12 @@ section_id: "C.22.2:10"
 section_title: "Structure Cue That Improves Formulation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__011_structure-cue-that-improves-formulation.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:10 — Structure Cue That Improves Formulation"
-line_start: 72199
-line_end: 72220
+line_start: 72313
+line_end: 72334
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,7 +66,7 @@ The problem card may ask whether a first-principles or mathematical structure he
 
 The practitioner-facing use is:
 
-> Identify the structure, obtain its relevant consequence, and say how that consequence changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
+> If the structure is unclear, follow a proposed or attempted operation from what it needs to what it can produce. Which connections does it require, or what prevents it from working? Use that cue to propose a structure (C.29 §§4.2b, 4.1). Derive its consequence and say how that changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
 
 Distribution by principles:
 

@@ -6,12 +6,12 @@ section_id: "C.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.1/C.2.1__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
   - "C.2.1:4 — Solution"
-line_start: 57981
-line_end: 58616
+line_start: 58081
+line_end: 58716
 dependencies:
   - "A.1"
   - "A.10"
@@ -457,7 +457,7 @@ Use B.3 only when a named assurance claim about this bounded use is at issue. Th
 
 In ordinary prose, cite the PatternID and state the concrete contribution: what the cited content defines, constrains, tests, distinguishes, or helps the practitioner do. This readable branch is normally sufficient. For example, “use A.1 to test constructive holon recognition” states the needed contribution.
 
-Open an exact defining or constraining episteme edition or ClaimGraph only when its identity changes interpretation, migration, conflict analysis, publication, dependency repair, or reuse. Then identify the subject, predicate or constraint, polarity, exact defining content, case facts, and only the scope, time, scheme, or bounded-use qualifications that change the assertion. Do not fabricate an assertion episteme merely to avoid an ordinary pattern citation.
+When it is unclear whether the edition matters, compare the applicable rule and its scope in each candidate source. Follow any difference through the claims that rely on it (§4.0.10). Identify the exact defining or constraining episteme edition or ClaimGraph only when its identity matters for interpretation, migration, conflict analysis, publication, dependency repair or reuse. Then identify the subject, predicate or constraint, polarity, exact defining content, case facts, and only the scope, time, scheme, or bounded-use qualifications that change the assertion. Do not fabricate an assertion episteme merely to avoid an ordinary pattern citation.
 
 To establish actual use of a definition or constraint, follow A.6.0 §4.6a. For `derivedUsingRuleContent(dependentContent, baseContent)`, identify the derivation claim and establish that the derivation used the exact nonempty base subgraph as a formal premise under the declared rule or application. For `evaluatedAgainstRuleContent(dependentContent, baseContent)`, identify the criterion-selection claim and establish from the bounded evaluation or its governing record that this base was selected as the criterion for evaluating that content. Consultation, influence, quotation, provenance, evidence, evaluation Work, and later sufficiency do not by themselves establish either predicate.
 

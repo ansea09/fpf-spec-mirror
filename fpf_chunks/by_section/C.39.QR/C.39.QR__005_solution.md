@@ -6,12 +6,12 @@ section_id: "C.39.QR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:4 — Solution"
-line_start: 99278
-line_end: 99464
+line_start: 99487
+line_end: 99673
 dependencies:
   - "C.11.DUA"
   - "C.39"

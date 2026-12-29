@@ -6,12 +6,12 @@ section_id: "C.40.NU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:4 — Solution"
-line_start: 105652
-line_end: 105716
+line_start: 105863
+line_end: 105927
 dependencies:
   - "C.17"
   - "C.18"
@@ -41,11 +41,11 @@ Name what may be investigated at the chosen effort and with the available permis
 
 #### C.40.NU:4.2 - Search from more than one direction when it can change the answer
 
-**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. Look for work where someone already pays to obtain that effect, waits for it, works around its absence or had to give up without it. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
+**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. To test the connection, observe or ask the performer what happens without the effect. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
 
 **From a use to another means.** Take the first step that would fail without the proposed means. What would restore it? Look upstream for a step that already produces what it needs, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
 
-**Where should the search turn next?** Take a condition under which the proposed means loses its use. Look for someone who works under that condition and can still obtain the effect. What do they rely on instead? Could you obtain it here? Conversely, look for a use where a limitation of the original means would cease to matter. If that use needs a different effect, look for a way to produce it under the new conditions. A means that failed in the original job may be the first to try in the new one. Use the questions below to locate a change worth pursuing (§§5.1, 5.4).
+**Where should the search turn next?** Take a condition under which the proposed means loses its use. Look for that effect in accounts of work done under this condition or observe a permitted attempt. Who, if anyone, still obtains it? What do they rely on instead? Could you obtain it here? Conversely, look for a use where a limitation of the original means would cease to matter. If that use needs a different effect, look for a way to produce it under the new conditions. A means that failed in the original job may be the first to try in the new one. Use the questions below to locate a change worth pursuing (§§5.1, 5.4).
 
 | Operation | Question to try | Difference to retain |
 | --- | --- | --- |

@@ -6,12 +6,12 @@ section_id: "C.32.ACS:8"
 section_title: "Common failures and repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__009_common-failures-and-repairs.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:8 — Common failures and repairs"
-line_start: 89223
-line_end: 89236
+line_start: 89337
+line_end: 89350
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -52,7 +52,7 @@ keywords:
 | Failure | Working symptom | Repair |
 |---|---|---|
 | `CatalogueCopyAsCriteriaSet` | A project imports a long list of ilities and treats the list as architecture guidance. | Use HCS for starter heads, then build ACS rows, mark optimization indicators, and keep guardrails and context-only rows separate. |
-| `TooManyOptimizationIndicators` | Dozens of rows drive optimization at once. | Choose the rows that need active optimization for the next step. Classify the others by their use; preserve every binding constraint and necessary guardrail, regardless of the core size. |
+| `TooManyOptimizationIndicators` | Dozens of rows drive optimization at once. | Which rows guide the next change or affect the preference among eligible alternatives (§4.3)? Check each proposed reduction with earlier omissions still in force (§4.2, step 5). Classify the others by their use; preserve every binding constraint and necessary guardrail, regardless of the core size. |
 | `FunctionGoalAsArchitectureCriterion` | A user-visible function is used as the architecture optimization criterion. | Recover the function claim through `A.6.F`; then name the architecture characteristic that makes the function sustainable. |
 | `QBundleDuplicatedAsScaleSet` | Maintainability, availability, security, teachability, or trustworthiness is treated as one ACS row when the truth depends on several typed slots. | Open `C.25`, construct or reference the Q-Bundle, then select the relevant slots for ACS and preserve any requirement on them jointly. Keep any report-only proxy outside the criteria row unless its bearer, scale, proxy risk, and receiving use are declared. |
 | `EvalProgramAsCriterion` | A test, monitor, source-side fitness function, benchmark, dashboard, or eval result is named as the criterion. | Name the characteristic row first; eval-program construction belongs to `C.32.ACE` and measurement claims belong to `C.16`. |

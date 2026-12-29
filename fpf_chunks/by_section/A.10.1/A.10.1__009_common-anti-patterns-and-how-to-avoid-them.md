@@ -6,12 +6,12 @@ section_id: "A.10.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 31971
-line_end: 31984
+line_start: 32050
+line_end: 32063
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -28,7 +28,7 @@ keywords:
 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
-| **Version fanout** | A new edition reopens every downstream result. | Compare the claims first. Follow direct uses while the changed premise could alter what a receiver can conclude or do. |
+| **Version fanout** | A new edition reopens every downstream result. | Compare the claims and the conditions for relying on them first. Follow direct uses while the change could affect a receiver’s conclusion, its required grounds or what the receiver can do. |
 | **Carrier preservation** | The same world object or familiar file shape is treated as proof that all uses remain valid. | Separate source episteme, claim content, publication, carrier, and world-side change. |
 | **Search hit equals impact** | Every textual hit is classified affected. | Inspect the receiving content and direct use relation. |
 | **Declared graph equals reality** | Every reachable node is reopened and undeclared premises are missed. | Combine source-outward and receiver-oriented discovery; establish each relation independently. |

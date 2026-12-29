@@ -6,12 +6,12 @@ section_id: "C.28.IE:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__010_consequences.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:9 — Consequences"
-line_start: 78212
-line_end: 78215
+line_start: 78326
+line_end: 78329
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"

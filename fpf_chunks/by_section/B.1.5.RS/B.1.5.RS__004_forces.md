@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__004_forces.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:3 — Forces"
-line_start: 48347
-line_end: 48355
+line_start: 48426
+line_end: 48434
 dependencies:
   - "A.3.1"
   - "B.1.5"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.0.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
-line_start: 56622
-line_end: 56860
+line_start: 56722
+line_end: 56960
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -258,7 +258,7 @@ A common failure mode is drift from cue -> prompt -> hypothesis without anyone n
 
 ### B.5.2.0:17 - Scope, rival-set, and comparative-validity discipline
 
-Declare which cases and conditions the explanation has to cover. Choose a tractable subquestion when its answer could settle the inquiry, distinguish live explanations, or establish a premise the inquiry needs. Identify that contribution before sending the subquestion for comparison. If it leaves part of the commission open, return its result with that remaining question. When the subject is fixed, propose a promising change to whoever has authority to revise the inquiry.
+Declare which cases and conditions the explanation has to cover. If you have only a report, try separating questions about the work from questions about what was reported (§4.2.1). Choose a tractable subquestion when its answer could settle the inquiry, distinguish live explanations, or establish a premise the inquiry needs. Identify that contribution before sending the subquestion for comparison. If it leaves part of the commission open, return its result with that remaining question. When the subject is fixed, propose a promising change to whoever has authority to revise the inquiry.
 
 A prompt need not list hypotheses yet. Its explanatory demand and scope must make clear what a candidate explanation would have to explain; any already identified answer types can help clarify that demand.
 

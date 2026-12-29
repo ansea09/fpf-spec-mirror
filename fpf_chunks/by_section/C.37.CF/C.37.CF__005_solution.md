@@ -6,12 +6,12 @@ section_id: "C.37.CF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:4 — Solution"
-line_start: 95047
-line_end: 95125
+line_start: 95161
+line_end: 95239
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -31,7 +31,7 @@ Name the reader or consuming system, the Method or candidate account, the intend
 
 State what has to survive for the action, including applicability, uncertainty, result, stops and grounds for returning to a source. Compare what readers can infer in each version using its stated conventions. Can the same situation now lead to a different warranted action or explanation? Check the effect of a missing condition, an added link or an altered order ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Record changes of notation, arrangement, salience, navigation or interaction separately.
 
-Use A.6.3.RT when a change of representation language or reasoning medium affects the receiving operation, or the applicable same-regime wording, narrative or coarsening result. Its preservation and loss answer helps establish the comparison inputs; it does not demonstrate improved performance. If the Method's reusable semantics also changed, retain the A.3.1.MV identity/variant question and bound the description comparison accordingly.
+Use A.6.3.RT when a change of representation language or reasoning medium affects the operation. For a formal rule and its explanation in words, [try to recover the work from each](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Within one language and medium, use the relevant comparison of wording, narrative or omitted distinctions. These findings establish what is available to compare. Improved performance needs its own evidence. If the Method's reusable semantics also changed, retain the A.3.1.MV identity/variant question and bound the description comparison accordingly.
 
 #### C.37.CF:4.2 - Choose the smallest informative contrasts
 
@@ -82,7 +82,7 @@ In AI probes, keep the model, supplied context and available tools recoverable w
 
 #### C.37.CF:4.4 - When testing a changed-condition return
 
-**Which change would reveal what the reader can revise?** Take a condition one version makes easier to miss. Apply the rule with that condition and again omitting it. If both give the initial answer, look for a permissible change that defeats the condition while the other requirements still hold ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Follow its effects through the work. If the actions still agree, do the grounds or the need to return to a source differ? A reader can keep the right answer for a reason that has just failed. If the two readings agree throughout on everything the user needs, this difference alone gives no reason to add a trial. Carry out any trial the agreement requires.
+**Which change would reveal what the reader can revise?** Start with a condition readers have missed or might overlook. To find one, work back from the action to its requirements (§4.1). Where does each version give them? Look for a condition missing from one version or one the reader must retrieve separately or infer before acting. Apply the rule with that condition and again omitting it. If both give the initial answer, look for a permissible change that defeats the condition while the other requirements still hold ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Follow its effects through the work. If the actions still agree, do the grounds or the need to return to a source differ? A reader can keep the right answer for a reason that has just failed. If the two readings agree throughout on everything the user needs, this difference alone gives no reason to add a trial. Carry out any trial the agreement requires.
 
 Keep the initial response before disclosing the change. To see how the reader **handles a warning**, give it and follow the revision to the next use. To see whether they **notice the need**, let them encounter the changed material in the course of the work. [Asking what to revise can supply the warning](https://fpf.tools/C.28.CM:4.6.2). To assess who **devised the comparison**, trace who proposed the alternatives and chose the premise to vary, including any earlier help.
 

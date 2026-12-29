@@ -6,12 +6,12 @@ section_id: "C.39.WA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:11 — SoTA-Echoing"
-line_start: 99895
-line_end: 99906
+line_start: 100104
+line_end: 100115
 dependencies:
   - "C.20"
   - "C.39.QR"

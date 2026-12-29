@@ -6,12 +6,12 @@ section_id: "C.44:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:4 — Solution"
-line_start: 110943
-line_end: 111200
+line_start: 111154
+line_end: 111411
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -47,7 +47,7 @@ Consider the choices **before** you know the answer. You might continue, look el
 
 1. **Suppose you knew what was happening.** In each possible situation, which ways of spending the next interval would still let you finish all the work that matters? Allow for any further observations, switching, losses during interruption and the effort of resuming. Set aside only the cost of learning what you just assumed known. If even advance knowledge would not help, change the work, means, timing or commitments. A more noticeable cue cannot make incompatible uses of someone's time fit.
 2. **Restore what each participant can actually know.** Restore the cost and time of finding out. Which situations look alike to the agent choosing where to attend? For a guarantee, find one choice now with a workable continuation in every situation in that group. Every pair may have a common choice while the group has none. At each later decision, group the remaining possibilities afresh by what the person deciding can then tell, even when no news arrives. They may act differently once they can tell the difference. Until then the same choice must work for all possibilities still open to them. Check these choices together, including where earlier paths have become indistinguishable. If no continuation works, reconsider the earlier choice. A chance to learn which case it is can expire during the wait.
-3. **If no such way remains, find a difference that could guide the next observation.** Pick a group with no common response. Work back from each possible response to the cases that would rule it out. Who could exclude those cases in time? Try a distinction they can supply. Repeat on each group still lacking a response. Compare the resulting cue with putting the relevant material where the performer can use it. A cue can settle where to look while leaving the judgement to the performer.
+3. **If no such way remains, find a difference that could guide the next observation.** For a group with no common response, work back from each response to the cases that rule it out. Who could exclude those cases in time? Try a distinction they can supply. If the difficulty appears only when choices have to fit together, try one workable combination per situation (C.32.LCA §4.4). Where would a participant have to choose differently on the same evidence? Try another combination or a timely cue at that choice. Repeat wherever a conflict remains. Compare the resulting cue with putting the relevant material where the performer can use it. A cue can settle where to look while leaving the judgement to the performer.
 4. **Who can make that distinction early enough?** Trace how they would notice it and what doing so would occupy. If choosing the cue demands the very inspection the recipient cannot afford, move the observation to a point where the change is made, retain a trace of it, have another participant observe it or change how the work is done. Follow this question back until you reach an observation someone can already make in the course of the work or an action that needs no further distinction.
 5. **Try the resulting arrangement forward.** Start before the cue exists. Can the observer really select it, the recipient use it and both finish their other work? When several participants decide separately, try their rules together using only the information each will have. Include delays, a missed cue and an unavailable helper wherever the arrangement is meant to cope with those possibilities ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4)). Silence can tell you an event did not occur only if its occurrence would have produced a signal you would have received and recognized by now.
 

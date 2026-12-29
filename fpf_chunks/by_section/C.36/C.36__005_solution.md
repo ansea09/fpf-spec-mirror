@@ -6,12 +6,12 @@ section_id: "C.36:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:4 — Solution"
-line_start: 94016
-line_end: 94251
+line_start: 94130
+line_end: 94365
 dependencies:
   - "A.1"
   - "A.10"
@@ -82,7 +82,7 @@ Keep help that belongs to the practice. For a claim of independent choice, look 
 
 **What comparison does this practice exclude?** *What did we learn to reproduce? → Which earlier choice made it possible? → What else did that choice settle? → Where can we vary one feature alone? → How can we obtain that comparison? → What should we now produce, select and pass on?*
 
-For a choice that newcomers must learn, identify one feature that should affect it. Compare what was accepted with what was rejected. Look for another difference between the two that would have led to the same choices on all the material they saw. Try keeping one feature while changing the other. If they always change together, find the operation that ties them. Can you alter one part of its output before the next operation, or [offset one effect](https://fpf.tools/C.39.INV:4.3.1) while keeping the other? Look for a practice that already varies them separately. Check that what it preserves serves the same purpose here.
+For a choice that newcomers must learn, identify a feature that should affect it. If you need to find one, follow the alternatives into use. Where could one fail a requirement? If several qualify, ask those entitled to choose what difference in use, if any, would make them prefer one. Which feature could account for the difference? Check its effect in use. Compare what was accepted with what was rejected, or compare a preferred option with one that was passed over. Look for another difference between the two that would have led to the same choices on all the material the newcomers saw. Try keeping one feature while changing the other. If they always change together, find the operation that ties them. Can you alter one part of its output before the next operation, or [offset one effect](https://fpf.tools/C.39.INV:4.3.1) while keeping the other? Look for a practice that already varies them separately. Check that what it preserves serves the same purpose here.
 
 Compare accounts (A.6.3.RT.OE §4.1.1). Revisit the synthesis if its explanation merges achievements practitioners can distinguish or fails to show how either can be obtained ([C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices)).
 

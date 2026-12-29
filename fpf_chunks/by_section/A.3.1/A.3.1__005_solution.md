@@ -6,12 +6,12 @@ section_id: "A.3.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:4 — Solution"
-line_start: 10761
-line_end: 11030
+line_start: 10763
+line_end: 11032
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -85,7 +85,7 @@ Leave quoted or explanatory *strategy* wording alone when it carries no FPF clai
 
 #### A.3.1:4.1 - Thin first-use method identification
 
-If a reusable way is needed but has yet to be designed, start with the result its recipient must be able to use. Identify what the performer will have at the start and which decisions the commission leaves to them. Ask what action, inference or arrangement could produce the result from those conditions. Where it requires an intermediate result, work back to what can supply it. Decide whether obtaining that result belongs to the Method or whether its user can rely on it as an available input. For several operations, relate their outcomes to the next inputs and check what must hold jointly, including common resources and choices that may vary independently. Try the proposed way forward on its permitted circumstances. Retain distinctions that can change the warranted action, result or explanation. This gives a candidate to identify, or a specific missing contribution. A single sufficient operation can be the whole way. C.39.RQ derives criteria for its use and B.1.5.CM explains construction when several Methods must contribute together.
+If a reusable way is needed but has yet to be designed, start with the result its recipient must be able to use. Identify what the performer will have at the start and which decisions the commission leaves to them. Ask what action, inference or arrangement could produce the result from those conditions. If none comes to mind, pick a change or a condition the result requires. Where does someone already bring about that change or maintain that condition? Trace the work to the operation that produces the effect and try it with the inputs your performer will have. In an unsuccessful attempt, look just before the first loss for something the performer could still use (C.39.INV §4.2). For an inference, look for a rule with the needed conclusion and check how to establish its premises. If the step is still missing, ask a practitioner how to obtain that particular result with the means available. Where the proposed way requires an intermediate result, work back to what can supply it. Decide whether obtaining that result belongs to the Method or whether its user can rely on it as an available input. For several operations, relate their outcomes to the next inputs and check what must hold jointly, including common resources and choices that may vary independently. Try the proposed way forward on its permitted circumstances. Retain distinctions that can change the warranted action, result or explanation. This gives a candidate to identify, or a specific missing contribution. A single sufficient operation can be the whole way. C.39.RQ derives criteria for its use and B.1.5.CM explains construction when several Methods must contribute together.
 
 For a supplied candidate or the one just constructed, use the least apparatus that lets another reader recognize the same method.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.17.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.17 — Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured"
-line_start: 39825
-line_end: 39968
+line_start: 39904
+line_end: 40047
 dependencies:
   - "A.17"
   - "A.18"
@@ -42,7 +42,7 @@ keywords:
 
 > **Status:** Stable
 
-**Use this when.** A measurement description leaves unclear what aspect is measured, which entities it concerns, or how its value differs from a Score. First name the Characteristic and its bearer or tuple; then recover the Scale and any calculation or preference used. An already clear domain description needs no extra terminology table.
+**Use this when.** A measurement description leaves unclear what aspect is measured, which entities it concerns, or how its value differs from a Score. Use §4 to identify the Characteristic and its bearer or tuple. Then recover the Scale and any calculation or preference used. An already clear domain description needs no extra terminology table.
 
 ### A.17:1 - Context
 
@@ -76,7 +76,7 @@ When measurement concepts are not kept distinct, several issues arise:
 
 **Establish “Characteristic” as the one canonical construct for “what is measured.”** In every FPF context, the _aspect or trait_ being measured MUST be referred to as a **Characteristic**. This term replaces “axis” or “dimension” when they are used as names for the measured aspect; Plain aliases must keep that mapping clear. By fixing a single name and schema, we separate a **Characteristic** from its **Scale** (and **Unit**), and from any observed **Value/Level** on that scale. The solution also differentiates single-entity vs multi-entity cases and binds all measurements to the standard CSLC sequence.
 
-**Which aspect matters?** What finding or action will rely on the measurement? What would count as enough, for whom and under which conditions? Vary the counterpart while leaving the proposed bearer unchanged. If the answer changes, a reading about that bearer alone leaves something out. You may need the relation, or separate readings and a rule connecting them.
+**Which aspect matters?** What finding or action will rely on the measurement? What would count as enough, for whom and under which conditions? To interpret the description, follow the stated procedure. To establish what was actually measured, trace a reading back to how it was obtained. What do the observations or calculations tell you about the objects involved or the relation between them? To choose what to measure, ask what facts the intended finding or action depends on. Whose properties or interactions enter the rule or argument? If another participant could matter, try varying that participant while keeping the proposed bearer fixed. Compare only combinations the conditions allow. If they require different answers at the same reading, the recipient needs more than that reading. You may need the relation, or separate readings and a rule connecting them.
 
 Suppose the available amount must meet the requirement on each occasion. Match them on the **same** occasion. If the least supply covers the greatest requirement, all matches work. If it falls short, can those extremes occur together? To rule out a guarantee, find a possible match in which supply falls short. Where subtraction is meaningful, subtract the requirement from the supply in each allowed match. A nonnegative lower bound on these margins suffices. If someone must also decide which amount to change, check whether the margin alone still suffices.
 

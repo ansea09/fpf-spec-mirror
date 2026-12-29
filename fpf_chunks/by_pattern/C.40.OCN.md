@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OCN.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
-line_start: 104765
-line_end: 105052
+line_start: 104974
+line_end: 105261
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -35,7 +35,7 @@ keywords:
 
 Use this method when you are deciding **what might be worth making possible**. A new capability has appeared, a restriction has changed or familiar options leave someone’s work unfinished. You may be exploring your own future work. A separate adviser is optional.
 
-**Where to start.** Who might do what differently if they had the proposed contribution? Could its supplier provide it in the conditions where the difference matters? Look for the first place where the answers pull apart. Changing what is offered can reveal another use. Changing the use can reveal a simpler offer.
+**Where to start.** Where does work stall? What must someone obtain before the next step? If a restriction has changed, revisit work it used to prevent. For a new capability, name an effect it could produce. Look for signs of that effect or its absence in instructions or accounts of failed attempts (C.40.NU §4.2). Who might do what differently with the contribution you propose? Could its supplier provide it in the conditions where the difference matters? Look for the first place where the answers pull apart. Changing what is offered can reveal another use. Changing the use can reveal a simpler offer.
 
 Return a possible contribution, the conditions under which it would matter and what it would take to obtain it. A conditional possibility with one decisive question can already be useful. Establish separately any commitment, actual provision and benefit. For advice to a client, a strategic decision or procurement, use the relevant professional method and authority.
 
@@ -97,7 +97,7 @@ Start from a qualified demand or problem account when one exists. If the reason 
 
 Begin in the direction the receiving question leaves open. Work from an affected use towards possible support, from a technology towards other applications, or from a desired characteristic towards ways of obtaining it. Seek another direction where it could change the answer or a range of alternatives was commissioned. For each lead, record its source and the difference that could matter.
 
-**Where might we find a different way?** Take a job for which the usual means works. Which condition could we lose while the result still matters? Look for work already done without that condition. What supplied the effect there? Try the reverse question too. If a means produces an effect we cannot use here, where would that effect change what someone can do? Check the proposed difference with the people doing the work or with evidence from it ([C.40.NU §4.4](https://fpf.tools/C.40.NU:4.4)).
+**Where might we find a different way?** Take a job for which the usual means works. Which condition could we lose while the result still matters? In a work record or an attempt you can observe, look for the same effect obtained without that condition (C.40.NU §4.2). What supplied the effect there? Try the reverse question too. If a means produces an effect we cannot use here, where would that effect change what someone can do? Check the proposed difference with the people doing the work or with evidence from it ([C.40.NU §4.4](https://fpf.tools/C.40.NU:4.4)).
 
 | Search move | Question that changes a candidate |
 | --- | --- |
@@ -269,7 +269,7 @@ Even a well-supported opportunity leaves the choice and undertaking to those res
 
 ### C.40.OCN:6 - Bias-Annotation
 
-A supplier or preferred technology can anchor the problem and the option set. Recover an unlike receiving use and an adequate current way where they can change the answer. A neatly drawn path can also hide unavailable conditions; inspect the enabling result at each consequential join.
+A supplier or preferred technology can anchor the problem and the option set. If the proposal may have narrowed the search, ask what would still matter without it. Look for another use of the same effect (§4.2). Could an existing way already serve the recipient (§4.3)? A neatly drawn path can also hide unavailable conditions; inspect the enabling result at each consequential join.
 
 ### C.40.OCN:7 - Conformance Checklist
 

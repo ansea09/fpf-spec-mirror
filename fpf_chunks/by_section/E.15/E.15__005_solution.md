@@ -6,12 +6,12 @@ section_id: "E.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:4 — Solution"
-line_start: 130501
-line_end: 130600
+line_start: 130732
+line_end: 130831
 dependencies:
   - "C.18"
   - "C.19"
@@ -128,5 +128,5 @@ Keep accepted historical editions immutable and recoverable. A successor does no
 
 An impact assessment can finish with its conclusions about affected uses, required repairs, unresolved dependencies and material predecessor functions. When implementation is commissioned, finish when the candidate answers the change question, the repairs within scope have been made or their unresolved conditions reported, and the checks support the claimed Delta-Class and continuity. Identify any established change still awaiting the responsible maintainer. Publication, acceptance, registration and landing require their own grounds.
 
-Schedule a living refresh only for a high-value claim likely to change and only when someone will use the signal. Name the trigger and affected claim. Retain any review interval required by an applicable publication or maintenance obligation.
+For continued use, ask what could go wrong if a premise changed while the text stayed the same. Look for grounds to expect a change, such as a planned revision or a history of changes at the source. Trace the first affected use back to where someone could notice the change in time (B.3.4 §4.1). Would the revised arrangement hide that signal (B.4 §4.4)? Schedule a living refresh only for a high-value claim likely to change and only when someone will use the signal. Name the trigger and affected claim. Retain any review interval required by an applicable publication or maintenance obligation.
 

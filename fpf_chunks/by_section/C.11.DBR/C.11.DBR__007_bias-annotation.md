@@ -6,12 +6,12 @@ section_id: "C.11.DBR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__007_bias-annotation.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:6 — Bias-Annotation"
-line_start: 64792
-line_end: 64798
+line_start: 64894
+line_end: 64900
 dependencies:
   - "A.10"
   - "A.10.1"

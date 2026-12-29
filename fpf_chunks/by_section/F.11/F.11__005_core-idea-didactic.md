@@ -6,12 +6,12 @@ section_id: "F.11:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__005_core-idea-didactic.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:4 — Core idea (didactic)"
-line_start: 148734
-line_end: 148750
+line_start: 148969
+line_end: 148985
 dependencies:
   - "A.13"
   - "A.15"
@@ -45,7 +45,7 @@ keywords:
 
 ### F.11:4 - Core idea (didactic)
 
-Use the questions that bear on the receiving task. Reading the procedure can settle what it prescribes. For a question about what a team achieved by using it, select the Work and the Method at the scales that bear on that outcome, then establish the relation that connects them.
+Use the questions that bear on the receiving task. Reading the procedure can settle what it prescribes. To find what a team achieved by using the procedure, start with the outcome in question. Which contributions did the procedure require (§6.1)? Trace what the team actually did and what it used from elsewhere (§§6.3–6.4). For the whole job or the part in question, check which Method that Work enacted. Check use of a particular edition separately when it matters (§6.5).
 
 * **Method — the way.** A.3 and A.3.1 govern the way of doing, such as a welding technique.
 * **MethodDescription — the description episteme.** An episteme is a `U.MethodDescription` only when A.3.2 finds one admitted Method as its exact `EntityOfConcern` and at least one substantive claim about that Method as a way of doing.

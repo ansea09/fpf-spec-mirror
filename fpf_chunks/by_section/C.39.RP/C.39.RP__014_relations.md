@@ -6,12 +6,12 @@ section_id: "C.39.RP:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__014_relations.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:12 — Relations"
-line_start: 101360
-line_end: 101368
+line_start: 101569
+line_end: 101577
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

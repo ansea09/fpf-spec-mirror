@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.CD.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
-line_start: 104204
-line_end: 104495
+line_start: 104413
+line_end: 104704
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -267,7 +267,7 @@ An attractive new question can make a partial result look like completion of the
 | Generating challenges whose meanings or success conditions cannot be applied. | Repair the formulation; distinguish meaningful unknown feasibility from an invalid challenge. |
 | Retaining a description of an attractive result without the construction needed to continue. | Preserve the usable material and explanation for the proposed next operation. |
 | Trying every problem–way combination. | Select a transfer for the contribution its attainable result could make at the available cost. |
-| Saving the best result and a list of possible edits. | Before giving up the old means, establish how the next developer could make a consequential edit, pose a task that would reveal it and assess the result. |
+| Saving the best result and a list of possible edits. | Before giving up the old means, trace a proposed edit to a condition where it could change the outcome (§4.2). Could the next developer make the edit, construct a task with that condition and distinguish and assess the outcomes with what will remain (§4.5)? |
 | Treating a passed artifact as an acquired skill. | Recover the receiving operation, tool and preparation needed for use or adaptation. |
 
 ### C.40.CD:9 - Consequences

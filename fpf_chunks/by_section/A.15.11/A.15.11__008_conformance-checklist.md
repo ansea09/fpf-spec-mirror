@@ -6,12 +6,12 @@ section_id: "A.15.11:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:7 — Conformance Checklist"
-line_start: 38190
-line_end: 38205
+line_start: 38269
+line_end: 38284
 dependencies:
   - "A.15"
   - "A.15.7"

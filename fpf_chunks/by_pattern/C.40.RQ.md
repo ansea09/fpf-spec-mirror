@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.RQ.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
-line_start: 106787
-line_end: 107023
+line_start: 106998
+line_end: 107234
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -196,7 +196,7 @@ If access is lost, a relied-on window expires, or one changed word narrows the c
 
 Recency bias can make a new document look more trustworthy without relevant qualification. Consistency pressure can preserve a previous recommendation after its premise fails. Conversely, a visible change can encourage excessive rechecking and discard independent value.
 
-Ask what action-changing claim differs and what inspected evidence supports each retained use. Distinguish unresolved coverage, missing observations, and negative findings. Preserve history without treating it as present warrant.
+Trace the change to the claims and choices that relied on the earlier conditions (§4.2). Which conclusions, explanations or actions need revising? What evidence have you checked for each use you retain? Distinguish unresolved coverage, missing observations, and negative findings. Preserve history without treating it as present warrant.
 
 ### C.40.RQ:7 - Conformance Checklist
 

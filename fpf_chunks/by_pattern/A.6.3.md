@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
-line_start: 21301
-line_end: 21562
+line_start: 21305
+line_end: 21566
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -34,7 +34,7 @@ keywords:
 
 **Use this when.** You need to derive a smaller, reorganized, or differently expressed body of claims from existing claims while keeping the same thing under discussion. In FPF terms, the source and result are independently identifiable epistemes with the same `EntityOfConcern`. The result may select, reorganize, normalize, translate, or combine claims from the named sources, but it must not add a claim those sources do not support.
 
-**First useful result.** If you are constructing Y, state what its recipient must be able to decide, explain or do. Select the claims, qualifications and relationships that can support that use, then express the result about the same subject. If both epistemes already exist and the question concerns their relation, compare them directly. Once there is a result to assess, a source-to-result statement can be as short as the following.
+**First useful result.** If you are constructing Y, state what its recipient must be able to decide, explain or do. Find the step or conclusion in the recipient’s work that will rely on Y. Trace it back to the claims, qualifications and relationships in the source X that could support it (§4.1). Keep the distinctions that use requires and express the result about the same subject. If both epistemes already exist and the question concerns their relation, compare them directly. Once there is a result to assess, a source-to-result statement can be as short as the following.
 
 > `Under the declared viewing rule, the claims in result Y are licensed by X together with any additional named sources and admitted facts required by that rule. X and Y are about the same named thing. Y keeps [named claims], omits [named claims], and adds no claim unsupported by those premises.`
 
@@ -87,7 +87,7 @@ Without this distinction, a query execution is treated as view membership, a gen
 
 #### A.6.3:4.1 - Identify both epistemes independently
 
-When Y is still to be written, identify X, its subject and the reading under which its claims hold. What differences would change the recipient’s conclusion? Select or combine the premises that retain those differences. Before using claims from different sources together, establish the correspondence their joint use needs. Two claims about one system can describe different configurations. Where alternatives remain possible, keep them distinct if they give different answers. Formulate Y with the conditions its claims inherit. If the sources can support only part of the requested result, return that part and the distinction still needed.
+When Y is still to be written, identify X, its subject and the reading under which its claims hold. Start with a question the recipient must answer or a step they must perform. What must they know to answer it or take that step? Look in X for a fact, rule or explanation that could supply all or part of that knowledge. Trace the claim back to its inputs, conditions and links to other claims. To try a first contrast, take a condition on one claim and compare a case where it holds with one where it fails, if both are possible. Or vary the inputs and their connections as the source and the task permit. What could the recipient still establish or do in each case, given what else they will know in time? Select or combine premises that preserve the distinctions they need. Before using claims from different sources together, establish the correspondence their joint use needs. Two claims about one system can describe different configurations. Where alternatives remain possible, keep them distinct if they give different answers. Formulate Y with the conditions its claims inherit. If the sources can support only part of the requested result, return that part and the distinction still needed.
 
 **Could any permitted summary serve the next decision?** Consider one report delivered in time under a fixed rule. Reporting leaves the available actions, rights and other evidence unchanged. Which cases must yield the same report? Link cases the author cannot distinguish in time. Also link cases whenever the terms require identical reports. Follow the links in either direction. Equality carries along a chain even if the author can tell its ends apart ([A.15.11 §4.3](https://fpf.tools/A.15.11:4.3)).
 

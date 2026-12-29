@@ -6,12 +6,12 @@ section_id: "C.2.3:4"
 section_title: "Solution - Assess the required properties of expression"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__005_solution-assess-the-required-properties-of-expression.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:4 — Solution - Assess the required properties of expression"
-line_start: 60027
-line_end: 60088
+line_start: 60127
+line_end: 60190
 dependencies:
   - "A.16"
   - "A.18"
@@ -86,6 +86,8 @@ Make the required expression conditions recoverable in normative content. Ordina
 3. Inspect the expression. State which needed properties it provides and where interpretation, an operation or an inference remains unspecified. Keep a proposed derivation separate from the result of checking it.
 4. Test the receiving condition. A sufficient expression ends this inquiry. Otherwise find two readings the recipient must treat differently, or locate the first operation the recipient cannot carry out. Can we obtain an expression that already serves? If we need to change it, express the distinction or supply the missing operation. Use C.19.2 when a formal apparatus needs choosing or configuring. Where the available operations leave a gap, [work back from the effect required at that step](https://fpf.tools/C.39.INV:4.1).
 5. After the change, repeat the affected use, including any connecting inference. Preserve unchanged scope and support assessments unless their own grounds changed. If the repaired expression reveals a different claim or assumption, assess that change explicitly rather than calling it a purely notational improvement.
+
+**What can you still work out after putting the formula into words?** Start from the work that led to the formula. If you have only the formula, take the question you now need to answer, or [start with the quantities and their allowed ranges](https://fpf.tools/B.5.TU:4.1). Could the reader now obtain its inputs and make the same choices? Could they construct an answer where the formula tests one? [Follow the argument in both directions](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). A change in how people devise methods can occur even when the model and notation stay the same.
 
 **Can the next developer change the method?** Start with a change the developer may have to make. Which old decision could become wrong? Before showing how to fix it, see what alerts the developer and what they try (FPF.Reference §16.8.4).
 

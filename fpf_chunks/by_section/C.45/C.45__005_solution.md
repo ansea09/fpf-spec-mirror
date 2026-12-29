@@ -6,12 +6,12 @@ section_id: "C.45:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:4 — Solution"
-line_start: 111571
-line_end: 111744
+line_start: 111782
+line_end: 111961
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -70,6 +70,12 @@ For several participants, require the same prescribed response or the same set o
 #### C.45:4.3 - Go forward again without the designer's knowledge
 
 Try the reading that makes most sense given the agent's preparation. Try other plausible readings where they lead to different work. What question would the agent think they had answered? When would they stop? Distinguish an observed move from one you predict. When any suitable course will do, look for the first point where the agent loses **all** of them. A departure from your preferred solution need not be a loss. Have you promised them a choice later? Which step, if any, would first cost them **one** of the options you promised to leave open?
+
+**What else did I just ask for?** On paper, try leaving out one contribution at a time, then several together. Which omissions would the terms allow? Try using what remains. What work would still fall to you or someone else? Now suppose the result is excellent. Keep it fixed. Imagine a helpful recipient including one more object, person or occasion, or acting on a recommendation as well as delivering it. Which acts does the request invite? Which are authorised? Where approval is required, make clear what must wait for it, how to ask and what to do if no answer arrives in time.
+
+Even where those readings agree, follow the work through to its effects. At each act that matters, compare what the request, any standing instructions and examples call for and why. What would any tools actually do? Can you meet all those demands together? A request for a corrected copy of a register might come with an example that ends by saving over the original. Providing the original for reading only can rule out that last act. Correct the conflicting advice where you have authority. Otherwise take the conflict to whoever can settle it. If no decision comes in time, deliver any useful part you can supply within your authority and say what still awaits a decision.
+
+Consider [each permission separately and the combinations people could use](https://fpf.tools/F.19:4.3.1). Suppose a colleague can decide separately for each of two columns whether to convert it from metres to centimetres before comparing the numbers in each row. Converting both or neither keeps their numerical order in exact arithmetic. Converting one alone can reverse it. Require a common unit at comparison or compare quantities with their units. If a particular step seems indispensable, vary the circumstances that suggested it. Could the recipient meet the demand another way? Leave that choice open where you can. Keep any step that is itself owed.
 
 **What would suggest seeking the evidence?** Separate the cue to consult from the grounds obtained by consulting. Does the proposed cue depend on a finding the agent could obtain only by doing the very work it should prompt? An early sign may warrant getting ready to act but give no warrant yet for acting ([§5.1](https://fpf.tools/C.45:5.1)).
 

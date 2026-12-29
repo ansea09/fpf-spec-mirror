@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.SD.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
-line_start: 57568
-line_end: 57773
+line_start: 57668
+line_end: 57873
 dependencies:
   - "A.3.1"
   - "B.5.RA"

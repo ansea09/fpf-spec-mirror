@@ -6,12 +6,12 @@ section_id: "E.16:4"
 section_title: "Solution — Rule‑of‑Constraints (RoC) for Autonomy"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__005_solution-rule-of-constraints-roc-for-autonomy.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:4 — Solution — Rule‑of‑Constraints (RoC) for Autonomy"
-line_start: 130749
-line_end: 130910
+line_start: 130980
+line_end: 131141
 dependencies:
   - "A.10"
   - "A.13"
@@ -53,7 +53,7 @@ keywords:
 
 This RoC **applies whenever** wording about a local system-role kind, Method, or Service claims that a System may perform Work involving unsupervised decision or actuation.
 
-**How much can be left to the performer?** Start with the decisions the performer must be free to make. Before granting that freedom, [follow a proposed choice into its consequences and back](https://fpf.tools/C.43:4.1.1). What could the performer commit before anyone else notices? Include the delay until an authorised intervention would take effect and any work it could no longer stop. Combine the consequences of choices that different performers can make together.
+**How much can be left to the performer?** Start with the decisions the performer needs to make. If you are still choosing them, try giving the performer fixed instructions for the proposed task. Vary what could happen before the work is due. Where would the instructions fail? Who could recognise the need to act differently in time? Try leaving that choice to an eligible performer or reserving it for prior approval. [Check who can authorise, limit or withdraw that freedom and when the change could take effect](https://fpf.tools/A.21.AU:4.1). Before granting that freedom, [follow a proposed choice into its consequences and back](https://fpf.tools/C.43:4.1.1). What could the performer commit before anyone else notices? Include the delay until an authorised intervention would take effect and any work it could no longer stop. Combine the consequences of choices that different performers can make together.
 
 For a shared spending limit, subtract expenditure and outstanding unavoidable charges from the limit, counting each once. How much more could all holders commit between the last reliable observation and an effective stop? Each unit of time can add at most the upper bound on their combined rate of continuous commitments. Multiply that rate by the longest possible interval, including the wait for the next observation. Add an upper bound on the sum of separate one-time commitments over that interval. Set the intervention point early enough to leave that much room. A conservative bound that exceeds the room available calls for a tighter analysis or a different arrangement. An attainable overrun rules out that guarantee.
 

@@ -6,12 +6,12 @@ section_id: "C.32.MWA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 90537
-line_end: 90551
+line_start: 90651
+line_end: 90665
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -41,7 +41,7 @@ keywords:
 | --- | --- | --- |
 | **Copy the source stack** | Printed order can be chapter order, explanation order, Method order, Work order, subject grouping, or nothing architectural. | Name the subject and recover each relation before retaining a structure. |
 | **Fictitious representative Work** | Proposed Method use acquires false evidence and false actuality. | Use an intended-use case, `WorkPlan`, or other prospective account; state realization and later-test conditions. |
-| **One view set for every practice** | A convenient template becomes a universal ontology and imports irrelevant work. | Always keep the identity-and-relation check; add other structures only when they change the decision. |
+| **One view set for every practice** | A convenient template becomes a universal ontology and imports irrelevant work. | Keep the identity and relation checks. Could the same account fit different ways of supplying or using a contribution (§§4.1, 4.3.1)? Add a structure when the distinction matters to the requested finding, its grounds or what someone can do. |
 | **Synonyms as alternatives** | Several names hide one unchanged organization and create false diversity. | State what decision, relation, or unlike-case result differs; merge candidates that differ only by labels. |
 | **Local win, invisible burden** | The apparent improvement exports cost, delay, evidence, control, or residual to another structure. | Name the receiving scope and compare the moved burden with the claimed gain. |
 | **Product comparison everywhere** | A guidance-product decision is imposed on an unrelated architecture question. | Compare product boundaries when what practitioners can obtain or maintain depends on those boundaries. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.DC.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
-line_start: 106019
-line_end: 106273
+line_start: 106230
+line_end: 106484
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -86,7 +86,7 @@ Work back from a required action to what the performer must be able to distingui
 * **Can we move the decision?** Find where the necessary information, competence and authority could meet in time. Move the information to the decision, move the decision where permitted, or supply the missing capability there. When moving work to a provider, recover what the recipient must tell them and how the recipient would handle a delay, refusal or wrong answer.
 * **Can we remove the dependence?** Take the situations that look alike to the performer at the time of choice. For each, list the actions that would work. Which actions remain in every list? If none do, could an earlier change make one action work throughout, or let the performer distinguish enough to choose ([C.43 §4.2](https://fpf.tools/C.43:4.2))? Check that the change still serves everyone owed a result. For successive decisions, keep a common way to continue wherever the person making the next decision cannot tell which earlier choice was made. If none works, reconsider the earlier choices and what will be known by then.
 
-**All our ways still work. What else could we devise?** Find a condition on which they all rely. Trace it back through the preparations that made it seem automatic ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1)). Vary who will do the work or what they can obtain. Keep the intended use fixed. Where would even the last remaining way break down? If different ways would work but the choice comes too soon, what could the performer learn in time, or what common start would leave those ways open?
+**All our ways still work. What else could we devise?** For each way, ask what each step requires. What preparations made any of those conditions seem automatic ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1))? Vary who will do the work or what they can obtain. Keep the intended use fixed. Could one change defeat them all? If each way would fail under a different condition, could those conditions arise together? If so, where would the last remaining way break down? If different ways would work but the choice comes too soon, what could the performer learn in time, or what common start would leave those ways open?
 
 Keep the obstacle and challenge the premise that makes it decisive ([B.5.QD.CF §4.3](https://fpf.tools/B.5.QD.CF:4.3)). What effect does the next operation need from that condition? Look for another source or another operation that can use what remains ([C.39.INV §4.3](https://fpf.tools/C.39.INV:4.3)). If the available moves all preserve the obstacle, try changing what you work on ([C.39.PAR §4.2](https://fpf.tools/C.39.PAR:4.2)). Test the new way against the old ones both where the condition holds and where it fails. Would the difference change what we should keep or develop? A useful change can also make [another task attainable](https://fpf.tools/C.40.NP:4.2).
 

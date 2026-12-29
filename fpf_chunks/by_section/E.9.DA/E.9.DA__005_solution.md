@@ -6,12 +6,12 @@ section_id: "E.9.DA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9.DA/E.9.DA__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.9.DA — Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)"
   - "E.9.DA:4 — Solution"
-line_start: 122154
-line_end: 122453
+line_start: 122383
+line_end: 122682
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -321,7 +321,7 @@ E.9.DA finding:
 
 Use this row when the finding must be reusable in a structured form. In an ordinary bounded review, you may put the same precise diagnosis and repair direction in the handoff or repaired text. Labels such as `weak DRR`, `needs more evidence`, or `architecture unclear` leave the repair unspecified in either form. Record each independently repairable defect once and identify all affected coordinates or statuses, preserving their distinct values and rationales.
 
-When `E.22`, `E.23`, absorption, or exceptional-improvement framing requests improvement, below-floor claims support finding rows and subsequent repair. Use a proposal row for an above-floor change only when it offers a substantive, non-dominated improvement within the declared authoring use. It might settle the answer more decisively, change the adopted source payload, assign a selected-locus obligation, decide an architecture split or merge, close a rejected alternative, specify a first drafting action or regression case, or remove or relocate apparatus that would otherwise enter the pattern prose.
+When `E.22`, `E.23`, absorption, or exceptional-improvement framing requests improvement, below-floor claims support finding rows and subsequent repair. To look for a change, try drafting from the decision under a condition you varied in §4. Where the author would have to guess, try supplying the missing ground or stating who can settle the question. Compare the resulting drafts with what the record already supports. Use a proposal row for an above-floor change only when it offers a substantive, non-dominated improvement within the declared authoring use. It might settle the answer more decisively, change the adopted source payload, assign a selected-locus obligation, decide an architecture split or merge, close a rejected alternative, specify a first drafting action or regression case, or remove or relocate apparatus that would otherwise enter the pattern prose.
 
-A value below `5` is not in itself a defect. Stopping at `4` requires loci showing why a further change to decision content is dominated, unavailable, or outside scope.
+A value below `5` is not in itself a defect. When further improvement is requested and you stop at `4`, point to the passages you tested and explain why none of the changes considered is worth making within the stated limits (E.22 §4.3).
 

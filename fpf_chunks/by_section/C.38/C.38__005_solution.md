@@ -6,12 +6,12 @@ section_id: "C.38:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:4 — Solution"
-line_start: 95666
-line_end: 95738
+line_start: 95780
+line_end: 95852
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -39,9 +39,9 @@ Apply the same receiving conditions to each proposed way. Continuing the present
 
 1. **Fix the result of the commission.** Name the receiver, intended use, horizon and acceptance conditions. Identify who can commit to a way when that authority affects feasibility or a commitment is due. Separate unlike ends. If the commission requires both delivery now and the receiving team’s ability to do a later job under changed conditions, keep both in every way. State what will count as an acceptable delivery and, separately, what the team must decide or perform on the later job and what help it may use.
 2. **Find what is already available and what is missing.** Use earlier work when its conditions still apply. Prior independent performance can establish the team’s capability if it covers the change in question. When the team must exercise independent judgement, establish which choices the brief, tools or helper already supply and examine the choices the team makes on its own. If the order calls for constructing a rule for a class of jobs, examine an earlier work product or give a task that leaves the consequential choices open. Check how the team justified the rule and where it applies. When the order calls for applying an approved rule, give the team that rule. A supplier’s accepted delivery establishes the delivery. Credit the team with decisions evidenced by its own work. Seek a missing or unqualified result from another practice through `A.15.9`.
-3. **Construct whole alternatives.** Work back from each acceptance condition to the last contribution that could secure it. Follow each proposal forward. Where do these two accounts meet? What must someone still supply between them?
+3. **Construct whole alternatives.** Work back from each acceptance condition to the last contribution that could secure it. If you need a first proposal, start with what the people and systems identified in step 2 can supply. Which output could meet a condition or let someone else meet it? Follow each proposal forward. Where do these two accounts meet? What must someone still supply between them?
 
-    **Move the handover.** Take a step that one proposal leaves to the receiver. Find what the receiver must have to do it, including the authority to decide, and what another participant could supply before it. Can the receiver take over there? Now put the step on the other side. Could the provider perform it and deliver what the receiver needs *after* it? If the deciding fact first becomes available locally, try passing the provider’s means of deciding or arranging a timely consultation. Keep the decision local when the terms require it.
+    **Move the handover.** Take a step that a proposal assigns to the receiver or the provider. Find what the receiver must have to do it, including the authority to decide, and what another participant could supply before it. Can the receiver take over there? Now put the step on the other side. Could the provider perform it and deliver what the receiver needs *after* it? If the deciding fact first becomes available locally, try passing the provider’s means of deciding or arranging a timely consultation. Keep the decision local when the terms require it.
 
     **Combine the proposals.** At a handover, try the preparation from one with the continuation from another. For a guarantee, check every result the preparation may deliver, with the conversion, evidence and permission the continuation needs. Can the receiver tell which continuation to use in time? For results they cannot distinguish, [find one response covering them together](https://fpf.tools/C.37:4.1). Include how a failure will be noticed and handled. If losses are allowed, assess them on the agreed basis. If the common obstacle is an operation nobody can yet supply, [work from the available means and the needed change](https://fpf.tools/C.39.INV:4.3).
 

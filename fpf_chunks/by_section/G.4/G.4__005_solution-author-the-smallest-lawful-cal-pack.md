@@ -6,12 +6,12 @@ section_id: "G.4:4"
 section_title: "Solution — author the smallest lawful CAL pack"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__005_solution-author-the-smallest-lawful-cal-pack.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:4 — Solution — author the smallest lawful CAL pack"
-line_start: 155920
-line_end: 156184
+line_start: 156157
+line_end: 156421
 dependencies:
   - "A.10"
   - "A.13"
@@ -67,7 +67,7 @@ Complete these actions in order. Extend a step only when the task needs the addi
 
    **If you must construct the criterion**, derive the permissible combinations of outcomes for each obligation ([A.19.ECS §4.2, step 9](https://fpf.tools/A.19.ECS:4.2)). Which alternatives must remain available to the recipient? If one will suffice, can the recipient tell in time which to use, or make a choice that works throughout the cases still possible? Keep combinations that meet all simultaneous obligations. Where obligations concern the same subject, occasion or resource, use that same one throughout. Check that the readings determine the answer.
 
-   **Will one upper limit do?** For readings with a justified total order, apply the lower-limit test in A.19.ECS §4.2, step 9 with the order reversed. A rejected reading at or below an accepted one rules out an upper limit. For a finite list with both outcomes established and no undecided cases, the highest acceptance gives an inclusive limit if all rejections lie above it. On a real interval locate the boundary and check whether the boundary itself is accepted. With unordered categories, state the admissible categories directly.
+   **Will one upper limit do?** For readings with a justified total order, apply the lower-limit test in A.19.ECS §4.2, step 9 with the order reversed. A rejected reading at or below an accepted one rules out an upper limit. For a finite list with both outcomes established and no undecided cases, the highest acceptance gives an inclusive limit if all rejections lie above it. If all attainable readings pass or all fail, state that result directly. On a real interval with both outcomes, express the combined requirement in terms of the reading. For inequalities, solve them together for the allowed readings. Try the least upper bound of the accepted values. Show that every attainable reading below it passes and every one above it fails. If equality is attainable, check it against the requirement to decide whether to include it. With unordered categories, state the admissible categories directly.
 2. **C2 — Declare one typed operator.** Give it a stable id, CHR-typed signature, preconditions, postconditions, result kind, and a reference to the failure rule in this card or a shared policy. The card declares the operation under `A.6.1`. Evidence for an application comes from its execution (§4.4a).
 3. **C3 — Declare one acceptance clause.** Name the exact Characteristic and the A.6.1 argument declaration for the relevant C.16 measurement result or scheme classification (§4.2). Declare the predicate or threshold, `ClaimScope`, any evaluation window required by the predicate or receiving use, any separate qualification window that limits use, unknown handling, and the stated stop, degrade, or abstain behavior. Keep the exact current result episteme for the later application. If the clause claims statistical risk or coverage control, also name the loss, target, calibration population and window, sampling or exchangeability assumptions, declared treatment of shift, and the exact policy that states the guarantee.
 4. **C4 — Compose only a legal flow.** Cite the operators and gating clauses. Preserve each operator’s declared result. For an admitted CPM comparison this is its relation-token set. When the flow uses a selector, preserve its declared outcome. A declared DAG describes a possible composition. Evidence of execution establishes which work ran.

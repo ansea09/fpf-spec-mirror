@@ -6,12 +6,12 @@ section_id: "C.40.OP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:7 — Conformance Checklist"
-line_start: 106721
-line_end: 106735
+line_start: 106932
+line_end: 106946
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

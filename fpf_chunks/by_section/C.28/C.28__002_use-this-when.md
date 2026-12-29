@@ -6,12 +6,12 @@ section_id: "C.28:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__002_use-this-when.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:0 — Use This When"
-line_start: 76538
-line_end: 76608
+line_start: 76652
+line_end: 76722
 dependencies:
   - "A.10"
   - "A.15"
@@ -81,7 +81,7 @@ Assessing the evidence may finish a review. An explanation also needs a mechanis
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. Which difference in the explanations would matter to the recipient? What observation or argument would settle it (§5.1)?
+**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. To find another explanation, follow the cases from before the first possible difference to the outcomes recorded. Could a change in which cases were included or how the outcome was measured account for the comparison (§4.3)? Which difference in the explanations would matter to the recipient? What observation or argument would settle it (§5.1)?
 
 That answer can stand alone. For separate references use:
 

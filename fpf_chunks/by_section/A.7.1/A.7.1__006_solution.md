@@ -6,12 +6,12 @@ section_id: "A.7.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:4 — Solution"
-line_start: 30334
-line_end: 30401
+line_start: 30413
+line_end: 30480
 dependencies:
   - "A.11"
   - "A.7"
@@ -50,7 +50,7 @@ Name five things in ordinary domain language:
 1. the affected engineering result and its required guarantee;
 2. the smallest claim whose current reading fails or is disputed;
 3. the observed consequence failure, subject-pattern invariant, or grounded counterexample;
-4. at least one candidate correction or a request to recover one; and
+4. at least one candidate correction or a request to recover one (§4.4, step 1); and
 5. any action that must remain blocked until the distinction is settled, with the rule or consequence that requires that stop.
 
 One defeated reading is enough. Recovering or constructing an alternative can be part of the work.
@@ -66,7 +66,7 @@ The four loci are a named diagnostic set; they are not a mandatory sequence.
 
 #### A.7.1:4.4 - Perform only consequence-changing ontology work
 
-1. Start with a difference that could affect the result. Which of the four inquiries can resolve it?
+1. Start with a difference that could affect the result. To find one, trace the disputed inference back to the facts or relations it uses. Which cases does that step treat alike where the requirement distinguishes them? Where does it rule out a permitted case? Try adding the missing condition or removing the unwarranted restriction. Check the result against the failure and the cases the rule must still admit. If the grounds are missing, ask whoever applies the rule what would warrant that step. Which of the four inquiries can resolve the difference?
 2. Perform the required domain inquiry, wording repair, typing, evidence assessment or construction analysis.
 3. Cite `A.7.CP` claim IDs when their contents are load-bearing. Use `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs to recover the Work, receiving result, posture, scope, or interval of that reliance. Do not traverse the compact by default.
 4. Preserve direct evidence, currentness, source-use, kind-admission, and subject-construction patterns.

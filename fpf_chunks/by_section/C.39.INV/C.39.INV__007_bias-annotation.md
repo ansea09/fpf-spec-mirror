@@ -6,12 +6,12 @@ section_id: "C.39.INV:6"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__007_bias-annotation.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:6 — Bias‑Annotation"
-line_start: 97670
-line_end: 97675
+line_start: 97794
+line_end: 97799
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

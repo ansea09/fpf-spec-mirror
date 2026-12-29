@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
-line_start: 109626
-line_end: 110532
+line_start: 109837
+line_end: 110743
 dependencies:
   - "A.12"
   - "C.11"
@@ -37,7 +37,7 @@ Use this when you have to **control a process while it keeps changing**. What ca
 
 A forecast can be accurate and leave no time to act. A local correction can use the capacity needed for the next commitment. Even when you can explain the response so far, the next change of reference may defeat the regulator.
 
-**First useful move.** Find the first deviation that could defeat the plan. When would a correction still work? Put the next effective change of plan beside that time. If it would come too late, what could the controller already in place do? Follow that action through to the next choice. Did the correction use up a reserve, change the estimate or make a planned move impossible? Use the answer before issuing the next command.
+**First useful move.** Under the commands already in force, where could the process depart from the plan, exceed a limit or use up a reserve? Work back from each threat. How soon could we lose the means or the time to correct it (§§4.1.5, 4.5)? Could the next change of plan take effect in time? If not, what could the controller already in place do? Follow that action through to the next choice. Did the correction use up a reserve, change the estimate or make a planned move impossible? Use the answer before issuing the next command.
 
 If there is time for one decision, work out what to do with what you can know by then (§4.2). If several decisions have to run at different rates, work out what each can leave to the others (§4.1.5). Check what you can guarantee. If the decision permits risk, compare the consequences and their chances (§§4.4, 5.1).
 

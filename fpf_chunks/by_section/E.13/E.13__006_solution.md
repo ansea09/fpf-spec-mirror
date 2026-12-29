@@ -6,12 +6,12 @@ section_id: "E.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:4 — Solution"
-line_start: 129815
-line_end: 129921
+line_start: 130044
+line_end: 130152
 dependencies:
   - "A.10"
   - "A.21"
@@ -86,6 +86,8 @@ A proxy can be harmless as an orientation cue and dangerous as a target. State h
 #### E.13:4.3 - Ask What Got Worse
 
 Whenever a proxy improves under optimization pressure, ask what became worse or more fragile.
+
+**What could the measure miss?** Follow the work from the need it serves to the outcome and then into the figures. Who could be turned away before counting starts? What burden could pass to someone else or show up later? Could the reading be the same with and without that loss? Where could someone tell the difference, using evidence they may obtain? Check whether a person or system authorised to respond could learn of it while a response would still help.
 
 Check at least usability, affordability, safety or harm boundary, maintainability, domain fit, source preservation, decision quality, learning, and neighboring-pattern fit when they are live in the case.
 

@@ -6,12 +6,12 @@ section_id: "C.36.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.P/C.36.P__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action"
   - "C.36.P:4 — Solution"
-line_start: 112160
-line_end: 112199
+line_start: 112379
+line_end: 112418
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -58,7 +58,7 @@ keywords:
 
 ### C.36.P:4 - Solution
 
-What does the expression mean for the question or decision at hand? Write it so that a colleague can tell what observation or rule would settle it. Saying that a method was “adopted” might report an authorized decision to begin using it, a first use by named practitioners or continued use across a set of teams. Name the one meant here. If the record supports a narrower assertion, state what it permits someone to conclude or do. Qualifying the words identifies the claim to examine. Use C.36 or the governing discipline to establish whether it holds.
+What does the expression mean for the question or decision at hand? Write it so that a colleague can tell what observation or rule would settle it. Saying that a method was “adopted” might report an authorized decision to begin using it, a first use by named practitioners or continued use across a set of teams. Look at what the author describes, compares or counts. Try naming each plausible object, event or relation in place of the expression. For a case the readings treat differently, check how the source describes it or ask the author what would count. State the supported meaning or leave the alternatives open (§0.3). If the record supports a narrower assertion, state what it permits someone to conclude or do. Qualifying the words identifies the claim to examine. Use C.36 or the governing discipline to establish whether it holds.
 
 Before these cultural routes, send unresolved generic development or evolution wording to `E.10.DEV`. Return here only when its repaired claim has a cultural-evolution subject and a cultural wording question remains; preserve its ordinary non-use, missing-information result, non-cultural population or lineage architecture gap, and one-pass stop otherwise.
 

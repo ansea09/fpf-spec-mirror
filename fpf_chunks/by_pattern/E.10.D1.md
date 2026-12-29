@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.D1.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
-line_start: 126050
-line_end: 126227
+line_start: 126279
+line_end: 126456
 dependencies:
   - "A.1.1"
   - "A.2.6"
@@ -87,7 +87,7 @@ The result is the repaired statement. Create a separate record only when a named
 | Source-local meaning | An adequate current `F.0.1` result: the source, edition, expression, passage and plain meaning. Add an exact F.17 `SchemeSenseCell <ReferenceScheme, LocalExpression, LocalSenseClaim>` only when a named reuse, claim, receiver or relation needs its address; state a `LocalSenseBasisRelation` only when that support relation is current and obtains. | Reuse the adequate result. If the source-local meaning remains unclear, apply `F.0.1`, rewrite the sentence, and return to the subject question. Open `F.1` only when source selection is live, `F.9` only when the receiving claim needs a relation between exact local senses with different interpretation bases, and `F.0.2` only when several source ontologies must be compared for the receiving claim. |
 | DDD or model-use boundary | The direct A.1.1 `ModelApplicabilityRelation`, assigned-Work `ModelUseRelation`, or `ModelExpressionCoherenceRelation`. Select one `BoundedModelUseStructure` only when the organization of several such facts changes the engineering decision. | Stop at the direct relation when it answers the question. Select the wider structure only under A.1.1 and A.22. |
 | Claim applicability or comparison boundary | The claim, its applicability conditions, and the comparison basis or direct relation needed by the receiving use. When a receiving rule requires A.2.6 scope membership, identify its U.ClaimScope, admitted U.ContextSlice values and membership result; recover scheme and temporal qualifications where they change that use. | State the sufficient conditions and grounds directly, or apply the required scope-membership guard. |
-| Working situation, project use, or reader use | The named situation; intended reader; use; decision; non-use boundary; and the participants, Work, and claims whose change would alter that use or decision. `Problem frame` remains a readable pattern heading rather than a formal Context value. | Write the situation and use directly. Introduce a formal value only when a named later use needs its identity. |
+| Working situation, project use, or reader use | What must the reader explain, decide or do in this situation? At the step in question, what does the person or system acting need? Trace it back through the work that supplies it. Who could provide it in time? For past work, what was actually available then? Try varying the participants, their work and the claims they use. Which differences change the answer or limit where it applies? `Problem frame` remains a readable pattern heading rather than a formal Context value. | Write the situation and use directly. Introduce a formal value only when a named later use needs its identity. |
 | Design-time or run-time wording | The design artifact, plan, description, or model edition, or the performed Work, world-side occurrence, or state on which the sentence relies. | Keep design-time descriptions and plans separate from run-time holons, states, relations, and Work. Apply the pattern for the recovered object; the labels *design* and *run* create no shared Context or time-tag object. |
 | Architecture relation or claim | The described holon, actual subject relations, selected `U.Structure`, and an obtaining `ArchitectureRelation` only when the C.30 predicate holds. Otherwise recover an `ArchitectureClaim` whose content says that the relation does not obtain, remains unresolved, or concerns a candidate or expected structure. | Apply `C.30`. State the actual relation and selected structure when they obtain. If the described holon, selected structure, architecture concern, or actual-versus-candidate distinction is still missing, stop with C.30's `concernCueOnly` or `problemCardReady` result. |
 | Viewpoint or view | For a standpoint governing future descriptions, recover the viewpoint, the subject and the rules it fixes. For a claim that a particular description is a `U.View`, identify that episteme E and the viewpoint edition P whose rules apply. | Use E.17.0:4.8 to select a viewpoint or :4.6 to develop one. For a view claim, test E against P and return the supported positive, negative or unresolved judgment. Add occurrence, warrant, organization or publication detail when the receiving use needs it. |

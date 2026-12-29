@@ -6,12 +6,12 @@ section_id: "A.19.CN:10"
 section_title: "Didactic quick cards (one‑liners teams reuse)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__011_didactic-quick-cards-one-liners-teams-reuse.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:10 — Didactic quick cards (one‑liners teams reuse)"
-line_start: 42205
-line_end: 42217
+line_start: 42284
+line_end: 42296
 dependencies:
   - "A.10"
   - "A.19"
@@ -48,6 +48,6 @@ keywords:
 6. **When independence is required, check who made the basis.** A later role assignment does not remove self-certification; a sufficient uncertified comparison remains possible when no independent certification is required.
 7. **Ground each chart value.** Name the reference state and coordinate patch. For measured values, cite the applicable measurement method and protocol; for evaluated or otherwise ascribed values, cite their rule and basis.
 8. **Make deprecation recoverable.** A maintained edition identifies its retirement conditions and any supported successor relation.
-9. **Keep the characteristics needed by the use.** Omit irrelevant coordinates; retain every distinction that changes the comparison.
+9. **Keep the characteristics needed by the use.** Start from the inputs the comparison rule uses. Could two admissible profiles agree on the coordinates you would keep yet yield different results or require different grounds? Omit irrelevant coordinates. Keep the distinctions the comparison needs or a way to recover them in time (§§4.1, 13).
 10. **Identify the normalization used.** Cite its method and instance under A.19.UNM; ordinary mathematical mapping language alone identifies neither.
 

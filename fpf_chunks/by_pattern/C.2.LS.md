@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.LS.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
-line_start: 60333
-line_end: 60578
+line_start: 60435
+line_end: 60680
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -213,7 +213,7 @@ A diagnostic meeting needs the explicit question and contrasts supplied at AE4. 
 When publishing a language-state facet profile:
 
 1. identify the decision or operation for which the recipient will use the profile;
-2. choose the facet readings and any conditions that could change that result, and cite the assessments that supply them;
+2. work back from that decision or operation to the facet readings and conditions it requires. With the recipient’s other information fixed, could two cases agree on what you propose to publish yet call for different conclusions, actions or justifications? If so, recover the missing distinction (§4.3). Cite the assessments that supply the readings and conditions you use;
 3. state or cite any threshold the recipient must apply or needs to check the finding or decision;
 4. when a label such as "mature", "raw", or "ready" carries an operational claim, make the relevant facet readings and conditions visible.
 

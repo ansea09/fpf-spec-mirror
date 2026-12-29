@@ -6,12 +6,12 @@ section_id: "A.19:0"
 section_title: "First use: declare a space and one predicate"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__002_first-use-declare-a-space-and-one-predicate.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:0 — First use: declare a space and one predicate"
-line_start: 40155
-line_end: 40185
+line_start: 40234
+line_end: 40264
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ keywords:
 
 ### A.19:0 - First use: declare a space and one predicate
 
-Begin with the conclusion or action for which someone needs the space. Identify its subject and the conditions under which that conclusion could change. When the question concerns a whole, a part, or their interaction, decide which of those subjects each proposed Characteristic describes. A total can answer a question about the whole while leaving the distribution among its parts undetermined. If the question relates several kinds of holon, choose the relevant span of parts and wholes for each kind. Decide what the model at each scale must distinguish. To explain a relation between scales or a joint result, identify what connects the models and which conditions must hold across them. A model of each part can suffice for a local decision while omitting a condition on their joint operation.
+Begin with the conclusion or action for which someone needs the space. Identify the subject. Which facts does the rule or argument for that conclusion or action depend on? If the grounds are unclear, ask a practitioner to show how they would reach the conclusion or choose the action in the work at hand. For a joint result, trace the required contributions, transfers and shared constraints in the design or the work (C.39.SA §4). Try changing what the conditions of use leave open. Which differences could change the answer or its grounds? Propose characteristics that would reveal them (A.17). When the question concerns a whole, a part, or their interaction, decide which of those subjects each proposed Characteristic describes. A total can answer a question about the whole while leaving the distribution among its parts undetermined. If the question relates several kinds of holon, choose the relevant span of parts and wholes for each kind. Decide what the model at each scale must distinguish. To explain a relation between scales or a joint result, identify what connects the models and which conditions must hold across them. A model of each part can suffice for a local decision while omitting a condition on their joint operation.
 
 **First move.** For each proposed slot, ask what distinction it retains. Could two configurations that the subject and its operating conditions permit have the same retained coordinates yet require different conclusions or different grounds? If so, identify the missing distinction or relation and revise the space or the claimed use. An applicable rule can also establish directly that the retained coordinates suffice. Specify each chosen Characteristic, its subject or input roles, its Scale and admissible values. Shared constraints can make combinations of individually admissible values unreachable. Add order, topology, distance, a map or a reusable predicate when the use calls for it.
 

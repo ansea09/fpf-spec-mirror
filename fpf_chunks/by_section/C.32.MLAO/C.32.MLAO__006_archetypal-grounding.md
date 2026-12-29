@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:5 — Archetypal Grounding"
-line_start: 90222
-line_end: 90248
+line_start: 90336
+line_end: 90362
 dependencies:
   - "A.10"
   - "A.19.CPM"

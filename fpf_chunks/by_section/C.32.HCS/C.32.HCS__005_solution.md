@@ -6,12 +6,12 @@ section_id: "C.32.HCS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.HCS/C.32.HCS__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
   - "C.32.HCS:4 — Solution"
-line_start: 88860
-line_end: 88915
+line_start: 88974
+line_end: 89029
 dependencies:
   - "A.19"
   - "C.11"
@@ -45,7 +45,7 @@ Identify the entity whose organization might affect the result. Use the starter 
 Build or use a starter pack in this order:
 
 1. Name the admitted holon family or recovered architecture-bearing family. If the source label is method, role, practice, culture, tradition, style, or evidence practice, recover the bearer before choosing heads. A Method admitted by A.3.1 is itself a non-agentive holon; its description, a Work occurrence under A.15.1, and the performing System remain separate. When the label is only a description-side family, name the source-bearing episteme or publication context. Record only the recovery patterns used.
-2. For a single project, propose characteristics from the work the recipient needs and the relation that could change it. To recommend a question across a family, establish the conditions under which it helps, using a common requirement or evidence covering the intended projects. A locally useful characteristic can remain a candidate for wider use.
+2. For a single project, follow a task the recipient needs to perform. Who or what supplies each required contribution (C.30 §4.5)? Try varying a connection or a shared limit. What property of the arrangement could explain a resulting difference in the work? Propose it as a characteristic. To recommend a question across a family, establish the conditions under which it helps, using a common requirement or evidence covering the intended projects. A locally useful characteristic can remain a candidate for wider use.
 3. For each head, name the likely bearer or selected structure.
 4. Record likely C.25 Q-Bundle boundaries when a head is usually composite.
 5. State the first project question. Which design choice could the answer change? Use that to decide whether to carry the head to `C.32.ACS`.

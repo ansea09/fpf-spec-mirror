@@ -6,12 +6,12 @@ section_id: "C.41:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:4 — Solution"
-line_start: 108186
-line_end: 108237
+line_start: 108397
+line_end: 108448
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.41:4 - Solution
 
-What decision about the result needs an answer? Recover intended use, acceptance terms and who owes what. Keep the questions that matter. A single observation may answer several.
+What must someone establish, explain or decide about the result? Recover intended use, acceptance terms and who owes what. Keep the questions that matter. A single observation may answer several.
 
 #### C.41:4.1 - Recover the work and the consequential difference
 
@@ -45,7 +45,7 @@ Why does this characteristic matter? When the procedure affects the conclusion, 
 
 **How can we obtain the questions?** Use the least costly source that can supply the missing distinction. For a specified obligation, extract its terms. For a recurrent failure, ask a practitioner where even work meeting those terms can fail. If coverage is uncertain, [construct a revealing contrast](https://fpf.tools/C.40:4.6) or ask a generator for one. What could we omit while keeping every current answer favourable? If the procedure repairs that omission, when might the repair be unavailable? Follow the effect into use. Judge proposed questions against that use, including which answers to expect on each side of the contrast. [Challenge doubtful criteria](https://fpf.tools/C.41.QC:4.2). Count the effort of judging and combining suggestions. Stop generating them when another round is unlikely to change the work enough to warrant that effort.
 
-To compare two lists, find what would pass one and fail the other. Which decision is warranted? Even where they admit the same work, compare what they prompt and the effort to use them. Split a question when the answers call for different actions that a single reply would conceal. Combine questions when one reply still gives each user the grounds for the required decision and saves enough work. If only the observation is shared, keep the separate questions and use the observation for both.
+To compare two lists, look for a difference in what they ask or count as a pass. Could the work pass one list and fail the other? Which judgement is warranted? Even where they admit the same work, compare what they prompt and the effort to use them. Split a question when one reply would conceal which findings to report, which grounds support them or who needs to do what. Combine questions when one reply preserves what each user needs and saves enough work. Keep any separate checks still required. If only the observation is shared, keep the separate questions and use the observation for both.
 
 **Will asking change the result?** A checklist can specify what must pass, help someone pass or serve both purposes. Would the performer notice a need only because you asked? To prevent an omission, [ask in time to act](https://fpf.tools/C.41.OF:4.1). To judge independent recognition, [design the test](https://fpf.tools/C.39.RQ:4.1.1) from what the performer will see before choosing. Even the occasion can give a clue. To keep both opportunities, who could see the question early and still let the performer try first? Work back from when the correction must take effect. Would finishing at the deadline count? Can the attempt and any delay in detecting the omission still leave time to intervene? If the two purposes cannot be met together, protect the work and arrange another occasion to judge recognition (§5.1).
 

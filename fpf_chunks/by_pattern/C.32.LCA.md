@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.LCA.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
-line_start: 87573
-line_end: 88253
+line_start: 87687
+line_end: 88367
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -642,7 +642,7 @@ The reader can change the relation that prevents a result: the available informa
 
 The method makes the price of separation visible. Layers can reduce immediate computation or authorization demand while adding models, interfaces and coordination. Delegation can remove waiting while adding qualification, communication and exposure. A simpler arrangement can be preferable.
 
-Construction itself has a cost. Stop with sufficient grounds for the receiving decision; pursue additional modeling or evidence when a plausible result can change that decision or when a binding obligation requires it.
+Construction itself has a cost. Stop when the finding or choice has sufficient grounds and any separate obligations have been met. If in doubt, vary an uncertain condition. Could the preferred arrangement, its feasibility or the grounds for relying on it change? Weigh what further work could settle in time against its cost and delay (C.11.DUA).
 
 ### C.32.LCA:10 - Architectural Rationale
 

@@ -6,12 +6,12 @@ section_id: "C.30:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:4 — Solution"
-line_start: 81495
-line_end: 81955
+line_start: 81609
+line_end: 82069
 dependencies:
   - "A.1"
   - "A.10"

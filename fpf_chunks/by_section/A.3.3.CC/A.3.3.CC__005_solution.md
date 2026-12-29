@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:4 — Solution"
-line_start: 14094
-line_end: 14175
+line_start: 14096
+line_end: 14177
 dependencies:
   - "A.17"
   - "A.18"
@@ -31,7 +31,7 @@ Construct the description from the working question, then choose a representatio
 
 #### A.3.3.CC:4.1 - Select the participants and retained differences
 
-State what the reader must find: a fitting arrangement, a compatible assignment, a range of positions or the configurations to which a law will later apply. Identify the participants and the differences that can change this answer.
+State what the reader must find: a fitting arrangement, a compatible assignment, a range of positions or the configurations to which a law will later apply. Start with what you need to place, assign or describe. From the design, observations or rules of use, trace what it connects to, what contains it or what else draws on the same supply. What does setting one value or a combination of values rule out for the others? Retain the differences that can change the answer. If a necessary limit is unknown, identify what to measure or which rule to obtain and keep the result conditional.
 
 Give each variable a meaning and a value range. For a physical position, include the reference frame and unit needed to interpret it. For a relation, identify its participants: a distance needs the two endpoints; a job count needs the buffer. A.17 and A.18 supply the Characteristic and Scale vocabulary when the variables are declared as FPF characteristics.
 

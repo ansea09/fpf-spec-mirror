@@ -6,12 +6,12 @@ section_id: "C.22.2:2"
 section_title: "Thin First Use and Output Kind"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__003_thin-first-use-and-output-kind.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:2 — Thin First Use and Output Kind"
-line_start: 71912
-line_end: 72070
+line_start: 72024
+line_end: 72184
 dependencies:
   - "A.10"
   - "A.15"
@@ -62,6 +62,8 @@ keywords:
 
 The first substantive use is the Thin form. It is a practitioner-facing prompt for the smallest reviewable card, not a demand to complete a schema.
 
+**What would solving this problem let us do?** A contradiction can draw attention to a difficulty. Try continuing the work with what you have. If several accounts bear on it, try each from the same starting point where possible. Then try them together, even if they agree. Where do you get stuck, or what can you now attempt? Why does it matter? Pose the task in terms of what someone needs to learn, make or do there. What result, under which conditions, would show that they had succeeded? Could the accounts agree while the work still failed? Would your test catch that? For a synthesis, use [C.39.SMS §4.1.1](https://fpf.tools/C.39.SMS:4.1.1).
+
 **Develop the content from accessible material.** If the concern is still a rough signal, use the constructive examination in B.5:4.1.2 at the scale needed here:
 
 1. Follow an actual episode, inspect the artifact or recover the source statement that prompted attention. Separate what it shows from a proposed cause or solution. Trace what result is used, by whom or by what next operation, and what happens there.
@@ -102,7 +104,7 @@ When a downstream reader asks whether intended Work can enter a work boundary, t
 
 Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. When two accounts disagree, what would distinguish the conclusions they support? If they give different conditions for acting, try a permitted case in which only one condition holds. Follow the consequences. Establish what grants the right or creates the obligation, or who can settle the question. When both rules have the same effect throughout the intended work, a wording difference alone leaves the source of the difficulty open ([the support example](#c222201a---compact-p2w-ready-disposition-slice)).
 
-Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern and effective ReferenceScheme. Identify each claim’s scope and family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
+Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern and effective ReferenceScheme. Identify each claim’s scope and family. For a card about how to investigate whether two sightings concern the same body, identify the inquiry by the observations you need to connect. Identify each record by its source, time and observing station, adding whatever distinguishes it from other records there. You can identify that task without presuming the answer. Where the claims have independently identified subjects and no common one for this work, make separate cards.
 
 Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 

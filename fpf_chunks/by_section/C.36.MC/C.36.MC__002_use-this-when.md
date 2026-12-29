@@ -6,12 +6,12 @@ section_id: "C.36.MC:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__002_use-this-when.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:0 — Use This When"
-line_start: 112621
-line_end: 112649
+line_start: 112842
+line_end: 112870
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -48,6 +48,6 @@ For introducing a method into a particular setting and tracing the changes, late
 | claim, evidence, and occurrence | The world-side direct relation or bounded relation-bearing claim; a separate claim episteme; evidence and reliance; and observations at named intervals. For a count of occurrences or to distinguish one, apply the relation’s identity rule (A.6.REL §4.2). | A claim episteme, identifier, evidence item, or later report neither creates nor reidentifies a world-side occurrence. |
 | participating subjects | Identified cards, descriptions with their recorded kind and status, publication occurrences, repositories or other Systems, teaching/tutoring/event Work, decision-rule epistemes, fields, forums, assignments, permissions, authority, and other direct relations relied on. | A bundle word does not establish selected structure; A.22 applies only to one selected organization whose constituents and obtaining relations matter to the claim or decision, and C.30 only to a current architecture question. |
 | bounded authorization | One named assignment, permission, or authority predicate with Agent, action or changed subject, scope, and positive basis that permits the intervention. | Ownership, project position, assignment, permission, authority, and expertise are not interchangeable. |
-| development hypotheses and inquiry | Credible explanations that differ on the history in question or the choice ahead; a new observation only when its attainable contribution warrants its whole burden. | Unresolved explanation does not erase a bounded supported account. Neither a second hypothesis nor a proposed study is a universal completion field; a causal or tested-change claim keeps its own evidence conditions. |
+| development hypotheses and inquiry | Credible explanations that differ on the history in question, the choice ahead or its grounds. Distinguish required observations from optional ones whose attainable contribution warrants the full burden. | Unresolved explanation does not erase a bounded supported account. Neither a second hypothesis nor a proposed study is a universal completion field; a causal or tested-change claim keeps its own evidence conditions. |
 | practitioner or constructed-Method consequence | A separately observed change in practitioner Work, understanding, burden, result, or a constructed Method. | It is not the cultural claim and does not prove that claim caused the consequence. |
 

@@ -6,12 +6,12 @@ section_id: "C.37.CF:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__007_bias-annotation.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:6 — Bias-Annotation"
-line_start: 95206
-line_end: 95211
+line_start: 95320
+line_end: 95325
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"

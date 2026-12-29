@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.4.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
-line_start: 113686
-line_end: 113973
+line_start: 113907
+line_end: 114194
 dependencies:
   - "A.1.CSD"
   - "A.10"

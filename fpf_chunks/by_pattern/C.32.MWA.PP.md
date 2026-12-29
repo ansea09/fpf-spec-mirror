@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MWA.PP.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
-line_start: 90749
-line_end: 91772
+line_start: 90863
+line_end: 91886
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -945,7 +945,7 @@ When continuing development is promised, keep the return from an achieved result
 | Preserve the promise while cutting the hardest branch. | A cheaper result service can be credited with mastery or cultural continuation it no longer supplies. | Change the commitment explicitly or restore the missing contribution. |
 | Treat a successful pilot as stable cultural reproduction. | One instructed performance can depend on exceptional help and reveal no independent continuation. | Qualify the narrow result and obtain the additional observation only when the broader claim is needed. |
 | Scale participation through assumed authority. | Voluntary members, clients and partner firms may not be subject to the proposed assignments. | Obtain the agreement or other legitimate relation, change provision or narrow the scope. |
-| Automate the old office role by role. | New capability may permit a different organization of the whole work; retained coordination can become unnecessary cost. | Reconstruct the complete AI-enabled alternatives and preserve only justified constraints and contributions. |
+| Automate the old office role by role. | New capability may permit a different organization of the whole work; retained coordination can become unnecessary cost. | Work back from the required result (§4.5). Which contributions can the AI supply together? Try an arrangement without a handoff the AI could make unnecessary. Who would then catch omissions and handle exceptions? Compare the complete arrangements for the same commitments and incoming demand (§§4.7–4.8). |
 
 ### C.32.MWA.PP:9 - Consequences
 

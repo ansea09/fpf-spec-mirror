@@ -6,12 +6,12 @@ section_id: "C.40.OCN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:4 — Solution"
-line_start: 104795
-line_end: 104950
+line_start: 105004
+line_end: 105159
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -68,7 +68,7 @@ Start from a qualified demand or problem account when one exists. If the reason 
 
 Begin in the direction the receiving question leaves open. Work from an affected use towards possible support, from a technology towards other applications, or from a desired characteristic towards ways of obtaining it. Seek another direction where it could change the answer or a range of alternatives was commissioned. For each lead, record its source and the difference that could matter.
 
-**Where might we find a different way?** Take a job for which the usual means works. Which condition could we lose while the result still matters? Look for work already done without that condition. What supplied the effect there? Try the reverse question too. If a means produces an effect we cannot use here, where would that effect change what someone can do? Check the proposed difference with the people doing the work or with evidence from it ([C.40.NU §4.4](https://fpf.tools/C.40.NU:4.4)).
+**Where might we find a different way?** Take a job for which the usual means works. Which condition could we lose while the result still matters? In a work record or an attempt you can observe, look for the same effect obtained without that condition (C.40.NU §4.2). What supplied the effect there? Try the reverse question too. If a means produces an effect we cannot use here, where would that effect change what someone can do? Check the proposed difference with the people doing the work or with evidence from it ([C.40.NU §4.4](https://fpf.tools/C.40.NU:4.4)).
 
 | Search move | Question that changes a candidate |
 | --- | --- |

@@ -6,12 +6,12 @@ section_id: "A.3.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:intro — Intro"
-line_start: 14892
-line_end: 14897
+line_start: 14894
+line_end: 14899
 dependencies:
   - "A.1"
   - "A.10"

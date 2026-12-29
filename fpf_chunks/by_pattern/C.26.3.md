@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.3.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
-line_start: 74964
-line_end: 75378
+line_start: 75078
+line_end: 75492
 dependencies:
   - "A.10"
   - "A.15"
@@ -146,7 +146,7 @@ Name sensors, probes, dashboards, alerts, metrics, disturbances, and candidate i
 
 #### C.26.3:4.4 - Conditional dynamics detail
 
-When rate, acceleration, second-order change, inertia, damping, resistance, effort, or the strength and latency of a recovered intervention or resulting actual change matters, answer the questions below that bear on the claim:
+Start with the condition to protect and when it must hold (§4.5). Trace the disturbance and the response. How soon can the response take effect, at what effort and with what strength? Could the same final state be reached with and without an earlier breach? Where losses accumulate, count them through the wait, the change and its aftermath under the same rule and over the same period as the limit (§4.5.1). If the course of the change matters, answer the questions below that bear on the claim:
 
 - what rate or acceleration matters;
 - what slows or speeds the change;

@@ -6,12 +6,12 @@ section_id: "A.6.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:intro — Intro"
-line_start: 21301
-line_end: 21317
+line_start: 21305
+line_end: 21321
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -35,7 +35,7 @@ keywords:
 
 **Use this when.** You need to derive a smaller, reorganized, or differently expressed body of claims from existing claims while keeping the same thing under discussion. In FPF terms, the source and result are independently identifiable epistemes with the same `EntityOfConcern`. The result may select, reorganize, normalize, translate, or combine claims from the named sources, but it must not add a claim those sources do not support.
 
-**First useful result.** If you are constructing Y, state what its recipient must be able to decide, explain or do. Select the claims, qualifications and relationships that can support that use, then express the result about the same subject. If both epistemes already exist and the question concerns their relation, compare them directly. Once there is a result to assess, a source-to-result statement can be as short as the following.
+**First useful result.** If you are constructing Y, state what its recipient must be able to decide, explain or do. Find the step or conclusion in the recipient’s work that will rely on Y. Trace it back to the claims, qualifications and relationships in the source X that could support it (§4.1). Keep the distinctions that use requires and express the result about the same subject. If both epistemes already exist and the question concerns their relation, compare them directly. Once there is a result to assess, a source-to-result statement can be as short as the following.
 
 > `Under the declared viewing rule, the claims in result Y are licensed by X together with any additional named sources and admitted facts required by that rule. X and Y are about the same named thing. Y keeps [named claims], omits [named claims], and adds no claim unsupported by those premises.`
 

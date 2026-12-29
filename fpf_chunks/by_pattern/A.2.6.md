@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.6.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
-line_start: 7751
-line_end: 8753
+line_start: 7753
+line_end: 8755
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -417,7 +417,7 @@ Scope_published = SpanUnion({S_i})  =  ⋃_{i=1..n} S_i
 * Independence MUST be justified (different support lines must not rely on the same weakest link).
 * The union MUST NOT exceed the union of supported slices.
 * Publishers SHOULD annotate coverage density/heterogeneity (informative) to aid R assessment, but numeric “coverage” is not part of G.
-* **Independence criterion.** Support lines in a **SpanUnion** MUST be partitioned so that each line has a set of **essential components** disjoint from the others’ essential components (no shared weakest link). The partition (or a certificate thereof) SHALL be referenced in the publication.
+* **Independence criterion.** Support lines in a **SpanUnion** MUST be partitioned so that each line has a set of **essential components** disjoint from the others’ essential components (no shared weakest link). Trace each argument back through the observations and assumptions it needs on its stated area. Where the records differ, check what supplied them. Could loss of one premise defeat more than one argument? If you substitute another argument, check its coverage and dependencies again. The partition (or a certificate thereof) SHALL be referenced in the publication.
 
 #### A.2.6:7.4 - Set-valued scope and scalar reporting
 

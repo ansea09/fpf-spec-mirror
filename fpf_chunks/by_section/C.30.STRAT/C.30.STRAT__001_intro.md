@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:intro — Intro"
-line_start: 83110
-line_end: 83125
+line_start: 83224
+line_end: 83239
 dependencies:
   - "A.10"
   - "A.15"
@@ -76,5 +76,5 @@ keywords:
 
 **Coordinates with.** `C.30.ASV`, `C.30.LCA`, `C.30.TFS-REL`, `C.30.ILC`, `A.6.M`, `A.6.F`, `E.18`, `C.16.P`, `C.16`, `A.19.SPR`, `C.2.P`, `E.17`, `C.29`, `C.28`, `A.10`, `G.6`, `B.3`, `A.20`, `A.21`, `A.15`, `A.2`, `G.5`, and `C.11`.
 
-**Result boundary.** A practitioner receives the shortest sentence or note that names the recovered object, relation, or claim and its useful conclusion. Name a next action or stop or return condition when it changes the intended use. Include a blocked overread only when it passes F.19's plausible-reader test.
+**Result boundary.** A practitioner receives a concise sentence or note that names the recovered object, relation, or claim and its useful conclusion. Name a next action or stop or return condition when it changes the intended use. Include a blocked overread only when it passes F.19's plausible-reader test.
 

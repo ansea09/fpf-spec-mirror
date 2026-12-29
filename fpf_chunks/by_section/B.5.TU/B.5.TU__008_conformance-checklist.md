@@ -6,12 +6,12 @@ section_id: "B.5.TU:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:7 — Conformance Checklist"
-line_start: 55444
-line_end: 55454
+line_start: 55544
+line_end: 55554
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -25,7 +25,7 @@ keywords:
 
 ### B.5.TU:7 - Conformance Checklist
 
-- The application has a question and a useful result to obtain or interpret.
+- The application has a question, assigned or discovered, and a result worth obtaining or interpreting.
 - The theory's objects, operations and premises needed for that application are recoverable.
 - The construction connects supplied inputs to required outputs; a missing operation remains a gap.
 - A source-supported application and a newly proposed adaptation retain their respective grounds.

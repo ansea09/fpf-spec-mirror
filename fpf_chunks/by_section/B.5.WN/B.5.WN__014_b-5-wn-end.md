@@ -6,12 +6,12 @@ section_id: "B.5.WN:End"
 section_title: "B.5.WN:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__014_b-5-wn-end.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:End — B.5.WN:End"
-line_start: 52973
-line_end: 52974
+line_start: 53054
+line_end: 53055
 dependencies:
   - "A.15.10"
   - "A.15.11"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MC.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
-line_start: 101701
-line_end: 102018
+line_start: 101910
+line_end: 102227
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -32,7 +32,7 @@ keywords:
 
 **Use this when.** You are developing a Method or its relations, several questions remain connected, and current facts can change which question should be answered next. A pattern language can help, but its contents page does not tell you whether to qualify a candidate, resolve a whole, compare arrangements, repair a description, or stop.
 
-Start by asking: **Which Method-architecture result do we need now, and what fact could change that need?** For example: “We can review the candidate description, but cannot yet claim that its proposed Methods form one whole. Which result should we obtain, and what stays valid when the missing evidence arrives?”
+**Which Method-architecture result do we need now?** What could the recipient do next with what you have so far? What would they still need to know or be able to do (§4.1)? If several steps seem possible, imagine taking one before the others. What would that make possible or prevent you from checking later? Which fact could change the order or the result you need (§4.2)? For example: “We can review the candidate description, but cannot yet claim that its proposed Methods form one whole. Which result should we obtain, and what stays valid when the missing evidence arrives?”
 
 The first useful answer can be spoken: “Review these unchanged claims through A.3.1.QM; keep the whole claim unresolved under B.1.5.CM; publication remains blocked by its separate condition. Reopen the whole claim when its missing relation basis arrives.” During ongoing Work, the deciding System uses A.15.7 to choose the next action and identify any feedback needed. State who will act or when that choice can be made.
 

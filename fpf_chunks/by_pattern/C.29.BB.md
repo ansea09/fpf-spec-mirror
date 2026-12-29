@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.BB.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
-line_start: 80916
-line_end: 81157
+line_start: 81030
+line_end: 81271
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -219,7 +219,7 @@ The job example is a pathwise counting account. It introduces no arrival distrib
 | --- | --- |
 | **The connector disappears.** The tanks are combined while the line's changing content is omitted. | Keep the two crossings distinct, or include the line and subtract its contents at the required time to recover the tank total (§4.4). |
 | **Similar numbers are added.** Temperatures or overlapping job populations are summed as a stored amount. | Construct an additive quantity or retain the local values required by the question. |
-| **A discrepancy is named a leak.** Incompatible endpoints or transfer observations are never examined. | Compare the accounts and choose a discriminating check when its result matters. |
+| **A discrepancy is named a leak.** Incompatible endpoints or transfer observations are never examined. | Vary one contribution and work out what would have to offset it (§4.5). Where the distinction matters, try a boundary, interval or separate reading that could distinguish the explanations even allowing for error. |
 | **Local updates disagree.** The two sides of a computational interface use different transferred amounts. | Share the amount or provide a compatible conversion, then derive the aggregate update again. |
 
 ### C.29.BB:9 - Consequences

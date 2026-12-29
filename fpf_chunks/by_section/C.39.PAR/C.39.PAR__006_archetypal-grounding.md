@@ -6,12 +6,12 @@ section_id: "C.39.PAR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:5 — Archetypal Grounding"
-line_start: 97832
-line_end: 97843
+line_start: 97978
+line_end: 97989
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -37,5 +37,5 @@ Each of three jobs can keep its own session. The only other fits are A in B’s 
 
 I still need to know whether qualifications alone settle eligibility. And if the booking system exposes a vacant session halfway through, another planner might take it. I could prepare the exchange separately and require the system to check and commit all affected bookings together. Faster booking software alone would still let me stop at a full timetable. In a new allocation problem, do I look for the exchange or for the preparation that would make a family of exchanges possible? If someone drew the arrows for me, the result leaves open whether I would have thought of that comparison (§4.4).
 
-**An edit that changes other entries.** In [the Sketch-n-Sketch demonstration, Fig. 3](https://arxiv.org/pdf/1809.04209#page=6), an edit to one cell can put a city name into a separator shared by every row. The preview exposes that consequence. Freezing the separator prevents the editor from proposing that repair. I can now ask a different design question. Which changes should a user be able to make to the data alone, and which should change the whole display? If both matter, I can offer separate operations and derive what each may rewrite. I can try the same distinction when designing an editor for a different kind of work. Suppose instead that I merely froze the separator and kept my habit of editing one cell and inspecting the display. I gained protection in this editor. Which choices I would reconsider in the next editor remains open.
+**An edit that changes other entries.** In [the Sketch-n-Sketch demonstration, Fig. 3](https://arxiv.org/pdf/1809.04209#page=6), an edit to one cell can put a city name into a separator shared by every row. The preview exposes that consequence. Freezing the separator prevents the editor from proposing that repair. In Fig. 4 (§2.3), changing the colour in one cell can change the background of that row and every second row in both directions. These proposals give me something to show even before anyone has settled how far a change should go. I can now ask a different design question. Which edits should change only the selected data, and which should change a rule shared by several entries? If both matter, I can offer separate operations and derive what each may rewrite. I can try the same distinction when designing an editor for a different kind of work. Suppose instead that I merely froze the separator and kept my habit of editing one cell and inspecting the display. I gained protection in this editor. Which choices I would reconsider in the next editor remains open.
 

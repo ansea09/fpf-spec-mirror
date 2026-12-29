@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.PC.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
-line_start: 105820
-line_end: 106018
+line_start: 106031
+line_end: 106229
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -95,7 +95,7 @@ A binding protection can rule out the offer. Keep any independently supported pr
 
 #### C.40.PC:4.4 - State the proposed contribution and its acceptance expectation
 
-**Work back from use to delivery.** Start at the deadline for the receiving result. Work back through the time needed to act, obtain permission and check the contribution, allowing for any overlap. Recover the content and quality the step needs. Name who would supply which part, by when, under what conditions and with what exclusions.
+**Work back from use to delivery.** When could the recipient use the result? Allow time to check the contribution, obtain permission and act, counting any overlap once. Work back from any deadline. If timing is still open, ask how much time the recipient would need after delivery and what that estimate depends on. Recover the content and quality the step needs. Name who would supply which part, by when, under what conditions and with what exclusions.
 
 **Work back from delivery to evidence.** Could two deliveries look alike to the recipient while only one meets the proposed terms? Take a requirement on which they differ. Identify what the recipient could inspect, obtain from another party or try in time to tell them apart. If that is impossible, narrow the proposed assurance or leave the gap visible. If the recipient inspects only a sample, which failures could remain outside it? A guaranteed verdict needs grounds for ruling those out too. Check all the requirements together. If one observation can prevent another, design [one feasible way to obtain the evidence](https://fpf.tools/C.28.IE:4.3) (§5.1). Actual acceptance remains a separate decision.
 
@@ -180,7 +180,7 @@ A conforming problem/contribution account:
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| “We need a tool” as problem | The answer is embedded before the receiving failure is understood. | Name the missing result and retain different ways of contributing. |
+| “We need a tool” as problem | The answer is embedded before the receiving failure is understood. | Set the proposed tool aside. Follow the work that prompted the request to where it stalls or becomes costly (§4.2). What would let the recipient continue? Keep other ways to supply it and check whether the tool itself is required. |
 | Niche equals demand | A possible fit does not establish that its difference matters. | Obtain the receiving-use evidence or keep a hypothesis. |
 | Faster approval by implication | Qualification support is promoted into an unproved benefit and authority claim. | State the inspectable contribution and qualify stronger benefits separately. |
 | Offer equals commitment | The content of an offer is mistaken for an obtaining provider relation. | Identify the promise source and separately establish any commitment or provision. |

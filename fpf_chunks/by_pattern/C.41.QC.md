@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.QC.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
-line_start: 109037
-line_end: 109229
+line_start: 109248
+line_end: 109440
 dependencies:
   - "A.10"
   - "C.41"
@@ -162,7 +162,7 @@ Inspect the qualification's claim and probes:
 
 | Failure | Repair |
 | --- | --- |
-| A fluent generated rubric is treated as qualified. | Recover provenance and challenge a consequential distinction. |
+| A fluent generated rubric is treated as qualified. | Trace the rubric to its sources. Work back from a score to the observations that could produce it and the work they could describe. Would the same conclusion or advice hold throughout? Could the rubric pass deficient work or reject an acceptable alternative (§§4.1–4.2)? |
 | Two agreeing agents establish an unobserved fact. | Obtain an adequate observation or a judgement supported by different grounds. |
 | A high average hides a decisive false pass. | Inspect the case and receiving inference that the intended use cannot tolerate. |
 | Training reward is treated as runtime assurance. | Test the current checking arrangement and subject question. |

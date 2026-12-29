@@ -6,12 +6,12 @@ section_id: "C.16.RM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 66921
-line_end: 66931
+line_start: 67033
+line_end: 67043
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -29,7 +29,7 @@ keywords:
 | Failure in these situations | Consequence | Repair |
 | --- | --- | --- |
 | Repeat a mixed signal and average it | The stable background remains in the result. | Cancel, estimate or control the consequential contribution through a justified relation. |
-| Add an unknown correction without a way to bound or determine it | The formula changes while the target stays unresolved. | Obtain the missing relation or choose an arrangement that limits the influence. |
+| Add an unknown correction without a way to bound or determine it | The formula changes while the target stays unresolved. | Obtain the missing relation or change the arrangement to limit the influence. Would changing the equipment, setting, time or input reduce the remaining uncertainty enough for this use (§4.3)? |
 | Improve agreement by changing the wanted subject condition | The new reading answers a different question. | Preserve the target or derive the relation connecting the changed condition to it. |
 | Treat an implementation test as confirmation of the physical model | Correct arithmetic is used to support an untested subject premise. | Match the comparison to the contribution whose adequacy is in question. |
 | Continue fault diagnosis after a sufficient repair | The present result is delayed for an unrelated explanation. | Return the adequate result and pursue the remaining cause only for a question that needs it. |

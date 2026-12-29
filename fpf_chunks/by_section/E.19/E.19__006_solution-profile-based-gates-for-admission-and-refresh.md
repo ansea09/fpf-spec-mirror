@@ -6,12 +6,12 @@ section_id: "E.19:4"
 section_title: "Solution — Profile-based gates for admission and refresh"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__006_solution-profile-based-gates-for-admission-and-refresh.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:4 — Solution — Profile-based gates for admission and refresh"
-line_start: 138228
-line_end: 138781
+line_start: 138463
+line_end: 139016
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -202,7 +202,7 @@ Checks include:
 Checks include:
 
 * refresh-sensitive claims are identified and either (a) updated from the best current line of work for the problem with matching Solution changes, or (b) explicitly scope-limited and labeled as historical lineage. Source date, count, official status, or novelty alone does not establish current-best use,
-* select living refresh only for a high-priority claim or pattern subset likely to change when new evidence or a changed neighbor appears. Monitor and reopen the smallest affected unit at a named trigger. When continued surveillance no longer justifies its cost, retain only a separately justified interval or trigger and any binding maintenance requirement; otherwise end that surveillance,
+* when deciding whether to monitor a claim, look for changes at its source or announced revisions (E.15 §4.8). What could someone still correct in time with an earlier warning? Select living refresh only for a high-priority claim or pattern subset likely to change with new evidence or revisions to a related pattern. Name the trigger and reopen the smallest affected unit when it occurs. Start or continue optional monitoring only while its expected gain over existing checks warrants the cost (C.11.DUA). Otherwise stop it. Retain any separately justified interval or trigger and all binding maintenance requirements,
 * Relations are updated to current pattern IDs; deprecations/renames are handled via explicit continuity notes (no silent relabeling),
 * when a new or substantially revised pattern subset is being prepared for send or landing, inspect the related patterns, the concrete constraints or tests they supply, companion patterns, Relations entries, and monolith-backed pattern sections that may require aligned edits. Repair an in-scope mismatch or return it as a finding. The changed sources and the governing landing or release result show successful alignment. E.19 requires no separate pass entry,
 * any long-lived companion, profile, check sheet, pattern-local companion row, review harness, or analogous selected non-pattern FPF kind-reference pair kept with the reviewed pattern or subset states its use question, the concrete pattern contribution or selected non-pattern FPF kind-reference pair it serves, admissible companion-only use, one real breakage if absent, and demotion or deletion condition when no such breakage exists.

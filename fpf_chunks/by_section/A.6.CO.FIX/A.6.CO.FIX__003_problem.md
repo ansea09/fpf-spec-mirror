@@ -6,12 +6,12 @@ section_id: "A.6.CO.FIX:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.FIX/A.6.CO.FIX__003_problem.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.CO.FIX — Make Local Corrections Work Together"
   - "A.6.CO.FIX:2 — Problem"
-line_start: 18689
-line_end: 18692
+line_start: 18693
+line_end: 18696
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

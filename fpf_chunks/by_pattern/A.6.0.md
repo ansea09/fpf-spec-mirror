@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.0.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
-line_start: 19618
-line_end: 20188
+line_start: 19622
+line_end: 20192
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -247,7 +247,7 @@ A signature profile is a constrained use of the same `U.Signature` kind. The pro
 
 **`profile = FormalSubstrate`.** Declare vocabulary and terms, inference kinds, formal laws, applicability, and the declaration dependencies carried in the signature's claim content. A.6.1 separately governs `OperationAlgebra`, operation designators, typed argument and result positions, admission conditions, application, and realization. An A.6.1 declaration may cite the FormalSubstrate signature. When a mathematical object is selected as a lens for another entity, C.29 governs the lens-use claim.
 
-**`profile = PrincipleFrame`.** Write the postulates and invariants, then name the observable distinction each one requires: what must be observed or compared to tell whether the frame's claim holds. Cite a separately identified characteristic or measurement declaration when it is needed to state or check that distinction; units, scales, `CHR:ReferencePlane` values, comparators, and normalizations remain under A.17, A.18, C.16, CHR, A.19.CPM, and A.19.UNM.
+**`profile = PrincipleFrame`.** State the postulates and invariants. For each, identify what it constrains and under which conditions. Trace the quantities or relations it constrains to readings, records or observations of the subjects involved. Name the comparison they would allow. Could a violation and a conforming case within those conditions yield the same observation? Use the difference between them to identify what else to observe or compare. State what the observations leave open. Cite a separately identified characteristic or measurement declaration when needed to state or check the observable distinction between compliance and violation; units, scales, `CHR:ReferencePlane` values, comparators, and normalizations remain under A.17, A.18, C.16, CHR, A.19.CPM, and A.19.UNM.
 
 If the text decides whether a proposed operation application, run, or gate may proceed, move that decision to A.6.1 or the direct evaluation and gate pattern, including A.21 for the gate. Use C.11 for a separate choice among options. A PrincipleFrame may state what a decision must respect, but it is not that admission decision.
 
@@ -365,7 +365,7 @@ When entries, branches, returns, or stops form one reusable structure, apply A.2
 
 The same independently identified formal object or episteme can participate in these different uses while retaining its own identity and kind. State the applicable declaration, dependency, operation or lens. When starting from a problem, identify the claim the next use depends on.
 
-For a `PrincipleFrame`, write one postulate or invariant together with the observable difference that would count for or against it. Cite a characteristic, measurement, unit, scale, reference plane, comparator, or normalization declaration only when that declaration is needed to state or check that difference; an informative citation is not a dependency.
+For a `PrincipleFrame`, write one postulate or invariant together with the observable difference that would count for or against it (§4.6). Cite a characteristic, measurement, unit, scale, reference plane, comparator, or normalization declaration only when that declaration is needed to state or check that difference; an informative citation is not a dependency.
 
 Do not put an operation-admission, run-acceptance, or gate-passage verdict into the frame.
 

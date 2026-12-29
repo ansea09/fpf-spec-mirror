@@ -6,12 +6,12 @@ section_id: "E.4.CM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:intro — Intro"
-line_start: 115841
-line_end: 115846
+line_start: 116068
+line_end: 116073
 dependencies:
   - "A.3.1"
   - "B.1.5"

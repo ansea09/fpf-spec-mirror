@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__004_forces.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:3 — Forces"
-line_start: 23366
-line_end: 23371
+line_start: 23374
+line_end: 23379
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"

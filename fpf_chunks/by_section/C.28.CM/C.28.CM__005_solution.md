@@ -6,12 +6,12 @@ section_id: "C.28.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:4 — Solution"
-line_start: 77443
-line_end: 77611
+line_start: 77557
+line_end: 77725
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -50,7 +50,7 @@ When the question concerns a whole, work back from its outcome to the activities
 
 #### C.28.CM:4.3 - Propose mechanisms and serious alternatives
 
-For each consequential relation, explain how changing a proposed cause could change its effect under the relevant conditions. Use the process arrangement, physical law, subject theory, observations or qualified source that supports that proposal. Mark a conjecture as such. A chronological sequence can suggest a mechanism while leaving common causes unresolved.
+To look for a cause, start with the outcome. What operation or interaction could produce it? From the procedure, observations or someone who knows the work, find what goes into that step and what could vary between the cases. Could a change in an input or in the way the step works produce the difference in question? For each consequential relation, explain how changing a proposed cause could change its effect under the relevant conditions. Use the process arrangement, physical law, subject theory, observations or qualified source that supports that proposal. Mark a conjecture as such. A chronological sequence can suggest a mechanism while leaving common causes unresolved.
 
 **Where can a rival explanation come from?** Work back along the path from the recorded outcome to the proposed cause. At each step try to keep the observation while removing the dependence. What else could supply the same input? What could change the record while leaving the event unchanged? Follow the reason for selecting the action. Could it affect the outcome even without that action? Keep the alternatives the subject permits, including combinations. Compare their consequences for the same intervention, population and time. If both accounts still fit and the distinction matters, look for evidence that separates them or [design a test of the disputed link](https://fpf.tools/C.28.CM:4.6).
 

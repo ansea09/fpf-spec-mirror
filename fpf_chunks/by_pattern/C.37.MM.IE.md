@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.IE.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
-line_start: 95444
-line_end: 95614
+line_start: 95558
+line_end: 95728
 dependencies:
   - "B.5.MR"
   - "C.36.RP"
@@ -92,7 +92,7 @@ A successful editor determines such a table at the start. Request all the settin
 
 **Would keeping a record help?** For each candidate table list all models that agree with the entry for their own settings. Remove any model from which some request has no permitted result at the required settings still on the list. Repeat until no further removal is possible.
 
-* If some start has no surviving table that covers it, even keeping the full history cannot help. From any start, all models a successful editor could reach fit the start’s table. Each request at any such model has a reply within that reach. There could be no first removal of one of those models.
+* For each starting model, check whether it remains on the list of at least one table admissible for that start. If any starting model fails this test, even keeping the full history cannot help. From any start, all models a successful editor could reach fit the start’s table. Each request at any such model has a reply within that reach. There could be no first removal of one of those models.
 * Otherwise, for each start choose an admissible table whose surviving list still contains the starting model. Keep its identity and always choose an allowed reply on its list. This gives a working editor. Before storing the whole table identity, ask how much the current model already tells you (§4.4).
 
 See [§5.2](https://fpf.tools/C.37.MM.IE:5.2) for the difference between a lost source and a lost choice of work.

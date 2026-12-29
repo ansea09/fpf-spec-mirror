@@ -6,12 +6,12 @@ section_id: "A.20:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.20/A.20__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
   - "A.20:4 — Solution"
-line_start: 44918
-line_end: 45033
+line_start: 44997
+line_end: 45112
 dependencies:
   - "A.10"
   - "A.15"
@@ -99,7 +99,7 @@ Optional results do not change the summary unless a separately accepted use deci
 
 Use these families as prompts. For each applicable constraint establish the edition, assumptions and case facts under its own rule. A counterexample gives `violated`. If the evaluation succeeds but the facts together leave the answer open, use `unknown`. Missing evidence counts as a violation only if the constraint makes it one. A bound may settle a threshold. If the evaluator cannot complete the test correctly, report `error` (§4.2).
 
-Derive the required outcome from the constraint. Recover what happened independently, or find the joint range of outcomes consistent with the observations and the operation used. Establish that at least one account fits. For a claim about the actual outcome, test whether any compatible account permits a violation and whether any permits satisfaction. A mix leaves the actual verdict open. For a guarantee over a declared domain, one established admissible violation defeats the guarantee even if it never occurred in this run. An outer bound that extends beyond a limit need not contain an attainable violation.
+Derive the required outcome from the constraint. To check what happened, look for independent evidence such as a recorded output or an observed effect. If it leaves alternatives open, work back from each observation to the inputs and outcomes that could have produced it. Combine these conditions with what is independently known about the operation. Use the same value for a shared unknown wherever it enters those conditions (for measurements, C.16.IR §§4.2–4.4). Retain the outcomes that fit all the conditions together, without assuming compliance with the constraint under test. Establish that at least one account fits. If none can fit, recheck the observations and assumptions. For a claim about the actual outcome, test whether any compatible account permits a violation and whether any permits satisfaction. A mix leaves the actual verdict open. For a guarantee over a declared domain, one established admissible violation defeats the guarantee even if it never occurred in this run. An outer bound that extends beyond a limit need not contain an attainable violation.
 
 | Constraint family | When to ask | What establishes satisfaction here? |
 | --- | --- | --- |

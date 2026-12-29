@@ -6,12 +6,12 @@ section_id: "E.11.PUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:4 — Solution"
-line_start: 127715
-line_end: 128190
+line_start: 127944
+line_end: 128419
 dependencies:
   - "A.13"
   - "A.15"
@@ -65,7 +65,7 @@ Open these distinctions only when candidate retention, selection, result declara
 Before making any pattern-use record, ask what the recipient needs to decide, explain or do. What can this use of the pattern establish for that work? Stop when the commissioned result is available. If this result is one premise, carry it back to the outstanding question.
 
 1. **Recognize the working situation.** Name the subject or relation in ordinary domain language and ask the current practical question. State an exact kind now only when a nearby kind difference can change the pattern or result.
-2. **Establish why this pattern fits.** Check the selected edition’s Solution. Can its premises hold together for this subject and use? What establishes them here? If the title is all you know, read the problem and Solution. Inspect the forces, consequences, limits or a neighbouring pattern where they could change the choice, the conclusion or its grounds. Carry out a separately commissioned reading or comparison.
+2. **Establish why this pattern fits.** Compare the task with the selected edition’s problem, forces, Solution, limits and consequences (E.11.PUR §4.1). Reuse a comparison that still applies. What could prevent this use? Can the premises hold together when needed, and what establishes them here? Can the result serve the task? A failed requirement can rule this use out. Leave an unverified one open. If the boundary points elsewhere or the same task suggests another pattern, compare what each would let you do or justify where the choice matters. Carry out a separately commissioned reading or comparison.
 3. **Say what useful result would answer the question.** Name the entity, obtaining relation, honest interim entity, or blocker plainly enough to distinguish it from a plan, description, recommendation, work occurrence, or nearby value. Name the Method, plan, dated Work, Transformation, evaluation, decision, or later-use object relative to which it is a result only when the phrase depends on that object. Add an exact kind, predicate, pattern locator, `ClaimGraph`, or category-correct basis only when ambiguity or replay makes it necessary.
 4. **Use the pattern's `Solution`.** The agent follows the guidance under its stated conditions. Name a system-role classification or assignment only when that claim matters; it necessarily matters for a precise Agent or actual-Work performer claim because A.13 requires both in the performer core.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OI:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__002_problem-frame.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:1 — Problem Frame"
-line_start: 105062
-line_end: 105072
+line_start: 105271
+line_end: 105281
 dependencies:
   - "A.15.9"
   - "B.5.PI"

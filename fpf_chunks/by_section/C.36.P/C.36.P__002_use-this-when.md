@@ -6,12 +6,12 @@ section_id: "C.36.P:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.P/C.36.P__002_use-this-when.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action"
   - "C.36.P:0 — Use This When"
-line_start: 112089
-line_end: 112131
+line_start: 112308
+line_end: 112350
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -76,7 +76,7 @@ Use C.36 for a cultural-evolution case. For a Method, Work, discipline, bridge, 
 
 #### C.36.P:0.3 - First Useful Move
 
-Write the short ordinary statement first. Stop when the meaning needed for the claim or action is clear. If it remains uncertain, state which readings the evidence allows and what remains open.
+If the meaning is unclear, look at what the source describes, compares or counts. Try naming those objects, events or relations in place of the expression (§4). Write the short statement in ordinary words. Stop when the meaning needed for the claim or action is clear. If it remains uncertain, state which readings the evidence allows and what remains open.
 
 When a handoff or repeated use needs durable memory, keep the same result in this optional line:
 

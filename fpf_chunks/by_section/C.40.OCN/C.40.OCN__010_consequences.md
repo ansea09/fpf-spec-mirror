@@ -6,12 +6,12 @@ section_id: "C.40.OCN:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__010_consequences.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:9 — Consequences"
-line_start: 105029
-line_end: 105032
+line_start: 105238
+line_end: 105241
 dependencies:
   - "A.15.9"
   - "C.11"

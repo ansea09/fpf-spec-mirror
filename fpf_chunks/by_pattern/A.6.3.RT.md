@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
-line_start: 22312
-line_end: 22837
+line_start: 22316
+line_end: 22843
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -72,7 +72,7 @@ Plain starting vocabulary:
 | `use and return` | What the target supports, what it does not support, and when and where to return to source material. |
 | `representation worker` | The person, team or system doing the conversion. A dated Work claim follows A.13 and independent A.15.1 admission; use F.6 only when precise assignment-bound attribution matters. Doing the conversion grants no authority over the represented claims. |
 
-**First useful move.** Pick an operation the user needs. Which distinctions must survive? Use the supplied target or make one. Try the operation when that can settle its usefulness.
+**First useful move.** Work back from the answer or action the user needs to what they must do with the source material (§4.1). Which distinctions must survive? Use the supplied representation or arrange the required inputs in a form the user can read. Where a trial can settle its usefulness, try the operation with those inputs under the intended conditions and check what the user can establish or do.
 
 **What can go wrong.** A neat row or edge can hide uncertainty, shift attention to a different subject or suggest a relation the source never established.
 
@@ -124,6 +124,8 @@ Start with the supplied target if there is one. Build or repair only what the in
 For a supplied target a grounded judgement can suffice. For a new one provide the target and its note. Credit the givens for preserved claims. A new finding about the same subject needs grounds in the construction, observation or argument that produced it.
 
 **What should I put together?** Trace a comparison back to where you had to search for its other term. Group the entries by the relation you used to find it. What else must match for the comparison to hold? Keep that condition with the entries. If finding the relation itself takes most of the work, [prepare the part that stays fixed across uses](https://fpf.tools/C.40:4.6). What change would require you to do it again?
+
+**From a practice to a formula and back.** Which part of the work could you do with a formal rule? What did you have to decide to write the rule? To explain it, start with what the practitioner will have before making those decisions. [Recover those decisions and the choices that follow](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). When the task is to discover what to require, beginning the explanation with the requirement gives the reader the answer.
 
 **Which way should I read the relation?** Suppose you know which outcomes each action could produce under which conditions. Group the entries by outcome, keeping their conditions. You can now look up candidate explanations of an observed result or means to a desired end. To guarantee the end in one step, return to the entries for each candidate action. Can you take it in time in every situation still possible? Must it finish with an acceptable result in each? A missing entry rules out a possibility only where the source is complete. If no single step suffices, [work back from what would let you finish](https://fpf.tools/C.39.INV:4.3).
 

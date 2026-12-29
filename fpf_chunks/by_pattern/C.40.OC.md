@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OC.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
-line_start: 105314
-line_end: 105620
+line_start: 105525
+line_end: 105831
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -82,7 +82,7 @@ If those boundaries are missing, use `C.40.OI` and return only after they are ad
 
 #### C.40.OC:4.2 - Select characteristics by decision difference
 
-Start with required measurements. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace a result to the first step that uses it. Hold the recorded success fixed and vary when it arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
+Start with required measurements. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace an actual or intended result to the first step that would use it. While keeping the reported or predicted success the same, vary when the result arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
 
 **Which readings would suffice?** Work with the situations that can actually arise. Include relations between parts where their separate readings leave the whole undetermined. Count what the recipient already knows and what else they can learn in time for the required answer or decision. For each possible report, including missing readings, which situations could still look alike to that recipient?
 
@@ -208,7 +208,7 @@ Continue to `C.40.NU` when material opportunity-generating dimensions are now vi
 
 #### C.40.OC:4.8 - Reopen the smallest affected scope
 
-At a change of subject, configuration, use, horizon, measurement procedure, evidence or protection, trace which distinctions the decision now requires. Preserve readings whose meanings and grounds still hold. If a scale, polarity or weight changes, apply the revised rule to the combinations still possible on all the evidence the recipient can use together by that decision. Check first that at least one fits.
+At a change of subject, configuration, use, horizon, measurement procedure, evidence or protection, ask which differences could now change the finding, its grounds or the choice. Preserve readings whose meanings and grounds still hold. If a scale, polarity or weight changes, apply the revised rule to the combinations still possible on all the evidence the recipient can use together by the time the finding or choice is due. Check first that at least one fits.
 
 **What can we still tell from an old total?** For an exact new score make sure the rule is defined and gives the same value throughout. Keep only those changes in weights or scale that the responsible practice can justify. Try moving a contribution between components without changing the old result ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). If an admissible move changes the score, find the distinction it uses. For a threshold decision, look for a combination on each side of the decision, counting equality as the rule requires. The new score can vary while the decision stays fixed (§5.2). To preserve the ability to choose weights later, repeat that test for each permitted choice. If the **same** later choice gives two situations different verdicts, that difference must still be recoverable when the choice is applied.
 
@@ -284,7 +284,7 @@ A conforming characterization or companion account:
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| One maturity score | Meanings, weights, scales, protections, and uncertainty disappear. | Select the characteristics that can change this inquiry and preserve their distinct scales. |
+| One maturity score | Meanings, weights, scales, protections, and uncertainty disappear. | Keep the score fixed. Vary who gets the result and when. Could someone lose the ability to act or to justify a claim (§4.2)? Keep the measurements needed to tell such cases apart, each on its own scale. |
 | Method or tool inventory as characterization | Possession or use alone does not establish the needed capability or result. | Ask which result or protected condition each item changes and obtain the evidence. |
 | Target without baseline | The proposed delta cannot be interpreted. | State the current reading or an explicit unknown under the same subject, scale, and horizon. |
 | Measurement by dashboard | A display is treated as subject state, result, evidence, and verdict. | Recover the measurement grounds this claim needs (C.16 §5). Check the later interpretation separately. |

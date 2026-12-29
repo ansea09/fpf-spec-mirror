@@ -6,12 +6,12 @@ section_id: "C.39.SMS:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:7 — Conformance Checklist"
-line_start: 98671
-line_end: 98681
+line_start: 98868
+line_end: 98879
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -27,6 +27,7 @@ keywords:
 ### C.39.SMS:7 - Conformance Checklist
 
 * Can a practitioner identify the task family and see how a rival account or an achievement in use could change its boundary?
+* Which difficulty or opportunity led you to each problem? What would count as solving it? Where can a practitioner try the proposed way forward with the means available then? Which questions can remain open while the work succeeds?
 * Can a practitioner state the shared knowledge briefly, name its subjects, relations and operations in the common vocabulary and recover the different schools’ ways of reasoning from it? Where can a reader see how the operations work together?
 * Which achievements can readers derive again in the schools’ own terms? What justifies a restriction on substitution? Which conclusion would we lose by allowing two occurrences of a term to vary independently? Can the author explain exclusions and trace revisions to the affected choices?
 * For each inference between schools, which FPF ontics or direct rules identify its subjects and relations? What can another synthesis reuse? Which decision would expose a mistake? Can practitioners use the result at the promised level of abstraction? Which operation belongs to the author of the synthesis and which to the practitioner applying it? Which step does each illustration help a reader follow?

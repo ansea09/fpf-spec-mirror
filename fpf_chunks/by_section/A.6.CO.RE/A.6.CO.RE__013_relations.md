@@ -6,12 +6,12 @@ section_id: "A.6.CO.RE:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.RE/A.6.CO.RE__013_relations.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.CO.RE — Decide What to Rely On and What to Check"
   - "A.6.CO.RE:12 — Relations"
-line_start: 18881
-line_end: 18884
+line_start: 18885
+line_end: 18888
 dependencies:
   - "A.10"
   - "A.6.CO"

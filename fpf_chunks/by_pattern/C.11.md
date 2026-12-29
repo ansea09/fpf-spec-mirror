@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
-line_start: 63786
-line_end: 64434
+line_start: 63888
+line_end: 64536
 dependencies:
   - "A.10"
   - "A.13"
@@ -669,7 +669,7 @@ Use C.11 first when the question is local choice, belief, preference, comparison
 Decision repair sequence:
 
 1. State the current `DecisionSubject`, `OptionSet`, comparison basis, and `ChoiceRule`.
-2. Ask whether the apparent QL issue changes the local choice result: choose now, reject current set, probe again, or reroute.
+2. For an apparent QL issue, compare the rankings across the relevant orders or frames. Recover what those giving each judgement knew at the time (§4.3.5). Apply the rule in step 1. Does the comparison change whether to choose now, reject the current set, probe again or reroute?
 3. If the issue is question order, incompatible questions, response-replicability tension, non-shared comparison frames, or CbD-style variable identity / joint-availability trouble inside the current option set, keep the QL repair inside C.11.
 4. If the requested conclusion needs other options (§4.2), leave C.11. Use `C.38` to form complete ways to obtain the same result, `C.39` for a missing explanation of how to obtain the result or `C.40` for feasible variation and examination of usable material. Use `C.18` when a generation account or archive/front claim is needed; `C.19` for live-pool policy; `A.19` for the declared CharacteristicSpace or reusable predicate; or `B.5.2` for abductive hypothesis formation, according to the question that needs repair.
 5. If the issue changes boundary state, bridge/export faithfulness, coordinated-work evidence, measurement admissibility, or viability envelope, apply the pattern governing that claim.

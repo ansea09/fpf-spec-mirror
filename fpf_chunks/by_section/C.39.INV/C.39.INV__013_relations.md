@@ -6,12 +6,12 @@ section_id: "C.39.INV:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__013_relations.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:12 — Relations"
-line_start: 97729
-line_end: 97734
+line_start: 97853
+line_end: 97858
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

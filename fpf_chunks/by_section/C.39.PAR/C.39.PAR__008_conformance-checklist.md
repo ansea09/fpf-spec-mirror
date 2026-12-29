@@ -6,12 +6,12 @@ section_id: "C.39.PAR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:7 — Conformance Checklist"
-line_start: 97848
-line_end: 97854
+line_start: 97994
+line_end: 98000
 dependencies:
   - "B.5.QD"
   - "C.39"

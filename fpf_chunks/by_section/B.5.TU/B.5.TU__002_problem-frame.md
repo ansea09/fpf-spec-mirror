@@ -6,12 +6,12 @@ section_id: "B.5.TU:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__002_problem-frame.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:1 — Problem frame"
-line_start: 55301
-line_end: 55312
+line_start: 55382
+line_end: 55395
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -25,11 +25,13 @@ keywords:
 
 ### B.5.TU:1 - Problem frame
 
-Use this pattern when a theory offers a promising way to answer a question, but you cannot connect its objects and reasoning to an answer you can use. You may recognize the notation or reproduce a calculation while being unable to say what to supply, which operation matters, or what the result would let you do.
+Use this pattern to find a use for an unfamiliar theory or to apply it to a question you already have. You may recognize the notation or reproduce a calculation while being unable to say what to supply, which operation matters, or what the result would let you do.
 
 Construct one application. The result can be a construction, prediction, explanation, bound or identified missing operation.
 
-**First useful move.** Begin with the question you are to answer. If choosing an application is part of the work, select a question the theory might settle. Find a source case or rule, say what plays each required part in your case, work the decisive operation and explain what its result changes. If you cannot make the connection, locate the first missing premise, interpretation or operation.
+**First useful move.** If you have a question, look for a rule or a worked case that could supply part of the answer. Match what the rule takes as given to what you have in your case (§§4.1–4.3). Work through the step you need or use a known result if you understand it and its assumptions hold. What does it establish here? If you get stuck, locate the first missing premise, interpretation or operation.
+
+**No question yet?** Find a passage where the author draws a conclusion. Read back to see what the author assumed. Ask whether the conclusion follows from those assumptions. If a later step uses it, check whether the assumptions hold there too. You can also begin with a definition, a formula or a construction (§4.1).
 
 For example, a theory of composition lets you combine two operations. Does it let both consume one input, or does the combination require two separately supplied inputs? Recovering that distinction can change the proposed implementation before any code is written.
 

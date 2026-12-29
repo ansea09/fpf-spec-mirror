@@ -6,12 +6,12 @@ section_id: "F.5:8"
 section_title: "Common Anti-Patterns and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__010_common-anti-patterns-and-repairs.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:8 — Common Anti-Patterns and Repairs"
-line_start: 146313
-line_end: 146326
+line_start: 146548
+line_end: 146561
 dependencies:
   - "A.10"
   - "A.15"
@@ -56,7 +56,7 @@ keywords:
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Interpretation tag in label | `Participant-BPMN`, `Task-IEC61131`, `ReviewerSystemRole-SchemeA` | Put source, edition, local boundary, and scheme in the direct declaration, description, or NameCard. |
-| Witness capture | `Observation` chosen because one standard uses it | Recover the exact value and admission; use the comparison as evidence for naming, then choose a neutral head when witnesses diverge. |
+| Witness capture | `Observation` chosen because one standard uses it | Recover the exact value and its admission. Compare what the names imply in a sentence the reader uses. If none fits, try a name for what the definition distinguishes there (F.18 §4.3). Choose a head that favours no source. |
 | System role and status fusion | Approval or access alone is taken to establish a work-facing kind. | Check the actual membership criterion. It can require approval. Establish that status or permission separately. |
 | Evidence role revival | `EvidenceRole` retained as durable ontology | Recover and, if needed, name the evidence-use relation. |
 | Verbified system role | `Reviewing` used as a kind label | Use a concrete kind noun; use Method or Work patterns for action or occurrence. |

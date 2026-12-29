@@ -6,12 +6,12 @@ section_id: "C.41.SR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 108999
-line_end: 109008
+line_start: 109210
+line_end: 109219
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -28,5 +28,5 @@ keywords:
 | Everyone uses “ready” with a different meaning. | Recover the local claims before summarizing. |
 | A missing assignment and an unknown result share one status. | Name whether the next contribution is enabling work or an observation. |
 | Every change restarts every checklist. | Follow the changed premise through reliance and retain sufficient unaffected grounds. |
-| A master form displaces local views that participants need. | Connect the needed claims at the smallest worthwhile granularity. |
+| A master form displaces local views that participants need. | Keep the local views people need. Try sharing fewer details. Could each participant still draw the required conclusions and act in time, even after others act (§§4.1–2)? |
 

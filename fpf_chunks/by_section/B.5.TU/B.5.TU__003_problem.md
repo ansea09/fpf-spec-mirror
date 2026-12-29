@@ -6,12 +6,12 @@ section_id: "B.5.TU:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__003_problem.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:2 — Problem"
-line_start: 55313
-line_end: 55318
+line_start: 55396
+line_end: 55401
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -27,5 +27,5 @@ keywords:
 
 A theory's descriptions usually distribute its usefulness across definitions, examples, constructions and arguments. A reader may know each familiar word yet be unable to assemble these contributions for a new question. Conversely, a familiar calculation can conceal a change of question: the calculation solves the stated equations, while the receiving work needs a condition those equations omitted.
 
-The difficulty has two connected parts. First, discover what the account makes possible and how to obtain that result. Then apply it to the question that justified the work. An answer can also reveal a new question or a useful limitation of the theory.
+The difficulty has two connected parts. First, discover what the account makes possible and how to obtain that result. Connect it to a question you were given or one that the result itself suggests. An answer can also reveal a new question or a useful limitation of the theory.
 

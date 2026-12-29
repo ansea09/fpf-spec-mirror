@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.HCS.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
-line_start: 88778
-line_end: 88989
+line_start: 88892
+line_end: 89103
 dependencies:
   - "A.19"
   - "C.11"
@@ -126,7 +126,7 @@ Identify the entity whose organization might affect the result. Use the starter 
 Build or use a starter pack in this order:
 
 1. Name the admitted holon family or recovered architecture-bearing family. If the source label is method, role, practice, culture, tradition, style, or evidence practice, recover the bearer before choosing heads. A Method admitted by A.3.1 is itself a non-agentive holon; its description, a Work occurrence under A.15.1, and the performing System remain separate. When the label is only a description-side family, name the source-bearing episteme or publication context. Record only the recovery patterns used.
-2. For a single project, propose characteristics from the work the recipient needs and the relation that could change it. To recommend a question across a family, establish the conditions under which it helps, using a common requirement or evidence covering the intended projects. A locally useful characteristic can remain a candidate for wider use.
+2. For a single project, follow a task the recipient needs to perform. Who or what supplies each required contribution (C.30 §4.5)? Try varying a connection or a shared limit. What property of the arrangement could explain a resulting difference in the work? Propose it as a characteristic. To recommend a question across a family, establish the conditions under which it helps, using a common requirement or evidence covering the intended projects. A locally useful characteristic can remain a candidate for wider use.
 3. For each head, name the likely bearer or selected structure.
 4. Record likely C.25 Q-Bundle boundaries when a head is usually composite.
 5. State the first project question. Which design choice could the answer change? Use that to decide whether to carry the head to `C.32.ACS`.
@@ -206,7 +206,7 @@ Use C.32.HCS only to build architecture-bearing family starter packs. For work b
 
 | Failure | Symptom | Repair |
 |---|---|---|
-| `CatalogueAsStarterPack` | Hundreds of terms are copied into the project. | Choose the architecture-bearing family and keep only first heads that can change the next narrowing into project criteria rows. |
+| `CatalogueAsStarterPack` | Hundreds of terms are copied into the project. | Identify what is being organized and for whom (§4.1). Which characteristics suggest a question whose answer could change a design choice? Carry those to C.32.ACS for the first project criteria. |
 | `SoftwarePackOverfit` | Code-module terms are used for a method, role, practice, culture, or tradition without resolving the source label and rebinding bearer and scale. | Recover the described holon or the source-bearing episteme or publication context for a description-side family; name any recovery pattern used, then recover the likely bearer and first project question. Carry an unresolved scale to ACS. Retain only source wording where no such use is identified. |
 | `FunctionalHeadAsArchitectureHead` | A domain function is used as the starter architecture characteristic. | Keep the function as functional demand; name the architecture characteristic that makes it sustainable. |
 | `QBundleHeadAsScalar` | Maintainability, trustworthiness, or teachability is treated as one scalar without a composition rule. | If one specified measure answers the question, state its meaning and conditions. For a wider quality, use C.25 to recover its components and the grounds for any combination. Pass an unresolved boundary to ACS. |

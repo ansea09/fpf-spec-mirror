@@ -6,12 +6,12 @@ section_id: "F.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:4 — Solution"
-line_start: 153074
-line_end: 153343
+line_start: 153309
+line_end: 153580
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -47,7 +47,7 @@ Use `OntologyFirstPlainRewrite` as one connected reading and repair over a natur
 
 2. **Recover the predicate and its participants.** Identify the operation and every participant that changes it. This may be an actor, object, source, target, result, or another required operand. Apply the same question to verbal and relational nouns: recover *of what*, *for what*, *between what*, or another required participant. Leave an argument implicit when the local wording makes the intended value or permitted range clear.
 
-   **Follow a choice through the rewrite.** What does the performer still have to decide? Authors can make a choice for the performer just by selecting the material. Recover the alternatives before that selection. If the reader has to learn to choose, show how to tell which alternatives will serve. If the work is to assess how the performer chooses, preserve those alternatives and the evidence that bears on them. See [§5.1](https://fpf.tools/F.19:5.1).
+   **Follow a choice through the rewrite.** What does the performer still have to decide? Authors can make a choice for the performer just by selecting the material. Which alternatives were open before that selection? If the reader must learn to choose among them, show how to tell which will serve. If the reader must devise an alternative, read the request or follow the work that would use it. What would the alternative need to accomplish? If the author gives a proposal, take one of its features. Which need would it meet? What in the material available beforehand could have suggested trying it? Show what the reader could inspect, compare or change to arrive at a proposal and how to test it. If the work is to assess how the performer chooses, preserve those alternatives and the evidence that bears on them. See [§5.1](https://fpf.tools/F.19:5.1).
 3. **Check predicate compatibility.** Recover what the complete claim asserts under its negation, modality, or conditions, and test the subject and participants under the intended literal or metonymic reading. A positive assertion must assign its predicate to a compatible kind. A denial may correct an evidenced type mistake under the plausible-reader test below. Without that ground, remove the idle alternative.
 
    Keep ordinary metonymy when the relation is established and the reader can still identify who can act or what work is involved. See [§5.4](https://fpf.tools/F.19:5.4).
@@ -68,7 +68,9 @@ Keep ontology visible only where it carries the sentence. A term-source or type 
 
 **Which parts of the reasoning does the reader need?** To report an occurrence, identify the event and the grounds for the report. To teach how to establish a capability, start with the conditions that must hold together. Could the proposed evidence establish each separately while leaving their conjunction open? Recover what would settle the joint question. See [§5.3](https://fpf.tools/F.19:5.3).
 
-Whenever the reader needs to see how a general rule bears on a particular judgement, use E.7:4.1. This can arise in a project justification or an account of a research finding. In a passage meant to teach transferable reasoning, try an unfamiliar job before taking over the objects named by the example. Can the author’s argument help a reader frame the question, look for the participants in the relation that would warrant an answer, and judge the evidence in that job? Follow that move where the original explanation actually derives its answer. An introductory principle followed by a story can still leave the search unexplained. An instruction to “find the important difference” can accurately describe what a successful investigator found while giving the next investigator no starting point. Recover what they could inspect, derive or calculate before they knew the answer. When no such operation or field warrant can be recovered, return to the substance before polishing the sentence.
+Whenever the reader needs to see how a general rule bears on a particular judgement, use E.7:4.1. This can arise in a project justification or an account of a research finding. In a passage meant to teach transferable reasoning, try an unfamiliar job before taking over the objects named by the example. Can the author’s argument help a reader frame the question, look for the participants in the relation that would warrant an answer, and judge the evidence in that job? Follow that move where the original explanation actually derives its answer. An introductory principle followed by a story can still leave the search unexplained. An instruction to “find the important difference” can accurately describe what a successful investigator found while giving the next investigator no starting point. Recover what they could inspect, derive or calculate before they knew the answer.
+
+If the investigator proposed an explanation, say where it goes beyond what the observations establish. Which observation or comparison could have suggested that explanation? For a proposed cause, show how it could have produced what they observed. What would put the explanation in doubt ([B.5 §4.1.2](https://fpf.tools/B.5:4.1.2))? When no such operation or field warrant can be recovered, return to the substance before polishing the sentence.
 
 ##### F.19:4.3.1 - Keep what a passage claims and teaches through a change of wording
 
@@ -247,7 +249,7 @@ After changing words or syntax, reread the changed sentence with the passages ne
 
 **Can the reader still get the result for which you cited a source?** Find a decision the source helps someone make. What would they do differently if they followed the alternative? Trace the reason for that difference to the first choice it affects in your passage. Try to make that choice before and after the rewrite with the illustration covered, including a case where the advice ceases to apply. The citation and the conclusion can both survive the loss of the deciding step. Restore that step or a usable route to it. Say what the source warrants, what you have changed or derived and what would make you reconsider. See [§5.1](https://fpf.tools/F.19:5.1), [E.8 §11](https://fpf.tools/E.8:11) and [C.39.SQ §4.5](https://fpf.tools/C.39.SQ:4.5).
 
-**Check the transitions you introduced.** Read your additions as a new reader would, including the first sentence after you return from an example. Where did you first supply a fact, choose a way to proceed or invent a case? If the job supplies a fact, show where it comes from when that affects the decision. If you made a choice the reader needs to learn, restore how to make it (§4.3.1). In the grounding section a new example can begin just where the previous one ended. Signal what it illustrates before its first assumption. For a counterexample, identify the claim at risk before giving the case, then say which part of the claim fails and what still holds.
+**Check the transitions you introduced.** Read your additions as a new reader would, including the first sentence after you return from an example. Where did you first supply a fact, choose a way to proceed or invent a case? If the job supplies a fact, show where it comes from when that affects the decision. If you made a choice the reader needs to learn, restore how to make it (§4.3.1). Try the revision with the choice still open. Could the reader identify what to act on, carry out the operation and recognize its result in time ([C.11.DUA §4.1](https://fpf.tools/C.11.DUA:4.1))? In the grounding section a new example can begin just where the previous one ended. Signal what it illustrates before its first assumption. For a counterexample, identify the claim at risk before giving the case, then say which part of the claim fails and what still holds.
 
 The earlier semantic verdict does not transfer to new wording. Reuse a judgement about an unchanged passage when the repair leaves its meaning and use unaffected. A local edit does not require a new reading of the whole document.
 

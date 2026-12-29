@@ -6,12 +6,12 @@ section_id: "C.11.CRC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.CRC/C.11.CRC__007_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
   - "C.11.CRC:5 — Archetypal Grounding"
-line_start: 64565
-line_end: 64590
+line_start: 64667
+line_end: 64692
 dependencies:
   - "A.1.CSD"
   - "A.10"

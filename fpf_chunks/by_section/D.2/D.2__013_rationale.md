@@ -6,12 +6,12 @@ section_id: "D.2:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__013_rationale.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:9 — Rationale"
-line_start: 113400
-line_end: 113403
+line_start: 113621
+line_end: 113624
 dependencies:
   - "A.1"
   - "A.15"

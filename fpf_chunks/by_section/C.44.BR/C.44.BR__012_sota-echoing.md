@@ -6,12 +6,12 @@ section_id: "C.44.BR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:11 — SoTA-Echoing"
-line_start: 111526
-line_end: 111535
+line_start: 111737
+line_end: 111746
 dependencies:
   - "A.15.10"
   - "A.15.7"

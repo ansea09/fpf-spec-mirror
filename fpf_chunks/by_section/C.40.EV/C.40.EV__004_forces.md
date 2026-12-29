@@ -6,12 +6,12 @@ section_id: "C.40.EV:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.EV/C.40.EV__004_forces.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
   - "C.40.EV:3 — Forces"
-line_start: 107775
-line_end: 107781
+line_start: 107986
+line_end: 107992
 dependencies:
   - "C.18"
   - "C.19"

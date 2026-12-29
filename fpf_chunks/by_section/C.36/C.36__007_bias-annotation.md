@@ -6,12 +6,12 @@ section_id: "C.36:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__007_bias-annotation.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:6 — Bias-Annotation"
-line_start: 94355
-line_end: 94366
+line_start: 94469
+line_end: 94480
 dependencies:
   - "A.1"
   - "A.10"
@@ -68,6 +68,6 @@ keywords:
 | **Gov** | A case card, project choice, intervention proposal, or observed population trend is read as authorization, responsibility, acceptance, or policy. | Keep each project decision and authority claim with the pattern for that claim; C.36 records only the cultural relations and intervention distinctions at issue. |
 | **Arch** | One platform, archive, genre tree, lifecycle, or dashboard is treated as the cultural architecture. | Recover the relevant Methods, Work, subjects, memory epistemes, mediation, recognition, selection, measurement, and refresh relations; use architecture patterns only for architecture claims. |
 | **Onto-Epist** | A familiar label, publication, model, score, or intervention card becomes the practice, population, variant, relation, performed Work, or effect. | Recover the object and relation under the applicable pattern; keep descriptions and records distinct from the subjects and occurrences they describe. |
-| **Prag** | Every optional card field is filled, while the project still cannot say what is supported or worth continuing or changing. | Start with the one-sentence case and open only fields whose identities change the conclusion, proposal, Work, effect, comparison, or return. |
+| **Prag** | Every optional card field is filled, while the project still cannot say what is supported or worth continuing or changing. | State in one sentence what changed or could change in the practice and for whom (§1.3). What could still differ under that description? Add an optional field only when identifying the participant, variant, action or other subject it refers to matters to the conclusion, proposal, Work, effect, comparison or later return. |
 | **Did** | Specialist evolutionary language or formal relation lists hide the recognizable project situation. | Identify what the participants pass on or change in terms they can use. Keep the notation or explanation they need to see what follows and where it stops. |
 

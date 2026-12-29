@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 98698
-line_end: 98743
+line_start: 98896
+line_end: 98947
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -27,6 +27,12 @@ keywords:
 ### C.39.SMS:11 - SoTA-Echoing
 
 **Comparing two jobs (§4.3).** [Loewenstein, Thompson and Gentner (2003), Results](https://groups.psych.northwestern.edu/gentner/papers/LoewensteinThompsonGentner03.pdf) compared training on the same two cases with instructions to compare them or to analyse them separately. In a subsequent negotiation simulation the groups instructed to compare obtained higher mean joint expected value. The direct contrast in use of contingent contracts was uncertain (24/60 versus 8/37, reported p = .06). Adapt the comparison in §§4.3 and 4.6.1. Let practitioners compare the two jobs rather than encounter them separately when the correspondence itself needs teaching. To assess discovery, withhold the pairing until after the attempt. Try the contrast again if the jobs or the intended use change. The proposal to recover a missing operation from a second practice needs its own evidence of effectiveness.
+
+**Who gets to invent the move?** [Freudenthal, *Mathematics as an Educational Task*, preface](https://link.springer.com/book/10.1007/978-94-010-2903-2) describes how definitions obtained late in the work can come first in the exposition. He asks how a learner could arrive at the result with guidance. [Gravemeijer and Doorman, §3](https://webspace.science.uu.nl/~doorm101/proo/docs/ESM-artikel.pdf#page=4) explain how to guide learners from their own operations towards a mathematical construction. **Adapt** that thought experiment in §4.1 to choosing the very question for a synthesis. The finished question can already contain a discovery readers need to learn to make. Give it directly when their task starts with that discovery in hand.
+
+**How does a disagreement become a problem worth solving?** [Dewey, *Logic*, VI.II](https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf#page=7) distinguishes recognising a problematic situation from determining the problem. [Ananth, Baer and Deichmann (2025), “Activities”](https://doi.org/10.1177/01492063241291532) distinguish finding, framing and formulating problems in organisational research. Trying a solution can also reveal the problem. In §4.1.1 we adapt these distinctions and add the return from the rival accounts to the work. Derive the test of success from what the practitioner wants to accomplish. A connection can reveal a new aim even where the accounts agree.
+
+**What can an identification accomplish?** [Rodin, *Venus Homotopically*, §6](https://philomatica.org/wp-content/uploads/2020/06/210.pdf#page=10) links the observations by a construction with empirically testable consequences. In [§4.4 of his later analysis](https://philomatica.org/wp-content/uploads/2024/07/dtt_15.07.2024.pdf#page=40) compare identifying one persisting body with treating two stages as parts of one history. In §5.6 adapt the first construction. We add the comparison of tasks. Whether we can aim the instrument or discriminate between predictions depends on what it can reveal. Reconsider the identification if the rule for following an object changes.
 
 **Reopening the search.** Adopt the return to earlier material. When eligibility widens, [Hodder and colleagues, *Cochrane Handbook* (2026), §21.3.1.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21), recommend reconsidering the search strategy, including retrospective search where necessary. This can mean repeating a costly search. Updating by date alone risks missing older work. In §4.6 also ask how a contribution excluded under the old question could first suggest the wider one.
 

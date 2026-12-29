@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.4.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.2.4 — Episteme Evidence-Use and Status-Use Relations"
-line_start: 7072
-line_end: 7379
+line_start: 7074
+line_end: 7381
 dependencies:
   - "A.10"
   - "A.2"
@@ -142,7 +142,7 @@ These names are repair vocabulary for status-use relations. Durable status famil
 
 #### A.2.4:4.3 - Minimal Evidence-Use Statement
 
-Write only fields that decide this first use:
+Keep the distinctions required by §4.1, including which subject the evidence concerns when that matters. Could the same short statement fit a different subject, period or reading that changes what the evidence supports? Restore any missing distinction or limit the use. Write only the fields needed for this first use:
 
 ```text
 Episteme evidence-use statement:

@@ -6,12 +6,12 @@ section_id: "C.40:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 104064
-line_end: 104075
+line_start: 104273
+line_end: 104284
 dependencies:
   - "C.11"
   - "C.18"
@@ -27,7 +27,7 @@ keywords:
 | --- | --- |
 | Cataloguing possibilities is called generation. | Perform the feasible material change and examine its result, or state the missing operation. |
 | Every search must invent a new goal. | Develop material for the selected contribution when that is the use. |
-| Only today's winner is retained. | Keep a lesser intermediate when a specific attainable continuation warrants its burden. |
+| Only today's winner is retained. | Vary a condition the winner relies on (§4.6). What could you still do, change or test with an intermediate result or a rejected variant? Could you recover that opportunity in time without it (§4.12.2)? Keep it when the work it would enable warrants the cost. |
 | Everything novel is retained. | Compare further use, cheap retention and stopping against costs and displaced work. |
 | A source success certifies a target. | Establish which source conditions carry to the target. Use a target trial when performance must be observed or a material uncertainty remains. |
 | A file transfer is called a capability transfer. | Recover the receiving participant's means, skill and permission separately. |

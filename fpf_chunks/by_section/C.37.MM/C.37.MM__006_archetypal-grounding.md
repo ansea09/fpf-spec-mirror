@@ -6,12 +6,12 @@ section_id: "C.37.MM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:5 — Archetypal Grounding"
-line_start: 95372
-line_end: 95405
+line_start: 95486
+line_end: 95519
 dependencies:
   - "B.5.MR"
   - "C.2.1"

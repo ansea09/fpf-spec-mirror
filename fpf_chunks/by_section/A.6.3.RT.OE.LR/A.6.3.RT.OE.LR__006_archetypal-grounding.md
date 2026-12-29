@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:5 — Archetypal Grounding"
-line_start: 23429
-line_end: 23454
+line_start: 23475
+line_end: 23524
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -46,4 +46,28 @@ A plan view shows two sliding panels crossing the same strip of floor. A note be
 To find out whether the learner would notice the risk, start with the ordinary design brief and the available drawings and motions, without the note or any highlighted crossing. Before asking about interference, observe which features the learner compares, where they stop and what further view they request. Even asking which swept regions to compare could suggest the problem. If the task is just to choose the view, you can point out the crossing. If the marked plans are all you have, report what the learner achieved with that help (§4.4).
 
 A later sketch showing a clash at the original height can explain the proposal. If the original designer had already proposed raising the rail for ease of cleaning, the sketch need not reveal how the idea arose. Suppose a trial shows that cleaning is now easier. The panel also passes above the other one. When did anyone suggest using that clearance to open both at once? Look for the first change to the opening sequence and the reason given for it. The trial alone would leave that turn in the reasoning open (§4.2).
+
+#### A.6.3.RT.OE.LR:5.4 - What can I do with the same equation?
+
+A designer must divide a stock of `n` identical units between two named stations. Either station may receive none. Count whole units and use the entire stock. Let `x` and `y` be the amounts assigned to the first and second station, respectively. For nonnegative integers `n`, `x` and `y`, the instruction and the equation `x + y = n` allow the same ordered pairs. Entering the equation in a language with rules for checking the domains and the sum can make the test automatic. Requiring `x ≤ y` in that same language excludes `(n, 0)` for positive `n`. It still permits `(0, n)`. The second change refines the model for a question about the ordered pair.
+
+Ask instead how many units are assigned in total. With the same stock, adding the restriction leaves that answer unchanged. Now compare two other ways of refining the original model. One requires giving the whole stock to the first station, the other to the second. Both still give the same total. With a positive stock, no allocation meets both requirements. Agreement on the total alone cannot place the models in one chain of refinements.
+
+Go back to the original equation. Given a pair, add and compare. To **construct** a pair, suppose you have chosen the first quantity. What is left of the total? The second must be `n − x`. Requiring it to be nonnegative gives `x ≤ n`. Choose any integer from zero through `n` and supply the remainder. This gives every allowed pair because the sum fixes the second value once the first is known. The formula stayed in place while we changed what we did with it.
+
+What could the designer learn to do in other work? When a total is fixed, try making the last contribution depend on the earlier ones. Use the limits on the last contribution to find what you can still choose earlier. Try this before the next design is complete. Can the last contributor know the earlier choices in time? If the last contribution comes in whole packs, the remainder must also be a multiple of the pack size. An arbitrary earlier choice can defeat the construction. “Keep the total unchanged” omits both how to construct the last contribution and how to discover the restriction on the first.
+
+#### A.6.3.RT.OE.LR:5.5 - When are the same possible sequences too little?
+
+Consider a procedure with a preparation A and two finishes B and C. In one version, A equips you to choose either finish afterwards. In the other, you must fit one of two parts during A. One enables B only and the other C only. Neither can be exchanged once fitted. If we record only the letters, both versions allow exactly the completed sequences AB and AC. If you know the finish in advance and can select the part, either version can serve.
+
+Suppose instead you have to prepare once before the request arrives. “After A you can finish with B or C” invites an unwarranted reading of the second version. Try asking **which preparation leaves both finishes available**. In the first version one does. In the second each rules one out. No comparison of the two lists of completed sequences could tell us that. Record when the choice of part is made and how it affects the next move. To keep the later choice in the actual work, try making the parts interchangeable or deferring the fitting. Either change needs a way to complete the work on time.
+
+#### A.6.3.RT.OE.LR:5.6 - How much of the calculation belongs in the advice?
+
+A tool checks whether a query matches exactly one section. Suppose the tool opens the section in that case and otherwise says “choose from the list”. What does that advice require? The reader needs a list with at least one entry. Could the check fail when there is none?
+
+Let `n` count the matches. The test `n = 1` suffices for the automatic opening. Its failure leaves both `n = 0` and `n > 1` possible. A reader who learns only that the test failed cannot tell these cases apart. A reader shown an empty list can tell, but still cannot follow the advice.
+
+For several matches, show the headings and let the reader inspect the sections before choosing. For none, say so. Suggest looking for a distinctive phrase from the passage, searching by topic or asking for the source. If the display already distinguishes the cases, the advice can refer to what the reader sees. We found the missing distinction by working back from an action the reader needs to take.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 106736
-line_end: 106748
+line_start: 106947
+line_end: 106959
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -32,7 +32,7 @@ keywords:
 | --- | --- | --- |
 | Keep only today's best | Later reachability and useful exploration can disappear with a currently weaker candidate. | State the retention reason independently of current-front membership. |
 | Strike out each alternative that has a substitute | Two exclusions can each rely on the alternative removed by the other. | Recheck the remaining choices together under each change that matters (§4.4.1). |
-| Keep everything | Retention consumes resources and loses its practical purpose. | Name the later use, cost, reconsideration trigger, and discard condition. |
+| Keep everything | Upkeep can crowd out more useful work. | If this option lapses, what use or further inquiry might we lose (§4.2)? Compare the cost of upkeep with the cost and feasibility of recovering it in time. If you keep it, say when to reconsider and what would defeat the reason for keeping it (§4.6). |
 | Every step starts from today | Earlier gains are counted again and earlier obligations vanish. | Reconstruct each step from its own inherited configuration. |
 | First in the sequence means enabling | Temporal order is mistaken for a supported stepping-stone relation. | Use a qualified connection to the later option, or retain only a candidate stepping stone. |
 | Saved means available | A note is treated as reserved capacity, maintained capability, or permission. | Qualify the option's continued availability or label it conditional. |

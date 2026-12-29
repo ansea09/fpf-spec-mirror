@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.9.DA.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.9.DA — Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)"
-line_start: 122111
-line_end: 122574
+line_start: 122340
+line_end: 122803
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -363,9 +363,9 @@ E.9.DA finding:
 
 Use this row when the finding must be reusable in a structured form. In an ordinary bounded review, you may put the same precise diagnosis and repair direction in the handoff or repaired text. Labels such as `weak DRR`, `needs more evidence`, or `architecture unclear` leave the repair unspecified in either form. Record each independently repairable defect once and identify all affected coordinates or statuses, preserving their distinct values and rationales.
 
-When `E.22`, `E.23`, absorption, or exceptional-improvement framing requests improvement, below-floor claims support finding rows and subsequent repair. Use a proposal row for an above-floor change only when it offers a substantive, non-dominated improvement within the declared authoring use. It might settle the answer more decisively, change the adopted source payload, assign a selected-locus obligation, decide an architecture split or merge, close a rejected alternative, specify a first drafting action or regression case, or remove or relocate apparatus that would otherwise enter the pattern prose.
+When `E.22`, `E.23`, absorption, or exceptional-improvement framing requests improvement, below-floor claims support finding rows and subsequent repair. To look for a change, try drafting from the decision under a condition you varied in §4. Where the author would have to guess, try supplying the missing ground or stating who can settle the question. Compare the resulting drafts with what the record already supports. Use a proposal row for an above-floor change only when it offers a substantive, non-dominated improvement within the declared authoring use. It might settle the answer more decisively, change the adopted source payload, assign a selected-locus obligation, decide an architecture split or merge, close a rejected alternative, specify a first drafting action or regression case, or remove or relocate apparatus that would otherwise enter the pattern prose.
 
-A value below `5` is not in itself a defect. Stopping at `4` requires loci showing why a further change to decision content is dominated, unavailable, or outside scope.
+A value below `5` is not in itself a defect. When further improvement is requested and you stop at `4`, point to the passages you tested and explain why none of the changes considered is worth making within the stated limits (E.22 §4.3).
 
 ### E.9.DA:5 - Worked slices
 
@@ -414,7 +414,7 @@ A small editorial decision can use `E.9` directly. In an ordinary DRR review, ju
 | `CC-E9DA-8` | Check whether any intended value or protected trade-off worsened when visible decision-adequacy values improved; report any observed loss. |
 | `CC-E9DA-9` | In an ordinary bounded review, cite the evidence needed for each substantive finding or repair. In a complete reusable coordinate result, state the full `DRRDecisionAdequacyEvidenceBasis`, including only the bounded omitted-question search basis needed by the reliance; identify missing or unchecked source-currentness, inheritance, selected-locus, architecture, comparator or omitted-question evidence and complete the needed check before assigning the affected value. Lower a value only when the coordinate's rule makes the established inadequacy a lower value. |
 | `CC-E9DA-10` | Use the value-appropriate adjacent comparison in §4.4a for every assigned value, including the endpoint rule for `0` or `5`. |
-| `CC-E9DA-11` | Keep ordinal values as ordinal content-evaluation result claims, not repair targets. Every required coordinate below its effective floor prevents `admissibleForDeclaredAuthoringUse`; an architecture blocker or required split is noncompensatory. Above-floor improvement requires substantive non-dominated proposal rows when requested and cannot close by adding source volume, selected-locus tables, boundary catalogues, quality proof, or process evidence that does not make the `DRR` more decisive for its required authoring use. A no-proposal or stay-at-current-value disposition must name loci and why no worthwhile decision-content move remains. |
+| `CC-E9DA-11` | Keep ordinal values as ordinal content-evaluation result claims, not repair targets. Every required coordinate below its effective floor prevents `admissibleForDeclaredAuthoringUse`; an architecture blocker or required split is noncompensatory. Above-floor improvement requires substantive non-dominated proposal rows when requested and cannot close by adding source volume, selected-locus tables, boundary catalogues, quality proof, or process evidence that does not make the `DRR` more decisive for its required authoring use. For a no-proposal or stay-at-current-value judgement, name the passages, alternatives and search limits. Show why the comparison supports no worthwhile change to the decision within those limits. To rule out every improvement, cover the remaining possibilities too. |
 
 ### E.9.DA:8 - Common anti-patterns and repairs
 

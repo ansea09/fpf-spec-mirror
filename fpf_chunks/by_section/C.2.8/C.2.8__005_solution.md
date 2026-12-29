@@ -6,12 +6,12 @@ section_id: "C.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:4 — Solution"
-line_start: 61447
-line_end: 61558
+line_start: 61549
+line_end: 61660
 dependencies:
   - "A.17"
   - "A.18"
@@ -84,7 +84,7 @@ A reader can correctly recover an unsupported assertion. To count warranted rela
 
 Keep track of **which relations** the reader recovers correctly. Under comparable conditions ESI improves if the reader recovers every selected relation as before and adds another. If each adds something, keep the trade-off unless a justified scale resolves it. Equal counts may hide a decisive loss.
 
-**What can I measure on the next reading?** Choose the required distinctions before seeing the responses. For each, find a change that matters and a nearby change that should leave the inference intact. Check the participants, direction, condition and consequence recovered. If the reader needs relations together, include the combined inference as a separate question. Count it once even when repeated.
+**What can I measure on the next reading?** Choose the required distinctions before seeing the responses. Trace each distinction to the step that uses it. Try changing a participant, condition or direction there while keeping the other requirements compatible. Derive the answer again. Where possible, contrast a change that alters the inference with a nearby one that leaves it intact. If no such pair is admissible, state which comparison remains untested. Check the participants, direction, condition and consequence recovered. If the reader needs relations together, include the combined inference as a separate question. Count it once even when repeated.
 
 **Who knows the question while choosing the material?** To assess one selection for several requests, keep it fixed as requests change. Suppose the reader takes the first statements up to a limit, and each requested result needs a known set of statements which together suffice. Each statement occurs once. Mark the union of those sets. Every adequate prefix must contain all the marks. A writer free to reorder can put them first, so their number gives the minimum. With fixed order, read through the last mark or stop immediately if none are required. If the writer knows the request in advance, mark only what that request needs (§5.3). If another derivation is possible, check necessity again.
 

@@ -6,12 +6,12 @@ section_id: "A.19.ECS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ECS/A.19.ECS__002_problem-frame.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.19.ECS — CharacteristicSpace Construction: Define What Counts as Better"
   - "A.19.ECS:1 — Problem frame"
-line_start: 40564
-line_end: 40591
+line_start: 40643
+line_end: 40670
 dependencies:
   - "A.17-A.19"
   - "C.16"
@@ -43,7 +43,7 @@ The ordinary output is an evaluation characteristic-space specification: a group
 - Use `F.18` when the problem is durable naming.
 - Use `E.21`, `E.9.DA`, or `E.2.DA` when the evaluated EntityOfConcern is respectively one FPF pattern version, one `DRR`, or one FPF-level Pillar-adequacy evaluated EntityOfConcern.
 
-**First useful move.** State what is being evaluated, for which use, and what decisions a difference in the result could change. Establish which different outcomes are possible in that domain and which inputs fall outside it. Use attainable cases to test the distinctions. Where a rule excludes an outcome, give the grounds for that exclusion. A case that has yet to be found leaves its attainability open.
+**First useful move.** State what is being evaluated and for which use. From the requirements of that use, find a condition the recipient relies on. Look for ways the object could meet it or fall short (§4.2, move 2). What difference would that make to the recipient’s findings or choices? Establish which outcomes are possible in that domain and which inputs fall outside it. Use attainable cases to test the distinctions. Where a rule excludes an outcome, give the grounds for that exclusion. A case that has yet to be found leaves its attainability open.
 
 **Existing-evaluation boundary.** If the answer is "use this existing evaluation" and the evaluated object kind, use scope, floor, protected trade-offs, and stop meanings are already recoverable, do not construct a new `CharacteristicSpace`.
 

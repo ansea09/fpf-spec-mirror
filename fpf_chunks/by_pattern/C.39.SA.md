@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SA.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
-line_start: 100008
-line_end: 100252
+line_start: 100217
+line_end: 100461
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -58,7 +58,7 @@ A designer asked for one feasible arrangement can settle a choice that someone l
    In your work, follow the relation in the direction the question calls for. For a promise about an assembled system, follow the parts and interfaces that supply the service. For a reported fault at a component, start with its connection to the equipment in use at the time. Could that component serve more than one whole? Could different arrangements give the same reported result? A fact about one part can settle the question if you can show how the conclusion follows.
 
    When several kinds of holon matter, establish what counts as a constituent for each. The steps a Method calls for and the performances that made up a particular job can have different compositions. To establish which Method the job enacted, compare what actually happened during that job with the Method (A.15.1:4.1). An account of that job is an episteme whose claims may provide evidence of what happened. Trace each kind across its own scales and explain any connection between kinds that the conclusion needs. For a functional control layer, distinguish the responsibility assigned to it, the Methods that implement it and the controllers that perform the work where these distinctions matter.
-2. **Try answering from the model.** Apply the recipient’s actual calculation or decision rule. Vary together the inputs and arrangements that the model leaves open. Respect their joint constraints. Can the result cross the decision boundary while every recorded fact stays true? Trace the change back to the first missing distinction. Represent that distinction or obtain a sufficient observation of the result directly. A changed question can make a detail essential that a previous total allowed you to omit ([§5](https://fpf.tools/C.39.SA:5)).
+2. **Try answering from the model.** If you have no model yet, start with the participants and relation from step 1. State how the parts contribute to the property in question as far as you know. Vary together the inputs and arrangements the model leaves open, respecting their joint constraints. For a calculation or decision, apply the rule the recipient uses. With every recorded fact still true, could the result cross a decision boundary or change the value or explanation the recipient needs? Trace the change back to the first missing distinction. Represent that distinction or obtain a sufficient observation of the result directly. A changed question can make a detail essential that a previous total allowed you to omit ([§5](https://fpf.tools/C.39.SA:5)).
 
    For an unexplained discrepancy, locate the last verified agreement and the first known divergence. Trace the changes in that interval. Compare the events with their records, including when each was assigned to the interval. A discrepancy can come from the work, its observation or its representation. Use B.5:4.1.2 to develop competing explanations.
 

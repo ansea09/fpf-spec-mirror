@@ -6,12 +6,12 @@ section_id: "A.6.CO.ST:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.ST/A.6.CO.ST__011_rationale.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
   - "A.6.CO.ST:10 — Rationale"
-line_start: 18664
-line_end: 18667
+line_start: 18668
+line_end: 18671
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

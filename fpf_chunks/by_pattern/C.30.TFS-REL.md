@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.TFS-REL.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30.TFS-REL — Use Transformation-Flow Structures and Networks in Architecture"
-line_start: 85064
-line_end: 85537
+line_start: 85178
+line_end: 85651
 dependencies:
   - "A.10"
   - "A.15"
@@ -168,7 +168,7 @@ C.30.TFS-REL is the C.30 entry record to E.18 and E.18.NET when an actual archit
 
 **Which part of a flow matters to this design?** Work back from the effect to the recipient who needs it. Which results must reach that recipient? Which conditions must hold together? Identify the participants in each joint condition and where it applies. For a transfer, trace the production, passage and use of the result. Which alternative sources and paths remain available under the proposed change? Follow the surviving connections forward to check the combined effect. A feasible path can establish possibility. For a required outcome, account for the choices or failures the design must tolerate.
 
-**Could the result have arrived another way?** To [identify an actual transfer](https://fpf.tools/E.18.NET:4.7), start with the result the recipient used. Work back through the transformations that produced it to the inputs they used on that occasion. Contact with another source can occur without any use of its answer. Does delivery require a fresh contribution from that source? Allow earlier results that remain usable and see whether delivery can proceed without a new contribution. Does it depend on that source at all? Exclude its earlier contributions and anything that relies on them as well. In each test keep the other conditions fixed. Include permitted routes outside the diagram and independent ways to obtain the same result. A surviving route defeats necessity even if nobody used it. To establish necessity, first establish that delivery is possible, then show why all the alternatives fail.
+**Could the result have arrived another way?** To [identify an actual transfer](https://fpf.tools/E.18.NET:4.7), start with the result the recipient used. Work back through the transformations that produced it to the inputs they used on that occasion. Contact with another source can occur without any use of its answer. Does delivery require a fresh contribution from that source? Allow earlier results that remain usable and see whether delivery can proceed without a new contribution. Does it depend on that source at all? Exclude its earlier contributions and anything that relies on them as well. In each test keep the other conditions fixed. Look beyond the diagram. For each missing input, check the available records and procedures or ask the recipient what they could retrieve, derive or request in time. Check the sources, permissions and dependencies of each proposed route, including independent ways to produce the result. Test the required inputs together. A surviving route defeats necessity even if nobody used it. To establish necessity, first establish that delivery is possible, then show why all the alternatives fail.
 
 C.30.TFS-REL supplies only the architecture-to-transformation-flow use boundary. The field set in section 1 names the contributions that a use may need. An existing account can carry these contributions if it is sufficient and qualified and has accessible exact returns. No separate form or entries for unused optional fields are required, and no populated field makes a direct relation obtain.
 

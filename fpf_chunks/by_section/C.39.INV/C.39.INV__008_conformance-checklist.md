@@ -6,12 +6,12 @@ section_id: "C.39.INV:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:7 — Conformance Checklist"
-line_start: 97676
-line_end: 97682
+line_start: 97800
+line_end: 97806
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -33,8 +33,8 @@ keywords:
 
 ### C.39.INV:7 - Conformance Checklist
 
-* What would the next person be able to do with the intended result? Which part of the old way of obtaining it can you change?
-* Can you follow at least one proposed action through its effects to a use, with the necessary means, timing and authority? Where is the first unsupported step?
+* How would you recognise an acceptable result? For an intended use, what would the next person be able to do with it? If an earlier way exists, which part can you change?
+* Can you follow at least one proposed action through its effects to the required result or use, with the necessary means, timing and authority? Where is the first unsupported step?
 * If you rule out a family of methods, what keeps every member from succeeding? Would a changed starting operation break that reasoning?
 * What could expose a failure, who could act on it, and what remains untested? Does your conclusion concern a possible design, a demonstrated result, or an ability to invent again?
 

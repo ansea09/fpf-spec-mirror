@@ -6,12 +6,12 @@ section_id: "E.23:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:4 — Solution"
-line_start: 140587
-line_end: 141006
+line_start: 140822
+line_end: 141241
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -420,7 +420,7 @@ The process and coaching sequence is developed from Mike Rother's *The Toyota Ka
 
 #### E.23:4.5 - Operation-family selection
 
-An operation family is selected only when the loop account names:
+To propose an operation, follow a failure or a risk through the work. Where could someone still prevent or detect it? Try supplying information or assistance there. What could they now do in time and how would that affect the next version or its evaluation? Compare the work with and without the proposed help (§4.6). For an improvement pass, select an operation family only when the loop account names:
 
 1. one scale-qualified predicted evaluation-result change;
 2. failure mode addressed;

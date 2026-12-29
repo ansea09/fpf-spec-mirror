@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SQ.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
-line_start: 98945
-line_end: 99245
+line_start: 99149
+line_end: 99454
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -52,7 +52,7 @@ If one explanation is meant to replace several, what must we still learn separat
 
 **Ask which conclusions have to travel together.** Change a condition where one school encounters it. Before consulting the proposed answer, work out which other conclusions should change, which should survive and which should become undecidable. Then let someone derive those consequences from the synthesis and the premises available in each practice. Compare the grounds as well as the answers. A discrepancy tells you where to look. To judge the whole promise you also need to know what your comparison could have missed.
 
-*What did we need to understand or do? → Which differences could change that answer? → What lets us derive the answers together? → What could we stop maintaining separately? → What can the next practitioner still work out when a premise changes?*
+*What did we need to understand or do, and why? → What would count as succeeding? → Which differences could change that answer? → What lets us derive the answers together? → What could we stop maintaining separately? → What can the next practitioner still work out when a premise changes?*
 
 #### C.39.SQ:4.1 - Whose question, and how much of it?
 
@@ -70,6 +70,10 @@ A proposal to integrate knowledge is in scope even if inspection finds only exam
 **Who would use the result?** Ask a practitioner to describe the work without its title. Who could recognise the occasion and what can that person, team or device do about it? If nobody can tell, try separating the work of explaining a change, making it possible and bringing it about ([C.39.SMS §4.2](https://fpf.tools/C.39.SMS:4.2)). A role can lack a familiar name or a current holder. Neither finding settles whether we know how to do the work.
 
 #### C.39.SQ:4.2 - Can we derive it together?
+
+**What happened to the problem?** Before looking at the proposed solution, try the work that prompted the synthesis. Where would you get stuck? What new possibility could you pursue? [Formulate the task and a test of success](https://fpf.tools/C.39.SMS:4.1.1) in the terms of that work. Compare with the author’s formulation, including any problem cards. Which tasks or criteria did either account miss? If the author changed the task, what supports the change and what happened to the earlier purpose?
+
+Now use the proposed synthesis from the same starting point. For each required use apply the test you derived from the original work. Compare with the author’s test where available. If a criterion remains in doubt, return to §4.1. What difference would it make to the result? Try a consistent account in which the practitioner still lacks a way to proceed. Would the test detect the loss? Conversely, try doing the work while leaving a disputed claim open. When deciding that claim is itself the task, check the grounds for the decision. When someone needs a way to act, try the operation with the means and time they have. Keep an achieved result even where another question remains open.
 
 **Does a translation preserve the achievement?** Recover each claim with its speaker, occasion and context. Distinguish what participants did or said, how the study authors interpreted it and what the synthesis author adds. Translate the relevant concepts into the other school's terms and back. Which agreements survive? Where do the accounts contradict each other? Recover what would support each reading in its original setting. Keep an unresolved difference visible. Then seek a conclusion from the translations together and return it to each context. What can it explain, and where does it fail? Checking that the wording travels does not settle this second question (§11).
 
@@ -105,7 +109,7 @@ A proposal to integrate knowledge is in scope even if inspection finds only exam
 
 **Match the grounds to the claim.** Derive a rule for arbitrary admitted inputs. If you reduce the work to cases, show why the reduction preserves every distinction on which the answer depends, including interactions. Then reason over the resulting classes or exhaust the actual finite domain against an independently justified criterion. Exhausting a domain chosen for convenience does not establish the reduction. One construction can prove possibility. One admissible failure defeats a guarantee. An illustration helps a reader understand the argument (E.7:4.1). It adds no further warrant. C.39.SMS:4.4 gives a way to check bodies of rules.
 
-Once the argument settles the question, stop testing it. A further test needs an unresolved question its outcome could settle, such as whether a particular implementation follows the rule. Return that observation to **that** question. If the review supplies no grounds for its verdict, withhold the verdict and reassess from the work. Failure of a review does not by itself show a defect in the synthesis.
+Once the argument settles the question, stop optional testing of that claim. Carry out any separate test the assignment requires. For an additional test, identify an unresolved question its outcome could settle, such as whether a particular implementation follows the rule. Return that observation to **that** question. If the review supplies no grounds for its verdict, withhold the verdict and reassess from the work. Failure of a review does not by itself show a defect in the synthesis.
 
 For an observed tendency, identify the population, opportunities, selection, comparison, errors and uncertainty that bear on use. Look for the occasions absent from the reports. An observation can invalidate an assumption of a proof. A sound derivation from that assumption still cannot establish that the assumption holds in a practice.
 
@@ -208,7 +212,7 @@ If a link fails, retain the earlier conclusion at the scope its grounds support.
 
 **Did the evaluation change too?** When both account and rule change, apply both rules to both versions against the same independently established requirements, wherever the rules apply (A.19.ECS:4.5). Holding the version fixed reveals changes in what the rule credits. Holding the rule fixed reveals changes it can detect in the account. Do this even when the reported grades agree. Check which decisions improve and which regress at what cost. Separate a test never performed from a test unable to see the difference.
 
-Stop when the decision is supported and another comparison would not justify its cost (C.11.DUA). Identify the remaining restriction even at 4. Reopen the dependent judgements when a source, interpretation, recipient, means of access, serious alternative or counterexample changes the grounds.
+Stop when the grounds suffice for the decision or findings requested, you have made the comparisons due and another comparison would not justify its cost (C.11.DUA). If a required comparison is still out of reach, say what is missing and which judgements stand without it. Identify the remaining restriction even at 4. Reopen the dependent judgements when a source, interpretation, recipient, means of access, serious alternative or counterexample changes the grounds.
 
 ### C.39.SQ:5 - Archetypal Grounding
 
@@ -277,6 +281,7 @@ A field with explicit proofs makes omissions easier to exhibit. Tacit craft may 
 
 ### C.39.SQ:7 - Conformance Checklist
 
+* Which problem can practitioners now solve, with what means, and what would reveal a remaining gap?
 * Can someone recover the version, receiving work, conditions, independently derived scope and comparison alternative?
 * For each required property, can they locate the grounds, recover the value or reason for leaving it open, and tell which change would matter?
 * Can they distinguish a premise the practitioner may use from an answer the synthesis should supply? If they report a total, what did they count once, on what grounds and at what scale?

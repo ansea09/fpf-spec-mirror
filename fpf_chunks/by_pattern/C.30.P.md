@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.P.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30.P — Clarify Architecture and Structure Wording (Precision Restoration)"
-line_start: 82876
-line_end: 83109
+line_start: 82990
+line_end: 83223
 dependencies:
   - "A.10"
   - "A.15"
@@ -91,7 +91,7 @@ Typical triggers:
 
 **What this buys.** The reader can state the intended claim, retain its useful content, and use the pattern that addresses the remaining question. Clear ordinary wording needs no repair record.
 
-**First useful move.** Recover what the sentence says and what the reader needs to do with it. Keep adequate ordinary wording. Otherwise rewrite the ambiguous claim, then use its subject pattern for any remaining substantive question. A repair note is optional when the repair needs to remain inspectable.
+**First useful move.** Recover what the sentence says and what the reader needs to do with it. Keep adequate ordinary wording. Otherwise check the plausible readings against the surrounding claims (§4.1). Clarify what the wording supports. If the difference still matters, say what would settle it. Use the subject pattern for any remaining substantive question. A repair note is optional when the repair needs to remain inspectable.
 
 **Not this pattern when.**
 

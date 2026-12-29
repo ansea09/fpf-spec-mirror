@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.13.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
-line_start: 129753
-line_end: 130000
+line_start: 129982
+line_end: 130231
 dependencies:
   - "A.10"
   - "A.21"
@@ -148,6 +148,8 @@ A proxy can be harmless as an orientation cue and dangerous as a target. State h
 
 Whenever a proxy improves under optimization pressure, ask what became worse or more fragile.
 
+**What could the measure miss?** Follow the work from the need it serves to the outcome and then into the figures. Who could be turned away before counting starts? What burden could pass to someone else or show up later? Could the reading be the same with and without that loss? Where could someone tell the difference, using evidence they may obtain? Check whether a person or system authorised to respond could learn of it while a response would still help.
+
 Check at least usability, affordability, safety or harm boundary, maintainability, domain fit, source preservation, decision quality, learning, and neighboring-pattern fit when they are live in the case.
 
 Report whose decisions, protected qualities and interactions the comparison covers. An effect on each part, a dependence between parts and an effect of their organization are different claims. For example, if two shifts need one specialist at the same time, their joint outcome depends on how that time is allocated. A claim about the improvement of one shift can be settled with the other shift's outcome still open.
@@ -247,7 +249,7 @@ In evaluator-satisfaction bias, a team adds apparatus to satisfy an evaluation s
 | Score as value | A higher score is reported as practical improvement. | Name intended value, proxy use, and value slice. |
 | All-`5` targeting | A pattern or DRR is rewritten to make every coordinate defensible as `5`. | Use each judgement to locate what needs improvement. Check what the change would cost the other qualities you need to protect. |
 | Source-count proof | More citations or source rows are treated as better decision quality. | Ask what changed in the substance of the decision. |
-| Dashboard myopia | A visible dashboard metric improves while unmeasured harm rises. | Identify the harm that calls for action, how to recognize it and who can act. |
+| Dashboard myopia | A visible dashboard metric improves while unmeasured harm rises. | Compare the work people depend on with what the dashboard counts (§4.3). What loss would call for action, what could reveal it and who could act in time? |
 | Proxy as gate authority | A proxy is treated as authority for release or gate passage without satisfying the rule that governs that decision. | Apply the governing release rule for release, `A.21` for gate passage, and `B.3` for an assurance claim; keep proxy use bounded. |
 | Unsupported payoff | A passage promises a gain without showing why it follows for the recipient or what happened in use. | Supply the missing connection or observation. Limit the conclusion to what those grounds support. |
 

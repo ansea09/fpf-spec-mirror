@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
-line_start: 87055
-line_end: 87572
+line_start: 87169
+line_end: 87686
 dependencies:
   - "A.10"
   - "A.15"
@@ -252,7 +252,7 @@ Work in seven steps:
    **Which decision constrains several characteristics?** Start with a result that matters in use. Check where the design falls short or leaves little margin. Even with ample margin, [where could a small change have a large effect](https://fpf.tools/C.30.ILC:4)? Trace each result back through the operations that determine it. Where the accounts use different names, establish which decisions, participants and resources they share ([C.30 §4.5](https://fpf.tools/C.30:4.5)). Hold the independent conditions fixed. For each admissible setting of a shared decision, find the combinations of values the remaining choices can still deliver together. A change can improve several results together. Separate optima can also require incompatible completions. Keep the settings with a combination that meets every requirement. If none does, [look for a different way to supply the contributions](https://fpf.tools/C.32.MLAO:4).
 
    If none of the combinations found so far works, which dependency prevents the required combination? Does improving one result make another worse, or could removing one obstacle improve both? Trace what each use requires. Try separating decisions, changing what they share or changing where or when the dependency must be met. Check each new design against the same requirements. One workable combination establishes feasibility. To rule a design out, cover all its settings and permitted ways to complete them. Otherwise keep it open while comparing further proposals.
-4. Generate candidate architecture configurations. Follow the required effect back to the dependency that limits it. Which other component or connection could supply that contribution? Which change in the interaction would remove the need? Trace each proposal forward through the affected uses. Where relevant, vary the decomposition, allocation, A.6.F function bearing, bearer count, placement, interface grammar, a control or transformation-flow relation, Method use, future assignment conditions, an independently established responsibility relation, evidence scope, or information structure. Check who could authorize a bounded exception and what use it would preserve.
+4. Generate candidate architecture configurations. For a first arrangement, start with a result someone needs. From an existing use or the capabilities of the proposed parts, find an operation that could produce it. What inputs does it need? Compare them with what available participants or components could supply under the conditions of use. Try connecting them. Where a contribution is missing, work back from it in the same way or identify what still needs developing. Follow the required effect back to the dependency that limits it. Which other component or connection could supply that contribution? Which change in the interaction would remove the need? Trace each proposal forward through the affected uses. Where relevant, vary the decomposition, allocation, A.6.F function bearing, bearer count, placement, interface grammar, a control or transformation-flow relation, Method use, future assignment conditions, an independently established responsibility relation, evidence scope, or information structure. Check who could authorize a bounded exception and what use it would preserve.
 
    **Which changes must remain possible?** Establish [which combinations the parties must be free to choose](https://fpf.tools/C.31.IA:4.4). If two parties may change their contributions independently, take one permitted choice from each of two working designs under the same conditions. [Can you complete a design that combines those choices](https://fpf.tools/C.31:4.1.1) and meets the requirements? If you find a combination that rules out every completion, use the conflict to construct an alternative. What did one side rely on that the other can no longer supply? Could the connection carry it, could the receiving side obtain it elsewhere, or could the parties change the two sides together? A proposal that gives up a promised choice needs a change in the agreement. Check the resulting arrangement against all combinations still allowed, including joint changes by more than two parties.
 

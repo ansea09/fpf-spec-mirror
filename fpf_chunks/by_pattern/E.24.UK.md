@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.UK.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
-line_start: 143371
-line_end: 143922
+line_start: 143606
+line_end: 144157
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -340,7 +340,7 @@ The decision and its two outputs are three distinct C.2.1 epistemes. Each output
 
 #### E.24.UK:4.3 - Practitioner-first Admission Tree
 
-1. **Recover the candidates and criterion.** Begin with the decision the classification is to support. Identify the decision subject, the individuals to classify and the inference that depends on membership. An accepted criterion and suitable evidence can settle the classification before a future classifier is named. Establish who originated the criterion, who applied it or who admitted it when that contribution is at issue. If several classifications are used together, establish the relationship required by that inference. When the use needs classification, identify the candidate individuals, stable membership or identity rule, intended extent and nearest non-member. For a relation kind, use the rule that defines its participant meanings, obtaining, applicability, and occurrence identity, and cite the PatternID that locates that rule; an `A.6.RCD` application may record a derived or primitive candidate only with a proposed direct subject settlement. If the decision subject cannot be identified, keep the inquiry open. If classification is needed but its criterion is missing, the inquiry also stays open. A positively identified use that needs no classification can instead support `reject` under step 6.
+1. **Recover the candidates and criterion.** Begin with the decision the classification is to support. Identify the decision subject, the individuals to classify and the inference that depends on membership. An accepted criterion and suitable evidence can settle the classification before a future classifier is named. Establish who originated the criterion, who applied it or who admitted it when that contribution is at issue. If several classifications are used together, establish the relationship required by that inference. When the use needs classification, identify the candidate individuals, stable membership or identity rule, intended extent and nearest non-member. Look for a case a user might mistake for a member. Keep the feature that suggests membership and try changing a condition the rule requires. What rules the case out? Missing evidence can leave membership open. For a relation kind, use the rule that defines its participant meanings, obtaining, applicability, and occurrence identity, and cite the PatternID that locates that rule; an `A.6.RCD` application may record a derived or primitive candidate only with a proposed direct subject settlement. If the decision subject cannot be identified, keep the inquiry open. If classification is needed but its criterion is missing, the inquiry also stays open. A positively identified use that needs no classification can instead support `reject` under step 6.
 2. **Try an admitted durable kind.** If one accepted result already preserves those individuals, the criterion, extent, boundary, and use, record `reuse` through that result and stop.
 3. **Try bounded classification.** If bounded classification supplies the required judgement or quantification, identify or make the C.3.2 declaration that supplies its criterion and record `local-kind` for that use. When another practice needs to rely on it, establish whether that criterion applies there, or which correspondence permits the intended inference. Several practices can share a local criterion. Different criteria can also serve them when the relationship between the resulting judgements is sufficient. Hold the local classifications and permitted correspondences fixed. Could the requested judgement still differ? If so, identify the distinction they fail to carry and test whether a bounded repair would supply it. If the judgement follows throughout the required range, use that reasoning directly.
 4. **Test the need for a new durable kind.** Proceed to positive admission only when repeated cross-pattern use needs one stable membership law that existing durable kinds and direct relations cannot preserve. Run the eight tests and name each downstream question, its defining or testing rule, and the PatternID that locates that rule.

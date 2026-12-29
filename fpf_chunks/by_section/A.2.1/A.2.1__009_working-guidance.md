@@ -6,12 +6,12 @@ section_id: "A.2.1:7"
 section_title: "Working Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__009_working-guidance.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:7 — Working Guidance"
-line_start: 6036
-line_end: 6047
+line_start: 6038
+line_end: 6049
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -37,7 +37,7 @@ keywords:
 ### A.2.1:7 - Working Guidance
 
 1. State the assignment claim in ordinary language.
-2. Select or admit the direct assignment species; do not start from a universal root signature.
+2. Select the direct assignment species if already admitted. To admit a new species under §4, hold the system, role kind and time fixed. Use the appointment or installation rule to find which other participants the assignment depends on. What could end one assignment while leaving another in force (§4.2)? Do not start from a universal root signature.
 3. Confirm the holder and exact local system-role-kind domain.
 4. Declare every real additional participant and the species predicate; reject placeholder fields.
 5. For a positive claim establish the predicate for these participants over the claimed interval. Stop at the readable assertion if the receiver needs no explicit occurrence identity.

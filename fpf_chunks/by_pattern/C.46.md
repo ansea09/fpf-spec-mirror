@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.46.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
-line_start: 111869
-line_end: 112077
+line_start: 112088
+line_end: 112296
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"
@@ -218,7 +218,7 @@ For an agreed need [MKT.9](https://fpf.tools/MKT.9:4.3) can help select a suitab
 
 The difficulty arises when a condition you can count on for the next decision is itself a possible result of help you are considering withdrawing. Even a sound estimate for the complete offer leaves open which part to keep. And knowing what current recipients can do without further help does not tell you who could make that choice without the introduction. With the same evidence, change what you compare. For the next step keep what the recipient already gained. For the offer, use §4.2 to compare whole alternatives from their common start. Work back in §4.5 to what must reach people before they commit. This can reveal a contribution to retain even when you can drop the service people were being asked to take.
 
-Try the records already available first. Reconstructing earlier choices and reaching people outside the service take time and the inquiry can itself change the work. Incur that cost if a feasible answer could change a consequential choice enough to justify it, or if an obligation requires it. If a simpler comparison settles the same choice and protects the same options, use it. For the recipient’s present choice you may be able to stop at §4.1. Reopen the comparison if another source can now supply the early contribution, if the invitation changes, or if people who lose an option turn out to be missing.
+Start with existing records you may use, unless that would risk losing evidence or delaying help beyond its deadline (§4.5). Reconstructing earlier choices and reaching people outside the service take time and the inquiry can itself change the work. Make required inquiries. For an optional inquiry, weigh what you could learn or change against that cost. Use a simpler comparison if it still establishes the findings you owe, settles the same choice and protects the same options. For the recipient’s present choice you may be able to stop at §4.1. Reopen the comparison if another source can now supply the early contribution, if the invitation changes, or if people who lose an option turn out to be missing.
 
 ### C.46:12 - Relations
 

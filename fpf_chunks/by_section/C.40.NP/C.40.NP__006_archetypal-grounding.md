@@ -6,12 +6,12 @@ section_id: "C.40.NP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:5 — Archetypal Grounding"
-line_start: 108022
-line_end: 108049
+line_start: 108233
+line_end: 108260
 dependencies:
   - "C.18"
   - "C.19"
@@ -32,7 +32,7 @@ keywords:
 
 In [the integration leads’ work with a specialist](https://fpf.tools/C.40.JD:5.1), a lead has learned to check whether source revisions could change a total. A newcomer proposes a week of replay on a source whose relevant properties are already established. Asked what result could change his commitment, he can identify none. No other obligation requires a replay.
 
-The lead sees what the adviser supplied for her. How can someone else decide when an inquiry is worthwhile and challenge her judgement? She keeps the contrasting material and access to the specialist. The newcomer must relate a possible finding to the action it would change. He can now explain why he would omit one trial and what he needs to learn from another. On the next job, who will notice the occasion to ask? A training exercise that names the doubtful premise, poses the question, specifies the comparison and supplies the verdict would leave none of those decisions to the newcomer ([§4.3](https://fpf.tools/C.40.NP:4.3)).
+The lead sees what the adviser supplied for her. How can someone else decide when an inquiry is worthwhile and challenge her judgement? She keeps the contrasting material and access to the specialist. She leaves the choice of what to investigate to the newcomer. He tries to justify each total from what is known already (§4.2). Suppose he can explain why one replay would add nothing. In the leads’ earlier case (C.40.JD §5.1), he shows how the total could depend on which records replace earlier ones. Could the specialist settle that question? What, if anything, would still call for a replay? On the next job, who will notice the occasion to ask? A training exercise that names the doubtful premise, poses the question, specifies the comparison and supplies the verdict would leave none of those decisions to the newcomer ([§4.3](https://fpf.tools/C.40.NP:4.3)).
 
 Suppose the newcomer and the lead need two hours together with the adviser. The adviser spent two hours on a joint comparison for the earlier job. Those hours can cover the new work in the next week if the comparison would have recurred, it can now cease and everyone can meet in that time. Otherwise find another arrangement.
 

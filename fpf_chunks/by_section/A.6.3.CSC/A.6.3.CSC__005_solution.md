@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:4 — Solution"
-line_start: 21623
-line_end: 21776
+line_start: 21627
+line_end: 21780
 dependencies:
   - "A.15"
   - "A.20"
@@ -32,7 +32,7 @@ keywords:
 
 ### A.6.3.CSC:4 - Solution
 
-For a new account, name the present reader and use, locate the source, select the distinctions that use needs, and write the candidate. For a supplied candidate, take its actual text and compare it directly with the source for the intended use. Establish what remains available to the reader, what material loss limits use, and whether any claim is added or strengthened beyond the source. Give the supported use and the condition for returning to the source. If the recipient must recognize when to return, try the instruction with only what they will have then (§4.5.1). Apply F.19:4 to any explicit excluded-use statement.
+For a new account, name the reader and the intended use. Trace what the reader must establish or do back to the claims and conditions in the source. Vary those conditions, together where necessary. Which cases, if combined, would leave the reader unable to justify the required answer, choose a suitable action or exercise a promised choice? Write the candidate to preserve the distinctions the reader needs, taking account of what else they will know in time (A.6.3 §4.1). For a supplied candidate, take its actual text and compare it directly with the source for the intended use. Establish what remains available to the reader, what material loss limits use, and whether any claim is added or strengthened beyond the source. Give the supported use and the condition for returning to the source. If the recipient must recognize when to return, try the instruction with only what they will have then (§4.5.1). Apply F.19:4 to any explicit excluded-use statement.
 
 In ordinary use, provide the shorter candidate with the distinctions and grounds its recipient needs. Someone who must check fidelity needs access to the source or adequate evidence of its claims. Where disclosure is restricted, a custodian can provide authorized review (§4.4). The surrounding text may already make the use, loss and means of review clear. Use §4.1 when the receiving work benefits from a separate comparison record.
 

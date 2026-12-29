@@ -6,12 +6,12 @@ section_id: "A.3.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:4 — Solution"
-line_start: 14955
-line_end: 15140
+line_start: 14957
+line_end: 15144
 dependencies:
   - "A.1"
   - "A.10"
@@ -143,6 +143,8 @@ Apply that boundary to the proposed case:
 - mounting, wiring, connection, and whole-configuration changes may each be identified independently; a positive A.1 claim based on their composition requires the additional construction facts above.
 
 ##### A.3.4:4.2.4 - Keep work and production claims outside transformation identity
+
+If the question is what difference the intervention made, recover the alternative from the practice it replaced or the other course under consideration, including doing nothing where relevant. Compare the outcomes for the cases and period in question, allowing for what would have changed under that alternative (C.28.CM §4.1). Check whether the evidence distinguishes the effect from changes in observation or other influences. A question about which action took effect may require only the direct connection (A.3.4.P §4.4.1).
 
 Do not infer a work-to-change connection from shared timing, a common affected subject, or the word *successful*. Once the `U.Work` and `U.Transformation` participants are identified, apply a matching current subject predicate or, when `A.6.RCD` disposition 2 permits it, state the local compound claim over named base facts and an admitted substrate. Preserve the applicable `A.6.RCD` result: `missing-governor` for an absent needed governing rule; `missing-information` for an unavailable fact needed by an existing test; `factually unsupported` when sufficient facts fail its positive test; that rule's inapplicable result when applicability fails; or `missing-substrate` when the proposed derivation lacks admitted constructor semantics.
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO.FIX:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.FIX/A.6.CO.FIX__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.CO.FIX — Make Local Corrections Work Together"
   - "A.6.CO.FIX:5 — Archetypal Grounding"
-line_start: 18738
-line_end: 18751
+line_start: 18742
+line_end: 18755
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

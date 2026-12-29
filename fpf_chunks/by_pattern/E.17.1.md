@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.1.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
-line_start: 131575
-line_end: 132041
+line_start: 131806
+line_end: 132272
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -46,7 +46,7 @@ keywords:
 
 **Use this when.** The same coherent family of already admitted viewpoint editions recurs across projects, schools, or publication uses, and users need one editioned catalogue from which they can import viewpoint references without restating or reidentifying the viewpoints.
 
-**First action.** Resolve one already admitted catalogue edition L and its family designator, retrieve the local declaration, and resolve only the `U.ViewpointRef` members needed now. If L or the declaration is new, missing, or disputed, use §4.2 to recover `<G_L, K_L, R_L>` and verify L's C.2.1 constitution for that edition. Reuse that result while the edition, effective scheme, and relied-on premises stay unchanged.
+**First action.** Resolve one already admitted catalogue edition L and its family designator, retrieve the local declaration, and resolve the `U.ViewpointRef` members needed for the present question. If you need to choose the subset, use §14.1. If L or the declaration is new, missing, or disputed, use §4.2 to recover `<G_L, K_L, R_L>` and verify L's C.2.1 constitution for that edition. Reuse that result while the edition, effective scheme, and relied-on premises stay unchanged.
 
 **First useful result.** One catalogue edition L, one ordinary family designator retrieving a local declaration claim block, and one finite non-empty member set of `U.ViewpointRef` values that each resolve to an E.17.0 viewpoint episteme edition. L retains its C.2.1 identity. The compact locator `<editionDesignator(L), familyDesignator>` aids retrieval under `R_L` but is neither L's identity nor a separate bundle kind or entity.
 
@@ -341,7 +341,7 @@ A `MultiViewDescribing` use may import only a subset of a bundle's viewpoint ref
 - which viewpoint members are in local use,
 - and whether the omitted members are unused or are intentionally excluded because the local scope does not require them.
 
-To choose a subset, recover the question the descriptions must answer. Which claims would let the recipient act or explain the result? Select the viewpoints whose rules call for those claims. A single member may cover a whole service. If the decision depends on how two parts of the service work together, establish that the descriptions can be related under the conditions of that decision. If the catalogue leaves a needed claim uncovered, identify where to obtain it. A commission confined to importing a specified subset ends when its members and provenance are recoverable.
+To choose a subset, recover the question the descriptions must answer. Compare it with the concerns each viewpoint addresses (§13.1). Try answering with just what a candidate viewpoint requires (E.17.0 §4.8). Could two situations agree on all of it yet require different answers or grounds? Follow the work to the first missing distinction. Which contribution from one part could change what another needs to do? Select viewpoints whose rules together require the claims the recipient needs. A single member may cover a whole service. If the decision depends on how two parts of the service work together, establish that the descriptions can be related under the conditions of that decision. If the catalogue leaves a needed claim uncovered, identify where to obtain it. A commission confined to importing a specified subset ends when its members and provenance are recoverable.
 
 #### E.17.1:14.2 - Local overlays vs new bundles
 

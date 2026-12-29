@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.CDI.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
-line_start: 141187
-line_end: 141492
+line_start: 141422
+line_end: 141727
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -249,7 +249,7 @@ The count distinguishes the predictions of these three rules under the stated co
 
 | Lens | Declared bias and counter-check |
 | --- | --- |
-| **Gov** | Favors a declared baseline, target, protected conditions, and reopen rule before money or authority is committed to an intervention. Counter-risk: the result becomes an approval form. Keep only values that can change the development decision; use the separate decision or authorization pattern when that claim is current. |
+| **Gov** | Favors a declared baseline, target, protected conditions, and reopen rule before money or authority is committed to an intervention. Counter-risk: the result becomes an approval form. Follow the target work to the contribution the holder must make. Who could supply it instead (§4.2.1)? Keep the values needed to choose the intervention, protect the agreed conditions, carry out required checks and justify the findings. Use the separate decision or authorization pattern when that claim is current. |
 | **Arch** | Favors identifying the boundary of the holder System and keeps provider Systems, development Work, transfer Work, population assessment, and cultural propagation separate. Counter-risk: one domain architecture is projected onto every holder. Rebuild the domain filling while retaining only the common Method. |
 | **Onto-Epist** | Favors separation of the holder's actual ability, desired result, plan, performed Work, evidence, capability statements, comparison, and any actual Transformation. Counter-risk: technical names replace ordinary explanation. Keep the compact entry and expose identifiers only when a receiving claim uses them. |
 | **Prag** | Favors objective, representative transfer evidence and protected trade-offs over attendance, provider delivery, or self-report alone. Counter-risk: a small development need inherits an expensive programme. Use the smallest representative check that can decide the stated target. |

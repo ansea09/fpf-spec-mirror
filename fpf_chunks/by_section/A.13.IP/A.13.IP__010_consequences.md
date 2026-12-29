@@ -6,12 +6,12 @@ section_id: "A.13.IP:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13.IP/A.13.IP__010_consequences.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
   - "A.13.IP:9 — Consequences"
-line_start: 33131
-line_end: 33134
+line_start: 33210
+line_end: 33213
 dependencies:
   - "A.13"
   - "A.6.CO"

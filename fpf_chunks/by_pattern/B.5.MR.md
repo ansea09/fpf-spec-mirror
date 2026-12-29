@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
-line_start: 55104
-line_end: 55294
+line_start: 55185
+line_end: 55375
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -89,7 +89,7 @@ Apply §4.2 with the starting model as C and the abstraction as A. Include every
 
 **Which assertions could we leave out together?** Start with a feasible model. Suppose you can retain any selection of a finite list of assertions. All must hold in the starting model. Keep the subject, interpretation and background conditions fixed. For each completion of that background that defeats a required conclusion, which listed assertions does it violate? At least one of those assertions must stay. An empty list of violations shows that even retaining them all would not suffice.
 
-Conversely, if a selection rules out every such completion, the conclusion follows. Every original completion still qualifies. To find a selection, start with none and seek a defeating completion still admitted. Branch on which one of the violated assertions to retain, following each choice until the conclusion holds or no choice remains. Every successful selection has to include a choice at each such fork. If no further defeating completion is found, establish that none exists before accepting the selection. Drop redundant assertions. Compare the resulting models by §4.2. The fewest written assertions need not leave the most answers open. See [§5.2](https://fpf.tools/B.5.MR:5.2).
+Conversely, if a selection rules out every such completion, the conclusion follows. Every original completion still qualifies. Start with no assertions selected. To look for a defeating completion at any stage, take a required conclusion and try to satisfy its negation together with the background and the assertions retained so far. Check the other required conclusions if this one cannot fail. Branch on which one of the violated assertions to retain, following each choice until the conclusion holds or no choice remains. Every successful selection has to include a choice at each such fork. If no further defeating completion is found, establish that none exists before accepting the selection. Drop redundant assertions. Compare the resulting models by §4.2. The fewest written assertions need not leave the most answers open. See [§5.2](https://fpf.tools/B.5.MR:5.2).
 
 If the action is still to be chosen, try the guarantee for each available action as the required conclusion. Compare the summaries that permit a choice. When all remaining completions look alike at the time of action, a different remedy for each would leave the chooser without instructions. If several actions must stay open, check their guarantees together.
 

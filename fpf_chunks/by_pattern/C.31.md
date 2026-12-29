@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
-line_start: 85538
-line_end: 86020
+line_start: 85652
+line_end: 86134
 dependencies:
   - "A.10"
   - "A.17"
@@ -456,7 +456,7 @@ Apply [§4.1.1](https://fpf.tools/C.31:4.1.1). Under that proposal repeating the
 | --- | --- | --- |
 | `ScalarModularityScore` | A single score claims architecture quality. | Replace with `ModularityVectorLite`, or justify the score under its subject pattern. Without that basis, report only who gave which score. |
 | `UntypedMeasureList` | A table of heads appears without characteristic, scale, declared measurement basis, or repair action. | Classify heads and create C.16-compatible cards only where the recovered claim needs them. |
-| `MeasurementBeforeRepair` | The practitioner is asked for full measurement before one useful move exists. | Start with the characteristics needed for the next warranted repair; add measurement when that use requires it. |
+| `MeasurementBeforeRepair` | The practitioner is asked for full measurement before one useful move exists. | Follow a required change or use to the step that could fail or impose extra work. What must be available or changed elsewhere for that step to succeed? Compare changing that dependency with leaving it in place (§§4.1, 4.5). Measure the relevant properties when the task requires it. |
 | `OpenInterfaceEqualsModular` | Interface publication is treated as modularity. | Apply relation repair through A.6.M and characterize only the interface or substitutability head under evaluation. |
 | `ComplexityAsOneCharacteristic` | Algorithmic cost, graph-connectivity cost, policy and approval cost, evidence-maintenance cost, and cognitive cost are averaged. | Keep residual heads claim-scoped and apply lens or measurement patterns when those uses are being made. |
 | `ProxyBecomesValue` | A report-only proxy becomes a beyond-local-repair claim. | State forbidden use and use the subject pattern before relying on that claim. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.CP.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.7.CP — Constructive-Premise Compact and Reasoning-Basis Use"
-line_start: 30715
-line_end: 30925
+line_start: 30794
+line_end: 31004
 dependencies:
   - "A.7"
   - "A.7.1"
@@ -34,7 +34,7 @@ keywords:
 
 Use this pattern when reasoning, ontology analysis, choice, or reconciliation relies on a broad constructive claim and another reader must be able to recover which claim, receiving claim or result, posture, scope, work occurrence, and interval carried that reliance.
 
-The first useful move is to name the dated reasoning work, each claim-bearing result or receiving decision it is forming, the `A7CP-*` claim IDs used for that result, and whether each use is an `adoptedPremise` or `conditionalAssumption`. Leave the other compact claims latent.
+Name the dated reasoning work and each claim-bearing result or receiving decision it is forming. Trace each result back to the premises used to reach it (§4.4). Give the corresponding `A7CP-*` claim IDs and say whether each use is an `adoptedPremise` or `conditionalAssumption`. Leave the other compact claims latent.
 
 **Not this pattern when.** Use the relevant subject pattern for citation, publication, shared vocabulary, ordinary `A.7` category-error repair, source currentness, or domain/evidence questions when no compact claim is used in reasoning. No reasoning-basis occurrence obtains in that case.
 
@@ -156,7 +156,7 @@ The same claim can have different postures in different Work or for different re
 #### A.7.CP:4.4 - Use the cheapest truthful path
 
 1. Name the reasoning work and each receiving claim, decision, comparison, or other claim-bearing result it is forming.
-2. For each receiving result, cite only the compact IDs that are load-bearing.
+2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, check the argument as made at the time or ask the performer how they reached that result. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
 3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
 4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.

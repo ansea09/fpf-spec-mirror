@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.CC.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
-line_start: 14059
-line_end: 14303
+line_start: 14061
+line_end: 14305
 dependencies:
   - "A.17"
   - "A.18"
@@ -34,7 +34,7 @@ keywords:
 
 Use this pattern when you need to describe how participants can be arranged, but choosing values for them separately admits combinations that the modeled situation excludes. A linkage joins its endpoints at a fixed distance; buffers share a fixed stock; a body must fit inside a container. The next calculation needs a description that preserves those connections.
 
-**First useful move.** Name the participants, the question and one condition joining their values. For two buffers containing three jobs altogether, begin with “q1 and q2 are nonnegative integer job counts, and q1 + q2 = 3.” You can now recover the second count from the first and reject a proposed pair whose sum differs from three. Add buffer capacities when the question concerns which distributions fit.
+**First useful move.** What must fit or work together? What do you need to establish about the possible arrangements? Look for a connection or shared limit in the design or the conditions of use (§4.1). Name the participants and one condition joining their values. For two buffers containing three jobs altogether, begin with “q1 and q2 are nonnegative integer job counts, and q1 + q2 = 3.” You can now recover the second count from the first and reject a proposed pair whose sum differs from three. Add buffer capacities when the question concerns which distributions fit.
 
 The Method constructs an interpretable description of configurations: the retained arrangement or combination of participant values, expressed through variables and constraints. It can return an equation, a parametrization, a finite set or another usable representation. The arrangement being modeled and its description remain distinct. The examples assume elementary algebra and, for the linkage, the ordinary meaning of sine and cosine; the Solution explains the representation choices.
 
@@ -65,7 +65,7 @@ Construct the description from the working question, then choose a representatio
 
 #### A.3.3.CC:4.1 - Select the participants and retained differences
 
-State what the reader must find: a fitting arrangement, a compatible assignment, a range of positions or the configurations to which a law will later apply. Identify the participants and the differences that can change this answer.
+State what the reader must find: a fitting arrangement, a compatible assignment, a range of positions or the configurations to which a law will later apply. Start with what you need to place, assign or describe. From the design, observations or rules of use, trace what it connects to, what contains it or what else draws on the same supply. What does setting one value or a combination of values rule out for the others? Retain the differences that can change the answer. If a necessary limit is unknown, identify what to measure or which rule to obtain and keep the result conditional.
 
 Give each variable a meaning and a value range. For a physical position, include the reference frame and unit needed to interpret it. For a relation, identify its participants: a distance needs the two endpoints; a job count needs the buffer. A.17 and A.18 supply the Characteristic and Scale vocabulary when the variables are declared as FPF characteristics.
 

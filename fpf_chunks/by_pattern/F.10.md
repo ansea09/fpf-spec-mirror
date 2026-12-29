@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.10.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
-line_start: 148345
-line_end: 148687
+line_start: 148580
+line_end: 148922
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -261,7 +261,7 @@ A standard-approved method description may be admissible for selection under tha
 
 Check which input the evaluation rule calls for. Use runtime measurements directly when they meet the rule. If the evaluator relies on a status, check its interpretation under §4.6.
 
-**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. For a claim about what happened, include departures from the rule that the evidence leaves possible. Keep only combinations consistent with each other and the evidence. If none fit, investigate the conflict. Otherwise report what follows in every remaining case. Where a required answer or its grounds still depend on the difference, identify the evidence that would distinguish the cases and secure it while available and permitted. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
+**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. For a claim about what happened, include possible departures from the rule. To suggest one, trace a required input back from the decision. Could the same decision have been made without it or with a result from another case? Look for a record or observation linking that input to this case. Keep only combinations consistent with each other and the evidence. If none fit, investigate the conflict. Otherwise report what follows in every remaining case. Where a required answer or its grounds still depend on the difference, identify the evidence that would distinguish the cases and secure it while available and permitted. For approval, passage through a gate or release, apply the rule governing that decision. Before repeating a test, ask whether its new result could settle the question about the earlier occasion (§5.4).
 
 ### F.10:5 - Archetypal grounding
 

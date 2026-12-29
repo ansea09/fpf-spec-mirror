@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.NET.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
-line_start: 18358
-line_end: 18476
+line_start: 18362
+line_end: 18480
 dependencies:
   - "A.6.C"
   - "A.6.CO"

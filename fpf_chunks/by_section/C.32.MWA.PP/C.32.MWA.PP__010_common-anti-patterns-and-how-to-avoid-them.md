@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 91650
-line_end: 91675
+line_start: 91764
+line_end: 91789
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -45,5 +45,5 @@ keywords:
 | Preserve the promise while cutting the hardest branch. | A cheaper result service can be credited with mastery or cultural continuation it no longer supplies. | Change the commitment explicitly or restore the missing contribution. |
 | Treat a successful pilot as stable cultural reproduction. | One instructed performance can depend on exceptional help and reveal no independent continuation. | Qualify the narrow result and obtain the additional observation only when the broader claim is needed. |
 | Scale participation through assumed authority. | Voluntary members, clients and partner firms may not be subject to the proposed assignments. | Obtain the agreement or other legitimate relation, change provision or narrow the scope. |
-| Automate the old office role by role. | New capability may permit a different organization of the whole work; retained coordination can become unnecessary cost. | Reconstruct the complete AI-enabled alternatives and preserve only justified constraints and contributions. |
+| Automate the old office role by role. | New capability may permit a different organization of the whole work; retained coordination can become unnecessary cost. | Work back from the required result (§4.5). Which contributions can the AI supply together? Try an arrangement without a handoff the AI could make unnecessary. Who would then catch omissions and handle exceptions? Compare the complete arrangements for the same commitments and incoming demand (§§4.7–4.8). |
 

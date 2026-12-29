@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.3.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
-line_start: 47026
-line_end: 47398
+line_start: 47105
+line_end: 47477
 dependencies:
   - "A.1"
   - "A.10"
@@ -202,7 +202,7 @@ When computing **Γ_epist^synth(D_know)**:
    * **Different scope slices:** retain their populations, outcomes, conditions, and time extents separately unless an explicit transport or combination rule supports the joint claim.
    * **Counterevidence:** retain credible results that conflict with the proposed conclusion. Weak support, absence of decisive support, an uninformative study, and evidence against a claim have different consequences.
 
-   Trace agreement back to data and methods. Count shared evidence once. What possible explanation of one finding would also account for the other? Check which assumption, source of error or selection of observations they share. Where one result can rule out an explanation still possible under another, give the consequence for the receiving claim. If none fits both findings, examine the conflict under rule 6. If the alternatives cover the possibilities and every surviving explanation warrants the claim, the combination can settle it even when neither result suffices alone. See §5.1 for a comparison where the evidence still leaves more than one explanation open.
+   Trace agreement back to data and methods. Count shared evidence once. What possible explanation of one finding would also account for the other? Check which assumption, source of error or selection of observations they share. Follow the effect of that shared condition through each method. Could both omit or misclassify observations, or shift their estimates in the same direction? Check whether the available records or error bounds allow that explanation. Where one result can rule out an explanation still possible under another, give the consequence for the receiving claim. If none fits both findings, examine the conflict under rule 6. If the alternatives cover the possibilities and every surviving explanation warrants the claim, the combination can settle it even when neither result suffices alone. See §5.1 for a comparison where the evidence still leaves more than one explanation open.
 
 **5. Compose under the receiving model, or synthesize without a score.**
    Assess F under C.2.3 from the expression properties of essential constituents and their connecting inferences. A minimum applies only under a justified composition rule on a shared local ordered scale; it concerns that expression assessment, not R. Form G through the applicable C.2.2/A.2.6 scope rules; adding a study does not by itself extend applicability. For R, name the target quantity, compatible scales, dependencies, and warranted operation under B.3/C.2.2. This can justify a bottleneck minimum, a sufficient-argument choice, a probabilistic calculation, or a statistical synthesis; none is the universal default.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.A.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
-line_start: 63267
-line_end: 63785
+line_start: 63369
+line_end: 63887
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -236,7 +236,7 @@ Use §4.5 for independent lines supporting the same claim. Keep the exact suppor
 
 1. Recover what stopped the use. Distinguish a skipped check from one performed without settling the matter. A check never performed supplies neither `false` nor a judgement of `unknown`.
 2. Follow E-01 under the new terms. Reuse an earlier result only with its applicable grounds. One surviving disqualifier suffices to refuse. Removing one clears only that objection. For changed combinations of requirements see [C.3.4 §5](https://fpf.tools/C.3.4:5). For a new decision on an old occurrence, seek evidence about that occurrence. A fresh trial can answer a different question.
-3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Trace the missing case back to the first such operation. Change admission, selection or production there. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
+3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Trace the missing case back to the first such operation. Change admission, selection or production there. If the producer cannot supply the missing result, work back from what the recipient must be able to accept and by when (§4.3). Who else could supply it, or what input or operation would let this producer do so? Check that they have the means and authority in time. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
 
 For example, a shop examined brake readings only for vehicles fitted with ABS. Removing that condition can leave a newly eligible vehicle without a reading. If the shop recorded readings for all vehicles but forwarded only accepted ones, ask for the omitted results. If it never ran the test, arrange the required examination where still possible. If its rig accepts only vehicles with ABS, changing the report or the guard cannot supply the test.
 

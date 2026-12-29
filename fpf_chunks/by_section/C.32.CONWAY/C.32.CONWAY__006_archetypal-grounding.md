@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:5 — Archetypal Grounding"
-line_start: 89824
-line_end: 89934
+line_start: 89938
+line_end: 90048
 dependencies:
   - "A.10"
   - "A.12"

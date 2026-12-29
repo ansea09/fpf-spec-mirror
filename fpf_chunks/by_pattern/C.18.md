@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.18.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
-line_start: 68412
-line_end: 69039
+line_start: 68524
+line_end: 69151
 dependencies:
   - "A.15"
   - "A.19"
@@ -235,7 +235,7 @@ What has changed, and for which part of the search? One development may expand t
 
 In one `C.2.1` claim give or cite both space descriptions, the change and any supported modes, the trajectory or counterfactual evidence, uncertainty, any stronger claim still open and the next relation. Use `C.28` for causation, `C.11.CRC` to compare a finite intervention with the current configuration and `C.11` to choose.
 
-**What can you reach now?** Exhibit a construction. To exclude it under the old rules, find a property shared by every old starting point and violated by the result. Show why each old operation on inputs with that property preserves it. Trace the new construction to the first step that breaks it, including a change of inputs. Failure to find the result earlier leaves reachability open. For a claim of strict enlargement also show how to recover every old possibility. A change can open some options and close others.
+**What can you reach now?** Exhibit a construction. To look for one, start with a newly available input or take a changed operation and work back to what it needs. Show how to supply those inputs from an admitted start. Follow the permitted steps to a result. To test whether the old rules could produce it, trace a feature of that result through the old operations. What do they leave unchanged or keep within bounds? If an old attempt failed, what prevented it from supplying the feature (C.40 §4.2.10)? Look for a property shared by every old starting point and violated by the result. Show why each old operation on inputs with that property preserves it. Trace the new construction to the first step that breaks it, including a change of inputs. Failure to find the result earlier leaves reachability open. For a claim of strict enlargement also show how to recover every old possibility. A change can open some options and close others.
 
 An established exploratory result can suffice. Revisit the claim when its conditions, evidence or use change. If the proposed operation is still to be built, the claim about its effects remains conditional. Obtain, compose or develop it. C.39.RO helps make a working construction reusable.
 

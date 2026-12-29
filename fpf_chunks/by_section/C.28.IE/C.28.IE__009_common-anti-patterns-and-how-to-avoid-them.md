@@ -6,12 +6,12 @@ section_id: "C.28.IE:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 78203
-line_end: 78211
+line_start: 78317
+line_end: 78325
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"

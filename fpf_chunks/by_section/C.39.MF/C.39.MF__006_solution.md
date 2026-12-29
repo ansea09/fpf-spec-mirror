@@ -6,12 +6,12 @@ section_id: "C.39.MF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:4 — Solution"
-line_start: 100577
-line_end: 100617
+line_start: 100786
+line_end: 100826
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -33,8 +33,8 @@ Follow each proposal through to use. What would happen with a rival contribution
 
 #### C.39.MF:4.1 - Pattern-Use Unfolding
 
-1. **Name the receiving result and decision.** State the result at risk, who will use it, the relevant situation and interval, and what decision the focus will enable.
-2. **Recover representative Work.** Identify the Work occurrence or intended Work that exposes the difficulty. Use `A.15.6` to keep the project System, use, Work, Method, support, and development subjects distinct.
+1. **Name the receiving result and decision.** State which result you might lose or hope to gain, who would use it, when and under what conditions. What do you need to decide about the way of working?
+2. **Recover representative Work.** Identify the Work occurrence or intended Work that exposes the difficulty or could benefit from the change. Use `A.15.6` to keep the project System, use, Work, Method, support, and development subjects distinct.
 3. **Recover the subjects of the accounts already in use.** For each project, process, case, lifecycle, stage, or workflow description, state what its claims concern, their actual or intended status, the question exposed, and the material omissions. Use `A.15.6` when the label hides the subject. Keep unlike subjects separate; a claimed view additionally needs its viewpoint and `E.17.0` conformance result.
 4. **Recover Method-status candidates.** List Methods already identified under `A.3.1`, candidate Method accounts, established family facts, local groupings, related Methods, and support or capability alternatives. Preserve their statuses.
 5. **Form different focus options.** Include each plausible one-Method, plurality, relation, and non-Method branch. A renamed package or differently drawn view is not another focus option.

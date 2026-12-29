@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.DBR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
-line_start: 64659
-line_end: 64853
+line_start: 64761
+line_end: 64955
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -79,7 +79,7 @@ Apply the condition that matters to this decision. One established violation wit
 
 For a continuing choice, recompute feasibility or preference with the supported changes carried through **all** the alternatives that depend on them. Compare with the prior requirement or agreed condition for return. If none applies, obtain what the current use requires. Keep a new criterion distinct from the one the original chooser used.
 
-**Before discarding evidence**, consider the revisions the recipient will have to make. Consider the possible courses up to the new decision. Group together those that would leave the recipient with the same information, even if different changes had occurred. Which responses would be acceptable throughout a group? Where the recipient can freely choose one such response for each group, this information suffices. Where none exists for a group, every choice for it can fail. To see what to preserve now or recover in time, compare the conditions that rule out each response. For a guarantee in every case, seek observations that leave each group a common response. When a promise links several responses, test a whole rule against that promise ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)). Preserve any evidence needed for the grounds the recipient must give, even if the same action suffices.
+**Before discarding evidence**, consider the revisions the recipient will have to make. Start from the grounds of the earlier choice (§4.1) and any rules for reconsideration. For each condition on which an option depends, vary what could happen to it before the recipient must act. Include changes that can occur together. Which options would remain open, and what evidence could still reach the recipient in time? Group together the courses of events that would leave the recipient with the same information. Which responses would be acceptable throughout a group? Where the recipient can freely choose one such response for each group, this information suffices. Where none exists for a group, every choice for it can fail. To see what to preserve now or recover in time, compare the conditions that rule out each response. For a guarantee in every case, seek observations that leave each group a common response. When a promise links several responses, test a whole rule against that promise ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)). Preserve any evidence needed for the grounds the recipient must give, even if the same action suffices.
 
 The comparison has three useful outcomes:
 

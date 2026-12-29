@@ -6,12 +6,12 @@ section_id: "C.39.INV:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__002_problem-frame.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:1 — Problem frame"
-line_start: 97467
-line_end: 97476
+line_start: 97581
+line_end: 97590
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -37,7 +37,7 @@ keywords:
 
 A way to improve a familiar step can leave every attempt stuck. Which other step could supply its useful effect? Could you change the work so that nobody needs the missing step?
 
-**Where does the work stop?** If you have an attempt, stop just before the first step you cannot take. Imagine supplying a substitute, even a result made by hand. [Would preparing it give away a choice or use up the only chance to compare](https://fpf.tools/C.39.INV:4.5)? If so, first work out what you can try without losing that opportunity. Which contribution can you remove and still proceed? If you have only the intended result, [start with what someone would do with it](https://fpf.tools/C.39.INV:4.1).
+**Where does the work stop?** If you have an attempt, stop just before the first step you cannot take. Imagine supplying a substitute, even a result made by hand. [Would preparing it give away a choice or use up the only chance to compare](https://fpf.tools/C.39.INV:4.5)? If so, first work out what you can try without losing that opportunity. Which contribution can you remove and still proceed? If you have only the intended result, [start with the properties it must have or what someone must be able to do with it](https://fpf.tools/C.39.INV:4.1).
 
 You can stop with a proposal specific enough to try and a reason to expect it to work. You can also locate a condition that defeats a whole family of attempts and use it to redirect the search. If you already have a suitable method, [check what you can use directly](https://fpf.tools/C.39:4.1). If you first need to decide which opportunities merit work, [explore those uses](https://fpf.tools/C.40.NU:4).
 

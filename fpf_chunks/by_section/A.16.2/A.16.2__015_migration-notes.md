@@ -6,12 +6,12 @@ section_id: "A.16.2:15"
 section_title: "Migration Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__015_migration-notes.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:15 — Migration Notes"
-line_start: 39755
-line_end: 39762
+line_start: 39834
+line_end: 39841
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -39,5 +39,5 @@ keywords:
 Older language often talks about "going backwards" or "regressing". The preferred migration is to name whether the change is reopen, sketch-backoff, respecify, or retire, and which route, endpoint, publication, current-use, or actual relation claim changes.
 
 #### A.16.2:15.2 - Integration reminder
-When a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes, which action claim, question, evaluation, Work target or current use depended on it? If another party needs the correction, send it through the applicable channel. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](https://fpf.tools/A.15.10:4.5)). Keep the earlier act and any new decision distinct.
+Which action claim, question, evaluation, Work target or current use depended on the result you are revising (§20)? Ask this also when a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes. When another party needs the correction, find out when they can still act on it. Send the correction through the applicable channel, allowing time to use it where possible. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](https://fpf.tools/A.15.10:4.5)). Keep the earlier act and any new decision distinct.
 

@@ -6,12 +6,12 @@ section_id: "C.43.EX:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:5 — Archetypal Grounding"
-line_start: 110648
-line_end: 110675
+line_start: 110859
+line_end: 110886
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

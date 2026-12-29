@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.MC.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
-line_start: 112614
-line_end: 113031
+line_start: 112835
+line_end: 113252
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -54,7 +54,7 @@ For introducing a method into a particular setting and tracing the changes, late
 | claim, evidence, and occurrence | The world-side direct relation or bounded relation-bearing claim; a separate claim episteme; evidence and reliance; and observations at named intervals. For a count of occurrences or to distinguish one, apply the relation’s identity rule (A.6.REL §4.2). | A claim episteme, identifier, evidence item, or later report neither creates nor reidentifies a world-side occurrence. |
 | participating subjects | Identified cards, descriptions with their recorded kind and status, publication occurrences, repositories or other Systems, teaching/tutoring/event Work, decision-rule epistemes, fields, forums, assignments, permissions, authority, and other direct relations relied on. | A bundle word does not establish selected structure; A.22 applies only to one selected organization whose constituents and obtaining relations matter to the claim or decision, and C.30 only to a current architecture question. |
 | bounded authorization | One named assignment, permission, or authority predicate with Agent, action or changed subject, scope, and positive basis that permits the intervention. | Ownership, project position, assignment, permission, authority, and expertise are not interchangeable. |
-| development hypotheses and inquiry | Credible explanations that differ on the history in question or the choice ahead; a new observation only when its attainable contribution warrants its whole burden. | Unresolved explanation does not erase a bounded supported account. Neither a second hypothesis nor a proposed study is a universal completion field; a causal or tested-change claim keeps its own evidence conditions. |
+| development hypotheses and inquiry | Credible explanations that differ on the history in question, the choice ahead or its grounds. Distinguish required observations from optional ones whose attainable contribution warrants the full burden. | Unresolved explanation does not erase a bounded supported account. Neither a second hypothesis nor a proposed study is a universal completion field; a causal or tested-change claim keeps its own evidence conditions. |
 | practitioner or constructed-Method consequence | A separately observed change in practitioner Work, understanding, burden, result, or a constructed Method. | It is not the cultural claim and does not prove that claim caused the consequence. |
 
 ### C.36.MC:1 - Problem Frame
@@ -123,7 +123,7 @@ Keep only the rows the claim and receiving use need. A later receiver gets the s
 | participating subjects | Identified cards, descriptions with their recorded kind and status, publications, Systems, teaching/tutoring/event Work, rules, fields, forums, assignments, permissions, authority, and other direct relations; conditional A.22 structure or C.30 architecture only when independently established. |
 | authorization | For the intended continuation or change where its governor requires it: Agent and A.13 basis, named assignment, permission, or authority predicate and participants, permitted action, scope, positive basis, and protected conditions. |
 | practical consequence | Practitioner or constructed-Method subject, available observation and evidence, relevant burden, and any proposed benefit. Keep the current consequence separate from an expected change and a causal claim. |
-| hypotheses and selected inquiry | Rival explanations of the history or grounds for different actions. What remains unresolved? For a selected inquiry: the attainable contribution, whole burden, feasible work, discriminating observation, and authorization when needed; no fixed hypothesis count or universal next probe. |
+| hypotheses and selected inquiry | Which credible explanations differ about what happened, what to do next or why? What remains unresolved? For a selected inquiry: the attainable contribution, whole burden, feasible work, discriminating observation, and authorization when needed; no fixed hypothesis count or universal next probe. |
 | performed change | Only when performed and claimed: admitted intervention Work, performers, enacted admitted Method, history, extent, containing System, changed subjects, used Systems, named direct relations, and result. A proposal is not this row's evidence. |
 | separate consequences | Practitioner and constructed-Method observations, non-use, burden, adaptation, rejection, contribution reach, causal uncertainty, and missing evidence. |
 | return | What the evidence establishes, which alternatives remain and what could change the finding. For a decision, include the grounds for acting or waiting, the population covered and any limits on authority. Include any observation still due and any further one worth obtaining (§4.1, step 13). For a correction or new contribution use §4.1, step 13, and §4.5 for the explanation, representations and support to maintain. |
@@ -346,7 +346,7 @@ Return to [§4.6](https://fpf.tools/C.36.MC:4.6). If a restored instruction dire
 | claim-as-occurrence bias | A claim episteme, identifier, or later report creates or preserves a world-side relation occurrence. | Separate claim, evidence, interval observations, and conditional A.6.REL identity. |
 | carrier-bundle bias | Cards, teaching, tutoring, repository, rules, fields, and forums become one unnamed subject. | Name every subject and direct relation used; select a structure or architecture only when its governor applies. |
 | authorization inflation | Ownership, project position, assignment, permission, authority, and expertise become interchangeable. | Name the assignment, permission, or authority predicate, participants, permitted change, scope, and positive basis. |
-| single-explanation bias | A carrier change and later activity are treated as explanation and proof. | Keep credible rivals that change the explanation or decision. State what remains uncertain. Select a discriminating observation only when it is obtainable and useful enough; current bounded evidence can support continuation without settling the explanation. |
+| single-explanation bias | A carrier change and later activity are treated as explanation and proof. | Look for the same feature of the work in earlier attempts (§4.6). Keep credible accounts that differ about how the practice developed or affect the choice ahead or its grounds. State what remains uncertain. What would the accounts predict differently? Seek an optional observation of that difference only if it is feasible and worth its full cost (§4.1, steps 8–9). Current evidence may justify continuing while the explanation remains open. |
 | consequence-as-relation bias | Successful practitioner Work proves every cultural claim. | Observe the named cultural predicate and the practitioner or constructed-Method consequence separately; use C.28 only for causal reliance. |
 | maturity-score bias | Missing cultural claims are averaged into one adoption stage. | Return supported claims and explicit gaps without a scalar cultural verdict or lifecycle. |
 
@@ -373,11 +373,11 @@ Return to [§4.6](https://fpf.tools/C.36.MC:4.6). If a restored instruction dire
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “The standard has stable editions, so the culture retains it.” | State the supported institutional value, participants, predicate, and interval. Withhold unsupported practitioner retention; investigate it only when a receiving use needs a worthwhile attainable inquiry. |
+| “The standard has stable editions, so the culture retains it.” | State the supported institutional value, participants, predicate, and interval. What evidence shows whether practitioners retained the method? Make any required check or say what prevents it. Weigh what a further inquiry could establish against its full cost (§4.1). Leave unsupported claims open. |
 | “Training participants used the material, so the field adopted the method.” | Establish what the participants did and the status of the practice. Look separately for wider recognition, selection and retention. |
 | “The practice became mandatory, so everyone enacted a Method.” | Separate rule epistemes, organizational selection claims, training Work, individual Work and non-use, Method admission, and enactment. |
 | “The project designers may change practitioner choices.” | Name the assignment, permission, or authority predicate and the project subjects it permits them to change. |
-| “The later result proves our carrier change worked.” | Keep credible rival explanations and the claim's evidence limit. Select a discriminating inquiry only for a use that warrants it; use C.28 when a causal statement will be relied on. |
+| “The later result proves our carrier change worked.” | Look for the same feature of the work in earlier attempts. What else reached the practitioner before the choice (§4.6)? Keep the explanations that still fit and say what the evidence leaves open. Carry out any required checks. For an optional inquiry, weigh what it could distinguish against its cost. Use C.28 to assess a causal claim. |
 | “Every continuation needs another experiment.” | Finish the supported bounded account or decision. Select a new observation or change for its feasible receiving contribution, not to fill a result field. |
 | “The security assessment is mandatory, so its burden is justified.” | What could a fresh assessment reveal? Which other protective work would it delay? Find the rule and any exceptions in force for this decision. Who can change the rule, and when would a change apply? |
 | “Successful practice has nothing to return until an earlier claim fails.” | Recover a useful new operation or support contribution and its receiving use; retain a qualified candidate without inventing a defect in the parent. |

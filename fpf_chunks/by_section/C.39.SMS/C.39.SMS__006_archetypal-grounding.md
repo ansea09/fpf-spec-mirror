@@ -6,12 +6,12 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 98553
-line_end: 98666
+line_start: 98732
+line_end: 98863
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -27,6 +27,8 @@ keywords:
 ### C.39.SMS:5 - Archetypal Grounding
 
 #### C.39.SMS:5.1 - Applying the method to the synthesis of methods of synthesis
+
+**Why change a review method?** Suppose we want to know what teachers can learn to devise for themselves. The studies report successful comparisons. To plan a lesson we need to know which choices we can leave to the teachers. Even if all reviewers agree on which comparisons succeeded, we still have a problem. Can we tell which choices the teachers made? We want a method that lets us establish that from the studies where possible, identify what the evidence leaves open and design a task that gives teachers the missing opportunity. A claim that they have learnt to make the choice would need evidence from their attempts.
 
 **Which comparison should we seek or design (§4)?** A reviewer can change categories in *best fit* framework synthesis or reopen the question and search in *critical interpretive synthesis*. A designer of learning can arrange a comparison missing from the work studied.
 
@@ -137,4 +139,20 @@ What if two schools ask for the “first attempt”? To credit someone with fram
 **Did the reviewer supply the idea?** Finding two methods that need the same instrument within a single hour can be the achievement. Presenting the pair can reveal it. Leave the methods, demands and times available before pairing. To seek a remedy, look for work done without the instrument. Check the substitute's demands in that same hour (§4.6).
 
 **When should the two practices commit (§4.6)?** Each practice needs a revision half the time. One revision saves `d` per affected practice, costs `c` once, with `d < c < 2d`, and cannot be reused later. If we pay now even when neither needs it, the expected gain is `d/2 + d/2 − c = d − c`. Declining is better. If we can wait at no cost, revise only when both need it. We gain `2d − c` on those occasions and zero otherwise. The expected gain is `(2d − c)/2` if needs always coincide and zero if they never do. If we commit now but pay only when at least one needs it, the cost too depends on coincidence. With complete overlap we pay only half the time and gain `d − c/2` on average. With no overlap we pay every time.
+
+#### C.39.SMS:5.6 - What would we do differently at the telescope?
+
+An observer can point out the bright object seen before sunrise and the one seen after sunset. What could we learn by connecting the observations? Three tasks suggest three different tests of a solution. They illustrate how to [formulate the problem](https://fpf.tools/C.39.SMS:4.1.1) before agreeing on the vocabulary.
+
+**Identify the object.** Could the observations concern one moving body? Keep the records distinct. Express directions and times in comparable frames, allowing for the observer’s own motion. Try fitting one motion to both sets of observations under the astronomical assumptions. Where would the body then appear on another date? Compare with independent observations and with the possibilities left to a rival account. A permitted trajectory can establish compatibility. For an identification, what rules out the alternatives that would change it? See [A.1.RI §4](https://fpf.tools/A.1.RI:4) and [Rodin’s reconstruction](https://fpf.tools/C.2.1:9.6).
+
+**Acquire the next image.** Suppose our telescope can cover every predicted position of the target in one exposure. If visibility and sensitivity suffice and the only demand is to image that target somewhere in the field, we can aim even while the identity question remains open. Recognising which image belongs to which object could still require the first inquiry.
+
+**Design an observation to tell two accounts apart.** Here is the problem card. *At the next available time the two predicted directions differ, yet the same reading could agree with both. We want to decide which prediction fails, to choose between two accounts of the motion. Where and when could we make one observation that would settle this between them? A successful design must give the two accounts disjoint sets of possible readings, including uncertainty in the predictions and the measurement. Start with the dates on which the target would be visible under both accounts. Compare the predicted positions then.*
+
+For a guaranteed distinction, assume one account fits and the measurement gives a reading within its stated limits. On a short angular interval let the predicted directions be exact and the error at most ε either way, with every error in the interval possible. The two intervals are disjoint precisely when the angular separation exceeds 2ε. At equality the midpoint defeats the guarantee. Use the motion models to seek an accessible date with greater separation. Use the dates to work out what precision the instrument would need. If no date works with that instrument, what else could you measure in one observation? If detection can fail, include that outcome. If both accounts allow it, a single observation cannot guarantee a distinction at that setting. Revisit the assumptions if neither account permits the outcome, allowing for measurement error and possible non-detection.
+
+A series of observations might help, but would change the task. To rule out a single observation you would have to exclude every permitted design.
+
+The motion model alone could suggest the date of greatest separation when the target is invisible. A precise instrument alone could give an excellent image where the predictions coincide. Together the two practices let us design an observation and specify the instrument for it. Resolving a disagreement over names would leave this work undone.
 

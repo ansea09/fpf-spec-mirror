@@ -6,12 +6,12 @@ section_id: "C.31.IA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:intro — Intro"
-line_start: 86454
-line_end: 86459
+line_start: 86568
+line_end: 86573
 dependencies:
   - "C.31"
   - "C.32"

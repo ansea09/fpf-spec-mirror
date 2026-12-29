@@ -6,12 +6,12 @@ section_id: "A.6.6:4"
 section_title: "Solution - State the direct relation, then add only what the receiving use needs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__005_solution-state-the-direct-relation-then-add-only-what-the-receiving-use-needs.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:4 — Solution - State the direct relation, then add only what the receiving use needs"
-line_start: 28087
-line_end: 28260
+line_start: 28166
+line_end: 28339
 dependencies:
   - "A.10"
   - "A.14"
@@ -42,7 +42,7 @@ keywords:
 
 #### A.6.6:4.0 - Ordinary direct path
 
-Name the thing whose interpretation or use is at issue, what it depends on, and the specific relation between them. To decide whether the relation holds, apply its own rule to those participants. For a calibration claim, for example, the proposed assertion might be:
+Name the thing whose interpretation or use is at issue. If the basis is unclear, follow the rule or operation in the source to see what supplies a value, sets a condition or warrants the conclusion (§4.7). State what depends on what and how. To decide whether the relation holds, apply its own rule to those participants. For a calibration claim, for example, the proposed assertion might be:
 
 > `Thermocouple channel TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3.`
 
@@ -162,7 +162,7 @@ Operation classes (conceptual):
 
 #### A.6.6:4.7 - Disambiguation guide for selecting the direct relation
 
-When umbrella wording leaves the relation unclear, recover the direct meaning that fits the claim:
+When umbrella wording leaves the relation unclear, start with the action, property or conclusion described. What is it about? What does the source use to specify, obtain or justify it? Try replacing the broad word with each plausible reading below or one used in the field. Where the readings would require different facts, check the source for those facts or ask the author which connection was meant. Keep unresolved readings open.
 
 | Colloquial intent | Direct relation or reading (illustrative) | Participants and conditions | Typical supporting material, when needed |
 | --- | --- | --- | --- |

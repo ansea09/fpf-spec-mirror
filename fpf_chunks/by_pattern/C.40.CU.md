@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.CU.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
-line_start: 104496
-line_end: 104764
+line_start: 104705
+line_end: 104973
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -39,7 +39,7 @@ Use this pattern when a material, device, living construct or supported way of w
 
 The working reader develops or investigates such an application and can perform or obtain the relevant domain operations. The subject is the connection between discovering a response, constructing a useful arrangement and making that arrangement reproducible. A successful probe can supply a useful clue while leaving the new application unfinished.
 
-**First useful move.** If this happened again, what could someone do, omit or find out? Start where that difference could change a decision. Was the response already available before the probe, did the probe teach it or did someone perform a decisive step during the probe? Which difference matters for the use in view?
+**First useful move.** What effect have you observed or do you think you could elicit? If you have no use in mind, look for the object affected or a sign of the change in instructions or reports of difficulties (§4.2). What could someone do, omit or find out if the effect occurred in time? If you ran a probe, was the response possible before it began? Did practice during the probe enable the response or did a helper perform a decisive step? Which of these differences matters for the proposed use?
 
 The first result can be a bounded usable response, a candidate application, or a statement of the contribution still needed. A repeatable application additionally needs an obtainable method, capable participants and the conditions under which its result can be obtained. Use an already adequate application directly; ordinary material variation under C.40 is enough when no discovery-to-use connection is missing.
 
@@ -85,7 +85,7 @@ If the present material and known conditions already support the receiving use, 
 
 #### C.40.CU:4.2 - Construct a worthwhile receiving use
 
-Start from the change the construct can produce or reveal. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). Where is somebody already working to obtain it, to prevent its opposite or to find out whether it has occurred? What would the next operation need in order to use the response there?
+Start from the change the construct can produce or reveal. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). In an account or an attempt you can examine, follow what changes in the material, signal or behaviour. Where does someone try to obtain the change, prevent its opposite or detect it? What stalls or has to be repeated without it? Treat a possible connection as a lead. For a use already in view, what would the next operation need from the response?
 
 Compare the range, precision, timing and duration required there with those the construct can supply. If the effect cannot produce the intended change, could observing it still settle another decision? Work back from that decision to the distinction required ([§5.2](https://fpf.tools/C.40.CU:5.2)). C.40.CD develops the changed problem and C.39.RO makes the construction reusable.
 
@@ -99,7 +99,7 @@ To use a prepared configuration, establish that the preparation remains availabl
 
 #### C.40.CU:4.3 - Build the contrast that can change the next move
 
-When an uncertainty matters, identify the explanations or values still compatible with the response that lead to different decisions. Allow several contributions to act together. Which comparison would settle the decision? If you can investigate only some explanations, say which others could still change the choice.
+What must you find out about the response or decide about its use? Which explanations or values still fit what you observed? Allow several contributions to act together. Where would these possibilities give different answers or call for different action? Seek a comparison that distinguishes them. If you can investigate only some, say what remains open.
 
 For a consequential causal question, C.28.CM constructs the candidate mechanisms and derives a differing implication. B.5.2 supplies hypothesis generation when a useful account is missing. Change the identified intervention while preserving, measuring or otherwise accounting for the other conditions on which the inference relies. State what each possible outcome would permit.
 
@@ -113,7 +113,7 @@ Apply this calculation to all jointly possible pairs consistent with the reading
 
 The domain must supply any valid reset, intervention, calibration or observation. If a comparison cannot be made, check whether the available bounds already settle the decision. Otherwise [derive what a new operation must supply](https://fpf.tools/C.39.INV:4.4.1) or leave the distinction open.
 
-Return the outcome as a supported response, contradicted account, conditional relation or unresolved distinction, together with the material conditions. A negative result can reject the tested arrangement without establishing an intrinsic incapacity. Stop when the supported conclusion is sufficient for the receiving action.
+Return the outcome as a supported response, contradicted account, conditional relation or unresolved distinction, together with the material conditions. A negative result can reject the tested arrangement without establishing an intrinsic incapacity. Stop this inquiry when the findings suffice for the questions asked and any intended action, and the required checks are complete.
 
 #### C.40.CU:4.4 - Construct alternative ways of obtaining the useful result
 
@@ -163,7 +163,7 @@ Keep the useful construction, its supported scope and the means needed for anoth
 
 A new input, environment, performer, criterion or time window can reopen a connection. Use B.1.5.RS when a constituent is replaced across several encompassing uses. Use C.40.CD when the result opens a new problem or requires a changed obtaining way. Keep the previous bounded application where it remains supported.
 
-End the current development when the selected receiving use is supplied, when a sufficient conditional result serves the assignment, or when no attainable next distinction or construction warrants its burden. State which of these outcomes has been reached. A promising clue can be retained without claiming a realized application.
+End the current development when the application or conditional finding meets the assignment. Stop optional development when no attainable further insight or improvement warrants its cost. If work still due cannot proceed, say what prevents it. State which of these outcomes has been reached. A promising clue can be retained without claiming a realized application.
 
 #### C.40.CU:4.8 - Separate recognition from assurance
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
-line_start: 95263
-line_end: 95443
+line_start: 95377
+line_end: 95557
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -69,7 +69,7 @@ What if a new question calls for a different range? Follow the new dependence. R
 
 #### C.37.MM:4.2 - Test the joint conclusion
 
-Align units, conditions, time, configuration and the standing of each value as stipulated, observed or predicted. **Do the models admit a common case?** Start with a possible reading of one model. Carry its constraints into the next and keep every compatible extension, including alternative matches between entities. Repeat with the accumulated constraints. With finite alternatives, return to an earlier choice when an extension fails and try the next possibility. A constraint covering many alternatives can save that enumeration. An extension fitting the last two models alone can contradict the first. Exhausting all possibilities without a joint case establishes a conflict. To locate one conflict, drop a constraint when the remaining ones are still inconsistent. Continue until each removal would restore consistency. Check the interpretation of the surviving constraints. Further independent conflicts may remain.
+Align units, conditions, time, configuration and the standing of each value as stipulated, observed or predicted. **Do the models admit a common case?** Start with a possible reading of one model. Carry its constraints into the next and keep every compatible extension, including alternative matches between entities. Repeat with the accumulated constraints. With finite alternatives, return to an earlier choice when an extension fails and try the next possibility. A constraint covering many alternatives can save that enumeration. An extension fitting the last two models alone can contradict the first. Exhausting all possibilities without a joint case establishes a conflict. To isolate one conflict, hold a consistent background fixed. Set one constraint aside for diagnosis. Leave it out only if you can show that the rest still conflict. With finitely many constraints and a conclusive test each time, trying each in turn leaves a conflict in which every remaining constraint is necessary (C.30.ILC §4). Otherwise report the conflict established so far. Check the interpretation of the surviving constraints. Further independent conflicts may remain.
 
 **Can different people check the parts separately?** Keep the links between the parts. Compare what the local checks and those links admit together with what the original condition admits. Could an originally possible case fail to pass? Could the parts pass together without representing any originally possible case? If both answers are no, the new checks preserve the possible joint cases. Agreement on the possible values of each part alone would miss a dependence between them. To repeat a correction, check the permitted changes as well (§4.4). [Try two reviews](https://fpf.tools/C.37.MM:5.2).
 

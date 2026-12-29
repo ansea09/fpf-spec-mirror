@@ -6,12 +6,12 @@ section_id: "C.11.MV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:4 — Solution"
-line_start: 65278
-line_end: 65356
+line_start: 65390
+line_end: 65468
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -33,7 +33,7 @@ Compare the feasible alternatives for the same receiving decision. Identify who 
 #### C.11.MV:4.1 - Pattern-Use Unfolding
 
 1. **Name the decision and receiver.** State who will use the result, which Method or candidate account is under decision, the receiving practice and domain result, qualification window, authority boundary, and the action that `keep`, `revise`, `replace`, `branch`, or `stop` would change. The evaluation result supplies no permission or authority by itself.
-2. **Construct the current alternative set.** Include feasible Methods or variants, a support or capability change when it can address the same problem, the status quo, and stopping or the next-slot use of scarce Work when material. Separate available alternatives from those that require a further condition. Identify what would establish it. Explain consequential exclusions and preserve candidate and admission status.
+2. **Construct the current alternative set.** Include feasible Methods or variants, a support or capability change when it can address the same problem, the status quo, and stopping or the next-slot use of scarce Work when material. Check what other work competes for the resources each alternative would occupy (§6). Separate available alternatives from those that require a further condition. Identify what would establish it. Explain consequential exclusions and preserve candidate and admission status.
 3. **State the comparison basis.** Name the domain results and material burdens, side effects, opportunity costs and reversibility conditions, with the evidence supporting them. Identify required capability, System participation, Work and direct relations separately from the Characteristic values used in comparison. Add situation-specific characteristics where needed. State non-compensable stops and who bears each consequence. For a disputed safeguard, identify the rule in force and the protection expected from it.
 4. **Assemble the available basis by alternative.** Use current A.3.1.QM qualification, credible domain estimates or judgement, and structural constraints alongside A.3.1.WT actual Work, A.3.1.CC corrections and A.3.1.FT fit or transfer results where available and relevant. Distinguish observed results from estimates, recover the source and conditions of each relied-on claim, and retain the missing basis that limits the decision. Absence of evidence for one alternative is not evidence of its inferiority.
 5. **Establish what the recipient can obtain from each feasible option.** Give the domain result and the grounds for expecting it. A record of Method completion, provision of support or a participant's assessment can answer a different part of the decision. Compare each attainable arrangement as a whole, including its benefits and burdens. When a decision concerns removing or replacing one element, work out what arrangements would then be possible and how their value would change, including effects on other elements (C.11.CRC). The change can have a different value in a different combination. After a commitment, which alternatives are still attainable? If changing course then requires recovery, allow for its feasibility, likelihood and burden. Use C.28 wherever the comparison relies on a causal explanation.

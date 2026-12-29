@@ -6,12 +6,12 @@ section_id: "C.40.OI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:4 — Solution"
-line_start: 105099
-line_end: 105199
+line_start: 105308
+line_end: 105410
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -39,7 +39,9 @@ Who could use the result, where and to do what? Work forward from the proposed c
 
 Keep the receiver's useful difference separate from the subject's desired learning, prestige, procurement, technology adoption, or internal activity. If no receiver or receiving situation can yet be named, keep that question open rather than inventing demand.
 
-If the use is still open, start with material you can inspect or change. Which operation is available? What difference could you examine within the resources and permissions you have? [C.40](https://fpf.tools/C.40) develops the change and examines its result. You may then be able to [look for someone who could use the effect](https://fpf.tools/C.40.NU:4.2) or [ask whether it reveals a worthwhile problem](https://fpf.tools/C.40.PC:4.5). A useful local result can also finish the inquiry.
+If the use is still open, start with material you can inspect or change. Look in the instructions or in a record of an attempt for one step you could try. What goes into it? How would you recognise its effect? If someone can demonstrate the step, ask what they used and how they recognised its effect. If you have only the means, [look for an effect you could observe](https://fpf.tools/C.39.INV:4.2). Would that effect persist if you varied an input or condition? Choose a change you have the means and permission to examine. If all you have is a theoretical text, [start with a definition, a formula, a construction or a conclusion](https://fpf.tools/B.5.TU:4.1). If you lack the material to begin, state what you would need to obtain.
+
+[C.40](https://fpf.tools/C.40) develops the change and examines its result. You may then be able to [look for someone who could use the effect](https://fpf.tools/C.40.NU:4.2) or [ask whether it reveals a worthwhile problem](https://fpf.tools/C.40.PC:4.5). A useful local result can also finish the inquiry.
 
 #### C.40.OI:4.3 - Separate the return time from the development horizon
 

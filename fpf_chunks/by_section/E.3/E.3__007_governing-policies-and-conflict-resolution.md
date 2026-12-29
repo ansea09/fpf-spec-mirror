@@ -6,12 +6,12 @@ section_id: "E.3:6"
 section_title: "Governing policies and conflict resolution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.3/E.3__007_governing-policies-and-conflict-resolution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.3 — Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)"
   - "E.3:6 — Governing policies and conflict resolution"
-line_start: 115320
-line_end: 115388
+line_start: 115541
+line_end: 115615
 dependencies:
   - "E.1"
   - "E.2"
@@ -49,7 +49,13 @@ keywords:
 3) **Publication.** A BLP precedence result retains the policy/edition and comparison basis. For a full audit publish the material resource and assurance accounts under E.2 BLP-1d and the references under BLP-1e. Use G.11 for refresh. A bounded use alone calls for no audit. Check any scale claim, generality policy and independently applicable requirements (§6).
 
 **ABL — Autonomy‑Budget & Oversight Profiles (GateProfile)**
-For a tool-using agent, which actions may it choose, within what budget, and whose decision authorizes it to proceed? A budget that covers a proposed action can coexist with an outstanding safety approval. Apply the precedence rule to the provisions that actually govern that action. The following **extensible family of autonomy oversight profiles** defines the terms for this use: each profile specifies (i) a budget envelope, (ii) a Freedom‑of‑Action (FoA) descriptor, and (iii) the required **publication of a gate decision authorizing execution** under that envelope. The labels **L0…L4** are treated here as **profile identifiers** (not a fixed managerial ladder): projects MAY introduce additional profiles or sub‑profiles by minting new profile ids, provided they publish the same fields (budgets, FoA, decision roles, telemetry requirements) and keep profile changes explicit and auditable. For a further profile, declare which standard obligations it inherits and which additional safeguards govern it. Here “L1+” and “L2+” apply to the named standard profiles at or above those identifiers and to any additional profile that inherits the specified obligation. In documents that also use model abstraction levels, write *autonomy profile L2* for the oversight rule and *model abstraction level L2* for the modelling use in B.5.MR. A model at any abstraction level can be discussed under any applicable oversight profile.
+**Which choices should a tool-using agent have?** Follow the task from the request to its effects. Can a fixed script suffice? Where conditions could call for a different action, what must the agent know and decide by then? Use the governing limits on resources and risk or seek them from whoever can set them.
+
+Compare a proposed profile with those needs. To design one, start with the choices the agent needs and the limits that bind them. For either task, [bound what all performers together could commit from the last reliable observation until intervention takes effect](https://fpf.tools/E.16:4). Include the wait for the next observation and work that could no longer be stopped. If they could exceed a limit, try reserving a choice for prior approval or dividing the remaining allowance among them. Check the combined effect again. Can they still do the work on time?
+
+Who can withdraw permission? Check the governing mandate and required independence (E.16 §4). [Try a withdrawal between clearance and execution](https://fpf.tools/A.21.AU:4). When does it take effect under the rule? Which steps must then stop or continue? Can those responsible learn of the change and act in time? If the controls fall short, restrict the proposed delegation or seek a change from whoever can authorise it.
+
+Compare the profiles below on those terms, including who can authorise execution. A budget that covers a proposed action can coexist with an outstanding safety approval. Apply the precedence rule to the provisions that actually govern that action. The following **extensible family of autonomy oversight profiles** defines the terms for this use: each profile specifies (i) a budget envelope, (ii) a Freedom‑of‑Action (FoA) descriptor, and (iii) the required **publication of a gate decision authorizing execution** under that envelope. The labels **L0…L4** are treated here as **profile identifiers** (not a fixed managerial ladder): projects MAY introduce additional profiles or sub‑profiles by minting new profile ids, provided they publish the same fields (budgets, FoA, decision roles, telemetry requirements) and keep profile changes explicit and auditable. For a further profile, declare which standard obligations it inherits and which additional safeguards govern it. Here “L1+” and “L2+” apply to the named standard profiles at or above those identifiers and to any additional profile that inherits the specified obligation. In documents that also use model abstraction levels, write *autonomy profile L2* for the oversight rule and *model abstraction level L2* for the modelling use in B.5.MR. A model at any abstraction level can be discussed under any applicable oversight profile.
 
 | ProfileId | Name                         | Freedom‑of‑Action (FoA)                  | Explore‑Share (default) | Typical Use                                     | GateDecision authority |
 |---------:|------------------------------|------------------------------------------|-------------------------|-------------------------------------------------|------------------------|

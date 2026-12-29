@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.STRAT.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
-line_start: 83110
-line_end: 83374
+line_start: 83224
+line_end: 83488
 dependencies:
   - "A.10"
   - "A.15"
@@ -75,7 +75,7 @@ keywords:
 
 **Coordinates with.** `C.30.ASV`, `C.30.LCA`, `C.30.TFS-REL`, `C.30.ILC`, `A.6.M`, `A.6.F`, `E.18`, `C.16.P`, `C.16`, `A.19.SPR`, `C.2.P`, `E.17`, `C.29`, `C.28`, `A.10`, `G.6`, `B.3`, `A.20`, `A.21`, `A.15`, `A.2`, `G.5`, and `C.11`.
 
-**Result boundary.** A practitioner receives the shortest sentence or note that names the recovered object, relation, or claim and its useful conclusion. Name a next action or stop or return condition when it changes the intended use. Include a blocked overread only when it passes F.19's plausible-reader test.
+**Result boundary.** A practitioner receives a concise sentence or note that names the recovered object, relation, or claim and its useful conclusion. Name a next action or stop or return condition when it changes the intended use. Include a blocked overread only when it passes F.19's plausible-reader test.
 
 ### C.30.STRAT:0 - Use this when
 
@@ -148,7 +148,7 @@ The note is neither the selected structure nor the relation, claim, publication,
 3. **Recover plausible meanings.** Treat the label as a designation, not as the object, relation, or claim. If it belongs to a named model, viewpoint, standard, or local vocabulary, recover that source-local convention first. Then ask which object, relation, participants or bearer, claim, scope, time, and source use the sentence could be compressing. Include literal and metonymic readings when both are plausible.
 4. **Choose by the recovered meaning.** Use the row in C.30.STRAT:4.2 that matches the recovered claim; separate several claims when they need different rules. Do not choose from the label alone. A standard or model may settle the label inside its declared use, but neither its status nor its popularity extends that meaning to another subject or source.
 5. **Open only the needed rule.** Name the participants, relation, structure, characteristic, state, publication, evidence, work, decision, or other object that makes the claim true or false. Do not copy every possible field into the result.
-6. **Return to ordinary wording.** Write the shortest sentence that preserves the recovered claim and names the next pattern only when its contribution matters.
+6. **Return to ordinary wording.** State the recovered claim. Name the next pattern only when its contribution matters. Try cutting words and reread the result in context. Can the reader still tell what the term refers to, what follows and why? Restore anything needed for that use.
 7. **State the result.** Give the useful conclusion and any next action or return condition the receiving use needs. Stop if the question is answered. Include a blocked overread only when it passes F.19's plausible-reader test. If the needed meaning or use remains unresolved, state that limit through quote-only, reduced-use, blocked, or incomplete-rewrite disposition.
 
 #### C.30.STRAT:4.2 - Recovered meanings and patterns to use
@@ -283,7 +283,7 @@ Recover the claim from its source use instead of word shape. Keep ordinary prose
 | Source label as ontology | `layer`, `block`, `expert`, `cache`, or `gate` is treated as a kind by name. | Recover the object or relation, or keep ordinary source wording. |
 | C.30 takeover | Every structure-like word is treated as an architecture claim. | Choose from the recovered meaning; use the rule for the control, module, flow, scale, publication, state, evidence, work, or decision claim. |
 | Standard-label overreach | A standard or popular model uses `layer` or `level`, so its local convention is treated as a universal subject structure. | Preserve the convention inside its declared source use; state and test any wider object, relation, mapping, or architecture claim separately. |
-| Controlled-language purge | A preferred-word rule deletes a clear domain term or replaces it with formal apparatus although no reader action was at risk. | Keep the term; repair only the ambiguity that changes use, using the shortest sentence. |
+| Controlled-language purge | A preferred-word rule deletes a clear domain term or replaces it with formal apparatus although no reader action was at risk. | Keep the term. Where plausible readings would change the conclusion, its grounds or the action, clarify just that difference (§4.1). |
 | Level by layout | A list, vertical diagram, first-then flow, carrier section, curriculum, scale label, stage sequence, or coarse-grained description is treated as a subject stratification. | Keep the wording local, or name the subject, say what is being ordered, compared, grouped, or mapped and how, state when the claim applies, and mark it as asserted, proposed, assumed, or illustrative; then use the pattern that defines or tests that claim. |
 | Expert-as-role false positive | `expert` in mixture-of-experts prose is treated as a system-role kind, assignment, performer, Work, responsibility, or authority by word alone. | First test submodel, transformation, path selection, candidate selection, or ordinary non-use. If a claim-bearing use of *role* remains, use E.10.ROLE; identify each claimed system-role kind, classification judgment, assignment occurrence, performer System, or Work occurrence under its pattern; assert a responsibility, authority, or other relation only when its defining predicate independently obtains. |
 | Gate-as-decision false positive | A gating function, UI label, or source word is treated as gate passage. | Use A.20 or A.21 only for constraint-validity or gate-decision claims; otherwise use the applicable function, flow, publication, or ordinary-label result. |

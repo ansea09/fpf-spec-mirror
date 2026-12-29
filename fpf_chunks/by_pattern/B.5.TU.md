@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TU.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
-line_start: 55295
-line_end: 55502
+line_start: 55376
+line_end: 55602
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -30,11 +30,13 @@ keywords:
 
 ### B.5.TU:1 - Problem frame
 
-Use this pattern when a theory offers a promising way to answer a question, but you cannot connect its objects and reasoning to an answer you can use. You may recognize the notation or reproduce a calculation while being unable to say what to supply, which operation matters, or what the result would let you do.
+Use this pattern to find a use for an unfamiliar theory or to apply it to a question you already have. You may recognize the notation or reproduce a calculation while being unable to say what to supply, which operation matters, or what the result would let you do.
 
 Construct one application. The result can be a construction, prediction, explanation, bound or identified missing operation.
 
-**First useful move.** Begin with the question you are to answer. If choosing an application is part of the work, select a question the theory might settle. Find a source case or rule, say what plays each required part in your case, work the decisive operation and explain what its result changes. If you cannot make the connection, locate the first missing premise, interpretation or operation.
+**First useful move.** If you have a question, look for a rule or a worked case that could supply part of the answer. Match what the rule takes as given to what you have in your case (§§4.1–4.3). Work through the step you need or use a known result if you understand it and its assumptions hold. What does it establish here? If you get stuck, locate the first missing premise, interpretation or operation.
+
+**No question yet?** Find a passage where the author draws a conclusion. Read back to see what the author assumed. Ask whether the conclusion follows from those assumptions. If a later step uses it, check whether the assumptions hold there too. You can also begin with a definition, a formula or a construction (§4.1).
 
 For example, a theory of composition lets you combine two operations. Does it let both consume one input, or does the combination require two separately supplied inputs? Recovering that distinction can change the proposed implementation before any code is written.
 
@@ -44,7 +46,7 @@ Use an adequate, understood application. A specialist or tool may supply a resul
 
 A theory's descriptions usually distribute its usefulness across definitions, examples, constructions and arguments. A reader may know each familiar word yet be unable to assemble these contributions for a new question. Conversely, a familiar calculation can conceal a change of question: the calculation solves the stated equations, while the receiving work needs a condition those equations omitted.
 
-The difficulty has two connected parts. First, discover what the account makes possible and how to obtain that result. Then apply it to the question that justified the work. An answer can also reveal a new question or a useful limitation of the theory.
+The difficulty has two connected parts. First, discover what the account makes possible and how to obtain that result. Connect it to a question you were given or one that the result itself suggests. An answer can also reveal a new question or a useful limitation of the theory.
 
 ### B.5.TU:3 - Forces
 
@@ -58,15 +60,32 @@ The difficulty has two connected parts. First, discover what the account makes p
 
 ### B.5.TU:4 - Solution
 
-Connect the question, the theory's constructive or inferential resources, and the use of the resulting answer. Enter where the unresolved connection begins; reuse contributions available. The following unfolding can be revisited when its result changes an earlier choice.
+You can work back from a question to what you need from the theory, or follow a result in the theory to a possible use. Start where the connection is missing. Reuse what applies and reconsider a choice if its grounds change.
 
 #### B.5.TU:4.1 - Choose an application worth constructing
 
-State what an answer would help someone understand, obtain, predict, rule out or change. If the application is assigned, begin with that question. For a smaller case, identify the operation or inference its result will supply when you return to the assignment. The question “Can these two operations use the same input?” can expose a missing composition rule. Permission to use a formal input twice still leaves open whether a particular implementation can supply both operations.
+**If the question is set,** say what someone needs to understand, explain, predict, obtain, rule out or change. For an application in practice, read the account of the job, watch an attempt or ask the person who needs the answer to show where they would use it. Which claim needs support? What must the next operation be able to use? Look in the theory for a rule with that conclusion or a construction that could supply what is missing. To compare unfamiliar terms, match who or what acts on what, under which conditions and with what effect (§4.3).
 
-Locate a source application serving that question or an account you could adapt. Identify which choices the source has made and which the present application leaves to you. When exploring a theory freely, try one of its characteristic operations and inspect what its result makes distinguishable or obtainable. That can give you a question worth pursuing in its own right.
+If you try a smaller case, say what operation or inference you could take back to the assignment. The question “Can these two operations use the same input?” can expose a missing composition rule. Permission to use a formal input twice still leaves open whether a particular implementation can supply both operations.
 
-Determine the contribution you need to learn or obtain. Applying a supported formula can need its inputs and use conditions; changing the formula can need its construction and argument. Explain the needed difference in work before selecting further study.
+**If you have only the text,** you can start by asking a question within the theory. Look for a step the author takes and recover what it starts from.
+
+- At a conclusion, look back at the premises the author used. Given those premises, can you establish that conclusion? Follow the argument or the reference behind it (B.5.RA §4). If the author offers a conjecture, you can ask what would follow if it held.
+- At a definition of a class, take something the author puts in it, if available. Which features put it in that class? Check them against the definition.
+- At an equation, look up the quantities and their allowed ranges. Hold some fixed and ask which values of the others, if any, fit. You can leave the given quantities as symbols.
+- At a construction, compare what the author has just before and just after a step. Which rule allows the change? Trace each input to a given object or to an earlier step (B.5.RC §§4.2–4.3). Follow the rule and check the product against the properties the author claims for it.
+
+**What can you try it on?** Start with the author's own objects or data. If the text gives only conditions, try to build an instance. Start with what a condition fixes. Substitute that choice wherever it occurs. If free to choose among a few values or parts, try one and test the remaining conditions together. If it fails, return to an untried choice (A.3.2.DE §4.1.1). Use the same object wherever it recurs. If no instance is available, ask what would follow for any object meeting the conditions. You can investigate this without assuming that such an object exists. Whether anything satisfies all the conditions can itself be your question. An existence proof may leave the construction open.
+
+**Where might the result help?** If the author uses the product or conclusion later, read that passage. Which step would lose its input or its justification without it? If the author gives no use, compare what one rule supplies with what another requires. Try using the first to supply a missing premise or object for the second. Check the conditions for both together.
+
+To look beyond the theory, follow the author's account of where the objects or assumptions came from, references to applications, or a description of work you know. Read a procedure for that work or follow an attempt. Where does someone need to establish a fact, build something or tell two cases apart? Try describing that step and the rule without their specialist names. Compare what they start with, what they do to it and what they must obtain. Propose a correspondence and test it (§§4.2–4.5). If you have no account of such work, look for one in the sources the author cites or ask someone in the field to show you the work (F.1). You can also pursue a question within the theory. The latter still leaves an assignment to find a practical use open.
+
+**How could you get a new question?** Try changing one restriction. You might have fewer inputs (§5.1) or be free to vary something the author holds fixed. Can the revised conditions hold together? Does the conclusion still follow? Treat any extension you propose as a conjecture until you can justify it. Find the steps that used the old restriction. Try to justify them under the new conditions or find a case that meets those conditions and defeats the claim. For an empirical explanation, seek an observation on which it and a rival would disagree (B.5.2 §4).
+
+**How much must you learn?** For a worked application, check what the author has already chosen and which choices belong to you. To use a supported formula, its meaning, inputs and conditions may suffice. To change it, you may need the construction and argument behind it. Before choosing what else to study, explain which step you still need to learn or obtain from someone else and why.
+
+When a step is obscure, look up the terms in the source and read the step again. If the text merely names an idea, seek an introductory account or ask a practitioner to show one use. Ask what they started with, what they did and how they knew it worked. If those grounds are still missing, say where the argument stops and which conclusions depend on the missing step.
 
 #### B.5.TU:4.2 - Recover what the theory lets you work with
 
@@ -78,9 +97,9 @@ Make an unfamiliar expression operative at the point of difficulty. Determine th
 
 #### B.5.TU:4.3 - Construct the application
 
-Connect each consequential object and condition to the selected case. Some are supplied by observation or design; some are assumptions of the model; others belong to the theory's mathematical construction. Keep their roles clear where they affect the conclusion.
+Read each premise with the rule that uses it. Which objects does it relate and how? For an ordering, what comes before what, and in which respect? For an operation, what does it act on, what does it use and what does it produce? Put the same questions to the account of the proposed application. Try matching by these roles (B.5.4 §4). Check the required relations on the proposed objects. For a practical use, look for a case the rule allows but the job forbids or a way of doing the job that the rule excludes. Keep observations and design choices distinct from assumptions of the model and objects constructed within the theory.
 
-Work back from what the recipient must do. Which proposals are eligible? Which interactions, permissions and limits determine that? For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish the correspondence.
+For a practical application, work back from what the recipient must do. Which proposals are eligible? Which interactions, permissions and limits determine that? For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish the correspondence.
 
 Follow the operations forward. For every input find what supplies it, when and in what form. Where two operations draw on one input, follow what remains after the first use and what both would require together. A rule for combining operations can require separately supplied inputs. If both operations must be performed, obtaining their answers another way still leaves that work due (§5.1).
 
@@ -92,7 +111,7 @@ A.15.9 helps obtain a missing contribution. To invent an operation that can brea
 
 #### B.5.TU:4.4 - Obtain and inspect a consequence
 
-Derive the consequence under the theory’s conditions. For a claim about every permitted variation, leave the variation arbitrary and show how its contribution enters the result. A favourable comparison along one chosen direction can leave a better alternative elsewhere.
+Derive the consequence under the theory’s conditions or use an established result whose conditions hold here. If the derivation itself is due, give the argument. For a claim about every permitted variation, one way to cover the range is to leave the variation arbitrary and show how its contribution enters the result. A favourable comparison along one chosen direction can leave a better alternative elsewhere.
 
 When computation is involved, interpret its inputs, operations and output. C.29.2 supplies a missing computational formulation; C.29.3 supplies the connection to the system performing it. A successful execution can help locate expression or implementation errors. The argument for what the computation establishes remains tied to the chosen formulation.
 
@@ -110,7 +129,7 @@ For a new physical reliance, address the model assumptions whose failure could c
 
 #### B.5.TU:4.6 - Return the result and choose the continuation
 
-Return the interpreted answer with its conditions. Preserve the reasoning if someone will need to reconstruct or change the application. Stop when the contribution suffices. B.5.RR follows a changed premise and B.5 coordinates a changed inquiry.
+Return the interpreted answer with its conditions. Preserve the reasoning if someone will need to reconstruct or change the application. In open inquiry, a new question can be worth pursuing before you know its practical use. If you were given a question, say what you have established for it and what remains open. Agree on any change of assignment with whoever can authorize it. Stop once the answer and its grounds suffice for your inquiry and you have supplied any work you owe. B.5.RR follows a changed premise and B.5 coordinates a changed inquiry.
 
 To credit someone with an adaptation, find where the new operation entered the construction. What did the tool already supply? Who selected the change and who used it? Judge independent capability from what that participant did under the relevant conditions.
 
@@ -173,7 +192,7 @@ Familiar terminology can make a supplied interpretation look independently recov
 
 ### B.5.TU:7 - Conformance Checklist
 
-- The application has a question and a useful result to obtain or interpret.
+- The application has a question, assigned or discovered, and a result worth obtaining or interpreting.
 - The theory's objects, operations and premises needed for that application are recoverable.
 - The construction connects supplied inputs to required outputs; a missing operation remains a gap.
 - A source-supported application and a newly proposed adaptation retain their respective grounds.
@@ -198,7 +217,7 @@ One participant can supply a model, another a construction or calculation, and a
 
 ### B.5.TU:10 - Architectural Rationale
 
-The method joins two directions of reasoning. Working backward from the question reveals the needed contribution. Working forward through the theory tests whether the available objects and operations supply it. Returning the consequence to use exposes conditions a correct internal calculation can leave unresolved.
+The method joins two directions of reasoning. Working backward from the question reveals the needed contribution. Working forward through the theory tests whether the available objects and operations supply it. Tracing a step that needs a property back to a rule that establishes it can reveal an application before a practical question has been posed. Returning the consequence to use exposes conditions a correct internal calculation can leave unresolved.
 
 B.5.RC and B.5.RA recover constructions and arguments. C.29 constructs and tests mathematical correspondence. Here the meaning of the application and the required output may themselves be unsettled. A theory can also be used within its mathematical setting, as in :5.1.
 

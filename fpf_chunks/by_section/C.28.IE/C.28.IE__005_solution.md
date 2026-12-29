@@ -6,12 +6,12 @@ section_id: "C.28.IE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:4 — Solution"
-line_start: 78008
-line_end: 78130
+line_start: 78122
+line_end: 78244
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"
@@ -29,7 +29,7 @@ keywords:
 
 Start with the effect you need and when you need it. Which conditions must hold throughout? If others are affected, include what you owe them even if they decline help or the first attempt fails. Who can authorize a change?
 
-**What will I want to know afterwards?** Suppose the intervention works. What might you do differently next time if you knew why it was needed or what made it work? What if it fails? Include any question you still need to answer even if it makes no difference to the immediate action. If someone else will investigate, find out which distinctions matter to them. For each answer, [construct a way it could be true](https://fpf.tools/C.28.CM:4.3) that fits what you already know. If the existing evidence suffices, check that it will remain available with its meaning intact.
+**What will I want to know afterwards?** If you need a question to investigate, consider omitting, repeating or changing one step of the proposed intervention next time. What could go differently? What would you need to know to justify that change? Suppose the intervention works. What might you do differently next time if you knew why it was needed or what made it work? What if it fails? Include any question you still need to answer even if it makes no difference to the immediate action. If someone else will investigate, find out which distinctions matter to them. For each answer, [construct a way it could be true](https://fpf.tools/C.28.CM:4.3) that fits what you already know. If the existing evidence suffices, check that it will remain available with its meaning intact.
 
 Do you need to recover a past state, establish what someone did or explain why the outcome changed? To establish what someone **would have done** without help, justify how your observations bear on that alternative. Even the prospect of help may have changed the work. Use an existing observation where permitted. If waiting would make help late, could another way of acting or keeping evidence meet both duties (§4.2)? If they conflict, use §4.6. Give the help that remains due and say what you cannot establish.
 

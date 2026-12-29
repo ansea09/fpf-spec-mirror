@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
-line_start: 54600
-line_end: 54843
+line_start: 54681
+line_end: 54924
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -132,7 +132,7 @@ One attainable combination of this kind demonstrates a loss. Conversely, whereve
 Start with one account that fits. Fix the question, the evidence and what counts as an admissible account. Decide what would count as a different answer. If I need the opposite conclusion, I must show why it follows. Separate what the sources establish from choices I made to interpret them. Losing the arguments I know may still leave the original answer as the only possibility.
 
 * **Find what would have to change.** Take one reason why my answer must stand. Which assumptions together exclude the rival, however I settle the rest? Reopen at least one from each such group I know. Keep the others fixed.
-* **Build the rival.** Take an observation my explanation accounts for. How else could it arise if the rival were right? Follow the consequences of that proposal to the other observations. Where it fails, what did that failure depend on? Try another way to account for the observation. One rival has to explain them all together.
+* **Build the rival.** Take an observation my explanation accounts for. Trace how my account produces that observation. At a step that depends on a choice I reopened, keep the observed result and work back to another input or operation that could have produced it. Would the alternative answer then hold? Follow the consequences of that proposal to the other observations. Where it fails, what did that failure depend on? Try another way to account for the observation. One rival has to explain them all together.
 * **Learn from the obstacle.** Can I show that **every** such attempt fails while certain choices stand? I have found another group. Identify the choices the argument actually needs. Reopen one of those too or [try another combination](https://fpf.tools/C.39:4.3.4.14). If the evidence and rules alone rule it out, stop. Failing to invent a rival leaves the question open.
 
 Here is why this works. A rival must depart from every group that rules it out. If I have reopened at least one choice from **every** such group, a rival exists. Otherwise the choices left fixed would themselves form a group I missed. This argument works even when some choices make others impossible. It concerns what we **allow to vary**. A reopened choice may keep its old value. Requiring each reopened choice to change could eliminate the very account we seek.

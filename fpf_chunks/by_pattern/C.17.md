@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.17.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
-line_start: 67999
-line_end: 68411
+line_start: 68111
+line_end: 68523
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -72,7 +72,7 @@ Do not infer a person's or System's creative capacity from a C.17 result. Strong
 
 #### C.17:1.1 - Qualitative first move
 
-Name the bearer and the judgement the reader needs. For novelty, identify a reference set and the supported difference. When the comparison basis is yours to choose, ask whose prior designs, practices or results matter to this judgement and which differences would change the recipient’s use. An inventory can answer a question about its entries. A claim extending beyond it needs grounds that an omitted comparator or a distinction lost by the representation cannot overturn the conclusion. For usefulness, name the objective and the evidence for the practical effect. For eligibility, check the applicable must-criteria. What remains unknown? State the limits of each conclusion. The following discussion needs all three judgements.
+Name the bearer and the judgement the reader needs. For novelty, identify a reference set and the supported difference. When you can choose the comparison basis, ask where an earlier instance would count against the novelty claim. Follow the feature or operation in question to people who could have used it and records that would show it, even under another name. Compare the nearest matches you can find (§4.1). Try using one in place of the proposal. What could the recipient still do, and what would become possible or be lost? An inventory can answer a question about its entries. A claim extending beyond it needs grounds that an omitted comparator or a distinction lost by the representation cannot overturn the conclusion. For usefulness, name the objective and the evidence for the practical effect. For eligibility, check the applicable must-criteria. What remains unknown? State the limits of each conclusion. The following discussion needs all three judgements.
 
 > Compared with the admitted five-year pump-design set, P-22's inspected split-clamp arrangement is a supported difference. The cited assembly evidence supports shorter assembly than the current shop design P-11, but we have yet to establish that P-22 satisfies the condition of needing no new tooling. The inspection does not support claims about other pump families.
 

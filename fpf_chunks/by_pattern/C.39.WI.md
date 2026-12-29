@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WI.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
-line_start: 100714
-line_end: 101154
+line_start: 100923
+line_end: 101363
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -61,7 +61,7 @@ Discover a consequential limitation from work, estimate its relevant consequence
 
 #### C.39.WI:4.1 - Find consequential work from the current position
 
-Start with a decision or a result you already have. Who depends on it and what do they do next? Where must people reconstruct the way of working, find missing inputs, wait, negotiate incompatible commitments, check and repair? On an undertaking that occurs only once, look inside it for an operation people have to repeat. At either scale ask what useful work could be done with the same means.
+Start with a decision or result you have, or one still needed. Who depends on it and what do they do next? If work never began, ask what they would do with the result and what held up the start. Where must people reconstruct the way of working, find missing inputs, wait, negotiate incompatible commitments, check and repair? On an undertaking that occurs only once, look inside it for an operation people have to repeat. At either scale ask what useful work could be done with the same means.
 
 Look beyond reported failures. Examine a successful result whose preparation or support remains expensive, a recurring difficulty treated as normal, and an important contribution nobody can yet obtain. The last case may have no hours recorded because the work was abandoned or never attempted. State that opportunity and its basis; do not assign it an invented cost.
 
@@ -69,7 +69,7 @@ Recover the affected work population and horizon. For a recurring occasion, sepa
 
 **How much could omissions matter?** If you know the total number of occasions and have distinct, correctly classified findings for some, count the observed occurrences of the difficulty. When each occasion counts at most once, the total lies between that count and the count plus the number unexamined. Both ends are possible if nothing constrains the missing cases. To compare the rates for two periods, divide the bounds by the respective positive population sizes. Subtract the earlier upper rate from the later lower one and the earlier lower rate from the later upper one. Could the sign reverse? Where the same omissions or obligations link the periods, compare only combinations that could hold together. These are bounds on what happened. Attribution needs further grounds (§§4.4.1, 4.6). See the comparison in §5.4.
 
-Collect only enough serious possibilities to make the present choice. Do not convert this into a taxonomy exercise or an exhaustive audit. A broader survey earns its cost when plausible unseen alternatives could change an important allocation and the narrower basis cannot answer it.
+To propose an improvement, try tracing a delay to what the next step needs. Who could supply it earlier, or make it unnecessary while meeting the same obligations (§4.4)? Before widening an optional search, consider what looking at work you have missed could reveal. Could it expose a more valuable use of the same means? Compare the potential gain with the cost of finding out (§§4.2–4.5). Stop when the choice is supported and further search would not repay its cost. Complete any separate inquiry due.
 
 #### C.39.WI:4.2 - Make the burden and possible gain comparable
 
@@ -229,7 +229,7 @@ Compare materially different remedies for the same receiving need. Include conti
 
 Estimate the whole burden of reaching and sustaining the useful result. Include discovery, source recovery, construction, qualification, introduction, learning, coordination, publication where needed, recurring support and later refresh. Compare usable changes with their coupled dependencies. For a change to an explanation count both the cost of putting it into use and maintaining it and any repeated reconstruction it would spare.
 
-Compare expected and adverse consequences at the strength the evidence permits. Use common assumptions for the alternatives. Compare their differences under each credible condition. A high cost for one and a low cost for the other may be impossible together. If the choice reverses, identify what could tell you which conditions apply while you can still act. Where the same choice survives the plausible range, avoid a measurement exercise that cannot change it. For noncommensurable gains, state the trade-off and the responsible decision instead of hiding it in an arbitrary score.
+Compare expected and adverse consequences at the strength the evidence permits. Use common assumptions for the alternatives. Compare their differences under each credible condition. A high cost for one and a low cost for the other may be impossible together. If the choice reverses, identify what could tell you which conditions apply while you can still act. Where the same choice survives the plausible range, check for any findings or tests still due. Omit optional measurement that adds nothing to the choice, the findings or their grounds. For noncommensurable gains, state the trade-off and the responsible decision instead of hiding it in an arbitrary score.
 
 When a change is worthwhile, choose one whose required conditions can be met when the work needs them. A decision today can secure a later window if there are grounds for relying on the required performers, means and permissions by the relevant dates. Identify who will do the work, who will use its result, what must remain protected and which commitments still depend on confirmation. If the choice is deferred, carry the date or event that calls for a decision in the existing programme or decision account. If a justified upper bound on the gain over the remaining uses falls short of the required return even on the most favourable admissible terms, give the recipient the grounds to stop now.
 

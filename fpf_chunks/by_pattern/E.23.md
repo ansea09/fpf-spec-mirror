@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
-line_start: 140533
-line_end: 141186
+line_start: 140768
+line_end: 141421
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -473,7 +473,7 @@ The process and coaching sequence is developed from Mike Rother's *The Toyota Ka
 
 #### E.23:4.5 - Operation-family selection
 
-An operation family is selected only when the loop account names:
+To propose an operation, follow a failure or a risk through the work. Where could someone still prevent or detect it? Try supplying information or assistance there. What could they now do in time and how would that affect the next version or its evaluation? Compare the work with and without the proposed help (§4.6). For an improvement pass, select an operation family only when the loop account names:
 
 1. one scale-qualified predicted evaluation-result change;
 2. failure mode addressed;
@@ -597,7 +597,7 @@ The bias is bounded. One direct evaluation can close without a loop. Repetition 
 | **Checklist closed, quality improved.** Discharge count replaces re-evaluation. | Re-evaluate the changed object and apply `CC-E23-4` when dated Work is asserted. |
 | **Loop result without evaluation form.** The loop says the object improved but retains no evidence in the declared evaluation form. | Restore that result form and evidence basis, then apply `CC-E23-4` to any dated Work claim. |
 | **Agentic retry as method law.** Repetition continues without a scale-qualified predicted evaluation-result change. | State a scale-qualified predicted evaluation-result change, cost and risk, trade-offs, and a stop or switch condition. |
-| **Operation-family creep.** Verification, memory, supervision, or search is added everywhere. | Keep only operations that can change the evaluation result enough to justify cost. |
+| **Operation-family creep.** Verification, memory, supervision, or search is added everywhere. | Keep required checks. For optional help, trace what could go wrong without it and compare the expected gain in the evaluation result with the cost and risk (§§4.5–4.6). Retain it only when the gain warrants it. |
 | **Goodharted pass.** Visible values rise while protected qualities worsen, or a non-`5` value is treated as a defect to be fixed by more apparatus. | Use trade-off inspection; apply `E.13` when the visible value is replacing the intended value; reject, delete, split, relocate, or hold dominated changes; check the actual stopping grounds under §4.3. |
 | **Lexical substitution closure.** A trigger word disappears, but the replacement narrows, widens, or changes the object kind; for example a graph-shaped method or workflow cue becomes a work sequence without a selected ontology decision. | Reopen the row, compare the pre-repair and post-repair meaning through F.19, using E.10, F.18 or the subject pattern for an unresolved kind or name, and leave the repair blocking if the kind cannot be preserved or explicitly changed by accepted decision. |
 | **Maturity-ceiling stop.** All-`5` is treated as an automatic stop or permanent end of development. | Apply the gain, protected-quality and cost test in §4.3; state the reason for stopping and what could reopen it. |

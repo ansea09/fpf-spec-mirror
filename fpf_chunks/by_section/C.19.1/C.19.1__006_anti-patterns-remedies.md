@@ -6,12 +6,12 @@ section_id: "C.19.1:4"
 section_title: "Anti-patterns & remedies"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.1/C.19.1__006_anti-patterns-remedies.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.19.1 — Bitter‑Lesson Preference (BLP)"
   - "C.19.1:4 — Anti-patterns & remedies"
-line_start: 69791
-line_end: 69800
+line_start: 69903
+line_end: 69912
 dependencies:
   - "A.0"
   - "A.10"
@@ -44,9 +44,9 @@ keywords:
 
 ### C.19.1:4 - Anti-patterns & remedies
 
-- **Slogan as evidence.** `General`, `agentic`, or `Bitter Lesson` is treated as proof. Repair with the cheap probe and a comparison basis.
+- **Slogan as evidence.** `General`, `agentic`, or `Bitter Lesson` is treated as proof. State what you are comparing and check the evidence for that comparison (BLP-1).
 - **Analogy as empirical result.** A module relation, organization, or episteme is assigned compute/data scaling semantics. State a local analogy or policy and use a bearer-appropriate predicate and evidence form.
-- **Universal experiment recipe.** Every claim receives seeds, FLOPs, and a multi-factor design. Select the smallest method that can answer the risk-bearing claim.
+- **Universal experiment recipe.** Every claim receives seeds, FLOPs, and a multi-factor design. As resources vary, what change in performance could affect the intended use? Check whether the evidence already settles it. If further testing is needed, compare what feasible probes could distinguish under like conditions and at what cost (BLP-1, C.18.1 §4.4). Prefer the less burdensome probe when both suffice. Keep any required audit.
 - **General wins by default.** Compare the actual performance contrast with its uncertainty. Marginal error bars may overlap even when paired runs establish a consistent advantage. If the contrast leaves the order open, record that uncertainty. If two options each win somewhere in the required range, record the trade-off. A generality preference requires a policy that covers the established case.
 - **Single-winner leaderboard.** Hidden budget mixing or scalarization replaces Pareto comparison. Restore comparable windows, objective coordinates, uncertainty, and policy identifiers.
 - **Debt without trigger.** A local bounded tactic is entered into Heuristic Debt. Apply the `BLP-4` trigger before creating the entry.

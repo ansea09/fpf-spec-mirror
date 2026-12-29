@@ -6,12 +6,12 @@ section_id: "F.0.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:4 — Solution"
-line_start: 144217
-line_end: 144291
+line_start: 144452
+line_end: 144526
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -42,7 +42,7 @@ keywords:
 2. **Locate material for that question.** Reuse known passages that address it. If a source, rival explanation or connecting premise is missing, use F.1 to locate material you can inspect. A source may matter because it connects two other contributions whose meanings are clear.
 3. **Recover and select the claims that matter.** Identify what each source asserts, about which subject and under which interpretation and conditions. Keep the edition and its role in the argument recoverable. Use F.0.1 for a disputed local meaning, and F.9 if the argument needs a specific relation between local senses. Select sufficient grounds for the receiving question, including a consequential rival or limit. Reopen source selection if the comparison reveals a gap.
 
-   **For a synthesis in FPF**, start the comparison with the ontics the proposed inference will use (E.24:4). Which rule lets you recognize the same subject in both accounts? If the subjects differ, what relation between them would let one result contribute to the other? Identify its participants, what would establish the relation and how to distinguish one occurrence from another. Check these grounds against the source practice. Use the existing rule directly where it suffices. C.39.SMS:4.2 develops the comparison when several schools contribute methods.
+   **For a synthesis in FPF**, try using what the schools offer together. What can the practitioner now establish or do? What, if anything, is still missing, and why does it matter? [Formulate the problem](https://fpf.tools/C.39.SMS:4.1.1). From the step it calls for, work out which ontics the inference will use (E.24:4). Which rule lets you recognize the same subject in both accounts? If the subjects differ, what relation between them would let one result contribute to the other? Identify its participants, what would establish the relation and how to distinguish one occurrence from another. Check these grounds against the source practice. Use the existing rule directly where it suffices. C.39.SMS:4.2 develops the comparison when several schools contribute methods.
 4. **Construct and test the account.** For each source, ask which part of the recipient’s question it can answer in its own terms. What grounds allow a conclusion from one account to enter the other? When each source answers a different part, follow its contribution to the point where the recipient needs them together. Try leaving their separate claims true while changing how the described things are connected. If the answer changes, construct a candidate connection. Identify the participants each source distinguishes and propose what would have to hold between them in the same case. Derive its consequence for the recipient. Check the connection against the source conditions and any case that could distinguish it from a competing account. Keep a conditional explanation when the grounds support only that much. If the accounts rival one another, use a difference in their consequences to decide between them where it matters (B.5.TC). Keep the conclusion they share when that already answers the question.
 5. **Give the resulting account.** For a synthesis, state the shared distinctions, relations and operations in terms the schools can use together. Recover the source claims in their own terms and explain what follows from them together (§4.6). A contrast explains a difference that survives comparison. If a source gap prevents either conclusion, identify the open question and carry forward what the sources already establish.
 6. **Return the result to its intended use.** Show which conclusion the recipient can now draw or qualify and on what grounds. If the commission asks who did the synthesis, recover the material each contributor received. Which distinction was already in a source? Who added one or connected claims across sources, and how did that change the inference? A specialist may supply a premise and another reader a connection, or a team may construct the connection together. Attribute only what the work supports at the requested scale. When the work informs construction of a method, identify the operation or condition it changes. For a framework contribution, name the content or placement decision it informs. Keep the source edition recoverable and give the result a stable locator when it will be cited or replayed. C.2.1 governs an explicitly identified claim episteme.

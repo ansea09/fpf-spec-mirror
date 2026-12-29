@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.2.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
-line_start: 154875
-line_end: 155400
+line_start: 155112
+line_end: 155637
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -262,7 +262,7 @@ Apply the following operations to the declared source population. A conforming p
    Apply the fixed HarvestPolicy basis and count its distinct units before comparing coverage with `FamilyCoverageFloorK` (and apply any optional diversity-by-distance gate under its own basis). Missing count semantics returns an unassessable result and the exact missing basis. If the counting rule is fixed but the evidence leaves membership or overlap unresolved, bound the count across the combinations consistent with that evidence. If none fit, check the premises. Report a threshold result when the bounds settle it. State any remaining uncertainty and keep a required exact count open. If a defined gate fails:
 
    * record the failed criterion, relevant count, bound or distance result and basis in `FlowRecord`, with the relevant corpus entries recoverable;
-   * ask whether a missing lineage, venue, source region or unresolved fact could change the result. If the declared population rules out meeting the criterion, give those grounds. For optional work, assess the value of further inquiry for this use.
+   * ask whether a missing lineage, venue, source region or unresolved fact could change the result. To look for an overlooked source, return to steps 1–2. Who else needs the same effect? If the declared population rules out meeting the criterion, give those grounds. For optional inquiry, compare what it could add for this use with its cost and delay (C.11.DUA).
    * perform any required search or repair and any optional one justified and authorized for this use. Reapply the affected tests under the declared policy. If only a coverage report is due, identify any useful further search and the gap it could resolve. Record what was done and the new result in `FlowRecord`, citing any affected `CorpusLedger` entries. Pin the new references for any justified change to the policy or criteria and keep the earlier judgement with its original basis;
    * otherwise return the scoped claims and failed or incomplete pack judgement, its receiving-use limit and any precise remaining inquiry. Preserve the failed gate rather than treating the partial result as a conforming pack.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.EX.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.43.EX — Explain a Control Response"
-line_start: 110533
-line_end: 110720
+line_start: 110744
+line_end: 110931
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

@@ -6,12 +6,12 @@ section_id: "A.11:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__002_use-this-when.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:0 — Use This When"
-line_start: 32042
-line_end: 32064
+line_start: 32121
+line_end: 32143
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -38,7 +38,7 @@ Typical moments:
 
 **EntityOfConcern.** The parsimony claim for one candidate ontology addition.
 
-**First useful move.** Recover the candidate with `E.24.UK` or the subject pattern, then try to express the needed claim or action with the existing kinds and relations. One adequate construction settles reuse. For necessity see §2.
+**First useful move.** Recover the candidate with `E.24.UK` or the subject pattern, then ask what facts would warrant the required claim or action. Try to express those conditions together with existing kinds, relations and rules. One adequate construction settles reuse. For necessity see §2.
 
 In this pattern, an **existing governed expression** is an expression whose use is defined by an applicable pattern. It can identify an admitted kind or dependent value, slot, relation, record, publication form, lens or local frame, or state a claim governed by the applicable pattern.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.ECS.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.19.ECS — CharacteristicSpace Construction: Define What Counts as Better"
-line_start: 40556
-line_end: 40836
+line_start: 40635
+line_end: 40915
 dependencies:
   - "A.17-A.19"
   - "C.16"
@@ -50,7 +50,7 @@ The ordinary output is an evaluation characteristic-space specification: a group
 - Use `F.18` when the problem is durable naming.
 - Use `E.21`, `E.9.DA`, or `E.2.DA` when the evaluated EntityOfConcern is respectively one FPF pattern version, one `DRR`, or one FPF-level Pillar-adequacy evaluated EntityOfConcern.
 
-**First useful move.** State what is being evaluated, for which use, and what decisions a difference in the result could change. Establish which different outcomes are possible in that domain and which inputs fall outside it. Use attainable cases to test the distinctions. Where a rule excludes an outcome, give the grounds for that exclusion. A case that has yet to be found leaves its attainability open.
+**First useful move.** State what is being evaluated and for which use. From the requirements of that use, find a condition the recipient relies on. Look for ways the object could meet it or fall short (§4.2, move 2). What difference would that make to the recipient’s findings or choices? Establish which outcomes are possible in that domain and which inputs fall outside it. Use attainable cases to test the distinctions. Where a rule excludes an outcome, give the grounds for that exclusion. A case that has yet to be found leaves its attainability open.
 
 **Existing-evaluation boundary.** If the answer is "use this existing evaluation" and the evaluated object kind, use scope, floor, protected trade-offs, and stop meanings are already recoverable, do not construct a new `CharacteristicSpace`.
 
@@ -129,7 +129,7 @@ These names are local to this pattern.
 Use these moves when constructing or repairing an evaluation. They are not a mandatory work sequence; each move is a required content question whose answer must be recoverable before the evaluation is used for improvement.
 
 1. **Name the evaluated object kind and use.** Say what object kind is being evaluated and for which declared use. When designing criteria for someone else’s decision, recover that decision and the terms governing it from the initiating sources (E.22:4.0). An established use or a prescribed test supplies its own starting extent. If the evaluated object kind is not recoverable, stop before choosing coordinates.
-2. **Build the discriminating cases.** Show how the evaluation distinguishes a passing object, a below-floor object and an input outside the admitted kind when those cases are possible. If membership or the operating conditions entail one outcome for the whole admitted domain, show why. Identify an empty domain separately. An excluded input calls for evaluation selection or, when already submitted, the declared kind-fit result.
+2. **Build the discriminating cases.** From the operating requirements or a record of the work, find a step or finding that depends on the object. Look for a property or combination of properties that would let the recipient proceed or warrant the finding. Propose cases in which that condition holds and cases in which it fails. Check against actual instances or the constraints on the object and its use that the features of each proposed case can occur together. Derive the expected result independently of the scoring rule (move 8). To test the boundary of the kind, look for an input that fails a condition of membership. Show how the evaluation distinguishes a passing object, a below-floor object and an input outside the admitted kind when those cases are possible. If membership or the operating conditions entail one outcome for the whole admitted domain, show why. Identify an empty domain separately. An excluded input calls for evaluation selection or, when already submitted, the declared kind-fit result.
 3. **Choose candidate characteristics.** Draw candidates from the object kind's failure modes, first-principles structure, user or operator harms, domain tradition, current `SoTA`, existing evaluations, and FPF neighbouring patterns named by value.
 4. **Bind each slot.** For each candidate, state the characteristic, chosen scale, value set, admissible domain, missingness semantics, and whether the value is a measurement claim or a content evaluation. Keep the property value, object-kind fit, and missing observation distinct. An observed absence of required support can justify a low value; an unperformed check cannot establish that absence. A local diagnostic code such as `0` may represent missing basis only when declared as a code, without the arithmetic or comparison rights of a measured zero. Preserve supported values while leaving dependent conclusions open.
 5. **What is missing? What can go?** Could two attainable objects agree on all the retained readings yet require different findings or decisions? Restore the missing distinction or narrow the claim about what the evaluation can support. Before removing coordinates together, check that the remainder still supports each required judgement, explanation and report. If a property follows from the kind or conditions, give that argument and keep its consequence wherever needed.

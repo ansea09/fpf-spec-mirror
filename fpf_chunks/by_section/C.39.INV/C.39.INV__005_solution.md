@@ -6,12 +6,12 @@ section_id: "C.39.INV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:4 — Solution"
-line_start: 97487
-line_end: 97653
+line_start: 97601
+line_end: 97777
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -39,7 +39,7 @@ keywords:
 
 **One connection to construct.** An action changes what someone can do next. Its *effect* may establish, preserve or reveal a condition for a later action. The *working principle* explains how that condition could arise and make the later action possible. An *arrangement* specifies who or what could bring this about here. Starting with a wanted effect leaves both open. Starting with an explanation still leaves the arrangement to invent.
 
-Two searches can meet even when neither has a complete solution. Work back from a use to a condition that would enable it. Work forward from actions already within reach to effects they can produce. At a match, try to make one action supply the other. At a mismatch, what has to change? A missing effect calls for another source. An effect produced too late calls for changing the order or moving the point of use. If using it would spoil something else you need, the conflict can tell you how to split the operation.
+Two searches can meet even when neither has a complete solution. Take a required property of the result or work back from a use to a condition that would enable it (§4.1). Work forward from actions already within reach to effects they can produce. Try to use a matching effect to establish the property or supply what the next action needs. At a mismatch, what has to change? A missing effect calls for another source. An effect produced too late calls for changing the order or moving the point of use. If using it would spoil something else you need, the conflict can tell you how to split the operation.
 
 **What do I expect the user to be able to do?** Say what would have to happen for that use. Separately, take the proposed arrangement as it stands and work out what would happen (§4.5). Where do the two accounts first part company? If you know how to get the effect, look for a different arrangement. If you cannot see how to produce the effect, look for another working principle. If even the promised effect would leave the user stuck, go back to the use. The missing invention may be in how you search. Which question, if settled first, would let you discard a whole family of proposals or put one back in contention?
 
@@ -49,11 +49,21 @@ Two searches can meet even when neither has a complete solution. Work back from 
 
 [Follow the substitution through the work](https://fpf.tools/C.39:4.3). Supplying an input can also select it, grant access to it or tell the recipient what to do with it. Withdraw the help you want to replace, keeping the proposed substitute. If the substitute gave away the answer, try a fresh task. Which choice must the recipient still make, even with what they learnt? That attempt can show what they can devise now. It cannot recover the choice they would have made before the hint.
 
-**No substitute yet?** What could the result change for its recipient? Compare outcomes that might call for different actions. Try one action across the whole range. If it serves throughout, you may already be able to act. Where the result is itself required, you still owe it. Predicting consent cannot grant it.
+**Only a requirement for the result?** Take one property the result must have. Where and when must it hold? How would you check it? If the order leaves this unclear, ask whoever set the requirement what would count as meeting it. Compare what you have with what would pass that check. What must change and what must stay as it is?
+
+To propose a way to make the change, examine the tools and procedures you can use. From their instructions or the people who use them, find out what each can change, where and under what conditions. Which effect could supply even part of what is missing? Try bringing the parts that need the change within reach of that effect or using it to drive another operation (§§4.2–4.3). Check whether the other requirements can still hold together (§4.5).
+
+**Could the recipient act without a substitute?** If you know the intended use, follow the recipient’s work to the first step the result could affect. Take an action permitted there. What would it need to work? Compare possible outcomes that supply or withhold what it needs. Would they call for different actions? Try one action across the whole range. If it serves throughout, you may already be able to act. Where the result is itself required, you still owe it. Predicting consent cannot grant it.
 
 Take an action that works in one situation and follow it in another where it fails. Which requirement differs, or where does the same action first meet different conditions or produce a different effect? That gives you something specific to change, [make observable](https://fpf.tools/C.39.INV:4.3.1) or make immaterial. Check the alternatives too. A difference that defeats one action can leave another good throughout.
 
 #### C.39.INV:4.2 - Turn a familiar means into a source of effects
+
+**What can the means do?** You can start before you know who might need it. If you have a design or instructions, follow one operation from what it acts on to what it could change, reveal or prevent. If someone can demonstrate the operation, ask what they used and how they recognised the effect.
+
+For a permitted trial, check which inputs and starting conditions the operation allows. Use the controls, a demonstration or the applicable instructions to find the limits you need. If a rule or design predicts an effect, take the conditions for that prediction and select or prepare an input that meets them. What would you expect to observe with the operation and what would you expect without it? If the observations would be the same, try changing the input or what you observe. If you have no prediction, start with an available input the operation accepts. Compare what you can observe or do with and without the operation under otherwise comparable conditions. The two outcomes can coincide on one input and differ on another.
+
+If you cannot yet run or interpret a trial, ask the designer or an experienced practitioner, if available, to show you how to set it up or read the result. If that information is unavailable, say what you still need to learn to run or interpret the trial and what remains unknown about the effect. A prediction can guide a [search for a use](https://fpf.tools/C.40.NU:4.2). Before relying on the effect, check what the design or evidence establishes under the proposed conditions (§4.5). For prevention, what grounds do you have for saying the event would have occurred without the operation, or that the operation [reduces its likelihood](https://fpf.tools/C.28:4.3)?
 
 **What do you keep having to undo?** Find a step that reverses a change, restores a starting condition or clears something away. In thought [leave out that step](https://fpf.tools/C.43:4.6). What would change for the next user? Trace that difference back to the action that could produce it. [Where else does someone already work to produce just that change](https://fpf.tools/C.40.NU:4.2)? Try the action there. What else would it change? Could you use the effect before it disappears and still protect the original work?
 
@@ -130,7 +140,7 @@ A trial can settle how to act while leaving several explanations open. Can you o
 
 ##### C.39.INV:4.4.1 - What would a new operation have to do?
 
-**Find a way in and a way out.** Keep a point you can reach in an actual attempt. Now start from a finish you could already carry out if given a particular input. Put the two side by side. Compare the material, access, timing and effects you can carry forward with what that finish requires. Trace the first missing condition back to a change that could produce it. Look in the failed attempt, including effects it later undid, then in work with the same obstacle (§4.3). [Separate that change from the rest](https://fpf.tools/C.39.INV:4.2) or move the use there. One working connection settles the construction even if you know little about other possibilities.
+**Find a way in and a way out.** Start with what you have. Which properties must the result have (§4.1)? For a specified use, what must the result enable someone to do? If you have an attempt, keep a point you can reach in it. If you know how to finish given a particular input, work back to that input. Compare what you can supply with the requirements still to be met. Check the material, access, timing and effects together. Trace the first missing condition back to a change that could produce it. Look for that change in any failed attempt, including effects later undone, or in other work with the same obstacle (§4.3). [Separate that change from the rest](https://fpf.tools/C.39.INV:4.2) or move the use there. One working connection settles the construction even if you know little about other possibilities.
 
 **To rule out a whole family**, take the condition that defeats one attempt. What allowed action could break it? Work back to an input that action would need. If the input is missing too, strengthen the condition to include its absence. Try to break the strengthened condition in turn, including by combining partial results, waiting or borrowing. Keep the argument only if the condition holds at every allowed start, survives every permitted move and rules out every acceptable finish. It then defeats every finite sequence. With the same start and goal, a successful new construction has to break this condition at least once. Breaking it may leave other obstacles.
 
@@ -181,7 +191,7 @@ Read **action → effect → use** in either direction. A means can change while
 | Starting point | What to hold fixed | How to get a proposal |
 | --- | --- | --- |
 | Explanatory abduction | An observed result | Work back to a possible cause. Vary one contribution and derive a prediction on which explanations differ. |
-| Design abduction | An intended use, possibly unprecedented | Work back to its conditions. Supply one from an available effect and derive the result of the arrangement. |
+| Design abduction | A required property or an intended use, possibly unprecedented | Find what must change to meet the requirement or enable the use (§4.1). Use an available effect to make that change and derive the result of the arrangement. |
 | Analogy | A dependence | Change the setting. Carry back a way to establish or break the dependence. |
 | Functional fixedness | The means at hand | Set aside their usual purpose. What do you undo here that another job needs? |
 | Conflicting requirements | The effects people need | Separate where, when or under what condition they must hold. |

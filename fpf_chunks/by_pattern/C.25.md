@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.25.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
-line_start: 73308
-line_end: 73720
+line_start: 73422
+line_end: 73834
 dependencies:
   - "A.15"
   - "A.18"
@@ -354,7 +354,7 @@ A report, summary publication, or executive summary may express only one slice o
 
 #### C.25:17.4 - Serviceability and supportability
 
-For serviceability and supportability check which support scope, service or restoration interval, access arrangement, replacement procedure or trace could change the conclusion.
+For serviceability and supportability, start with the work the user needs to resume or the maintenance someone must be able to perform. Which systems and requests does the claim cover? For a time limit, identify its start and end events (§15.2). With the same reported measures, could a change in access or replacement procedure prevent that work (§4.1)? For a claim about actual service, seek evidence of the work performed and, where required, its timing.
 
 #### C.25:17.5 - Boundary to description-side and selector-side evaluation
 

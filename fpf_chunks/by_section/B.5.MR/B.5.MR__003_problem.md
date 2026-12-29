@@ -6,12 +6,12 @@ section_id: "B.5.MR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__003_problem.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:2 — Problem"
-line_start: 55115
-line_end: 55118
+line_start: 55196
+line_end: 55199
 dependencies:
   - "B.1"
   - "B.5.FM"

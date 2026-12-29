@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:11 — SoTA-Echoing"
-line_start: 90735
-line_end: 90740
+line_start: 90849
+line_end: 90854
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"

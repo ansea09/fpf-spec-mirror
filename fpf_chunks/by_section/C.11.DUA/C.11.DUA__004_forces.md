@@ -6,12 +6,12 @@ section_id: "C.11.DUA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__004_forces.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:3 — Forces"
-line_start: 64886
-line_end: 64896
+line_start: 64990
+line_end: 65000
 dependencies:
   - "A.10"
   - "B.5.2"

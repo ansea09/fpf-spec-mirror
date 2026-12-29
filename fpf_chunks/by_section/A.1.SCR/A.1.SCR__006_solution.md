@@ -6,12 +6,12 @@ section_id: "A.1.SCR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:4 — Solution"
 line_start: 4270
-line_end: 4377
+line_end: 4379
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -28,12 +28,14 @@ keywords:
 
 #### A.1.SCR:4.1 - State the system-dependent decision
 
-Start with four plain statements:
+If you cannot yet name a candidate, start from what you can observe, the records or the design. Trace an action to its source or identify what undergoes the observed or intended change. When considering a source as part of a proposed whole, ask whether it could supply the same result from outside. Check for a connection that would be required to include the source (A.1 §4.2.1).
 
-1. the claim you are trying to use;
+State the following in plain language:
+
+1. the claim you need to establish or use;
 2. the entity proposed as actor, change bearer, capability holder, persistent subject, or project system-of-interest;
-3. the decision or action that would differ if this entity were or were not a system; and
-4. the observation, boundary fact, or construction fact that would settle that difference.
+3. the finding, decision or action at issue and where, if anywhere, it requires that entity to be a system; and
+4. if systemhood matters, the observation or fact about the boundary or construction that could establish or rule out a required condition (§4.3).
 
 Keep a proposed system reading of a phrase separate from the entity being evaluated under `U.System`. Name the entity as soon as it is recovered. When a named project plan or decision compares possible referents for designation as the project system-of-interest, state that proposed designation separately from system recognition.
 

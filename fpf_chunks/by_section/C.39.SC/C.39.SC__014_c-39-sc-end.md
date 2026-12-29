@@ -6,12 +6,12 @@ section_id: "C.39.SC:End"
 section_title: "C.39.SC:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__014_c-39-sc-end.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:End — C.39.SC:End"
-line_start: 98037
-line_end: 98038
+line_start: 98183
+line_end: 98184
 dependencies:
   - "A.17"
   - "A.18"

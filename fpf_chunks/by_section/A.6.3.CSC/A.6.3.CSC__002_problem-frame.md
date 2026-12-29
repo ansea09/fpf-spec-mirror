@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__002_problem-frame.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:1 — Problem frame"
-line_start: 21574
-line_end: 21598
+line_start: 21578
+line_end: 21602
 dependencies:
   - "A.15"
   - "A.20"
@@ -32,7 +32,7 @@ keywords:
 
 ### A.6.3.CSC:1 - Problem frame
 
-**Practical entry.** To make a shorter account, establish the intended use, identify the source and choose the distinctions the reader will need. Write the candidate and compare the two. To assess an existing candidate, start from its present use, the source and the text as received. You can establish what the text preserves or obscures without reconstructing the author’s sequence of operations. With only the resulting text, F.19 can assess whether its reader can recover the content needed for the promised use. Establishing its fidelity to a particular source requires that source or adequate evidence of its claims.
+**Practical entry.** To make a shorter account, establish the intended use and identify the source. Find what supports the reader’s conclusion or action. Which changes in the conditions could alter that conclusion, its grounds or what the reader can do (§4)? Keep the distinctions the reader will need. Write the candidate and compare it with the source. To assess an existing candidate, start from its present use, the source and the text as received. You can establish what the text preserves or obscures without reconstructing the author’s sequence of operations. With only the resulting text, F.19 can assess whether its reader can recover the content needed for the promised use. Establishing its fidelity to a particular source requires that source or adequate evidence of its claims.
 
 When the result must travel independently or endpoint or construction identity matters to the receiving use, identify source episteme `X`, receiving episteme `Y`, and `c : X -> Y`. Exact CSC remains a same-EntityOfConcern construction; a changed EntityOfConcern requires A.6.4.
 

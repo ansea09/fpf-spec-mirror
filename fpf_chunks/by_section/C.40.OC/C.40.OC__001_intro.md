@@ -6,12 +6,12 @@ section_id: "C.40.OC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:intro — Intro"
-line_start: 105314
-line_end: 105322
+line_start: 105525
+line_end: 105533
 dependencies:
   - "C.11.CRC"
   - "C.16"

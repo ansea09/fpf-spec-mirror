@@ -6,12 +6,12 @@ section_id: "C.43:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:7 — Conformance Checklist"
-line_start: 110438
-line_end: 110457
+line_start: 110649
+line_end: 110668
 dependencies:
   - "A.12"
   - "C.11"

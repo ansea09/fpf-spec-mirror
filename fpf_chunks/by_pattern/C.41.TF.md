@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.TF.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
-line_start: 108331
-line_end: 108504
+line_start: 108542
+line_end: 108715
 dependencies:
   - "C.37"
   - "C.41"
@@ -99,7 +99,7 @@ Before combining actions in one control, find out what entering an answer does i
 
 One answer can contribute to several decisions. Follow each use from the answer to what the recipient must do. Where an outline would hide one connection, expose it with a cross-reference or relation table.
 
-Where interpretation of the answer forms is in doubt, replay the different answers that matter to the next action, including a supported negative or an unresolved answer where users need them. If the intended recipient's interpretation remains uncertain, ask someone who will use the form in those conditions to recover the question and decide what to do with the answer. Use that response to locate the missing explanation. Compare the repair's benefit with preparation, answering and maintenance effort. Return a missing answer distinction to the template, a question that asks about the wrong condition to selection, and an inaccessible observation to C.41.OF. To find where the difficulty arose, fill one entry together during the work. Did the difficulty come from the rule for doing the job, the way the form expresses it or the way the user has to reach it? Correct the part responsible. If the user had help with that entry, try another without that help before concluding that the user can work alone.
+Where interpretation of the answer forms is in doubt, replay answers that could change what the recipient can conclude, explain or do, including a supported negative or an unresolved answer where users need them. If the intended recipient's interpretation remains uncertain, ask someone who will use the form in those conditions to recover the question, say what the answer establishes and decide what, if anything, to do next. Use that response to locate the missing explanation. Compare the repair's benefit with preparation, answering and maintenance effort. Return a missing answer distinction to the template, a question that asks about the wrong condition to selection, and an inaccessible observation to C.41.OF. To find where the difficulty arose, fill one entry together during the work. Did the difficulty come from the rule for doing the job, the way the form expresses it or the way the user has to reach it? Correct the part responsible. If the user had help with that entry, try another without that help before concluding that the user can work alone.
 
 When transfer changes the speaker or recipient, recover relative references through [FPF A.6.P.RI](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a6pri---recover-agent-relative-references-for-action). What will each term refer to for the next user? Check the question's associations after the change even when its words are unchanged (§5).
 

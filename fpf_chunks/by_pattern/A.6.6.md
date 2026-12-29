@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.6.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
-line_start: 27993
-line_end: 28433
+line_start: 28072
+line_end: 28512
 dependencies:
   - "A.10"
   - "A.14"
@@ -45,7 +45,7 @@ keywords:
 
 **Use this pattern when** a sentence says that one thing is calibrated to, based on, attributable to, constrained by, or otherwise usable relative to another, and the relation is still hidden by words such as *anchor*, *support*, *ground*, or *based on*.
 
-**First useful move.** Name the dependent and base, state the direct relation in an ordinary sentence, and apply that relation's own predicate to the current facts. Stop when this readable assertion answers the receiving question.
+**First useful move.** When a broad word hides the relation, check what the passage says about each item and how it connects them (§4.7). For a claim of dependence, name the dependent and base, state the direct relation in an ordinary sentence, and apply that relation's own predicate to the current facts. Stop when this readable assertion answers the receiving question.
 
 **What goes wrong if missed.** An umbrella word hides the relation kind or reverses its participants. At the opposite extreme, a simple assertion is expanded into slots, witnesses, editions, and a new record even though no later use needs them.
 
@@ -135,7 +135,7 @@ Typical failure modes this pattern is designed to eliminate:
 
 #### A.6.6:4.0 - Ordinary direct path
 
-Name the thing whose interpretation or use is at issue, what it depends on, and the specific relation between them. To decide whether the relation holds, apply its own rule to those participants. For a calibration claim, for example, the proposed assertion might be:
+Name the thing whose interpretation or use is at issue. If the basis is unclear, follow the rule or operation in the source to see what supplies a value, sets a condition or warrants the conclusion (§4.7). State what depends on what and how. To decide whether the relation holds, apply its own rule to those participants. For a calibration claim, for example, the proposed assertion might be:
 
 > `Thermocouple channel TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3.`
 
@@ -255,7 +255,7 @@ Operation classes (conceptual):
 
 #### A.6.6:4.7 - Disambiguation guide for selecting the direct relation
 
-When umbrella wording leaves the relation unclear, recover the direct meaning that fits the claim:
+When umbrella wording leaves the relation unclear, start with the action, property or conclusion described. What is it about? What does the source use to specify, obtain or justify it? Try replacing the broad word with each plausible reading below or one used in the field. Where the readings would require different facts, check the source for those facts or ask the author which connection was meant. Keep unresolved readings open.
 
 | Colloquial intent | Direct relation or reading (illustrative) | Participants and conditions | Typical supporting material, when needed |
 | --- | --- | --- | --- |

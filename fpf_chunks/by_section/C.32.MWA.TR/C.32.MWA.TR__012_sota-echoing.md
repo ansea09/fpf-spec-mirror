@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:11 — SoTA-Echoing"
-line_start: 92006
-line_end: 92017
+line_start: 92120
+line_end: 92131
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"

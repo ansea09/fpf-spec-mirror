@@ -6,7 +6,7 @@ section_id: "A.1.SCR:0"
 section_title: "Practitioner entry"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__002_practitioner-entry.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:0 — Practitioner entry"
@@ -28,7 +28,7 @@ keywords:
 
 **Use this when.** Use this pattern when a decision depends on which system acts, is intended to change, carries a capability, persists through a lifecycle, or is being considered for the project system-of-interest role or as a local subject—and the proposed subject is still unclear. Ask: **Which system acts or is intended to change here, and what decision depends on treating it as a system?**
 
-**First useful move.** State the claim, the proposed actor or change bearer, and what you will decide differently if it is or is not a system. If the phrase already names Work, a Method, capability, transformation, episteme, structure, or a direct relation and your decision does not depend on systemhood, name that object and leave through its subject pattern. If systemhood matters, test the A.1 conditions together. A decisive failure settles a negative answer (§4.3).
+**First useful move.** Start with the claim you need to establish or use. Follow the proposed action or conclusion back to what must act, carry the capability, undergo the change or persist (§4.1). Could the facts about the parts or the activity alone establish the claim? Identify any step that requires the proposed entity itself to be a system. If the phrase already names Work, a Method, capability, transformation, episteme, structure, or a direct relation and your decision does not depend on systemhood, name that object and leave through its subject pattern. If systemhood matters, test the A.1 conditions together. A decisive failure settles a negative answer (§4.3).
 
 **Recognized case.** A maintenance decision asks whether `Pump #37` or the larger pumping assembly must be isolated before repair. A.1:5.1 supplies the pump's complete construction basis: constituents, part relations and assembly, reidentification through seal replacement, a composition-grounded pumping characteristic, compatibility with a governed larger assembly, and acting eligibility. The first result is: **`Pump #37` is the recognized `U.System` to which the repair is addressed.** Use the applicable isolation rule with its boundary and connections to decide which assembly must be isolated.
 

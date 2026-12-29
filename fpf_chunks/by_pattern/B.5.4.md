@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.4.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
-line_start: 57201
-line_end: 57327
+line_start: 57301
+line_end: 57427
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -51,7 +51,7 @@ The missing contribution is the passage from the encountered situation to a usab
 ### B.5.4:4 - Solution
 
 1. **Name the question.** Say what the interpretation should enable: reducing glare, explaining a changed reading, arranging compatible activities or choosing an observation. This determines which distinctions matter.
-2. **Describe the situation at a useful scale.** Indicate the relevant region, objects, time and conditions. Separate available observations from your proposed explanation. Try another boundary or viewpoint when the first description hides an interaction. If choosing the concept is part of your task, ask what difference in the situation could change the answer. Look in the domain account for a relation that could explain that difference. For example, to decide which tests can run together, ask what prevents simultaneous operation before choosing a representation of conflict. If a concept is given, start from the relation it proposes.
+2. **Describe the situation at a useful scale.** Indicate the relevant region, objects, time and conditions. Separate available observations from your proposed explanation. If your description leaves an interaction unexplained, try another boundary or viewpoint. When choosing a concept, trace what reaches the place where you observed the effect or what must come together to do the work. Try varying a condition you encounter, keeping the others fixed where possible. Which difference could change the answer? Look in the domain account for a relation that could explain that difference. For example, to decide which tests can run together, ask what prevents simultaneous operation before choosing a representation of conflict. If a concept is given, start from the relation it proposes.
 3. **Recover the candidate concept through its relations.** Consult its explanation, examples and conditions. Identify its participants, how they are related, and the consequences relevant to the question. When a live alternative would change the answer, identify a consequence that distinguishes them. Use the domain account to supply knowledge omitted by a short definition.
 4. **Construct the correspondence.** For each place in the relation ask what could fill it. Trace the interaction that would make the relation hold here. What could you observe at either end? What does the proposed representation permit? Try to construct a permitted arrangement that violates an actual condition and a feasible arrangement it would exclude. Use the distinction to revise the correspondence. A sketch, gesture or annotated observation can help. Connect each mathematical object to its interpretation.
 

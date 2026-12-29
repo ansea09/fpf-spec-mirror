@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ADR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
-line_start: 92643
-line_end: 92866
+line_start: 92757
+line_end: 92980
 dependencies:
   - "A.10"
   - "A.15"
@@ -141,7 +141,7 @@ Use the following steps for the purposes the record must serve ([§4.1](https://
 
 1. Name the publication carrier and intended readers. Use a file or other carrier for the Markdown ADR, decision memo, trade-study record, engineering change note, certification rationale, design-review record, or other decision-description form.
 2. For a proposal, identify what readers can discuss and what action could adopt it. For an effective decision, give the decision and its description by reference or by value, with its applicable status. Use C.32.PAD to develop missing decision content.
-3. Keep the account as short as the intended use allows. What must readers be able to establish, do or justify? Give them access to any fuller architecture or Method description they need. Try leaving something out. Can they still answer each question with what remains, in time to act? Repeat after each omission ([C.30.ASV §4.3](https://fpf.tools/C.30.ASV:4.3)). A record from which nothing more can be dropped may still have a shorter equivalent. If a minimum matters, specify what counts towards size and rule out smaller ways of supplying the same grounds.
+3. Keep the account as short as the intended use allows. What must readers be able to establish, do or justify? Give them access to any fuller architecture or Method description they need. Try leaving something out. Can they still answer each question with what remains, in time to act? Repeat after each omission ([C.30.ASV §4.3](https://fpf.tools/C.30.ASV:4.3)). A record from which nothing more can be dropped may still have a shorter equivalent. If a minimum matters, specify the allowed forms and what counts towards size. For a finite list, try the smaller alternatives, including different combinations of fields and references. To claim a minimum, rule out every smaller way of meeting the same needs under the same access conditions. If you cannot, give the account you have justified and leave the minimum open.
 4. Choose headings or carrier positions that make the needed decision functions recoverable. A separate mapping table is useful only when the relationship would otherwise be unclear.
 5. For a comparison, record the alternatives actually considered and any [limits on the search](https://fpf.tools/C.32.PAD:4.1) that affect the conclusion. Distinguish a proposal that never reached review from one the reviewers rejected. Date later proposals separately and check the conditions for reopening the decision. If no comparison was needed for an adopted choice, explain what settled it. In a consultation, identify the alternatives still open and what else readers can propose.
 6. Carry the outcome that has been reached. A consultation can invite a choice among open options. For an adopted decision, identify the selected architecture option, bounded exception or supersession from PAD.

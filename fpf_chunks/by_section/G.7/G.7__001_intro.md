@@ -6,12 +6,12 @@ section_id: "G.7:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:intro — Intro"
-line_start: 157493
-line_end: 157504
+line_start: 157730
+line_end: 157741
 dependencies:
   - "A.21"
   - "B.3"
@@ -59,9 +59,9 @@ keywords:
 
 **Tag.** Architectural pattern
 **Stage.** design‑time (calibration + publication) + run‑time (sentinel‑driven telemetry emission; orchestration governed by **G.11**)
-**Start here.** Name the correspondence to be calibrated and the question of the receiving use, if one is already known. Recover its exact endpoints and governing relation, then state the evidence, preserved distinctions and losses. The first useful result is a bounded calibration statement; its suitability for a receiving use requires that use’s own rule, loss tolerance and reliance. Add the kit fields below when calibrated values or published, refreshable calibration records are needed. For a bounded reuse needing neither, follow the correspondence’s direct rule instead (F.9 for senses, C.3.3 for kinds, or the named plane rule).
+**Start here.** State the receiving question if you have one. Start with the given correspondence or choose one for the comparison you need (§4.3). Recover the exact endpoints and the rule for that correspondence, then state the evidence, preserved distinctions and losses. The first useful result is a bounded calibration statement; its suitability for a receiving use requires that use’s own rule, loss tolerance and reliance. Add the kit fields below when calibrated values or published, refreshable calibration records are needed. For a bounded reuse needing neither, follow the correspondence’s direct rule instead (F.9 for senses, C.3.3 for kinds, or the named plane rule).
 **Primary output.** A calibration kit with a `BridgeCalibrationTable (BCT)`, `CalibrationLedger`, `RegressionSet` and `SentinelSet`. Each row cites the exact sense, kind or plane comparison and its status. F.9 rows carry BridgeCards; public naming and real flow/gate crossings add their required UTS or bundle anchors. Sentinel triggers carry the affected references and live scope.
 
-**Working model.** Start with the distinction the receiving question needs. Determine how each tradition expresses it and what a change of terms or measurement might lose. An illustrative calibration row can show the reasoning. For a claim about an actual correspondence, use the evidence and tests its intended use requires. A commissioning agreement may also require a particular test (E.8).
+**Working model.** For a particular use, look at what the recipient must establish. Could two cases described alike in one tradition require different answers in the other? Check which words or measurements distinguish them and what the correspondence would lose. An illustrative calibration row can show the reasoning. To establish an actual correspondence, apply its own rule (§4.2.1). For a proposed use, check the evidence and tests that use requires. A commissioning agreement may also require a particular test (E.8).
 
 

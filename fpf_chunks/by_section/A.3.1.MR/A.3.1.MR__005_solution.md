@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:4 — Solution"
-line_start: 11273
-line_end: 11347
+line_start: 11275
+line_end: 11349
 dependencies:
   - "A.10"
   - "A.13"
@@ -30,7 +30,7 @@ keywords:
 
 ### A.3.1.MR:4 - Solution
 
-Start with the alternatives suggested by the work, sources or commission. Which differences could change the account the recipient needs, its grounds or what the recipient can do with it? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
+Start with the alternatives suggested by the work, sources or commission. If you have only the actions, use §4.2 steps 2–4 to look for possible rules. Which differences could change the account the recipient needs, its grounds or what the recipient can do with it? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
 
 #### A.3.1.MR:4.1 - Identify each candidate account truthfully
 
@@ -50,7 +50,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 2. **Select the evidence that can distinguish the claimed way.** Identify the performance or performances, evidence of what governed the action, and any additional direct source the recovery needs. For every claimed Work occurrence, recover each precise performer's A.13 core, at least one independently admitted Method enacted, and the other A.15.1 admission conditions. The recovered whole may remain a candidate while those enacted Methods are established, as in A.3.1.WT:0.1. If that admission basis is unavailable, retain the observations and sources as direct evidence without claiming Work membership.
 
    Add F.6 only when the candidate account also needs precise assignment-bound attribution. Keep sources such as videos, logs, notebooks, interviews, artifacts, measurements, and assertions as separate entities or epistemes with their actual evidence relations. For example, a record of the operator acting on a displayed signal can distinguish that rule from a fixed delay if the times differ and the record establishes what guided the choice. That can identify the rule followed in this job. Its domain of valid use requires grounds for that domain.
-3. **Write what each source supports.** Keep a readable source-to-claim account of performer Systems, relevant facts, enacted-Method claims when independently grounded, actions, cues, variations, results, and stops.
+3. **Write what each source supports.** Keep a readable source-to-claim account of performer Systems, relevant facts, enacted-Method claims when independently grounded, actions, cues, variations, results, and stops. If you need to infer a rule, pick an action that matters to the result. What could the performer tell just before acting? Look for features that could call for that action, especially ones that varied with it, or a choice already made in preparing the input. Try using each plausible cue to explain when the performer would act, act differently or refrain. Among the sources you can use to build the account, look for a case where these cues would suggest different actions (§4.2.1).
 4. **Expose how evidence was constructed and what it misses.** State which performers, objects, successful, failed, or atypical occurrences were observable and which contributions—such as embodied perception, conversation, manual adjustment, discretion, or tacit know-how—may be absent.
 
    For event data, name the preparation Method, relied-on description or configuration, source data, dated preparation Work, resulting event-log episteme, the identified event-data collection or structure that the log describes, and the interpretation scheme. If a relied-on Method, configuration, source, correlation key, event-state encoding, or observation window is unavailable, return that limit before mining.

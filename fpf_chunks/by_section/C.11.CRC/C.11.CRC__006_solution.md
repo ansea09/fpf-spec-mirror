@@ -6,12 +6,12 @@ section_id: "C.11.CRC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.CRC/C.11.CRC__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
   - "C.11.CRC:4 — Solution"
-line_start: 64486
-line_end: 64564
+line_start: 64588
+line_end: 64666
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -49,7 +49,7 @@ keywords:
 Construct a finite counterfactual comparison sufficient for the choice or construction in question.
 
 1. **Name the receiving question.** State who needs the comparison, the choice or construction it informs, when the result must be available, and which consequence could change that work. For a local `C.11` choice, identify its deciding System, `DecisionSubject` and current `OptionSet` or option-set question. For ongoing control, policy design or development, identify the continuation, rule, direction or means being compared and its receiving Method; a local option set need not already exist.
-2. **Establish the baseline.** Identify the actual or currently relied-on configuration `S0`. Describe how it would operate without the proposed change over the comparison period, including changes already expected. What the parties would do can fall short of what they could do. For a proposed purchase, [compare the offer with the best attainable result without it](https://fpf.tools/C.11.CRC:4.2) or establish bounds. To value capacity alone, vary only that limit and find what is achievable on each side. If no plan meets the obligations with the old means, compare ways to meet them. Set the system boundary, identify the affected Systems, who holds or benefits from what, and what is held fixed. When an omitted affected System could change the answer, use A.1.CSD and bring back consequences applicable to this configuration, change, period and evidence window. Give the grounds for using a historical, empty or ideal baseline if the question calls for one.
+2. **Establish the baseline.** Identify the actual or currently relied-on configuration `S0`. Describe how it would operate without the proposed change over the comparison period, including changes already expected. What the parties would do can fall short of what they could do. For a proposed purchase, [compare the offer with the best attainable result without it](https://fpf.tools/C.11.CRC:4.2) or establish bounds. To value capacity alone, vary only that limit and find what is achievable on each side. If no plan meets the obligations with the old means, compare ways to meet them. Set the system boundary, identify the affected Systems, who holds or benefits from what, and what is held fixed. To find whom the comparison might miss, follow each changed use of a resource or service to others who rely on it. Follow the effects to the places and times they could reach. Who else could experience them there? If those consequences could affect the answer, use A.1.CSD §4.1 and bring back consequences applicable to this configuration, change, period and evidence window. Give the grounds for using a historical, empty or ideal baseline if the question calls for one.
 3. **Name the finite change.** State the addition, replacement, removal, intervention, or probe `Δ`, the proposed candidate configuration `S1`, admissibility conditions, implementation capability, planned transition work, reversibility, and excluded variants. If feasibility still depends on a missing fact, keep the affected comparison conditional.
 4. **Fix the horizon and scenarios.** Compare both configurations over the same interval under the same external scenarios. Preserve differences in timing or later conditions caused by the proposed change. Where the evidence covers different intervals, explain how it supports that comparison or leave the affected consequence unresolved.
 5. **Declare result coordinates.** Name the result vector needed to answer the receiving question and the protected coordinates that may not be silently scalarized. Include affected-System consequences and distributional differences when they matter to the comparison.

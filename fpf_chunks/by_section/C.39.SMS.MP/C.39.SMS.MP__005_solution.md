@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:4 — Solution"
-line_start: 98774
-line_end: 98859
+line_start: 98978
+line_end: 99063
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -35,7 +35,7 @@ Look for omissions in the work itself. Have someone who knows what to look for e
 
 #### C.39.SMS.MP:4.2 - Will either contribution do?
 
-[Follow a revision through](https://fpf.tools/C.22.1:7.1) to the finding or decision it could affect. Try it with neither contribution, with each alone and with both. Can the group recognise when the supplied model applies, obtain the right version, adapt it and check what follows? What can the group now build and revise for itself? What can it learn **from** the supplied model only after preparation? To test this last effect, vary access to the resource as well as preparation, on comparable work. Success after help alone cannot settle which preparation made the help useful (§5.1).
+Start with what the group must establish, choose or build (§4.1). If a model needs updating, [follow the revision through](https://fpf.tools/C.22.1:7.1) to the finding or decision it could affect. Compare the proposed teaching and model supply from the point where either could first help or give away a choice. Can the group do the job with neither, with each alone or with both? Give any help due. If you cannot try a combination, look for comparable first attempts under those conditions or leave the question open. Can the group recognise when the supplied model applies, obtain the right version, adapt it and check what follows? What can the group now build and revise for itself? What can it learn **from** the supplied model only after preparation? To test this last effect, vary access to the resource as well as preparation, on comparable work. Success after help alone cannot settle which preparation made the help useful (§5.1).
 
 **Revise the offer too.** Once the group can supply a step, try leaving it out. Restore what the shorter account must still give them to perform it. If only local inputs differ, try one explanation with different sources. If the same input calls for different operations, teach how to choose or keep different versions. Try [withdrawing the older explanations together](https://fpf.tools/C.39.SMS:4.4).
 

@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:End"
 section_title: "A.6.3.RT.OE.LR:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__014_a-6-3-rt-oe-lr-end.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:End — A.6.3.RT.OE.LR:End"
-line_start: 23500
-line_end: 23501
+line_start: 23577
+line_end: 23578
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"

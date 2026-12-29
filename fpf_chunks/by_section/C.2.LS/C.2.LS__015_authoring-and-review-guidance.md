@@ -6,12 +6,12 @@ section_id: "C.2.LS:14"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__015_authoring-and-review-guidance.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:14 — Authoring and Review Guidance"
-line_start: 60499
-line_end: 60515
+line_start: 60601
+line_end: 60617
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -48,7 +48,7 @@ keywords:
 When publishing a language-state facet profile:
 
 1. identify the decision or operation for which the recipient will use the profile;
-2. choose the facet readings and any conditions that could change that result, and cite the assessments that supply them;
+2. work back from that decision or operation to the facet readings and conditions it requires. With the recipient’s other information fixed, could two cases agree on what you propose to publish yet call for different conclusions, actions or justifications? If so, recover the missing distinction (§4.3). Cite the assessments that supply the readings and conditions you use;
 3. state or cite any threshold the recipient must apply or needs to check the finding or decision;
 4. when a label such as "mature", "raw", or "ready" carries an operational claim, make the relevant facet readings and conditions visible.
 

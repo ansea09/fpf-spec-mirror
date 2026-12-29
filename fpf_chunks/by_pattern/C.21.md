@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.21.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
-line_start: 70498
-line_end: 70781
+line_start: 70610
+line_end: 70893
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -60,7 +60,7 @@ Use this pattern when you need to characterize the health, maturity, or structur
 
 **What this buys.** The practitioner can state and interpret a bounded health claim, compare compatible readings and identify what additional measurement or correspondence a proposed use needs.
 
-**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which difference in practice would change that answer or its explanation? Choose a Characteristic that can reveal it, the population or corpus it concerns and the relevant period. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
+**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which practitioners, claims or occasions does the answer concern? Take a condition the recipient must establish and find a Characteristic that bears on it (§4.1). Hold the proposed reading fixed. Could a change in who did what, which cases were observed or when the work took place change the answer or its grounds? If so, recover the missing distinction. State the population or corpus and period covered. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
 
 **Not this pattern when.** Use C.20 to decide whether the candidate is a discipline, C.16 to construct a measurement, A.19 for comparison or aggregation work, F.9 only when the use relates distinct local senses, E.24.PUB for audience availability, G.12 for a reusable dashboard view, and G.4 for a selected formal acceptance interface. C.21 supplies none of those results merely by naming a health Characteristic.
 
@@ -233,7 +233,7 @@ For two independent selections of work, the chance of encountering different tra
 ### C.21:7 - Making a health claim
 
 1. State the question about the field and what result the recipient needs.
-2. Identify the discipline under C.20. Select the Characteristics and Scales that distinguish the answers that matter for this use.
+2. Identify the discipline under C.20. Select the Characteristics and Scales that distinguish the answers that matter for this use. Test the selection by varying the cases behind the same reading (§0).
 3. State the ClaimScope, observation or comparison basis and period for each reading. If several conditions must hold for the same cases, identify the relation among the observations or a bound sufficient for that conclusion. Counts over separate groups can be accurate while leaving their overlap open.
 4. For an ordinary claim, give the answer with its grounds (§5.1). Stop when it answers the question.
 5. For a measurement, comparison or aggregate, apply §5.2 before using that result. Give the claim with these grounds. Continue only for further uses requested.

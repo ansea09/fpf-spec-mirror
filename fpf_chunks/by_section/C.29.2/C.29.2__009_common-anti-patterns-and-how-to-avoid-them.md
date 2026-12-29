@@ -6,12 +6,12 @@ section_id: "C.29.2:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 80470
-line_end: 80483
+line_start: 80584
+line_end: 80597
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -35,7 +35,7 @@ keywords:
 
 | Misuse | Repair |
 | --- | --- |
-| “Solve the constraints” is the algorithm | Supply an applicable solver or construct the search/update procedure, with its input class and result guarantee. |
+| “Solve the constraints” is the algorithm | Check a solver’s input conditions and guarantee against the task. To construct a procedure, work back from the required answer to operations you can perform (§4.3). If you can list finitely many candidates covering all possibilities and test each, estimate the cost of trying them in turn (§4.5). Show which inputs the procedure handles, what it returns and why (§4.4). |
 | Store only the current answer estimate | Recover the control position, bounds, pending work or other information the next operation needs. |
 | A branch chooses an exactly known sign of an arbitrary real value | Explain how that sign is obtainable from the available representation; use a justified enclosure or return the unresolved comparison. |
 | The invariant holds, so the loop finishes | Supply the separate progress argument or state the continuing behavior intended. |

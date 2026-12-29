@@ -6,12 +6,12 @@ section_id: "B.5.MPC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:7 — Conformance Checklist"
-line_start: 53354
-line_end: 53371
+line_start: 53435
+line_end: 53452
 dependencies:
   - "A.15.9"
   - "A.3.3"

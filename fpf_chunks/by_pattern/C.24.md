@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.24.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
-line_start: 72827
-line_end: 73307
+line_start: 72941
+line_end: 73421
 dependencies:
   - "A.10"
   - "A.15"
@@ -503,7 +503,7 @@ A cheaper call can leave the chosen route infeasible yet make a different order 
 | [DeepPlanning](https://aclanthology.org/2026.acl-long.335/), ACL 2026 | Adapt the joint treatment of acquiring information, local constraints and the budget for the whole task. Test what remains possible after a probe (§§4.1–4.2). | Weigh an optional probe’s contribution to the plan or its justification against cost, delay and risk. Keep required checks. |
 | `C.19.1` current scale-comparison sources and method | **Adopt conditionally:** use Bitter-Lesson pressure only with the probe and a named bearer, scale window, evidence, cost, safety, and uncertainty. | Generality is not a winner by label; local policy and waiver stay separate from empirical comparison. |
 
-Reopen the route when a changed instruction, interface, price, outcome or ability to recover can change the next choice. Keep only information that affects planning, stopping, reliance or replay.
+Reopen the route when a changed instruction, interface, price, outcome or ability to recover can change the next choice. In the route description, keep only information that affects planning, stopping, reliance or replay.
 
 ### C.24:12 - Relations
 

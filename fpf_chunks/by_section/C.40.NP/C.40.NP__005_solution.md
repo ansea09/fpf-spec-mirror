@@ -6,12 +6,12 @@ section_id: "C.40.NP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:4 — Solution"
-line_start: 107978
-line_end: 108021
+line_start: 108189
+line_end: 108232
 dependencies:
   - "C.18"
   - "C.19"
@@ -48,7 +48,7 @@ Recover what made the result possible. Distinguish an operation someone can perf
 
 To find a newly possible offer, take the jobs one new way supports. For each earlier way, find one of those jobs it would fail. If you can do this for every earlier way, collect the jobs you picked. The new way covers them all and no old way does. For a finite offer, [remove jobs while that difference persists](https://fpf.tools/C.39:4.3.4.14). If each job left was already attainable on its own, find the earlier commitment that prevented keeping the choice open ([§5.3](https://fpf.tools/C.40.NP:5.3)). Which later choice would someone value? If making the offer changes the information available, the demand or the means, compare the actual offers afresh.
 
-**Why now?** Compare pursuing the problem with continuing ordinary work, retaining the opportunity or stopping. For a challenge that stretches the solver (C.22.2 §9), identify the first operation within reach and what its possible results will settle. [Check the means it will take](https://fpf.tools/C.40.JF:4.3), including when a commitment will actually release them. Weigh the prospective gain against failure, recovery and work displaced. A reversible inquiry can be worth starting while a solution remains out of reach. For several costly or newly attainable ways to work, use C.39.WI.
+**Why now?** Compare pursuing the problem with continuing ordinary work, retaining the opportunity or stopping. For a proposed inquiry, try to draw the conclusion or make the choice now. Where it still depends on an assumption, vary that assumption. Could the inquiry settle which account to rely on, what you could justify or how to proceed? For a challenge that stretches the solver (C.22.2 §9), identify the first operation within reach and what its possible results will settle. [Check the means it will take](https://fpf.tools/C.40.JF:4.3), including when a commitment will actually release them. Weigh the prospective gain against failure, recovery and work displaced. A reversible inquiry can be worth starting while a solution remains out of reach. For several costly or newly attainable ways to work, use C.39.WI.
 
 #### C.40.NP:4.3 - Enable further carriers without requiring compliance
 

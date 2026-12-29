@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.OE.LR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
-line_start: 23348
-line_end: 23501
+line_start: 23354
+line_end: 23578
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -31,6 +31,8 @@ keywords:
 Use this when **someone can recover the structure and the answer yet miss how to reach, justify or revise that answer**. You may be preparing an account for someone else, trying to continue from an old sketch of your own, or asking what you can legitimately read into a published argument.
 
 As the author, give the next person a way to recover the reasoning with the choices that still belong to them. As the interpreter, work out what the account lets you reconstruct, which turns remain open and what would settle them. An account can leave several sound approaches open on purpose.
+
+When the reader can check a formula but cannot start the work it describes, [follow the step from the practice into the formal expression and back](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1).
 
 If the job just needs a usable arrangement for a known operation, use [A.6.3.RT.OE](https://fpf.tools/A.6.3.RT.OE:4). If the problem arises even without an expression, [find your position in the reasoning](https://fpf.tools/C.39.SC:4). To establish whether an argument warrants the conclusion use [B.5.RA](https://fpf.tools/B.5.RA:4). A faithful account can disclose a mistake.
 
@@ -66,7 +68,7 @@ Compare two lines by what would count as a consequential difference for **this**
 Recover the objects and relations first. Use the language's rules to find what is grouped, what an expression refers to and how far a qualification extends. Now **hold that structure fixed**. Try a different starting point, direction, branch, choice of operation or reason for the same step. Ask which of these the expression actually selects.
 
 * When reconstructing a performance, look forward from what was known and possible. When recommending a choice by its consequences, look for what could have followed even on branches nobody took. To [work back through later choices](https://fpf.tools/A.6.3.RT.OE:4.3.1), use the rule and knowledge of whoever decides at each turn. [The same tree](https://fpf.tools/A.6.3.RT.OE:5.7) can serve both purposes.
-* When reading a conclusion, try to supply a premise that would let you infer it. Could a different premise or rule also do it? Which of them does the account authorise? What in the subject justifies each one? An assumption needed to make sense of the account can be open to challenge.
+* When reading a conclusion, look in the account and in the practice it draws on for a rule or argument that yields that kind of conclusion. Match its terms to the subjects and conditions in the passage. Which premises does the account supply? Try adding a missing one as a hypothesis. Could a different premise or rule also yield the conclusion? Which of them does the account authorise? What in the subject justifies each one? An assumption needed to make sense of the account can be open to challenge.
 * To recover a discovery, begin before the decisive comparison was available. What prompted the search? What could the person bring together then? If an attempt exposed a gap, how might they have bridged it? If it succeeded, [what else did it make possible](https://fpf.tools/C.40.CD:4.2)? When can you first establish that someone noticed the opportunity? When did anyone propose using it? Look for a change in the question or in the next attempt. Earlier turns may have gone unrecorded. If you [supply a question from the notes](https://fpf.tools/B.5.WN:4.3) yourself, say so.
 
 Try to follow the proposed reading all the way through. At a return restore the assumptions of the branch you resume. Can you [make these steps in one argument](https://fpf.tools/C.39.SC:4.3)? If you had to invent a step, distinguish an omission that the reader can repair from a claim that the step was made. An inconsistent line may be just what someone wrote. To report it faithfully, show where it fails rather than silently choosing different premises.
@@ -92,6 +94,44 @@ Say which result carries over, where the new operation starts, why it is availab
 * **Account unfolding in time.** Separate the order of telling from the order of the work and from the dependence of a conclusion on its grounds. Who can know what at each turn? When two passages seem connected, try supplying the missing connective. Then try a different one. Could a reason for believing a claim be read as a cause of the event? Several connections can hold. Check each in the subject before [choosing how to tell it](https://fpf.tools/A.6.3.NAR:4.3.1).
 
 **When does the difference have to be apparent?** Find the first move that could lose the distinction. At which decisions could the participant still use it? At each such decision, try carrying on under the old assumption with just what the participant could tell then. What would it rule out or appear to allow? Move the clue forward, make another source available or arrange for the decision to wait. If discovering the turn is itself the task, leave the materials needed for discovery available. Where help can wait, observe the first attempt before offering the clue. Otherwise give the help due and use a fresh occasion to test recognition. If the person is to recognise the problem, the selection of material or the question you ask can already do that for them (§5.3).
+
+##### A.6.3.RT.OE.LR:4.4.1 - How do I formalize an argument and get a usable method back?
+
+*What do I need to work out? → What has someone already worked out for me? → Which operation will the formal expression let me perform? → What did I have to decide to write it? → How will the next person make that decision and use the result?*
+
+**Start before the first symbol.** Follow a piece of work until you have to decide what to try, calculate or establish. Why does that step matter? Try it in the language of the practice. For a completed argument, cover the answer and ask how you could have obtained it. Where would the work stop without your own interpretation? If the work you want to teach is still unclear, [recover the problem](https://fpf.tools/B.5.PI:4.4).
+
+**Build the expression from the operation.** Write one inference or action you would like to make precise. Take each term back to where you could obtain its value or decide what it refers to. What is observed, assumed, required, proposed or still to be found? Give each quantity its range and units where needed. Which occurrences must refer to the same thing? Can a value be chosen afresh? What will be known at that choice?
+
+**What mathematics could help?** If you still need a model, vary something the practitioner can change. What would that affect, and how would you tell? For a process you can only observe, compare occasions or ask what different accounts would lead you to expect. Try writing just the dependence you would use. To follow a handover, for instance, trace what each party supplied, to whom and when. To search for a possible route, you might draw an arrow for each permitted transfer. Would two successive arrows guarantee that the second transfer could still take place after the first? If the second courier leaves before the first arrives, you will need to compare times at each handover, or change the arrangements. [Find a candidate structure](https://fpf.tools/C.29:4.2b) and [check what its operations mean in this work](https://fpf.tools/C.29:4.1).
+
+Give the signs their meaning in the practice. Express the dependence by the rules of the chosen language. For the couriers, compare the first arrival plus the time to hand over the item with the last departure that can serve the recipient. Carry out the operation. Which assumptions did you use? Which came from the source and which did you add? Where the source leaves a choice, try another reading it permits. Where would the consequences differ? Justify the choice or show what remains open.
+
+**Why can the return trip go wrong?** Ask what one use of the expression lets you treat alike. When testing a proposed answer you can often treat all failures alike. When explaining how to repair it, you may have to distinguish the failed steps. In reverse, the same answer may have several good constructions. Telling the reader which answer passed can leave all those constructions to be invented again. Take the next use back into the choice of what to represent.
+
+**What did I change?** Try these comparisons before crediting the new notation with the result.
+
+* **Rules of expression.** Which terms, constructions or steps now have an interpretation or a check that the earlier account left to the reader? Which interpretations or checks must the reader now supply? A precise statement of a property may still leave open how to compute a result. An executable procedure may leave the property unstated. [Compare these requirements separately](https://fpf.tools/C.2.3:4.3).
+* **Model.** Ask the same question in both accounts. Try to find what each permits that the other excludes. For [strict refinement](https://fpf.tools/B.5.MR:4.2), show that the new model is feasible, that all its possibilities satisfy the earlier claims under the stated correspondence and that some earlier answer is now excluded. Reverse the comparison for abstraction. If each excludes an answer the other allows, neither refines the other for that question. They can still have possibilities in common. If both models are feasible and allow exactly the same answers, they agree on this question. Within a chain of refinements under a common interpretation, they share a level of abstraction for it. On different branches check the other requirements too (§5.4). If the words leave us unable to tell what is asserted, recover the intended reading first.
+* **Way of reasoning.** Keep the expression and try another operation. Given a relation, can you test a supplied answer, construct an answer or discover the question worth asking? What provides the first proposal? Try the earlier operations in the new language too. To investigate a [change of thinking paradigm](https://fpf.tools/C.39.PAR:4.4), compare how someone generates and justifies methods across tasks, including what they can take as a starting operation. One change of notation or one different calculation leaves that question open.
+
+Where several things changed together, try expressing the earlier model in the new form, or the revised model in the earlier form. If the language forces a choice you need to leave open, show where that happens. The change may be useful. [Judge what the combination buys](https://fpf.tools/C.37.CF:4.2).
+
+**Return to the practitioner.** Begin with what the practitioner can recognise before knowing the answer. Take one step you made in the formal language. Name what the practitioner can inspect or change in their own terms. Say how to obtain it, what to do with it and what to expect. Why does that result support the next step? What could make the step inappropriate? Repeat where the reasoning depends on a further operation. If you chose a promising construction, show what suggested it. If the rule only tests a proposed answer, [develop a way to make a proposal](https://fpf.tools/C.39.PAR:4.2) when the reader needs one.
+
+Where the result concerns the world, what would you have to observe or arrange for the computed step to work? Trace each dependency in the calculation to the work that supplies it. If the observation disagrees, recheck how it was made and how you interpreted it, then the assumptions that led to the prediction. Where the operation itself changes the subject, [check which state you observed](https://fpf.tools/C.26.1:4.4). Stop at the calculation when that is all the user needs.
+
+**Try to make the versions disagree.** Seek a course of events one permits and the other excludes. If participants choose as they go, compare unfinished work too. Which continuations must still be available to whom, and which may be offered? A list of completed sequences can leave open what *else* was possible from the very same preparation (§5.5).
+
+Find where a choice becomes binding. For a guarantee, what could you prepare **once** for all the requests you cannot yet tell apart? For each report you could receive later, including silence if possible, try choosing a continuation that works for every request still possible given everything you know then. A different preparation for each pair may leave no preparation for all of them. If a successor must be free to choose, check that this person can still exercise each promised option.
+
+If no preparation works, try moving the commitment, obtaining information sooner or changing what you prepare. Check the later choices again with the information available to each participant. Where the work continues, [repeat after each possible outcome](https://fpf.tools/C.40:4.12.1). Include the time and means needed to finish.
+
+**Is the reader to use a method or learn to devise it?** Which question, comparison or construction did you supply while writing? Leave that part open on a fresh occasion if it belongs to the learner. Give them the material and the help they are meant to have. Where help can wait, observe what they try before explaining your method. Give any help due in time and account for [what your prompt may have supplied](https://fpf.tools/C.28.CM:4.6.2). An explanation can make the next attempt possible while changing what a later test can tell you about the first ([C.26.1 §4.4.1](https://fpf.tools/C.26.1:4.4.1)).
+
+**Where could the translation have lost something?** Consider everything the practitioner can obtain and use by the time of the next move. Try to find two situations in which all that information would be the same. If the task requires different answers, or leaves no action justified in both, the information cannot suffice for a guarantee. When several actions qualify, test the whole group (§4.3).
+
+Follow the work back. Could anyone have distinguished those situations earlier? If the evidence is present but hard to use, try arranging it for the operation or teaching the operation. If it disappeared when you chose the model, rephrasing the model cannot bring it back. Return to the source, [change what you convey](https://fpf.tools/C.45:4.5), arrange to obtain the missing evidence or devise an action that does without it. A method you devise now need not be the one the original author used.
 
 #### A.6.3.RT.OE.LR:4.5 - Check the reading in both directions
 
@@ -127,6 +167,30 @@ To find out whether the learner would notice the risk, start with the ordinary d
 
 A later sketch showing a clash at the original height can explain the proposal. If the original designer had already proposed raising the rail for ease of cleaning, the sketch need not reveal how the idea arose. Suppose a trial shows that cleaning is now easier. The panel also passes above the other one. When did anyone suggest using that clearance to open both at once? Look for the first change to the opening sequence and the reason given for it. The trial alone would leave that turn in the reasoning open (§4.2).
 
+#### A.6.3.RT.OE.LR:5.4 - What can I do with the same equation?
+
+A designer must divide a stock of `n` identical units between two named stations. Either station may receive none. Count whole units and use the entire stock. Let `x` and `y` be the amounts assigned to the first and second station, respectively. For nonnegative integers `n`, `x` and `y`, the instruction and the equation `x + y = n` allow the same ordered pairs. Entering the equation in a language with rules for checking the domains and the sum can make the test automatic. Requiring `x ≤ y` in that same language excludes `(n, 0)` for positive `n`. It still permits `(0, n)`. The second change refines the model for a question about the ordered pair.
+
+Ask instead how many units are assigned in total. With the same stock, adding the restriction leaves that answer unchanged. Now compare two other ways of refining the original model. One requires giving the whole stock to the first station, the other to the second. Both still give the same total. With a positive stock, no allocation meets both requirements. Agreement on the total alone cannot place the models in one chain of refinements.
+
+Go back to the original equation. Given a pair, add and compare. To **construct** a pair, suppose you have chosen the first quantity. What is left of the total? The second must be `n − x`. Requiring it to be nonnegative gives `x ≤ n`. Choose any integer from zero through `n` and supply the remainder. This gives every allowed pair because the sum fixes the second value once the first is known. The formula stayed in place while we changed what we did with it.
+
+What could the designer learn to do in other work? When a total is fixed, try making the last contribution depend on the earlier ones. Use the limits on the last contribution to find what you can still choose earlier. Try this before the next design is complete. Can the last contributor know the earlier choices in time? If the last contribution comes in whole packs, the remainder must also be a multiple of the pack size. An arbitrary earlier choice can defeat the construction. “Keep the total unchanged” omits both how to construct the last contribution and how to discover the restriction on the first.
+
+#### A.6.3.RT.OE.LR:5.5 - When are the same possible sequences too little?
+
+Consider a procedure with a preparation A and two finishes B and C. In one version, A equips you to choose either finish afterwards. In the other, you must fit one of two parts during A. One enables B only and the other C only. Neither can be exchanged once fitted. If we record only the letters, both versions allow exactly the completed sequences AB and AC. If you know the finish in advance and can select the part, either version can serve.
+
+Suppose instead you have to prepare once before the request arrives. “After A you can finish with B or C” invites an unwarranted reading of the second version. Try asking **which preparation leaves both finishes available**. In the first version one does. In the second each rules one out. No comparison of the two lists of completed sequences could tell us that. Record when the choice of part is made and how it affects the next move. To keep the later choice in the actual work, try making the parts interchangeable or deferring the fitting. Either change needs a way to complete the work on time.
+
+#### A.6.3.RT.OE.LR:5.6 - How much of the calculation belongs in the advice?
+
+A tool checks whether a query matches exactly one section. Suppose the tool opens the section in that case and otherwise says “choose from the list”. What does that advice require? The reader needs a list with at least one entry. Could the check fail when there is none?
+
+Let `n` count the matches. The test `n = 1` suffices for the automatic opening. Its failure leaves both `n = 0` and `n > 1` possible. A reader who learns only that the test failed cannot tell these cases apart. A reader shown an empty list can tell, but still cannot follow the advice.
+
+For several matches, show the headings and let the reader inspect the sections before choosing. For none, say so. Suggest looking for a distinctive phrase from the passage, searching by topic or asking for the source. If the display already distinguishes the cases, the advice can refer to what the reader sees. We found the missing distinction by working back from an action the reader needs to take.
+
 ### A.6.3.RT.OE.LR:6 - Bias-Annotation
 
 Readers trained in the same school can fill a gap in the same way. Ask where the shared assumption came from. A reader with another preparation may reveal an ambiguity or need to learn a convention.
@@ -134,6 +198,7 @@ Readers trained in the same school can fill a gap in the same way. Ask where the
 ### A.6.3.RT.OE.LR:7 - Conformance Checklist
 
 * Which differences between lines of reasoning through the same material matter here? For what use?
+* After formalizing a method and explaining it again, could someone still learn how to obtain a proposed answer? Can they still make each choice at the point where it was needed?
 * Can the recipient recognise the turn in time, with the grounds and alternatives the work allows?
 * What did the expression settle, what did the interpreter contribute, and what remains unknown?
 * Which change would disclose a different reading? Could all the steps you attribute to the author have belonged to one attempt? What evidence places them there?
@@ -159,6 +224,12 @@ A representation can support many traversals. A line of reasoning adds a startin
 **What does a successful return establish?** Adopt the [RDF distinction between the graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) for §4.4. The order of statements in the document need not change the graph. Adapt the two directions of [Rendel and Ostermann’s syntax descriptions, §3](https://doi.org/10.1145/1863523.1863525). Prepare the expression and work back to what a reading must recover. Ordinary discourse can admit several readings even under a shared convention.
 
 [Zeinalipour and colleagues, §3.1](https://aclanthology.org/2026.acl-industry.140.pdf#page=3) compare a reconstruction from generated text with the input using a similarity score. Adapt reconstruction for checking stated relations. Reject a high score as a sufficient test of an argument. Even exact recovery of those relations could omit the rule for using them. In §§4.2–3 keep the structure fixed and try a different operation or a changed premise. The extra comparison earns its cost where the operations or the answers after revision matter (§5.2). If the source explicitly encodes the steps and their grounds, check which of these tests its interpretation already settles.
+
+**What if the rule comes back intact?** [Amrollahi, Lopez and Barrett, §3, preprint](https://arxiv.org/pdf/2604.25031#page=3) formalize, translate back into natural language and formalize again. Agreement can recur after the same misreading. Compare [Yu and colleagues, §2, preprint](https://arxiv.org/pdf/2610.25018#page=3), who distinguish premises from conclusions when comparing formal statements. Adapt both tests in §4.4.1. Put the explanation back into formal terms. Compare what you started from and what you concluded separately. Then try the original work from the explanation with the means available to the reader. Even exact recovery of a requirement can leave the reader without the method of constructing an answer.
+
+**What should I try after an apparent match?** [Mendoza and colleagues, ARTEMIS](https://cs.stanford.edu/people/trippel/pubs/mendoza_ICSE26.pdf#page=4) present traces on which candidate formal requirements disagree. Adapt the search for a distinguishing sequence. When practitioners need a later choice, use [van Glabbeek’s counterexample, p. 2](https://cgi.cse.unsw.edu.au/~rvg/pub/Bisimulation.pdf#page=2) to see where comparing sequences must stop. In §5.5 we give the branches a practical interpretation and ask who can still select a finish. Use [C.40 §4.12.1](https://fpf.tools/C.40:4.12.1) for successive moves, including outcomes outside the practitioner's control.
+
+**What work did the expression save?** [Larkin and Simon, §1.1.1](https://www.khreda.com/teaching/cs526/papers/larkin-simon.pdf#page=3) compare information with the operations and effort needed for inference. Adapt the comparison to §4.4.1. To claim a gain in a practice, establish how its users can obtain the inputs and perform those operations with the means they have. An equivalent expression in another language may take longer to learn than the task allows.
 
 **Can the account support revision?** Adopt [B.5.RR §4.3.1](https://fpf.tools/B.5.RR:4.3.1) for recovering minimal sufficient grounds. The further step in §4.3 here is to use each account’s minimal grounds to question the other. That avoids trying every withdrawal once the lists are available. If obtaining the lists would cost more than answering the permitted questions directly, compare those answers instead.
 

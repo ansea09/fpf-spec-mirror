@@ -6,12 +6,12 @@ section_id: "C.2.7:14"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__015_authoring-and-review-guidance.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:14 — Authoring and Review Guidance"
-line_start: 61342
-line_end: 61357
+line_start: 61444
+line_end: 61459
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -43,7 +43,7 @@ What must the recipient distinguish, and which units and decoding rule are avail
 - how local or distributed is the representation?
 - how sparse or dense is it?
 - how symbolic or subsymbolic is it?
-- which additional factor changes the intended comparison or use?
+- which further property of the representation matters here? Keeping the reader’s task and the answers above fixed, try changing how the units are arranged or combined. What would the reader now have to inspect or decode differently? Describe any additional factor that explains the difference separately (§4.3).
 
 #### C.2.7:14.2 - Review prompt
 Which comparison do the reported factors support? Can the same readings call for different inspections (§4.1)?

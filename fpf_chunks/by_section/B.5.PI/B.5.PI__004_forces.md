@@ -6,12 +6,12 @@ section_id: "B.5.PI:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__004_forces.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:3 — Forces"
-line_start: 57352
-line_end: 57362
+line_start: 57452
+line_end: 57462
 dependencies:
   - "A.1.STM"
   - "A.15.11"

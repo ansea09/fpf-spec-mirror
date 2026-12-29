@@ -6,12 +6,12 @@ section_id: "C.40.EV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.EV/C.40.EV__005_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
   - "C.40.EV:4 — Solution"
-line_start: 107782
-line_end: 107881
+line_start: 107993
+line_end: 108092
 dependencies:
   - "C.18"
   - "C.19"
@@ -29,7 +29,7 @@ keywords:
 
 Start with material that can contribute to a successor. Trace what supplies the means to generate the next variants, whether passed on directly or reconstructed by the recipient. Several contributors can be needed together. A generation here consists of the recipients in one such transfer. Trace the actual links when the same participant contributes at several times. Independent restarts give no such descent.
 
-Ask what variation would matter under which conditions of development and use. Specify the differences that count, what already works and must survive, the effort allowed and how far ahead to follow development. Compare like opportunities to vary. An operation passed on with the starting material can itself be the difference under study. Keep it with its source. A tool newly offered to everyone instead changes the grounds of comparison.
+Ask what variation would matter under which conditions of development and use. If the question is still open, look for an adjustment an earlier attempt needed. What made it possible? Could a successor still make it? If you have no such attempt, follow the proposed or actual work into use. Which input, tool or help could a successor lack there? What would then have to change (§4.2)? Specify the differences that count, what already works and must survive, the effort allowed and how far ahead to follow development. Compare like opportunities to vary. An operation passed on with the starting material can itself be the difference under study. Keep it with its source. A tool newly offered to everyone instead changes the grounds of comparison.
 
 **What claim about evolvability do we need?** To establish that a useful difference is possible, exhibit a feasible route. To rule it out, account for all allowed routes, or derive a limit they all share. To assess its chance at given effort, specify the process that produces, tests and retains variants. Count failures and the work of trying. Use evidence about that process or a justified model. To preserve the ability to choose among changes later, check [what remains selectable after each actual outcome](https://fpf.tools/C.40:4.12.1). A route to each outcome can require committing to one of them now.
 
@@ -109,7 +109,7 @@ To change selection, go back to the first decision that could differ. Determine 
 
 #### C.40.EV:4.6 - Work back from the variation you want to keep possible
 
-What must the next generation be able to produce besides today's result? Pick a difference that would matter in a changed task or setting. Specify what still has to work. Start with the opportunity to use that difference and work back.
+What must the next generation be able to produce besides today's result? If you need an idea, take a change someone has tried or start with what a successor would receive. Keep the preparation fixed. Try a setting where another variant worked, or vary an input or remove an aid used in the current setting (§§4.1–4.2). Trace the work to the first step that fails or takes extra effort. What would the recipient need there? If the work still goes as well, try another setting or ask which preparation the recipient could now do without. Which change could the successor make to meet that need or do without that preparation? Specify what must still work. Work back from the occasion for using the proposed change.
 
 1. **What would successors need to receive?** Which parts of the variation can they develop themselves, with what help and training? What would they have to regenerate on every occasion? A copied procedure can supply an answer but omit the trials that taught its author how to alter it.
 2. **What could reach them?** Find possible contributors, including contributors that work only in combination. Which forms could survive development and selection here and still transmit what is needed? If a correction makes the winner fit for use but removes the relevant difference, could we keep the uncorrected source for further development? Protect the conditions for use.

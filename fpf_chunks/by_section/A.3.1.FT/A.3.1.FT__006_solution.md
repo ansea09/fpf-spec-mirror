@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:4 — Solution"
-line_start: 12458
-line_end: 12532
+line_start: 12460
+line_end: 12534
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"
@@ -48,7 +48,7 @@ Keep the Method and its status fixed for the comparison. Seek a further observat
 
 A replacement can change which cases reach a performer. Start from those cases, including ones the old arrangement screened out. Could the rule now in use handle them (B.1.5.RS:4.3)? If the existing evidence settles this, you can keep that conclusion without another trial.
 
-**Work back from disagreement about the receiving use.** Suppose the decision is whether an existing check will still meet its requirement. Which rules are consistent with the earlier observations? What grounds do you have for expecting the same response under the new conditions? If the response itself could change, include the possible changes in the accounts you compare. To claim a guarantee, establish that the accounts cover the possibilities under the stated conditions.
+**Work back from disagreement about the receiving use.** Suppose the decision is whether an existing check will still meet its requirement. Which rules are consistent with the earlier observations? If you have to infer them, start with what the performer could tell or had already been told before acting (A.3.1.MR §4.2). What grounds do you have for expecting the same response under the new conditions? If the response itself could change, include the possible changes in the accounts you compare. To claim a guarantee, establish that the accounts cover the possibilities under the stated conditions.
 
 For a finite comparison, take each pair of accounts giving opposite answers about fit. What could you still observe that would give different results under those two accounts? If tests have fixed outcomes under each account and you can read each result separately, mark the pairs each test distinguishes. Choose a set of tests that covers every such pair and that you can complete in time. If the fewest tests matter and the search fits the budget, try feasible sets in increasing size. If no feasible set covers all pairs in time, state which distinctions you can secure together. Reconsider the observations, access or scope.
 

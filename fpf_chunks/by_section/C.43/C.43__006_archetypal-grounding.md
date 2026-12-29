@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:5 — Archetypal Grounding"
-line_start: 110251
-line_end: 110431
+line_start: 110462
+line_end: 110642
 dependencies:
   - "A.12"
   - "C.11"

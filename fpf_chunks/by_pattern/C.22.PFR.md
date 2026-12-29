@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.PFR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
-line_start: 71477
-line_end: 71881
+line_start: 71589
+line_end: 71993
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -243,7 +243,7 @@ With the same two participants throughout, a non-adverse interval B between adve
 
 ##### C.22.PFR:4.5.1 - Could the problem have ended between checks?
 
-What would have to change for the difficulty to disappear and then return? Test that whole history against what could have happened between the observations. Also try to keep the difficulty present throughout. First check whether the same condition and applicability occurrences continued (§4.4). A change of holder or a lapse of the criterion can separate episodes even with the same adverse readings.
+First check whether the same condition and applicability occurrences continued (§4.4). While they do, take the criterion for adversity and ask which intermediate states would make it false. From the earlier observation, could one reach such a state and still reach the later observation with the time, changes and resources left? Check both parts of the same history. Also try to keep the difficulty present throughout. A change of holder or a lapse of the criterion can separate episodes even with the same adverse readings.
 
 **A calculation for access.** A team must always be able to repeat a check independently. Did the inability to do so persist? Identifying a particular Problem also requires the two occurrences in §4.2. Which [kits of items](https://fpf.tools/B.1.1:4.4) would enable the check? Access suffices exactly when all items of at least one accepted kit are accessible. Account for substitutes. Use the rule defining the kits directly when listing them would be too costly. For an exact count threshold use the shortcut below. With no acceptable kit, access cannot suffice. Otherwise take two inspections with exact sets of accessible items. Neither set sufficed. Could access have sufficed in between?
 

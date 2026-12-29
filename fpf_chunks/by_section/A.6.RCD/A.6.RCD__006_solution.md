@@ -6,12 +6,12 @@ section_id: "A.6.RCD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:4 — Solution"
-line_start: 25570
-line_end: 25759
+line_start: 25647
+line_end: 25836
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -187,7 +187,7 @@ Authors MAY publish under A.6.0 a `RelationSignature` whose `EntityOfConcern` is
 1. What receiving claim or action is blocked?
 2. Who or what are the participants, and under which meanings?
 3. Does one current direct predicate already state the needed affirmative, negative, or rule-qualified modal claim?
-4. Otherwise, which admitted combination answers the question? Could you remove a step and still get that answer?
+4. Otherwise, what must the relations share, and which conditions must hold together (§4.1)? Which admitted combination gives that connection and answers the question (§4.2)? Could you remove a step and still get that answer?
 5. Which of the four dispositions lets the receiving use proceed now?
 
 The ordinary branch can stop at a readable direct claim or one readable compound claim. It does not require a named substrate document, predicate-definition publication, new relation kind, signature, explicit occurrence, or designator when the receiving use consumes none of them.

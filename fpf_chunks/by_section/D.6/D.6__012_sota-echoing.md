@@ -6,12 +6,12 @@ section_id: "D.6:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__012_sota-echoing.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:11 — SoTA-Echoing"
-line_start: 114453
-line_end: 114470
+line_start: 114674
+line_end: 114691
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"

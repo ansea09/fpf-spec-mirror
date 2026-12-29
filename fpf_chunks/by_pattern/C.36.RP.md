@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.RP.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
-line_start: 112253
-line_end: 112613
+line_start: 112472
+line_end: 112834
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -79,7 +79,9 @@ What is worth keeping or trying? Start with a recent success or difficulty, a di
 
 For a continuing activity, recover which result must be obtainable and what the receiver must be able to do with it. For development, identify the promising construction or operation and an attainable way to explore it. A present clue can justify retaining a method before its eventual application is known.
 
-**When the eventual use is still unknown, what can we keep open?** Start with a challenge and a way of tackling it. Which difference would an attempt reveal? Try the available approaches on the new work and the new approach on other work. Where do their relative strengths change? Look also for a step that one can now supply to another. Identical rankings can hide a new operation.
+**When the eventual use is still unknown, what can we keep open?** If you have only a new operation, look in its instructions or a record of an attempt for what it acts on and what it changes, reveals or prevents. If someone can demonstrate the operation, ask what they used and how they recognised its effect. For a permitted trial, look for material meeting the input conditions. If you expect an effect, take the conditions for that prediction. Can you use material meeting them and observe where the outcomes could differ? For a change in frequency, compare how often the event occurs over comparable sets of opportunities. If you have no prediction, start with an available input that meets the conditions. [Compare what you can observe or do with and without the operation](https://fpf.tools/C.39.INV:4.2) under otherwise comparable conditions. Keep the material and the means to recognise the effect if losing them would prevent a further attempt worth making. Even a predicted effect can guide a search. Look in accounts of other work for the object affected, signs of the effect or what goes wrong without it (C.40.NU §4.2).
+
+Given a challenge and a way of tackling it, which difference would an attempt reveal? Try the available approaches on the new work and the new approach on other work. Where do their relative strengths change? Look also for a step that one can now supply to another. Identical rankings can hide a new operation.
 
 Before dropping either the challenge or the means of tackling it, try to recover the opportunity without it. Could the remaining participants still make the attempt, recognise that difference and try the next variation it suggests? Check proposed losses together. Losing the last way to make a comparison matters even if the best current result remains available. Keep the least burdensome adequate means when the opportunity warrants the effort. This protects the identified possibilities. It cannot ensure that no future use was lost. See [C.40 §4.6](https://fpf.tools/C.40:4.6), [§4.12](https://fpf.tools/C.40:4.12) and [the rhythmic variation in §5.2](https://fpf.tools/C.36.RP:5.2).
 
@@ -207,7 +209,7 @@ Stop when the receiving use is supplied. Reopen the affected choice when partici
 
 * For use, their predecessors may supply a working method and the occasion to use it.
 * To invent a different method, newcomers need a chance to notice a limit or a new possibility, [turn the effects of an attempt into another way to proceed](https://fpf.tools/C.39.INV:4.3) and learn its consequences. A success can make a previously unthinkable job worth trying. If the newcomers must discover the occasion themselves, even a collection labelled by failure or success may give it away.
-* To find worthwhile work no one has asked for, look for a use in the newcomers’ own work or in someone else’s. What operation did they develop and then set aside for lack of a use? Which earlier proposal had they abandoned for lack of just that operation? Find both reasons for stopping. Could they now try the two together? [Work back from a choice they could affect or effort they could save](https://fpf.tools/C.40.PC:4.1). A public record can suffice for a proposal. To reshape a decision together they need a willing participant and an answer while that decision is still open.
+* To find worthwhile work no one has asked for, look for a use in the newcomers’ own work or in someone else’s. In work they can inspect, what did someone have to repeat, undo or abandon? Could an operation the newcomers developed supply what was missing? For an operation set aside and a proposal abandoned earlier, compare the reasons for stopping. Did the operation lack a use and the proposal lack that operation? Could they now try the two together? [Work back from a choice they could affect or effort they could save](https://fpf.tools/C.40.PC:4.1). A public record can suffice for a proposal. To reshape a decision together they need a willing participant and an answer while that decision is still open.
 
 These are different aims. An experienced inventor may need help just finding a host willing to open up the work. A practitioner who brings in promising work may need a partner to devise a new method.
 

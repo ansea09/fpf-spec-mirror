@@ -6,12 +6,12 @@ section_id: "D.7:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__007_bias-annotation.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:6 — Bias-Annotation"
-line_start: 114669
-line_end: 114672
+line_start: 114890
+line_end: 114893
 dependencies:
   - "C.32.LCA"
   - "C.43"

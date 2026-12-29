@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.OF.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
-line_start: 108505
-line_end: 108682
+line_start: 108716
+line_end: 108893
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -30,7 +30,7 @@ keywords:
 
 Trace the decision the checklist should inform. What can participants already anticipate while planning? What will they have to establish during the work? Find when each question can be answered and who can still act on the answer. The result is a usable arrangement or a precise account of what prevents one.
 
-If the user can answer the question with the support available on this occasion, retain that arrangement. A new training programme or software workflow is not the default response to an unused list.
+Keep the arrangement if the available support lets users answer truthfully and use the answer in time at worthwhile cost (§4.3). A new training programme or software workflow is not the default response to an unused list.
 
 ### C.41.OF:2 - Problem
 
@@ -140,7 +140,7 @@ Pick 10:14 for the first two and 10:15 for the third. No one inspection can serv
 
 In the importer case, an agent is given criteria but no access to the stored catalogue after an error. Adding “verify preservation” to its prompt cannot produce that observation. The team supplies a bounded test environment and a tool that returns the before/after catalogue. If that tool fails, the agent records the unresolved question and returns it. After a restart, the agent recovers the criteria and the earlier comparison. If another import has run since, the old comparison alone cannot settle whether the catalogue is still intact. The agent checks again against the expected contents after both imports.
 
-These are constructed arrangements. In practice, judge their expected benefit and full burden on available grounds; use a representative trial when its observations can change that decision.
+These are constructed arrangements. In practice, weigh the expected benefit against the full burden using the evidence available. Arrange any required trial. For an optional trial, ask what the same entry could conceal (§4.3). What could we learn about the check or improve in its arrangement by observing representative work? Is that gain worth the effort and delay?
 
 ### C.41.OF:6 - Bias-Annotation
 

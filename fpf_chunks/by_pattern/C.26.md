@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
-line_start: 73721
-line_end: 74265
+line_start: 73835
+line_end: 74379
 dependencies:
   - "A.10"
   - "A.15"
@@ -134,7 +134,7 @@ Application sequence:
 
 **Could the choice still depend on what the separate accounts leave open?** For exact local probabilities on finite outcome sets, take the feasible weights in step 4. For a required event, sum the weights of joint outcomes where it occurs. Minimize and maximize this sum over those same constraints. The feasible set, if nonempty, is closed and bounded, so both extremes are attainable. Equality determines the event probability even when the joint law remains open. For a decision at a threshold, it can suffice that both extremes give the same decision.
 
-For two actions with a known payoff on each joint outcome, apply the calculation to their expected difference, using **the same weights for both**. Extremes for the two actions taken separately may require different laws. If opposite preferences are attainable, compare the two supporting assignments. What observation could distinguish them while leaving the comparison valid? With estimated probabilities account for joint uncertainty before excluding a law or claiming a preference. When order changes the subject, recover the observation process first ([C.26.1 §4.4.1](https://fpf.tools/C.26.1:4.4.1)). See §5.1 for a choice left open by complete agreement on every pair.
+For two actions with a known payoff on each joint outcome, apply the calculation to their expected difference, using **the same weights for both**. Extremes for the two actions taken separately may require different laws. If opposite preferences are attainable, compare the two supporting assignments. Find joint outcomes to which the assignments give different weights. Which of these outcomes could an observation tell apart without changing the conditions of comparison? When the joint outcome determines the reading, sum the weights for each observable result under each assignment. Otherwise use the observation model to predict the readings. Do the predicted probabilities still differ? If you obtain further evidence, repeat the comparison over all laws it leaves possible. With estimated probabilities account for joint uncertainty before excluding a law or claiming a preference. When order changes the subject, recover the observation process first ([C.26.1 §4.4.1](https://fpf.tools/C.26.1:4.4.1)). See §5.1 for a choice left open by complete agreement on every pair.
 
 **When checking the explanation**, try to recover the result with the ordinary account. Where it suffices, use it directly. Where it fails, identify the specific construction that fails and what the alternative supplies. Neither unfamiliar language nor a feedback loop settles that question. A conditional result may need a proof and still need no empirical claim.
 

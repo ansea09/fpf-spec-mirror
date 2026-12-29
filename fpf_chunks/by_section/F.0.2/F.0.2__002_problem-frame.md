@@ -6,12 +6,12 @@ section_id: "F.0.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__002_problem-frame.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:1 — Problem frame"
-line_start: 144180
-line_end: 144193
+line_start: 144415
+line_end: 144428
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -38,7 +38,7 @@ Use this pattern when what someone can conclude or do depends on how different s
 
 Here **conceptual synthesis** and **semantic synthesis** name the same work. Recover what different schools distinguish, how they reason about it and which operations their concepts support. Build a shared account in a vocabulary that lets practitioners recover those distinctions and use the knowledge together. The comparison can also reveal why a proposed unification fails or what remains unknown (§4.3). Either finding can answer an inquiry about the sources. Section 4.6 explains how this work contributes to a methodological synthesis.
 
-Begin with the question the recipient actually asked. What would two different answers to it lead them to believe or do? Use that difference to choose the source claims worth comparing. A familiar word can lead you to a passage about only one part of the subject. Recover its local meaning through F.0.1 when it matters, and use F.1 when the choice of sources needs justification.
+Begin with the question the recipient actually asked. If you can see two possible answers, what would each lead the recipient to believe or do? Otherwise start with what you know about the subject (§4.1.1). For an observed change, look for differences in the preceding work where the change occurred and where it did not, if both are available. For a joint result, try changing how the parts work together while keeping what you know about each part true. Look for source claims that could distinguish the possibilities or help establish what follows across them. A familiar word can lead you to a passage about only one part of the subject. Recover its local meaning through F.0.1 when it matters, and use F.1 when the choice of sources needs justification.
 
 **What goes wrong if missed.** An author either leaves a crosswalk or literature narrative where a positive contribution is needed, or merges similar words before checking whether the sources describe the same entity, relation, explanation, and use. A large research package may also be demanded for a question that one bounded comparison can settle.
 

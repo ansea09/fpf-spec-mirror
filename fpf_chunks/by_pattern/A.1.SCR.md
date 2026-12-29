@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.SCR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
 line_start: 4215
-line_end: 4493
+line_end: 4495
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -35,7 +35,7 @@ keywords:
 
 **Use this when.** Use this pattern when a decision depends on which system acts, is intended to change, carries a capability, persists through a lifecycle, or is being considered for the project system-of-interest role or as a local subject—and the proposed subject is still unclear. Ask: **Which system acts or is intended to change here, and what decision depends on treating it as a system?**
 
-**First useful move.** State the claim, the proposed actor or change bearer, and what you will decide differently if it is or is not a system. If the phrase already names Work, a Method, capability, transformation, episteme, structure, or a direct relation and your decision does not depend on systemhood, name that object and leave through its subject pattern. If systemhood matters, test the A.1 conditions together. A decisive failure settles a negative answer (§4.3).
+**First useful move.** Start with the claim you need to establish or use. Follow the proposed action or conclusion back to what must act, carry the capability, undergo the change or persist (§4.1). Could the facts about the parts or the activity alone establish the claim? Identify any step that requires the proposed entity itself to be a system. If the phrase already names Work, a Method, capability, transformation, episteme, structure, or a direct relation and your decision does not depend on systemhood, name that object and leave through its subject pattern. If systemhood matters, test the A.1 conditions together. A decisive failure settles a negative answer (§4.3).
 
 **Recognized case.** A maintenance decision asks whether `Pump #37` or the larger pumping assembly must be isolated before repair. A.1:5.1 supplies the pump's complete construction basis: constituents, part relations and assembly, reidentification through seal replacement, a composition-grounded pumping characteristic, compatibility with a governed larger assembly, and acting eligibility. The first result is: **`Pump #37` is the recognized `U.System` to which the repair is addressed.** Use the applicable isolation rule with its boundary and connections to decide which assembly must be isolated.
 
@@ -82,12 +82,14 @@ The following errors obscure the subject needed by the decision:
 
 #### A.1.SCR:4.1 - State the system-dependent decision
 
-Start with four plain statements:
+If you cannot yet name a candidate, start from what you can observe, the records or the design. Trace an action to its source or identify what undergoes the observed or intended change. When considering a source as part of a proposed whole, ask whether it could supply the same result from outside. Check for a connection that would be required to include the source (A.1 §4.2.1).
 
-1. the claim you are trying to use;
+State the following in plain language:
+
+1. the claim you need to establish or use;
 2. the entity proposed as actor, change bearer, capability holder, persistent subject, or project system-of-interest;
-3. the decision or action that would differ if this entity were or were not a system; and
-4. the observation, boundary fact, or construction fact that would settle that difference.
+3. the finding, decision or action at issue and where, if anywhere, it requires that entity to be a system; and
+4. if systemhood matters, the observation or fact about the boundary or construction that could establish or rule out a required condition (§4.3).
 
 Keep a proposed system reading of a phrase separate from the entity being evaluated under `U.System`. Name the entity as soon as it is recovered. When a named project plan or decision compares possible referents for designation as the project system-of-interest, state that proposed designation separately from system recognition.
 
@@ -242,7 +244,7 @@ For example, “My service stopped” might report that work ceased, equipment f
 
 | ID | Check |
 | --- | --- |
-| `CC-A1-SCR-1` | The current claim, proposed actor/change bearer, and system-dependent decision are named before any A.1 test. |
+| `CC-A1-SCR-1` | The current claim, the proposed entity and the finding or decision that requires it to be a system are named before any A.1 test. |
 | `CC-A1-SCR-2` | A direct Work, Method, capability, transformation, episteme, structure, or relation result exits immediately when it answers the decision. |
 | `CC-A1-SCR-3` | Use A.1 and acting eligibility where systemhood matters. Establish joint satisfaction, exclude it or identify the unresolved grounds. |
 | `CC-A1-SCR-4` | The first result names the direct object, recognized system, rejected reading, or unresolved evaluation and a concrete next move or stop. |

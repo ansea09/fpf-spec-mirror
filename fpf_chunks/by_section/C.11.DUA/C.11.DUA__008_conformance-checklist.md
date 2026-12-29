@@ -6,12 +6,12 @@ section_id: "C.11.DUA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__008_conformance-checklist.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:7 — Conformance Checklist"
-line_start: 65155
-line_end: 65170
+line_start: 65267
+line_end: 65282
 dependencies:
   - "A.10"
   - "B.5.2"
@@ -45,7 +45,7 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.4 | For a disputed criterion, what decision would change under an alternative and who would gain or bear the cost? Check whether the observations support that distinction, what rule applies today and who could change it. |
 | CC-C11DUA.5 | The result supports the judgement or action commissioned by this recipient, or identifies what still prevents it. Keep the useful basis with the decision. Omit unused inquiry fields, waivers and reasons for omission unless the applicable procedure requires them. |
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
-| CC-C11DUA.7 | Can the recipient carry out the proposed work from what they can know and do then? Supply the missing operation or identify the impasse. Do not count future authorizations or observations as already obtained. |
+| CC-C11DUA.7 | From each starting point offered, can the recipient obtain what the advice first asks them to use, recognize when to act and follow the advice through to the promised result? Check the revision too ([§4.1](https://fpf.tools/C.11.DUA:4.1)). Supply the missing operation or identify the impasse. If a proposed step depends on a future observation or permission, what can the recipient do until then or if it never comes? |
 | CC-C11DUA.8 | Domain inference, choice, ethical and assurance claims retain their direct methods. Explanatory and future-option gains are judged at their receiving horizon. |
 | CC-C11DUA.9 | If giving advice can affect the inquiry or the inquiry can affect the advice, compare the orders that could change what participants can do or learn. Include the effect of asking. If another person will judge the evidence later, test what they can tell from the record they will have. |
 

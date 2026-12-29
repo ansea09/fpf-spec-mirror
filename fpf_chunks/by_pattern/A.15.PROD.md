@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.PROD.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
-line_start: 38269
-line_end: 38878
+line_start: 38348
+line_end: 38957
 dependencies:
   - "A.1"
   - "A.10"
@@ -260,7 +260,7 @@ A.15.1 Work identity and a subject-practice closure predicate or local claim sep
 
 The default A.6.RCD disposition is **local compound relation-bearing claim**. For an ordinary positive answer, the practitioner **MUST**:
 
-1. name the receiving action or decision, state what it must decide, and select one production question;
+1. select one production question the recipient needs answered. If the recipient needs the answer for a further action or decision, name that action or decision and state what the answer must settle;
 2. recover the participants, direct predicates, applicability facts, and boundary facts needed by that question;
 3. state the smallest readable conjunction of those governed facts and the one answer it supports, or return the missing-information, missing-governor, criterion, applicability, work-granularity, or boundary-state blocker; and
 4. keep any durable answer in one truthful C.2.1 episteme with claim content, one `EntityOfConcern`, and an effective reference scheme, then stop without introducing a relation kind, relation signature, or relation occurrence.

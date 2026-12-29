@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.LHR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
-line_start: 134636
-line_end: 134975
+line_start: 134871
+line_end: 135210
 dependencies:
   - "A.10"
   - "A.15"
@@ -137,7 +137,7 @@ Use these five questions to recover an ordinary local repair:
 | --- | --- |
 | 1 | Which trigger word is carrying unresolved semantic load? |
 | 2 | What lexical-head kind is it naming here? |
-| 3 | Which reading does the wording and its source support here? If several fit, what common content suffices, and what fact would distinguish them if it matters? |
+| 3 | If the meaning is unclear, find the action or relation in the sentence. Who or what could the word name there? See §3.4, step 3. Which readings do the wording and its source support here? If several fit, what common content suffices, and what fact would distinguish them if it matters? |
 | 4 | What active primary entity or relation, carried action or question under repair, and outside work are in play here? |
 | 5 | After one local repair, is local restoration enough, or does another governing FPF pattern or project-side FPF kind and reference named by value now govern the case? |
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO.AL:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.AL/A.6.CO.AL__011_rationale.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
   - "A.6.CO.AL:10 — Rationale"
-line_start: 18567
-line_end: 18570
+line_start: 18571
+line_end: 18574
 dependencies:
   - "A.2.8"
   - "A.6.CO"

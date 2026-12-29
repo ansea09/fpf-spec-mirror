@@ -6,12 +6,12 @@ section_id: "C.41.QC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 109176
-line_end: 109185
+line_start: 109387
+line_end: 109396
 dependencies:
   - "A.10"
   - "C.41"
@@ -24,7 +24,7 @@ keywords:
 
 | Failure | Repair |
 | --- | --- |
-| A fluent generated rubric is treated as qualified. | Recover provenance and challenge a consequential distinction. |
+| A fluent generated rubric is treated as qualified. | Trace the rubric to its sources. Work back from a score to the observations that could produce it and the work they could describe. Would the same conclusion or advice hold throughout? Could the rubric pass deficient work or reject an acceptable alternative (§§4.1–4.2)? |
 | Two agreeing agents establish an unobserved fact. | Obtain an adequate observation or a judgement supported by different grounds. |
 | A high average hides a decisive false pass. | Inspect the case and receiving inference that the intended use cannot tolerate. |
 | Training reward is treated as runtime assurance. | Test the current checking arrangement and subject question. |

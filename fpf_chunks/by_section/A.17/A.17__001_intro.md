@@ -6,12 +6,12 @@ section_id: "A.17:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.17/A.17__001_intro.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.17 — Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured"
   - "A.17:intro — Intro"
-line_start: 39825
-line_end: 39830
+line_start: 39904
+line_end: 39909
 dependencies:
   - "A.17"
   - "A.18"
@@ -43,5 +43,5 @@ keywords:
 
 > **Status:** Stable
 
-**Use this when.** A measurement description leaves unclear what aspect is measured, which entities it concerns, or how its value differs from a Score. First name the Characteristic and its bearer or tuple; then recover the Scale and any calculation or preference used. An already clear domain description needs no extra terminology table.
+**Use this when.** A measurement description leaves unclear what aspect is measured, which entities it concerns, or how its value differs from a Score. Use §4 to identify the Characteristic and its bearer or tuple. Then recover the Scale and any calculation or preference used. An already clear domain description needs no extra terminology table.
 

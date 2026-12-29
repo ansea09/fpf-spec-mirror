@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.3.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "B.3.3 — Assurance Subtypes & Levels"
-line_start: 50900
-line_end: 51015
+line_start: 50979
+line_end: 51094
 dependencies:
   - "A.10"
   - "B.3"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.2.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
-line_start: 59434
-line_end: 59780
+line_start: 59534
+line_end: 59880
 dependencies:
   - "A.2.6"
   - "A.21"

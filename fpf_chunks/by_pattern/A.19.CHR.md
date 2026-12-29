@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CHR.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
-line_start: 42277
-line_end: 42856
+line_start: 42356
+line_end: 42935
 dependencies:
   - "A.15.2"
   - "A.15.3"

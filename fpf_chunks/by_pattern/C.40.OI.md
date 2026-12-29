@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OI.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
-line_start: 105053
-line_end: 105313
+line_start: 105262
+line_end: 105524
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -84,7 +84,9 @@ Who could use the result, where and to do what? Work forward from the proposed c
 
 Keep the receiver's useful difference separate from the subject's desired learning, prestige, procurement, technology adoption, or internal activity. If no receiver or receiving situation can yet be named, keep that question open rather than inventing demand.
 
-If the use is still open, start with material you can inspect or change. Which operation is available? What difference could you examine within the resources and permissions you have? [C.40](https://fpf.tools/C.40) develops the change and examines its result. You may then be able to [look for someone who could use the effect](https://fpf.tools/C.40.NU:4.2) or [ask whether it reveals a worthwhile problem](https://fpf.tools/C.40.PC:4.5). A useful local result can also finish the inquiry.
+If the use is still open, start with material you can inspect or change. Look in the instructions or in a record of an attempt for one step you could try. What goes into it? How would you recognise its effect? If someone can demonstrate the step, ask what they used and how they recognised its effect. If you have only the means, [look for an effect you could observe](https://fpf.tools/C.39.INV:4.2). Would that effect persist if you varied an input or condition? Choose a change you have the means and permission to examine. If all you have is a theoretical text, [start with a definition, a formula, a construction or a conclusion](https://fpf.tools/B.5.TU:4.1). If you lack the material to begin, state what you would need to obtain.
+
+[C.40](https://fpf.tools/C.40) develops the change and examines its result. You may then be able to [look for someone who could use the effect](https://fpf.tools/C.40.NU:4.2) or [ask whether it reveals a worthwhile problem](https://fpf.tools/C.40.PC:4.5). A useful local result can also finish the inquiry.
 
 #### C.40.OI:4.3 - Separate the return time from the development horizon
 
@@ -237,7 +239,7 @@ A conforming use or companion account:
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| “Develop in X” as the inquiry | It names a subject area or solution without a question worth investigating. | Name the subject, local question, horizon, protections and first useful result; identify the receiving use when investigating a proposed contribution. |
+| “Develop in X” as the inquiry | It names a subject area or solution without a question worth investigating. | For a proposed contribution, follow the change to what its recipient could do or omit. If the use is open, take a step in a procedure or argument you can inspect (§4.2). Would its result still hold if you changed an input or assumption? If you have only a definition, could anything meet all its conditions? State the subject, question, time available, horizon, what to protect and what first finding would help. |
 | Full goal required before discovery | It suppresses useful exploration when the problem is still provisional. | Permit an explicit hypothesis, but bind effort and the question that would qualify or reject it. |
 | Uncertainty sets the budget | A large unknown attracts an expensive study even when its results cannot improve the present use. | Compare attainable answers and whole burden with a sufficient current answer or smaller inquiry; stop at the result this use needs. |
 | One cross-holder development mechanism | It imports human, organizational, technical, epistemic, or evolutionary assumptions across unlike subjects. | Recover the subject and return substantive claims to its owner. |

@@ -6,12 +6,12 @@ section_id: "C.36.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__006_solution.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:4 — Solution"
-line_start: 112679
-line_end: 112800
+line_start: 112900
+line_end: 113021
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -59,7 +59,7 @@ Keep only the rows the claim and receiving use need. A later receiver gets the s
 | participating subjects | Identified cards, descriptions with their recorded kind and status, publications, Systems, teaching/tutoring/event Work, rules, fields, forums, assignments, permissions, authority, and other direct relations; conditional A.22 structure or C.30 architecture only when independently established. |
 | authorization | For the intended continuation or change where its governor requires it: Agent and A.13 basis, named assignment, permission, or authority predicate and participants, permitted action, scope, positive basis, and protected conditions. |
 | practical consequence | Practitioner or constructed-Method subject, available observation and evidence, relevant burden, and any proposed benefit. Keep the current consequence separate from an expected change and a causal claim. |
-| hypotheses and selected inquiry | Rival explanations of the history or grounds for different actions. What remains unresolved? For a selected inquiry: the attainable contribution, whole burden, feasible work, discriminating observation, and authorization when needed; no fixed hypothesis count or universal next probe. |
+| hypotheses and selected inquiry | Which credible explanations differ about what happened, what to do next or why? What remains unresolved? For a selected inquiry: the attainable contribution, whole burden, feasible work, discriminating observation, and authorization when needed; no fixed hypothesis count or universal next probe. |
 | performed change | Only when performed and claimed: admitted intervention Work, performers, enacted admitted Method, history, extent, containing System, changed subjects, used Systems, named direct relations, and result. A proposal is not this row's evidence. |
 | separate consequences | Practitioner and constructed-Method observations, non-use, burden, adaptation, rejection, contribution reach, causal uncertainty, and missing evidence. |
 | return | What the evidence establishes, which alternatives remain and what could change the finding. For a decision, include the grounds for acting or waiting, the population covered and any limits on authority. Include any observation still due and any further one worth obtaining (§4.1, step 13). For a correction or new contribution use §4.1, step 13, and §4.5 for the explanation, representations and support to maintain. |

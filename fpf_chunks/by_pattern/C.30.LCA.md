@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.LCA.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
-line_start: 84339
-line_end: 84702
+line_start: 84453
+line_end: 84816
 dependencies:
   - "A.10"
   - "A.20"
@@ -242,7 +242,7 @@ The description, control note, view record, and diagram create none of these occ
 
 #### C.30.LCA:4.0a - Safety-loss control-structure note
 
-Start with the loss to prevent. Which missing, late or inappropriate control action could lead to it? Trace the required control constraint back to the feedback and authority available in the relevant operating modes, including foreseeable misuse. Check when the controller could detect the condition and when its command would take effect (§4.1).
+Start with the loss to prevent. In what state and surroundings could the controlled system contribute to that loss? Trace how it could enter or remain in that state. Which commands can affect those transitions, and where is a means of control missing? What could happen if a command were issued, withheld, given at a different time or out of order, or ended too early or too late? What must the controller ensure to prevent that path to the loss? Trace the required control constraint back to the feedback and authority available in the relevant operating modes, including foreseeable misuse. Check when the controller could detect the condition and when its command would take effect (§4.1).
 
 Use the `SafetyLossControlStructureNote` in [C.30.ASV §4.5](https://fpf.tools/C.30.ASV:4.5) if its fields help. Its `claimPatternRefs` carry the references sometimes called `claimPatternUseRefs` here. Establish the control structure and any safety, assurance or acceptance claim under their respective rules.
 

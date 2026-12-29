@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 101155
-line_end: 101370
+line_start: 101364
+line_end: 101579
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -32,7 +32,7 @@ keywords:
 
 Use this pattern when a one-Method, plurality, or Method-relation focus needs alternatives, variants, evidence, and provenance that another practitioner can inspect and reuse. Typical uses include comparing several Methods, forming a project proposal, locating a variant, or checking whether a familiar source contribution supports the current question.
 
-Begin with the named comparison or proposal use, the focus result or equivalent subject statement, and the practical result the project needs. Search the practice that owns that result; add primary Method-construction and reuse sources when their contribution can change the repertoire. Keep editions and status visible while assembling a repertoire sufficient for the use. Reuse an adequate repertoire whose grounds apply.
+Begin with the named comparison or proposal use, the focus result or equivalent subject statement, and the practical result the project needs. Search the practice responsible for that result. If a practitioner still needs a way to construct, adapt or reuse a Method, search primary sources for that operation. What does each source enable the practitioner to do under the conditions of use (§4.1)? Keep editions and status visible while assembling a repertoire sufficient for the use. Reuse an adequate repertoire whose grounds apply.
 
 The first useful result is a set of status-preserving entries with claim-bearing source material, supported relations, evidence limits, currentness, and missing positions. A gap is part of the repertoire when it changes comparison or proposal work.
 

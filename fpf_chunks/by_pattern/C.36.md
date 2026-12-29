@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.md"
-commit_sha: "e63a5140c4c2a88a604bbf739677adb742bd0ecc"
+commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
-line_start: 93939
-line_end: 94447
+line_start: 94053
+line_end: 94561
 dependencies:
   - "A.1"
   - "A.10"
@@ -158,7 +158,7 @@ Keep help that belongs to the practice. For a claim of independent choice, look 
 
 **What comparison does this practice exclude?** *What did we learn to reproduce? → Which earlier choice made it possible? → What else did that choice settle? → Where can we vary one feature alone? → How can we obtain that comparison? → What should we now produce, select and pass on?*
 
-For a choice that newcomers must learn, identify one feature that should affect it. Compare what was accepted with what was rejected. Look for another difference between the two that would have led to the same choices on all the material they saw. Try keeping one feature while changing the other. If they always change together, find the operation that ties them. Can you alter one part of its output before the next operation, or [offset one effect](https://fpf.tools/C.39.INV:4.3.1) while keeping the other? Look for a practice that already varies them separately. Check that what it preserves serves the same purpose here.
+For a choice that newcomers must learn, identify a feature that should affect it. If you need to find one, follow the alternatives into use. Where could one fail a requirement? If several qualify, ask those entitled to choose what difference in use, if any, would make them prefer one. Which feature could account for the difference? Check its effect in use. Compare what was accepted with what was rejected, or compare a preferred option with one that was passed over. Look for another difference between the two that would have led to the same choices on all the material the newcomers saw. Try keeping one feature while changing the other. If they always change together, find the operation that ties them. Can you alter one part of its output before the next operation, or [offset one effect](https://fpf.tools/C.39.INV:4.3.1) while keeping the other? Look for a practice that already varies them separately. Check that what it preserves serves the same purpose here.
 
 Compare accounts (A.6.3.RT.OE §4.1.1). Revisit the synthesis if its explanation merges achievements practitioners can distinguish or fails to show how either can be obtained ([C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices)).
 
@@ -483,7 +483,7 @@ An author may learn to explain the choice while a specialist does the searching.
 | **Gov** | A case card, project choice, intervention proposal, or observed population trend is read as authorization, responsibility, acceptance, or policy. | Keep each project decision and authority claim with the pattern for that claim; C.36 records only the cultural relations and intervention distinctions at issue. |
 | **Arch** | One platform, archive, genre tree, lifecycle, or dashboard is treated as the cultural architecture. | Recover the relevant Methods, Work, subjects, memory epistemes, mediation, recognition, selection, measurement, and refresh relations; use architecture patterns only for architecture claims. |
 | **Onto-Epist** | A familiar label, publication, model, score, or intervention card becomes the practice, population, variant, relation, performed Work, or effect. | Recover the object and relation under the applicable pattern; keep descriptions and records distinct from the subjects and occurrences they describe. |
-| **Prag** | Every optional card field is filled, while the project still cannot say what is supported or worth continuing or changing. | Start with the one-sentence case and open only fields whose identities change the conclusion, proposal, Work, effect, comparison, or return. |
+| **Prag** | Every optional card field is filled, while the project still cannot say what is supported or worth continuing or changing. | State in one sentence what changed or could change in the practice and for whom (§1.3). What could still differ under that description? Add an optional field only when identifying the participant, variant, action or other subject it refers to matters to the conclusion, proposal, Work, effect, comparison or later return. |
 | **Did** | Specialist evolutionary language or formal relation lists hide the recognizable project situation. | Identify what the participants pass on or change in terms they can use. Keep the notation or explanation they need to see what follows and where it stops. |
 
 ### C.36:7 - Conformance Checklist
@@ -491,7 +491,7 @@ An author may learn to explain the choice while a specialist does the searching.
 | Check | Passing observation |
 |---|---|
 | **CC-C36-1 — Recognizable case** | The text names the practice, population, collective, or Discipline boundary; the variants; the cultural-evolution relation at issue; and the next action or stop. For an intervention, it explains how the chosen relation could change the intended practice. |
-| **CC-C36-2 — Small first result** | A cold reader can use the one-sentence case or small case card before encountering the assurance expansion. Optional fields appear only when their identities change a later claim. |
+| **CC-C36-2 — Small first result** | A cold reader can use the one-sentence case or small case card before encountering the assurance expansion. Each optional field identifies something the reader needs to distinguish to justify a later claim or action. |
 | **CC-C36-3 — Recovered objects** | Familiar words such as *culture*, *style*, *tradition*, *practice*, *platform*, *regime*, and *technique* do not stand in for several unseparated FPF objects or relations. |
 | **CC-C36-4 — Project choice** | Where an authorized decision selects a variant, that act can establish the selection. A permission can establish who may choose. Establish subsequent transmission, use, retention and the effect of an intervention from grounds for those claims. |
 | **CC-C36-5 — Proposal, Work, and effect** | A proposed intervention, planned Work, performed Work, actual transformation, Work-to-change relation, and measured effect remain separate. Every asserted Work occurrence has A.13-qualified performers and independent A.15.1 admission. Assignment and F.6 refs appear only when the card or receiving use expressly represents precise assignment-bound attribution. |
